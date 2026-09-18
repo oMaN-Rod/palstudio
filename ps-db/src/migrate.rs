@@ -58,6 +58,11 @@ pub const MIGRATIONS: &[Migration] = &[
         name: "amity_instances",
         sql: include_str!("../migrations/0010_amity_instances.sql"),
     },
+    Migration {
+        version: 11,
+        name: "mods",
+        sql: include_str!("../migrations/0011_mods.sql"),
+    },
 ];
 
 const CREATE_TRACKER: &str =
@@ -187,7 +192,7 @@ mod tests {
         run_migrations(&driver).await.unwrap();
         assert_eq!(
             driver.applied.lock().unwrap().clone(),
-            vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+            vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
         );
         let migration_execs = driver
             .executes
