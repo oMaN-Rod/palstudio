@@ -896,7 +896,7 @@ import { presetsData } from '$lib/data/presets.svelte';
 					<List
 						bind:items={currentBaseInventory.current}
 						baseClass="w-full"
-						listClass="h-[calc(100vh-350px)]"
+						listClass="h-[calc(100vh-var(--titlebar-h)-350px)]"
 						canSelect={false}
 						idKey="static_id"
 						headerClass="grid w-full grid-cols-[auto_1fr_auto] gap-2 rounded-sm"
@@ -1044,7 +1044,7 @@ import { presetsData } from '$lib/data/presets.svelte';
 							<List
 								items={currentBaseStorageContainers}
 								baseClass="w-1/4"
-								listClass="h-[calc(100vh-175px)]"
+								listClass="h-[calc(100vh-var(--titlebar-h)-175px)]"
 								canSelect={false}
 								idKey="id"
 								onselect={(itemContainer) => handleSelectStorageContainer(itemContainer)}
@@ -1092,7 +1092,7 @@ import { presetsData } from '$lib/data/presets.svelte';
 									{/if}
 								{/snippet}
 							</List>
-							<div class="max-h-[calc(100vh-450px)] overflow-y-auto 2xl:max-h-[calc(100vh-200px)]">
+							<div class="max-h-[calc(100vh-var(--titlebar-h)-450px)] overflow-y-auto 2xl:max-h-[calc(100vh-var(--titlebar-h)-200px)]">
 								{#if currentStorageContainer}
 									{@const building = buildingsData.getByKey(currentStorageContainer.key)}
 									{@const itemGroup = building?.type_a == BuildingTypeA.Food ? 'Food' : 'Common'}
@@ -1145,7 +1145,7 @@ import { presetsData } from '$lib/data/presets.svelte';
 					{@const itemGroup = building?.type_a == BuildingTypeA.Food ? 'Food' : 'Common'}
 					<div
 						id="guild-chest-content"
-						class="max-h-[calc(100vh-450px)] overflow-y-auto 2xl:max-h-[calc(100vh-200px)]"
+						class="max-h-[calc(100vh-var(--titlebar-h)-450px)] overflow-y-auto 2xl:max-h-[calc(100vh-var(--titlebar-h)-200px)]"
 					>
 						<div class="flex items-start space-x-4">
 							<div class="m-1 grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-6">
