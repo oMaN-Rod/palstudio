@@ -13,6 +13,7 @@ fn ctx<'a>(test: &'a mut TestContext) -> HandlerCtx<'a> {
         blueprints: &mut test.blueprints,
         is_loopback: false,
         write_allowed: true,
+        mod_verification_subscribed: None,
         attachment: None,
     }
 }
