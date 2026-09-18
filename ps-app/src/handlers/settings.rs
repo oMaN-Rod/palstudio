@@ -61,6 +61,7 @@ mod tests {
             blueprints: &mut test.blueprints,
             is_loopback: false,
             write_allowed: true,
+            mod_verification_subscribed: None,
             attachment: None,
         };
         handle_get_settings(&mut ctx).await.unwrap();
@@ -86,6 +87,7 @@ mod tests {
             blueprints: &mut test.blueprints,
             is_loopback: false,
             write_allowed: true,
+            mod_verification_subscribed: None,
             attachment: None,
         };
         let update: ps_core::dto::settings::SettingsUpdateDto =

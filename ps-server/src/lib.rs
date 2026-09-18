@@ -6,6 +6,17 @@ pub mod https_listener;
 pub mod local_saves_handlers;
 pub mod lsp_service;
 pub mod network;
+pub mod mod_target_service;
+pub mod mods_conflict_handlers;
+pub mod mods_framework_handlers;
+pub mod mods_handlers;
+pub mod mods_iostore_handlers;
+pub mod mods_profile_entry_handlers;
+pub mod mods_profile_handlers;
+pub mod mods_share_handlers;
+pub mod mods_upload_handlers;
+pub mod mods_verification_handlers;
+pub mod nexus_handlers;
 #[cfg(feature = "desktop")]
 pub mod rfd_dialogs;
 pub mod router;
@@ -109,6 +120,8 @@ pub struct ServerHandle {
     network_reconciler_task: tokio::task::JoinHandle<()>,
     restart_flag: Arc<std::sync::atomic::AtomicBool>,
     exit_flag: Arc<std::sync::atomic::AtomicBool>,
+    verifier_cancel: tokio_util::sync::CancellationToken,
+    verifier_task: tokio::task::JoinHandle<()>,
 }
 
 const SHUTDOWN_TIMEOUT: Duration = Duration::from_secs(10);
@@ -178,8 +191,10 @@ impl ServerHandle {
         let _ = self.shutdown_sender.send(());
         self.instance_reconciler_cancel.cancel();
         self.network_reconciler_cancel.cancel();
+        self.verifier_cancel.cancel();
         stop_unit_task(self.instance_reconciler_task, "instance reconciler").await;
         stop_unit_task(self.network_reconciler_task, "network reconciler").await;
+        stop_unit_task(self.verifier_task, "mods verifier").await;
         if let Err(error) = stop_serve_task(self.serve_task).await {
             tracing::warn!(%error, "server listener did not stop cleanly");
         }
@@ -372,6 +387,23 @@ pub async fn start_server_with(
     config: ServerConfig,
     dialogs: Arc<dyn crate::desktop_dialogs::FileDialogProvider>,
 ) -> anyhow::Result<ServerHandle> {
+    start_server_with_services(
+        config,
+        dialogs,
+        Arc::new(crate::services::ServerServices::real()),
+    )
+    .await
+}
+
+/// `start_server_with` taking an already-built `ServerServices` rather than
+/// always constructing the real one, so a test can start a hermetic server
+/// around a fake service (an `IoStoreConverter` that writes stub bytes, for
+/// instance) instead of the production implementation.
+pub async fn start_server_with_services(
+    config: ServerConfig,
+    dialogs: Arc<dyn crate::desktop_dialogs::FileDialogProvider>,
+    services: Arc<crate::services::ServerServices>,
+) -> anyhow::Result<ServerHandle> {
     let game_data = Arc::new(GameData::load(&config.data_dir.join("json"))?);
     adopt_legacy_db_file(&config.db_path);
     let db = ps_db::open(&config.db_path).await?;
@@ -392,6 +424,14 @@ pub async fn start_server_with(
         Err(error) => {
             tracing::error!(%error, "legacy psp.db import failed; continuing with new DB")
         }
+    }
+    let driver = ps_db::SqlxSqliteDriver::new(db.clone());
+    match crate::mod_target_service::ensure_all(&driver, &services.app_root).await {
+        Ok(created) if !created.is_empty() => {
+            tracing::info!(?created, "created mod targets for existing servers")
+        }
+        Ok(_) => {}
+        Err(error) => tracing::error!(%error, "mod target reconciliation failed; continuing"),
     }
     let (live_connections, live_connections_rx) = tokio::sync::watch::channel(0usize);
     let (live_bus, live_bus_keepalive) = tokio::sync::watch::channel(None);
@@ -445,6 +485,20 @@ pub async fn start_server_with(
         })
         .unwrap_or_else(|| network.effective_port());
     let services = Arc::new(crate::services::ServerServices::real());
+    let uploads = Arc::new(crate::services::mods::uploads::UploadStore::new(&app_dir));
+    let framework_scratch = crate::services::mods::frameworks::install::scratch_root(
+        &crate::services::mods::LibraryPaths::new(&app_dir),
+    );
+    match std::fs::remove_dir_all(&framework_scratch) {
+        Ok(()) => {}
+        Err(error) if error.kind() == std::io::ErrorKind::NotFound => {}
+        Err(error) => {
+            tracing::warn!(%error, ?framework_scratch, "failed to clear framework install scratch directory")
+        }
+    }
+    tokio::spawn(crate::services::mods::uploads::sweep_while_alive(
+        Arc::downgrade(&uploads),
+    ));
     let state = Arc::new(AppState {
         config: AppConfig {
             desktop_mode: config.desktop_mode,
@@ -456,6 +510,8 @@ pub async fn start_server_with(
         live_bus,
         ext: Arc::new(crate::server_ext::ServerExtRouter {
             services: Arc::clone(&services),
+            library: crate::services::mods::LibraryPaths::new(&app_dir),
+            uploads,
         }),
         lsp: Arc::new(crate::lsp_service::ServerLspService::new(
             app_dir.join("lua-language-server"),
@@ -520,6 +576,14 @@ pub async fn start_server_with(
         network_reconciler_cancel.clone(),
     ));
 
+    let verifier_cancel = tokio_util::sync::CancellationToken::new();
+    let verifier_task = tokio::spawn(crate::services::mods::verifier::run_verifier(
+        Arc::clone(&state.driver),
+        Arc::clone(&services.bridge),
+        Arc::clone(&services.verification),
+        verifier_cancel.clone(),
+    ));
+
     let (shutdown_sender, shutdown_receiver) = tokio::sync::oneshot::channel::<()>();
     let application =
         router::build_router(Arc::clone(&state), &config.ui_dir, Arc::clone(&network));
@@ -582,6 +646,8 @@ pub async fn start_server_with(
         network_reconciler_task,
         restart_flag,
         exit_flag,
+        verifier_cancel,
+        verifier_task,
     })
 }
 

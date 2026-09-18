@@ -24,6 +24,10 @@ pub struct HandlerCtx<'a> {
     /// message types in [`is_read_only`] dispatch; everything else is
     /// refused with an error frame.
     pub write_allowed: bool,
+    /// Lives as long as the connection, not the (swappable, resettable)
+    /// `Session`. `None` for a synthetic, single-shot dispatch that has no
+    /// real connection behind it.
+    pub mod_verification_subscribed: Option<&'a mut bool>,
     pub attachment: Option<SessionAttachment<'a>>,
 }
 
@@ -63,6 +67,12 @@ pub trait ExtRouter: Send + Sync {
         data: serde_json::Value,
         ctx: &mut HandlerCtx<'_>,
     ) -> Option<Result<(), HandlerError>>;
+
+    /// A denylisted message may still run over a remote session when its
+    /// payload names a finished upload, whichever connection uploaded it.
+    fn remote_allows(&self, _message_type: MessageType, _data: &serde_json::Value) -> bool {
+        false
+    }
 }
 
 pub struct NullExtRouter;
@@ -627,6 +637,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -646,6 +657,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -665,6 +677,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -691,6 +704,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -711,6 +725,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -808,6 +823,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -856,6 +872,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )

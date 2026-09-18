@@ -302,6 +302,7 @@ async fn run_with_ctx(op: Op) -> Result<(), JsValue> {
             blueprints: &mut state.blueprints,
             is_loopback: true,
             write_allowed: true,
+            mod_verification_subscribed: None,
             attachment: Some(SessionAttachment {
                 current_id: &mut state.current_id,
                 arc: &mut state.current,

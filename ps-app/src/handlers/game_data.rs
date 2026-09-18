@@ -701,6 +701,7 @@ mod tests {
                 blueprints: &mut $test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             };
             $handler(&mut ctx).await.unwrap();
@@ -800,6 +801,7 @@ mod tests {
                 blueprints: &mut $test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: None,
             };
             $handler($data, &mut ctx).await

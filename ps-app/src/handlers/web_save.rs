@@ -248,6 +248,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: Some(crate::dispatcher::SessionAttachment {
                     current_id: &mut current_id,
                     arc: &mut arc,
@@ -298,6 +299,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: Some(crate::dispatcher::SessionAttachment {
                     current_id: &mut current_id,
                     arc: &mut arc,
@@ -341,6 +343,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: true,
+                mod_verification_subscribed: None,
                 attachment: Some(crate::dispatcher::SessionAttachment {
                     current_id: &mut current_id,
                     arc: &mut arc,

@@ -72,6 +72,7 @@ mod tests {
             blueprints: &mut test.blueprints,
             is_loopback: false,
             write_allowed: true,
+            mod_verification_subscribed: None,
             attachment: None,
         };
         handle_sync_app_state(&mut ctx).await.unwrap();
@@ -198,6 +199,7 @@ mod tests {
             blueprints: &mut test.blueprints,
             is_loopback: false,
             write_allowed: true,
+            mod_verification_subscribed: None,
             attachment: None,
         };
         handle_sync_app_state(&mut ctx).await.unwrap();
