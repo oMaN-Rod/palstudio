@@ -7192,7 +7192,6 @@ dependencies = [
 [[package]]
 name = "uesave"
 version = "0.7.1"
-source = "git+https://github.com/oMaN-Rod/uesave-rs.git?branch=pluggable-game-support#416b89053858828c652a52a4308e362b6551fa75"
 dependencies = [
  "bitflags 2.13.2",
  "byteorder",
@@ -7200,6 +7199,7 @@ dependencies = [
  "indexmap 2.14.2",
  "ooz-rs",
  "serde",
+ "serde_json",
  "thiserror 1.0.69",
 ]
 
