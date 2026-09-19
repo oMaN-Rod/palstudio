@@ -37,7 +37,7 @@ tracing-subscriber = { workspace = true, features = ["env-filter"] }
 clap = { workspace = true }
 futures = { workspace = true }
 percent-encoding = { workspace = true }
-zip = { workspace = true }
+zip = { workspace = true, features = ["bzip2", "zstd", "lzma"] }
 sevenz-rust2 = { workspace = true }
 blake3 = { workspace = true }
 walkdir = { workspace = true }
