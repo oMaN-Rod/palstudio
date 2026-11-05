@@ -620,14 +620,16 @@ run_webapp() {
     local server_port="${ARG_SERVER_PORT:-$SERVER_PORT_DEFAULT}"
     local vite_scheme
     vite_scheme="$(vite_url_scheme)"
-    local ws_url="${host}:${server_port}/ws"
-    [[ "$vite_scheme" == "https" ]] && ws_url="${host}:${vite_port}/ws"
     local bun cargo
     bun="$(resolve_tool bun || true)"; [[ -n "$bun" ]] || die "bun not found."
     cargo="$(resolve_tool cargo || true)"; [[ -n "$cargo" ]] || die "cargo not found."
 
     ensure_bun_install 0
-    write_web_env "$ws_url"
+    # An EMPTY PUBLIC_WS_URL dials the websocket same-origin: a baked
+    # host:port dead-ends for any viewer whose browser is not on this
+    # machine, and the HTTPS branch would pin a cert-host mismatch. The
+    # Vite proxy carries the socket either way.
+    write_web_env ""
     banner "Dev: webapp  (${vite_scheme}://${host}:${vite_port}  +  ps-server :${server_port}, localhost-tier)"
 
     local vite_pid server_pid
@@ -667,14 +669,13 @@ run_webhost() {
     local server_port="${ARG_SERVER_PORT:-$SERVER_PORT_DEFAULT}"
     local vite_scheme
     vite_scheme="$(vite_url_scheme)"
-    local ws_url="${ARG_HOST:-127.0.0.1}:${server_port}/ws"
-    [[ "$vite_scheme" == "https" ]] && ws_url="${ARG_HOST:-127.0.0.1}:${vite_port}/ws"
     local bun cargo
     bun="$(resolve_tool bun || true)"; [[ -n "$bun" ]] || die "bun not found."
     cargo="$(resolve_tool cargo || true)"; [[ -n "$cargo" ]] || die "cargo not found."
 
     ensure_bun_install 0
-    write_web_env "$ws_url"
+    # Same-origin websocket dialing (empty PUBLIC_WS_URL) — see run_webapp.
+    write_web_env ""
     banner "Dev: webhost  (${vite_scheme}://${vite_host}:${vite_port}  +  ps-server :${server_port} hosted)"
 
     local vite_pid server_pid
@@ -882,19 +883,18 @@ run_serve() {
 }
 
 run_docker() {
-    local docker host ws_url
+    local docker host
     docker="$(resolve_tool docker || true)"; [[ -n "$docker" ]] || die "docker not found."
     [[ -f "$REPO_ROOT/docker-compose.yml" ]] || die "docker-compose.yml not found at repo root."
     [[ -f "$REPO_ROOT/docker-compose.build.yml" ]] || die "docker-compose.build.yml not found at repo root."
     host="${ARG_HOST:-$(detect_lan_ip)}"
     host="${host:-127.0.0.1}"
-    ws_url="${host}:${SERVER_PORT_DEFAULT}/ws"
-    banner "Docker: build + up  (PUBLIC_WS_URL=${ws_url}, port ${SERVER_PORT_DEFAULT})"
-    log_info "Building image (first build is slow; bakes WS_URL into the SPA)…"
-    # The base compose file pulls the prebuilt GHCR image; the build override
-    # rebuilds it locally with this machine's WS_URL baked in — the same
-    # command scripts/build-docker.sh runs.
-    export PUBLIC_WS_URL="${ws_url}"
+    banner "Docker: build + up  (same-origin WS dialing, port ${SERVER_PORT_DEFAULT})"
+    log_info "Building image (first build is slow)…"
+    # The SPA dials its websocket same-origin, so NO address is baked into
+    # the image — the same story scripts/build-docker.sh tells. Baking a
+    # host here would dead-end every viewer whose browser is not on this
+    # machine and break Funnel/tailnet/localhost access after any IP change.
     spawn_fg_tagged docker-build "$docker" compose \
         -f docker-compose.yml -f docker-compose.build.yml build \
         || die "docker compose build failed."

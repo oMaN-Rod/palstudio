@@ -81,3 +81,8 @@ data/json/settings.json
 /psp-desktop/
 /psp-server/
 /psp-ui/
+
+# Local TLS material the server generates beside the DB (dev trees put it at
+# the repo root). The key is private — never commit it.
+https-cert.pem
+https-key.pem

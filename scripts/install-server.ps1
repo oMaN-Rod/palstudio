@@ -205,6 +205,21 @@ try {
             if (Test-Reparse $oldDb) { Fail 'existing database may not be a reparse point' }
             Copy-Item -LiteralPath $oldDb -Destination (Join-Path $staged 'ps-rs.db') -Force
         }
+        # WAL/SHM can hold committed-but-uncheckpointed transactions when the
+        # old task stopped uncleanly; dropping them silently loses writes.
+        foreach ($sidecar in @('ps-rs.db-wal', 'ps-rs.db-shm')) {
+            $sidecarPath = Join-Path $Prefix $sidecar
+            if (Test-Path -LiteralPath $sidecarPath) { Copy-Item -LiteralPath $sidecarPath -Destination (Join-Path $staged $sidecar) -Force }
+        }
+        # Runtime state lives beside the DB (the app dir IS the DB parent):
+        # carry the TLS pair and Lua plugin workspaces, or the upgrade
+        # regenerates the certificate and deletes user plugin workspaces.
+        foreach ($stateFile in @('https-cert.pem', 'https-key.pem')) {
+            $statePath = Join-Path $Prefix $stateFile
+            if (Test-Path -LiteralPath $statePath) { Copy-Item -LiteralPath $statePath -Destination (Join-Path $staged $stateFile) -Force }
+        }
+        $oldWorkspaces = Join-Path $Prefix 'plugin-workspaces'
+        if (Test-Path -LiteralPath $oldWorkspaces) { Copy-Item -LiteralPath $oldWorkspaces -Destination (Join-Path $staged 'plugin-workspaces') -Recurse -Force }
     }
 
     if (-not $Mode) {
@@ -269,21 +284,36 @@ try {
         $taskChanged = $true
         Start-ScheduledTask -TaskName 'PalStudio'
         $healthHost = if ($BindHost -in @('0.0.0.0', '::')) { '127.0.0.1' } else { $BindHost }
-        $healthUrl = if ($healthHost -like '*:*') { "http://[$healthHost]:$Port/" } else { "http://$healthHost`:$Port/" }
+        $healthHttp = if ($healthHost -like '*:*') { "http://[$healthHost]:$Port/" } else { "http://$healthHost`:$Port/" }
+        $healthHttps = "https://$($healthHttp.Substring('http://'.Length))"
+        # A carried-over policy can serve TLS on this port; the plain HTTP
+        # probe would then never succeed and roll back a healthy install, so
+        # the self-signed HTTPS shape is probed too (the callback trusts the
+        # self-signed certificate for this check only).
+        $healthUrls = @($healthHttp, $healthHttps)
+        $previousCallback = [Net.ServicePointManager]::ServerCertificateValidationCallback
+        [Net.ServicePointManager]::ServerCertificateValidationCallback = { $true }
         $healthy = $false
         $deadline = (Get-Date).AddSeconds(30)
-        while ((Get-Date) -lt $deadline) {
-            try {
-                $request = [Net.WebRequest]::Create($healthUrl)
-                $request.Timeout = 3000
-                $response = $request.GetResponse()
-                $code = [int]$response.StatusCode
-                $response.Close()
-                if ($code -ge 100 -and $code -le 599) { $healthy = $true; break }
-            } catch [Net.WebException] {
-                if ($_.Exception.Response) { $healthy = $true; break }
+        try {
+            while ((Get-Date) -lt $deadline) {
+                foreach ($healthUrl in $healthUrls) {
+                    try {
+                        $request = [Net.WebRequest]::Create($healthUrl)
+                        $request.Timeout = 3000
+                        $response = $request.GetResponse()
+                        $code = [int]$response.StatusCode
+                        $response.Close()
+                        if ($code -ge 100 -and $code -le 599) { $healthy = $true; break }
+                    } catch [Net.WebException] {
+                        if ($_.Exception.Response) { $healthy = $true; break }
+                    }
+                }
+                if ($healthy) { break }
+                Start-Sleep -Milliseconds 500
             }
-            Start-Sleep -Milliseconds 500
+        } finally {
+            [Net.ServicePointManager]::ServerCertificateValidationCallback = $previousCallback
         }
         if (-not $healthy) { Fail 'server did not pass the health check within 30 seconds' }
         Write-Info 'Scheduled Task PalStudio is running'

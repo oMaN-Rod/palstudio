@@ -101,6 +101,22 @@ secure_path() {
   (( (8#$mode & 022) == 0 )) || die "$path is writable by group or other"
 }
 
+# Like secure_path but non-fatal: true when the path is owned by root or the
+# invoking user and is not group/other-writable. Used where an untrusted
+# candidate is skipped instead of aborting the install.
+owner_trusted_path() {
+  local path="$1" owner mode
+  [[ -e "$path" && ! -L "$path" ]] || return 1
+  if stat -c '%u %a' "$path" >/dev/null 2>&1; then
+    IFS=' ' read -r owner mode < <(stat -c '%u %a' "$path")
+  else
+    owner=$(stat -f '%u' "$path")
+    mode=$(stat -f '%Lp' "$path")
+  fi
+  [[ "$owner" = 0 || "$owner" = "$(id -u)" ]] || return 1
+  (( (8#$mode & 022) == 0 )) || return 1
+}
+
 archive_is_safe() {
   local archive="$1" member line first names verbose
   names="$(tar -tzf "$archive")" || die "could not list release archive"
@@ -422,7 +438,6 @@ install_service() {
       ;;
     *) die 'no supported service manager is available; use MODE=standalone' ;;
   esac
-  printf '%s\n' "$db_path" >/dev/null
 }
 
 health_check() {
@@ -434,7 +449,15 @@ health_check() {
   [[ "$host" = 0.0.0.0 || "$host" = :: ]] && host=127.0.0.1
   if [[ "$host" == *:* ]]; then url="http://[$host]:$PORT/"; else url="http://$host:$PORT/"; fi
   code="$(curl --silent --show-error --connect-timeout 2 --max-time 3 -o /dev/null -w '%{http_code}' "$url" || true)"
-  [[ "$code" =~ ^[1-5][0-9][0-9]$ ]]
+  if [[ ! "$code" =~ ^[1-5][0-9][0-9]$ ]]; then
+    # A carried-over policy can serve TLS on this port; the plain HTTP
+    # probe would then never succeed and roll back a healthy install. Try
+    # the self-signed HTTPS shape once before declaring failure (mirrors
+    # the Dockerfile healthcheck).
+    [[ "$url" == http://* ]] || return 1
+    code="$(curl --silent --show-error --insecure --connect-timeout 2 --max-time 3 -o /dev/null -w '%{http_code}' "https://${url#http://}" || true)"
+    [[ "$code" =~ ^[1-5][0-9][0-9]$ ]]
+  fi
 }
 
 trusted_tailscale_ip() {
@@ -442,7 +465,9 @@ trusted_tailscale_ip() {
   for candidate in /usr/local/bin/tailscale /opt/homebrew/bin/tailscale /usr/bin/tailscale /bin/tailscale; do
     [[ -x "$candidate" ]] || continue
     resolved="$(realpath "$candidate" 2>/dev/null)" || continue
-    secure_path "$resolved" 0 || continue
+    # Root-owned or owned by this user (Homebrew prefixes are user-owned);
+    # never group/other-writable.
+    owner_trusted_path "$resolved" || continue
     result="$("$resolved" ip -4 2>/dev/null | awk 'NF {print $1; exit}')"
     if [[ "$result" =~ ^[0-9]+(\.[0-9]+){3}$ ]]; then
       printf '%s' "$result"
@@ -527,6 +552,17 @@ main() {
   [[ -d "$staged/bin" && -f "$staged/bin/palstudio" ]] || die 'bundle layout error: expected palstudio/bin/palstudio'
   [[ -d "$staged/ui" && -d "$staged/data/json" ]] || die 'bundle is missing ui/ or data/json'
   if [[ -e "$PREFIX/ps-rs.db" ]]; then [[ -f "$PREFIX/ps-rs.db" && ! -L "$PREFIX/ps-rs.db" ]] || die 'existing database is not a regular file'; cp -p "$PREFIX/ps-rs.db" "$staged/ps-rs.db"; fi
+  # WAL/SHM can hold committed-but-uncheckpointed transactions when the old
+  # service stopped uncleanly; dropping them silently loses writes.
+  if [[ -f "$PREFIX/ps-rs.db-wal" ]]; then cp -p "$PREFIX/ps-rs.db-wal" "$staged/ps-rs.db-wal"; fi
+  if [[ -f "$PREFIX/ps-rs.db-shm" ]]; then cp -p "$PREFIX/ps-rs.db-shm" "$staged/ps-rs.db-shm"; fi
+  # Runtime state lives beside the DB (the app dir IS the DB parent for
+  # user-level layouts): carry the TLS pair and Lua plugin workspaces, or
+  # every upgrade regenerates the self-signed certificate and deletes user
+  # plugin workspaces.
+  if [[ -f "$PREFIX/https-cert.pem" ]]; then cp -p "$PREFIX/https-cert.pem" "$staged/https-cert.pem"; fi
+  if [[ -f "$PREFIX/https-key.pem" ]]; then cp -p "$PREFIX/https-key.pem" "$staged/https-key.pem"; fi
+  if [[ -d "$PREFIX/plugin-workspaces" ]]; then cp -R "$PREFIX/plugin-workspaces" "$staged/plugin-workspaces"; fi
   if (( AM_ROOT )); then secure_tree "$staged" root root; else secure_tree "$staged" "$(id -un)" "$(id -gn)"; fi
 
   if [[ -z "$MODE" ]]; then if [[ "$NO_SERVICE" = 1 ]]; then MODE=standalone; elif [[ -t 0 && -t 1 ]]; then MODE=ask; else MODE=service; fi; fi

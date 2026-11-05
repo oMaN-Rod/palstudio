@@ -6,8 +6,8 @@ use std::time::Duration;
 
 use axum::extract::ws::{Message, WebSocket, WebSocketUpgrade};
 use axum::extract::{ConnectInfo, Path, State};
-use axum::http::HeaderMap;
-use axum::response::Response;
+use axum::http::{HeaderMap, StatusCode};
+use axum::response::{IntoResponse, Response};
 use futures::{SinkExt, StreamExt};
 
 use uuid::Uuid;
@@ -44,6 +44,18 @@ pub async fn ws_upgrade(
     // here the verdict is stamped onto the connection so the dispatcher can
     // enforce the write allowlist per message. Funnel-forwarded clients are
     // judged by their forwarded address, never as the proxy's loopback.
+    // Websocket upgrades bypass CORS and every browser same-origin guard:
+    // a page anywhere on the web can dial `ws://127.0.0.1:<port>/ws/…` and
+    // inherit this server's verdict for the visitor's own loopback address
+    // — the trusted seat. Browsers always send `Origin` on websocket dials
+    // and cannot forge it, so refuse upgrades whose origin is neither this
+    // server's own authority nor a loopback origin (dev servers and
+    // proxies on localhost). Clients that send no `Origin` (curl, the
+    // wire-contract test client, headless tooling) are unaffected.
+    if !ws_origin_allowed(&headers) {
+        tracing::warn!(%client_id, "websocket upgrade refused: cross-site origin");
+        return (StatusCode::FORBIDDEN, "cross-site websocket origin refused").into_response();
+    }
     let inbound = runtime.inbound(peer.ip(), &headers);
     let direct = matches!(inbound, crate::network::InboundPeer::Direct(_));
     let peer_ip = inbound.effective();
@@ -75,6 +87,73 @@ pub async fn ws_upgrade(
 
 fn is_loopback_peer(peer: SocketAddr) -> bool {
     peer.ip().to_canonical().is_loopback()
+}
+
+/// True when the upgrade's `Origin` is acceptable: same authority as the
+/// request's `Host`, or a loopback origin (`localhost`, a loopback IP).
+///
+/// The port comparison only applies when BOTH authorities state one: an
+/// omitted port is the scheme default (80/443 — e.g. a Tailscale Funnel
+/// hostname behind its TLS terminator) and must not fail the match, while
+/// two explicit ports on the same host are genuinely different origins.
+fn ws_origin_allowed(headers: &HeaderMap) -> bool {
+    let Some(origin) = headers
+        .get(axum::http::header::ORIGIN)
+        .and_then(|value| value.to_str().ok())
+    else {
+        return true;
+    };
+    // Sandboxed frames send the literal "null"; nothing legitimate here
+    // runs in one.
+    if origin.eq_ignore_ascii_case("null") {
+        return false;
+    }
+    let Some((_scheme, authority)) = origin.split_once("://") else {
+        return false;
+    };
+    let origin_authority = authority.split(['/', '?', '#']).next().unwrap_or("");
+    let (origin_host, origin_port) = split_authority(origin_authority);
+    let Some(host_header) = headers
+        .get(axum::http::header::HOST)
+        .and_then(|value| value.to_str().ok())
+        .map(str::trim)
+    else {
+        // No Host to compare against: only a loopback origin is trustworthy.
+        return is_loopback_host(origin_host);
+    };
+    let (host_name, host_port) = split_authority(host_header);
+    if origin_host.eq_ignore_ascii_case(host_name) {
+        match (origin_port, host_port) {
+            (Some(origin_port), Some(host_port)) => origin_port == host_port,
+            _ => true,
+        }
+    } else {
+        is_loopback_host(origin_host)
+    }
+}
+
+fn is_loopback_host(host: &str) -> bool {
+    host.eq_ignore_ascii_case("localhost")
+        || host
+            .parse::<IpAddr>()
+            .map(|ip| ip.is_loopback())
+            .unwrap_or(false)
+}
+
+/// Splits `host[:port]` (IPv6 in brackets) into its name and optional port.
+fn split_authority(authority: &str) -> (&str, Option<u16>) {
+    if let Some(rest) = authority.strip_prefix('[') {
+        if let Some((host, tail)) = rest.split_once(']') {
+            return (host, tail.strip_prefix(':').and_then(|p| p.parse().ok()));
+        }
+    }
+    match authority.rsplit_once(':') {
+        Some((host, port)) => match port.parse::<u16>() {
+            Ok(port) => (host, Some(port)),
+            Err(_) => (authority, None),
+        },
+        None => (authority, None),
+    }
 }
 
 /// Increments `AppState::live_connections` on construction and decrements it on

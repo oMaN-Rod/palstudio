@@ -298,6 +298,14 @@ async fn run_network_reconciler(
         for failure in crate::network::reconcile_current_resources(&config).await {
             tracing::error!("network resource renewal failed; retaining current policy: {failure}");
         }
+        // Tailnet membership changes while the server runs: without this
+        // refresh a peer that joins after boot stays denied until the next
+        // restart or policy save. Only meaningful in tailscale listen mode.
+        if config.listen == ps_network::ListenMode::Tailscale {
+            if let Err(error) = runtime.refresh_tailnet_peers().await {
+                tracing::warn!("tailnet peer refresh failed: {error:#}");
+            }
+        }
     }
 }
 

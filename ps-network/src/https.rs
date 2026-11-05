@@ -44,14 +44,25 @@ pub fn ensure_certificate(dir: &Path, extra_ips: &[IpAddr]) -> Result<HttpsCert,
     }
     let certificate = generate(extra_ips)?;
     std::fs::create_dir_all(dir)?;
-    // Mode 0600 on the key where Unix permissions exist; the certificate is
-    // public by definition.
+    // The key is created 0600 from the first byte on Unix — write-then-chmod
+    // leaves a window where the private key is world-readable on multi-user
+    // hosts. The trailing chmod also repairs a pre-existing loose file; the
+    // certificate is public by definition.
     #[cfg(unix)]
     {
-        use std::os::unix::fs::PermissionsExt;
-        if let Err(error) = std::fs::write(&key_path, &certificate.key_pem)
-            .and_then(|()| std::fs::set_permissions(&key_path, std::fs::Permissions::from_mode(0o600)))
-        {
+        use std::io::Write;
+        use std::os::unix::fs::{OpenOptionsExt, PermissionsExt};
+        let write_key = std::fs::OpenOptions::new()
+            .write(true)
+            .create(true)
+            .truncate(true)
+            .mode(0o600)
+            .open(&key_path)
+            .and_then(|mut file| file.write_all(certificate.key_pem.as_bytes()))
+            .and_then(|()| {
+                std::fs::set_permissions(&key_path, std::fs::Permissions::from_mode(0o600))
+            });
+        if let Err(error) = write_key {
             return Err(HttpsCertError::Io(error));
         }
         let _ = std::fs::set_permissions(&cert_path, std::fs::Permissions::from_mode(0o644));

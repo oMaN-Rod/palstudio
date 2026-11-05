@@ -1,5 +1,6 @@
 use std::net::IpAddr;
 use std::path::PathBuf;
+use std::sync::Arc;
 
 use clap::Parser;
 
@@ -70,8 +71,38 @@ async fn main() -> anyhow::Result<()> {
         websuite: cli.websuite,
         allow_network_edits: cli.allow_network,
     };
+    // The last listener that came up successfully. When a policy-driven
+    // rebind fails (newly configured port occupied or denied), the stored
+    // bad policy would otherwise crash-loop the service; restoring this
+    // runtime's policy keeps the instance alive on the previous port.
+    let mut last_known_network: Option<Arc<ps_server::network::NetworkRuntime>> = None;
     loop {
-        let handle = start_server(config.clone()).await?;
+        let handle = match start_server(config.clone()).await {
+            Ok(handle) => handle,
+            Err(error) => {
+                let Some(previous) = last_known_network.as_ref() else {
+                    return Err(error);
+                };
+                tracing::error!("listener restart failed: {error:#}");
+                tracing::error!("restoring the previous network policy and retrying once");
+                if let Err(restore_error) = restore_network_policy(previous, &config.db_path).await
+                {
+                    return Err(anyhow::anyhow!(
+                        "listener restart failed and the previous network policy could not \
+                         be restored: {restore_error:#}"
+                    ));
+                }
+                start_server(config.clone())
+                    .await
+                    .inspect_err(|retry_error| {
+                        tracing::error!(
+                            "listener restart failed even after restoring the previous network \
+                         policy: {retry_error:#}"
+                        )
+                    })?
+            }
+        };
+        last_known_network = Some(handle.network.clone());
         tracing::info!("ps-server listening on http://{}", handle.addr);
         // The listener ends on external shutdown, a Network-page port
         // change, or a runtime-mode switch; services are torn down inside
@@ -92,4 +123,15 @@ async fn main() -> anyhow::Result<()> {
             }
         }
     }
+}
+
+/// Writes one runtime's stored policy back to the meta table, undoing a
+/// policy save that produced an unbindable configuration.
+async fn restore_network_policy(
+    previous: &ps_server::network::NetworkRuntime,
+    db_path: &std::path::Path,
+) -> anyhow::Result<()> {
+    let db = ps_db::open(db_path).await?;
+    let driver = ps_db::SqlxSqliteDriver::new(db);
+    previous.save(&driver).await
 }

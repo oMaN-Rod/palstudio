@@ -19,8 +19,8 @@ use axum::routing::get;
 use axum::{Json, Router};
 use ps_network::auth::{AuthRateLimiter, SessionRegistry};
 use ps_network::{
-    AllowMode, AssetTransport, AuthScope, ListenMode, NetworkConfig, NetworkTier, PeerAcl as Verdict,
-    MAX_PIN_CHARS, MAX_SESSION_TTL_SECS, MIN_PIN_CHARS, MIN_SESSION_TTL_SECS,
+    AllowMode, AssetTransport, AuthScope, ListenMode, NetworkConfig, NetworkTier,
+    PeerAcl as Verdict, MAX_PIN_CHARS, MAX_SESSION_TTL_SECS, MIN_PIN_CHARS, MIN_SESSION_TTL_SECS,
 };
 
 use crate::network_policy::{ConnectionAcl, NetworkPolicy};
@@ -68,7 +68,11 @@ impl NetworkRuntime {
         NetworkRuntime::with_tier_and_edits(config, tier, true)
     }
 
-    pub fn with_tier_and_edits(config: NetworkConfig, tier: NetworkTier, allow_edits: bool) -> Self {
+    pub fn with_tier_and_edits(
+        config: NetworkConfig,
+        tier: NetworkTier,
+        allow_edits: bool,
+    ) -> Self {
         NetworkRuntime {
             config: RwLock::new(config),
             tier,
@@ -290,33 +294,92 @@ impl NetworkRuntime {
 
     /// Loads the policy from the meta table, seeding defaults (and
     /// install-time env, per `PS_NETWORK_ENV`) on first boot.
+    ///
+    /// Self-healing: a stored row that no longer parses or validates must
+    /// never take the server down — the raw row is kept for recovery and a
+    /// loud error explains what was discarded. Environment overrides that
+    /// fail (or that produce an invalid policy) degrade to the stored
+    /// policy instead of aborting boot.
     pub async fn load(driver: &dyn ps_db::DbDriver) -> anyhow::Result<Self> {
         let stored = ps_db::meta::get(driver, META_KEY).await?;
         let always = env_mode_always();
         match stored {
             Some(raw) => {
-                let mut config = NetworkConfig::from_json_lenient(&raw)?;
-                let adjustments = config.normalize_legacy();
-                config.validate()?;
-                if !adjustments.is_empty() {
-                    for note in &adjustments {
-                        tracing::warn!("stored network policy adjusted: {note}");
+                let config = match Self::parse_stored(driver, &raw).await {
+                    Ok(config) => config,
+                    Err(error) => {
+                        tracing::error!(
+                            "stored network policy is unusable ({error:#}); starting with \
+                             defaults and keeping the raw row for recovery"
+                        );
+                        NetworkConfig::default()
                     }
-                    ps_db::meta::set(driver, META_KEY, &config.to_json()).await?;
-                }
+                };
                 let config = if always {
-                    apply_env_blocking(config).await?
+                    match apply_env_blocking(config.clone()).await {
+                        Ok(mut env_config) => {
+                            let adjustments = env_config.normalize_legacy();
+                            for note in &adjustments {
+                                tracing::warn!("environment-adjusted network policy: {note}");
+                            }
+                            match env_config.validate() {
+                                Ok(()) => env_config,
+                                Err(error) => {
+                                    tracing::error!(
+                                        "environment overrides produce an invalid network \
+                                         policy ({error:#}); continuing with the stored policy"
+                                    );
+                                    config
+                                }
+                            }
+                        }
+                        Err(error) => {
+                            tracing::error!(
+                                "network environment overrides failed ({error:#}); continuing \
+                                 with the stored policy"
+                            );
+                            config
+                        }
+                    }
                 } else {
                     config
                 };
                 Ok(NetworkRuntime::new(config))
             }
             None => {
-                let seeded = apply_env_blocking(NetworkConfig::default()).await?;
+                let seeded = match apply_env_blocking(NetworkConfig::default()).await {
+                    Ok(config) => config,
+                    Err(error) => {
+                        tracing::error!(
+                            "network environment overrides failed on first boot ({error:#}); \
+                             starting with defaults"
+                        );
+                        NetworkConfig::default()
+                    }
+                };
                 ps_db::meta::set(driver, META_KEY, &seeded.to_json()).await?;
                 Ok(NetworkRuntime::new(seeded))
             }
         }
+    }
+
+    /// Parses, normalizes (persisting the result), and validates one stored
+    /// policy row. Any failure is fatal to this row, not to startup — the
+    /// caller falls back to defaults.
+    async fn parse_stored(
+        driver: &dyn ps_db::DbDriver,
+        raw: &str,
+    ) -> anyhow::Result<NetworkConfig> {
+        let mut config = NetworkConfig::from_json_lenient(raw)?;
+        let adjustments = config.normalize_legacy();
+        if !adjustments.is_empty() {
+            for note in &adjustments {
+                tracing::warn!("stored network policy adjusted: {note}");
+            }
+            ps_db::meta::set(driver, META_KEY, &config.to_json()).await?;
+        }
+        config.validate()?;
+        Ok(config)
     }
 
     pub async fn save(&self, driver: &dyn ps_db::DbDriver) -> anyhow::Result<()> {
@@ -473,8 +536,7 @@ pub async fn network_gate(
     // forward (TLS terminated upstream, forwarded to loopback), and an
     // absolute-form https URI left by a local TLS proxy.
     let config = runtime.effective_config();
-    let local_seat =
-        ps_network::canonical(socket_peer).is_loopback() && !inbound.forwarded();
+    let local_seat = ps_network::canonical(socket_peer).is_loopback() && !inbound.forwarded();
     if !local_seat {
         let arrived_https =
             secure_transport(&request) || config.https_enabled || inbound.forwarded();
@@ -604,14 +666,12 @@ pub(crate) fn security_warnings(config: &NetworkConfig) -> Vec<String> {
              visitors) are refused regardless of transport"
                 .into(),
         ),
-        AssetTransport::Https if !config.https_enabled && !config.funnel_enabled => {
-            warnings.push(
-                "remote peers must use HTTPS but none is hosted — enable 'Host HTTPS' or \
+        AssetTransport::Https if !config.https_enabled && !config.funnel_enabled => warnings.push(
+            "remote peers must use HTTPS but none is hosted — enable 'Host HTTPS' or \
                  Tailscale Funnel, or allow cleartext asset streaming, or remote clients are \
                  refused"
-                    .into(),
-            )
-        }
+                .into(),
+        ),
         AssetTransport::Https => {}
     }
     warnings
@@ -1027,7 +1087,7 @@ pub(crate) async fn reconcile_current_resources(config: &NetworkConfig) -> Vec<S
             Ok(live)
                 if live.available
                     && live.on
-                    && ps_network::tailscale::funnel_owns_local_targets(&live) =>
+                    && ps_network::tailscale::funnel_owns_local_port(&live, config.port) =>
             {
                 let port = config.port;
                 match tokio::task::spawn_blocking(move || {
@@ -1204,13 +1264,15 @@ async fn create_session(
     }
     runtime.record_auth_success(client);
     let token = runtime.sessions.issue(ttl);
-    // Secure whenever the response itself traveled TLS (native HTTPS) or
+    // Secure only when the response actually traveled TLS (native HTTPS) or
     // will travel TLS after an upstream terminator (Funnel/proxy): a cookie
     // that ever rides a decrypted hop must not be re-sent over cleartext.
+    // A bare "remote peer" term would set Secure on sessions served over
+    // plain HTTP, where the browser refuses to store the cookie at all and
+    // the unlock page can never complete.
     let secure = config.https_enabled
         || config.funnel_enabled
         || inbound.forwarded()
-        || !ps_network::canonical(peer.ip()).is_loopback()
         || secure_transport_from_headers(&headers);
     let mut cookie = format!(
         "{SESSION_COOKIE}={token}; Path=/; HttpOnly; SameSite=Strict; Max-Age={}",
@@ -1238,10 +1300,13 @@ async fn delete_session(
     if let Some(token) = session_token_from(&headers) {
         runtime.sessions.revoke(&token);
     }
-    // Clear the cookie regardless so the browser drops it.
+    // Clear the cookie regardless so the browser drops it. The attributes
+    // must mirror create_session exactly — a mismatched Secure flag leaves
+    // the original cookie in place for Funnel/proxy clients.
+    let inbound = runtime.inbound(peer.ip(), &headers);
     let secure = runtime.effective_config().https_enabled
         || runtime.effective_config().funnel_enabled
-        || !ps_network::canonical(peer.ip()).is_loopback()
+        || inbound.forwarded()
         || secure_transport_from_headers(&headers);
     let suffix = if secure { "; Secure" } else { "" };
     let cookie = format!("{SESSION_COOKIE}=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0{suffix}");
@@ -1472,8 +1537,9 @@ mod tests {
     #[test]
     fn redacted_config_never_contains_the_pin_hash() {
         let raw = config_with_pin(AuthScope::NetworkOnly).to_json();
-        let redacted = serde_json::to_string(&redact(&config_with_pin(AuthScope::NetworkOnly), false))
-            .unwrap();
+        let redacted =
+            serde_json::to_string(&redact(&config_with_pin(AuthScope::NetworkOnly), false))
+                .unwrap();
         let hash = raw
             .split("\"hash\":\"")
             .nth(1)

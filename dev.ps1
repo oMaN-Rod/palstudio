@@ -862,14 +862,16 @@ function Run-Webapp {
     $h = if ($HostAddr) { $HostAddr } else { "127.0.0.1" }
     $vitePort = if ($VitePort) { $VitePort } else { $VitePortDefault }
     $serverPort = if ($ServerPort) { $ServerPort } else { $ServerPortDefault }
-    $wsUrl = "${h}:$serverPort/ws"
     $bun = Resolve-Tool "bun"
     $cargo = Resolve-Tool "cargo"
     if (-not $bun)   { Die "bun not found." }
     if (-not $cargo) { Die "cargo not found." }
 
     Ensure-BunInstall $false
-    Write-WebEnv $wsUrl
+    # An EMPTY PUBLIC_WS_URL dials the websocket same-origin: a baked
+    # host:port dead-ends for any viewer whose browser is not on this
+    # machine. The Vite proxy carries the socket either way.
+    Write-WebEnv ""
     Banner "Dev: webapp  (${h}:$vitePort  +  ps-server :$serverPort, localhost-tier)"
 
     # PS_SERVER_PORT feeds the proxy targets in vite.config.ts, so /api and
@@ -919,14 +921,14 @@ function Run-Webhost {
     $serverHost = if ($HostAddr) { $HostAddr } else { "0.0.0.0" }
     $vitePort = if ($VitePort) { $VitePort } else { $VitePortDefault }
     $serverPort = if ($ServerPort) { $ServerPort } else { $ServerPortDefault }
-    $wsUrl = "$(if ($HostAddr) { $HostAddr } else { '127.0.0.1' }):$serverPort/ws"
     $bun = Resolve-Tool "bun"
     $cargo = Resolve-Tool "cargo"
     if (-not $bun)   { Die "bun not found." }
     if (-not $cargo) { Die "cargo not found." }
 
     Ensure-BunInstall $false
-    Write-WebEnv $wsUrl
+    # Same-origin websocket dialing (empty PUBLIC_WS_URL) — see Run-Webapp.
+    Write-WebEnv ""
     Banner "Dev: webhost  (${viteHost}:$vitePort  +  ps-server :$serverPort hosted)"
 
     $components = @(@{ Tag="vite"; Cwd=$UiDir; Env=@{ "PS_SERVER_PORT" = "$serverPort" }
@@ -1271,13 +1273,12 @@ function Run-Docker {
     }
     $h = if ($HostAddr) { $HostAddr } else { (Detect-LanIp) }
     if (-not $h) { $h = "127.0.0.1" }
-    $wsUrl = "${h}:$ServerPortDefault/ws"
-    Banner "Docker: build + up  (PUBLIC_WS_URL=$wsUrl, port $ServerPortDefault)"
-    Log-Info "Building image (first build is slow; bakes WS_URL into the SPA)…"
-    # The base compose file pulls the prebuilt GHCR image; the build override
-    # rebuilds it locally with this machine's WS_URL baked in — the same
-    # command scripts/build-docker.ps1 runs.
-    $env:PUBLIC_WS_URL = $wsUrl
+    Banner "Docker: build + up  (same-origin WS dialing, port $ServerPortDefault)"
+    Log-Info "Building image (first build is slow)…"
+    # The SPA dials its websocket same-origin, so NO address is baked into
+    # the image — the same story scripts/build-docker.ps1 tells. Baking a
+    # host here would dead-end every viewer whose browser is not on this
+    # machine and break Funnel/tailnet/localhost access after any IP change.
     $rc = Spawn-FgTagged "docker-build" @($docker, "compose",
         "-f", "docker-compose.yml", "-f", "docker-compose.build.yml", "build") $RepoRoot $null
     if ($rc -ne 0) { Die "docker compose build failed." }

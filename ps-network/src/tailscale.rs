@@ -65,7 +65,14 @@ fn trusted_executable(path: &Path) -> bool {
     {
         use std::os::unix::fs::MetadataExt;
         use std::os::unix::fs::PermissionsExt;
-        if metadata.uid() != 0 || metadata.permissions().mode() & 0o022 != 0 {
+        // Root-owned OR owned by the user running this process: the CLI is
+        // only trusted when the account running PalStudio could not have
+        // been the one to plant a different binary. This accepts the
+        // standard Homebrew/user-prefix layouts (macOS `/opt/homebrew`) that
+        // a root-only rule rejects, while anything group/other-writable is
+        // still refused.
+        let owner_trusted = |uid: u32| uid == 0 || uid == current_euid();
+        if !owner_trusted(metadata.uid()) || metadata.permissions().mode() & 0o022 != 0 {
             return false;
         }
         let mut ancestor = canonical.parent();
@@ -73,7 +80,7 @@ fn trusted_executable(path: &Path) -> bool {
             let Ok(metadata) = std::fs::symlink_metadata(path) else {
                 return false;
             };
-            if metadata.uid() != 0 || metadata.permissions().mode() & 0o022 != 0 {
+            if !owner_trusted(metadata.uid()) || metadata.permissions().mode() & 0o022 != 0 {
                 return false;
             }
             if path.parent().is_none() {
@@ -83,6 +90,12 @@ fn trusted_executable(path: &Path) -> bool {
         }
     }
     true
+}
+
+#[cfg(unix)]
+fn current_euid() -> u32 {
+    // SAFETY: `geteuid` is a raw syscall wrapper with no preconditions.
+    unsafe { libc::geteuid() }
 }
 
 fn run_tailscale(args: &[&str]) -> Option<String> {
@@ -145,12 +158,16 @@ pub fn set_funnel(enabled: bool, port: u16) -> Result<Option<String>, String> {
     if !current.available {
         return Err("Tailscale Funnel status is unavailable".into());
     }
-    if current.on
-        && !funnel_targets_are_owned(&current, port)
-        && !funnel_targets_are_local(&current)
-    {
+    // `funnel reset` (the disable spelling below) clears the node's WHOLE
+    // funnel config. It may only run when every configured target is ours —
+    // "some loopback HTTP endpoint" is not ownership, and wiping a target
+    // belonging to another local service is unacceptable. A stale PalStudio
+    // mapping for a port we no longer use therefore refuses here and needs
+    // a manual `tailscale funnel reset` — an inconvenience, not breakage.
+    if current.on && !funnel_targets_are_owned(&current, port) {
         return Err(
-            "refusing to change Funnel because an unrelated target is configured; remove it manually first"
+            "refusing to change Funnel because a target for a different address or port is \
+             configured; run 'tailscale funnel reset' manually if that mapping is unwanted"
                 .into(),
         );
     }
@@ -294,24 +311,11 @@ fn funnel_targets_are_owned(probe: &FunnelProbe, port: u16) -> bool {
 
 /// Returns true only when every parsed Funnel target is a literal loopback
 /// HTTP endpoint for the requested port. Callers use this before deciding
-/// that an existing mapping already points at PalStudio.
+/// that an existing mapping already points at PalStudio — and, because
+/// `funnel reset` clears the node's whole funnel config, before removing
+/// anything.
 pub fn funnel_owns_local_port(probe: &FunnelProbe, port: u16) -> bool {
     funnel_targets_are_owned(probe, port)
-}
-
-fn funnel_targets_are_local(probe: &FunnelProbe) -> bool {
-    !probe.targets.is_empty()
-        && probe
-            .targets
-            .iter()
-            .all(|target| funnel_target_port(target).is_some())
-}
-
-/// Returns true only when every parsed Funnel target is a literal loopback
-/// HTTP endpoint. This is used when cleaning up a stale PalStudio mapping
-/// whose old port is no longer present in the persisted configuration.
-pub fn funnel_owns_local_targets(probe: &FunnelProbe) -> bool {
-    funnel_targets_are_local(probe)
 }
 
 /// Only literal loopback HTTP targets are considered PalStudio-owned. A
@@ -416,7 +420,6 @@ mod tests {
             ..FunnelProbe::default()
         };
         assert!(funnel_owns_local_port(&local, 5174));
-        assert!(funnel_owns_local_targets(&local));
         assert!(!funnel_owns_local_port(&local, 5175));
 
         let public = FunnelProbe {
@@ -426,7 +429,6 @@ mod tests {
             ..FunnelProbe::default()
         };
         assert!(!funnel_owns_local_port(&public, 5174));
-        assert!(!funnel_owns_local_targets(&public));
     }
 
     fn which_tailscale() -> bool {
