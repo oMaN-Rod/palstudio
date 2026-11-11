@@ -12,33 +12,38 @@ vi.mock('$states', async (importOriginal) => {
 	return { ...actual, getServerState: () => server };
 });
 
-import { CENTRIX } from '$lib/partners/centrixnodes';
 import CreateServerModal from '../CreateServerModal.svelte';
 
-const hostedLink = () => document.querySelector(`a[href="${CENTRIX.url}"]`);
+const hostedLink = () => document.querySelector('a[href*="centrix"]');
+const hostedButton = () => screen.queryByRole('button', { name: 'Hosted' });
 const createButton = () => document.querySelector('[data-modal-primary]');
 
 describe('CreateServerModal hosted option', () => {
 	it('opens on the Docker form by default', () => {
 		render(CreateServerModal, { closeModal: vi.fn() });
 
+		expect(hostedButton()).toBeNull();
 		expect(hostedLink()).toBeNull();
 		expect(createButton()).not.toBeNull();
 	});
 
-	it('swaps the form for the hosting partner when Hosted is picked', async () => {
+	it('does not render the hosting partner', () => {
 		render(CreateServerModal, { closeModal: vi.fn() });
 
-		await fireEvent.click(screen.getByRole('button', { name: 'Hosted' }));
-
-		expect(hostedLink()).not.toBeNull();
-		expect(createButton()).toBeNull();
+		expect(screen.queryByText(/centrix/i)).toBeNull();
 	});
 
-	it('can open straight on Hosted', () => {
-		render(CreateServerModal, { closeModal: vi.fn(), initialType: 'hosted' });
+	it('falls back to the Docker form when opened as hosted', async () => {
+		const closeModal = vi.fn();
+		render(CreateServerModal, { closeModal, initialType: 'hosted' });
 
-		expect(hostedLink()).not.toBeNull();
-		expect(createButton()).toBeNull();
+		expect(hostedButton()).toBeNull();
+		expect(hostedLink()).toBeNull();
+		expect(screen.getByLabelText('Container Name')).not.toBeNull();
+
+		await fireEvent.input(screen.getByLabelText('Display Name'), { target: { value: 'Test' } });
+		await fireEvent.click(createButton()!);
+
+		expect(closeModal).toHaveBeenCalledWith(expect.objectContaining({ server_type: 'docker' }));
 	});
 });

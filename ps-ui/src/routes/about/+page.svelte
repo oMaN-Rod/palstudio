@@ -4,6 +4,7 @@
 	import { getAppState } from '$states';
 	import { Card, Tooltip } from '$components/ui';
 	import { PartnerCard } from '$components/partners';
+	import { CENTRIX_ENABLED } from '$lib/partners/centrixnodes';
 	import Saitama from '$lib/assets/img/app/saitama.webp';
 	import githubIcon from '$lib/assets/img/app/github.svg';
 	import discordIcon from '$lib/assets/img/app/discord.svg';
@@ -202,11 +203,13 @@
 				</div>
 			</Card>
 		</div>
-		<div use:tilt class="card-tilt">
-			<Card>
-				<PartnerCard />
-			</Card>
-		</div>
+		{#if CENTRIX_ENABLED}
+			<div use:tilt class="card-tilt">
+				<Card>
+					<PartnerCard />
+				</Card>
+			</div>
+		{/if}
 		<div use:tilt class="card-tilt">
 			<Card>
 				<div class="flex-col space-y-2">

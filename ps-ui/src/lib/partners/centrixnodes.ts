@@ -1,3 +1,5 @@
+export const CENTRIX_ENABLED = false;
+
 export const CENTRIX = {
 	name: 'CentrixNodes',
 	url: 'https://billing.centrixnodes.net/aff.php?aff=103',

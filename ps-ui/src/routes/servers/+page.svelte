@@ -11,6 +11,7 @@
 		ImportServerModal
 	} from '$components/servers';
 	import type { CreateServerData, ImportServerData, Server as ServerType } from '$types';
+	import { CENTRIX_ENABLED } from '$lib/partners/centrixnodes';
 
 	const serverState = getServerState();
 	const modal = getModalState();
@@ -136,16 +137,18 @@
 					<p>No servers configured</p>
 					<p class="mt-1 text-sm">Create one to get started</p>
 				</Card>
-				<p class="text-surface-400 text-xs">
-					No spare PC?
-					<button
-						type="button"
-						class="text-primary-400 hover:text-primary-300 underline-offset-2 hover:underline"
-						onclick={() => handleCreate('hosted')}
-					>
-						Rent a hosted server
-					</button>
-				</p>
+				{#if CENTRIX_ENABLED}
+					<p class="text-surface-400 text-xs">
+						No spare PC?
+						<button
+							type="button"
+							class="text-primary-400 hover:text-primary-300 underline-offset-2 hover:underline"
+							onclick={() => handleCreate('hosted')}
+						>
+							Rent a hosted server
+						</button>
+					</p>
+				{/if}
 			{:else}
 				{#each servers as server (server.id)}
 					<ServerCard

@@ -10,6 +10,7 @@
 	import { envGroups, PALWORLD_DOCS_URL } from './envGroups';
 	import EnvField from './EnvField.svelte';
 	import { CentrixCallout } from '$components/partners';
+	import { CENTRIX_ENABLED } from '$lib/partners/centrixnodes';
 
 	let {
 		title = 'Create Server',
@@ -25,12 +26,14 @@
 
 	let modalContainer: HTMLDivElement;
 
-	let serverType: ServerType | 'hosted' = $state(initialType);
+	let serverType: ServerType | 'hosted' = $state(
+		initialType === 'hosted' && !CENTRIX_ENABLED ? 'docker' : initialType
+	);
 
 	const typeOptions: { id: ServerType | 'hosted'; label: string }[] = [
 		{ id: 'docker', label: 'Docker' },
 		{ id: 'native', label: 'Native (Windows)' },
-		{ id: 'hosted', label: 'Hosted' }
+		...(CENTRIX_ENABLED ? [{ id: 'hosted' as const, label: 'Hosted' }] : [])
 	];
 
 	type Tab = 'general' | 'gameplay' | 'advanced';
@@ -195,7 +198,7 @@
 			{/each}
 		</div>
 
-		{#if serverType === 'hosted'}
+		{#if CENTRIX_ENABLED && serverType === 'hosted'}
 			<p class="text-surface-300 mb-3 text-sm">
 				No spare PC to leave running? A hosted server stays online without your own hardware, and
 				PalStudio can still edit its saves.
