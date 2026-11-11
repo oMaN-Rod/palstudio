@@ -5,6 +5,7 @@ description: Configure and manage Palworld dedicated servers
 
 <script>
 	import { CentrixCallout } from '$components/partners';
+	import { CENTRIX_ENABLED } from '$lib/partners/centrixnodes';
 </script>
 
 # Server Setup
@@ -32,7 +33,9 @@ Running a Palworld dedicated server requires the following hardware ([source](ht
 
 You don't need your own hardware to run a server. If you'd rather not leave a PC running all day, or your ISP blocks port forwarding, you can rent a hosted server instead. PalStudio can still edit its saves.
 
+{#if CENTRIX_ENABLED}
 <CentrixCallout />
+{/if}
 
 ### Installing Docker (Docker Deployment Only) {.toc}
 

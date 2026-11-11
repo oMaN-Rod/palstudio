@@ -104,14 +104,12 @@ describe('servers page', () => {
 });
 
 describe('servers page empty state', () => {
-	it('offers a hosted server when there are none', async () => {
+	it('does not offer a hosted server when there are none', async () => {
 		serverState.servers = [];
 		render(ServersPage);
 		await tick();
 
-		await fireEvent.click(screen.getByRole('button', { name: /rent a hosted server/i }));
-
-		expect(showModal).toHaveBeenCalledWith({}, expect.objectContaining({ initialType: 'hosted' }));
+		expect(screen.queryByRole('button', { name: /rent a hosted server/i })).toBeNull();
 	});
 
 	it('hides the offer once a server exists', async () => {
