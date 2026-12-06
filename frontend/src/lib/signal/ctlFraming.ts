@@ -1,7 +1,7 @@
 // Chunking for `ctl` messages above the DataChannel's message cap. A frame
 // that fits rides as itself; a larger one splits into `chunk` envelopes that
 // `ChunkAssembler` reassembles on the other side. Mirrors
-// crates/ps-server/src/signal/framing.rs, measuring in UTF-8 bytes exactly like the
+// modules/ps-server/src/signal/framing.rs, measuring in UTF-8 bytes exactly like the
 // Rust side (a JS string's `.length` is UTF-16 code units, which would
 // undercount multi-byte characters against the real wire-byte cap).
 

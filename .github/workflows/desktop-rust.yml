@@ -101,16 +101,16 @@ jobs:
           GIT_CONFIG_COUNT: 1
           GIT_CONFIG_KEY_0: "url.https://x-access-token:${{ secrets.UEPSEUDO_TOKEN }}@github.com/.insteadOf"
           GIT_CONFIG_VALUE_0: "git@github.com:"
-        run: ./palstudio/ps-amity/scripts/setup-workspace.ps1 -Root "$env:RUNNER_TEMP\amity-build"
+        run: ./palstudio/modules/ps-amity/scripts/setup-workspace.ps1 -Root "$env:RUNNER_TEMP\amity-build"
 
       - name: Build and bundle Amity
         if: matrix.os == 'windows-latest' && steps.access.outputs.available == 'true'
         continue-on-error: true
         shell: pwsh
-        run: ./palstudio/ps-amity/scripts/package-mod.ps1 -Root "$env:RUNNER_TEMP\amity-build" -Bundle
+        run: ./palstudio/modules/ps-amity/scripts/package-mod.ps1 -Root "$env:RUNNER_TEMP\amity-build" -Bundle
 
       - name: Build Tauri bundles
-        working-directory: palstudio/crates/ps-desktop
+        working-directory: palstudio/modules/ps-desktop
         run: cargo tauri build --bundles ${{ matrix.bundles }}
 
       - name: Strip host-graphics libs from AppImage

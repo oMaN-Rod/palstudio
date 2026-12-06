@@ -150,7 +150,7 @@ describe('normalizeView', () => {
 function bundledRepair() {
 	const manifest = JSON.parse(
 		readFileSync(
-			fileURLToPath(new URL('../../../../crates/ps-app/src/bundled/pst.repair/manifest.json', import.meta.url)),
+			fileURLToPath(new URL('../../../../modules/ps-app/src/bundled/pst.repair/manifest.json', import.meta.url)),
 			'utf8'
 		)
 	);

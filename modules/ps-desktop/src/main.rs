@@ -93,10 +93,15 @@ fn resolve_asset_dirs(app: &tauri::AppHandle) -> anyhow::Result<AssetDirs> {
         repo_root.display()
     );
     std::env::set_var("PS_APP_ROOT", &repo_root);
-    std::env::set_var(
-        "PS_AMITY_BUNDLE_DIR",
-        repo_root.join("ps-amity").join("dist"),
-    );
+    // A checkout keeps the mod in modules/; the standalone zip ships it at
+    // its top level (release.yml stages `ps-amity/dist`).
+    let checkout_amity = repo_root.join("modules").join("ps-amity").join("dist");
+    let amity_dist = if checkout_amity.is_dir() {
+        checkout_amity
+    } else {
+        repo_root.join("ps-amity").join("dist")
+    };
+    std::env::set_var("PS_AMITY_BUNDLE_DIR", amity_dist);
     Ok(AssetDirs {
         ui_dir: bundled_ui.unwrap_or_else(|| repo_root.join("ui_build")),
         data_dir: repo_root.join("data"),

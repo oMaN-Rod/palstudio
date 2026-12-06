@@ -18,7 +18,7 @@ if (-not (Get-Command "cargo-tauri" -ErrorAction SilentlyContinue) -and
 $version = (Select-String -Path "Cargo.toml" -Pattern '^version = "([^"]*)"').Matches[0].Groups[1].Value
 Write-Host "Building PalStudio desktop v$version (windows)"
 
-Push-Location "crates/ps-desktop"
+Push-Location "modules/ps-desktop"
 try {
     cargo tauri build --bundles msi
     if ($LASTEXITCODE -ne 0) { throw "cargo tauri build failed" }

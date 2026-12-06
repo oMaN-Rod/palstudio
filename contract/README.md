@@ -1,7 +1,7 @@
 # Wire-contract fixtures
 
 Committed golden snapshots of the WebSocket wire protocol the Svelte frontend
-consumes. `crates/ps-server/tests/wire_contract.rs` replays each fixture against an
+consumes. `modules/ps-server/tests/wire_contract.rs` replays each fixture against an
 in-process Rust server and asserts every response frame still matches, in order.
 The suite is a regression net against **accidental protocol drift** — it fails
 loudly if the committed corpus is missing, so it can never pass with zero

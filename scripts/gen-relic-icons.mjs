@@ -1,6 +1,6 @@
 // Source: Pal/Texture/UI/IngameMenu/Buildup/T_icon_Buildup_Player_NN.png, NN = 00..12.
 // NN is the EPalRelicType enum value; that enum is dense 0..12 and its order matches
-// RELIC_TYPE_MAP in crates/ps-core/src/domain/relic.rs, which is how index joins to key.
+// RELIC_TYPE_MAP in modules/ps-core/src/domain/relic.rs, which is how index joins to key.
 //
 // Output is named by relic KEY, not index, so the mapping is legible at the call site.
 // Webp is mandatory: AssetLoader's glob only picks up **/*.webp.

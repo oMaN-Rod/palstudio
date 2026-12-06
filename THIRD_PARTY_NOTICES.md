@@ -34,7 +34,7 @@ project's GitHub repository and it will be addressed.
 ## Bundled software
 
 PS Amity, the optional in-game bridge, vendors its own dependencies. Their licences
-are listed separately in [`ps-amity/THIRD_PARTY_NOTICES.md`](ps-amity/THIRD_PARTY_NOTICES.md).
+are listed separately in [`modules/ps-amity/THIRD_PARTY_NOTICES.md`](modules/ps-amity/THIRD_PARTY_NOTICES.md).
 
 PalStudio downloads, but does not redistribute, the following at the user's request:
 

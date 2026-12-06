@@ -8,17 +8,17 @@ use ps_server::bridge::service::{BridgeStatus, BridgeTarget};
 use ps_server::messages::MessageType;
 use ps_server::signal::remote_ctl::REMOTE_DENYLIST;
 
-const STATUS_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/status.json");
-const PLAYERS_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/players.json");
-const PALS_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/pals.json");
-const PAL_DETAIL_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/pal_detail.json");
-const INVENTORY_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/inventory.json");
-const CAPABILITIES_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/capabilities.json");
+const STATUS_FIXTURE: &str = include_str!("../../ps-amity/fixtures/status.json");
+const PLAYERS_FIXTURE: &str = include_str!("../../ps-amity/fixtures/players.json");
+const PALS_FIXTURE: &str = include_str!("../../ps-amity/fixtures/pals.json");
+const PAL_DETAIL_FIXTURE: &str = include_str!("../../ps-amity/fixtures/pal_detail.json");
+const INVENTORY_FIXTURE: &str = include_str!("../../ps-amity/fixtures/inventory.json");
+const CAPABILITIES_FIXTURE: &str = include_str!("../../ps-amity/fixtures/capabilities.json");
 const COMMAND_RESULT_HEAL_FIXTURE: &str =
-    include_str!("../../../ps-amity/fixtures/command_result_heal.json");
+    include_str!("../../ps-amity/fixtures/command_result_heal.json");
 const COMMAND_RESULT_SET_ITEM_SLOT_FIXTURE: &str =
-    include_str!("../../../ps-amity/fixtures/command_result_set_item_slot.json");
-const BUILD_INFO_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/build_info.json");
+    include_str!("../../ps-amity/fixtures/command_result_set_item_slot.json");
+const BUILD_INFO_FIXTURE: &str = include_str!("../../ps-amity/fixtures/build_info.json");
 
 fn fixture_data(json: &str) -> serde_json::Value {
     serde_json::from_str::<serde_json::Value>(json).unwrap()["data"].clone()

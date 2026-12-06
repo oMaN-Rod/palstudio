@@ -96,9 +96,9 @@ async fn expected_for_target_lists_enabled_mods_and_framework_slots() {
     assert_eq!(builtins_sorted, vec!["BPModLoaderMod", "Keybinds"]);
 }
 
-const BUILD_INFO_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/build_info.json");
+const BUILD_INFO_FIXTURE: &str = include_str!("../../ps-amity/fixtures/build_info.json");
 const RESOLUTION_REPORT_FIXTURE: &str =
-    include_str!("../../../ps-amity/fixtures/resolution_report.json");
+    include_str!("../../ps-amity/fixtures/resolution_report.json");
 
 fn fixture_data(json: &str) -> serde_json::Value {
     serde_json::from_str::<serde_json::Value>(json).unwrap()["data"].clone()

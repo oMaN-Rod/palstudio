@@ -12,8 +12,8 @@ set -euo pipefail
 # Every port/path below is load-bearing in the real config.
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 UI_DIR="$REPO_ROOT/frontend"
-PS_DESKTOP_DIR="$REPO_ROOT/crates/ps-desktop"
-PS_WEB_DIR="$REPO_ROOT/crates/ps-web"
+PS_DESKTOP_DIR="$REPO_ROOT/modules/ps-desktop"
+PS_WEB_DIR="$REPO_ROOT/modules/ps-web"
 ENV_FILE="$UI_DIR/.env"
 NODE_MODULES="$UI_DIR/node_modules"
 WASM_OUT="$UI_DIR/src/lib/wasm/ps"
@@ -75,7 +75,7 @@ probe_version() {
 # status ∈ ok|warn|crit. run_preflight collects them.
 
 check_repo() {
-    if [[ -f "$REPO_ROOT/crates/ps-server/Cargo.toml" ]] && [[ -d "$UI_DIR" ]]; then
+    if [[ -f "$REPO_ROOT/modules/ps-server/Cargo.toml" ]] && [[ -d "$UI_DIR" ]]; then
         return 0
     fi
     printf 'PalStudio repo\tcrit\tps-server/Cargo.toml or frontend/ not found at %s\tRun dev.sh from the PalStudio repo root.\n' "$REPO_ROOT"
@@ -520,8 +520,8 @@ ensure_wasm() {
     else
         # head -n1 rather than find -quit, for BSD/macOS find.
         local stale=""
-        stale="$(find "$REPO_ROOT/crates/ps-web" "$REPO_ROOT/crates/ps-app" "$REPO_ROOT/crates/ps-core" \
-            "$REPO_ROOT/crates/ps-db" \
+        stale="$(find "$REPO_ROOT/modules/ps-web" "$REPO_ROOT/modules/ps-app" "$REPO_ROOT/modules/ps-core" \
+            "$REPO_ROOT/modules/ps-db" \
             \( -name '*.rs' -o -name 'Cargo.toml' \) -newer "$wasm_file" -print 2>/dev/null \
             | head -n1 || true)"
         if [[ -z "$stale" && -f "$REPO_ROOT/Cargo.toml" && "$REPO_ROOT/Cargo.toml" -nt "$wasm_file" ]]; then
@@ -831,7 +831,7 @@ run_desktop() {
     fi
     banner "Dev: desktop  (Tauri + embedded ps-server)"
     local tauri_pid
-    # cargo tauri dev must run from crates/ps-desktop/.
+    # cargo tauri dev must run from modules/ps-desktop/.
     SPAWN_CWD="$PS_DESKTOP_DIR" spawn_bg_tagged tauri "$cargo" tauri dev
     tauri_pid="$LAST_BG_PID"
     printf '%s  Ctrl-C to stop. dev.sh restores frontend/.env on exit.%s\n\n' "$DIM" "$RESET" >&2

@@ -46,15 +46,19 @@ fixtures (`tests/fixtures/`, `contract/fixtures/`) — never a real save.
    `../palworld_data_parser` (game `.pak` → JSON). Never hand-edit it;
    use the `scripts/gen-*.mjs` generators (breeding has one:
    `scripts/gen-breeding-data.mjs`).
-6. **`crates/ps-server/backups/` holds real save backups** (gitignored;
+6. **`modules/ps-server/backups/` holds real save backups** (gitignored;
    the old `psp-server/backups/` sets were merged in there). Never delete it
    blindly.
 
 ## Repo layout
 
+The layout changed on 2026-12-05/06; old paths (upstream, older commits and
+docs) map to new ones in
+[docs/Arch/restructure-2026-12-06.md](docs/Arch/restructure-2026-12-06.md).
+
 ```
 PalStudio/                 ← repo root (this file's directory)
-├── crates/                The Rust workspace members (Cargo.toml at the root lists crates/*).
+├── modules/               Every ps-* module: the Rust crates (root Cargo.toml: modules/*) + ps-amity.
 │   ├── ps-core/           Domain logic: uesave-rs save sessions, DTOs, game data,
 │   │                      presets/transfer/steam-id, breeding solver, mods (pure half).
 │   │                      No web deps. Key: src/session.rs (SaveSession + world caches),
@@ -73,14 +77,14 @@ PalStudio/                 ← repo root (this file's directory)
 │   ├── ps-web/            wasm-bindgen engine for the browser (worker), OPFS DB driver.
 │   ├── ps-plugin/         Lua plugin host: sandbox (256 MiB / 120 s / cancellable),
 │   │                      capabilities model, typed field access, never panics.
-│   └── ps-lua-sys/        Raw Lua 5.4.8 FFI (vendored), unsafe-only, wasm stubs.
+│   ├── ps-lua-sys/        Raw Lua 5.4.8 FFI (vendored), unsafe-only, wasm stubs.
+│   └── ps-amity/          UE4SS C++ mod (live game bridge): own CMake build, NOT a Cargo
+│                          crate (Cargo.toml excludes it; .dockerignore drops it).
 ├── frontend/              SvelteKit SPA (bun). lib/data/ = reactive singletons,
 │                          lib/worker/ (wasm + ooz), 3 transports (see below).
 ├── ui_build/              (generated, gitignored) the frontend's static build output
 │                          (svelte.config.js `pages: '../ui_build'`); served by ps-server,
 │                          bundled by Tauri/Docker/release zips. Rebuild, never edit.
-├── ps-amity/              UE4SS C++ mod (live game bridge) — separate CMake build,
-│                          not a Cargo crate, so it stays out of crates/.
 ├── cloudflare/            The palstudio.app Cloudflare Worker + its wrangler.jsonc: WebRTC
 │                          signaling broker, TURN minting, /install UA router
 │                          (src/install.ts), and the website (serves ui_build/).
@@ -132,7 +136,7 @@ Three transports behind one `Transport` interface
 (`frontend/src/lib/states/websocketState.svelte.ts`):
 1. **WebSocket** `GET /ws/{client_id}` — JSON frames `{type, data}`, request/
    response via per-type promise queues (this is the "message API": 267 wire
-   strings in `crates/ps-app/src/messages.rs`; older docs saying "123" are stale).
+   strings in `modules/ps-app/src/messages.rs`; older docs saying "123" are stale).
 2. **Worker transport** — ps-web wasm engine in a Web Worker (webapp build).
 3. **Signal** — WebRTC remote access via the signaling broker in `cloudflare/`.
 
@@ -147,7 +151,7 @@ See [docs/guides/rust-dev-guide.md](docs/guides/rust-dev-guide.md) (canonical). 
 ```bash
 cargo run -p ps-server -- --dev        # backend 127.0.0.1:5174
 (cd frontend && bun install && bun run dev:web)   # or from repo root: dev.sh --web
-(cd crates/ps-desktop && cargo tauri dev)     # desktop hot-reload
+(cd modules/ps-desktop && cargo tauri dev)     # desktop hot-reload
 cargo fmt --all && cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace                 # incl. wire contract
 ./dev.sh --check                       # environment preflight report
@@ -174,11 +178,12 @@ fork. Active lines:
 - `backup/*` — safety snapshots (pre-rebase tip, uncommitted work); never
   delete without checking they are contained elsewhere.
 
-Since 2026-12-05 `v1.5.x-opt` keeps the crates in `crates/` and the UI in
-`frontend/`, while upstream still has them at the root. Cherry-picks follow
+`v1.5.x-opt` keeps the crates in `modules/` (since 2026-12-06; `crates/` from
+2026-12-05), `ps-amity` in `modules/ps-amity/`, and the UI in `frontend/`, while
+upstream still has them at the root. Cherry-picks follow
 the move: edits land on the moved files, and with
 `git config merge.directoryRenames true` (set in this clone) files upstream
-adds under `ps-core/` etc. are placed in `crates/ps-core/` without a conflict.
+adds under `ps-core/` etc. are placed in `modules/ps-core/` without a conflict.
 
 Check `git log --oneline <branch>..<other>` and `git status` before assuming
 what is where; never assume the working tree matches the branch you're

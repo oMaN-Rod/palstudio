@@ -17,7 +17,7 @@ Workspace version single-source: `[workspace.package]` in the root
 | `ps-web` | Browser engine | wasm-bindgen `WebState` in a Web Worker; OPFS DB driver via JS bridge; one session per worker. |
 | `ps-lua-sys` | Lua 5.4.8 FFI | Vendored sources, `cc` build; deliberately unsafe-only; wasm via wasi-sdk libsetjmp. |
 | `ps-plugin` | Lua plugin host | Sandbox: 256 MiB allocator cap, 120 s wall clock (debug-hook cancellation), capabilities model; typed access via host field specs; **nothing may panic** (links into wasm where panic = abort). |
-| `ps-amity` | UE4SS C++ mod | Not a workspace member. In-game WebSocket bridge (token-authenticated) for live pal/guild/inventory editing; C++ tests under `core/tests/`; CI gated on the UE4SS fork secret. |
+| `ps-amity` | UE4SS C++ mod | In `modules/` but not a workspace member (excluded in `Cargo.toml`). In-game WebSocket bridge (token-authenticated) for live pal/guild/inventory editing; C++ tests under `core/tests/`; CI gated on the UE4SS fork secret. |
 
 ## 2. Request flow (native)
 
@@ -36,7 +36,7 @@ UI (SvelteKit) ──WS /ws/{client_id}──▶ ps-server router
   ACL re-evaluation; frames are queued, never dropped
   (slow client disconnected at the 64 MiB outgoing budget; `MAX_WS_MESSAGE_BYTES`
   = 64 MiB per frame — a save import must fit).
-- `spawn_blocking` wraps parse/save work (`crates/ps-app/src/blocking.rs`).
+- `spawn_blocking` wraps parse/save work (`modules/ps-app/src/blocking.rs`).
 
 ## 3. UI transports (frontend)
 
@@ -65,7 +65,7 @@ ps-server natively, or inside the wasm worker in the browser. Bundled plugins
 `/plugins/editor` with Monaco + lua-language-server LSP (native only).
 No hot reload — plugins are re-read per run; runs are cancellable.
 Docs: `docs/plugins/README.md` (authoring guide) and `docs/plugins/api/` (full
-schema/API, one file per topic; pinned by `crates/ps-plugin/tests/docs_plugin_api_md.rs`).
+schema/API, one file per topic; pinned by `modules/ps-plugin/tests/docs_plugin_api_md.rs`).
 
 ## 5. Data pipeline (game data)
 
@@ -99,9 +99,9 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
 | Suite | Where |
 |---|---|
 | Rust unit/integration | `cargo test --workspace` |
-| Wire-contract (protocol guard) | `crates/ps-server/tests/wire_contract.rs` + `contract/fixtures/` |
-| Mod-routing fixtures | `crates/ps-core/tests/fixtures/mods/` |
+| Wire-contract (protocol guard) | `modules/ps-server/tests/wire_contract.rs` + `contract/fixtures/` |
+| Mod-routing fixtures | `modules/ps-core/tests/fixtures/mods/` |
 | UI vitest unit/integration | `frontend` (`*.test.ts` colocated) |
 | Playwright e2e | `frontend/tests/{e2e,mods,responsive}` (3 configs) |
 | cloudflare (Worker) | vitest (`cloudflare/test/`) |
-| Amity C++ | `ps-amity/core/tests/` |
+| Amity C++ | `modules/ps-amity/core/tests/` |

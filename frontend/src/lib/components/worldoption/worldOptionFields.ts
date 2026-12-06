@@ -1,7 +1,7 @@
 // Labels are hardcoded English on purpose: they mirror Palworld's own ini keys, which is what users search for.
 // Deliberate departure from the app's Paraglide i18n, matching the sibling envGroups.ts.
 
-// Must stay in sync with WoKind::wire_tag() in crates/ps-core/src/domain/world_option.rs.
+// Must stay in sync with WoKind::wire_tag() in modules/ps-core/src/domain/world_option.rs.
 export type WoFieldKind =
 	| 'bool'
 	| 'int'

@@ -9,7 +9,7 @@ param(
 )
 $ErrorActionPreference = "Stop"
 if (-not $Root) {
-    $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
+    $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..\..")).Path
     $Root = Join-Path (Split-Path -Parent $repoRoot) "amity-build"
 }
 New-Item -ItemType Directory -Force $Root | Out-Null

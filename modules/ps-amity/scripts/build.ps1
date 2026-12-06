@@ -6,7 +6,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 if (-not $Root) {
-    $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
+    $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..\..")).Path
     $Root = Join-Path (Split-Path -Parent $repoRoot) "amity-build"
 }
 if (-not (Test-Path (Join-Path $Root "RE-UE4SS\CMakeLists.txt"))) {

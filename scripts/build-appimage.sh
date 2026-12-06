@@ -27,7 +27,7 @@ echo "Building PalStudio AppImage v$version"
 # current distros ("unknown type [0x13]"). Those libraries ship stripped.
 export NO_STRIP=1
 # Tauri's beforeBuildCommand builds the desktop UI, as in CI.
-(cd crates/ps-desktop && cargo tauri build --bundles appimage)
+(cd modules/ps-desktop && cargo tauri build --bundles appimage)
 
 shopt -s nullglob
 appimages=(target/release/bundle/appimage/*_"$version"_*.AppImage)

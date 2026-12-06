@@ -93,14 +93,14 @@ jobs:
           GIT_CONFIG_COUNT: 1
           GIT_CONFIG_KEY_0: "url.https://x-access-token:${{ secrets.UEPSEUDO_TOKEN }}@github.com/.insteadOf"
           GIT_CONFIG_VALUE_0: "git@github.com:"
-        run: ./palstudio/ps-amity/scripts/setup-workspace.ps1 -Root "$env:RUNNER_TEMP\amity-build"
+        run: ./palstudio/modules/ps-amity/scripts/setup-workspace.ps1 -Root "$env:RUNNER_TEMP\amity-build"
 
       - name: Build and bundle Amity
         shell: pwsh
-        run: ./palstudio/ps-amity/scripts/package-mod.ps1 -Root "$env:RUNNER_TEMP\amity-build" -Bundle
+        run: ./palstudio/modules/ps-amity/scripts/package-mod.ps1 -Root "$env:RUNNER_TEMP\amity-build" -Bundle
 
       - name: Build Tauri bundles
-        working-directory: palstudio/crates/ps-desktop
+        working-directory: palstudio/modules/ps-desktop
         run: cargo tauri build --bundles msi
 
       - name: Set aside the desktop binary
@@ -131,7 +131,7 @@ jobs:
         run: |
           $tag = "${{ github.event.inputs.version }}"
           New-Item -ItemType Directory -Force dist | Out-Null
-          $amity = Get-ChildItem ps-amity/dist/PSAmity-UE4SS-*.zip | Select-Object -First 1
+          $amity = Get-ChildItem modules/ps-amity/dist/PSAmity-UE4SS-*.zip | Select-Object -First 1
           if (-not $amity) { throw "The Amity package was not built" }
           Copy-Item $amity.FullName dist/
           $msi = Get-ChildItem target/release/bundle/msi/*.msi | Select-Object -First 1
@@ -159,14 +159,14 @@ jobs:
         working-directory: palstudio
         run: |
           $tag = "${{ github.event.inputs.version }}"
-          Remove-Item crates/ps-desktop/resources/amity/PSAmity-UE4SS-*.zip
+          Remove-Item modules/ps-desktop/resources/amity/PSAmity-UE4SS-*.zip
           Remove-Item target/release/bundle/msi/*.msi
           # The launcher CLI build overwrote target/release/palstudio.exe (the
           # mainBinaryName tauri packages); put the desktop binary back first so
           # this MSI ships the app, not the launcher.
           Copy-Item dist-desktop.exe target/release/palstudio.exe -Force
           Copy-Item dist-desktop.exe target/release/palstudio-desktop.exe -Force
-          Push-Location crates/ps-desktop
+          Push-Location modules/ps-desktop
           cargo tauri bundle --bundles msi
           Pop-Location
           $msi = Get-ChildItem target/release/bundle/msi/*.msi | Select-Object -First 1
@@ -216,7 +216,7 @@ jobs:
           tool: tauri-cli@2
 
       - name: Build Tauri bundles
-        working-directory: palstudio/crates/ps-desktop
+        working-directory: palstudio/modules/ps-desktop
         run: cargo tauri build --bundles dmg --target universal-apple-darwin
         env:
           NODE_OPTIONS: --max-old-space-size=4096
@@ -276,7 +276,7 @@ jobs:
           tool: tauri-cli@2
 
       - name: Build Tauri bundles
-        working-directory: palstudio/crates/ps-desktop
+        working-directory: palstudio/modules/ps-desktop
         run: cargo tauri build --bundles deb,appimage
 
       - name: Strip host-graphics libs from AppImage

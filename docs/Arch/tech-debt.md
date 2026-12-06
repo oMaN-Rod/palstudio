@@ -27,15 +27,15 @@ Current outliers (2026-12-05, non-test sources; list them with
 |---|---|---|
 | 2418 | `frontend/src/lib/components/map/Map.svelte` | extract layers, popups, geolocation into children |
 | 1569 / 1189 | `dev.ps1` / `dev.sh` | preflight vs launch modes vs build modes |
-| 1561 | `crates/ps-app/src/handlers/plugins.rs` | install/update vs run vs capabilities |
-| 1520 | `crates/ps-server/src/network.rs` | gate vs listeners vs config endpoints |
-| 1500 | `crates/ps-core/src/domain/raw_path.rs` | |
-| 1411 | `crates/ps-app/src/handlers/save_file.rs` | select/load vs backup vs write-back vs discovery |
-| 1395 | `crates/ps-db/src/ups.rs` | |
-| 1332 | `crates/ps-plugin/src/host/save_write.rs` | |
-| 1320 | `crates/ps-server/src/services/mods/deploy/apply.rs` | |
+| 1561 | `modules/ps-app/src/handlers/plugins.rs` | install/update vs run vs capabilities |
+| 1520 | `modules/ps-server/src/network.rs` | gate vs listeners vs config endpoints |
+| 1500 | `modules/ps-core/src/domain/raw_path.rs` | |
+| 1411 | `modules/ps-app/src/handlers/save_file.rs` | select/load vs backup vs write-back vs discovery |
+| 1395 | `modules/ps-db/src/ups.rs` | |
+| 1332 | `modules/ps-plugin/src/host/save_write.rs` | |
+| 1320 | `modules/ps-server/src/services/mods/deploy/apply.rs` | |
 | 1242 | `frontend/src/lib/states/modsState.svelte.ts` | |
-| 1198 | `crates/ps-server/src/signal/manager.rs` | peer lifecycle vs session vs relay |
+| 1198 | `modules/ps-server/src/signal/manager.rs` | peer lifecycle vs session vs relay |
 
 Thirteen more sit between 900 and 1,100 lines.
 
@@ -45,7 +45,7 @@ by scenario when next touched.)
 Docs are covered by the same budget: the worst offender, the 1,988-line
 `docs/plugin-api.md`, was split (2026-11-05) into `docs/plugins/api/` — one
 file per topic, all under 900 lines. That directory is pinned by
-`crates/ps-plugin/tests/docs_plugin_api_md.rs` (`API_DOC_FILES` lists the split
+`modules/ps-plugin/tests/docs_plugin_api_md.rs` (`API_DOC_FILES` lists the split
 files in document order), so the split is test-verified and future edits to
 those files keep the docs honest.
 
@@ -53,7 +53,7 @@ those files keep the docs honest.
 
 | Item | Status | Action |
 |---|---|---|
-| `psp-server/`, `psp-ui/`, `psp-desktop/` (old naming-era runtime output) | **Done:** the 25 save backups in `psp-server/backups/steam/` (Aug–Sep 2026) were moved into `crates/ps-server/backups/steam/` (no name collisions); the rest was regenerable caches and was removed. | — |
+| `psp-server/`, `psp-ui/`, `psp-desktop/` (old naming-era runtime output) | **Done:** the 25 save backups in `psp-server/backups/steam/` (Aug–Sep 2026) were moved into `modules/ps-server/backups/steam/` (no name collisions); the rest was regenerable caches and was removed. | — |
 | `ps-rs.db` + `-wal`/`-shm` at repo root | Dev-run leftovers (gitignored) | Safe to remove when no server is running. |
 | `https-cert.pem` / `https-key.pem` at repo root | Untracked dev artifacts — **private key next to a repo** | **Done:** ignored in `.gitignore`. Treat as dev-only, never commit. |
 | `frontend/src/lib/data/index.ts` + `scripts/debarrel-data.mjs` | **Done:** both gone on `v1.5.x-opt`; every importer uses the module directly. | — |
@@ -94,7 +94,7 @@ Done on `v1.5.x-opt` (2026-12-05), measured cold on this machine (12 cores):
 
 - Integration tests: one binary per crate (`tests/integration/main.rs`)
   instead of one per file (156 binaries of 400-700 MB each).
-- ps-server and ps-plugin ask for crates/ps-core/ps-db `default` features, so the
+- ps-server and ps-plugin ask for ps-core/ps-db `default` features, so the
   workspace build and `-p ps-desktop` (`cargo tauri dev`) share one compiled
   copy instead of rebuilding every workspace crate on each switch.
 - `[profile.dev] debug = "line-tables-only"` (file:line in panics kept);

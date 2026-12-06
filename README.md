@@ -111,7 +111,7 @@ An in-game mod that connects your game to PalStudio. Windows only.
 - **Technology:** read-only for now
 - **Multiple games:** PalStudio finds running games and lets you switch between them
 
-See the [install guide](ps-amity/INSTALL.md).
+See the [install guide](modules/ps-amity/INSTALL.md).
 
 </details>
 
@@ -264,14 +264,14 @@ PUBLIC_WS_URL=192.168.1.20:5174/ws \
 
 ## Developer guide
 
-PalStudio ships mainly as a desktop app for Windows, macOS and Linux, and also runs on the web and in Docker. The Rust backend lives in `crates/` (one Cargo workspace, defined by the root `Cargo.toml`) and the SvelteKit UI in `frontend/`. The full documentation index lives at [docs/README.md](docs/README.md).
+PalStudio ships mainly as a desktop app for Windows, macOS and Linux, and also runs on the web and in Docker. The Rust backend lives in `modules/` (one Cargo workspace, defined by the root `Cargo.toml`) and the SvelteKit UI in `frontend/`. The full documentation index lives at [docs/README.md](docs/README.md).
 
 | Guide | What it covers |
 | --- | --- |
 | [Rust developer guide](docs/guides/rust-dev-guide.md) | The workspace and how to work in it |
 | [Plugin guide](docs/plugins/README.md) | Where plugin authors should start |
 | [Plugin API reference](docs/plugins/api/README.md) | Exact schemas and runtime behavior |
-| [PS Amity](ps-amity/README.md) | The in-game mod |
+| [PS Amity](modules/ps-amity/README.md) | The in-game mod |
 
 ### Web
 
@@ -291,7 +291,7 @@ Run the app with hot reload. Tauri starts the Vite dev server for you, and needs
 
 ```bash
 cd frontend && bun install && cd ..
-cd crates/ps-desktop
+cd modules/ps-desktop
 cargo tauri dev
 ```
 
@@ -314,7 +314,7 @@ The build script builds the UI, runs `cargo tauri build`, and collects the artif
 On Windows, with the game closed:
 
 ```powershell
-.\ps-amity\scripts\setup-workspace.ps1   # once: clones the pinned UE4SS fork
+.\modules\ps-amity\scripts\setup-workspace.ps1   # once: clones the pinned UE4SS fork
 .\dev.ps1 -Amity                         # builds the mod and installs it into Palworld
 ```
 

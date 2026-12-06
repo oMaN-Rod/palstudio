@@ -10,7 +10,7 @@ import { paraglideUrlPatterns } from './src/lib/i18n/routingConfig.js';
 
 // Vite serves HTTP/2 only over TLS (resolveHttpServer hands https options to
 // node:http2's createSecureServer), and browsers only negotiate h2 over TLS. Opt-in
-// rather than always-on: the cert is self-signed, and crates/ps-desktop/tauri.conf.json
+// rather than always-on: the cert is self-signed, and modules/ps-desktop/tauri.conf.json
 // points its webview at http://localhost:5173, which WebView2 will not load over a
 // self-signed origin.
 const useHttps = process.env.VITE_HTTPS === '1';

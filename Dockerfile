@@ -30,13 +30,14 @@ FROM lukemathwalker/cargo-chef:latest-rust-1.93-bookworm AS chef
 WORKDIR /build
 
 FROM chef AS planner
-# The workspace root is the repo root, its members are crates/*. Every
-# member's manifest must be present for `cargo metadata` (so all of crates/ is
+# The workspace root is the repo root, its members are modules/* (minus the
+# C++ ps-amity, which .dockerignore keeps out of the context). Every
+# member's manifest must be present for `cargo metadata` (so all of modules/ is
 # copied, desktop and wasm crates included), but only
 # ps-server is ever compiled — the cook/build below scope to it, so
 # tauri/webkit and the wasm deps are not pulled into this image.
 COPY Cargo.toml Cargo.lock ./
-COPY crates crates
+COPY modules modules
 RUN cargo chef prepare --recipe-path recipe.json
 
 FROM chef AS rust_builder
@@ -44,7 +45,7 @@ COPY --from=planner /build/recipe.json recipe.json
 # Dependency-only build for ps-server; cached until Cargo.toml/Cargo.lock change.
 RUN cargo chef cook --release --locked --package ps-server --recipe-path recipe.json
 COPY Cargo.toml Cargo.lock ./
-COPY crates crates
+COPY modules modules
 RUN cargo build --release --locked --package ps-server
 
 # ---- Stage 3: runtime ----

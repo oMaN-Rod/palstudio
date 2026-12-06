@@ -47,10 +47,10 @@ $ErrorActionPreference = "Stop"
 # Every port/path below is load-bearing in the real config.
 $RepoRoot       = Split-Path -Parent $MyInvocation.MyCommand.Path
 $UiDir          = Join-Path $RepoRoot "frontend"
-$PsDesktopDir  = Join-Path $RepoRoot "crates/ps-desktop"
-$PsWebDir      = Join-Path $RepoRoot "crates/ps-web"
+$PsDesktopDir  = Join-Path $RepoRoot "modules/ps-desktop"
+$PsWebDir      = Join-Path $RepoRoot "modules/ps-web"
 $BrokerDir      = Join-Path $RepoRoot "cloudflare"
-$AmityDir       = Join-Path $RepoRoot "ps-amity"
+$AmityDir       = Join-Path $RepoRoot "modules\ps-amity"
 $EnvFile        = Join-Path $UiDir ".env"
 $NodeModules    = Join-Path $UiDir "node_modules"
 $BrokerModules  = Join-Path $BrokerDir "node_modules"
@@ -274,17 +274,17 @@ function Check-AmityWorkspace() {
     $ws = Resolve-AmityWorkspace
     if (-not (Test-Path (Join-Path $ws "RE-UE4SS\CMakeLists.txt"))) {
         return @{ Name="UE4SS workspace"; Status="crit"; Detail="not set up at $ws";
-                  Hint="One-time: .\ps-amity\scripts\setup-workspace.ps1 -Root `"$ws`"   (clones the pinned RE-UE4SS fork; needs git)" }
+                  Hint="One-time: .\modules\ps-amity\scripts\setup-workspace.ps1 -Root `"$ws`"   (clones the pinned RE-UE4SS fork; needs git)" }
     }
     return @{ Name="UE4SS workspace"; Status="ok"; Detail=$ws; Hint="" }
 }
 
 function Check-Repo() {
-    if ((Test-Path (Join-Path $RepoRoot "crates/ps-server/Cargo.toml")) -and (Test-Path $UiDir)) {
+    if ((Test-Path (Join-Path $RepoRoot "modules/ps-server/Cargo.toml")) -and (Test-Path $UiDir)) {
         return $null
     }
     return @{ Name="PalStudio repo"; Status="crit";
-              Detail="crates/ps-server/Cargo.toml or frontend/ not found at $RepoRoot";
+              Detail="modules/ps-server/Cargo.toml or frontend/ not found at $RepoRoot";
               Hint="Run dev.ps1 from the PalStudio repository root." }
 }
 
@@ -743,7 +743,7 @@ function Ensure-Wasm([bool]$rebuild) {
     } else {
         $wasmMtime = (Get-Item $wasmFile).LastWriteTime
         $crateDirs = @("ps-web", "ps-app", "ps-core", "ps-db") |
-            ForEach-Object { Join-Path $RepoRoot "crates/$_" } |
+            ForEach-Object { Join-Path $RepoRoot "modules/$_" } |
             Where-Object { Test-Path $_ }
         $newer = Get-ChildItem -Path $crateDirs -Recurse -File -Include *.rs, Cargo.toml -ErrorAction SilentlyContinue |
             Where-Object { $_.LastWriteTime -gt $wasmMtime } |
@@ -1349,7 +1349,7 @@ function Run-Amity {
     $rc = Spawn-FgTagged "amity" (@($pwsh) + $argList) $AmityDir $null
     if ($rc -ne 0) { Die "Amity mod build/install failed." }
     Log-Ok "PSAmity installed. Launch Palworld, load a world, and look for '[PSAmity] bridge listening' in UE4SS.log."
-    Write-Host "  Then: -Desktop and open the Game (live mod) source, or bun ps-amity/tools/probe.ts caps" -ForegroundColor DarkGray
+    Write-Host "  Then: -Desktop and open the Game (live mod) source, or bun modules/ps-amity/tools/probe.ts caps" -ForegroundColor DarkGray
 }
 
 function Detect-LanIp() {
@@ -1427,7 +1427,7 @@ build — production artifacts:
   -Amity            Build the PalStudio Amity UE4SS mod and install it into the local
                     Palworld install (auto-detected from Steam). The game must
                     be closed. One-time setup first:
-                    .\ps-amity\scripts\setup-workspace.ps1
+                    .\modules\ps-amity\scripts\setup-workspace.ps1
 
 options:
   -Check            Run only the preflight for the selected mode, then exit.

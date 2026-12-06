@@ -6,11 +6,11 @@ use common::mock_mod::{spawn_mock_mod, spawn_mock_mod_on, write_endpoint_file, M
 use ps_server::bridge::service::{BridgeError, BridgeService, BridgeStatus, BridgeTarget};
 use tokio_util::sync::CancellationToken;
 
-const STATUS_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/status.json");
-const PLAYERS_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/players.json");
+const STATUS_FIXTURE: &str = include_str!("../../ps-amity/fixtures/status.json");
+const PLAYERS_FIXTURE: &str = include_str!("../../ps-amity/fixtures/players.json");
 const COMMAND_RESULT_HEAL_FIXTURE: &str =
-    include_str!("../../../ps-amity/fixtures/command_result_heal.json");
-const CAPABILITIES_FIXTURE: &str = include_str!("../../../ps-amity/fixtures/capabilities.json");
+    include_str!("../../ps-amity/fixtures/command_result_heal.json");
+const CAPABILITIES_FIXTURE: &str = include_str!("../../ps-amity/fixtures/capabilities.json");
 
 fn fixture_data(json: &str) -> serde_json::Value {
     serde_json::from_str::<serde_json::Value>(json).unwrap()["data"].clone()

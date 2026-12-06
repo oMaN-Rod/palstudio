@@ -32,7 +32,7 @@ if (Test-Path $zipPath) { Remove-Item -Force $zipPath }
 Compress-Archive -Path (Join-Path $stageDir "PSAmity") -DestinationPath $zipPath
 
 if ($Bundle) {
-    $bundleDir = Join-Path (Split-Path -Parent $repoRoot) "crates\ps-desktop\resources\amity"
+    $bundleDir = Join-Path (Split-Path -Parent $repoRoot) "ps-desktop\resources\amity"
     New-Item -ItemType Directory -Force $bundleDir | Out-Null
     Get-ChildItem $bundleDir -Filter "PSAmity-UE4SS-*.zip" | Remove-Item -Force
     Copy-Item $zipPath $bundleDir -Force

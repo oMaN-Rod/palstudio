@@ -6,7 +6,7 @@ Applies to both active branches.
 ## Byte format: PlM container → GVAS
 
 Palworld saves are GVAS (Unreal) data wrapped in a `PlM` compression
-container. `crates/ps-core/src/savio.rs` owns the bookends:
+container. `modules/ps-core/src/savio.rs` owns the bookends:
 
 - **Read** (`read_sav_bytes`): 12-byte header — uncompressed_len,
   compressed_len, magic (`PlM1`), save-type byte (`0x31` = single zlib frame;
@@ -22,7 +22,7 @@ Palworld type registry installed:
 registry makes RawData codecs (guild tail, containers) come back as opaque
 bytes.
 
-## Session model (crates/ps-core/src/session.rs)
+## Session model (modules/ps-core/src/session.rs)
 
 `SaveSession` is the parsed world:
 
@@ -48,21 +48,21 @@ reviewing, look for it.
 | Target | Codec |
 |---|---|
 | Native (desktop/Docker/source) | uesave's `oodle` feature → linked C++ ooz |
-| Browser (ps-web worker) | `crates/ps-core/src/oodle.rs` thread-local bridge → vendored `ooz.wasm` (`frontend/src/lib/worker/ooz.ts`, built by `scripts/build-ooz-wasm.sh` via emsdk docker) |
+| Browser (ps-web worker) | `modules/ps-core/src/oodle.rs` thread-local bridge → vendored `ooz.wasm` (`frontend/src/lib/worker/ooz.ts`, built by `scripts/build-ooz-wasm.sh` via emsdk docker) |
 | Worker frames | `ps.worker.ts` handles PlM / zlib-single (`0x31`) / zlib-double (`0x32`) itself |
 
 ## Web (wasm) flow
 
 The worker decompresses `.sav` → GVAS locally; files are sent to
-`crates/ps-app/src/handlers/web_save.rs` one at a time (`handle_load_save_gvas_bytes`)
+`modules/ps-app/src/handlers/web_save.rs` one at a time (`handle_load_save_gvas_bytes`)
 because "a whole save base64'd into a single JSON frame runs past the longest
 string a browser can hold". Settings/UPS persist through the OPFS sqlite
-bridge (`crates/ps-web/src/opfs_driver.rs`).
+bridge (`modules/ps-web/src/opfs_driver.rs`).
 
 ## sav↔json conversion
 
 There are **no `.sav.json` intermediates on disk** — conversion is in-memory
-(`crates/ps-core/src/convert.rs`, uesave's JSON shape) exposed via
+(`modules/ps-core/src/convert.rs`, uesave's JSON shape) exposed via
 `POST /api/convert/sav-to-json|json-to-sav` (REST, `spawn_blocking`) or raw
 worker frames. Round-trips are only guaranteed within this tooling generation;
 legacy Python-tooling JSON cannot be converted back (README breaking change).
@@ -84,4 +84,4 @@ legacy Python-tooling JSON cannot be converted back (README breaking change).
 `BACKUP_ROOT_FILES` + `Players/`). `GlobalPalStorage.sav` lives outside the
 world dir and gets a sibling `.backup` instead. `app_root` = `PS_APP_ROOT` env
 or cwd. Mod deployments keep their own `BackupSet`
-(`crates/ps-server/src/services/mods/deploy/backup.rs`).
+(`modules/ps-server/src/services/mods/deploy/backup.rs`).

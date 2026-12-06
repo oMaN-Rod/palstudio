@@ -11,8 +11,8 @@ on:
       - "!THIRD_PARTY_NOTICES.md"
       - "!LICENSE"
       - "!docs/**"
-      - "!ps-amity/**"
-      - "ps-amity/fixtures/**"
+      - "!modules/ps-amity/**"
+      - "modules/ps-amity/fixtures/**"
   pull_request:
     paths:
       - "**"
@@ -20,8 +20,8 @@ on:
       - "!THIRD_PARTY_NOTICES.md"
       - "!LICENSE"
       - "!docs/**"
-      - "!ps-amity/**"
-      - "ps-amity/fixtures/**"
+      - "!modules/ps-amity/**"
+      - "modules/ps-amity/fixtures/**"
 
 # Superseded PR runs are cancelled; main-branch pushes stay serialized.
 concurrency:

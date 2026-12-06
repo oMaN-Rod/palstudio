@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "ps-amity/**"
+      - "modules/ps-amity/**"
 
 jobs:
   build:
@@ -34,12 +34,12 @@ jobs:
           GIT_CONFIG_COUNT: 1
           GIT_CONFIG_KEY_0: "url.https://x-access-token:${{ secrets.UEPSEUDO_TOKEN }}@github.com/.insteadOf"
           GIT_CONFIG_VALUE_0: "git@github.com:"
-        run: ./palstudio/ps-amity/scripts/setup-workspace.ps1 -Root "$env:RUNNER_TEMP\amity-build"
+        run: ./palstudio/modules/ps-amity/scripts/setup-workspace.ps1 -Root "$env:RUNNER_TEMP\amity-build"
 
       - name: Build Amity and its core tests
         if: steps.access.outputs.available == 'true'
         shell: pwsh
-        run: ./palstudio/ps-amity/scripts/build.ps1 -Root "$env:RUNNER_TEMP\amity-build" -Targets PSAmity,AmityCoreTests
+        run: ./palstudio/modules/ps-amity/scripts/build.ps1 -Root "$env:RUNNER_TEMP\amity-build" -Targets PSAmity,AmityCoreTests
 
       - name: Run the core tests
         if: steps.access.outputs.available == 'true'
@@ -54,11 +54,11 @@ jobs:
       - name: Package
         if: steps.access.outputs.available == 'true'
         shell: pwsh
-        run: ./palstudio/ps-amity/scripts/package-mod.ps1 -Root "$env:RUNNER_TEMP\amity-build"
+        run: ./palstudio/modules/ps-amity/scripts/package-mod.ps1 -Root "$env:RUNNER_TEMP\amity-build"
 
       - name: Upload the package
         if: steps.access.outputs.available == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: PSAmity-UE4SS
-          path: palstudio/ps-amity/dist/PSAmity-UE4SS-*.zip
+          path: palstudio/modules/ps-amity/dist/PSAmity-UE4SS-*.zip

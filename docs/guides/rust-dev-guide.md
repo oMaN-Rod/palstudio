@@ -1,7 +1,7 @@
 # Rust workspace developer guide
 
 The backend is a Cargo workspace (edition 2021): the root `Cargo.toml`
-defines it, and its ten crates live in `crates/` (the UI is in `frontend/`):
+defines it, and its ten crates live in `modules/` beside the C++ mod `modules/ps-amity/`, which the workspace excludes (the UI is in `frontend/`):
 
 | Crate | Role |
 |---|---|
@@ -16,7 +16,7 @@ defines it, and its ten crates live in `crates/` (the UI is in `frontend/`):
 | `ps-plugin` | Lua plugin host: sandbox, capabilities, typed field access. |
 | `ps-lua-sys` | Vendored Lua 5.4 FFI (unsafe-only), with wasm stubs. |
 
-`ps_core::mods` is the pure half of mod management: archive analysis and routing (`build_manifest`), target layouts (`resolve_layout`), the `mods.txt` and `PalModSettings.ini` codecs, and the deployment diff (`build_plan`). It never touches the filesystem; routing rules are pinned by JSON fixtures in `crates/ps-core/tests/fixtures/mods/` (see the README there to add one).
+`ps_core::mods` is the pure half of mod management: archive analysis and routing (`build_manifest`), target layouts (`resolve_layout`), the `mods.txt` and `PalModSettings.ini` codecs, and the deployment diff (`build_plan`). It never touches the filesystem; routing rules are pinned by JSON fixtures in `modules/ps-core/tests/fixtures/mods/` (see the README there to add one).
 
 Save parsing is provided by [uesave-rs](https://github.com/oMaN-Rod/uesave-rs),
 consumed as a **git dependency** (branch `palworld-v1`) pinned to an exact
@@ -35,7 +35,7 @@ All from the repo root:
 
 ```bash
 cargo run -p ps-server -- --dev        # backend on 127.0.0.1:5174
-(cd crates/ps-desktop && cargo tauri dev)     # desktop app, hot-reload
+(cd modules/ps-desktop && cargo tauri dev)     # desktop app, hot-reload
 cargo fmt --all                         # see note below
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace                  # unit + integration + wire-contract
@@ -59,7 +59,7 @@ per file used to link the whole dependency graph 156 times (70 GB of
 `main.rs`; a guard test fails if a file is forgotten.
 
 A few ps-server files stay separate `[[test]]` targets in
-`crates/ps-server/Cargo.toml`, because they change process-wide environment
+`modules/ps-server/Cargo.toml`, because they change process-wide environment
 variables (or share the locks that serialize those changes) and need a process
 of their own; `wire_contract` stays separate so it can be run by name.
 
@@ -80,7 +80,7 @@ a single time, records a guard, and is inert thereafter.
 
 ## Wire-contract harness
 
-`crates/ps-server/tests/wire_contract.rs` guards the WebSocket wire protocol the
+`modules/ps-server/tests/wire_contract.rs` guards the WebSocket wire protocol the
 Svelte frontend depends on. It starts an in-process Rust server, replays each
 committed fixture under `contract/fixtures/<corpus>/<nnn>_<message_type>.json`
 in filename order, and asserts response-sequence equality
@@ -121,6 +121,6 @@ mount.
 | `release.yml` | Manual: installers, standalone zips, server bundles, checksums and signatures for a release draft. |
 | `desktop-rust.yml` | Manual: Tauri desktop bundles for Windows, Linux and macOS. |
 | `docker-publish.yml` | On release (and Docker-file changes on `main`): builds and pushes the multi-arch GHCR image. |
-| `amity.yml` | On `ps-amity/**` changes or manually: builds the PS Amity UE4SS mod. |
+| `amity.yml` | On `modules/ps-amity/**` changes or manually: builds the PS Amity UE4SS mod. |
 | `deploy-web.yml` | On release (not prereleases) or manually: deploys palstudio.app, including the install scripts. |
 | `nexus-upload.yml`, `discord.yml` | On release: upload the assets to Nexus Mods, announce on Discord. |
