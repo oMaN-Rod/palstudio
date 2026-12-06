@@ -100,6 +100,42 @@ worth linking.
 - The game's own names (pals, items, skills) come from `data/json/l10n/<lang>/`
   through the data modules, not from Paraglide.
 
+## Loading indicator
+
+Use `<Spinner size="size-8" />` (`$components/ui`) for every loading state,
+the full-screen `<Loading label=… icon=… />` overlay included; don't add
+icon-font spinners. `tone`: `primary` (default) | `secondary` | `tertiary` |
+`current` (follows text color; buttons use this).
+
+`Spinner` draws one of two things, picked in Settings → Appearance ("Use a
+simple spinning loading icon"). The choice is `loaderStyle` in
+`states/loaderStyleState.svelte.ts`, local UI state in localStorage
+(`ps-loader-style`) like the theme, not part of AppSettings.
+
+- **`chillet`** (default), `ui/spinner/ChilletLoader.svelte`: Chillet's head,
+  drawn as a hologram that fills in solid and drains again while it looks
+  back and forth.
+  - `chilletModel.ts` reads `static/models/pals/weaseldragon_*.glb` (found
+    through a named import from `data/json/pal_meshes.json`) with a small glb
+    reader and cuts the head out at runtime. `chilletHead.ts` draws it in raw
+    WebGL2. There's no three.js: the lazy chunk is about 19 KB gzipped,
+    mostly the meshopt decoder.
+  - One shared WebGL context draws every loader at 30 fps, copying into each
+    loader's 2D canvas, and skips off-screen ones.
+  - Colors come only from the theme: `--clh-dark/mid/light` probe elements,
+    read through computed style, and the shader recolors the model's texture
+    from them.
+  - It falls back to a CSS ring in the same colors until the first frame, or
+    for good without WebGL (jsdom tests). Reduced motion gives a still,
+    solid head.
+  - Framing knobs (`BASE_YAW`, `SWAY_YAW`, `FIT`) are at the top of
+    `chilletHead.ts`.
+- **`spinner`**: the classic spinning lamball, with a glow in the tone color.
+
+Test bench: the hidden, noindex page `/loadingpreview` has themes, tones,
+sizes, the loader-style switch, and pause plus frame scrubbing through
+`chilletClock.ts`.
+
 ## Conventions
 
 - Keep files under ~700–900 lines. Pages split into `+page.svelte` plus

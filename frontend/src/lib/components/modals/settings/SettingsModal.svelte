@@ -7,7 +7,7 @@
 	import type { CheckedChangeDetails } from '@zag-js/switch';
 	import { onMount, untrack } from 'svelte';
 	import { focusModal } from '$utils';
-	import { cornerArt, ROSE_RED, rwbySkin, rwbyUnlocked, theme, themeOptions } from '$states';
+	import { cornerArt, loaderStyle, ROSE_RED, rwbySkin, rwbyUnlocked, theme, themeOptions } from '$states';
 	import type { ThemeName } from '$states';
 	import * as m from '$i18n/messages';
 	import { c } from '$lib/utils/commonTranslations';
@@ -184,6 +184,17 @@
 								label={m.show_corner_art()}
 							/>
 							<span>{m.show_corner_art()}</span>
+						</div>
+						<div class="flex items-center gap-2">
+							<Switch
+								checked={loaderStyle.current === 'spinner'}
+								onCheckedChange={(mode: CheckedChangeDetails) => {
+									loaderStyle.current = mode.checked ? 'spinner' : 'chillet';
+								}}
+								name="spinning_loader"
+								label={m.use_spinning_loader()}
+							/>
+							<span>{m.use_spinning_loader()}</span>
 						</div>
 					</div>
 				{:else}

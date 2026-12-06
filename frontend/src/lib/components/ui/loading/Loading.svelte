@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { Stopwatch } from '$lib/components/ui';
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import { onMount } from 'svelte';
 
 	let {
@@ -13,7 +14,7 @@
         label: string;
 		loadingComplete?: boolean;
 		progressMessage?: string;
-		/** Iconify icon name, e.g. `tabler:map`. Rendered in the ring's center. */
+		/** Iconify icon name, e.g. `tabler:map`. Shown as a small badge beside the loader. */
 		icon?: string;
 		iconSize?: number;
 	} = $props();
@@ -37,14 +38,11 @@
 <div class="loading-overlay" class:loading-dismiss={loadingComplete}>
 	<div class="loading-content">
 		<div class="relative">
-			<Icon
-				icon="svg-spinners:180-ring-with-bg"
-				size={64}
-				class="text-secondary-400"
-				style="filter: drop-shadow(0 0 20px color-mix(in srgb, var(--color-secondary-400) 50%, transparent));"
-			/>
+			<Spinner size="size-28" tone="secondary" label={label || 'Loading'} />
 			{#if icon}
-				<Icon {icon} size={iconSize} class="text-secondary-300 absolute inset-0 m-auto" />
+				<span class="loading-badge">
+					<Icon {icon} size={iconSize ?? 16} />
+				</span>
 			{/if}
 		</div>
 		<p class="loading-text">{label}</p>
@@ -97,6 +95,21 @@
 		50% {
 			transform: translateY(-8px);
 		}
+	}
+
+	.loading-badge {
+		position: absolute;
+		right: -0.25rem;
+		bottom: 0.75rem;
+		display: grid;
+		place-items: center;
+		width: 2.25rem;
+		height: 2.25rem;
+		border-radius: 9999px;
+		color: var(--color-secondary-300);
+		background: color-mix(in srgb, var(--color-surface-900) 85%, transparent);
+		border: 1px solid color-mix(in srgb, var(--color-secondary-400) 45%, transparent);
+		box-shadow: 0 0 12px color-mix(in srgb, var(--color-secondary-400) 35%, transparent);
 	}
 
 	.loading-text {

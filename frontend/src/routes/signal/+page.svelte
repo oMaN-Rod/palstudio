@@ -6,6 +6,7 @@
 	import * as m from '$i18n/messages';
 	import { Seo } from '$lib/components/seo';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import { Button, Card, Input, Tooltip } from '$components/ui';
 	import { SidebarDetail } from '$components/layout';
 	import { localizedPath } from '$lib/i18n/routingConfig.js';
@@ -262,14 +263,14 @@
 		{#if session.state === 'connecting'}
 			<Card>
 				<div class="flex flex-col items-center gap-3 py-4">
-					<Icon icon="svg-spinners:180-ring-with-bg" size={48} class="text-secondary-400" />
+					<Spinner size="size-12" tone="secondary" />
 					<p class="text-surface-300 text-sm">{m.signal_connecting()}</p>
 				</div>
 			</Card>
 		{:else if session.state === 'reconnecting'}
 			<Card>
 				<div class="flex flex-col items-center gap-3 py-4">
-					<Icon icon="svg-spinners:180-ring-with-bg" size={48} class="text-secondary-400" />
+					<Spinner size="size-12" tone="secondary" />
 					<p class="text-surface-300 text-center text-sm">
 						{m.signal_reconnecting({
 							name: storedDesktop?.desktopName ?? m.signal_desktop_fallback_name(),

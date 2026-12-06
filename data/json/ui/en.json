@@ -1230,6 +1230,7 @@
   "show_all": "Show all",
   "show_archived": "Show archived",
   "show_corner_art": "Show Palworld corner art",
+  "use_spinning_loader": "Use a simple spinning loading icon instead of Chillet",
   "showing_pals": "Showing {start} to {end} of {total} {pals}",
   "signal": "Signal",
   "signal_back_to_desktop": "Back",

@@ -1,5 +1,6 @@
 export * from './appState.svelte';
 export * from './cornerArtState.svelte';
+export * from './loaderStyleState.svelte';
 export * from './gameState.svelte';
 export * from './modalState.svelte';
 export * from './navigationState.svelte';

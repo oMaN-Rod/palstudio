@@ -39,12 +39,12 @@
 		aria-disabled={isDisabled}
 		aria-busy={loading}
 	>
-		{#if loading}<Spinner size="size-4" />{/if}
+		{#if loading}<Spinner size="size-4" tone="current" />{/if}
 		{@render children?.()}
 	</a>
 {:else}
 	<button {...rest} {type} class={classes} disabled={isDisabled} aria-busy={loading}>
-		{#if loading}<Spinner size="size-4" />{/if}
+		{#if loading}<Spinner size="size-4" tone="current" />{/if}
 		{@render children?.()}
 	</button>
 {/if}
