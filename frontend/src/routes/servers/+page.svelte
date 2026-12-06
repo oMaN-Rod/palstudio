@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { onMount, onDestroy } from 'svelte';
 	import { getServerState, getModalState } from '$states';
@@ -122,9 +123,7 @@
 
 		{#if creationProgress}
 			<div class="bg-surface-800 flex items-center gap-3 rounded-sm p-3">
-				<div
-					class="border-secondary-400 h-4 w-4 animate-spin rounded-full border-2 border-t-transparent"
-				></div>
+				<Spinner size="size-4" tone="secondary" />
 				<p class="text-surface-200 text-sm">{creationProgress}</p>
 			</div>
 		{/if}

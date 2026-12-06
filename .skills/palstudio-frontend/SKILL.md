@@ -114,22 +114,33 @@ simple spinning loading icon"). The choice is `loaderStyle` in
 
 - **`chillet`** (default), `ui/spinner/ChilletLoader.svelte`: Chillet's head,
   drawn as a hologram that fills in solid and drains again while it looks
-  back and forth.
+  back and forth. Files in `ui/spinner/`:
   - `chilletModel.ts` reads `static/models/pals/weaseldragon_*.glb` (found
     through a named import from `data/json/pal_meshes.json`) with a small glb
-    reader and cuts the head out at runtime. `chilletHead.ts` draws it in raw
-    WebGL2. There's no three.js: the lazy chunk is about 19 KB gzipped,
-    mostly the meshopt decoder.
-  - One shared WebGL context draws every loader at 30 fps, copying into each
-    loader's 2D canvas, and skips off-screen ones.
-  - Colors come only from the theme: `--clh-dark/mid/light` probe elements,
-    read through computed style, and the shader recolors the model's texture
-    from them.
-  - It falls back to a CSS ring in the same colors until the first frame, or
-    for good without WebGL (jsdom tests). Reduced motion gives a still,
-    solid head.
-  - Framing knobs (`BASE_YAW`, `SWAY_YAW`, `FIT`) are at the top of
-    `chilletHead.ts`.
+    reader and cuts the head out at runtime.
+  - `chilletRenderer.ts` draws it in raw WebGL2, with no three.js and no DOM.
+    One context serves every loader at 30 fps, copying into each loader's 2D
+    canvas and skipping off-screen ones. Framing knobs (`BASE_YAW`,
+    `SWAY_YAW`, `FIT`) are at the top.
+  - `chilletWorker.ts` runs that renderer off the main thread. Loaders show
+    while the page is busy, and the main thread is blocked then. Each canvas
+    is handed over with `transferControlToOffscreen`, immediately and with no
+    "ready" round trip, because worker messages are delivered on the main
+    thread too. The worker draws a ring until its model is ready.
+  - `chilletHead.ts` is the main-thread glue. It's imported statically and
+    `preloadChilletHead()` runs at app boot, so the worker and model start
+    before any page's own imports. It forwards sizes, theme colors (from the
+    `--clh-dark/mid/light` probe elements), visibility, the preview clock and
+    reduced motion. Without OffscreenCanvas it runs the same renderer on the
+    main thread.
+  - The component falls back to a CSS ring in the same colors until a canvas
+    is attached, or for good without WebGL (jsdom tests). Reduced motion
+    gives a still, solid head.
+  - Don't add hand-rolled spinners (`animate-spin` icons, border rings);
+    every one was replaced with `<Spinner tone="current">`. The map page
+    keeps its `<Loading>` overlay up until MapLibre has drawn (its `load` or
+    `idle` event, with a 20 s backstop), not just until the component's code
+    arrives.
 - **`spinner`**: the classic spinning lamball, with a glow in the tone color.
 
 Test bench: the hidden, noindex page `/loadingpreview` has themes, tones,

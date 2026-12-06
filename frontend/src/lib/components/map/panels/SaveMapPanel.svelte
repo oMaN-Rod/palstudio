@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { PlayerList } from '$components/player';
 	import { Combobox } from '$components/ui';
@@ -116,22 +117,7 @@
 	</div>
 	{#if appState.loadingGuild}
 		<div class="text-surface-400 my-2 flex items-center gap-2 px-3 py-2 text-sm">
-			<svg class="h-4 w-4 animate-spin" viewBox="0 0 24 24">
-				<circle
-					class="opacity-25"
-					cx="12"
-					cy="12"
-					r="10"
-					stroke="currentColor"
-					stroke-width="4"
-					fill="none"
-				></circle>
-				<path
-					class="opacity-75"
-					fill="currentColor"
-					d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-				></path>
-			</svg>
+			<Spinner size="size-4" tone="current" />
 			{m.loading_entity({ entity: m.guild({ count: 1 }) })}
 		</div>
 	{:else}

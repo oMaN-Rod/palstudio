@@ -144,6 +144,37 @@ import { bosses } from '$lib/data/bosses.svelte';
 		if (page.url.searchParams.get('live') === '1') mapOptions.showLiveActors = true;
 	});
 
+	// The loading screen stays up until MapLibre has drawn the map, not just until
+	// the component's code arrives: that comes long before the style and first
+	// tiles, and dropping the overlay then left a blank map with no indicator.
+	// MAP_READY_TIMEOUT_MS is a backstop so a map that never settles (no WebGL,
+	// a tile server that stalls) can't hide behind the overlay forever.
+	const MAP_READY_TIMEOUT_MS = 20_000;
+	let mapReady = $state(false);
+	let loadingGone = $state(false);
+	$effect(() => {
+		if (!mapReady) return;
+		const fade = setTimeout(() => (loadingGone = true), 500);
+		return () => clearTimeout(fade);
+	});
+	$effect(() => {
+		const instance = map;
+		if (!instance || mapReady) return;
+		const done = () => (mapReady = true);
+		if (instance.loaded()) {
+			done();
+			return;
+		}
+		instance.once('load', done);
+		instance.once('idle', done);
+		const backstop = setTimeout(done, MAP_READY_TIMEOUT_MS);
+		return () => {
+			instance.off('load', done);
+			instance.off('idle', done);
+			clearTimeout(backstop);
+		};
+	});
+
 	// The editing surfaces stay out of the prerendered public entry: this route is
 	// rendered in Node at build time and shipped to visitors with no save at all.
 	let saveUi = $state<
@@ -808,8 +839,14 @@ import { bosses } from '$lib/data/bosses.svelte';
 					debouncedValidate();
 				}}
 			/>
-		{:else}
-			<Loading label={m.initializing_entity({ entity: m.map() })} icon="tabler:map" iconSize={24} />
+		{/if}
+		{#if !loadingGone}
+			<Loading
+				label={m.initializing_entity({ entity: m.map() })}
+				icon="tabler:map"
+				iconSize={24}
+				loadingComplete={mapReady}
+			/>
 		{/if}
 
 		{#if !pipMode && saveLoaded && placementState.active}
