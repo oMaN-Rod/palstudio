@@ -230,6 +230,8 @@ impl ServerHandle {
             network_reconciler_task,
             restart_flag,
             exit_flag,
+            verifier_cancel,
+            verifier_task,
         } = self;
         // The listener's task is the lifecycle clock: it ends on graceful
         // shutdown, a Network-page port change, or a runtime-mode switch.
@@ -246,8 +248,11 @@ impl ServerHandle {
         };
         instance_reconciler_cancel.cancel();
         network_reconciler_cancel.cancel();
+        verifier_cancel.cancel();
         stop_unit_task(instance_reconciler_task, "instance reconciler").await;
         stop_unit_task(network_reconciler_task, "network reconciler").await;
+        // A rebind starts a fresh verifier; stop this one so two never run.
+        stop_unit_task(verifier_task, "mods verifier").await;
         let _ = shutdown_sender.send(());
         stop_services(&services).await;
         reason
@@ -484,7 +489,8 @@ pub async fn start_server_with_services(
             }
         })
         .unwrap_or_else(|| network.effective_port());
-    let services = Arc::new(crate::services::ServerServices::real());
+    // The caller's services (real for production, fakes for tests) win here —
+    // never rebuild over them, or injected fakes are silently ignored.
     let uploads = Arc::new(crate::services::mods::uploads::UploadStore::new(&app_dir));
     let framework_scratch = crate::services::mods::frameworks::install::scratch_root(
         &crate::services::mods::LibraryPaths::new(&app_dir),

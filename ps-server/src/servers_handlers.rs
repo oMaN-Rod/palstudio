@@ -4453,6 +4453,7 @@ mod tests {
             emitter: &env.emitter,
             blueprints: &mut first_blueprints,
             is_loopback: false,
+            write_allowed: true,
             mod_verification_subscribed: None,
             attachment: None,
         };
@@ -4462,6 +4463,7 @@ mod tests {
             emitter: &env.emitter,
             blueprints: &mut second_blueprints,
             is_loopback: false,
+            write_allowed: true,
             mod_verification_subscribed: None,
             attachment: None,
         };

@@ -1,7 +1,6 @@
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 use std::sync::Arc;
 
-use tokio::sync::mpsc::{UnboundedReceiver, UnboundedSender};
 use tokio::sync::mpsc::{UnboundedReceiver, UnboundedSender, WeakUnboundedSender};
 
 use ps_core::progress::ProgressSink;
@@ -164,15 +163,22 @@ impl Emitter {
     pub fn downgrade(&self) -> WeakEmitter {
         WeakEmitter {
             sender: self.sender.downgrade(),
+            max_payload_bytes: self.max_payload_bytes,
+            guard: self.guard.clone(),
         }
     }
 }
 
 /// Holds no sender alive, so a registry that outlives a handler cannot keep a
-/// closed connection's writer task running.
+/// closed connection's writer task running. An upgraded emitter keeps the
+/// connection's payload limit and queue guard: a re-emission that bypassed
+/// the guard's `charge` would desync the writer's per-frame `release`
+/// accounting and underflow the budget, terminating a healthy connection.
 #[derive(Clone)]
 pub struct WeakEmitter {
     sender: WeakUnboundedSender<String>,
+    max_payload_bytes: Option<usize>,
+    guard: Option<Arc<OutgoingQueueGuard>>,
 }
 
 impl WeakEmitter {
@@ -186,7 +192,11 @@ impl WeakEmitter {
         self.sender
             .upgrade()
             .filter(|sender| !sender.is_closed())
-            .map(|sender| Emitter { sender })
+            .map(|sender| Emitter {
+                sender,
+                max_payload_bytes: self.max_payload_bytes,
+                guard: self.guard.clone(),
+            })
     }
 
     pub fn is_same_connection(&self, emitter: &Emitter) -> bool {

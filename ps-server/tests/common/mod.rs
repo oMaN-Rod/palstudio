@@ -122,11 +122,14 @@ pub async fn start_desktop_test_server_with_services(
     std::fs::create_dir_all(&ui_dir).unwrap();
     let config = ps_server::ServerConfig {
         host: "127.0.0.1".parse().unwrap(),
-        port: 0,
+        port: Some(0),
         ui_dir,
         data_dir: std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../data"),
         db_path: temp_dir.path().join("ps-rs.db"),
         desktop_mode: true,
+        hosted: false,
+        websuite: false,
+        allow_network_edits: true,
     };
     let handle =
         ps_server::start_server_with_services(config, dialogs, std::sync::Arc::new(services))

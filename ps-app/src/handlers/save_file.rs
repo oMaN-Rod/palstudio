@@ -1983,14 +1983,14 @@ mod tests {
             player_file_refs,
             None,
             true,
-            &psp_core::progress::null_progress(),
+            &ps_core::progress::null_progress(),
         )
         .unwrap();
         session
             .swap_player_uids(
                 "00000000-0000-0000-0000-000000000001".parse().unwrap(),
                 "5de00645-0000-0000-0000-000000000000".parse().unwrap(),
-                &psp_core::progress::null_progress(),
+                &ps_core::progress::null_progress(),
             )
             .unwrap();
 
@@ -1998,7 +1998,7 @@ mod tests {
             &session,
             &level_path,
             &temp_dir.path().join("backups/steam"),
-            &psp_core::progress::null_progress(),
+            &ps_core::progress::null_progress(),
         )
         .unwrap();
 

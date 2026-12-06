@@ -51,9 +51,10 @@ async fn test_router_with_runtime(config: NetworkConfig) -> (axum::Router, Arc<N
     let game_data = Arc::new(ps_core::gamedata::GameData::load(&data_dir.join("json")).unwrap());
     let (live_connections, _live_rx) = tokio::sync::watch::channel(0usize);
     let (live_bus, _bus_rx) = tokio::sync::watch::channel(None);
-    let server_services = Arc::new(ps_server::services::ServerServices::with_docker(Arc::new(
-        ps_server::services::docker::mock::MockDocker::default(),
-    )));
+    let server_services = Arc::new(ps_server::services::ServerServices::with_docker(
+        Arc::new(ps_server::services::docker::mock::MockDocker::default()),
+        &root,
+    ));
     let runtime = Arc::new(NetworkRuntime::new(config));
     let router = build_router(
         Arc::new(AppState {
@@ -66,7 +67,9 @@ async fn test_router_with_runtime(config: NetworkConfig) -> (axum::Router, Arc<N
             live_connections,
             live_bus,
             ext: Arc::new(ps_server::server_ext::ServerExtRouter {
-                services: server_services,
+                services: Arc::clone(&server_services),
+                library: ps_server::services::mods::LibraryPaths::new(&root),
+                uploads: Arc::new(ps_server::services::mods::uploads::UploadStore::new(&root)),
             }),
             lsp: Arc::new(ps_app::lsp::NullLspService),
             sessions: std::sync::Mutex::new(ps_server::SessionStore::default()),
@@ -855,9 +858,10 @@ async fn build_router_for(runtime: NetworkRuntime) -> axum::Router {
     let game_data = Arc::new(ps_core::gamedata::GameData::load(&data_dir.join("json")).unwrap());
     let (live_connections, _live_rx) = tokio::sync::watch::channel(0usize);
     let (live_bus, _bus_rx) = tokio::sync::watch::channel(None);
-    let server_services = Arc::new(ps_server::services::ServerServices::with_docker(Arc::new(
-        ps_server::services::docker::mock::MockDocker::default(),
-    )));
+    let server_services = Arc::new(ps_server::services::ServerServices::with_docker(
+        Arc::new(ps_server::services::docker::mock::MockDocker::default()),
+        &root,
+    ));
     build_router(
         Arc::new(AppState {
             config: AppConfig {
@@ -869,7 +873,9 @@ async fn build_router_for(runtime: NetworkRuntime) -> axum::Router {
             live_connections,
             live_bus,
             ext: Arc::new(ps_server::server_ext::ServerExtRouter {
-                services: server_services,
+                services: Arc::clone(&server_services),
+                library: ps_server::services::mods::LibraryPaths::new(&root),
+                uploads: Arc::new(ps_server::services::mods::uploads::UploadStore::new(&root)),
             }),
             lsp: Arc::new(ps_app::lsp::NullLspService),
             sessions: std::sync::Mutex::new(ps_server::SessionStore::default()),

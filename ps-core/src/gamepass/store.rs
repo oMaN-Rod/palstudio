@@ -841,7 +841,7 @@ mod tests {
 
         let mut index =
             crate::gamepass::format::ContainerIndex::read_from_dir(&container_dir).unwrap();
-        let originals = index.latest_save_containers("OLDID000OLDID000OLDID000OLDID000");
+        let originals = index.latest_save_containers("OLDID000OLDID000OLDID000OLDID000", &container_dir);
         let mut player_data = std::collections::HashMap::new();
         player_data.insert(
             giver,
@@ -872,7 +872,7 @@ mod tests {
 
         let reloaded =
             crate::gamepass::format::ContainerIndex::read_from_dir(&container_dir).unwrap();
-        let new_latest = reloaded.latest_save_containers("NEWID000NEWID000NEWID000NEWID000");
+        let new_latest = reloaded.latest_save_containers("NEWID000NEWID000NEWID000NEWID000", &container_dir);
         assert!(new_latest.get(&format!("Players-{}_dps", hex(giver))).is_none());
         let taker_dps = new_latest
             .get(&format!("Players-{}_dps", hex(taker)))

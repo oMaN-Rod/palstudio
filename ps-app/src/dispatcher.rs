@@ -745,6 +745,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: false,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -773,6 +774,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: false,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )
@@ -795,6 +797,7 @@ mod tests {
                 blueprints: &mut test.blueprints,
                 is_loopback: false,
                 write_allowed: false,
+                mod_verification_subscribed: None,
                 attachment: None,
             },
         )

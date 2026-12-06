@@ -163,6 +163,8 @@ fn conflicts_of_kind<'a>(data: &'a serde_json::Value, kind: &str) -> Vec<&'a ser
         .collect()
 }
 
+// Drives the real conversion, which the product gates to Windows.
+#[cfg(windows)]
 #[tokio::test]
 async fn a_legacy_pak_mod_converts_and_deploys_iostore_files() {
     let (server, converter) = start_iostore_server(false).await;
@@ -232,6 +234,8 @@ async fn a_legacy_pak_mod_converts_and_deploys_iostore_files() {
     server.handle.shutdown().await;
 }
 
+// Drives the real conversion, which the product gates to Windows.
+#[cfg(windows)]
 #[tokio::test]
 async fn converting_the_same_version_again_is_reused_without_a_second_call() {
     let (server, converter) = start_iostore_server(false).await;
@@ -296,6 +300,8 @@ async fn converting_the_same_version_again_is_reused_without_a_second_call() {
     server.handle.shutdown().await;
 }
 
+// Drives the real conversion, which the product gates to Windows.
+#[cfg(windows)]
 #[tokio::test]
 async fn a_mixed_mod_converts_only_its_legacy_pak() {
     let (server, converter) = start_iostore_server(false).await;
@@ -375,6 +381,8 @@ async fn a_mixed_mod_converts_only_its_legacy_pak() {
     server.handle.shutdown().await;
 }
 
+// Drives the real conversion, which the product gates to Windows.
+#[cfg(windows)]
 #[tokio::test]
 async fn an_orphan_ucas_does_not_duplicate_the_converted_route() {
     let (server, converter) = start_iostore_server(false).await;
@@ -532,6 +540,8 @@ async fn a_version_already_shipping_utoc_is_already_iostore() {
     server.handle.shutdown().await;
 }
 
+// Drives the real conversion, which the product gates to Windows.
+#[cfg(windows)]
 #[tokio::test]
 async fn a_failing_converter_leaves_no_new_version_and_no_scratch() {
     let (server, _converter) = start_iostore_server(true).await;
@@ -576,6 +586,8 @@ async fn a_failing_converter_leaves_no_new_version_and_no_scratch() {
     server.handle.shutdown().await;
 }
 
+// Drives the real conversion, which the product gates to Windows.
+#[cfg(windows)]
 #[tokio::test]
 async fn a_legacy_pak_round_trips_through_conflicts_and_convert() {
     let (server, _converter) = start_iostore_server(false).await;
@@ -629,6 +641,8 @@ async fn a_legacy_pak_round_trips_through_conflicts_and_convert() {
     server.handle.shutdown().await;
 }
 
+// Drives the real conversion, which the product gates to Windows.
+#[cfg(windows)]
 #[tokio::test]
 async fn a_game_tree_archive_pak_round_trips_through_conflicts_and_convert() {
     let (server, _converter) = start_iostore_server(false).await;
