@@ -264,13 +264,13 @@ PUBLIC_WS_URL=192.168.1.20:5174/ws \
 
 ## Developer guide
 
-PalStudio ships mainly as a desktop app for Windows, macOS and Linux, and also runs on the web and in Docker. The backend is a Rust workspace at the repo root.
+PalStudio ships mainly as a desktop app for Windows, macOS and Linux, and also runs on the web and in Docker. The backend is a Rust workspace at the repo root. The full documentation index lives at [docs/README.md](docs/README.md).
 
 | Guide | What it covers |
 | --- | --- |
-| [Rust developer guide](docs/rust-dev-guide.md) | The workspace and how to work in it |
-| [Plugin guide](docs/plugins.md) | Where plugin authors should start |
-| [Plugin API reference](docs/plugin-api.md) | Exact schemas and runtime behavior |
+| [Rust developer guide](docs/guides/rust-dev-guide.md) | The workspace and how to work in it |
+| [Plugin guide](docs/plugins/README.md) | Where plugin authors should start |
+| [Plugin API reference](docs/plugins/api/README.md) | Exact schemas and runtime behavior |
 | [PS Amity](ps-amity/README.md) | The in-game mod |
 
 ### Web

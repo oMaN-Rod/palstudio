@@ -1,0 +1,176 @@
+# AGENTS.md — PalStudio knowledge base
+
+Single entry point for AI agents **and** human contributors working in this
+repository. Read this first. Deeper topic docs live in
+[docs/Arch/](docs/Arch/README.md); user/plugin guides live in
+[docs/](docs/README.md) (indexed there: `guides/`, `plugins/` + `plugins/api/`, `Arch/`).
+
+## What this repo is
+
+PalStudio — a Palworld save-file editor/manager (fork of `palworld-save-pal`).
+Rust workspace backend + SvelteKit UI. Ships as a Tauri desktop app
+(Windows/Linux/macOS), a browser webapp (wasm worker), and Docker. GPLv3.
+**Not affiliated with Pocketpair** — game data stays under its own license
+(see `THIRD_PARTY_NOTICES.md`).
+
+⚠️ **This tool rewrites real game saves.** Any code path that writes a save
+must back up first (`backup_save_directory`), and tests must only ever touch
+fixtures (`tests/fixtures/`, `contract/fixtures/`) — never a real save.
+
+## Non-negotiable rules
+
+1. **File size budget: every source/script file stays under ~700–900 lines.**
+   Small files = readable by humans and by AI agents without blowing context
+   windows. When a file approaches ~700 lines, split it. Existing offenders
+   are tracked in [docs/Arch/tech-debt.md](docs/Arch/tech-debt.md) — do not
+   grow them; carve out when you touch them.
+2. **Before any Rust commit:** `cargo fmt --all`,
+   `cargo clippy --workspace --all-targets -- -D warnings`,
+   `cargo test --workspace`. Each crate's integration tests build as ONE
+   binary (`tests/integration/main.rs` wires every `tests/*.rs` in with
+   `#[path]`); a new test file must be added there or the guard test fails.
+   Run one file with `cargo test -p <crate> --test integration <file>::`.
+   The wire-contract suite
+   (`cargo test -p ps-server --test wire_contract`) guards the WS protocol —
+   a failure means protocol drift, fix the code or consciously update the
+   fixture (see `contract/README.md`).
+3. **Never commit secrets or key material.** `https-*.pem`, `.env`,
+   dev DBs (`*.db`, `*.db-wal`, `*.db-shm`) are local artifacts. TLS keys
+   belong to the runtime dir (`ps-network` generates them), release signing
+   keys live in CI secrets only.
+4. **Log architectural work here:** decisions, audits, postmortems, and
+   branch-specific deep dives get a dated file under `docs/Arch/` and an
+   index line in `docs/Arch/README.md`. If an agent changes architecture,
+   it updates the relevant Arch doc in the same change.
+5. **Game data JSON (`data/json/`) is generated** by the C# tool
+   `../palworld_data_parser` (game `.pak` → JSON). Never hand-edit it;
+   use the `scripts/gen-*.mjs` generators (breeding has one:
+   `scripts/gen-breeding-data.mjs`).
+6. **`psp-*` directories are gitignored local runtime output** from the old
+   naming era — but `psp-server/backups/` can contain real save backups.
+   Never delete blindly.
+
+## Repo layout
+
+```
+PalStudio/                 ← repo root (this file's directory)
+├── ps-core/               Domain logic: uesave-rs save sessions, DTOs, game data,
+│                          presets/transfer/steam-id, breeding solver, mods (pure half).
+│                          No web deps. Key: src/session.rs (SaveSession + world caches),
+│                          src/savio.rs (PlM/Oodle byte I/O), src/domain/ (typed models).
+├── ps-app/                Transport-agnostic app layer: AppState, dispatcher.rs routes
+│                          Envelope by MessageType (267 wire strings), handlers/ for every
+│                          feature, plugin registry (bundled pst.* Lua plugins).
+├── ps-db/                 SQLite (ps-rs.db), DbDriver trait (wasm swaps in OPFS driver),
+│                          migrations/ (0001–0011), one-time legacy psp.db importer.
+├── ps-server/             Axum host: /ws/{client_id}, POST /api/convert/*, SPA static,
+│                          mod/docker/nexus/steam services, signal/ (WebRTC remote),
+│                          network.rs + ps-network (network policy stack).
+├── ps-desktop/            Tauri v2 shell (binary `palstudio`), spawns ps-server on 127.0.0.1:5174.
+├── ps-web/                wasm-bindgen engine for the browser (worker), OPFS DB driver.
+├── ps-lua-sys/            Raw Lua 5.4.8 FFI (vendored), unsafe-only, wasm stubs.
+├── ps-plugin/             Lua plugin host: sandbox (256 MiB / 120 s / cancellable),
+│                          capabilities model, typed field access, never panics.
+├── ps-amity/              UE4SS C++ mod (live game bridge) — separate CMake build.
+├── ps-ui/                 SvelteKit SPA (bun). lib/data/ = reactive singletons,
+│                          lib/worker/ (wasm + ooz), 3 transports (see below).
+├── ps-web/ ps-web/…       (see ps-web above)
+├── signal-broker/         Cloudflare Worker: WebRTC signaling, TURN minting,
+│                          /install UA router (src/install.ts).
+├── contract/              Golden WS fixtures replayed by the wire-contract test. Load-bearing.
+├── data/json/             Generated game data (35 files: pals, items, breeding, meshes, l10n…).
+├── scripts/               Build/install/data tooling (see docs/Arch/overview.md §6).
+├── docs/                  README.md (index), guides/ (rust-dev-guide, install),
+│                          plugins/ (authoring guide + api/ reference),
+│                          Arch/ (architecture KB + dated audits).
+├── tests/, .github/       Rust test fixtures; CI (ci.yml), desktop/release/amity/web workflows.
+└── psp-*/                 gitignored legacy runtime output (may hold real backups!)
+```
+
+Outside the repo (parent dir `/mnt/dev/Dev/Coding_Projects/PalStudio/`):
+`PalStudio_Install/` (self-hosted `/install` endpoint stand-in — has its own
+AGENTS.md), `.SaveData/` (real save archives used as test material),
+`palworld_data_parser/` (C# game-data generator), `.OtherTools/` (reference
+tools), `Palworld Font/` (font build), `.PST_archived/` (predecessors).
+
+## Save-file pipeline (short form)
+
+`select_save` → `Level.sav` (+ meta/worldoption/players) → `savio::read_sav_bytes`
+(PlM container, Oodle decompress) → uesave GVAS parse **with the Palworld type
+registry installed** → `SaveSession` builds HashMap indexes + summaries, players
+lazy-loaded → edits mutate typed structs → write = backup first, re-serialize,
+re-compress, write Level.sav + Players/ + GPS. Full detail:
+[docs/Arch/save-files.md](docs/Arch/save-files.md).
+
+**The one trap:** any edit that inserts/removes character/container map entries
+MUST call `SaveSession::invalidate_performance_caches()` — it is currently
+unenforced, and a stale index silently resolves the wrong pal.
+
+## Persistence (where things live)
+
+| What | Where |
+|---|---|
+| Settings, presets, UPS, servers, blueprints, plugins, mods | `ps-rs.db` (SQLite, WAL; dev: repo root; Docker: `./db`; desktop: per-user dir) |
+| Save backups | `<app_root>/backups/steam/<world>_<timestamp>/` (`PS_APP_ROOT` env or cwd); GPS gets a sibling `.backup` |
+| Docker server mounts | `<app_root>/servers/<name>/{saves,mods,logicmods,nativemods}` |
+| TLS cert/key | app dir = DB parent dir (`https-cert.pem`, `https-key.pem`) |
+| Lua LSP + plugin workspaces | `/lua-language-server/`, `/plugin-workspaces/` (gitignored) |
+| Plugin capabilities/storage | `ps-rs.db` (`plugins`, `plugin_storage`) |
+
+## Frontend ⇄ backend
+
+Three transports behind one `Transport` interface
+(`ps-ui/src/lib/states/websocketState.svelte.ts`):
+1. **WebSocket** `GET /ws/{client_id}` — JSON frames `{type, data}`, request/
+   response via per-type promise queues (this is the "message API": 267 wire
+   strings in `ps-app/src/messages.rs`; older docs saying "123" are stale).
+2. **Worker transport** — ps-web wasm engine in a Web Worker (webapp build).
+3. **Signal** — WebRTC remote access via the Cloudflare signal-broker.
+
+REST is used only for `POST /api/convert/sav-to-json|json-to-sav` (raw editor,
+non-worker targets). `docs/guides/rust-dev-guide.md` describes the wire-contract
+harness in full.
+
+## Dev commands
+
+See [docs/guides/rust-dev-guide.md](docs/guides/rust-dev-guide.md) (canonical). Quick form:
+
+```bash
+cargo run -p ps-server -- --dev        # backend 127.0.0.1:5174
+(cd ps-ui && bun install && bun run dev:web)   # or from repo root: dev.sh --web
+(cd ps-desktop && cargo tauri dev)     # desktop hot-reload
+cargo fmt --all && cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace                 # incl. wire contract
+./dev.sh --check                       # environment preflight report
+```
+
+Version is single-sourced in `[workspace.package]` (bump with `scripts/bump.ps1`).
+
+## Branch model (read before committing)
+
+Remotes: `origin` = oMaN-Rod/palworld-save-pal, `apple` = appleforever11's
+fork. Active lines:
+
+- `v1.5.x-opt` — the working line (formerly `v1.5.x-install-networking`):
+  everything on local `v1.5.x` (UI/phone layout, blueprint import, breeding
+  data) **plus** the networking work (HTTPS hosting, network policy/allowlist
+  stack, Tailscale/Funnel, hardened WS, install tooling
+  `scripts/install-server.*`) and upstream `origin/v1.5.x` through 2026-11-05,
+  brought in by cherry-pick. Network architecture:
+  [docs/Arch/networking.md](docs/Arch/networking.md); its audit trail:
+  `docs/Arch/networking-audit-*.md`.
+- `v1.5.x` — older line; local `v1.5.x` was rebased and has diverged from
+  `origin/v1.5.x`, so bring upstream work in by cherry-picking new commits,
+  not by merging `origin/v1.5.x` (that drags back pre-rebase duplicates).
+- `backup/*` — safety snapshots (pre-rebase tip, uncommitted work); never
+  delete without checking they are contained elsewhere.
+
+Check `git log --oneline <branch>..<other>` and `git status` before assuming
+what is where; never assume the working tree matches the branch you're
+discussing.
+
+## Optimization interests (active focus)
+
+Save-parse/convert speed and networking quality. Parse is single-threaded
+(`spawn_blocking` only) — parallel player parsing is the main untapped win.
+Full roadmap: [docs/Arch/tech-debt.md](docs/Arch/tech-debt.md).
