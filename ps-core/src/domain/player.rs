@@ -21,7 +21,9 @@ pub use details::{build_player_dto, get_player_details};
 pub(crate) use relics::{
     apply_relic_counters, apply_relic_possess_counts, ensure_relic_possess_map_keys,
 };
-pub(crate) use write::apply_status_points;
+// Only the unit tests below reach this through this module.
+#[cfg(test)]
+use write::apply_status_points;
 pub use write::PLAYER_SAVE_DATA_PREFIX;
 pub use write::{ensure_player_sav_schemas, update_player_technologies, update_players};
 /// The save stores stat names as Japanese strings; this maps them to the
@@ -131,7 +133,7 @@ pub(crate) fn save_data_props_mut(
 /// the worldmap UI un-collects an effigy on a single click, so a caller that only
 /// counted additions would let an off/on toggle cycle ratchet a counter upward.
 #[derive(Debug, Default, Clone, Copy, PartialEq, Eq)]
-struct FlagDelta {
+pub(crate) struct FlagDelta {
     added: usize,
     removed: usize,
 }

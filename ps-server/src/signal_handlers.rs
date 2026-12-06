@@ -12,15 +12,19 @@ use crate::signal::manager::{group_code, pairing_url, ConnectedDevice, PairingSt
 mod devices;
 mod pairing;
 
-pub(crate) use devices::device_entry;
 pub use devices::{
     handle_signal_list_devices, handle_signal_rename_device, handle_signal_reset_remote_access,
     handle_signal_revoke_device, handle_signal_set_armed,
 };
 pub(crate) use pairing::{
-    admit_pairing_control, admit_remote_access_control, pairing_allowed, pairing_control_allowed,
-    parse_ice_servers, parse_selection, remote_pairing_env_allows, SignalStartPairingData,
+    admit_pairing_control, admit_remote_access_control, pairing_control_allowed,
+    parse_ice_servers, parse_selection,
 };
+// Only the unit tests below reach these through this module.
+#[cfg(test)]
+use devices::device_entry;
+#[cfg(test)]
+use pairing::{pairing_allowed, remote_pairing_env_allows, SignalStartPairingData};
 
 const PAIRING_GATE_MESSAGE: &str =
     "Pairing must be started from PalStudio on the machine it is running on.";

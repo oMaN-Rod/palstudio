@@ -1,4 +1,3 @@
-use super::*;
 use crate::props;
 
 /// An egg carries a pal's `SaveParameter` names under the dynamic item's `RawData`.

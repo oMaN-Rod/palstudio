@@ -1,7 +1,7 @@
 //! Player deletion: guild membership, pal, and container cleanup.
 
 use super::*;
-use crate::domain::{containers, pal, world};
+use crate::domain::world;
 use crate::dto::player::PlayerDto;
 use crate::gamedata::GameData;
 use crate::progress::ProgressSink;
