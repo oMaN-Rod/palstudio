@@ -116,6 +116,13 @@ fn embedded_migrator() -> sqlx::migrate::Migrator {
             Cow::Borrowed(include_str!("../migrations/0010_amity_instances.sql")),
             false,
         ),
+        Migration::new(
+            11,
+            Cow::Borrowed("mods"),
+            MigrationType::Simple,
+            Cow::Borrowed(include_str!("../migrations/0011_mods.sql")),
+            false,
+        ),
     ];
 
     Migrator {
