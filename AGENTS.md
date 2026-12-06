@@ -79,7 +79,7 @@ PalStudio/                 ← repo root (this file's directory)
 │                          /install UA router (src/install.ts).
 ├── contract/              Golden WS fixtures replayed by the wire-contract test. Load-bearing.
 ├── data/json/             Generated game data (35 files: pals, items, breeding, meshes, l10n…).
-├── scripts/               Build/install/data tooling (see docs/Arch/overview.md §6).
+├── scripts/               Build/install/data tooling; catalogue in scripts/README.md.
 ├── docs/                  README.md (index), guides/ (rust-dev-guide, install),
 │                          plugins/ (authoring guide + api/ reference),
 │                          Arch/ (architecture KB + dated audits).

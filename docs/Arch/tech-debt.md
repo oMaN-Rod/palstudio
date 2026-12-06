@@ -7,34 +7,37 @@ readability, simplicity, and AI agents reading whole files without blowing
 context windows. When you touch a big file, carve your change into a new
 module instead of growing it.
 
-Current outliers (non-test sources; check with
-`find . -name '*.rs' -o -name '*.ts' -o -name '*.svelte' | xargs wc -l |
-sort -rn`):
+**Done (2026-12-05, `v1.5.x-opt`):**
 
-**Done (2026-12-05, `v1.5.x-opt`):** `servers_handlers`, `mods_handlers`,
-`mods_framework_handlers`, `mods_profile_handlers`, `signal_handlers`
-(ps-server) and `domain/{containers,pal,guild,player}` (ps-core) are module
-folders now; the breeding, guild and UPS route pages are split into helpers
-and components. Verified mechanically: every item and test survived the move.
+- `servers_handlers`, `mods_handlers`, `mods_framework_handlers`,
+  `mods_profile_handlers`, `signal_handlers` (ps-server) and
+  `domain/{containers,pal,guild,player}` (ps-core) are module folders; the
+  breeding, guild and UPS route pages are split into helpers and components.
+  Verified mechanically: every item and test survived the move.
+- Thirteen inline `#[cfg(test)]` modules of 250-1,050 lines moved to sibling
+  `tests.rs` files (`signal/manager`, `save_file`, `network`,
+  `native_config`, `game_data`, `docker`, `pak_index`, `manifest`,
+  `gamepass/store`, `session`, `dispatcher`, `summaries`). Files over 900
+  lines: 34 -> 24.
 
-Current outliers (2026-12-05; Rust counts include inline `#[cfg(test)]`
-modules):
+Current outliers (2026-12-05, non-test sources; list them with
+`git ls-files '*.rs' '*.ts' '*.svelte' | xargs wc -l | sort -rn | head -30`):
 
 | Lines | File | Split suggestion |
 |---|---|---|
 | 2418 | `ps-ui/src/lib/components/map/Map.svelte` | extract layers, popups, geolocation into children |
-| 2250 | `ps-server/src/signal/manager.rs` | peer lifecycle vs session vs relay |
-| 2068 | `ps-app/src/handlers/save_file.rs` | select/load vs backup vs write-back vs discovery |
-| 1837 | `ps-server/src/network.rs` | gate vs listeners vs config endpoints |
 | 1569 / 1189 | `dev.ps1` / `dev.sh` | preflight vs launch modes vs build modes |
-| 1561 | `ps-app/src/handlers/plugins.rs` | |
+| 1561 | `ps-app/src/handlers/plugins.rs` | install/update vs run vs capabilities |
+| 1520 | `ps-server/src/network.rs` | gate vs listeners vs config endpoints |
 | 1500 | `ps-core/src/domain/raw_path.rs` | |
-| 1444 | `ps-server/src/services/native_config.rs` | |
+| 1411 | `ps-app/src/handlers/save_file.rs` | select/load vs backup vs write-back vs discovery |
 | 1395 | `ps-db/src/ups.rs` | |
-| 1386 | `ps-app/src/handlers/game_data.rs` | |
+| 1332 | `ps-plugin/src/host/save_write.rs` | |
+| 1320 | `ps-server/src/services/mods/deploy/apply.rs` | |
+| 1242 | `ps-ui/src/lib/states/modsState.svelte.ts` | |
+| 1198 | `ps-server/src/signal/manager.rs` | peer lifecycle vs session vs relay |
 
-About 25 more files sit between 900 and 1350 lines; list them with
-`git ls-files '*.rs' '*.ts' '*.svelte' | xargs wc -l | sort -rn | head -40`.
+Thirteen more sit between 900 and 1,100 lines.
 
 (Test files over 2000 lines exist too; lower priority — tests may be split
 by scenario when next touched.)
@@ -87,9 +90,13 @@ Done on `v1.5.x-opt` (2026-12-05), measured cold on this machine (12 cores):
 | Rebuild all tests after a `ps-core` edit | 101 s | 14 s |
 | Relink `ps-server` tests after a `ps-server` edit | 63 s | 8 s |
 | Cold `cargo build --workspace` | 8 m 10 s, 9.7 GB | 7 m 17 s, 5.5 GB |
+| Switch workspace build -> desktop app (`cargo check -p ps-desktop`) | 6 crates rechecked, 23 s | nothing to do, 0.4 s |
 
 - Integration tests: one binary per crate (`tests/integration/main.rs`)
   instead of one per file (156 binaries of 400-700 MB each).
+- ps-server and ps-plugin ask for ps-core/ps-db `default` features, so the
+  workspace build and `-p ps-desktop` (`cargo tauri dev`) share one compiled
+  copy instead of rebuilding every workspace crate on each switch.
 - `[profile.dev] debug = "line-tables-only"` (file:line in panics kept);
   `--profile debugger` for full debug info.
 - Release profile: `lto = "thin"` + `codegen-units = 1` (deliberate size/speed
@@ -98,7 +105,7 @@ Done on `v1.5.x-opt` (2026-12-05), measured cold on this machine (12 cores):
 
 Remaining:
 
-- **Feature variants.** `cargo build -p ps-server` (dev.sh web modes) resolves
+- **Feature variants.** `cargo build -p ps-server` (dev.sh web modes) still resolves
   different features than a workspace build (`proc-macro2`, `serde_core`,
   `serde_json`... differ), so switching between `./dev.sh --desktop` and
   `--webapp` first rebuilds most of the tree (~3 min) and keeps two copies.
@@ -106,14 +113,15 @@ Remaining:
   still nightly-only (cargo 1.99). Stable fix: a workspace-hack crate (as
   `cargo-hakari` generates) for host-side crates only; keep runtime features
   untouched (e.g. `serde_json/unbounded_depth` must not reach the server).
-- `ps-core`/`ps-db` are enabled as `default` by a workspace build but as
-  `oodle`/`sqlx-driver` by `-p ps-desktop`: same code, different fingerprint,
-  so `cargo tauri dev` after `cargo test` rebuilds every workspace crate.
-  Requesting `default` explicitly in ps-server's dependency lines fixes it.
 - `cargo fmt --all --check` reports ~1,900 diffs (the code was never
   rustfmt-clean); format in one dedicated commit when no branch is mid-flight.
 - ~80 clippy lints remain (mostly missing `# Safety` docs on ps-plugin /
   ps-lua-sys unsafe fns); CI does not run clippy yet.
+- UI: `bun run check` (svelte-check) is at 0 errors and now runs in CI. Its
+  28 warnings are mostly Svelte's "only captures the initial value" on form
+  state seeded from props, and a few a11y hints; worth a pass. Needs
+  `ps-ui/.env` (written by `ps-ui/scripts/ensure-desktop-env.mjs` / the build) and
+  the paraglide output, else it reports ~350 environment-only errors.
 
 ### Networking
 

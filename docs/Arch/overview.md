@@ -77,19 +77,18 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
 
 ## 6. Build / dev / CI
 
-- `dev.sh` (macOS/Linux, ~850 l) / `dev.ps1` (Windows, ~1500 l): one-shot
+- `dev.sh` (macOS/Linux, ~1,200 l) / `dev.ps1` (Windows, ~1,600 l): one-shot
   launchers. Modes: `--web` (Vite + ps-server), `--desktop`, `--webapp`
   (worker transport), `--landing`, `--docker`, `--serve`, `--build-desktop`,
   `--build-appimage`, `--build-web`; `--check/--doctor` preflight; writes
   `ps-ui/.env` (PUBLIC_WS_URL, PUBLIC_DESKTOP_MODE).
-- `scripts/`: `build-desktop.*` (→ dist/), `build-docker.*`, `build-ui-desktop.*`,
-  `build-appimage.sh`, `build-ooz-wasm.sh` (emsdk docker → vendored
-  `ps-ui/vendor/ooz`), `bump.ps1`, `gen-*.mjs` (data), `install-server.sh/.ps1`
-  (server installs), `test-install-flow.sh`,
-  `install-mock-server.py`, `turn/` (coturn provisioning).
+- `scripts/`: build, install and data-generator scripts; every one, with its
+  callers, is listed in [scripts/README.md](../../scripts/README.md).
 - `Dockerfile`: 3 stages — bun UI → cargo-chef (only `-p ps-server`) →
   debian-slim runtime. Healthcheck probes http then `-k https` (TLS-aware).
-- `.github/workflows/`: `ci.yml` (fmt/clippy/test, ubuntu + webkit deps),
+- `.github/workflows/`: `ci.yml` (ps-app dependency guard, wasm32 checks,
+  unit/integration/doc tests, signal + broker tests, desktop web build, UI
+  type-check; no fmt or clippy step yet),
   `desktop-rust.yml` (Tauri bundles), `release.yml` (signed manifests —
   Ed25519; private key only in CI secret), `deploy-web.yml` (Cloudflare),
   `amity.yml`, `nexus-upload.yml`, `discord.yml`.
