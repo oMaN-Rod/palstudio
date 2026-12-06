@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
+import type { BreedablePal, Chain, DirectResultItem } from '../types';
 import { computeLayout } from './layouts';
-import { directToTreeNode } from './treeBuilder';
-import type { BreedablePal, DirectResultItem } from '../types';
+import { chainToTree, directToTreeNode } from './treeBuilder';
 
 const palMap = new Map<string, BreedablePal>();
 
@@ -48,5 +48,70 @@ describe('directToTreeNode', () => {
 		expect(links).toHaveLength(2);
 		expect(links[0].target.node.id).not.toBe(links[1].target.node.id);
 		expect(links[0].path).not.toBe(links[1].path);
+	});
+});
+
+describe('chainToTree estimates', () => {
+	// Lamball (M) + Chikipi (F) → Teafant, priced by the solver.
+	const chain: Chain = {
+		target: 'Ganesha',
+		generations: 1,
+		steps: [
+			{
+				parent_a: 'SheepBall',
+				parent_b: 'ChickenPal',
+				child: 'Ganesha',
+				inherited_passives: ['Legend', '(Random)'],
+				gender_feasible: true,
+				parent_a_source: 0,
+				parent_b_source: 1,
+				parent_a_gender: 'Male',
+				parent_b_gender: 'Female',
+				child_gender: 'Female',
+				chance: 0.42,
+				expected_eggs: 6,
+				seconds: 4200
+			}
+		],
+		final_passives: ['Legend', '(Random)'],
+		sources: [
+			{
+				type: 'selected',
+				pal: 'SheepBall',
+				display: 'Lamball',
+				gender: 'Wildcard',
+				passives: ['Legend']
+			},
+			{
+				type: 'selected',
+				pal: 'ChickenPal',
+				display: 'Chikipi',
+				gender: 'Wildcard',
+				passives: ['Runner']
+			}
+		],
+		gender_feasible: true,
+		matched_passives: ['Legend']
+	};
+
+	it('carries the step estimate and the genders the plan settled onto the nodes', () => {
+		const root = chainToTree(chain, new Map());
+		expect(root.isBred).toBe(true);
+		// The child has to be hatched female for the next step; the parents' own
+		// badges said "any", the plan says which.
+		expect(root.gender).toBe('Female');
+		expect(root.estimate).toEqual({ chance: 0.42, expectedEggs: 6, seconds: 4200 });
+		expect(root.parents?.map((p) => p.gender)).toEqual(['Male', 'Female']);
+		expect(root.parents?.every((p) => p.estimate === undefined)).toBe(true);
+	});
+
+	it('leaves the estimate off when the backend did not price the step', () => {
+		const legacy: Chain = {
+			...chain,
+			steps: [
+				{ ...chain.steps[0], chance: undefined, expected_eggs: undefined, seconds: undefined }
+			]
+		};
+		expect(chainToTree(legacy, new Map()).estimate).toBeUndefined();
 	});
 });

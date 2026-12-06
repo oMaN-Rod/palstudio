@@ -1,6 +1,6 @@
 export const DENDRO_CONFIG = {
 	nodeWidth: 168,
-	nodeHeight: 52,
+	nodeHeight: 64,
 	levelGap: 72,
 	siblingGap: 14,
 	iconSize: 38,

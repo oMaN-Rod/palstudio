@@ -2,15 +2,22 @@
 //! save deps. Kept tiny so the wire format (serde here, TS in the frontend)
 //! mirrors it 1:1.
 
-use std::collections::BTreeSet;
-use std::sync::Arc;
-
+use serde::{Deserialize, Serialize};
 use serde_json::Value;
 
-/// `Wildcard` means "could be either" — bred children start there until forced to
-/// a concrete gender by a target spec. Wire values are title-case
+/// Wire label for a passive slot the game fills at random after inheriting from
+/// the parents. We can't name that skill ahead of time, so a bred child reports
+/// one of these per unknown slot instead of inventing a name.
+pub const RANDOM_PASSIVE: &str = "(Random)";
+
+/// IV slots, as `prob::IV_*` bit flags — re-exported here for callers that only
+/// need the flags (the solver's candidates, the UI's "which IVs" summary).
+pub use super::prob::{IV_ATTACK, IV_DEFENSE, IV_HP};
+
+/// `Wildcard` means "could be either" — bred children start there until a
+/// breeding step pins them to the gender it needs. Wire values are title-case
 /// ("Male"/"Female"/"Wildcard"/"Unknown"), matching the frontend `PalGender`.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, serde::Serialize, serde::Deserialize)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]
 pub enum Gender {
     #[serde(rename = "Male")]
     Male,
@@ -35,7 +42,9 @@ impl Gender {
 
     /// Normalizes arbitrary input (save enum strings, short codes, empty).
     pub fn coerce(raw: Option<&str>) -> Gender {
-        let Some(s) = raw else { return Gender::Unknown };
+        let Some(s) = raw else {
+            return Gender::Unknown;
+        };
         let r = s.trim();
         if r.is_empty() {
             return Gender::Unknown;
@@ -47,6 +56,92 @@ impl Gender {
             "wildcard" | "any" | "both" => Gender::Wildcard,
             _ => Gender::Unknown,
         }
+    }
+
+    /// A concrete gender the plan can ask for. `Unknown` is "we weren't told",
+    /// which for breeding is as good as either.
+    pub fn is_concrete(self) -> bool {
+        matches!(self, Gender::Male | Gender::Female)
+    }
+
+    /// The gender a pal of the opposite sex has.
+    pub fn opposite(self) -> Gender {
+        match self {
+            Gender::Female => Gender::Male,
+            _ => Gender::Female,
+        }
+    }
+}
+
+/// A pal's IVs as the save stores them (0–100). `attack` is the save's
+/// `talent_shot`.
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct IvValues {
+    #[serde(default)]
+    pub hp: u8,
+    #[serde(default)]
+    pub attack: u8,
+    #[serde(default)]
+    pub defense: u8,
+}
+
+impl IvValues {
+    /// Which of the target's IV thresholds this pal can supply, as `IV_*` flags.
+    /// Wild IVs are a fresh 0–100 roll, so they never count.
+    pub fn relevant_to(&self, target: &IvTarget) -> u8 {
+        let mut mask = 0;
+        if target.hp.is_some_and(|min| self.hp >= min) {
+            mask |= IV_HP;
+        }
+        if target.attack.is_some_and(|min| self.attack >= min) {
+            mask |= IV_ATTACK;
+        }
+        if target.defense.is_some_and(|min| self.defense >= min) {
+            mask |= IV_DEFENSE;
+        }
+        mask
+    }
+}
+
+/// Minimum IVs the result must reach. `None` means "don't care".
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct IvTarget {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub hp: Option<u8>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub attack: Option<u8>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub defense: Option<u8>,
+}
+
+impl IvTarget {
+    /// Drops thresholds at or below zero (the save floor), which say nothing.
+    pub fn normalized(self) -> Self {
+        let keep = |v: Option<u8>| v.filter(|min| *min > 0);
+        Self {
+            hp: keep(self.hp),
+            attack: keep(self.attack),
+            defense: keep(self.defense),
+        }
+    }
+
+    pub fn is_empty(&self) -> bool {
+        self.hp.is_none() && self.attack.is_none() && self.defense.is_none()
+    }
+
+    /// The stats that matter, as `IV_*` flags.
+    pub fn mask(&self) -> u8 {
+        let mut mask = 0;
+        if self.hp.is_some() {
+            mask |= IV_HP;
+        }
+        if self.attack.is_some() {
+            mask |= IV_ATTACK;
+        }
+        if self.defense.is_some() {
+            mask |= IV_DEFENSE;
+        }
+        mask
     }
 }
 
@@ -61,23 +156,6 @@ pub struct Provenance {
     /// Always present for owned pals: the raw CharacterID before boss-prefix stripping,
     /// kept distinct from `species` so the UI can show the exact save value.
     pub raw_character_id: Option<Value>,
-}
-
-/// Immutable (shared via `Arc`) so it can be grouped in the solver’s working set.
-/// The `parents` pair makes a `PalRef` a node in a DAG: sources are leaves
-/// (`parents == None`), bred children carry two parent refs. `origin` records *why*
-/// this pal exists, so source badges need no re-derivation.
-#[derive(Debug, Clone)]
-pub struct PalRef {
-    /// Internal asset/tribe name (e.g. "WeaselDragon").
-    pub species: String,
-    pub gender: Gender,
-    pub passives: BTreeSet<String>,
-    /// 0 = source pal, 1 = first bred generation, ...
-    pub generation: u32,
-    pub parents: Option<(Arc<PalRef>, Arc<PalRef>)>,
-    pub origin: Origin,
-    pub provenance: Provenance,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -99,19 +177,6 @@ impl Origin {
     }
 }
 
-impl PalRef {
-    pub fn is_source(&self) -> bool {
-        self.parents.is_none()
-    }
-
-    /// Identity used to dedupe refs in `CompositeSource`: species + gender +
-    /// *full* passive set. Distinct from the solver's `group_key`, which uses
-    /// effective passives.
-    pub fn group_key(&self) -> (String, Gender, BTreeSet<String>) {
-        (self.species.clone(), self.gender, self.passives.clone())
-    }
-}
-
 /// One A+B→child edge inside a chain, flattened for serialization.
 ///
 /// `parent_a`/`parent_b` are tribe strings for display. The lineage refs
@@ -119,7 +184,7 @@ impl PalRef {
 /// parent — a species can appear both as a bred node and as a source leaf in one
 /// chain. `*_step` indexes `Chain::steps` (parents are bred earlier, so a lower
 /// index); `*_source` indexes `Chain::sources`. Exactly one of the two is `Some`.
-#[derive(Debug, Clone, serde::Serialize)]
+#[derive(Debug, Clone, Serialize)]
 pub struct BreedingStep {
     pub parent_a: String,
     pub parent_b: String,
@@ -130,11 +195,27 @@ pub struct BreedingStep {
     pub parent_b_step: Option<usize>,
     pub parent_a_source: Option<usize>,
     pub parent_b_source: Option<usize>,
+    /// Gender each parent must be for this step. `None` when the parent's own
+    /// gender stands (an owned pal) or it was never told to us.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub parent_a_gender: Option<Gender>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub parent_b_gender: Option<Gender>,
+    /// Gender this child must be hatched as for the rest of the plan to work.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub child_gender: Option<Gender>,
+    /// Per-egg odds of this step's wanted passives and IVs. Gender is not
+    /// included; it's folded into `expected_eggs` instead.
+    pub chance: f64,
+    /// Eggs this step averages, gender included.
+    pub expected_eggs: u32,
+    /// Expected seconds for this step alone (its parents excluded).
+    pub seconds: f64,
 }
 
 /// `steps` is a flat, topologically-ordered list (parents before children) rather
 /// than a nested tree. `sources` lists the leaf pals the chain consumes, by origin.
-#[derive(Debug, Clone, serde::Serialize)]
+#[derive(Debug, Clone, Serialize)]
 pub struct Chain {
     pub target: String,
     pub generations: u32,
@@ -143,10 +224,15 @@ pub struct Chain {
     pub sources: Vec<ChainSource>,
     pub gender_feasible: bool,
     pub matched_passives: Vec<String>,
+    /// Eggs the whole chain averages.
+    pub expected_eggs: u32,
+    /// Expected wall-clock seconds for the whole chain, incubation overlap
+    /// included. Chains are ranked by this.
+    pub estimate_seconds: f64,
 }
 
 /// Shape mirrors the TS `ChainSource`: optional provenance fields are omitted when absent.
-#[derive(Debug, Clone, serde::Serialize)]
+#[derive(Debug, Clone, Serialize)]
 pub struct ChainSource {
     #[serde(rename = "type")]
     pub source_type: String,
@@ -169,11 +255,20 @@ pub struct ChainSource {
 #[derive(Debug, Clone)]
 pub struct BreedingSpec {
     pub target_pal: String,
-    /// Must be a subset of the child's passives.
+    /// Must be a subset of the child's passives. At most four: a pal has four slots.
     pub required_passives: Vec<String>,
     pub target_gender: Option<Gender>,
     pub max_generations: u32,
     pub max_results: u32,
+    /// Cap on the passives a BRED pal may carry beyond the requested ones
+    /// (palcalc's `MaxBredIrrelevantPassives`, default 1). Only matters when
+    /// passives are requested.
+    pub max_irrelevant_passives: u8,
+    /// Minimum IVs the result must reach.
+    pub required_ivs: IvTarget,
+    /// How many caught pals a route may use (palcalc's `MaxWildPals`, default
+    /// 1). `None` is unlimited. Only matters when wild pals are on offer.
+    pub max_wild_pals: Option<u8>,
 }
 
 impl Default for BreedingSpec {
@@ -184,6 +279,9 @@ impl Default for BreedingSpec {
             target_gender: None,
             max_generations: 5,
             max_results: 5,
+            max_irrelevant_passives: 1,
+            required_ivs: IvTarget::default(),
+            max_wild_pals: Some(1),
         }
     }
 }
@@ -192,7 +290,7 @@ impl Default for BreedingSpec {
 /// gender (`DT_PalCombiUnique.ParentGenderA/B`) — e.g. CatMage + FoxMage yields a
 /// different child depending on which parent is male. Genders are stated relative
 /// to this row's own `parent_a`/`parent_b` order.
-#[derive(Debug, Clone, serde::Serialize)]
+#[derive(Debug, Clone, Serialize)]
 pub struct DirectResult {
     pub parent_a: String,
     pub parent_b: String,
@@ -227,7 +325,9 @@ impl ComboOutcome {
         fn ok(req: Option<Gender>, actual: Gender) -> bool {
             match req {
                 None => true,
-                Some(want) => matches!(actual, Gender::Wildcard | Gender::Unknown) || actual == want,
+                Some(want) => {
+                    matches!(actual, Gender::Wildcard | Gender::Unknown) || actual == want
+                }
             }
         }
         ok(self.parent_a_gender, gender_a) && ok(self.parent_b_gender, gender_b)
@@ -235,7 +335,7 @@ impl ComboOutcome {
 }
 
 /// `{"male": p, "female": q}` — serialized as a two-key object.
-#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+#[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct GenderProb {
     #[serde(default = "default_half")]
     pub male: f64,
@@ -247,7 +347,7 @@ fn default_half() -> f64 {
     0.5
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
 pub enum ComboType {
     Formula,

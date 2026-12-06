@@ -2,11 +2,16 @@
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import * as m from '$i18n/messages';
 	import type { BreedablePal, Chain, PlayerSummaryT } from '$lib/breeding/types';
+	import { defaultChainSettings, type ChainSettings, type PoolEntry } from '$lib/breeding/settings';
 	import PalPicker from './PalPicker.svelte';
 	import OwnerSelect from './OwnerSelect.svelte';
-	import PalSlot from './PalSlot.svelte';
+	import PoolEditor from './PoolEditor.svelte';
+	import ChainTargetFields from './ChainTargetFields.svelte';
+	import ChainEstimate from './ChainEstimate.svelte';
 	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
+	import { formatBreedingDuration } from '$lib/utils/breedingHelpers';
 
+	/** `estimate` is present for bred nodes once the solver has priced the step. */
 	interface NodeDetail {
 		id: string;
 		tribe: string;
@@ -17,6 +22,12 @@
 		isBred: boolean;
 		isTarget?: boolean;
 		stepIndex?: number;
+		estimate?: {
+			chance?: number;
+			expectedEggs?: number;
+			seconds?: number;
+			childGender?: string | null;
+		};
 	}
 
 	let {
@@ -38,26 +49,15 @@
 		chains,
 		activeChainIndex,
 		onactiveChainIndexChange,
-		chainTarget,
-		onchainTargetChange,
-		chainGender,
-		onchainGenderChange,
-		chainGens,
-		onchainGensChange,
-		chainMaxResults,
-		onchainMaxResultsChange,
-		selectedPool,
-		onaddToPool,
-		onremoveFromPool,
-		onsetPoolGender,
+		// Only read outside Direct Mode; Direct Mode never renders the chain controls.
+		settings = $bindable(defaultChainSettings()),
+		pool = $bindable([]),
 		players,
 		ownerUid,
 		onownerUidChange,
-		includeWild,
-		onincludeWildChange,
-		saveLoaded,
-		computing,
-		canRunChain,
+		saveLoaded = false,
+		computing = false,
+		canRunChain = false,
 		oncompute,
 		error,
 		palMap,
@@ -83,26 +83,14 @@
 		chains: Chain[];
 		activeChainIndex: number;
 		onactiveChainIndexChange?: (idx: number) => void;
-		chainTarget: string | null;
-		onchainTargetChange?: (t: string) => void;
-		chainGender: string | null;
-		onchainGenderChange?: (g: string | null) => void;
-		chainGens: number;
-		onchainGensChange?: (n: number) => void;
-		chainMaxResults: number;
-		onchainMaxResultsChange?: (n: number) => void;
-		selectedPool: { tribe: string; gender: string | null }[];
-		onaddToPool?: (tribe: string) => void;
-		onremoveFromPool?: (tribe: string) => void;
-		onsetPoolGender?: (tribe: string, gender: string | null) => void;
+		settings?: ChainSettings;
+		pool?: PoolEntry[];
 		players: PlayerSummaryT[];
 		ownerUid: string | null;
 		onownerUidChange?: (uid: string | null) => void;
-		includeWild: boolean;
-		onincludeWildChange?: (val: boolean) => void;
-		saveLoaded: boolean;
-		computing: boolean;
-		canRunChain: boolean;
+		saveLoaded?: boolean;
+		computing?: boolean;
+		canRunChain?: boolean;
 		oncompute?: () => void;
 		error: string | null;
 		palMap: Map<string, BreedablePal>;
@@ -110,6 +98,9 @@
 		selectedNode: NodeDetail | null;
 		pals?: BreedablePal[];
 	} = $props();
+
+	const label = 'text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase';
+	const section = 'border-surface-700/20 space-y-2.5 border-b px-3 py-3';
 </script>
 
 <div class="flex h-full flex-col overflow-y-auto">
@@ -149,17 +140,20 @@
 				<span class="text-surface-400 mb-1.5 block text-xs font-semibold tracking-wider uppercase">
 					{m.breeding_chains()} ({chains.length})
 				</span>
+				<!-- Cheapest first, so button 1 is the recommendation; the tooltip says how long. -->
 				<div class="flex flex-wrap gap-1">
-					{#each chains as chain, i}
+					{#each chains as chain, i (i)}
 						<button
 							class="rounded-sm px-2 py-1 text-xs font-medium transition-all {i === activeChainIndex
 								? 'bg-primary-500/15 text-primary-300 border-primary-500/40 border'
 								: 'text-surface-200 hover:bg-surface-800 border-surface-700/30 border'}"
 							onclick={() => onactiveChainIndexChange?.(i)}
-							title={m.breeding_gen_title({
+							title="{m.breeding_gen_title({
 								name: palMap.get(chain.target)?.display_name ?? chain.target,
 								n: chain.generations
-							})}
+							})}{chain.estimate_seconds !== undefined
+								? ` · ~${formatBreedingDuration(chain.estimate_seconds)}`
+								: ''}"
 						>
 							{i + 1}
 						</button>
@@ -169,12 +163,12 @@
 		{/if}
 
 		{#if mode === 'direct'}
-			<div class="border-surface-700/20 space-y-2.5 border-b px-3 py-3">
-				<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-					>{m.breeding_direct()}</span
-				>
+			<div class={section}>
+				<span class="text-surface-400 block text-xs font-semibold tracking-wider uppercase">
+					{m.breeding_direct()}
+				</span>
 				<div class="flex gap-1">
-					{#each ['forward', 'reverse', 'parents'] as sub}
+					{#each ['forward', 'reverse', 'parents'] as sub (sub)}
 						<button
 							class="rounded-sm px-2 py-1 text-xs font-medium transition-all {directSub === sub
 								? 'bg-surface-800 text-surface-50 border-surface-600/60 border'
@@ -192,29 +186,19 @@
 
 				{#if directSub !== 'parents'}
 					<div>
-						<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-							>{m.breeding_parent_a()}</span
-						>
+						<span class={label}>{m.breeding_parent_a()}</span>
 						<PalPicker {pals} value={parentA} onselect={(t) => onparentAChange?.(t)} />
 					</div>
 				{/if}
 				{#if directSub === 'forward'}
 					<div>
-						<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-							>{m.breeding_parent_b()}</span
-						>
-						<PalPicker
-							{pals}
-							value={parentB}
-							onselect={(t) => onparentBChange?.(t)}
-							exclude={parentA ? [parentA] : []}
-						/>
+						<span class={label}>{m.breeding_parent_b()}</span>
+						<!-- Same species twice is a real pairing in-game, so Parent A stays selectable. -->
+						<PalPicker {pals} value={parentB} onselect={(t) => onparentBChange?.(t)} />
 					</div>
 				{:else if directSub === 'reverse' || directSub === 'parents'}
 					<div>
-						<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-							>{m.breeding_target()}</span
-						>
+						<span class={label}>{m.breeding_target()}</span>
 						<PalPicker {pals} value={directTarget} onselect={(t) => ondirectTargetChange?.(t)} />
 					</div>
 				{/if}
@@ -233,115 +217,44 @@
 				{#if error}<p class="text-error-400 text-xs">{error}</p>{/if}
 			</div>
 		{:else}
-			<div class="border-surface-700/20 space-y-2.5 border-b px-3 py-3">
+			<div class={section}>
 				<span class="text-surface-400 block text-xs font-semibold tracking-wider uppercase">
 					{m.breeding_configuration()}
 				</span>
-				<div>
-					<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-						>{m.breeding_target()}</span
-					>
-					<PalPicker {pals} value={chainTarget} onselect={(t) => onchainTargetChange?.(t)} />
-				</div>
-				<div>
-					<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-						>{m.breeding_gender()}</span
-					>
-					<select
-						class="input w-full text-xs"
-						value={chainGender ?? ''}
-						onchange={(e) =>
-							onchainGenderChange?.((e.currentTarget as HTMLSelectElement).value || null)}
-					>
-						<option value="">{m.breeding_any_gender()}</option>
-						<option value="Male">{m.breeding_male()}</option>
-						<option value="Female">{m.breeding_female()}</option>
-					</select>
-				</div>
+				<ChainTargetFields bind:settings {pals} />
 				<div class="grid grid-cols-2 gap-2">
 					<div>
-						<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-							>{m.breeding_max_generations()}</span
-						>
+						<span class={label}>{m.breeding_max_generations()}</span>
 						<input
 							type="number"
 							min="1"
 							max="6"
 							class="input w-full text-xs"
-							value={chainGens}
-							oninput={(e) =>
-								onchainGensChange?.(parseInt((e.currentTarget as HTMLInputElement).value) || 4)}
+							bind:value={settings.generations}
 						/>
 					</div>
 					<div>
-						<span class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-							>{m.breeding_max_results()}</span
-						>
+						<span class={label}>{m.breeding_max_results()}</span>
 						<input
 							type="number"
 							min="1"
 							max="10"
 							class="input w-full text-xs"
-							value={chainMaxResults}
-							oninput={(e) =>
-								onchainMaxResultsChange?.(
-									parseInt((e.currentTarget as HTMLInputElement).value) || 5
-								)}
+							bind:value={settings.maxResults}
 						/>
 					</div>
 				</div>
 			</div>
 
-			<div class="border-surface-700/20 space-y-2.5 border-b px-3 py-3">
+			<div class={section}>
 				{#if mode === 'selection'}
 					<div>
 						<span
 							class="text-surface-400 mb-1.5 block text-xs font-semibold tracking-wider uppercase"
 						>
-							{m.breeding_pool()} ({selectedPool.length})
+							{m.breeding_pool()} ({pool.length})
 						</span>
-						<PalPicker
-							{pals}
-							placeholder={m.breeding_add_to_pool()}
-							onselect={(t) => onaddToPool?.(t)}
-							exclude={selectedPool.map((p) => p.tribe)}
-						/>
-						{#if selectedPool.length}
-							<div class="mt-1.5 flex flex-wrap gap-1">
-								{#each selectedPool as member}
-									<div
-										class="bg-surface-950/50 border-surface-700/30 flex items-center gap-1 rounded-sm border px-1.5 py-0.5"
-									>
-										<PalSlot
-											tribe={member.tribe}
-											display={palMap.get(member.tribe)?.display_name}
-											characterId={member.tribe}
-											size="sm"
-										/>
-										<select
-											class="text-surface-400 cursor-pointer bg-transparent text-[10px] outline-none"
-											value={member.gender ?? ''}
-											onchange={(e) =>
-												onsetPoolGender?.(
-													member.tribe,
-													(e.currentTarget as HTMLSelectElement).value || null
-												)}
-										>
-											<option value="">{m.breeding_any()}</option>
-											<option value="Male">{m.breeding_male_short()}</option>
-											<option value="Female">{m.breeding_female_short()}</option>
-										</select>
-										<button
-											class="text-surface-400 hover:text-error-400 transition-colors"
-											onclick={() => onremoveFromPool?.(member.tribe)}
-											title={m.breeding_remove()}
-										>
-											<Icon icon="tabler:x" size={10} />
-										</button>
-									</div>
-								{/each}
-							</div>
-						{/if}
+						<PoolEditor bind:pool {pals} {palMap} />
 					</div>
 				{:else if !saveLoaded}
 					<div class="text-surface-400 py-2 text-center text-xs italic">
@@ -350,17 +263,32 @@
 				{:else}
 					<div class="space-y-2.5">
 						<OwnerSelect {players} {ownerUid} onownerUidChange={(uid) => onownerUidChange?.(uid)} />
-						<div>
+						<div class="space-y-1.5">
 							<label class="text-surface-200 flex cursor-pointer items-center gap-2 text-xs">
 								<input
 									type="checkbox"
-									checked={includeWild}
-									onchange={(e) =>
-										onincludeWildChange?.((e.currentTarget as HTMLInputElement).checked)}
+									bind:checked={settings.includeWild}
 									class="accent-primary-500"
 								/>
 								{m.breeding_include_wild()}
 							</label>
+							{#if settings.includeWild}
+								<label class="flex items-center gap-2 text-xs">
+									<span class="text-surface-400">{m.breeding_max_wild()}</span>
+									<select
+										class="input flex-1 text-xs"
+										value={settings.maxWild === null ? 'any' : String(settings.maxWild)}
+										onchange={(e) =>
+											(settings.maxWild =
+												e.currentTarget.value === 'any' ? null : Number(e.currentTarget.value))}
+									>
+										{#each [1, 2, 3, 4] as n (n)}
+											<option value={String(n)}>{n}</option>
+										{/each}
+										<option value="any">{m.breeding_wild_unlimited()}</option>
+									</select>
+								</label>
+							{/if}
 						</div>
 					</div>
 				{/if}
@@ -376,17 +304,22 @@
 			</div>
 
 			{#if selectedNode}
-				<div class="border-surface-700/20 border-b px-3 py-3">
-					<span
-						class="text-surface-400 mb-1.5 block text-xs font-semibold tracking-wider uppercase"
-					>
+				<div class={section}>
+					<span class="text-surface-400 block text-xs font-semibold tracking-wider uppercase">
 						{m.breeding_node_details()}
 					</span>
-					<div class="space-y-1">
+					<div class="space-y-1.5">
 						<p class="text-surface-50 text-xs font-medium">{selectedNode.display}</p>
+						{#if selectedNode.estimate}
+							<ChainEstimate
+								seconds={selectedNode.estimate.seconds}
+								eggs={selectedNode.estimate.expectedEggs}
+								chance={selectedNode.estimate.chance ?? null}
+							/>
+						{/if}
 						{#if selectedNode.passives.length}
 							<div class="flex flex-wrap gap-1">
-								{#each selectedNode.passives as p}
+								{#each selectedNode.passives as p (p)}
 									<span class="chip px-1.5 py-0 text-[10px]">{passiveName(p)}</span>
 								{/each}
 							</div>

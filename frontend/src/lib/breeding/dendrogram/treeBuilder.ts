@@ -77,15 +77,30 @@ export function chainToTree(
 		if (parentA === parentB) {
 			parentB = deepCloneNode(parentB, leafCounter, cloneCounter++);
 		}
+		// The plan settles each parent's gender; a starting pal's own badge may still say "any".
+		if (!parentA.isBred && step.parent_a_gender) {
+			parentA = { ...parentA, gender: step.parent_a_gender };
+		}
+		if (!parentB.isBred && step.parent_b_gender) {
+			parentB = { ...parentB, gender: step.parent_b_gender };
+		}
+		const hasEstimate =
+			step.chance !== undefined ||
+			step.expected_eggs !== undefined ||
+			step.seconds !== undefined;
 		const node: TreeNode = {
 			id: `${step.child}#bred${i}`,
 			tribe: step.child,
 			display: pal?.display_name ?? step.child,
 			character_id: step.child,
-			gender: null,
+			// The gender this child has to be hatched as for the rest of the plan to work.
+			gender: step.child_gender ?? null,
 			passives: [...step.inherited_passives],
 			isBred: true,
 			stepIndex: i,
+			estimate: hasEstimate
+				? { chance: step.chance, expectedEggs: step.expected_eggs, seconds: step.seconds }
+				: undefined,
 			parents: [parentA, parentB]
 		};
 		bredNodes.set(i, node);

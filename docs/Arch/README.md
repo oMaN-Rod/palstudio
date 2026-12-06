@@ -22,6 +22,7 @@ see root `AGENTS.md`).
 | [networking-audit-2026-11-05.md](networking-audit-2026-11-05.md) | Dated audit of the networking work (then on `v1.5.x-install-networking`): findings, severity, fix status. |
 | [rebase-report-2026-11-08.md](rebase-report-2026-11-08.md) | Dated report of rebasing `v1.5.x` onto the networking line. |
 | [restructure-2026-12-06.md](restructure-2026-12-06.md) | The folder restructure: old → new path map, layout rules, what changed for the move, ignored files, build-speed work, rejected options, upstream cherry-picks, verification. |
+| [breeding-engine-2026-12-06.md](breeding-engine-2026-12-06.md) | The breeding calculator: palcalc-parity child-species rules, the effort-ranked solver, wire-format additions, what is deliberately not modeled. |
 | [tech-debt.md](tech-debt.md) | File-size budget + outlier table, clutter inventory, optimization roadmap. |
 
 ## Conventions

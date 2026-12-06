@@ -1,573 +1,668 @@
 //! The breeding-chain solver, shared by Selection Mode and Save Mode.
 //!
-//! Iterative working-set expansion: grow a frontier of reachable `PalRef`s one
-//! breeding generation at a time, breeding every compatible pair, keeping only
-//! the optimal ref per group. The load-bearing optimizations:
+//! Iterative working-set expansion: grow a frontier of reachable candidates one
+//! breeding generation at a time, breeding every compatible pair. Routes are
+//! compared by *estimated effort* — palcalc's model — not by step count, because
+//! the shortest tree is often not the fastest one.
+//!
+//! # What one breeding step costs
+//!
+//! The game rolls how many passives a child inherits, picks them from both
+//! parents' combined list, then rolls random additions. `prob::passives_exact`
+//! gives the odds of a child with exactly the wanted passives plus `k` unwanted
+//! ones. The solver emits one candidate per allowed `k` (capped by
+//! `max_irrelevant_passives`), each priced at "eggs until something at least
+//! this clean hatches". A wanted gender multiplies the eggs by `1 / p(gender)`.
+//! See `effort.rs` for how steps add up to a route's time.
+//!
+//! When no passives are requested, every egg of the right species is accepted
+//! (odds 1) — nothing is gained by pricing a cleaner child nobody asked for.
+//!
+//! # Keeping the search tractable
+//!
+//! The number of (species × wanted-passives × junk × IVs) groups grows fast,
+//! and every group can pair with every other. Three things bound the work:
 //!
 //! 1. **Reachability pruning** via the precomputed `MinBreedingSteps` map
-//!    ([`super::data::BreedingDB::reachable`]): a pair is bred only when the
+//!    ([`super::data::BreedingDB::reachable_idx`]): a pair is only bred when the
 //!    child can still reach the target within the remaining generation budget.
-//!    Without this the frontier explodes combinatorially.
-//! 2. **Effective-passives grouping**: refs are interchangeable when they share
-//!    species, gender, and the required-relevant subset of their passives.
-//!    Non-required passives collapse to one sentinel in the group key, so 50
-//!    Anubis with 50 different random passive sets occupy ONE group slot.
-//! 3. **Optimal-per-group keep**: fewest generations, then most required-passive
-//!    matches.
-//!
-//! Passive inheritance is modeled as *possibility*, not probability: a child
-//! "can have" passive P iff at least one parent has P (union, capped at 4
-//! slots). Bred children are Wildcard gender; a pair is compatible when at
-//! least one male and one female are present (wildcard counts as either).
+//! 2. **Effective-property grouping** ([`super::candidate::GroupKey`]):
+//!    candidates are interchangeable when they share species, gender, the
+//!    requested passives they carry, how many other slots they fill, and the IVs
+//!    they can pass on — and only the cheapest of a group is kept. So 50 Anubis
+//!    with 50 different unwanted passives occupy ONE group slot.
+//! 3. **Delta scheduling + a result ceiling**: a pair is only re-bred when one
+//!    of its candidates is new or just got cheaper, and once enough finished
+//!    routes are known, any child that already costs more than the worst of
+//!    them is skipped — it cannot be part of a better route, because effort
+//!    only ever accumulates down a chain.
 
 use std::collections::{BTreeSet, HashMap, HashSet};
 use std::sync::Arc;
 
-use super::data::BreedingDB;
-use super::model::{
-    BreedingSpec, BreedingStep, Chain, ChainSource, Gender, Origin, PalRef,
-};
-use super::sources::SourceAdapter;
+use super::candidate::{ChildTraits, GroupKey, PalRef, Passives};
+use super::chain::build_chain;
+use super::data::{BreedingDB, PairOutcome};
+use super::effort;
+use super::hash::FastBuild;
+use super::model::{BreedingSpec, Chain, ComboType, Gender, IvTarget, Origin};
+use super::prob::{self, MAX_PASSIVES};
+use super::sources::{SeedContext, SourceAdapter};
 
-/// Game hard cap; a child can hold at most 4 passives.
-const MAX_PASSIVES: usize = 4;
-/// Sentinel marking "one or more non-required passives present". Kept distinct
-/// from any real passive name (CamelCase IDs like "Legend", never NUL-prefixed).
-const OTHER: &str = "\u{0}other";
+/// A single step that averages more eggs than this is a dead end for anyone
+/// actually playing; dropping it keeps a hopeless search from eating memory.
+const MAX_EGGS_PER_STEP: f64 = 20_000.0;
 
-type GroupKey = (String, Gender, BTreeSet<String>);
+/// Safety valve on the frontier. It is normally a few hundred groups; this
+/// only bites on requests that ask for the moon (and costs those routes).
+const MAX_FRONTIER: usize = 4_000;
 
-struct WorkingSet {
-    /// Insertion order of group keys; makes which equivalent ref survives deterministic.
-    order: Vec<GroupKey>,
-    map: HashMap<GroupKey, Arc<PalRef>>,
+/// How many finished routes to keep in view for the result ceiling. More than
+/// `max_results`, because several of the cheapest ones can collapse into one
+/// at the end (same route, same passives) and the slack keeps the answer full.
+const CEILING_SLACK: usize = 4;
+
+/// What the search did, for diagnostics.
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, serde::Serialize)]
+pub struct SolveStats {
+    /// Expansion passes that found something new.
+    pub generations: u32,
+    /// Largest frontier the search held.
+    pub frontier_peak: usize,
+    /// Parent pairs that were actually bred.
+    pub pairs_bred: u64,
+    /// Finished routes found before trimming to `max_results`.
+    pub results_found: usize,
 }
 
-impl WorkingSet {
-    fn new() -> Self {
-        Self {
-            order: Vec::new(),
-            map: HashMap::new(),
-        }
-    }
-
-    /// Inserts `ref_pal` when it improves on its group's entry; true when the set changed.
-    fn merge(&mut self, ref_pal: Arc<PalRef>, required: &BTreeSet<String>) -> bool {
-        let key = group_key(&ref_pal, required);
-        match self.map.get(&key) {
-            None => {
-                self.order.push(key.clone());
-                self.map.insert(key, ref_pal);
-                true
-            }
-            Some(existing) => {
-                if is_better(&ref_pal, existing, required) {
-                    self.map.insert(key, ref_pal);
-                    true
-                } else {
-                    false
-                }
-            }
-        }
-    }
-
-    fn frontier(&self) -> Vec<Arc<PalRef>> {
-        self.order
-            .iter()
-            .filter_map(|k| self.map.get(k).cloned())
-            .collect()
-    }
-}
-
-/// Up to `spec.max_results` chains from `source` to `spec.target_pal`. Empty when
-/// unreachable within `spec.max_generations` or when no chain satisfies the
-/// required-passives / target-gender constraints.
+/// Up to `spec.max_results` chains from `source` to `spec.target_pal`, cheapest
+/// first. Empty when unreachable within `spec.max_generations`, or when no chain
+/// satisfies the passives / IVs / target-gender constraints.
 pub fn solve(db: &BreedingDB, source: &dyn SourceAdapter, spec: &BreedingSpec) -> Vec<Chain> {
-    let required: BTreeSet<String> = spec.required_passives.iter().cloned().collect();
+    solve_detailed(db, source, spec).0
+}
 
-    let initial: Vec<PalRef> = source
-        .initial_refs(db)
-        .into_iter()
-        .filter(|r| keep_seed(db, r, spec))
-        .collect();
-    let mut working = WorkingSet::new();
-    for ref_pal in initial {
-        working.merge(Arc::new(ref_pal), &required);
+/// [`solve`], plus what the search did.
+pub fn solve_detailed(
+    db: &BreedingDB,
+    source: &dyn SourceAdapter,
+    spec: &BreedingSpec,
+) -> (Vec<Chain>, SolveStats) {
+    // A pal has four passive slots, so asking for five can never be satisfied.
+    if spec.required_passives.len() > MAX_PASSIVES {
+        return (Vec::new(), SolveStats::default());
+    }
+    let Some(target) = db.index_of(&spec.target_pal) else {
+        return (Vec::new(), SolveStats::default());
+    };
+    let required = dedupe(&spec.required_passives);
+    Search::new(db, spec, target, required).run(source)
+}
+
+fn dedupe(names: &[String]) -> Vec<String> {
+    let mut out: Vec<String> = Vec::with_capacity(names.len());
+    for name in names {
+        if !out.contains(name) {
+            out.push(name.clone());
+        }
+    }
+    out
+}
+
+/// One finished route. Keyed by the result's traits AND the exact pair that
+/// makes it, so different parent pairs stay separate results instead of
+/// collapsing into one.
+#[derive(Debug, Clone, PartialEq, Eq, Hash)]
+struct ResultKey(GroupKey, usize, usize);
+
+/// A breeding pair with its parents' genders settled and priced.
+struct Pairing<'a> {
+    p1: &'a Arc<PalRef>,
+    p2: &'a Arc<PalRef>,
+    /// The gender each parent must have. `None` leaves the parent's own gender.
+    genders: [Option<Gender>; 2],
+    /// Seconds until both parents are in hand.
+    effort: f64,
+}
+
+struct Search<'a> {
+    db: &'a BreedingDB,
+    spec: &'a BreedingSpec,
+    target: u16,
+    required: Vec<String>,
+    /// Every requested passive present.
+    full_desired: u8,
+    /// Stats the result must inherit at or above the threshold.
+    wanted_ivs: u8,
+    iv_target: IvTarget,
+    /// Cheapest candidate per group.
+    working: HashMap<GroupKey, Arc<PalRef>, FastBuild>,
+    /// `working`'s keys in discovery order; keeps traversal deterministic.
+    order: Vec<GroupKey>,
+    results: HashMap<ResultKey, Arc<PalRef>, FastBuild>,
+    /// Cheapest result costs found so far, ascending, capped at
+    /// `max_results * CEILING_SLACK`. Its last entry is the ceiling.
+    result_costs: Vec<f64>,
+    /// Groups added or made cheaper since the last pass.
+    dirty: HashSet<GroupKey, FastBuild>,
+    seq: u32,
+    stats: SolveStats,
+}
+
+impl<'a> Search<'a> {
+    fn new(db: &'a BreedingDB, spec: &'a BreedingSpec, target: u16, required: Vec<String>) -> Self {
+        let iv_target = spec.required_ivs.normalized();
+        Self {
+            db,
+            spec,
+            target,
+            full_desired: full_mask(required.len()),
+            wanted_ivs: iv_target.mask(),
+            iv_target,
+            required,
+            working: HashMap::default(),
+            order: Vec::new(),
+            results: HashMap::default(),
+            result_costs: Vec::new(),
+            dirty: HashSet::default(),
+            seq: 0,
+            stats: SolveStats::default(),
+        }
     }
 
-    let mut target_refs: Vec<Arc<PalRef>> = Vec::new();
+    /// Worst cost still worth beating: until enough routes are known, anything.
+    #[inline]
+    fn ceiling(&self) -> f64 {
+        let limit = self.spec.max_results as usize * CEILING_SLACK;
+        if limit == 0 || self.result_costs.len() < limit {
+            f64::INFINITY
+        } else {
+            self.result_costs[limit - 1]
+        }
+    }
 
-    for gen in 0..spec.max_generations {
-        let frontier = working.frontier();
-        if frontier.is_empty() {
-            break;
+    fn note_result_cost(&mut self, cost: f64) {
+        let limit = self.spec.max_results as usize * CEILING_SLACK;
+        if limit == 0 || cost > self.ceiling() {
+            return;
+        }
+        self.result_costs.push(cost);
+        self.result_costs.sort_by(|a, b| a.partial_cmp(b).unwrap());
+        self.result_costs.truncate(limit);
+    }
+
+    fn next_seq(&mut self) -> u32 {
+        self.seq += 1;
+        self.seq
+    }
+
+    fn run(mut self, source: &dyn SourceAdapter) -> (Vec<Chain>, SolveStats) {
+        let mut ctx = SeedContext::new(self.db, &self.required, &self.iv_target);
+        let seeds = source.initial_refs(&mut ctx);
+        self.seq = ctx.created();
+        for seed in seeds {
+            // "Catch the target" is not a breeding route (palcalc skips it too).
+            if seed.species == self.target && seed.origin == Origin::Wild {
+                continue;
+            }
+            // A starting pal that can't lead to the target is dead weight.
+            if seed.species == self.target
+                || self.db.reachable_idx(
+                    seed.species,
+                    self.target,
+                    self.spec.max_generations as i64,
+                )
+            {
+                self.register(seed);
+            }
         }
 
-        let remaining_budget = (spec.max_generations as i64) - ((gen + 1) as i64);
-        let mut new_children: Vec<PalRef> = Vec::new();
-
-        // Symmetric product with i<=j dedup — unordered pairs including (a,a) self-breeds.
-        let n = frontier.len();
-        for i in 0..n {
-            for j in i..n {
-                let p1 = &frontier[i];
-                let p2 = &frontier[j];
-                if !gender_compatible(p1, p2) {
-                    continue;
+        for gen in 0..self.spec.max_generations {
+            let frontier: Vec<Arc<PalRef>> = self
+                .order
+                .iter()
+                .filter_map(|key| self.working.get(key).cloned())
+                .collect();
+            self.stats.frontier_peak = self.stats.frontier_peak.max(frontier.len());
+            // Only groups touched last pass pair with everything; a pair whose
+            // two candidates are both unchanged was already bred.
+            let mut touched = vec![false; frontier.len()];
+            let mut delta: Vec<usize> = Vec::new();
+            for (i, key) in self.order.iter().enumerate() {
+                if self.dirty.contains(key) {
+                    touched[i] = true;
+                    delta.push(i);
                 }
-                // A pair usually has one outcome, but a gender-gated unique pair has
-                // two, so branch on every outcome the parents' genders still admit.
-                for outcome in
-                    db.forward_gendered(&p1.species, p1.gender, &p2.species, p2.gender)
-                {
-                    if !db.reachable(&outcome.child, &spec.target_pal, remaining_budget) {
+            }
+            if delta.is_empty() {
+                break;
+            }
+            self.dirty.clear();
+            self.stats.generations = gen + 1;
+            let remaining = self.spec.max_generations as i64 - (gen + 1) as i64;
+            let generation = gen + 1;
+            for &d in &delta {
+                for j in 0..frontier.len() {
+                    // A touched candidate pairs with everything. The one pair to
+                    // skip is two touched candidates where `j` already covered it
+                    // as its own `d`, so each unordered pair is bred exactly once.
+                    if j < d && touched[j] {
                         continue;
                     }
-                    let inherited = inherit_passives(&p1.passives, &p2.passives);
-                    new_children.push(PalRef {
+                    self.expand(&frontier[d], &frontier[j], remaining, generation);
+                }
+            }
+            self.trim_frontier();
+        }
+        let stats = self.stats;
+        let chains = self.finish();
+        (chains, stats)
+    }
+
+    /// Breed one pair and register every useful child.
+    fn expand(&mut self, p1: &Arc<PalRef>, p2: &Arc<PalRef>, remaining: i64, generation: u32) {
+        // Two pals of a known same sex can't breed.
+        if p1.gender.is_concrete() && p1.gender == p2.gender {
+            return;
+        }
+        if let Some(max_wild) = self.spec.max_wild_pals {
+            if p1.wild_count + p2.wild_count > max_wild {
+                return;
+            }
+        }
+        let db = self.db;
+        let mut buffer = [PairOutcome {
+            child: 0,
+            gender_low: None,
+            gender_high: None,
+            combo_type: ComboType::Formula,
+        }; 2];
+        for outcome in db.forward_idx(p1.species, p2.species, &mut buffer) {
+            if !db.reachable_idx(outcome.child, self.target, remaining) {
+                continue;
+            }
+            // A pair usually has one outcome, but a gender-gated unique pair has
+            // two; only the assignment the recipe admits survives.
+            let Some(pairing) = self.resolve_genders(p1, p2, outcome) else {
+                continue;
+            };
+            // Even a perfect child costs its parents plus one egg plus one
+            // incubation, so a pair that already costs more than the worst
+            // route we're keeping can't improve the answer.
+            let floor =
+                pairing.effort + effort::SECONDS_PER_EGG + db.incubation_seconds(outcome.child);
+            if floor > self.ceiling() {
+                continue;
+            }
+            self.stats.pairs_bred += 1;
+
+            let iv_mask = p1.ivs | p2.ivs;
+            let p_iv = if iv_mask == 0 {
+                1.0
+            } else {
+                prob::ivs(p1.ivs, p2.ivs)
+            };
+            let desired = p1.passives.desired | p2.passives.desired;
+            let wanted = desired.count_ones() as usize;
+
+            if self.required.is_empty() {
+                // Nothing is asked of the passives, so every egg is accepted and
+                // there is nothing to gain from tracking the unwanted ones.
+                self.offer_child(
+                    &pairing,
+                    ChildTraits {
                         species: outcome.child,
-                        gender: Gender::Wildcard,
-                        passives: inherited,
-                        generation: gen + 1,
-                        parents: Some((Arc::clone(p1), Arc::clone(p2))),
-                        origin: Origin::Bred,
-                        provenance: Default::default(),
-                    });
+                        passives: Passives::default(),
+                        ivs: iv_mask,
+                        chance: p_iv,
+                    },
+                    generation,
+                );
+                continue;
+            }
+
+            // One candidate per allowed number of unwanted passives, each priced
+            // at the cumulative odds of hatching something at least this clean.
+            let pool = Passives::union_count(&p1.passives, &p2.passives);
+            let limit = MAX_PASSIVES.min(wanted + self.spec.max_irrelevant_passives as usize);
+            let mut cumulative = 0.0;
+            for total in wanted..=limit {
+                cumulative += prob::passives_exact(pool, wanted, total);
+                self.offer_child(
+                    &pairing,
+                    ChildTraits {
+                        species: outcome.child,
+                        passives: Passives::inherited(desired, (total - wanted) as u8),
+                        ivs: iv_mask,
+                        chance: cumulative * p_iv,
+                    },
+                    generation,
+                );
+            }
+        }
+    }
+
+    /// Pick the parent genders that cost the least overall. A bred or wild pal
+    /// can be either gender; asking for one multiplies its own eggs by
+    /// `1 / p(gender)`, and the cheaper assignment wins.
+    fn resolve_genders<'p>(
+        &self,
+        p1: &'p Arc<PalRef>,
+        p2: &'p Arc<PalRef>,
+        outcome: &PairOutcome,
+    ) -> Option<Pairing<'p>> {
+        let own = |g: Gender| g.is_concrete().then_some(g);
+        let (flex1, flex2) = (!p1.gender.is_concrete(), !p2.gender.is_concrete());
+        let demands: [[Option<Gender>; 2]; 2] = match (flex1, flex2) {
+            // Both flexible: try each way round.
+            (true, true) => [
+                [Some(Gender::Male), Some(Gender::Female)],
+                [Some(Gender::Female), Some(Gender::Male)],
+            ],
+            (true, false) => [[Some(p2.gender.opposite()), None], [None, None]],
+            (false, true) => [[None, Some(p1.gender.opposite())], [None, None]],
+            (false, false) => [[None, None], [None, None]],
+        };
+        let attempts = if flex1 && flex2 { 2 } else { 1 };
+        let mut best: Option<Pairing<'p>> = None;
+
+        for [demand1, demand2] in demands.into_iter().take(attempts) {
+            let (Some(effort1), Some(effort2)) = (p1.effort(demand1), p2.effort(demand2)) else {
+                continue;
+            };
+            let genders = [demand1.or(own(p1.gender)), demand2.or(own(p2.gender))];
+            // Breeding needs a male and a female. An unknown gender could be
+            // either, so it passes.
+            if genders[0].is_some() && genders[0] == genders[1] {
+                continue;
+            }
+            let low = genders[0].unwrap_or(Gender::Unknown);
+            let high = genders[1].unwrap_or(Gender::Unknown);
+            if !outcome.admits(low, high) {
+                continue;
+            }
+            let effort = effort::combine_parents(
+                effort1,
+                p1.is_bred().then_some(p1.incubation),
+                effort2,
+                p2.is_bred().then_some(p2.incubation),
+            );
+            if best.as_ref().is_none_or(|current| effort < current.effort) {
+                best = Some(Pairing {
+                    p1,
+                    p2,
+                    genders,
+                    effort,
+                });
+            }
+        }
+        best
+    }
+
+    /// Price one potential child and keep it if it beats what we have. Nothing
+    /// is allocated for a child that wouldn't improve anything.
+    fn offer_child(&mut self, pairing: &Pairing<'_>, traits: ChildTraits, generation: u32) {
+        let eggs = 1.0 / traits.chance;
+        if !eggs.is_finite() || eggs > MAX_EGGS_PER_STEP {
+            return;
+        }
+        let base_breedings = eggs.ceil() as u32;
+        let incubation = self.db.incubation_seconds(traits.species);
+        let effort_any = pairing.effort + effort::self_seconds(base_breedings, incubation);
+        let key = GroupKey {
+            species: traits.species,
+            gender: Gender::Wildcard,
+            desired: traits.passives.desired,
+            junk: traits.passives.junk_count(),
+            ivs: traits.ivs,
+        };
+        let improves_frontier = self
+            .working
+            .get(&key)
+            .is_none_or(|current| effort_any < current.base_effort());
+        let improves_result = self
+            .result_cost(
+                traits.species,
+                key.desired,
+                traits.ivs,
+                base_breedings,
+                pairing.effort,
+            )
+            .is_some_and(|cost| {
+                cost <= self.ceiling()
+                    && self
+                        .results
+                        .get(&ResultKey(
+                            key.clone(),
+                            Arc::as_ptr(pairing.p1) as usize,
+                            Arc::as_ptr(pairing.p2) as usize,
+                        ))
+                        .is_none_or(|current| {
+                            cost < current
+                                .effort(self.spec.target_gender)
+                                .unwrap_or(f64::INFINITY)
+                        })
+            });
+        if !improves_frontier && !improves_result {
+            return;
+        }
+
+        let child = PalRef::bred(
+            self.db,
+            traits,
+            pairing.effort,
+            (Arc::clone(pairing.p1), Arc::clone(pairing.p2)),
+            pairing.genders,
+            generation,
+            self.next_seq(),
+        );
+        if improves_frontier {
+            if self
+                .working
+                .insert(key.clone(), Arc::clone(&child))
+                .is_none()
+            {
+                self.order.push(key.clone());
+            }
+            self.dirty.insert(key.clone());
+        }
+        if improves_result {
+            if let Some(cost) = child.effort(self.spec.target_gender) {
+                self.note_result_cost(cost);
+            }
+            self.results.insert(
+                ResultKey(
+                    key,
+                    Arc::as_ptr(pairing.p1) as usize,
+                    Arc::as_ptr(pairing.p2) as usize,
+                ),
+                child,
+            );
+            self.stats.results_found += 1;
+        }
+    }
+
+    /// What a candidate costs as the finished result, or `None` when it isn't
+    /// one (wrong species, missing passives or IVs, can't be the wanted gender).
+    fn result_cost(
+        &self,
+        species: u16,
+        desired: u8,
+        iv_mask: u8,
+        base_breedings: u32,
+        parent_effort: f64,
+    ) -> Option<f64> {
+        if species != self.target
+            || desired != self.full_desired
+            || iv_mask & self.wanted_ivs != self.wanted_ivs
+        {
+            return None;
+        }
+        let prob = self.db.gender_probability_idx(species);
+        let p_gender = match self.spec.target_gender {
+            Some(Gender::Male) => prob.male,
+            Some(Gender::Female) => prob.female,
+            _ => 1.0,
+        };
+        (p_gender > 0.0).then(|| {
+            parent_effort
+                + effort::self_seconds(
+                    effort::eggs_for_gender(base_breedings, p_gender),
+                    self.db.incubation_seconds(species),
+                )
+        })
+    }
+
+    /// Register a starting pal. It may already be the answer.
+    fn register(&mut self, seed: Arc<PalRef>) {
+        let key = seed.group_key();
+        if self
+            .working
+            .get(&key)
+            .is_none_or(|cur| seed.base_effort() < cur.base_effort())
+        {
+            if self
+                .working
+                .insert(key.clone(), Arc::clone(&seed))
+                .is_none()
+            {
+                self.order.push(key.clone());
+            }
+            self.dirty.insert(key.clone());
+        }
+        // An owned or caught target with everything asked for IS the route; a
+        // starting pal costs no breeding, so its own effort is the whole cost.
+        if seed.species == self.target
+            && seed.passives.desired == self.full_desired
+            && seed.ivs & self.wanted_ivs == self.wanted_ivs
+        {
+            if let Some(cost) = seed.effort(self.spec.target_gender) {
+                let result_key = ResultKey(key, 0, 0);
+                let beats = self.results.get(&result_key).is_none_or(|cur| {
+                    cost < cur.effort(self.spec.target_gender).unwrap_or(f64::INFINITY)
+                });
+                if beats && cost <= self.ceiling() {
+                    self.note_result_cost(cost);
+                    self.results.insert(result_key, seed);
+                    self.stats.results_found += 1;
                 }
             }
         }
+    }
 
-        if new_children.is_empty() {
-            break;
+    /// Keep the frontier at `MAX_FRONTIER` by dropping its most expensive
+    /// groups. Only reached by requests that ask for the moon.
+    fn trim_frontier(&mut self) {
+        if self.working.len() <= MAX_FRONTIER {
+            return;
         }
-
-        let mut changed = false;
-        for ref_pal in new_children {
-            let is_target = ref_pal.species == spec.target_pal;
-            let arc = Arc::new(ref_pal);
-            if is_target {
-                target_refs.push(Arc::clone(&arc));
-            }
-            if working.merge(arc, &required) {
-                changed = true;
-            }
-        }
-        if !changed {
-            // Frontier stable: no ref improved. Further generations can't help.
-            break;
-        }
-    }
-
-    build_results(db, target_refs, &working, spec, &required)
-}
-
-fn group_key(ref_pal: &PalRef, required: &BTreeSet<String>) -> GroupKey {
-    (
-        ref_pal.species.clone(),
-        ref_pal.gender,
-        effective_passives(&ref_pal.passives, required),
-    )
-}
-
-fn effective_passives(passives: &BTreeSet<String>, required: &BTreeSet<String>) -> BTreeSet<String> {
-    let kept: BTreeSet<String> = passives.intersection(required).cloned().collect();
-    let has_extra = passives.difference(required).next().is_some();
-    if has_extra {
-        let mut out = kept;
-        out.insert(OTHER.to_string());
-        out
-    } else {
-        kept
-    }
-}
-
-fn is_better(a: &PalRef, b: &PalRef, required: &BTreeSet<String>) -> bool {
-    if a.generation != b.generation {
-        return a.generation < b.generation;
-    }
-    let a_match = a.passives.intersection(required).count();
-    let b_match = b.passives.intersection(required).count();
-    if a_match != b_match {
-        return a_match > b_match;
-    }
-    false
-}
-
-fn inherit_passives(a: &BTreeSet<String>, b: &BTreeSet<String>) -> BTreeSet<String> {
-    // a's passives first, then b's new ones. BTreeSet iterates sorted, so the 4-slot
-    // cap is deterministic. Only set membership matters downstream.
-    let mut combined: Vec<String> = Vec::with_capacity(a.len() + b.len());
-    for p in a {
-        combined.push(p.clone());
-    }
-    for p in b {
-        if !a.contains(p) {
-            combined.push(p.clone());
-        }
-    }
-    if combined.len() <= MAX_PASSIVES {
-        combined.into_iter().collect()
-    } else {
-        combined.into_iter().take(MAX_PASSIVES).collect()
-    }
-}
-
-fn gender_compatible(p1: &PalRef, p2: &PalRef) -> bool {
-    let (g1, g2) = (p1.gender, p2.gender);
-    if matches!(g1, Gender::Wildcard | Gender::Unknown)
-        || matches!(g2, Gender::Wildcard | Gender::Unknown)
-    {
-        return true;
-    }
-    (g1, g2) == (Gender::Male, Gender::Female) || (g1, g2) == (Gender::Female, Gender::Male)
-}
-
-fn gender_feasible(db: &BreedingDB, species: &str, target: Option<Gender>) -> bool {
-    let Some(target) = target else {
-        return true;
-    };
-    if matches!(target, Gender::Wildcard | Gender::Unknown) {
-        return true;
-    }
-    let prob = db.gender_probability(species);
-    match target {
-        Gender::Male => prob.male > 0.0,
-        Gender::Female => prob.female > 0.0,
-        _ => true,
-    }
-}
-
-fn keep_seed(db: &BreedingDB, ref_pal: &PalRef, spec: &BreedingSpec) -> bool {
-    if ref_pal.species == spec.target_pal {
-        return true;
-    }
-    db.reachable(
-        &ref_pal.species,
-        &spec.target_pal,
-        spec.max_generations as i64,
-    )
-}
-
-fn build_results(
-    db: &BreedingDB,
-    bred_targets: Vec<Arc<PalRef>>,
-    working: &WorkingSet,
-    spec: &BreedingSpec,
-    required: &BTreeSet<String>,
-) -> Vec<Chain> {
-    let mut candidates: Vec<Arc<PalRef>> = bred_targets;
-    // Include a target already in the seed pool (e.g. owned target that needs
-    // more passives bred onto it, or a 0-gen "you already have it" answer).
-    for ref_pal in working.map.values() {
-        if ref_pal.species != spec.target_pal {
-            continue;
-        }
-        if ref_pal.origin != Origin::Bred {
-            // bred ones already in `bred_targets`.
-            candidates.push(Arc::clone(ref_pal));
+        let mut kept: Vec<Arc<PalRef>> = self
+            .order
+            .iter()
+            .filter_map(|k| self.working.get(k).cloned())
+            .collect();
+        // Cheapest first; `seq` keeps equal-cost groups in discovery order.
+        kept.sort_by(|a, b| {
+            a.base_effort()
+                .partial_cmp(&b.base_effort())
+                .unwrap()
+                .then(a.seq.cmp(&b.seq))
+        });
+        kept.truncate(MAX_FRONTIER);
+        self.working.clear();
+        self.order.clear();
+        for ref_pal in kept {
+            let key = ref_pal.group_key();
+            self.working.insert(key.clone(), ref_pal);
+            self.order.push(key);
         }
     }
 
-    let mut qualifying: Vec<Arc<PalRef>> = candidates
-        .into_iter()
-        .filter(|r| {
-            if !required.is_empty() && !required.is_subset(&r.passives) {
-                return false;
-            }
-            if !gender_feasible(db, &r.species, spec.target_gender) {
-                return false;
-            }
-            true
-        })
-        .collect();
+    /// A request with no passives can finish with a result per parent pair. Cap
+    /// the pile before sorting it so a broad search stays cheap.
+    fn trim_results(&mut self) {
+        const MAX_RESULTS_KEPT: usize = 20_000;
+        if self.results.len() <= MAX_RESULTS_KEPT {
+            return;
+        }
+        let mut kept: Vec<(ResultKey, Arc<PalRef>)> = self.results.drain().collect();
+        kept.sort_by(|(_, a), (_, b)| {
+            let cost = |r: &PalRef| r.effort(self.spec.target_gender).unwrap_or(f64::INFINITY);
+            cost(a)
+                .partial_cmp(&cost(b))
+                .unwrap()
+                .then(a.seq.cmp(&b.seq))
+        });
+        kept.truncate(MAX_RESULTS_KEPT / 4);
+        self.results = kept.into_iter().collect();
+    }
 
-    // Rank: fewest generations, then most required matches, then fewest total.
-    qualifying.sort_by(|a, b| {
-        a.generation
-            .cmp(&b.generation)
-            .then_with(|| {
-                let am = a.passives.intersection(required).count();
-                let bm = b.passives.intersection(required).count();
-                bm.cmp(&am)
+    /// Rank every finished route and emit up to `max_results` distinct ones.
+    fn finish(mut self) -> Vec<Chain> {
+        self.trim_results();
+        let mut ranked: Vec<Arc<PalRef>> = self.results.into_values().collect();
+        let cost = |r: &PalRef| r.effort(self.spec.target_gender).unwrap_or(f64::INFINITY);
+        let route = |r: &PalRef| {
+            r.parents.as_ref().map_or((0, 0, r.seq), |(a, b)| {
+                (a.seq.min(b.seq), a.seq.max(b.seq), r.seq)
             })
-            .then_with(|| a.passives.len().cmp(&b.passives.len()))
-    });
+        };
+        ranked.sort_by(|a, b| {
+            cost(a)
+                .partial_cmp(&cost(b))
+                .unwrap()
+                .then(a.generation.cmp(&b.generation))
+                .then(a.base_breedings.cmp(&b.base_breedings))
+                .then(route(a).cmp(&route(b)))
+        });
 
-    let mut chains: Vec<Chain> = Vec::new();
-    let mut seen_sigs: HashSet<(String, BTreeSet<(String, String, String)>, BTreeSet<String>)> =
-        HashSet::new();
-    for ref_pal in qualifying {
-        let chain = build_chain(db, &ref_pal, spec, required);
-        let sig = chain_signature(&chain);
-        if !seen_sigs.insert(sig) {
-            continue;
+        let mut seen: HashSet<ChainSignature> = HashSet::new();
+        let mut chains = Vec::new();
+        for ref_pal in ranked {
+            if chains.len() >= self.spec.max_results as usize {
+                break;
+            }
+            let chain = build_chain(self.db, &ref_pal, self.spec, &self.required);
+            // Breeding a target you already have just to make another one is
+            // noise — unless something was asked of the child (a passive, or
+            // IVs it can only get by inheriting).
+            if self.required.is_empty() && self.wanted_ivs == 0 && is_pointless_self_breed(&chain) {
+                continue;
+            }
+            if seen.insert(signature(&chain)) {
+                chains.push(chain);
+            }
         }
-        if is_degenerate_self_breed(&chain) {
-            continue;
-        }
-        chains.push(chain);
-        if chains.len() >= spec.max_results as usize {
-            break;
-        }
+        chains
     }
-    chains
 }
 
-fn chain_signature(chain: &Chain) -> (String, BTreeSet<(String, String, String)>, BTreeSet<String>) {
+fn full_mask(len: usize) -> u8 {
+    if len >= 8 {
+        u8::MAX
+    } else {
+        (1u16 << len) as u8 - 1
+    }
+}
+
+type ChainSignature = (BTreeSet<(String, String, String)>, Vec<String>);
+
+fn signature(chain: &Chain) -> ChainSignature {
     let edges: BTreeSet<(String, String, String)> = chain
         .steps
         .iter()
         .map(|s| (s.parent_a.clone(), s.parent_b.clone(), s.child.clone()))
         .collect();
-    let final_passives: BTreeSet<String> = chain.final_passives.iter().cloned().collect();
-    (chain.target.clone(), edges, final_passives)
+    (edges, chain.final_passives.clone())
 }
 
-fn is_degenerate_self_breed(chain: &Chain) -> bool {
-    if chain.steps.is_empty() {
-        return false;
-    }
-    chain.steps.iter().all(|s| {
-        s.parent_a == chain.target && s.parent_b == chain.target && s.child == chain.target
-    })
-}
-
-fn build_chain(
-    db: &BreedingDB,
-    final_ref: &Arc<PalRef>,
-    spec: &BreedingSpec,
-    required: &BTreeSet<String>,
-) -> Chain {
-    let mut steps: Vec<BreedingStep> = Vec::new();
-    let mut sources: Vec<ChainSource> = Vec::new();
-    let mut visited: HashSet<usize> = HashSet::new();
-    // Arc-ptr → lineage index, so steps can reference their exact parents.
-    let mut source_idx: HashMap<usize, usize> = HashMap::new();
-    let mut step_idx: HashMap<usize, usize> = HashMap::new();
-    flatten(
-        db,
-        final_ref,
-        &mut steps,
-        &mut sources,
-        &mut visited,
-        &mut source_idx,
-        &mut step_idx,
-    );
-
-    let matched: Vec<String> = final_ref
-        .passives
-        .intersection(required)
-        .cloned()
-        .collect();
-
-    Chain {
-        target: spec.target_pal.clone(),
-        generations: final_ref.generation,
-        steps,
-        final_passives: final_ref.passives.iter().cloned().collect(),
-        sources,
-        gender_feasible: gender_feasible(db, &final_ref.species, spec.target_gender),
-        matched_passives: matched,
-    }
-}
-
-fn flatten(
-    db: &BreedingDB,
-    ref_pal: &Arc<PalRef>,
-    steps: &mut Vec<BreedingStep>,
-    sources: &mut Vec<ChainSource>,
-    visited: &mut HashSet<usize>,
-    source_idx: &mut HashMap<usize, usize>,
-    step_idx: &mut HashMap<usize, usize>,
-) {
-    // Identity by shared allocation (Arc pointer).
-    let id = Arc::as_ptr(ref_pal) as *const PalRef as usize;
-    if !visited.insert(id) {
-        return;
-    }
-
-    if ref_pal.is_source() {
-        let p = &ref_pal.provenance;
-        let this_idx = sources.len();
-        sources.push(ChainSource {
-            source_type: ref_pal.origin.as_str().to_string(),
-            pal: ref_pal.species.clone(),
-            display: db.display_name(&ref_pal.species),
-            gender: ref_pal.gender.as_value().to_string(),
-            passives: ref_pal.passives.iter().cloned().collect(),
-            instance_id: p.instance_id.clone(),
-            nickname: p.nickname.clone(),
-            level: p.level.clone(),
-            owner_uid: p.owner_uid.clone(),
-            raw_character_id: p.raw_character_id.clone(),
-        });
-        source_idx.insert(id, this_idx);
-        return;
-    }
-
-    let (p1, p2) = ref_pal.parents.as_ref().expect("bred ref has parents");
-    flatten(db, p1, steps, sources, visited, source_idx, step_idx);
-    flatten(db, p2, steps, sources, visited, source_idx, step_idx);
-
-    // A parent is either a prior bred step (already appended — post-order guarantees
-    // the earlier index) or a source leaf.
-    let parent_ref = |p: &Arc<PalRef>| {
-        let pid = Arc::as_ptr(p) as *const PalRef as usize;
-        if let Some(i) = step_idx.get(&pid) {
-            return (Some(*i), None);
-        }
-        if let Some(i) = source_idx.get(&pid) {
-            return (None, Some(*i));
-        }
-        (None, None)
-    };
-    let (a_step, a_source) = parent_ref(p1);
-    let (b_step, b_source) = parent_ref(p2);
-
-    let this_idx = steps.len();
-    steps.push(BreedingStep {
-        parent_a: p1.species.clone(),
-        parent_b: p2.species.clone(),
-        child: ref_pal.species.clone(),
-        inherited_passives: ref_pal.passives.iter().cloned().collect(),
-        // Per-step feasibility uses target=None (always true) — the real
-        // feasibility check is on the final ref in build_results.
-        gender_feasible: true,
-        parent_a_step: a_step,
-        parent_b_step: b_step,
-        parent_a_source: a_source,
-        parent_b_source: b_source,
-    });
-    step_idx.insert(id, this_idx);
+/// Every step is the target bred with itself.
+fn is_pointless_self_breed(chain: &Chain) -> bool {
+    !chain.steps.is_empty()
+        && chain.steps.iter().all(|s| {
+            s.parent_a == chain.target && s.parent_b == chain.target && s.child == chain.target
+        })
 }
 
 #[cfg(test)]
-mod tests {
-    use super::*;
-    use crate::breeding::data::BreedingDB;
-    use crate::breeding::sources::{OwnedSource, SelectedSource};
-    use crate::gamedata::GameData;
-
-    fn load_repo_db() -> BreedingDB {
-        let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data/json");
-        let gd = GameData::load(&dir).expect("game data loads");
-        BreedingDB::from_game_data(&gd).expect("breeding db builds")
-    }
-
-    #[test]
-    fn solve_selection_finds_direct_child_chain() {
-        let db = load_repo_db();
-        // Alpaca + Alpaca → Alpaca, so targeting Alpaca with 0 required passives
-        // must yield at least a 1-gen chain.
-        let source = SelectedSource::new(vec![crate::breeding::sources::SelectedPalInput {
-            species: "Alpaca".to_string(),
-            gender: None,
-            passives: vec![],
-        }]);
-        let spec = BreedingSpec {
-            target_pal: "Alpaca".to_string(),
-            required_passives: vec![],
-            target_gender: None,
-            max_generations: 2,
-            max_results: 5,
-        };
-        let chains = solve(&db, &source, &spec);
-        assert!(!chains.is_empty(), "should find at least the self-breed chain");
-    }
-
-    #[test]
-    fn solve_owned_source_empty_when_no_pals() {
-        let db = load_repo_db();
-        let source = OwnedSource::new(vec![]);
-        let spec = BreedingSpec {
-            target_pal: "Anubis".to_string(),
-            ..Default::default()
-        };
-        let chains = solve(&db, &source, &spec);
-        assert!(chains.is_empty(), "no owned pals → no chains");
-    }
-
-    #[test]
-    fn inherit_passives_caps_at_four() {
-        let a: BTreeSet<String> = ["a", "b", "c"].iter().map(|s| s.to_string()).collect();
-        let b: BTreeSet<String> = ["d", "e"].iter().map(|s| s.to_string()).collect();
-        let out = inherit_passives(&a, &b);
-        assert_eq!(out.len(), MAX_PASSIVES);
-    }
-
-    /// Exactly one of *step/*source is set per parent, step refs point at an earlier
-    /// step, source refs are in bounds. The frontend dendrogram relies on this to
-    /// render correct lineage (a tribe can be both bred and a source in one chain).
-    #[test]
-    fn chain_steps_have_resolvable_parent_lineage() {
-        let db = load_repo_db();
-        // A pool of common, mutually-breeding species ensures multi-gen chains exist;
-        // the distance map is a graph metric and can't be reached by self-breeding.
-        let species = ["Anubis", "Foxparks", "Alpaca", "Chikipi"];
-        let source = SelectedSource::new(
-            species
-                .iter()
-                .map(|s| crate::breeding::sources::SelectedPalInput {
-                    species: s.to_string(),
-                    gender: None,
-                    passives: vec![],
-                })
-                .collect(),
-        );
-
-        // Scan targets for one solved with a ≥2-generation chain, which exercises
-        // bred-parent lineage refs.
-        let mut checked_chains: Option<Vec<Chain>> = None;
-        let mut saw_bred_parent = false;
-        for tribe in db.breedable_tribes() {
-            let spec = BreedingSpec {
-                target_pal: tribe.clone(),
-                required_passives: vec![],
-                target_gender: None,
-                max_generations: 5,
-                max_results: 1,
-            };
-            let chains = solve(&db, &source, &spec);
-            if chains.is_empty() || chains[0].generations < 2 {
-                continue;
-            }
-            let chain = &chains[0];
-            let mut local_bred = false;
-            for (i, step) in chain.steps.iter().enumerate() {
-                for (step_ref, source_ref) in [
-                    (step.parent_a_step, step.parent_a_source),
-                    (step.parent_b_step, step.parent_b_source),
-                ] {
-                    assert_eq!(
-                        step_ref.is_some() as u8 + source_ref.is_some() as u8,
-                        1,
-                        "exactly one lineage ref per parent (step {i})"
-                    );
-                    if let Some(si) = step_ref {
-                        assert!(
-                            si < i,
-                            "bred parent must be an earlier step (step {i} → {si})"
-                        );
-                        local_bred = true;
-                    }
-                    if let Some(si) = source_ref {
-                        assert!(
-                            si < chain.sources.len(),
-                            "source ref in bounds (step {i} → {si})"
-                        );
-                    }
-                }
-            }
-            checked_chains = Some(chains);
-            saw_bred_parent = local_bred;
-            if saw_bred_parent {
-                break;
-            }
-        }
-        assert!(
-            checked_chains.is_some(),
-            "expected some target to yield a multi-generational chain"
-        );
-        assert!(saw_bred_parent, "a multi-gen chain must contain a bred parent ref");
-    }
-}
+mod tests;

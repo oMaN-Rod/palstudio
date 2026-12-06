@@ -2,15 +2,21 @@
 //! lookup indexes the rest of the engine needs.
 //!
 //! `child_to_parents_formula` is keyed child→[parent pairs]; it is inverted once
-//! into `pair_to_child` for O(1) "A+B → ?" lookups. Unique combos overwrite
-//! formula results, mirroring the game's `DT_PalCombiUnique` precedence.
+//! into `pair_formula` for O(1) "A+B → ?" lookups. Unique combos take precedence
+//! over formula results, mirroring the game's `DT_PalCombiUnique` precedence.
+//!
+//! Every species gets a dense `u16` index so the solver's hot path (tens of
+//! thousands of pair lookups per generation) never hashes a species name.
 
 use std::collections::HashMap;
+use std::sync::Arc;
 
 use serde::Deserialize;
 
 use crate::gamedata::GameData;
 
+use super::effort;
+use super::hash::FastBuild;
 use super::model::{ComboOutcome, ComboType, DirectResult, Gender, GenderProb};
 use super::BreedingError;
 
@@ -142,7 +148,10 @@ fn same_gate(x: &ParentPair, y: &ParentPair) -> bool {
             (p.parent_a.clone(), p.parent_a_gender),
             (p.parent_b.clone(), p.parent_b_gender),
         ];
-        sides.sort_by(|l, r| l.0.cmp(&r.0).then(format!("{:?}", l.1).cmp(&format!("{:?}", r.1))));
+        sides.sort_by(|l, r| {
+            l.0.cmp(&r.0)
+                .then_with(|| format!("{:?}", l.1).cmp(&format!("{:?}", r.1)))
+        });
         sides
     };
     norm(x) == norm(y)
@@ -154,28 +163,67 @@ fn push_pair(bucket: &mut Vec<ParentPair>, pair: ParentPair) {
     }
 }
 
+/// One thing a pair can produce. Genders are stated relative to the pair's
+/// `(low, high)` index order; `forward_idx` flips them for the other order.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct PairOutcome {
+    pub child: u16,
+    pub gender_low: Option<Gender>,
+    pub gender_high: Option<Gender>,
+    pub combo_type: ComboType,
+}
+
+impl PairOutcome {
+    /// `Wildcard`/`Unknown` count as "could be either", so an unresolved pal
+    /// keeps every branch alive.
+    pub fn admits(&self, gender_low: Gender, gender_high: Gender) -> bool {
+        fn ok(req: Option<Gender>, actual: Gender) -> bool {
+            match req {
+                None => true,
+                Some(want) => {
+                    matches!(actual, Gender::Wildcard | Gender::Unknown) || actual == want
+                }
+            }
+        }
+        ok(self.gender_low, gender_low) && ok(self.gender_high, gender_high)
+    }
+}
+
+/// Everything the solver and the UI need to know about one species, by index.
+#[derive(Debug, Clone)]
+struct SpeciesFacts {
+    rarity: Option<i64>,
+    male: f64,
+    female: f64,
+    display: String,
+    /// Seconds this species' egg sits in an incubator.
+    incubation: f64,
+    /// Rough seconds to catch one in the wild.
+    catch: f64,
+}
+
 pub struct BreedingDB {
     pal_info: HashMap<String, PalInfo>,
+    /// Species id → dense index.
+    index: HashMap<Arc<str>, u16>,
+    species: Vec<Arc<str>>,
+    facts: Vec<SpeciesFacts>,
     /// `unique_combos` reindexed by child, for `is_unique_combo`.
     child_to_parents_unique: HashMap<String, Vec<RawPair>>,
-    display_names: HashMap<String, String>,
-    gender_prob: HashMap<String, GenderProb>,
     /// Sorted-(a,b) → the formula child. One entry per pair.
-    pair_formula: HashMap<(String, String), String>,
+    pair_formula: HashMap<(u16, u16), u16, FastBuild>,
     /// Sorted-(a,b) → every unique combo for that pair. Usually one, but a
     /// gender-gated pair has one entry per gender assignment, so this cannot
     /// collapse to a single child the way a plain map would.
-    pair_unique: HashMap<(String, String), Vec<ParentPair2Child>>,
+    pair_unique: HashMap<(u16, u16), Vec<PairOutcome>, FastBuild>,
     /// child → deduped parent pairs (unique-first, then formula).
     child_to_parents_merged: HashMap<String, Vec<ParentPair>>,
-    min_steps: HashMap<String, HashMap<String, i64>>,
+    /// `[from][to]` → fewest breeding steps; `UNREACHABLE` when there is no path.
+    min_steps: Vec<Vec<i16>>,
 }
 
-#[derive(Debug, Clone)]
-struct ParentPair2Child {
-    pair: ParentPair,
-    child: String,
-}
+/// palcalc's `NotReachableBreedingSteps` sentinel, as shipped in the distance map.
+pub const UNREACHABLE: i64 = 10000;
 
 impl BreedingDB {
     /// Keys in `GameData`: `breeding`, `breeding_meta`, `breeding_distance`.
@@ -192,38 +240,91 @@ impl BreedingDB {
 
         let breeding_file: BreedingFile = serde_json::from_value(breeding.clone())?;
         let meta_file: MetaFile = serde_json::from_value(meta.clone())?;
-        let min_steps: HashMap<String, HashMap<String, i64>> =
+        let min_steps_raw: HashMap<String, HashMap<String, i64>> =
             serde_json::from_value(distance.clone())?;
 
-        let mut pair_formula: HashMap<(String, String), String> = HashMap::new();
+        // Ordinal species order keeps the indices stable across runs, which keeps
+        // the solver's output deterministic.
+        let species: Vec<Arc<str>> = {
+            let mut names: Vec<String> = breeding_file.pal_info.keys().cloned().collect();
+            names.sort();
+            names.into_iter().map(Arc::<str>::from).collect()
+        };
+        let index: HashMap<Arc<str>, u16> = species
+            .iter()
+            .enumerate()
+            .map(|(i, s)| (Arc::clone(s), i as u16))
+            .collect();
+        let n = species.len();
+        let facts: Vec<SpeciesFacts> = species
+            .iter()
+            .map(|s| {
+                let info = &breeding_file.pal_info[s.as_ref()];
+                let prob = meta_file
+                    .gender_prob
+                    .get(s.as_ref())
+                    .cloned()
+                    .unwrap_or_default();
+                let display = meta_file
+                    .display_names
+                    .get(s.as_ref())
+                    .cloned()
+                    .or_else(|| info.name.clone())
+                    .unwrap_or_else(|| s.to_string());
+                SpeciesFacts {
+                    rarity: info.rarity,
+                    male: prob.male,
+                    female: prob.female,
+                    display,
+                    incubation: effort::incubation_seconds(info.rarity),
+                    catch: effort::catch_seconds(info.rarity),
+                }
+            })
+            .collect();
+
+        let idx = |name: &str| index.get(name).copied();
+        // Rows naming a species outside `pal_info` can't be reached anyway; the
+        // distance map only covers indexed species, so drop them up front.
+        let mut pair_formula: HashMap<(u16, u16), u16, FastBuild> = HashMap::default();
         for (child, pairs) in &breeding_file.child_to_parents_formula {
+            let Some(child_idx) = idx(child) else {
+                continue;
+            };
             for pair in pairs {
-                pair_formula.insert(pair_key(&pair.parent_a, &pair.parent_b), child.clone());
+                if let (Some(a), Some(b)) = (idx(&pair.parent_a), idx(&pair.parent_b)) {
+                    let key = if a <= b { (a, b) } else { (b, a) };
+                    pair_formula.insert(key, child_idx);
+                }
             }
         }
 
         // Unique combos are collected per pair rather than overwriting, so a
-        // gender-gated pair keeps both of its children.
-        let mut pair_unique: HashMap<(String, String), Vec<ParentPair2Child>> = HashMap::new();
+        // gender-gated pair keeps both of its children. The generator already
+        // orders each row's parents to match `(low, high)`; sort defensively.
+        let mut pair_unique: HashMap<(u16, u16), Vec<PairOutcome>, FastBuild> = HashMap::default();
         for combo in &breeding_file.unique_combos {
-            let entry = ParentPair2Child {
-                pair: ParentPair {
-                    parent_a: combo.parent_a.clone(),
-                    parent_b: combo.parent_b.clone(),
-                    parent_a_gender: parse_gender(&combo.parent_a_gender),
-                    parent_b_gender: parse_gender(&combo.parent_b_gender),
-                    combo_type: ComboType::Unique,
-                },
-                child: combo.child.clone(),
+            let (Some(mut a), Some(mut b), Some(child)) = (
+                idx(&combo.parent_a),
+                idx(&combo.parent_b),
+                idx(&combo.child),
+            ) else {
+                continue;
             };
-            let bucket = pair_unique
-                .entry(pair_key(&combo.parent_a, &combo.parent_b))
-                .or_default();
-            if !bucket
-                .iter()
-                .any(|e| e.child == entry.child && same_gate(&e.pair, &entry.pair))
-            {
-                bucket.push(entry);
+            let mut gender_a = parse_gender(&combo.parent_a_gender);
+            let mut gender_b = parse_gender(&combo.parent_b_gender);
+            if a > b {
+                std::mem::swap(&mut a, &mut b);
+                std::mem::swap(&mut gender_a, &mut gender_b);
+            }
+            let outcome = PairOutcome {
+                child,
+                gender_low: gender_a,
+                gender_high: gender_b,
+                combo_type: ComboType::Unique,
+            };
+            let bucket = pair_unique.entry((a, b)).or_default();
+            if !bucket.contains(&outcome) {
+                bucket.push(outcome);
             }
         }
 
@@ -243,11 +344,29 @@ impl BreedingDB {
             }
         }
 
+        // Dense distance rows. A species the map doesn't mention is unreachable
+        // from everywhere but itself.
+        let mut min_steps: Vec<Vec<i16>> = vec![vec![UNREACHABLE as i16; n]; n];
+        for (from, row) in &min_steps_raw {
+            let Some(from_idx) = idx(from) else {
+                continue;
+            };
+            for (to, steps) in row {
+                if let Some(to_idx) = idx(to) {
+                    min_steps[from_idx as usize][to_idx as usize] = *steps as i16;
+                }
+            }
+        }
+        for (i, row) in min_steps.iter_mut().enumerate() {
+            row[i] = 0;
+        }
+
         Ok(Self {
             pal_info: breeding_file.pal_info,
+            index,
+            species,
+            facts,
             child_to_parents_unique: breeding_file.child_to_parents_unique,
-            display_names: meta_file.display_names,
-            gender_prob: meta_file.gender_prob,
             pair_formula,
             pair_unique,
             child_to_parents_merged: merged,
@@ -255,55 +374,99 @@ impl BreedingDB {
         })
     }
 
+    /// Dense index for a species id, or `None` when it isn't in `pal_info`.
+    pub fn index_of(&self, species: &str) -> Option<u16> {
+        self.index.get(species).copied()
+    }
+
+    pub fn species(&self, idx: u16) -> &str {
+        &self.species[idx as usize]
+    }
+
+    /// Every known species with its index, in index order.
+    pub fn all_species(&self) -> impl Iterator<Item = (u16, &str)> {
+        self.species
+            .iter()
+            .enumerate()
+            .map(|(i, name)| (i as u16, name.as_ref()))
+    }
+
     /// Every child a pair can produce, with the gender gate (if any) that
-    /// selects it. Genders are stated relative to the queried `parent_a`/
-    /// `parent_b` order.
+    /// selects it. Genders are stated relative to the queried `(a, b)` order.
+    /// Writes at most two outcomes into `out` and returns the filled slice.
     ///
     /// Precedence mirrors the game:
-    /// 1. **Same species breeds true.** Two pals of one species always yield
-    ///    that species. This is not in the combo tables — the rank formula
-    ///    would otherwise hand back a rank-neighbour for the elemental
-    ///    variants, and nothing at all for `IgnoreCombi` legendaries.
-    /// 2. `DT_PalCombiUnique` entries for the pair.
-    /// 3. The rank formula.
-    pub fn forward_all(&self, parent_a: &str, parent_b: &str) -> Vec<ComboOutcome> {
-        if parent_a == parent_b {
-            return vec![ComboOutcome {
-                child: parent_a.to_string(),
-                parent_a_gender: None,
-                parent_b_gender: None,
-                combo_type: ComboType::Formula,
-            }];
-        }
-        let key = pair_key(parent_a, parent_b);
-        if let Some(entries) = self.pair_unique.get(&key) {
-            let mut out = Vec::with_capacity(entries.len());
-            for entry in entries {
-                let Some(oriented) = entry.pair.oriented(parent_a) else {
-                    continue;
+    /// 1. `DT_PalCombiUnique` entries for the pair.
+    /// 2. The rank formula.
+    ///
+    /// Self-pairs are ordinary table rows: the generator runs them through the
+    /// same recipe → rank path, which is why `KingWhale + KingWhale` gives
+    /// DomeArmorDragon rather than KingWhale. A pair with no row (an unreleased
+    /// placeholder) has no outcome — we don't invent "breeds true" for it.
+    pub fn forward_idx<'a>(
+        &self,
+        a: u16,
+        b: u16,
+        out: &'a mut [PairOutcome; 2],
+    ) -> &'a [PairOutcome] {
+        let (lo, hi, flip) = if a <= b { (a, b, false) } else { (b, a, true) };
+        if let Some(entries) = self.pair_unique.get(&(lo, hi)) {
+            let count = entries.len().min(out.len());
+            for (slot, entry) in out.iter_mut().zip(entries.iter()) {
+                *slot = if flip {
+                    PairOutcome {
+                        child: entry.child,
+                        gender_low: entry.gender_high,
+                        gender_high: entry.gender_low,
+                        combo_type: entry.combo_type,
+                    }
+                } else {
+                    *entry
                 };
-                out.push(ComboOutcome {
-                    child: entry.child.clone(),
-                    parent_a_gender: oriented.parent_a_gender,
-                    parent_b_gender: oriented.parent_b_gender,
-                    combo_type: ComboType::Unique,
-                });
             }
-            if !out.is_empty() {
-                return out;
-            }
+            return &out[..count];
         }
-        self.pair_formula
-            .get(&key)
-            .map(|child| {
-                vec![ComboOutcome {
-                    child: child.clone(),
-                    parent_a_gender: None,
-                    parent_b_gender: None,
-                    combo_type: ComboType::Formula,
-                }]
+        if let Some(child) = self.pair_formula.get(&(lo, hi)) {
+            out[0] = PairOutcome {
+                child: *child,
+                gender_low: None,
+                gender_high: None,
+                combo_type: ComboType::Formula,
+            };
+            return &out[..1];
+        }
+        &out[..0]
+    }
+
+    /// Fewest breeding steps `from → to` (`0` for the same pal), or `None`
+    /// when no path is known.
+    pub fn steps_between(&self, from: u16, to: u16) -> Option<i64> {
+        let steps = self.min_steps[from as usize][to as usize] as i64;
+        (steps < UNREACHABLE).then_some(steps)
+    }
+
+    /// Whether `from` can become `to` within `budget` breeds. The `10000`
+    /// unreachable sentinel naturally fails `<= budget` for any sane budget.
+    pub fn reachable_idx(&self, from: u16, to: u16, budget: i64) -> bool {
+        (self.min_steps[from as usize][to as usize] as i64) <= budget
+    }
+
+    /// Same as [`Self::forward_idx`] with species names; empty when either
+    /// species is unknown.
+    pub fn forward_all(&self, parent_a: &str, parent_b: &str) -> Vec<ComboOutcome> {
+        let (Some(a), Some(b)) = (self.index_of(parent_a), self.index_of(parent_b)) else {
+            return Vec::new();
+        };
+        let mut buf = [EMPTY_OUTCOME; 2];
+        self.forward_idx(a, b, &mut buf)
+            .iter()
+            .map(|o| ComboOutcome {
+                child: self.species(o.child).to_string(),
+                parent_a_gender: o.gender_low,
+                parent_b_gender: o.gender_high,
+                combo_type: o.combo_type,
             })
-            .unwrap_or_default()
+            .collect()
     }
 
     /// Outcomes reachable given concrete parent genders. `Wildcard`/`Unknown`
@@ -347,36 +510,31 @@ impl BreedingDB {
             .collect()
     }
 
-    /// Raw distance row for `start` (palcalc `MinBreedingSteps`), or `None`.
-    pub fn min_steps_row(&self, start: &str) -> Option<&HashMap<String, i64>> {
-        self.min_steps.get(start)
+    /// Same pal → 0 steps. Pairs absent from the distance map are unreachable.
+    pub fn reachable(&self, start_pal: &str, target_pal: &str, budget: i64) -> bool {
+        match (self.index_of(start_pal), self.index_of(target_pal)) {
+            (Some(a), Some(b)) => self.reachable_idx(a, b, budget),
+            // Nothing is known about an unindexed species; it can only be itself.
+            _ => start_pal == target_pal && budget >= 0,
+        }
     }
 
-    /// Same pal → 0 steps. Pairs absent from the distance map are unreachable, and
-    /// the `10000` unreachable sentinel naturally fails `<= budget` for any sane budget.
-    pub fn reachable(&self, start_pal: &str, target_pal: &str, budget: i64) -> bool {
-        if start_pal == target_pal {
-            return budget >= 0;
-        }
-        let Some(row) = self.min_steps.get(start_pal) else {
-            return false;
-        };
-        match row.get(target_pal) {
-            Some(steps) => *steps <= budget,
-            None => false,
-        }
+    /// Fewest breeding steps `start → target` by name (palcalc
+    /// `MinBreedingSteps`), or `None` when unknown or unreachable.
+    pub fn min_steps(&self, start: &str, target: &str) -> Option<i64> {
+        let (a, b) = (self.index_of(start)?, self.index_of(target)?);
+        self.steps_between(a, b)
     }
 
     pub fn display_name(&self, tribe: &str) -> String {
-        if let Some(d) = self.display_names.get(tribe) {
-            return d.clone();
+        match self.index_of(tribe) {
+            Some(idx) => self.display_name_idx(idx).to_string(),
+            None => tribe.to_string(),
         }
-        if let Some(info) = self.pal_info.get(tribe) {
-            if let Some(name) = &info.name {
-                return name.clone();
-            }
-        }
-        tribe.to_string()
+    }
+
+    pub fn display_name_idx(&self, idx: u16) -> &str {
+        &self.facts[idx as usize].display
     }
 
     pub fn icon_path(&self, tribe: &str) -> Option<String> {
@@ -387,17 +545,39 @@ impl BreedingDB {
         self.pal_info.get(tribe).and_then(|i| i.combi_rank)
     }
 
-    /// Rarity (1-7). `None` if absent.
+    /// Rarity (1-10). `None` if absent.
     pub fn rarity(&self, tribe: &str) -> Option<i64> {
         self.pal_info.get(tribe).and_then(|i| i.rarity)
     }
 
+    pub fn rarity_idx(&self, idx: u16) -> Option<i64> {
+        self.facts[idx as usize].rarity
+    }
+
     /// `{"male": p, "female": q}`; defaults to 50/50 when unknown.
     pub fn gender_probability(&self, tribe: &str) -> GenderProb {
-        self.gender_prob
-            .get(tribe)
-            .cloned()
-            .unwrap_or_default()
+        match self.index_of(tribe) {
+            Some(idx) => self.gender_probability_idx(idx),
+            None => GenderProb::default(),
+        }
+    }
+
+    pub fn gender_probability_idx(&self, idx: u16) -> GenderProb {
+        let facts = &self.facts[idx as usize];
+        GenderProb {
+            male: facts.male,
+            female: facts.female,
+        }
+    }
+
+    /// Seconds this species' egg takes to hatch.
+    pub fn incubation_seconds(&self, idx: u16) -> f64 {
+        self.facts[idx as usize].incubation
+    }
+
+    /// Rough seconds to catch one of these in the wild.
+    pub fn catch_seconds(&self, idx: u16) -> f64 {
+        self.facts[idx as usize].catch
     }
 
     /// A pal is breedable if it appears in the combo table at all.
@@ -449,166 +629,12 @@ impl BreedingDB {
     }
 }
 
+const EMPTY_OUTCOME: PairOutcome = PairOutcome {
+    child: 0,
+    gender_low: None,
+    gender_high: None,
+    combo_type: ComboType::Formula,
+};
+
 #[cfg(test)]
-mod tests {
-    use super::*;
-
-    fn load_repo_db() -> BreedingDB {
-        let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data/json");
-        let gd = GameData::load(&dir).expect("game data loads");
-        BreedingDB::from_game_data(&gd).expect("breeding db builds")
-    }
-
-    #[test]
-    fn forward_resolves_formula_and_unique_combos() {
-        let db = load_repo_db();
-        assert_eq!(db.forward("Alpaca", "Alpaca").as_deref(), Some("Alpaca"));
-        assert_eq!(
-            db.forward("LazyDragon", "ElecCat").as_deref(),
-            Some("LazyDragon_Electric")
-        );
-        assert_eq!(
-            db.forward("ElecCat", "LazyDragon").as_deref(),
-            Some("LazyDragon_Electric")
-        );
-        assert_eq!(db.forward("Alpaca", "DoesNotExist"), None);
-    }
-
-    #[test]
-    fn unique_combo_override_takes_precedence() {
-        let db = load_repo_db();
-        // Where a pair is both a formula and a unique combo, the unique child wins.
-        let child = db.forward("LazyDragon", "ElecCat").unwrap();
-        assert_eq!(child, "LazyDragon_Electric");
-        assert!(db.is_unique_combo("LazyDragon", "ElecCat", &child));
-    }
-
-    /// Two pals of the same species always yield that species. The combo tables
-    /// do not encode this for the elemental variants (excluded from the formula
-    /// result pool) or for `IgnoreCombi` legendaries, so the engine supplies it.
-    #[test]
-    fn same_species_breeds_true() {
-        let db = load_repo_db();
-        for tribe in db.breedable_tribes() {
-            assert_eq!(
-                db.forward(&tribe, &tribe).as_deref(),
-                Some(tribe.as_str()),
-                "{tribe} + {tribe} must yield {tribe}"
-            );
-        }
-    }
-
-    /// `DT_PalCombiUnique` gates CatMage + FoxMage on parent gender: the male
-    /// CatMage line yields FoxMage_Dark, the female one CatMage_Fire. Both must
-    /// survive — a pair-keyed map would drop one.
-    #[test]
-    fn gender_gated_unique_combo_keeps_both_children() {
-        let db = load_repo_db();
-        let all = db.forward_all("CatMage", "FoxMage");
-        let mut kids: Vec<&str> = all.iter().map(|o| o.child.as_str()).collect();
-        kids.sort_unstable();
-        assert_eq!(kids, ["CatMage_Fire", "FoxMage_Dark"]);
-
-        let male_cat = db.forward_gendered("CatMage", Gender::Male, "FoxMage", Gender::Female);
-        assert_eq!(male_cat.len(), 1);
-        assert_eq!(male_cat[0].child, "FoxMage_Dark");
-
-        let female_cat = db.forward_gendered("CatMage", Gender::Female, "FoxMage", Gender::Male);
-        assert_eq!(female_cat.len(), 1);
-        assert_eq!(female_cat[0].child, "CatMage_Fire");
-
-        // Reversing the query order moves the gate to the other slot.
-        let flipped = db.forward_gendered("FoxMage", Gender::Female, "CatMage", Gender::Male);
-        assert_eq!(flipped.len(), 1);
-        assert_eq!(flipped[0].child, "FoxMage_Dark");
-
-        assert_eq!(
-            db.forward_gendered("CatMage", Gender::Wildcard, "FoxMage", Gender::Wildcard)
-                .len(),
-            2
-        );
-    }
-
-    /// Regression: the generator once read tribe names from the `EPalTribeID`
-    /// enum, which spells Fuack "Blueplatypus" while its CharacterID (and every
-    /// save file) uses "BluePlatypus". Save Mode silently dropped every Fuack.
-    #[test]
-    fn species_keys_use_character_id_casing() {
-        let db = load_repo_db();
-        assert!(db.is_breedable("BluePlatypus"));
-        assert!(!db.is_breedable("Blueplatypus"));
-        assert!(db.min_steps_row("BluePlatypus").is_some());
-    }
-
-    /// Regression: the legacy PST table dropped every formula pair involving an
-    /// `ignore_combi` pal, so pairs like Bastigor + Chikipi → Felbat reported
-    /// no child. The flag only bars those pals from being formula *results*
-    /// (unique-combo children breed only via their combo); they still
-    /// participate as parents. Verified structurally: every breedable pal must
-    /// pair with partners other than itself, with the reported combo as one
-    /// concrete instance.
-    #[test]
-    fn formula_pairs_cover_all_breedable_pals() {
-        let db = load_repo_db();
-        let mut parent_with_partner: std::collections::HashSet<String> =
-            std::collections::HashSet::new();
-        for tribe in db.breedable_tribes() {
-            for pair in db.child_to_parents(&tribe) {
-                if pair.parent_a != pair.parent_b {
-                    parent_with_partner.insert(pair.parent_a.clone());
-                    parent_with_partner.insert(pair.parent_b.clone());
-                }
-            }
-        }
-        // Unreleased placeholders that ship in pal_info but have no breeding
-        // data ("Unidentified Pal" entries plus the boss entries whose only rank
-        // is the 9999 sentinel). WorldTreeDragon (Astralym, CombiRank 10) is not
-        // in this list: it participates under the sentinel rule, matching the
-        // palworld_data_parser reference implementation.
-        let placeholders = [
-            "BlackFurDragon",
-            "CandleWitch",
-            "ElecLion",
-            "StrawHatCat",
-            "VolcanicTurtle",
-        ];
-        for tribe in db.breedable_tribes() {
-            if placeholders.contains(&tribe.as_str()) {
-                continue;
-            }
-            assert!(
-                parent_with_partner.contains(&tribe),
-                "{tribe} has no breeding pair with a different partner"
-            );
-        }
-
-        let rows = db.forward_all("SnowTigerBeastman", "ChickenPal");
-        assert_eq!(rows.len(), 1);
-        assert_eq!(rows[0].child, "CatVampire");
-        assert_eq!(rows[0].combo_type, ComboType::Formula);
-        assert!(db.reachable("SnowTigerBeastman", "CatVampire", 1));
-    }
-
-    #[test]
-    fn breedable_tribes_sorted_and_nonempty() {
-        let db = load_repo_db();
-        let tribes = db.breedable_tribes();
-        assert!(!tribes.is_empty());
-        let names: Vec<String> = tribes.iter().map(|t| db.display_name(t)).collect();
-        let mut sorted = names.clone();
-        sorted.sort();
-        assert_eq!(names, sorted);
-    }
-
-    #[test]
-    fn reachable_handles_sentinel_and_self() {
-        let db = load_repo_db();
-        assert!(db.reachable("Alpaca", "Alpaca", 0));
-        if let Some(child) = db.forward("Alpaca", "Deer") {
-            assert!(
-                db.reachable("Alpaca", &child, 5),
-                "Alpaca should reach its own child {child}"
-            );
-        }
-    }
-}
+mod tests;

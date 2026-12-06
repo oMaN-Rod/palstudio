@@ -3,6 +3,8 @@
 	import * as m from '$i18n/messages';
 	import type { BreedablePal, Chain } from '$lib/breeding/types';
 	import PalSlot from './PalSlot.svelte';
+	import ChainEstimate from './ChainEstimate.svelte';
+	import { formatBreedingDuration } from '$lib/utils/breedingHelpers';
 
 	let {
 		chain,
@@ -15,6 +17,8 @@
 	} = $props();
 
 	const palFor = (tribe: string) => palMap.get(tribe);
+	// A plan with no steps means a pal you already have meets every requirement.
+	const needsBreeding = $derived(chain.steps.length > 0);
 
 	const sourceMeta = {
 		owned: { icon: 'tabler:package', label: () => m.breeding_owned(), cls: 'chip-primary' },
@@ -31,7 +35,7 @@
 
 <div class="card space-y-3">
 	<div class="flex flex-wrap items-center justify-between gap-2">
-		<div class="flex items-center gap-2">
+		<div class="flex flex-wrap items-center gap-2">
 			<Icon icon="tabler:git-merge" size={16} class="text-primary-400" />
 			<h3 class="text-surface-50 text-sm font-semibold">
 				{palFor(chain.target)?.display_name ?? chain.target}
@@ -45,22 +49,32 @@
 				<Icon icon="tabler:circle-x" size={13} class="text-error-400" />
 			{/if}
 		</div>
-		{#if chain.matched_passives.length}
-			<div class="flex flex-wrap gap-1">
-				{#each chain.matched_passives as passive}
-					<span class="chip chip-success px-1.5 py-0 text-[10px]">{passiveName(passive)}</span>
-				{/each}
-			</div>
+		{#if needsBreeding && chain.estimate_seconds !== undefined}
+			<span
+				class="chip chip-primary px-2 py-0 text-xs tabular-nums"
+				title={m.breeding_estimated_time()}
+			>
+				<Icon icon="tabler:clock" size={11} class="inline" />
+				~{formatBreedingDuration(chain.estimate_seconds)}
+			</span>
 		{/if}
 	</div>
 
+	{#if chain.matched_passives.length}
+		<div class="flex flex-wrap gap-1">
+			{#each chain.matched_passives as passive (passive)}
+				<span class="chip chip-success px-1.5 py-0 text-[10px]">{passiveName(passive)}</span>
+			{/each}
+		</div>
+	{/if}
+
 	{#if chain.sources.length}
 		<div class="flex flex-wrap gap-2">
-			{#each chain.sources as src}
+			{#each chain.sources as src, i (i)}
 				{@const meta = srcMeta(src.type)}
 				{@const srcIcon = meta.icon}
 				<div
-					class="rounded-sm bg-surface-900/50 border-surface-700/30 flex items-center gap-1.5 border px-2 py-1"
+					class="bg-surface-900/50 border-surface-700/30 flex items-center gap-1.5 rounded-sm border px-2 py-1"
 				>
 					<PalSlot
 						tribe={src.pal}
@@ -77,41 +91,65 @@
 		</div>
 	{/if}
 
-	{#if chain.steps.length}
+	{#if needsBreeding}
 		<div class="breed-list-numbered">
-			{#each chain.steps as step, i}
-				<div class="breed-row rounded-sm bg-surface-900/30 border-surface-700/20 border p-2">
+			{#each chain.steps as step, i (i)}
+				<div class="breed-row bg-surface-900/30 border-surface-700/20 rounded-sm border p-2">
 					<span class="text-surface-400 shrink-0 font-mono text-[10px]">{i + 1}</span>
 					<PalSlot
 						tribe={step.parent_a}
 						display={palFor(step.parent_a)?.display_name}
 						characterId={step.parent_a}
 						size="md"
+						gender={step.parent_a_gender}
 					/>
-					<span class="breed-op"><Icon icon="tabler:plus" size={16} class="text-primary-400" /></span>
+					<span class="breed-op"
+						><Icon icon="tabler:plus" size={16} class="text-primary-400" /></span
+					>
 					<PalSlot
 						tribe={step.parent_b}
 						display={palFor(step.parent_b)?.display_name}
 						characterId={step.parent_b}
 						size="md"
+						gender={step.parent_b_gender}
 					/>
-					<span class="breed-op"><Icon icon="tabler:arrow-right" size={18} class="text-primary-400" /></span>
-					<PalSlot
-						tribe={step.child}
-						display={palFor(step.child)?.display_name}
-						characterId={step.child}
-						size="md"
-					/>
-					<div class="flex shrink-0 flex-wrap justify-end gap-0.5 pl-2">
-						{#each step.inherited_passives as p}
-							<span class="chip px-1.5 py-0 text-[10px] {matchedSet.has(p) ? 'chip-success' : ''}"
-								>{passiveName(p)}</span
-							>
-						{/each}
+					<span class="breed-op"
+						><Icon icon="tabler:arrow-right" size={18} class="text-primary-400" /></span
+					>
+					<!-- The child's badge is the gender it has to be hatched as for the plan to work. -->
+					<span title={step.child_gender ? m.breeding_hatch_as({ gender: step.child_gender }) : ''}>
+						<PalSlot
+							tribe={step.child}
+							display={palFor(step.child)?.display_name}
+							characterId={step.child}
+							size="md"
+							gender={step.child_gender}
+						/>
+					</span>
+					<div class="flex shrink-0 flex-col items-end gap-1 pl-2">
+						<ChainEstimate
+							seconds={step.seconds}
+							eggs={step.expected_eggs}
+							chance={step.chance ?? null}
+							size="sm"
+						/>
+						{#if step.inherited_passives.length}
+							<div class="flex flex-wrap justify-end gap-0.5">
+								{#each step.inherited_passives as p (p)}
+									<span
+										class="chip px-1.5 py-0 text-[10px] {matchedSet.has(p) ? 'chip-success' : ''}"
+										>{passiveName(p)}</span
+									>
+								{/each}
+							</div>
+						{/if}
 					</div>
 				</div>
 			{/each}
 		</div>
+		<p class="text-surface-400 text-[10px]">
+			{m.breeding_estimate_disclaimer()}
+		</p>
 	{:else}
 		<p class="text-surface-400 text-xs italic">{m.breeding_target_already_available()}</p>
 	{/if}

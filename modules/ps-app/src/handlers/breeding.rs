@@ -12,13 +12,15 @@
 #[cfg(not(target_arch = "wasm32"))]
 use std::time::Instant;
 
+use std::collections::HashMap;
+
 use serde::Deserialize;
 use serde_json::{json, Value};
 
 use ps_core::breeding::{
-    self, direct_child, direct_parents, direct_partners, solve, BreedingSpec, CompositeSource,
-    Gender, OwnedPalInput, OwnedSource, SelectedPalInput, SelectedSource, SourceAdapter,
-    WildSource,
+    self, direct_child, direct_parents, direct_partners, solve_detailed, BreedingSpec,
+    CompositeSource, Gender, IvTarget, IvValues, OwnedPalInput, OwnedSource, SelectedPalInput,
+    SelectedSource, SourceAdapter, WildSource,
 };
 
 use crate::dispatcher::HandlerCtx;
@@ -120,6 +122,9 @@ pub async fn handle_breeding_direct_parents(
 #[derive(Debug, Deserialize)]
 pub struct ChainRequest {
     pub target_pal: String,
+    /// Passive skill ids the result must have (as saves store them, e.g.
+    /// `MoveSpeed_up_2` for Runner). Matched case-insensitively. At most four:
+    /// a pal has four passive slots.
     #[serde(default)]
     pub required_passives: Vec<String>,
     pub target_gender: Option<String>,
@@ -131,6 +136,18 @@ pub struct ChainRequest {
     pub pals: Vec<PalInput>,
     #[serde(default)]
     pub include_wild: bool,
+    /// Cap on the passives a BRED pal may carry beyond the requested ones
+    /// (palcalc's `MaxBredIrrelevantPassives`). Only matters when passives
+    /// are requested.
+    #[serde(default = "default_max_irrelevant")]
+    pub max_irrelevant_passives: u8,
+    /// Minimum IVs the result must reach. Left-out stats are "don't care".
+    #[serde(default)]
+    pub required_ivs: Option<IvTarget>,
+    /// How many caught pals a route may use (palcalc's `MaxWildPals`). Absent
+    /// means 1; an explicit `null` means unlimited.
+    #[serde(default = "default_max_wild")]
+    pub max_wild_pals: Option<u8>,
 }
 
 fn default_max_generations() -> u32 {
@@ -139,6 +156,14 @@ fn default_max_generations() -> u32 {
 
 fn default_max_results() -> u32 {
     5
+}
+
+fn default_max_irrelevant() -> u8 {
+    1
+}
+
+fn default_max_wild() -> Option<u8> {
+    Some(1)
 }
 
 /// `origin` distinguishes owned (save) vs selected (theoretical) for display
@@ -151,10 +176,41 @@ pub struct PalInput {
     pub passive_skills: Vec<String>,
     #[serde(default)]
     pub origin: String,
+    /// `{hp, attack, defense}`; `attack` is the save's `talent_shot`. Left out
+    /// when no IVs are requested or the pal's IVs are unknown.
+    #[serde(default)]
+    pub ivs: Option<IvValues>,
+    #[serde(default)]
     pub instance_id: Option<Value>,
+    #[serde(default)]
     pub nickname: Option<Value>,
+    #[serde(default)]
     pub level: Option<Value>,
+    #[serde(default)]
     pub owner_uid: Option<Value>,
+}
+
+/// Passive ids as the game data spells them, by lower-cased id. The frontend
+/// looks skills up case-insensitively because sources don't agree on casing, so
+/// a requested "Runner" must still match whatever the save calls it.
+fn passive_id_index(game_data: &ps_core::gamedata::GameData) -> HashMap<String, String> {
+    let mut index = HashMap::new();
+    if let Some(Value::Object(skills)) = game_data.get("passive_skills") {
+        for id in skills.keys() {
+            index
+                .entry(id.to_ascii_lowercase())
+                .or_insert_with(|| id.clone());
+        }
+    }
+    index
+}
+
+fn canonical_passive(id: &str, index: &HashMap<String, String>) -> String {
+    let trimmed = id.trim();
+    index
+        .get(&trimmed.to_ascii_lowercase())
+        .cloned()
+        .unwrap_or_else(|| trimmed.to_string())
 }
 
 pub async fn handle_breeding_chain(
@@ -166,12 +222,49 @@ pub async fn handle_breeding_chain(
     #[cfg(not(target_arch = "wasm32"))]
     let start = Instant::now();
 
+    let passive_ids = passive_id_index(&ctx.app.game_data);
+    let mut warnings: Vec<String> = Vec::new();
+
+    let target = breeding::normalize_species(Some(data.target_pal.trim())).to_string();
+    if !db.is_breedable(&target) {
+        ctx.emitter.emit(
+            mt,
+            &json!({
+                "chains": [],
+                "total": 0,
+                "warnings": [format!("{target:?} is not in the breeding table")],
+                "stats": null,
+            }),
+        );
+        return Ok(());
+    }
+
+    // A pal has four passive slots, so a longer list can never be satisfied;
+    // solve() returns nothing for it, and the warning says why.
+    let mut required: Vec<String> = Vec::new();
+    for id in &data.required_passives {
+        let id = canonical_passive(id, &passive_ids);
+        if !id.is_empty() && !required.contains(&id) {
+            required.push(id);
+        }
+    }
+    if required.len() > 4 {
+        warnings.push(format!(
+            "A pal can only hold 4 passive skills, so {} cannot all be bred onto one",
+            required.len()
+        ));
+    }
+
     let mut owned: Vec<OwnedPalInput> = Vec::new();
     let mut selected: Vec<SelectedPalInput> = Vec::new();
-    let mut warnings: Vec<String> = Vec::new();
     for pal in &data.pals {
+        let passives: Vec<String> = pal
+            .passive_skills
+            .iter()
+            .map(|id| canonical_passive(id, &passive_ids))
+            .collect();
+        let species = breeding::normalize_species(Some(pal.character_id.trim()));
         if pal.origin == "selected" {
-            let species = breeding::normalize_species(Some(&pal.character_id));
             if species.is_empty() {
                 continue;
             }
@@ -180,15 +273,17 @@ pub async fn handle_breeding_chain(
                 continue;
             }
             selected.push(SelectedPalInput {
-                species: pal.character_id.clone(),
+                species,
                 gender: pal.gender.clone(),
-                passives: pal.passive_skills.clone(),
+                passives,
+                ivs: pal.ivs,
             });
         } else {
             owned.push(OwnedPalInput {
-                character_id: pal.character_id.clone(),
+                character_id: species,
                 gender: pal.gender.clone(),
-                passive_skills: pal.passive_skills.clone(),
+                passive_skills: passives,
+                ivs: pal.ivs,
                 instance_id: pal.instance_id.clone(),
                 nickname: pal.nickname.clone(),
                 level: pal.level.clone(),
@@ -209,16 +304,23 @@ pub async fn handle_breeding_chain(
     }
     let composite = CompositeSource::new(adapters);
 
-    let target_gender = data.target_gender.as_deref().map(|g| Gender::coerce(Some(g)));
     let spec = BreedingSpec {
-        target_pal: data.target_pal.clone(),
-        required_passives: data.required_passives.clone(),
-        target_gender,
-        max_generations: data.max_generations,
-        max_results: data.max_results,
+        target_pal: target,
+        required_passives: required,
+        target_gender: data
+            .target_gender
+            .as_deref()
+            .map(|g| Gender::coerce(Some(g))),
+        // The UI offers 1–6 generations and 1–10 results; clamp so a
+        // hand-crafted request can't ask for a search that runs for minutes.
+        max_generations: data.max_generations.clamp(1, 8),
+        max_results: data.max_results.clamp(1, 25),
+        max_irrelevant_passives: data.max_irrelevant_passives.min(4),
+        required_ivs: data.required_ivs.unwrap_or_default(),
+        max_wild_pals: data.max_wild_pals,
     };
 
-    let chains = solve(db, &composite, &spec);
+    let (chains, stats) = solve_detailed(db, &composite, &spec);
     #[cfg(not(target_arch = "wasm32"))]
     let elapsed_ms = serde_json::Value::from(start.elapsed().as_millis() as u64);
     #[cfg(target_arch = "wasm32")]
@@ -231,6 +333,7 @@ pub async fn handle_breeding_chain(
             "total": chains.len(),
             "elapsed_ms": elapsed_ms,
             "warnings": warnings,
+            "stats": stats,
         }),
     );
     Ok(())

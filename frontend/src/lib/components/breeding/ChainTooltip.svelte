@@ -3,6 +3,7 @@
 	import * as m from '$i18n/messages';
 	import { assetLoader } from '$lib/utils/assetLoader';
 	import type { TreeNode } from '$lib/breeding/dendrogram/types';
+	import ChainEstimate from './ChainEstimate.svelte';
 
 	let {
 		node,
@@ -17,7 +18,7 @@
 	} = $props();
 
 	let tx = $derived(
-		Math.min(x + 16, (typeof window !== 'undefined' ? window.innerWidth : 9999) - 280)
+		Math.min(x + 16, (typeof window !== 'undefined' ? window.innerWidth : 9999) - 300)
 	);
 	let ty = $derived(Math.max(y - 50, 8));
 
@@ -36,7 +37,7 @@
 {#if node}
 	{@const genderIcon = node.gender === 'Male' ? 'ph:gender-male' : node.gender === 'Female' ? 'ph:gender-female' : null}
 	<div
-		class="rounded-md border-primary-500/40 bg-surface-950/95 pointer-events-none fixed z-50 max-w-[260px] border shadow-xl backdrop-blur-md"
+		class="rounded-md border-primary-500/40 bg-surface-950/95 pointer-events-none fixed z-50 max-w-[280px] border shadow-xl backdrop-blur-md"
 		style="left: {tx}px; top: {ty}px;"
 	>
 		<div class="flex items-start gap-2 p-2.5">
@@ -61,6 +62,13 @@
 			<div class="text-primary-400 text-xs">
 				Step {m.breeding_step_bred({ n: node.stepIndex + 1 })}
 			</div>
+			{#if node.estimate}
+				<ChainEstimate
+					seconds={node.estimate.seconds}
+					eggs={node.estimate.expectedEggs}
+					chance={node.estimate.chance ?? null}
+				/>
+			{/if}
 		{:else if srcMeta(node.sourceType)}
 			{@const m2 = srcMeta(node.sourceType)!}
 			{@const mIcon = m2.icon}

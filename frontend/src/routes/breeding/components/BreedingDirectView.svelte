@@ -83,12 +83,8 @@
 					>
 						{m.breeding_parent_b()}
 					</span>
-					<PalPicker
-						{pals}
-						value={parentB}
-						onselect={(t) => (parentB = t)}
-						exclude={parentA ? [parentA] : []}
-					/>
+					<!-- Same species twice is a real pairing in-game (and where the self-pair rules show). -->
+					<PalPicker {pals} value={parentB} onselect={(t) => (parentB = t)} />
 				</div>
 			{:else if directSub === 'reverse' || directSub === 'parents'}
 				<div>
@@ -127,7 +123,7 @@
 			</h3>
 			{#if directForwardResults.length}
 				<div class="breed-list">
-					{#each directForwardResults as row (`${row.child}-${row.parent_a_gender ?? ''}`)}
+					{#each directForwardResults as row, i (i)}
 						<DirectResult result={row} {palMap} />
 					{/each}
 				</div>

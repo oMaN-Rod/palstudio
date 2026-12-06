@@ -2,7 +2,9 @@
 // Nothing here touches component state: callers pass the values they read.
 import { send } from '$lib/utils/websocketUtils';
 import { MessageType, type Pal, type Player } from '$types';
-import type { Chain, PalInput } from '$lib/breeding/types';
+import type { PoolEntry } from '$lib/breeding/settings';
+import type { StepEstimate } from '$lib/breeding/dendrogram/types';
+import type { Chain, IvValues, PalInput, SolveStats } from '$lib/breeding/types';
 import { palSkillName } from '$lib/utils/breedingHelpers';
 
 export type Mode = 'direct' | 'selection' | 'save';
@@ -10,7 +12,8 @@ export type DirectSub = 'forward' | 'reverse' | 'parents';
 export type ChainViewMode = 'list' | 'graph';
 export type GraphLayout = 'all-in-one' | 'per-gen';
 
-export type PoolEntry = { tribe: string; gender: string | null };
+export type { PoolEntry } from '$lib/breeding/settings';
+
 
 export interface NodeDetail {
 	id: string;
@@ -22,12 +25,14 @@ export interface NodeDetail {
 	isBred: boolean;
 	isTarget?: boolean;
 	stepIndex?: number;
+	estimate?: StepEstimate;
 }
 
 export interface ChainResults {
 	chains: Chain[];
 	elapsedMs: number | null;
 	warnings: string[];
+	stats?: SolveStats | null;
 }
 
 export function passiveName(asset: string): string {
@@ -65,7 +70,10 @@ export function saveOwnedPals(
 		instance_id: p.instance_id,
 		nickname: p.nickname,
 		level: p.level,
-		owner_uid: p.owner_uid
+		owner_uid: p.owner_uid,
+		// The solver only reads IVs when the request asks for some, so send them
+		// unconditionally and let it decide.
+		ivs: { hp: p.talent_hp, attack: p.talent_shot, defense: p.talent_defense } satisfies IvValues
 	}));
 }
 
@@ -74,8 +82,9 @@ export function selectionPals(selectedPool: PoolEntry[]): PalInput[] {
 	return selectedPool.map((p) => ({
 		character_id: p.tribe,
 		gender: p.gender,
-		passive_skills: [],
-		origin: 'selected' as const
+		passive_skills: p.passives,
+		origin: 'selected' as const,
+		ivs: p.ivs ?? undefined
 	}));
 }
 

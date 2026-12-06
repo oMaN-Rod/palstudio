@@ -2,7 +2,9 @@ import { select, type Selection } from 'd3-selection';
 import { transition } from 'd3-transition';
 import { zoom, zoomIdentity, zoomTransform, type D3ZoomEvent, type ZoomBehavior } from 'd3-zoom';
 
+import * as m from '$i18n/messages';
 import { assetLoader } from '$lib/utils/assetLoader';
+import { formatBreedingChance } from '$lib/utils/breedingHelpers';
 import { DENDRO_COLORS, DENDRO_CONFIG, resolveDendroColors, type DendroColors } from './constants';
 import { computeLayout, type LayoutMode, type PositionedLink, type PositionedNode } from './layouts';
 import type { NodeHoverCallback, NodeSelectCallback, TreeNode } from './types';
@@ -177,6 +179,15 @@ export class DendrogramEngine {
 
 		enter.append('g').attr('class', 'dendro-passives');
 
+		// Bottom-left line: what the solver predicts for this step ("~12 eggs · 19%").
+		enter
+			.append('text')
+			.attr('class', 'dendro-estimate')
+			.attr('y', DENDRO_CONFIG.nodeHeight - 8)
+			.attr('font-size', 8)
+			.attr('fill', this.colors.inkSecondary)
+			.attr('dominant-baseline', 'middle');
+
 		enter
 			.append('circle')
 			.attr('class', 'dendro-source-dot')
@@ -306,6 +317,31 @@ export class DendrogramEngine {
 					} catch {
 					}
 				}
+
+			// Odds under 5% get the dim ink: at a glance you can spot the step that hurts.
+			const estimate = d.node.estimate;
+			const estimateParts: string[] = [];
+			if (estimate?.expectedEggs !== undefined) {
+				estimateParts.push(`~${m.breeding_eggs({ n: estimate.expectedEggs })}`);
+			}
+			if (estimate?.chance !== undefined) {
+				estimateParts.push(formatBreedingChance(estimate.chance));
+			}
+			const estimateEl = select(this).select<SVGTextElement>('.dendro-estimate');
+			estimateEl.attr('x', iconTextX).text(estimateParts.join(' · ')).attr(
+				'fill',
+				estimate?.chance !== undefined && estimate.chance < 0.05
+					? colors.inkDim
+					: colors.inkSecondary
+			);
+			const estimateNode = estimateEl.node();
+			if (estimateParts.length && estimateNode) {
+				try {
+					fitWidth(estimateNode, Math.max(cardW - iconTextX - 20, 30));
+				} catch {
+					// getComputedTextLength throws where nothing is laid out (jsdom); leave the text as is.
+				}
+			}
 			}
 		});
 

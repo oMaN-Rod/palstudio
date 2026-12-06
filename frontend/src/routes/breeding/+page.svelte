@@ -2,10 +2,8 @@
 	import { queryParam } from '$lib/utils/urlState.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { Seo } from '$lib/components/seo';
-	import { onMount, type Snippet } from 'svelte';
-	import { BottomSheet } from '$components/ui/sheet';
+	import { onMount } from 'svelte';
 	import type { SheetSnap } from '$components/ui/sheet/sheetSnap';
-	import { layout } from '$utils/layout.svelte';
 	import * as m from '$i18n/messages';
 	import { getAppState } from '$states/appState.svelte';
 	import { isWebBuild } from '$lib/utils/platform';
@@ -13,15 +11,15 @@
 	import { passiveSkillsData } from '$lib/data/passiveSkills.svelte';
 	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import ChainCard from '$lib/components/breeding/ChainCard.svelte';
-	import GraphView from '$lib/components/breeding/GraphView.svelte';
 	import BreedingSidePanel from '$lib/components/breeding/BreedingSidePanel.svelte';
 	import type { TreeNode } from '$lib/breeding/dendrogram/types';
 	import type { LayoutMode } from '$lib/breeding/dendrogram/layouts';
-	import { directToTreeNode, chainToTree } from '$lib/breeding/dendrogram/treeBuilder';
+	import { chainToTree, directToTreeNode } from '$lib/breeding/dendrogram/treeBuilder';
+	import { defaultChainSettings, type ChainSettings, type PoolEntry } from '$lib/breeding/settings';
 	import type {
 		BreedablePal,
-		ChainResponse,
 		ChainRequest,
+		ChainResponse,
 		DirectChildResponse,
 		DirectParentsResponse,
 		DirectPartnersResponse,
@@ -31,6 +29,7 @@
 
 	import BreedingDirectView from './components/BreedingDirectView.svelte';
 	import BreedingChainControls from './components/BreedingChainControls.svelte';
+	import GraphLayout from './components/GraphLayout.svelte';
 	import {
 		ensurePlayerLoaded,
 		passiveName,
@@ -40,7 +39,7 @@
 		type ChainResults,
 		type ChainViewMode,
 		type DirectSub,
-		type GraphLayout,
+		type GraphLayout as GraphLayoutMode,
 		type Mode,
 		type NodeDetail
 	} from './breedingPageHelpers';
@@ -67,15 +66,12 @@
 	let partnersResult = $state<DirectPartnersResponse | null>(null);
 	let parentsResult = $state<DirectParentsResponse | null>(null);
 
-	let chainTarget = $state<string | null>(null);
-	let chainGender = $state<string | null>(null);
-	let chainGens = $state(4);
-	let chainMaxResults = $state(5);
-
-	let selectedPool = $state<{ tribe: string; gender: string | null }[]>([]);
+	// What the user wants, and what they have to start from. Both are bound straight
+	// into the controls, so the list view and the graph's side panel can't disagree.
+	let settings = $state<ChainSettings>(defaultChainSettings());
+	let pool = $state<PoolEntry[]>([]);
 
 	let ownerUid = $state<string | null>(null);
-	let includeWild = $state(false);
 
 	const players = $derived.by<PlayerSummaryT[]>(() => {
 		const summaries = Object.values(appState.playerSummaries ?? {}) as PlayerSummary[];
@@ -87,14 +83,21 @@
 		}));
 	});
 
+	const emptyResults = (): ChainResults => ({
+		chains: [],
+		elapsedMs: null,
+		warnings: [],
+		stats: null
+	});
 	let chainResults = $state<Record<'selection' | 'save', ChainResults>>({
-		selection: { chains: [], elapsedMs: null, warnings: [] },
-		save: { chains: [], elapsedMs: null, warnings: [] }
+		selection: emptyResults(),
+		save: emptyResults()
 	});
 	const chainModeKey = $derived(mode === 'save' ? ('save' as const) : ('selection' as const));
 	const chains = $derived(chainResults[chainModeKey].chains);
 	const chainElapsedMs = $derived(chainResults[chainModeKey].elapsedMs);
 	const chainWarnings = $derived(chainResults[chainModeKey].warnings);
+	const chainStats = $derived(chainResults[chainModeKey].stats);
 	let computing = $state(false);
 	let directLoading = $state(false);
 	let error = $state<string | null>(null);
@@ -115,11 +118,12 @@
 			sourceType: n.sourceType,
 			isBred: n.isBred,
 			isTarget: n.isTarget,
-			stepIndex: n.stepIndex
+			stepIndex: n.stepIndex,
+			estimate: n.estimate
 		};
 	});
 
-	let graphLayout = $state<GraphLayout>('all-in-one');
+	let graphLayout = $state<GraphLayoutMode>('all-in-one');
 	let currentGen = $state(1);
 	let sidePanelCollapsed = $state(false);
 	let controlsOpen = $state(false);
@@ -201,10 +205,10 @@
 	}
 
 	async function runChain() {
-		if (!chainTarget) return;
+		if (!settings.target) return;
 		computing = true;
 		error = null;
-		chainResults[chainModeKey] = { chains: [], elapsedMs: null, warnings: [] };
+		chainResults[chainModeKey] = emptyResults();
 		try {
 			if (mode === 'save') {
 				const loaded = await ensurePlayerLoaded(appState.players, ownerUid);
@@ -215,41 +219,31 @@
 				}
 			}
 			const req: ChainRequest = {
-				target_pal: chainTarget,
-				required_passives: [],
-				target_gender: chainGender,
-				max_generations: chainGens,
-				max_results: chainMaxResults,
-				include_wild: mode === 'save' ? includeWild : false,
-				pals: mode === 'save' ? saveOwnedPals(appState.players, ownerUid) : selectionPals(selectedPool)
+				target_pal: settings.target,
+				required_passives: settings.requiredPassives,
+				target_gender: settings.gender,
+				max_generations: settings.generations,
+				max_results: settings.maxResults,
+				max_irrelevant_passives: settings.maxUnwanted,
+				required_ivs: settings.ivs,
+				// Wild pals are a Save Mode aid ("catch one to fill the gap"); Selection Mode
+				// is about the pals you typed in.
+				include_wild: mode === 'save' ? settings.includeWild : false,
+				max_wild_pals: settings.maxWild,
+				pals: mode === 'save' ? saveOwnedPals(appState.players, ownerUid) : selectionPals(pool)
 			};
 			const res: ChainResponse = await breedingApi.breedingChain(req);
 			chainResults[chainModeKey] = {
 				chains: res.chains,
 				elapsedMs: res.elapsed_ms,
-				warnings: res.warnings
+				warnings: res.warnings,
+				stats: res.stats ?? null
 			};
 		} catch (e) {
 			error = e instanceof Error ? e.message : String(e);
 		} finally {
 			computing = false;
 		}
-	}
-
-	function clearSaveResults() {
-		chainResults.save = { chains: [], elapsedMs: null, warnings: [] };
-	}
-
-	function addToPool(tribe: string) {
-		if (!selectedPool.some((p) => p.tribe === tribe)) {
-			selectedPool = [...selectedPool, { tribe, gender: null }];
-		}
-	}
-	function removeFromPool(tribe: string) {
-		selectedPool = selectedPool.filter((p) => p.tribe !== tribe);
-	}
-	function setPoolGender(tribe: string, gender: string | null) {
-		selectedPool = selectedPool.map((p) => (p.tribe === tribe ? { ...p, gender } : p));
 	}
 
 	function switchMode(next: Mode) {
@@ -274,8 +268,8 @@
 				: !!directTarget
 	);
 	const canRunChain = $derived(
-		!!chainTarget &&
-			(mode === 'save' || selectedPool.length > 0) &&
+		!!settings.target &&
+			(mode === 'save' || pool.length > 0) &&
 			(mode !== 'save' || !!appState.saveFile)
 	);
 
@@ -288,6 +282,20 @@
 				: []
 			: Object.values(playerMap);
 		return players.reduce((sum, p) => sum + Object.keys(p?.pals ?? {}).length, 0);
+	});
+
+	// "No chains found" on its own leaves people guessing. Name the two asks that
+	// can't work before they blame the solver.
+	const noChainHint = $derived.by<string | null>(() => {
+		if (mode === 'save') return null;
+		if (pool.length < 2) return m.breeding_no_chains_hint_pool();
+		if (settings.requiredPassives.length) {
+			const wanted = new Set(settings.requiredPassives);
+			if (!pool.some((entry) => entry.passives.some((p) => wanted.has(p)))) {
+				return m.breeding_no_chains_hint_passives();
+			}
+		}
+		return null;
 	});
 
 	const allTabs: { id: Mode; icon: string; label: () => string }[] = [
@@ -320,7 +328,10 @@
 			<h1 class="heading-gradient text-xl font-bold">{m.breeding_title()}</h1>
 		</div>
 		{#if chainElapsedMs !== null}
-			<span class="text-surface-400 font-mono text-xs">{chainElapsedMs}ms</span>
+			<span class="text-surface-400 font-mono text-xs" title={m.breeding_search_stats_title()}>
+				{chainElapsedMs}ms{#if chainStats?.pairs_bred}
+					· {m.breeding_pairs_bred({ n: chainStats.pairs_bred })}{/if}
+			</span>
 		{/if}
 	</div>
 
@@ -382,14 +393,7 @@
 				{directForwardResults}
 				{palMap}
 			/>
-		{:else if mode === 'direct' && chainViewMode === 'graph'}
-			{#if error && !directTrees.length}
-				<div
-					class="bg-error-500/10 border-error-500/30 text-error-300 flex items-center gap-1.5 rounded-md border px-3 py-2 text-xs"
-				>
-					<Icon icon="tabler:alert-triangle" size={13} class="shrink-0" /><span>{error}</span>
-				</div>
-			{/if}
+		{:else if mode === 'direct'}
 			{#snippet directPanel(inSheet: boolean)}
 				<BreedingSidePanel
 					mode="direct"
@@ -410,14 +414,8 @@
 						controlsOpen = false;
 						runDirect();
 					}}
-					chainTarget={null}
-					chainGender={null}
-					{chainGens}
-					{chainMaxResults}
-					selectedPool={[]}
 					players={[]}
 					ownerUid={null}
-					includeWild={false}
 					saveLoaded={false}
 					computing={false}
 					canRunChain={false}
@@ -430,48 +428,24 @@
 					oncollapsedChange={(v) => (sidePanelCollapsed = v)}
 				/>
 			{/snippet}
-			<div class="flex min-h-0 flex-1 gap-4">
-				<div
-					class="border-surface-700/30 bg-surface-950/20 relative min-h-0 min-w-0 flex-1 overflow-hidden rounded-md border"
-				>
-					{#if directTrees.length}
-						<GraphView
-							trees={directTrees}
-							{palMap}
-							{passiveName}
-							activeIndex={activeChainIndex}
-							onactiveIndexChange={(idx) => (activeChainIndex = idx)}
-							graphLayout={'all-in-one'}
-							maxDepth={1}
-							bind:viewMode={graphViewMode}
-							onselect={(node) => (selectedTreeNode = node)}
-						/>
-					{:else}
-						<div
-							class="text-surface-400 flex h-full flex-1 items-center justify-center text-xs italic"
-						>
-							{m.breeding_select_parents_hint()}
-						</div>
-					{/if}
-					{#if layout.phone}
-						{@render controlsButton()}
-					{/if}
-				</div>
-				{#if !layout.phone}
-					{@render sidePanelColumn(directPanel, 'w-64')}
-				{/if}
-			</div>
-			{#if layout.phone}
-				<BottomSheet
-					open={controlsOpen}
-					bind:snap={controlsSnap}
-					snaps={['half', 'tall']}
-					title={m.breeding_controls()}
-					onClose={() => (controlsOpen = false)}
-				>
-					{@render directPanel(true)}
-				</BottomSheet>
-			{/if}
+			<GraphLayout
+				trees={directTrees}
+				{palMap}
+				{passiveName}
+				activeIndex={activeChainIndex}
+				onactiveIndexChange={(idx) => (activeChainIndex = idx)}
+				graphLayout="all-in-one"
+				maxDepth={1}
+				bind:viewMode={graphViewMode}
+				onselect={(node) => (selectedTreeNode = node)}
+				{error}
+				emptyHint={m.breeding_select_parents_hint()}
+				panel={directPanel}
+				panelWidth="w-64"
+				bind:controlsOpen
+				bind:controlsSnap
+				{sidePanelCollapsed}
+			/>
 		{:else if chainViewMode === 'list'}
 			<div class="space-y-4">
 				{#if mode === 'save' && !appState.saveFile}
@@ -485,24 +459,17 @@
 						{pals}
 						{mode}
 						{palMap}
-						bind:chainTarget
-						bind:chainGender
-						bind:chainGens
-						bind:chainMaxResults
-						{selectedPool}
+						bind:settings
+						bind:pool
 						{players}
 						{ownerUid}
-						bind:includeWild
 						{ownedPalCount}
 						{canRunChain}
 						{computing}
 						onRunChain={runChain}
-						onAddToPool={addToPool}
-						onRemoveFromPool={removeFromPool}
-						onSetPoolGender={setPoolGender}
 						onOwnerUidChange={(uid) => {
 							ownerUid = uid;
-							clearSaveResults();
+							chainResults.save = emptyResults();
 						}}
 					/>
 
@@ -526,6 +493,9 @@
 						<div class="space-y-3">
 							<h3 class="text-surface-400 text-xs font-semibold tracking-wider uppercase">
 								{m.breeding_chains()} ({chains.length})
+								<span class="font-normal tracking-normal normal-case">
+									· {m.breeding_cheapest_first()}
+								</span>
 							</h3>
 							{#each chains as chain, i (i)}
 								<ChainCard {chain} {palMap} {passiveName} />
@@ -535,6 +505,9 @@
 						<div class="text-surface-400 flex flex-col items-center justify-center gap-2 py-12">
 							<Icon icon="tabler:search-off" size={28} />
 							<span class="text-sm">{m.breeding_no_chains()}</span>
+							{#if noChainHint}
+								<p class="max-w-md text-center text-xs">{noChainHint}</p>
+							{/if}
 						</div>
 					{/if}
 				{/if}
@@ -567,26 +540,14 @@
 					{chains}
 					{activeChainIndex}
 					onactiveChainIndexChange={(idx) => (activeChainIndex = idx)}
-					{chainTarget}
-					onchainTargetChange={(t) => (chainTarget = t)}
-					{chainGender}
-					onchainGenderChange={(g) => (chainGender = g)}
-					{chainGens}
-					onchainGensChange={(n) => (chainGens = n)}
-					{chainMaxResults}
-					onchainMaxResultsChange={(n) => (chainMaxResults = n)}
-					{selectedPool}
-					onaddToPool={(t) => addToPool(t)}
-					onremoveFromPool={(t) => removeFromPool(t)}
-					onsetPoolGender={(t, g) => setPoolGender(t, g)}
+					bind:settings
+					bind:pool
 					{players}
 					{ownerUid}
 					onownerUidChange={(uid) => {
 						ownerUid = uid;
-						clearSaveResults();
+						chainResults.save = emptyResults();
 					}}
-					{includeWild}
-					onincludeWildChange={(val) => (includeWild = val)}
 					saveLoaded={!!appState.saveFile}
 					{computing}
 					{canRunChain}
@@ -600,65 +561,28 @@
 					selectedNode={selectedNodeDetail}
 				/>
 			{/snippet}
-			<div class="flex min-h-0 flex-1 gap-4">
-				<div
-					class="border-surface-700/30 bg-surface-950/20 relative min-h-0 min-w-0 flex-1 overflow-hidden rounded-md border"
-				>
-					<GraphView
-						trees={chainTrees}
-						{chains}
-						{palMap}
-						{passiveName}
-						activeIndex={activeChainIndex}
-						onactiveIndexChange={(idx) => (activeChainIndex = idx)}
-						{graphLayout}
-						ongraphLayoutChange={(v) => (graphLayout = v)}
-						bind:viewMode={graphViewMode}
-						{currentGen}
-						oncurrentGenChange={(v) => (currentGen = v)}
-						{maxDepth}
-						onselect={(node) => (selectedTreeNode = node)}
-					/>
-					{#if layout.phone}
-						{@render controlsButton()}
-					{/if}
-				</div>
-				{#if !layout.phone}
-					{@render sidePanelColumn(chainPanel, 'w-80')}
-				{/if}
-			</div>
-			{#if layout.phone}
-				<BottomSheet
-					open={controlsOpen}
-					bind:snap={controlsSnap}
-					snaps={['half', 'tall']}
-					title={m.breeding_controls()}
-					onClose={() => (controlsOpen = false)}
-				>
-					{@render chainPanel(true)}
-				</BottomSheet>
-			{/if}
+			<GraphLayout
+				trees={chainTrees}
+				{chains}
+				{palMap}
+				{passiveName}
+				activeIndex={activeChainIndex}
+				onactiveIndexChange={(idx) => (activeChainIndex = idx)}
+				{graphLayout}
+				ongraphLayoutChange={(v) => (graphLayout = v)}
+				bind:viewMode={graphViewMode}
+				{currentGen}
+				oncurrentGenChange={(v) => (currentGen = v)}
+				{maxDepth}
+				onselect={(node) => (selectedTreeNode = node)}
+				{error}
+				emptyHint={m.breeding_no_tree()}
+				panel={chainPanel}
+				panelWidth="w-80"
+				bind:controlsOpen
+				bind:controlsSnap
+				{sidePanelCollapsed}
+			/>
 		{/if}
 	</div>
 </div>
-
-{#snippet sidePanelColumn(panel: Snippet<[boolean]>, width: string)}
-	<div class="{sidePanelCollapsed ? 'w-10' : width} shrink-0 transition-all duration-200">
-		<div
-			class="border-surface-700/20 bg-surface-900/90 h-full overflow-hidden rounded-md border shadow-xl backdrop-blur-sm"
-		>
-			{@render panel(false)}
-		</div>
-	</div>
-{/snippet}
-
-{#snippet controlsButton()}
-	<button
-		type="button"
-		class="bg-primary-500 text-surface-950 absolute right-3 bottom-3 flex size-12 items-center justify-center rounded-full shadow-lg"
-		aria-label={m.breeding_controls()}
-		onclick={() => (controlsOpen = true)}
-	>
-		<Icon icon="tabler:adjustments" size={22} />
-	</button>
-{/snippet}

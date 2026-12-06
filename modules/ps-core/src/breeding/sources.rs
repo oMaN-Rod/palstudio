@@ -5,29 +5,65 @@
 //! knows which mode it's in.
 //!
 //! * [`OwnedSource`]    — Save Mode. One ref per owned pal, carrying its real
-//!   gender + passives + provenance.
-//! * [`SelectedSource`] — Selection Mode. User's theoretical picks. Gender
-//!   defaults to Wildcard so the solver treats them as flexible.
+//!   gender + passives + IVs + provenance.
+//! * [`SelectedSource`] — Selection Mode. The user's theoretical picks, with
+//!   whatever gender / passives / IVs they typed. Gender defaults to Wildcard
+//!   so the solver treats them as flexible.
 //! * [`WildSource`]     — optional. One Wildcard ref per breedable species,
 //!   representing "go catch one". Composable via [`CompositeSource`].
 
-use std::collections::BTreeSet;
+use std::collections::HashSet;
+use std::sync::Arc;
 
 use serde::Deserialize;
 use serde_json::Value;
 
+use super::candidate::{GroupKey, PalRef, Passives, SourcePal};
 use super::data::BreedingDB;
-use super::model::{Gender, Origin, PalRef, Provenance};
+use super::model::{Gender, IvTarget, IvValues, Origin, Provenance};
+
+/// What an adapter needs to turn its inputs into candidates: the request (so it
+/// knows which passives are wanted and which IVs matter) and a counter that
+/// stamps each candidate with its creation order.
+pub struct SeedContext<'a> {
+    pub db: &'a BreedingDB,
+    pub required: &'a [String],
+    pub iv_target: &'a IvTarget,
+    seq: u32,
+}
+
+impl<'a> SeedContext<'a> {
+    pub fn new(db: &'a BreedingDB, required: &'a [String], iv_target: &'a IvTarget) -> Self {
+        Self {
+            db,
+            required,
+            iv_target,
+            seq: 0,
+        }
+    }
+
+    fn next_seq(&mut self) -> u32 {
+        let seq = self.seq;
+        self.seq += 1;
+        seq
+    }
+
+    /// How many candidates adapters have produced so far. The solver continues
+    /// the numbering so every candidate's creation order is unique.
+    pub fn created(&self) -> u32 {
+        self.seq
+    }
+}
 
 /// Produces the initial `PalRef` leaves for the solver.
 pub trait SourceAdapter {
-    fn initial_refs(&self, db: &BreedingDB) -> Vec<PalRef>;
+    fn initial_refs(&self, ctx: &mut SeedContext<'_>) -> Vec<Arc<PalRef>>;
 }
 
 /// Wraps owned-pal summaries. Accepts the shape the frontend sends for Save
 /// Mode: `character_id` (species), `gender` ("Male"/"Female"/"Unknown"),
-/// `passive_skills` ([str, ...]), plus optional provenance
-/// (`instance_id`, `nickname`, `level`, `owner_uid`).
+/// `passive_skills` ([str, ...]), optional `ivs` (`{hp, attack, defense}`), plus
+/// optional provenance (`instance_id`, `nickname`, `level`, `owner_uid`).
 #[derive(Debug, Default)]
 pub struct OwnedSource {
     pals: Vec<OwnedPal>,
@@ -40,6 +76,8 @@ struct OwnedPal {
     gender: Option<String>,
     #[serde(default)]
     passive_skills: Option<Vec<Value>>,
+    #[serde(default)]
+    ivs: Option<IvValues>,
     instance_id: Option<Value>,
     nickname: Option<Value>,
     level: Option<Value>,
@@ -62,9 +100,8 @@ impl OwnedSource {
                 .map(|p| OwnedPal {
                     character_id: Some(p.character_id),
                     gender: p.gender,
-                    passive_skills: Some(
-                        p.passive_skills.into_iter().map(Value::String).collect(),
-                    ),
+                    passive_skills: Some(p.passive_skills.into_iter().map(Value::String).collect()),
+                    ivs: p.ivs,
                     instance_id: p.instance_id,
                     nickname: p.nickname,
                     level: p.level,
@@ -81,43 +118,56 @@ pub struct OwnedPalInput {
     pub gender: Option<String>,
     #[serde(default)]
     pub passive_skills: Vec<String>,
+    /// Talent HP / shot / defense exactly as the save stores them.
+    #[serde(default)]
+    pub ivs: Option<IvValues>,
+    #[serde(default)]
     pub instance_id: Option<Value>,
+    #[serde(default)]
     pub nickname: Option<Value>,
+    #[serde(default)]
     pub level: Option<Value>,
+    #[serde(default)]
     pub owner_uid: Option<Value>,
 }
 
 impl SourceAdapter for OwnedSource {
-    fn initial_refs(&self, db: &BreedingDB) -> Vec<PalRef> {
+    fn initial_refs(&self, ctx: &mut SeedContext<'_>) -> Vec<Arc<PalRef>> {
         let mut refs = Vec::new();
         for pal in &self.pals {
             let raw_cid = pal.character_id.clone().unwrap_or_default();
             let species = normalize_species(Some(&raw_cid));
-            if species.is_empty() || !db.is_breedable(&species) {
+            let Some(idx) = ctx.db.index_of(&species) else {
                 continue;
-            }
-            refs.push(PalRef {
-                species,
-                gender: Gender::coerce(pal.gender.as_deref()),
-                passives: clean_passives(pal.passive_skills.as_deref()),
-                generation: 0,
-                parents: None,
-                origin: Origin::Owned,
-                provenance: Provenance {
-                    instance_id: pal.instance_id.clone(),
-                    nickname: pal.nickname.clone(),
-                    level: pal.level.clone(),
-                    owner_uid: pal.owner_uid.clone(),
-                    raw_character_id: Some(Value::String(raw_cid)),
+            };
+            let passives =
+                Passives::from_skills(clean_passives(pal.passive_skills.as_deref()), ctx.required);
+            let ivs = pal.ivs.map_or(0, |iv| iv.relevant_to(ctx.iv_target));
+            refs.push(PalRef::source(
+                ctx.db,
+                SourcePal {
+                    species: idx,
+                    gender: Gender::coerce(pal.gender.as_deref()),
+                    passives,
+                    ivs,
+                    origin: Origin::Owned,
+                    provenance: Provenance {
+                        instance_id: pal.instance_id.clone(),
+                        nickname: pal.nickname.clone(),
+                        level: pal.level.clone(),
+                        owner_uid: pal.owner_uid.clone(),
+                        raw_character_id: Some(Value::String(raw_cid)),
+                    },
                 },
-            });
+                ctx.next_seq(),
+            ));
         }
         refs
     }
 }
 
-/// User-selected theoretical pals. `gender` omitted → Wildcard. Unbreedable
-/// species are dropped; warnings are collected on the struct for surfacing.
+/// User-selected theoretical pals. `gender` omitted → Wildcard. IVs left out
+/// can't be counted on for an IV target, so they score as "can't supply".
 #[derive(Debug, Default)]
 pub struct SelectedSource {
     selected: Vec<SelectedPal>,
@@ -130,6 +180,8 @@ struct SelectedPal {
     gender: Option<String>,
     #[serde(default)]
     passives: Option<Vec<Value>>,
+    #[serde(default)]
+    ivs: Option<IvValues>,
 }
 
 impl SelectedSource {
@@ -152,6 +204,7 @@ impl SelectedSource {
                     species: Some(p.species),
                     gender: p.gender,
                     passives: Some(p.passives.into_iter().map(Value::String).collect()),
+                    ivs: p.ivs,
                 })
                 .collect(),
             warnings: Vec::new(),
@@ -165,37 +218,42 @@ pub struct SelectedPalInput {
     pub gender: Option<String>,
     #[serde(default)]
     pub passives: Vec<String>,
+    #[serde(default)]
+    pub ivs: Option<IvValues>,
 }
 
 impl SourceAdapter for SelectedSource {
-    fn initial_refs(&self, db: &BreedingDB) -> Vec<PalRef> {
+    fn initial_refs(&self, ctx: &mut SeedContext<'_>) -> Vec<Arc<PalRef>> {
         let mut refs = Vec::new();
         for entry in &self.selected {
             let raw = entry.species.clone().unwrap_or_default();
             let species = normalize_species(Some(&raw));
-            if species.is_empty() {
-                continue;
-            }
-            if !db.is_breedable(&species) {
+            let Some(idx) = ctx.db.index_of(&species) else {
                 // The adapter trait takes `&self`, so warnings are recorded by the
-                // caller via `take_warnings`.
+                // caller (the handler filters unbreedable picks itself).
                 continue;
-            }
+            };
             let gender = entry
                 .gender
                 .as_deref()
                 .filter(|s| !s.is_empty())
                 .map(|g| Gender::coerce(Some(g)))
                 .unwrap_or(Gender::Wildcard);
-            refs.push(PalRef {
-                species,
-                gender,
-                passives: clean_passives(entry.passives.as_deref()),
-                generation: 0,
-                parents: None,
-                origin: Origin::Selected,
-                provenance: Provenance::default(),
-            });
+            let passives =
+                Passives::from_skills(clean_passives(entry.passives.as_deref()), ctx.required);
+            let ivs = entry.ivs.map_or(0, |iv| iv.relevant_to(ctx.iv_target));
+            refs.push(PalRef::source(
+                ctx.db,
+                SourcePal {
+                    species: idx,
+                    gender,
+                    passives,
+                    ivs,
+                    origin: Origin::Selected,
+                    provenance: Provenance::default(),
+                },
+                ctx.next_seq(),
+            ));
         }
         refs
     }
@@ -203,16 +261,17 @@ impl SourceAdapter for SelectedSource {
 
 /// One Wildcard ref per breedable species not in `exclude` — wild-caught pals.
 pub struct WildSource {
-    exclude: std::collections::HashSet<String>,
+    exclude: HashSet<String>,
 }
 
 impl WildSource {
     pub fn new() -> Self {
         Self {
-            exclude: std::collections::HashSet::new(),
+            exclude: HashSet::new(),
         }
     }
 
+    #[allow(dead_code)]
     pub fn with_exclude(exclude: impl IntoIterator<Item = String>) -> Self {
         Self {
             exclude: exclude.into_iter().collect(),
@@ -227,25 +286,32 @@ impl Default for WildSource {
 }
 
 impl SourceAdapter for WildSource {
-    fn initial_refs(&self, db: &BreedingDB) -> Vec<PalRef> {
-        db.breedable_tribes()
-            .into_iter()
-            .filter(|tribe| !self.exclude.contains(tribe))
-            .map(|tribe| PalRef {
-                species: tribe,
-                gender: Gender::Wildcard,
-                passives: BTreeSet::new(),
-                generation: 0,
-                parents: None,
-                origin: Origin::Wild,
-                provenance: Provenance::default(),
-            })
-            .collect()
+    fn initial_refs(&self, ctx: &mut SeedContext<'_>) -> Vec<Arc<PalRef>> {
+        let mut refs = Vec::new();
+        for (idx, name) in ctx.db.all_species() {
+            if self.exclude.contains(name) {
+                continue;
+            }
+            // A wild pal's IVs are a fresh roll, so it never supplies an IV target.
+            refs.push(PalRef::source(
+                ctx.db,
+                SourcePal {
+                    species: idx,
+                    gender: Gender::Wildcard,
+                    passives: Passives::default(),
+                    ivs: 0,
+                    origin: Origin::Wild,
+                    provenance: Provenance::default(),
+                },
+                ctx.next_seq(),
+            ));
+        }
+        refs
     }
 }
 
-/// Merge multiple adapters' refs. De-duplicates identical group keys
-/// (species + gender + full passive set).
+/// Merge multiple adapters' refs. De-duplicates candidates that would behave
+/// identically as parents (same species, gender, effective passives and IVs).
 pub struct CompositeSource {
     adapters: Vec<Box<dyn SourceAdapter>>,
 }
@@ -257,17 +323,16 @@ impl CompositeSource {
 }
 
 impl SourceAdapter for CompositeSource {
-    fn initial_refs(&self, db: &BreedingDB) -> Vec<PalRef> {
+    fn initial_refs(&self, ctx: &mut SeedContext<'_>) -> Vec<Arc<PalRef>> {
         let mut out = Vec::new();
-        let mut seen: std::collections::HashSet<(String, Gender, BTreeSet<String>)> =
-            std::collections::HashSet::new();
+        // The earlier adapter wins: an owned pal beats another with the same
+        // traits, since the handler lists owned pals first and they cost nothing.
+        let mut seen: HashSet<GroupKey> = HashSet::new();
         for adapter in &self.adapters {
-            for ref_pal in adapter.initial_refs(db) {
-                let key = ref_pal.group_key();
-                if !seen.insert(key) {
-                    continue;
+            for ref_pal in adapter.initial_refs(ctx) {
+                if seen.insert(ref_pal.group_key()) {
+                    out.push(ref_pal);
                 }
-                out.push(ref_pal);
             }
         }
         out
@@ -293,15 +358,18 @@ pub fn normalize_species(raw: Option<&str>) -> String {
     trimmed.to_string()
 }
 
-fn clean_passives(raw: Option<&[Value]>) -> BTreeSet<String> {
+fn clean_passives(raw: Option<&[Value]>) -> Vec<String> {
     let Some(arr) = raw else {
-        return BTreeSet::new();
+        return Vec::new();
     };
-    arr.iter()
-        .filter_map(|v| v.as_str())
-        .map(|s| s.trim().to_string())
-        .filter(|s| !s.is_empty())
-        .collect()
+    let mut out: Vec<String> = Vec::new();
+    for v in arr.iter().filter_map(|v| v.as_str()) {
+        let s = v.trim();
+        if !s.is_empty() && !out.iter().any(|x| x == s) {
+            out.push(s.to_string());
+        }
+    }
+    out
 }
 
 #[cfg(test)]
@@ -325,10 +393,37 @@ mod tests {
             Value::String("  Runner ".into()),
             Value::Null,
             Value::String("".into()),
+            Value::String("Runner".into()),
         ];
-        let set = clean_passives(Some(&v));
-        assert!(set.contains("Legend"));
-        assert!(set.contains("Runner"));
-        assert_eq!(set.len(), 2);
+        let got = clean_passives(Some(&v));
+        assert_eq!(got, ["Legend", "Runner"]);
+    }
+
+    #[test]
+    fn passives_split_requested_from_junk() {
+        let required = vec!["Legend".to_string(), "Runner".to_string()];
+        let p = Passives::from_skills(
+            ["Runner", "Brave", "Legend", "Brave"].map(String::from),
+            &required,
+        );
+        assert_eq!(p.desired, 0b11);
+        assert_eq!(
+            p.junk_count(),
+            1,
+            "the same unwanted skill twice is one skill"
+        );
+        assert_eq!(p.to_wire(&required), ["Legend", "Runner", "Brave"]);
+    }
+
+    /// Two owned pals sharing an unwanted skill offer a smaller pool than two
+    /// with different ones, which is what makes the wanted passives likelier.
+    #[test]
+    fn union_dedupes_shared_junk() {
+        let required = vec!["Legend".to_string()];
+        let a = Passives::from_skills(["Legend", "Brave"].map(String::from), &required);
+        let b = Passives::from_skills(["Brave"].map(String::from), &required);
+        let c = Passives::from_skills(["Swift"].map(String::from), &required);
+        assert_eq!(Passives::union_count(&a, &b), 2);
+        assert_eq!(Passives::union_count(&a, &c), 3);
     }
 }

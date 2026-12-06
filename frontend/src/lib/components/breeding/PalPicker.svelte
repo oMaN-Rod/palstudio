@@ -152,7 +152,7 @@
 							? 'bg-primary-500/15 text-primary-300'
 							: 'text-surface-400 hover:text-surface-200'}"
 						onclick={() => (viewMode = 'grid')}
-						title="Grid"
+						title={m.breeding_view_grid()}
 					>
 						<Icon icon="tabler:layout-grid" size={15} />
 					</button>
@@ -162,7 +162,7 @@
 							? 'bg-primary-500/15 text-primary-300'
 							: 'text-surface-400 hover:text-surface-200'}"
 						onclick={() => (viewMode = 'list')}
-						title="List"
+						title={m.breeding_view_grid_list()}
 					>
 						<Icon icon="tabler:list" size={15} />
 					</button>

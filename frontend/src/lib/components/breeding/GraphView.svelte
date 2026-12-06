@@ -5,6 +5,7 @@
 	import type { TreeNode } from '$lib/breeding/dendrogram/types';
 	import type { LayoutMode } from '$lib/breeding/dendrogram/layouts';
 	import ChainDendrogram from './ChainDendrogram.svelte';
+	import ChainEstimate from './ChainEstimate.svelte';
 	import { Slider } from '$components/ui';
 
 	let {
@@ -98,6 +99,11 @@
 					<Icon icon="tabler:circle-check" size={11} class="text-success-400 shrink-0" />
 				{:else}
 					<Icon icon="tabler:circle-x" size={11} class="text-error-400 shrink-0" />
+				{/if}
+				{#if activeChain.steps.length}
+					<span class="hidden shrink-0 sm:inline-flex">
+						<ChainEstimate seconds={activeChain.estimate_seconds} eggs={activeChain.expected_eggs} />
+					</span>
 				{/if}
 				{#if activeChain.matched_passives.length}
 					<div class="ml-1 flex shrink-0 flex-wrap gap-1">
