@@ -178,6 +178,9 @@ impl RetocConverter {
                 .map_err(|error| ConvertError::ToolUnavailable(error.to_string()))?;
             progress(total, content_length);
         }
+        // The digest hashes the in-memory chunks; the caller reads this file
+        // back with sync std I/O, so the writer buffer must land on disk first
+        // or extraction sees a truncated archive.
         file.flush()
             .await
             .map_err(|error| ConvertError::ToolUnavailable(error.to_string()))?;
