@@ -156,6 +156,7 @@
 	} from '$types';
 	import * as m from '$i18n/messages';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import { getWebSignalSession, getStoredDesktop } from '$lib/signal/webSession';
 	import 'maplibre-gl/dist/maplibre-gl.css';
 	import {
@@ -2324,7 +2325,7 @@
 
 	{#if reconnecting}
 		<div class="reconnect-banner" role="status">
-			<Icon icon="svg-spinners:180-ring-with-bg" size={18} class="shrink-0" />
+			<Spinner size="size-[18px]" tone="current" />
 			<span class="reconnect-banner-text">
 				{m.signal_reconnecting({
 					name: reconnectingDesktopName,

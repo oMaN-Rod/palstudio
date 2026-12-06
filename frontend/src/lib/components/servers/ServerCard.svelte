@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import type { Server } from '$types';
 	import { Card } from '$components/ui';
@@ -94,7 +95,7 @@
 					{#if isRunning}
 						<Icon icon="tabler:square" size={14} />
 					{:else if starting}
-						<Icon icon="tabler:loader-2" size={14} class="animate-spin" />
+						<Spinner size="size-3.5" tone="current" />
 					{:else}
 						<Icon icon="tabler:player-play" size={14} />
 					{/if}

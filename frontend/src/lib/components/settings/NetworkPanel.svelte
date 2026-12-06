@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import { onMount } from 'svelte';
 	import { Button, Card, Input } from '$components/ui';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
@@ -384,10 +385,11 @@
 						disabled={network.loadingStatus}
 						title={m.network_status()}
 					>
-						<Icon
-							icon="tabler:refresh"
-							class={network.loadingStatus ? 'animate-spin' : ''}
-						/>
+						{#if network.loadingStatus}
+							<Spinner size="size-4" tone="current" />
+						{:else}
+							<Icon icon="tabler:refresh" />
+						{/if}
 					</Button>
 				</div>
 

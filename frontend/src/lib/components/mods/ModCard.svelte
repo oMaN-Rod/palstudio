@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { untrack } from 'svelte';
 	import { PUBLIC_DESKTOP_MODE } from '$env/static/public';
@@ -497,7 +498,7 @@
 			{/if}
 			{#if chainPending}
 				<p class="text-surface-400 flex items-start gap-1.5">
-					<Icon icon="tabler:loader-2" size={12} class="mt-0.5 shrink-0 animate-spin" />
+					<Spinner size="size-3" tone="current" class="mt-0.5" />
 					{m.mods_update_applying({ name })}
 				</p>
 			{/if}

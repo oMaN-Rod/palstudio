@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import * as THREE from 'three';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import type { Snippet } from 'svelte';
@@ -167,9 +168,7 @@
 		></canvas>
 		{#if status === 'loading'}
 			<div class="absolute inset-0 flex items-center justify-center">
-				<div
-					class="border-surface-500 border-t-primary-500 size-8 animate-spin rounded-full border-2"
-				></div>
+				<Spinner size="size-8" />
 			</div>
 		{/if}
 	</div>

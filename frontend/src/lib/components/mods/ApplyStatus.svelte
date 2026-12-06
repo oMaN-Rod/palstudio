@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import type { Component } from 'svelte';
 	import { Button } from '$components/ui';
@@ -49,7 +50,7 @@
 {/if}
 {#if applying}
 	<span class={[pill, 'bg-surface-700 text-surface-200']} role="status">
-		<Icon icon="tabler:loader-2" size={12} class="animate-spin" />
+		<Spinner size="size-3" tone="current" />
 		{m.mods_apply_stage_applying()}
 	</span>
 {:else if refused}

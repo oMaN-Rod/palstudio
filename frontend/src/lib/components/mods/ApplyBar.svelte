@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { untrack, type Component } from 'svelte';
 	import { Button, Progress } from '$components/ui';
@@ -109,14 +110,15 @@
 			]}
 		>
 			<div class="flex flex-wrap items-center gap-3">
-				<Icon
-					icon={planError ? 'tabler:alert-circle' : progress ? 'tabler:loader-2' : 'tabler:clock'}
-					size={20}
-					class={[
-						'shrink-0',
-						planError ? 'text-error-400' : progress ? 'animate-spin' : 'text-warning-400'
-					]}
-				/>
+				{#if !planError && progress}
+					<Spinner size="size-5" tone="current" />
+				{:else}
+					<Icon
+						icon={planError ? 'tabler:alert-circle' : 'tabler:clock'}
+						size={20}
+						class={['shrink-0', planError ? 'text-error-400' : 'text-warning-400']}
+					/>
+				{/if}
 				<div class="flex min-w-0 flex-1 flex-col gap-0.5 text-sm">
 					{#if pending}
 						<span class="text-warning-400">{m.mods_list_pending()}</span>

@@ -1,32 +1,22 @@
 <script lang="ts">
+	// The site-wide loading indicator: every caller keeps the long-standing
+	// `size` API (`<Spinner size="size-8" />`) and gets the Chillet loader.
 	import { cn } from '$theme';
-	import { staticIcons } from '$types/icons';
+	import ChilletLoader from './ChilletLoader.svelte';
 
-	let { size = 'size-10', ...additionalProps } = $props<{
+	let {
+		size = 'size-10',
+		tone = 'primary',
+		label = 'Loading',
+		class: className = '',
+		...additionalProps
+	}: {
 		size?: string;
-		[key: string]: any;
-	}>();
+		class?: string;
+		label?: string;
+		tone?: 'primary' | 'secondary' | 'tertiary' | 'current';
+		[key: string]: unknown;
+	} = $props();
 </script>
 
-<figure
-	class={cn('spinner aspect-square rounded-full', size)}
-	style="filter: drop-shadow(0 0 8px color-mix(in srgb, var(--color-primary-300) 30%, transparent));"
-	{...additionalProps}
->
-	<img src={staticIcons.lamball} alt="Loading" class="absolute inset-0 m-auto" />
-</figure>
-
-<style>
-	.spinner {
-		animation: spin 2s linear infinite;
-	}
-
-	@keyframes spin {
-		from {
-			transform: rotate(0deg);
-		}
-		to {
-			transform: rotate(360deg);
-		}
-	}
-</style>
+<ChilletLoader class={cn(size, className)} {tone} {label} {...additionalProps} />

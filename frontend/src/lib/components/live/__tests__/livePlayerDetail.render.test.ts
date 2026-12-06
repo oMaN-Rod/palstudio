@@ -88,7 +88,7 @@ describe('LivePlayerDetail heal progress', () => {
 			}
 		});
 
-		expect(screen.getByAltText('Loading')).toBeTruthy();
+		expect(screen.getByRole('status', { name: 'Loading', hidden: true })).toBeTruthy();
 		expect(container.querySelectorAll('[aria-busy="true"]')).toHaveLength(1);
 	});
 
@@ -97,7 +97,7 @@ describe('LivePlayerDetail heal progress', () => {
 			props: { player: player({ level: 12 }), pals: [gamePal()], ...handlers }
 		});
 
-		expect(screen.queryByAltText('Loading')).toBeNull();
+		expect(screen.queryByRole('status', { name: 'Loading', hidden: true })).toBeNull();
 	});
 });
 

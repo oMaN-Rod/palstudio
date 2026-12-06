@@ -12,6 +12,7 @@
 </script>
 
 <script lang="ts">
+	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { PUBLIC_DESKTOP_MODE } from '$env/static/public';
 	import { untrack } from 'svelte';
@@ -376,7 +377,7 @@
 	</Card>
 {:else}
 	<Card class="text-surface-400 flex items-center justify-center gap-2 text-sm">
-		<Icon icon="tabler:loader-2" size={16} class="animate-spin" />
+		<Spinner size="size-4" tone="current" />
 		<span role="status">{m.mods_preparing_server()}</span>
 	</Card>
 {/if}

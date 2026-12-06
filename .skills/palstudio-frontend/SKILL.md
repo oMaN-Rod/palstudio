@@ -112,14 +112,13 @@ worth linking.
 
 ## Loading indicators
 
-- `<Spinner />` (`$components/ui`) is the default loader everywhere: the
-  spinning lamball.
-- `<ChilletLoader />` (`$components/ui`, `ui/spinner/`) is an opt-in,
-  self-contained loader: Chillet's head cut live from the game model
-  (`chilletModel.ts`) and drawn as a themed hologram in a Web Worker
-  (`chilletWorker.ts`, falls back to the main thread via `chilletRenderer.ts`).
-  Props: `class` (size, default `size-10`), `tone`
-  (`primary | secondary | tertiary | current`), `label`. Before the head is
-  ready, and without WebGL, it shows a CSS silhouette
-  (`chillet-silhouette.webp`). Drop it in where you want it; nothing else
-  needs wiring.
+- `<Spinner />` (`$components/ui`) is the loader everywhere; it renders
+  `<ChilletLoader />`. Props: `size` (default `size-10`), `class`, `tone`
+  (`primary | secondary | tertiary | current`), `label`. Use it instead of
+  hand-rolled `animate-spin` icons.
+- `<ChilletLoader />` (`ui/spinner/`) is Chillet's head cut live from the game
+  model (`chilletModel.ts`) and drawn as a themed hologram in a Web Worker
+  (`chilletWorker.ts`; falls back to the main thread via `chilletRenderer.ts`).
+  Before the head is ready, and without WebGL, it shows a CSS silhouette
+  (`chillet-silhouette.webp`). It preloads the model the first time it is
+  imported.
