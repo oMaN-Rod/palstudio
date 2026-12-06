@@ -8,7 +8,7 @@
 # image — so it works from the Docker host, other machines, and Funnel
 # hosts alike; no rebuild is needed when your IP changes.
 #
-#   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+#   docker compose -f docker/compose.yml -f docker/compose.build.yml up -d --build   (from the repo root)
 #
 # (scripts/build-docker.sh / .ps1 build the same way and detect the IP only
 # for the convenience URL they print.)

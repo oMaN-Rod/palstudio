@@ -11,11 +11,11 @@ PalStudio — a Palworld save-file editor/manager (fork of `palworld-save-pal`).
 Rust workspace backend + SvelteKit UI. Ships as a Tauri desktop app
 (Windows/Linux/macOS), a browser webapp (wasm worker), and Docker. GPLv3.
 **Not affiliated with Pocketpair** — game data stays under its own license
-(see `THIRD_PARTY_NOTICES.md`).
+(see `docs/THIRD_PARTY_NOTICES.md`).
 
 ⚠️ **This tool rewrites real game saves.** Any code path that writes a save
 must back up first (`backup_save_directory`), and tests must only ever touch
-fixtures (`tests/fixtures/`, `contract/fixtures/`) — never a real save.
+fixtures (`tests/fixtures/`, including the wire-contract corpus in `tests/fixtures/contract/`) — never a real save.
 
 ## Non-negotiable rules
 
@@ -33,7 +33,7 @@ fixtures (`tests/fixtures/`, `contract/fixtures/`) — never a real save.
    The wire-contract suite
    (`cargo test -p ps-server --test wire_contract`) guards the WS protocol —
    a failure means protocol drift, fix the code or consciously update the
-   fixture (see `contract/README.md`).
+   fixture (see `tests/fixtures/contract/README.md`).
 3. **Never commit secrets or key material.** `https-*.pem`, `.env`,
    dev DBs (`*.db`, `*.db-wal`, `*.db-shm`) are local artifacts. TLS keys
    belong to the runtime dir (`ps-network` generates them), release signing
@@ -87,16 +87,19 @@ PalStudio/                 ← repo root (this file's directory)
 ├── cloudflare/            The palstudio.app Cloudflare Worker + its wrangler.jsonc: WebRTC
 │                          signaling broker, TURN minting, /install UA router
 │                          (src/install.ts), and the website (serves ui_build/).
-├── contract/              Golden WS fixtures replayed by the wire-contract test. Load-bearing.
 ├── data/json/             Generated game data (35 files: pals, items, breeding, meshes, l10n…).
-├── tests/fixtures/        Save fixtures shared by every crate's tests (never real saves).
+├── tests/fixtures/        Save fixtures shared by every crate's tests (never real saves), and
+│                          contract/: golden WS fixtures replayed by the wire-contract test. Load-bearing.
 ├── scripts/               Build/install/data tooling; catalogue in scripts/README.md.
 ├── docs/                  README.md (index), guides/ (rust-dev-guide, install),
 │                          plugins/ (authoring guide + api/ reference),
 │                          Arch/ (architecture KB + dated audits).
 ├── .github/               CI (ci.yml), desktop/release/amity/web/docker workflows.
-├── dev.sh, dev.ps1        One-shot dev launchers (all modes; --check for preflight).
-└── install.sh, install.ps1  Public one-line installers (fetched by URL: do not move).
+├── docker/                Dockerfile (+ Dockerfile.dockerignore), compose.yml, compose.build.yml.
+├── install/               desktop.sh/.ps1 (served as palstudio.app/install.sh/.ps1),
+│                          server.sh/.ps1 (fetched from GitHub by URL; old
+│                          scripts/install-server.* paths are forwarding stubs).
+└── dev.sh, dev.ps1        One-shot dev launchers (all modes; --check for preflight).
 ```
 
 Outside the repo (parent dir `/mnt/dev/Dev/Coding_Projects/PalStudio/`):
@@ -122,7 +125,7 @@ unenforced, and a stale index silently resolves the wrong pal.
 
 | What | Where |
 |---|---|
-| Settings, presets, UPS, servers, blueprints, plugins, mods | `ps-rs.db` (SQLite, WAL; dev: repo root; Docker: `./db`; desktop: per-user dir) |
+| Settings, presets, UPS, servers, blueprints, plugins, mods | `ps-rs.db` (SQLite, WAL; dev: `.dev/`; Docker: the `palstudio-db` volume; desktop: per-user dir) |
 | Save backups | `<app_root>/backups/steam/<world>_<timestamp>/` (`PS_APP_ROOT` env or cwd); GPS gets a sibling `.backup` |
 | Docker server mounts | `<app_root>/servers/<name>/{saves,mods,logicmods,nativemods}` |
 | TLS cert/key | app dir = DB parent dir (`https-cert.pem`, `https-key.pem`) |

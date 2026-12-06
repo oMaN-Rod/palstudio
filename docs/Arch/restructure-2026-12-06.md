@@ -472,3 +472,21 @@ On `v1.5.x-opt`, oldest first (after the merge of the two v1.5.x lines):
 
 An earlier same-day move of `ps-amity` into `crates/` was undone before it
 was pushed, and is not in the history.
+
+## Follow-up: root folder tidy (2026-12-06)
+
+| Before | After | Notes |
+|---|---|---|
+| `Dockerfile`, `.dockerignore` | `docker/Dockerfile`, `docker/Dockerfile.dockerignore` | Build context stays the repo root; BuildKit reads the ignore file beside the Dockerfile. `docker-publish.yml` passes `file: docker/Dockerfile`. |
+| `docker-compose.yml`, `docker-compose.build.yml` | `docker/compose.yml`, `docker/compose.build.yml` | The build override pins `name: palstudio`, so in-repo builds keep their project name and database volume. Downloaded copies save as `compose.yml`, which `docker compose up` finds on its own. |
+| `install.sh`, `install.ps1` | `install/desktop.sh`, `install/desktop.ps1` | Still served as palstudio.app/install.sh/.ps1: `deploy-web.yml` copies them under those names. |
+| `scripts/install-server.sh`, `.ps1` | `install/server.sh`, `install/server.ps1` | The old paths are forwarding stubs, so one-line commands in old READMEs and release notes keep working. |
+| `contract/` | `tests/fixtures/contract/` | All test data under `tests/`. |
+| `ps-rs.db*`, `https-*.pem`, `downloads/` (local, ignored) | `.dev/` (local, ignored) | `dev.sh` / `dev.ps1` pass `--db .dev/ps-rs.db`; the server writes its cert and downloads beside the DB. |
+| `THIRD_PARTY_NOTICES.md` | `docs/THIRD_PARTY_NOTICES.md` | Linked from the README's License section. The ps-amity mod zip ships its own `modules/ps-amity/THIRD_PARTY_NOTICES.md`, which stays put. |
+| `docs/plugins.md`, `docs/plugin-api.md`, `docs/rust-dev-guide.md` | removed | "Moved" stubs with no remaining links. |
+
+Links and installer defaults now name the repo by its current name,
+`oMaN-Rod/palstudio` (GitHub still redirects the old one). The GHCR image keeps
+its name, `ghcr.io/oman-rod/palworld-save-pal`, since image names do not
+redirect.

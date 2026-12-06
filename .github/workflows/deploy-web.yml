@@ -71,10 +71,12 @@ jobs:
         run: bun run verify:build
 
       # The palstudio.app/install endpoint redirects curl/irm to these two
-      # static assets; they must ride along with every site deploy.
+      # static assets; they must ride along with every site deploy. They are
+      # served under their public names, install.sh and install.ps1.
       - name: Stage the install scripts
         run: |
-          cp install.sh install.ps1 ui_build/
+          cp install/desktop.sh ui_build/install.sh
+          cp install/desktop.ps1 ui_build/install.ps1
 
       - name: Deploy to Cloudflare
         uses: cloudflare/wrangler-action@v3

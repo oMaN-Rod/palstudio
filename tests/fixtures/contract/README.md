@@ -9,7 +9,7 @@ coverage.
 
 ## Layout
 
-    fixtures/<corpus>/<nnn>_<message_type>.json
+    tests/fixtures/contract/<corpus>/<nnn>_<message_type>.json
 
 `<nnn>` is a zero-padded 3-digit scenario index. Replay order is filename order,
 over one WebSocket connection per corpus. Committed corpora:

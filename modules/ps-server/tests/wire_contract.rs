@@ -1,4 +1,4 @@
-//! Replays the committed request/response fixtures under `contract/fixtures/`
+//! Replays the committed request/response fixtures under `tests/fixtures/contract/`
 //! against an in-process server and asserts each response sequence still
 //! matches, frame for frame and in order. The fixtures are committed golden
 //! snapshots of the wire protocol the Svelte frontend consumes, so this suite
@@ -739,14 +739,14 @@ async fn replay_all_fixtures(fixtures_root: &std::path::Path) -> usize {
 
 #[tokio::test]
 async fn replay_recorded_wire_fixtures() {
-    let fixtures_root = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../contract/fixtures");
+    let fixtures_root = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../tests/fixtures/contract");
     let fixtures_replayed = replay_all_fixtures(&fixtures_root).await;
     // The golden corpus is committed, so zero replayed fixtures means it went
     // missing -- a hard failure, never a silent green with no coverage.
     assert!(
         fixtures_replayed > 0,
         "no committed wire-contract fixtures replayed from {} -- the golden \
-         corpus under contract/fixtures/ must be present (see contract/README.md)",
+         corpus under tests/fixtures/contract/ must be present (see its README.md)",
         fixtures_root.display()
     );
 }

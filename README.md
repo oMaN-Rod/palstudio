@@ -38,7 +38,7 @@ flowchart LR
 ```
 
 > [!NOTE]
-> PalStudio was called **Palworld Save Pal (PSP)** until v1.5.0. It's the same project under a new name, and your settings, presets and blueprints carry over. Old links to `oMaN-Rod/palworld-save-pal` redirect here.
+> PalStudio was called **Palworld Save Pal (PSP)** until v1.5.0. It's the same project under a new name, and your settings, presets and blueprints carry over. Old links to `oMaN-Rod/palstudio` redirect here.
 
 ## Download
 
@@ -69,25 +69,25 @@ On Windows the standalone zip lands under `%LOCALAPPDATA%\PalStudio` with
 the `palstudio` CLI and desktop-app shortcuts; prefer the MSI with
 `$env:PALSTUDIO_MSI = '1'` before the `iex`. Direct downloads (MSI, zip,
 dmg, AppImage, deb) stay available on the
-[releases](https://github.com/oMaN-Rod/palworld-save-pal/releases) page.
+[releases](https://github.com/oMaN-Rod/palstudio/releases) page.
 
 **Server / headless** (prebuilt bundle with launcher + desktop app + web UI +
 game data — asks for standalone vs background service on interactive
 terminals, and seeds the [network policy](docs/install.md#network-policy-all-editions-incl-docker)):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/scripts/install-server.sh | sh
+curl -fsSL https://raw.githubusercontent.com/oMaN-Rod/palstudio/main/install/server.sh | bash
 ```
 
 ```powershell
-irm https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/scripts/install-server.ps1 | iex
+irm https://raw.githubusercontent.com/oMaN-Rod/palstudio/main/install/server.ps1 | iex
 ```
 
 **From source** (Rust toolchains; the binary provisions its UI/game data on
 first run):
 
 ```bash
-cargo install --git https://github.com/oMaN-Rod/palworld-save-pal palstudio
+cargo install --git https://github.com/oMaN-Rod/palstudio palstudio
 palstudio   # → http://127.0.0.1:5174
 ```
 
@@ -232,7 +232,7 @@ need:
 
 ```bash
 mkdir palstudio && cd palstudio
-curl -fsSLO https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/docker-compose.yml
+curl -fsSLO https://raw.githubusercontent.com/oMaN-Rod/palstudio/main/docker/compose.yml
 docker compose up -d     # → http://127.0.0.1:5174
 ```
 
@@ -244,14 +244,14 @@ the UI — either run the helper scripts, which auto-detect the IP:
 > Linux
 
 ```bash
-git clone https://github.com/oMaN-Rod/palworld-save-pal.git && cd palworld-save-pal
+git clone https://github.com/oMaN-Rod/palstudio.git && cd palstudio
 ./scripts/build-docker.sh
 ```
 
 > Windows
 
 ```powershell
-git clone https://github.com/oMaN-Rod/palworld-save-pal.git; cd palworld-save-pal
+git clone https://github.com/oMaN-Rod/palstudio.git; cd palstudio
 .\scripts\build-docker.ps1
 ```
 
@@ -259,7 +259,7 @@ git clone https://github.com/oMaN-Rod/palworld-save-pal.git; cd palworld-save-pa
 
 ```bash
 PUBLIC_WS_URL=192.168.1.20:5174/ws \
-  docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+  docker compose -f docker/compose.yml -f docker/compose.build.yml up -d --build
 ```
 
 ## Developer guide
@@ -327,7 +327,7 @@ On Windows, with the game closed:
 
 [GNU General Public License v3.0](LICENSE). You're free to use, modify and redistribute this software, as long as derivative works use the same license and make their source available.
 
-The GPL covers PalStudio's own source. It doesn't extend to the Palworld game data and derived assets in this repository, which remain the property of their owners. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The GPL covers PalStudio's own source. It doesn't extend to the Palworld game data and derived assets in this repository, which remain the property of their owners. See [docs/THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) for what that covers and the third-party software PalStudio uses.
 
 > [!NOTE]
 > PalStudio is a fan-made tool. It isn't affiliated with, endorsed by or sponsored by Pocketpair, Inc. Palworld is a trademark of Pocketpair, Inc. All game names, artwork, models and data belong to their respective owners, and appear here only so the tool can read and display your own save file.

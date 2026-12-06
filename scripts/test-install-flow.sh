@@ -74,7 +74,7 @@ loc_of() { curl -fsS -o /dev/null -w '%{redirect_url}' -A "$1" "$base/install"; 
 [ "$(loc_of 'Mozilla/5.0 (Linux; Ubuntu 24.04) PowerShell/7.4.1')" = "$base/install.ps1" ] \
   || fail "pwsh-on-Linux UA must get install.ps1"
 [ "$(loc_of 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0')" = \
-  "https://github.com/oMaN-Rod/palworld-save-pal/releases" ] \
+  "https://github.com/oMaN-Rod/palstudio/releases" ] \
   || fail "browser UA must get the releases page"
 pass "endpoint serves the right script per User-Agent"
 

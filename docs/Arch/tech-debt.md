@@ -53,11 +53,11 @@ those files keep the docs honest.
 
 | Item | Status | Action |
 |---|---|---|
-| `ps-rs.db` + `-wal`/`-shm` at repo root | Dev-run leftovers (gitignored) | Safe to remove when no server is running. |
+| `ps-rs.db` + `-wal`/`-shm` at repo root | **Done:** dev runs keep their DB, certs and downloads in `.dev/` (gitignored). | — |
 | `https-cert.pem` / `https-key.pem` at repo root | Untracked dev artifacts — **private key next to a repo** | **Done:** ignored in `.gitignore`. Treat as dev-only, never commit. |
 | `frontend/src/lib/data/index.ts` + `scripts/debarrel-data.mjs` | **Done:** both gone on `v1.5.x-opt`; every importer uses the module directly. | — |
 | `scripts/install-server.sh` `printf '%s\n' "$db_path" >/dev/null` | **Done:** removed. | — |
-| `docker-compose.yml` header comment | **Done:** describes same-origin dialing. | — |
+| `docker/compose.yml` header comment | **Done:** describes same-origin dialing. | — |
 | `.mimocode/`, `.zcode/plans/` | Tool scratch | Ignore. |
 
 ## 3. Optimization roadmap

@@ -18,7 +18,7 @@ pub struct AssetPaths {
     pub data_dir: PathBuf,
 }
 
-const DEFAULT_REPO: &str = "oMaN-Rod/palworld-save-pal";
+const DEFAULT_REPO: &str = "oMaN-Rod/palstudio";
 const SIGNING_PUBLIC_KEY: &[u8; 32] = &[
     28, 163, 7, 28, 242, 168, 116, 229, 210, 190, 104, 92, 159, 94, 44, 123, 68, 38, 75, 85, 152,
     226, 47, 222, 127, 71, 31, 160, 31, 13, 81, 222,

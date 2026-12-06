@@ -62,7 +62,7 @@ older `v1.5.x` line, which still has the plain `ws.rs` + static SPA server.
 
 ## Install tooling (same branch)
 
-- `scripts/install-server.sh` (~577 l) / `install-server.ps1` (~328 l):
+- `install/server.sh` (~577 l) / `install/server.ps1` (~328 l):
   server installs — download release bundle, verify **Ed25519-signed
   checksum manifest**, stage, migrate `ps-rs.db`, swap prefix, install
   systemd/launchd/Windows-scheduled-task service, health check with rollback.

@@ -678,7 +678,7 @@ pub(crate) fn security_warnings(config: &NetworkConfig) -> Vec<String> {
 }
 
 /// True when the environment re-applies `PS_LISTEN`/`PS_PORT`/`PS_PIN` on
-/// every boot (the Docker posture set by docker-compose.yml).
+/// every boot (the Docker posture set by docker/compose.yml).
 fn env_mode_always() -> bool {
     std::env::var(ENV_MODE).is_ok_and(|mode| mode.trim().eq_ignore_ascii_case("always"))
 }

@@ -82,7 +82,7 @@ a single time, records a guard, and is inert thereafter.
 
 `modules/ps-server/tests/wire_contract.rs` guards the WebSocket wire protocol the
 Svelte frontend depends on. It starts an in-process Rust server, replays each
-committed fixture under `contract/fixtures/<corpus>/<nnn>_<message_type>.json`
+committed fixture under `tests/fixtures/contract/<corpus>/<nnn>_<message_type>.json`
 in filename order, and asserts response-sequence equality
 (`IGNORED_PATHS`, plus dedicated comparators, mask only irreducibly
 nondeterministic values). It is a regression net against accidental protocol
@@ -96,7 +96,7 @@ cargo test -p ps-server --test wire_contract -- --nocapture
 
 The fixtures are committed golden inputs, so the suite always runs and **fails
 loudly if the corpus is missing** rather than skipping. See
-`contract/README.md` for the fixture format and how to update one when a
+`tests/fixtures/contract/README.md` for the fixture format and how to update one when a
 response legitimately changes.
 
 End-to-end request timing (e.g. `select_save`) shows up in the `--dev`
@@ -106,12 +106,12 @@ server logs — no separate perf script is needed.
 
 A prebuilt multi-arch image is published to GHCR by
 `.github/workflows/docker-publish.yml`; `docker compose up -d` pulls it.
-`Dockerfile` is 3-stage: bun UI build → cargo-chef cached Rust build
+`docker/Dockerfile` is 3-stage: bun UI build → cargo-chef cached Rust build
 (`ps-server` only) → debian-slim runtime. The SPA dials its WebSocket
 same-origin, so `PUBLIC_WS_URL` defaults to empty and nothing is baked in.
-To build locally instead: `docker compose -f docker-compose.yml -f
-docker-compose.build.yml up -d --build`. The DB persists in the `./db` bind
-mount.
+To build locally instead, from the repo root: `docker compose -f
+docker/compose.yml -f docker/compose.build.yml up -d --build`. The DB persists
+in the `palstudio-db` named volume.
 
 ## CI
 

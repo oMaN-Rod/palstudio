@@ -3,9 +3,9 @@
 | Channel | Best for | Command |
 | --- | --- | --- |
 | One-line install | End users | `curl -fsSL https://palstudio.app/install \| bash` / `irm https://palstudio.app/install \| iex` |
-| Desktop artifacts | Manual downloads | [releases](https://github.com/oMaN-Rod/palworld-save-pal/releases) |
-| Server bootstrap | Servers / headless boxes | `scripts/install-server.sh` / `.ps1` (see below) |
-| From source | Rust toolchains | `cargo install --git https://github.com/oMaN-Rod/palworld-save-pal palstudio` |
+| Desktop artifacts | Manual downloads | [releases](https://github.com/oMaN-Rod/palstudio/releases) |
+| Server bootstrap | Servers / headless boxes | `install/server.sh` / `.ps1` (see below) |
+| From source | Rust toolchains | `cargo install --git https://github.com/oMaN-Rod/palstudio palstudio` |
 | Docker | Self-hosters | `docker compose up -d` |
 
 ## One-line install
@@ -61,7 +61,7 @@ destination), `PALSTUDIO_INSTALL_DIR` (zip location),
 ## Desktop (direct download)
 
 Grab the matching artifact from the
-[releases](https://github.com/oMaN-Rod/palworld-save-pal/releases) page —
+[releases](https://github.com/oMaN-Rod/palstudio/releases) page —
 `windows.msi` or `windows-standalone.zip`, `macos.dmg` (universal),
 `linux.AppImage` / `linux.deb` — and install it as usual. All of them stay
 available alongside the one-line installer; use whichever you prefer. The
@@ -75,17 +75,17 @@ web UI + game data — asks for standalone vs background service on interactive
 terminals and seeds the [network policy](#network-policy-all-editions-incl-docker):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/scripts/install-server.sh | sh
+curl -fsSL https://raw.githubusercontent.com/oMaN-Rod/palstudio/main/install/server.sh | bash
 ```
 
 ```powershell
-irm https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/scripts/install-server.ps1 | iex
+irm https://raw.githubusercontent.com/oMaN-Rod/palstudio/main/install/server.ps1 | iex
 ```
 
 What it does:
 
 1. Detects OS and architecture, resolves the latest release (or `$VERSION`,
-   e.g. `VERSION=v1.4.2 sh install-server.sh`).
+   e.g. `VERSION=v1.4.2 bash server.sh`).
 2. Downloads the prebuilt server bundle and verifies its SHA-256 against the
    release checksums.
 3. Installs under `~/.local/share/palstudio` (or `/opt/palstudio` as root,
@@ -224,7 +224,7 @@ no rebind (only the port and listen mode rebind).
 ## From source
 
 ```sh
-cargo install --git https://github.com/oMaN-Rod/palworld-save-pal palstudio
+cargo install --git https://github.com/oMaN-Rod/palstudio palstudio
 palstudio   # → http://127.0.0.1:5174
 ```
 
@@ -241,7 +241,7 @@ provisioned assets. See `palstudio --help` for explicit `--ui-dir` /
 
 ```bash
 mkdir palstudio && cd palstudio
-curl -fsSLO https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/docker-compose.yml
+curl -fsSLO https://raw.githubusercontent.com/oMaN-Rod/palstudio/main/docker/compose.yml
 docker compose up -d
 ```
 
@@ -307,7 +307,8 @@ The channels are produced by CI, in this order:
    their signed checksums.
 3. Publishing the draft release fires **Publish Docker image** (GHCR) and
    the Nexus/Discord uploads. Deploy Web (`deploy-web.yml`) ships the site
-   **including the current `install.sh` / `install.ps1`** to
+   **including the current `install/desktop.sh` / `.ps1`** (served as
+   `install.sh` / `install.ps1`) to
    palstudio.app/install — re-run it manually after installer-only changes.
 
 ### Release signing key
@@ -321,8 +322,8 @@ matching key signs it.
   secret; CI signs both manifests with `openssl pkeyutl -sign -rawin`. Keep an
   offline backup (e.g. `~/.palstudio-release-signing-private.pem`, mode 0600) —
   losing it means rotating the pinned keys before the next release can ship.
-- The **public key** is pinned in all four installers (`install.sh`,
-  `install.ps1`, `scripts/install-server.sh/.ps1`); all four must carry the
+- The **public key** is pinned in all four installers (`install/desktop.sh`,
+  `install/desktop.ps1`, `install/server.sh/.ps1`); all four must carry the
   same key. Releases published before signed manifests (≤ v1.4.x) are
   rejected with a dedicated error — that is intentional (fail closed).
 

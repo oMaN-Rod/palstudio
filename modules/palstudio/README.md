@@ -1,10 +1,10 @@
 # palstudio
 
-The [PalStudio](https://github.com/oMaN-Rod/palworld-save-pal) server — a
+The [PalStudio](https://github.com/oMaN-Rod/palstudio) server — a
 Palworld save-editor backend with the web UI served built-in.
 
 ```
-cargo install --git https://github.com/oMaN-Rod/palworld-save-pal palstudio
+cargo install --git https://github.com/oMaN-Rod/palstudio palstudio
 palstudio
 # → http://127.0.0.1:5174
 ```
@@ -28,7 +28,7 @@ release checksums, and starts. Later runs reuse the provisioned assets.
 ```
 
 `PALSTUDIO_REPO=<owner>/<name>` overrides the GitHub repository assets are
-provisioned from (defaults to `oMaN-Rod/palworld-save-pal`).
+provisioned from (defaults to `oMaN-Rod/palstudio`).
 
 Building from source requires a C/C++ compiler (the Oodle decompressor and
 Lua 5.4 are compiled in-tree). GPL-3.0-only.

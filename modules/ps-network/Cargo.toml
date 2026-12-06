@@ -9,7 +9,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 description = "PalStudio network policy: listen modes, IP allowlists, PIN auth, tailscale detection"
-repository = "https://github.com/oMaN-Rod/palworld-save-pal"
+repository = "https://github.com/oMaN-Rod/palstudio"
 
 [features]
 default = []

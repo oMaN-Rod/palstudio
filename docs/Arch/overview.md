@@ -84,7 +84,7 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
   `frontend/.env` (PUBLIC_WS_URL, PUBLIC_DESKTOP_MODE).
 - `scripts/`: build, install and data-generator scripts; every one, with its
   callers, is listed in [scripts/README.md](../../scripts/README.md).
-- `Dockerfile`: 3 stages — bun UI → cargo-chef (only `-p ps-server`) →
+- `docker/Dockerfile`: 3 stages — bun UI → cargo-chef (only `-p ps-server`) →
   debian-slim runtime. Healthcheck probes http then `-k https` (TLS-aware).
 - `.github/workflows/`: `ci.yml` (two parallel jobs: `test` = ps-app
   dependency guard, wasm32 checks, unit/integration/doc tests; `frontend` =
@@ -99,7 +99,7 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
 | Suite | Where |
 |---|---|
 | Rust unit/integration | `cargo test --workspace` |
-| Wire-contract (protocol guard) | `modules/ps-server/tests/wire_contract.rs` + `contract/fixtures/` |
+| Wire-contract (protocol guard) | `modules/ps-server/tests/wire_contract.rs` + `tests/fixtures/contract/` |
 | Mod-routing fixtures | `modules/ps-core/tests/fixtures/mods/` |
 | UI vitest unit/integration | `frontend` (`*.test.ts` colocated) |
 | Playwright e2e | `frontend/tests/{e2e,mods,responsive}` (3 configs) |

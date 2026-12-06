@@ -22,5 +22,8 @@ modules/ps-amity
 target
 docs
 tests
-Dockerfile
-docker-compose.yml
+# BuildKit reads this file because it sits beside docker/Dockerfile; the
+# build context is still the repo root.
+docker
+install
+.dev

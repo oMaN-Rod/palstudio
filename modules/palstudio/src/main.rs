@@ -202,7 +202,7 @@ fn launch_desktop() -> anyhow::Result<()> {
         desktop.is_file(),
         "the desktop app ({}) is not part of this install — the bundle was built without it.\n\
          Use `palstudio webapp`, or install the desktop app from the releases page:\n\
-         https://github.com/oMaN-Rod/palworld-save-pal/releases",
+         https://github.com/oMaN-Rod/palstudio/releases",
         desktop.display()
     );
     let status = std::process::Command::new(&desktop)

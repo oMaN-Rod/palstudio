@@ -6,7 +6,7 @@
 
 export type InstallTarget = 'sh' | 'ps1' | 'browser';
 
-export const RELEASES_URL = 'https://github.com/oMaN-Rod/palworld-save-pal/releases';
+export const RELEASES_URL = 'https://github.com/oMaN-Rod/palstudio/releases';
 
 // PowerShell names itself in the User-Agent on every platform, including
 // pwsh on Linux. curl and wget are never browsers. Anything else

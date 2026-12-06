@@ -5,8 +5,8 @@ Build, install and data tooling. Day-to-day development goes through
 rest from the repo root unless a row says otherwise.
 
 Several paths here are public contracts: `install-server.sh/.ps1` are fetched
-by URL (README, palstudio.app/install, release notes), and the workflows call
-the AppImage scripts by path. Moving a script means updating every caller
+by URL (old README copies, release notes) and are now stubs forwarding to
+`install/server.sh/.ps1`, and the workflows call the AppImage scripts by path. Moving a script means updating every caller
 listed below.
 
 The UI's own build helpers (`.env` writers, sitemap, desktop-build pruning,
@@ -21,7 +21,7 @@ build-output checks, icon subsets) live in `frontend/scripts/` and run from
 | `build-ui-desktop.sh` / `.ps1` | `bun install` + `bun run build:desktop` in `frontend/`. The env and build steps live in that package script, so local, CI and Tauri's `beforeBuildCommand` agree. | `build-desktop.sh` (the `.ps1` builds the UI itself); by hand |
 | `build-appimage.sh` | The release workflow's AppImage steps, runnable locally (Linux only). | `dev.sh --build-appimage` |
 | `appimage-strip-graphics.sh` | Removes the Ubuntu graphics libs Tauri's AppImage bundler copies in, which break Mesa/EGL on other distros. | `release.yml`, `desktop-rust.yml`, `build-appimage.sh` |
-| `build-docker.sh` / `.ps1` | Builds and starts the Docker image locally (compose + `docker-compose.build.yml`). | by hand (`dev.sh --docker` does the same steps inline) |
+| `build-docker.sh` / `.ps1` | Builds and starts the Docker image locally (`docker/compose.yml` + `docker/compose.build.yml`). | by hand (`dev.sh --docker` does the same steps inline) |
 | `build-ooz-wasm.sh` | Rebuilds the vendored Oodle codec for the browser (`frontend/vendor/ooz`) with emscripten in Docker. Rarely needed. | by hand |
 | `ooz-wasm-shim.h` | libc++ compatibility header force-included by `build-ooz-wasm.sh`. | `build-ooz-wasm.sh` |
 | `bump.ps1` | Sets the single project version in the root `Cargo.toml` (`[workspace.package]`). | by hand, before a release |
@@ -30,7 +30,7 @@ build-output checks, icon subsets) live in `frontend/scripts/` and run from
 
 | Script | What it does | Called by |
 |---|---|---|
-| `install-server.sh` / `.ps1` | Fail-closed server installers: verify the signed checksum manifest, stage, swap atomically, roll back on a failed health check. | users, via URL; palstudio.app/install |
+| `install-server.sh` / `.ps1` | Forwarding stubs for the old one-line URLs: fetch and run `install/server.sh` / `.ps1` (the fail-closed server installers). Safe to delete once old links have aged out. | users, via old URLs |
 | `test-install-flow.sh` | End-to-end test of the install one-liners against the local mock below, including tampered checksums and updates. | by hand, after installer changes |
 | `install-mock-server.py` | Local stand-in for palstudio.app/install and the GitHub releases API. | `test-install-flow.sh` |
 | `turn/provision.sh` + `turnserver.conf.tmpl` | Provisions the coturn relay used by remote access (AlmaLinux/EL9). Run on the relay host, from the folder holding both files. | by hand, on the TURN server |

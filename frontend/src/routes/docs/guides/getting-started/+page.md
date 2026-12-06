@@ -21,7 +21,7 @@ For server environments or advanced users, a prebuilt image is published to GHCR
 
 ```bash
 mkdir palstudio && cd palstudio
-curl -fsSLO https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/docker-compose.yml
+curl -fsSLO https://raw.githubusercontent.com/oMaN-Rod/palstudio/main/docker/compose.yml
 docker compose up -d
 ```
 

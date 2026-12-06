@@ -46,6 +46,12 @@ $ErrorActionPreference = "Stop"
 
 # Every port/path below is load-bearing in the real config.
 $RepoRoot       = Split-Path -Parent $MyInvocation.MyCommand.Path
+# Local dev state lives in .dev/ (git-ignored): the database and its WAL
+# files, plus what the server writes beside it (generated HTTPS cert/key, mod
+# downloads).
+$DevDir         = Join-Path $RepoRoot ".dev"
+$DevDb          = Join-Path $DevDir "ps-rs.db"
+New-Item -ItemType Directory -Force -Path $DevDir | Out-Null
 $UiDir          = Join-Path $RepoRoot "frontend"
 $PsDesktopDir  = Join-Path $RepoRoot "modules/ps-desktop"
 $PsWebDir      = Join-Path $RepoRoot "modules/ps-web"
@@ -886,7 +892,7 @@ function Run-Webapp {
             Cmd=@($cargo, "run", "-p", "ps-server", "--",
                 "--host", $bind, "--port", "$serverPort",
                 "--ui-dir", $UiDir, "--data-dir", (Join-Path $RepoRoot "data"),
-                "--db", (Join-Path $RepoRoot "ps-rs.db"), "--dev") }
+                "--db", $DevDb, "--dev") }
     }
 
     $mux = Get-Mux
@@ -941,7 +947,7 @@ function Run-Webhost {
             Cmd=@($cargo, "run", "-p", "ps-server", "--",
                 "--host", $serverHost, "--port", "$serverPort", "--hosted",
                 "--ui-dir", $UiDir, "--data-dir", (Join-Path $RepoRoot "data"),
-                "--db", (Join-Path $RepoRoot "ps-rs.db"), "--dev") }
+                "--db", $DevDb, "--dev") }
     }
 
     $mux = Get-Mux
@@ -1061,7 +1067,7 @@ function Run-WebSpa {
     $server = Spawn-BgTagged "ps-server" @($cargo, "run", "-p", "ps-server", "--",
         "--host", $h, "--port", "$port", "--hosted",
         "--ui-dir", (Join-Path $RepoRoot "ui_build"), "--data-dir", (Join-Path $RepoRoot "data"),
-        "--db", (Join-Path $RepoRoot "ps-rs.db"), "--dev") $RepoRoot $null
+        "--db", $DevDb, "--dev") $RepoRoot $null
     Wait-ForHttp "http://127.0.0.1:$port" "ps-server" 300 | Out-Null
     Write-Host ""
     Write-Host "  ▸ PalStudio web-spa running:  http://127.0.0.1:$port" -ForegroundColor Cyan
@@ -1261,18 +1267,18 @@ function Run-Serve {
     $server = Spawn-BgTagged "ps-server" @($cargo, "run", "-p", "ps-server", "--",
         "--host", $h, "--port", "$port", "--hosted",
         "--ui-dir", $UiDir, "--data-dir", (Join-Path $RepoRoot "data"),
-        "--db", (Join-Path $RepoRoot "ps-rs.db"), "--dev") $RepoRoot $null
+        "--db", $DevDb, "--dev") $RepoRoot $null
     Wait-OnProcs @($server) @()
 }
 
 function Run-Docker {
     $docker = Resolve-Tool "docker"
     if (-not $docker) { Die "docker not found." }
-    if (-not (Test-Path (Join-Path $RepoRoot "docker-compose.yml"))) {
-        Die "docker-compose.yml not found at repo root."
+    if (-not (Test-Path (Join-Path $RepoRoot "docker/compose.yml"))) {
+        Die "docker/compose.yml not found."
     }
-    if (-not (Test-Path (Join-Path $RepoRoot "docker-compose.build.yml"))) {
-        Die "docker-compose.build.yml not found at repo root."
+    if (-not (Test-Path (Join-Path $RepoRoot "docker/compose.build.yml"))) {
+        Die "docker/compose.build.yml not found."
     }
     $h = if ($HostAddr) { $HostAddr } else { (Detect-LanIp) }
     if (-not $h) { $h = "127.0.0.1" }
@@ -1283,10 +1289,10 @@ function Run-Docker {
     # host here would dead-end every viewer whose browser is not on this
     # machine and break Funnel/tailnet/localhost access after any IP change.
     $rc = Spawn-FgTagged "docker-build" @($docker, "compose",
-        "-f", "docker-compose.yml", "-f", "docker-compose.build.yml", "build") $RepoRoot $null
+        "-f", "docker/compose.yml", "-f", "docker/compose.build.yml", "build") $RepoRoot $null
     if ($rc -ne 0) { Die "docker compose build failed." }
     $rc = Spawn-FgTagged "docker-up" @($docker, "compose",
-        "-f", "docker-compose.yml", "-f", "docker-compose.build.yml", "up", "-d") $RepoRoot $null
+        "-f", "docker/compose.yml", "-f", "docker/compose.build.yml", "up", "-d") $RepoRoot $null
     if ($rc -ne 0) { Die "docker compose up failed." }
     Log-Ok "Docker backend up — connect at http://${h}:$ServerPortDefault"
     Write-Host "  Logs: docker compose logs -f   ·   Stop: docker compose down" -ForegroundColor DarkGray

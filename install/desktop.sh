@@ -10,7 +10,7 @@
 set -euo pipefail
 IFS=$'\n\t'
 
-REPO="${PALSTUDIO_REPO:-oMaN-Rod/palworld-save-pal}"
+REPO="${PALSTUDIO_REPO:-oMaN-Rod/palstudio}"
 VERSION="${PALSTUDIO_VERSION:-}"
 API_BASE="${PALSTUDIO_API_BASE:-https://api.github.com}"
 DL_BASE="${PALSTUDIO_DOWNLOAD_BASE:-https://github.com}"

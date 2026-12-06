@@ -12,12 +12,12 @@ name: Build and Release
 #   PalStudio-<tag>-macos.dmg                (universal DMG: arm64 + x64)
 #   PalStudio-<tag>-linux.AppImage           (cross-distro AppImage)
 #   PalStudio-<tag>-linux.deb
-# The install scripts served at palstudio.app/install (repo root install.sh /
-# install.ps1, staged into the site by deploy-web.yml) download the four
+# The install scripts served at palstudio.app/install (install/desktop.sh /
+# desktop.ps1, staged into the site by deploy-web.yml) download the four
 # standalone artifacts and verify them against:
 #   PalStudio-<tag>-checksums.txt            (sha256sum-style, desktop artifacts)
 #   PalStudio-<tag>-checksums.txt.sig        (Ed25519 signature)
-# Server bundles feed scripts/install-server.sh / .ps1 and the palstudio
+# Server bundles feed install/server.sh / .ps1 and the palstudio
 # crate's first-run provisioning (asset names are load-bearing there):
 #   palstudio-<tag>-server-<platform>.tar.gz (binaries + ui + data)
 #   palstudio-<tag>-server-checksums.txt     (sha256sum-style, all bundles)
@@ -334,7 +334,7 @@ jobs:
           path: palstudio/ui_build/
           if-no-files-found: error
 
-  # Prebuilt server bundles consumed by install.sh / install.ps1 and the
+  # Prebuilt server bundles consumed by install/server.sh / .ps1 and the
   # palstudio crate's first-run provisioning. macOS x86_64 is cross-compiled
   # from the arm64 runner (GitHub no longer ships Intel macOS runners);
   # `target` empty means a native build.
@@ -428,7 +428,7 @@ jobs:
           Then: http://127.0.0.1:5174
 
           The recommended entry point is the install script:
-          https://github.com/oMaN-Rod/palworld-save-pal#installation
+          https://github.com/oMaN-Rod/palstudio#installation
           EOF
           tar -czf "dist/$asset" -C dist/stage palstudio
           rm -rf dist/stage
@@ -454,7 +454,7 @@ jobs:
           Then: http://127.0.0.1:5174
 
           The recommended entry point is the install script:
-          https://github.com/oMaN-Rod/palworld-save-pal#installation
+          https://github.com/oMaN-Rod/palstudio#installation
           ") | Set-Content dist/stage/palstudio/README.txt
           tar -czf "dist/$asset" -C dist/stage palstudio
           Remove-Item -Recurse -Force dist/stage

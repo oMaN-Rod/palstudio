@@ -7,7 +7,7 @@ end-to-end with zero infrastructure:
   /install            User-Agent sniffed, exactly like the Cloudflare Worker's
                       install.ts: curl/wget -> /install.sh, PowerShell ->
                       /install.ps1, browsers -> the GitHub releases page.
-  /install.sh|.ps1    The repo-root installer scripts.
+  /install.sh|.ps1    The desktop installers, install/desktop.sh|.ps1.
   /api/repos/<owner>/<repo>/releases/latest
                       Fabricated release metadata: every file in
                       --release-dir becomes an asset of --tag, with
@@ -33,7 +33,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote
 
-RELEASES_URL = "https://github.com/oMaN-Rod/palworld-save-pal/releases"
+RELEASES_URL = "https://github.com/oMaN-Rod/palstudio/releases"
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -97,9 +97,9 @@ class Handler(BaseHTTPRequestHandler):
             return self._redirect(f"/install.{target}")
 
         if url == "/install.sh":
-            return self._file(REPO_ROOT / "install.sh", "text/x-shellscript")
+            return self._file(REPO_ROOT / "install" / "desktop.sh", "text/x-shellscript")
         if url == "/install.ps1":
-            return self._file(REPO_ROOT / "install.ps1", "text/plain")
+            return self._file(REPO_ROOT / "install" / "desktop.ps1", "text/plain")
 
         match = LATEST_RE.match(url)
         if match:

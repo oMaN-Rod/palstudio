@@ -11,6 +11,12 @@ set -euo pipefail
 
 # Every port/path below is load-bearing in the real config.
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# Local dev state lives in .dev/ (git-ignored): the database and its WAL
+# files, plus what the server writes beside it (generated HTTPS cert/key, mod
+# downloads).
+DEV_DIR="$REPO_ROOT/.dev"
+DEV_DB="$DEV_DIR/ps-rs.db"
+mkdir -p "$DEV_DIR"
 UI_DIR="$REPO_ROOT/frontend"
 PS_DESKTOP_DIR="$REPO_ROOT/modules/ps-desktop"
 PS_WEB_DIR="$REPO_ROOT/modules/ps-web"
@@ -650,7 +656,7 @@ run_webapp() {
         SPAWN_CWD="$REPO_ROOT" spawn_bg_tagged ps-server "$cargo" run -p ps-server -- \
             --host "$bind" --port "$server_port" \
             --ui-dir "$UI_DIR" --data-dir "$REPO_ROOT/data" \
-            --db "$REPO_ROOT/ps-rs.db" --dev
+            --db "$DEV_DB" --dev
         server_pid="$LAST_BG_PID"
     fi
     wait_for_http "${vite_scheme}://${host}:${vite_port}" "Vite" 60 || true
@@ -696,7 +702,7 @@ run_webhost() {
         SPAWN_CWD="$REPO_ROOT" spawn_bg_tagged ps-server "$cargo" run -p ps-server -- \
             --host "$server_host" --port "$server_port" --hosted \
             --ui-dir "$UI_DIR" --data-dir "$REPO_ROOT/data" \
-            --db "$REPO_ROOT/ps-rs.db" --dev
+            --db "$DEV_DB" --dev
         server_pid="$LAST_BG_PID"
     fi
     wait_for_http "${vite_scheme}://${vite_host}:${vite_port}" "Vite" 60 || true
@@ -769,7 +775,7 @@ run_web_spa() {
     SPAWN_CWD="$REPO_ROOT" spawn_bg_tagged ps-server "$cargo" run -p ps-server -- \
         --host "$server_host" --port "$server_port" --hosted \
         --ui-dir "$REPO_ROOT/ui_build" --data-dir "$REPO_ROOT/data" \
-        --db "$REPO_ROOT/ps-rs.db" --dev
+        --db "$DEV_DB" --dev
     server_pid="$LAST_BG_PID"
     wait_for_http "http://127.0.0.1:${server_port}" "ps-server" 300 || true
     printf '\n%s%s  ▸ PalStudio web-spa running:%s  %shttp://127.0.0.1:%s%s\n\n' \
@@ -887,7 +893,7 @@ run_serve() {
     SPAWN_CWD="$REPO_ROOT" spawn_bg_tagged ps-server "$cargo" run -p ps-server -- \
         --host "$host" --port "$port" --hosted \
         --ui-dir "$UI_DIR" --data-dir "$REPO_ROOT/data" \
-        --db "$REPO_ROOT/ps-rs.db" --dev
+        --db "$DEV_DB" --dev
     server_pid="$LAST_BG_PID"
     wait_on_pids "$server_pid"
 }
@@ -895,8 +901,8 @@ run_serve() {
 run_docker() {
     local docker host
     docker="$(resolve_tool docker || true)"; [[ -n "$docker" ]] || die "docker not found."
-    [[ -f "$REPO_ROOT/docker-compose.yml" ]] || die "docker-compose.yml not found at repo root."
-    [[ -f "$REPO_ROOT/docker-compose.build.yml" ]] || die "docker-compose.build.yml not found at repo root."
+    [[ -f "$REPO_ROOT/docker/compose.yml" ]] || die "docker/compose.yml not found."
+    [[ -f "$REPO_ROOT/docker/compose.build.yml" ]] || die "docker/compose.build.yml not found."
     host="${ARG_HOST:-$(detect_lan_ip)}"
     host="${host:-127.0.0.1}"
     banner "Docker: build + up  (same-origin WS dialing, port ${SERVER_PORT_DEFAULT})"
@@ -906,10 +912,10 @@ run_docker() {
     # host here would dead-end every viewer whose browser is not on this
     # machine and break Funnel/tailnet/localhost access after any IP change.
     spawn_fg_tagged docker-build "$docker" compose \
-        -f docker-compose.yml -f docker-compose.build.yml build \
+        -f docker/compose.yml -f docker/compose.build.yml build \
         || die "docker compose build failed."
     spawn_fg_tagged docker-up "$docker" compose \
-        -f docker-compose.yml -f docker-compose.build.yml up -d \
+        -f docker/compose.yml -f docker/compose.build.yml up -d \
         || die "docker compose up failed."
     log_ok "Docker backend up — connect at http://${host}:${SERVER_PORT_DEFAULT}"
     printf '%s  Logs: docker compose logs -f   ·   Stop: docker compose down%s\n' "$DIM" "$RESET" >&2

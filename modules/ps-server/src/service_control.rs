@@ -5,8 +5,8 @@
 //! exits gracefully so the new arrangement takes over the port.
 //!
 //! Definitions this module must stay in step with: the systemd unit and
-//! launchd plist written by install.sh, and the Scheduled Task written by
-//! install.ps1 (name `PalStudio`, agent label `app.palstudio.server`).
+//! launchd plist written by install/server.sh, and the Scheduled Task written by
+//! install/server.ps1 (name `PalStudio`, agent label `app.palstudio.server`).
 use std::net::SocketAddr;
 use std::sync::Arc;
 
@@ -577,7 +577,7 @@ fn install_service(manager: ServiceManager) -> Result<(), String> {
             }
             if !service_account_secure() {
                 return Err(format!(
-                    "required locked service account '{}' is missing; install-server.sh must create it first",
+                    "required locked service account '{}' is missing; install/server.sh must create it first",
                     SERVICE_USER
                 ));
             }

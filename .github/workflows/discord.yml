@@ -14,8 +14,8 @@ jobs:
             webhook_url: ${{ secrets.WEBHOOK_URL }}
             color: "2105893"
             username: "PalStudioBot"
-            avatar_url: "https://raw.githubusercontent.com/oMaN-Rod/palstudio/refs/heads/main/ps-ui/static/ps.png"
+            avatar_url: "https://raw.githubusercontent.com/oMaN-Rod/palstudio/refs/heads/main/frontend/static/ps.png"
             content: "<@&1354671583863640165>\nGrab the latest release:\nNexus Mods: https://www.nexusmods.com/palworld/mods/1827\nGithub: ${{ github.event.release.html_url }}"
             footer_title: "Changelog"
-            footer_icon_url: "https://raw.githubusercontent.com/oMaN-Rod/palstudio/refs/heads/main/ps-ui/static/ps.png"
+            footer_icon_url: "https://raw.githubusercontent.com/oMaN-Rod/palstudio/refs/heads/main/frontend/static/ps.png"
             footer_timestamp: true  

@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-PalStudio's own source is licensed under the [GNU General Public License v3.0](LICENSE).
+PalStudio's own source is licensed under the [GNU General Public License v3.0](../LICENSE).
 That grant covers the code in this repository. It does not cover the third-party
 material described below, which is included so the tool can read, render and explain
 Palworld save files.
@@ -34,7 +34,7 @@ project's GitHub repository and it will be addressed.
 ## Bundled software
 
 PS Amity, the optional in-game bridge, vendors its own dependencies. Their licences
-are listed separately in [`modules/ps-amity/THIRD_PARTY_NOTICES.md`](modules/ps-amity/THIRD_PARTY_NOTICES.md).
+are listed separately in [`modules/ps-amity/THIRD_PARTY_NOTICES.md`](../modules/ps-amity/THIRD_PARTY_NOTICES.md).
 
 PalStudio downloads, but does not redistribute, the following at the user's request:
 

@@ -20,7 +20,7 @@ try {
 $onWindows = [Runtime.InteropServices.RuntimeInformation]::IsOSPlatform(
     [Runtime.InteropServices.OSPlatform]::Windows)
 
-$Repo = if ($env:PALSTUDIO_REPO) { $env:PALSTUDIO_REPO } else { 'oMaN-Rod/palworld-save-pal' }
+$Repo = if ($env:PALSTUDIO_REPO) { $env:PALSTUDIO_REPO } else { 'oMaN-Rod/palstudio' }
 $Version = if ($env:PALSTUDIO_VERSION) { $env:PALSTUDIO_VERSION } else { '' }
 $ApiBase = if ($env:PALSTUDIO_API_BASE) { $env:PALSTUDIO_API_BASE } else { 'https://api.github.com' }
 $DlBase = if ($env:PALSTUDIO_DOWNLOAD_BASE) { $env:PALSTUDIO_DOWNLOAD_BASE } else { 'https://github.com' }

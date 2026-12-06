@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 description = "PalStudio desktop app (Tauri shell around the embedded server)"
-repository = "https://github.com/oMaN-Rod/palworld-save-pal"
+repository = "https://github.com/oMaN-Rod/palstudio"
 # Not publishable: the Tauri bundle resources (ui_build/, data/) are built by
 # bun + the release workflow, not `cargo install`.
 publish = false

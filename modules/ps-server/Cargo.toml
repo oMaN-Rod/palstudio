@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 description = "PalStudio HTTP/WebSocket server: axum backend serving the web UI and save-editing API"
-repository = "https://github.com/oMaN-Rod/palworld-save-pal"
+repository = "https://github.com/oMaN-Rod/palstudio"
 # Integration tests are ONE binary (tests/integration/main.rs) rather than one
 # per tests/*.rs file: each binary re-links the whole crate graph. Files that
 # must keep their own process are listed as [[test]] targets below.
