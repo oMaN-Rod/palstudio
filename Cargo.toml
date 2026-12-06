@@ -11,9 +11,21 @@ license = "GPL-3.0-only"
 
 [profile.dev]
 opt-level = 1
+# Line tables keep file:line in panics and backtraces (what crash reports and
+# failing tests need) without full variable debug info, which made every test
+# and app binary several hundred MB and the link step the slowest part of an
+# incremental build. CI used this already. For a debugger session with locals,
+# build with `--profile debugger` (below).
+debug = "line-tables-only"
 
 [profile.dev.package."*"]
 opt-level = 3
+
+# Full debug info for stepping through code in gdb/lldb/VS Code:
+# `cargo build --profile debugger` (binaries land in target/debugger/).
+[profile.debugger]
+inherits = "dev"
+debug = "full"
 
 # Thin LTO shrinks every release artifact (desktop installers, Docker image,
 # wasm); codegen-units = 1 trades a slower release build for size/speed.

@@ -22,8 +22,8 @@ concurrency:
 env:
   # rust-cache's recommendation: smaller cache snapshots, faster saves.
   CARGO_INCREMENTAL: 0
-  # Each test binary links its own debug info; panics still report line numbers.
-  CARGO_PROFILE_DEV_DEBUG: line-tables-only
+  # Debug info level (line tables) is set for every build in Cargo.toml's
+  # [profile.dev], so CI and local builds share one artifact shape.
 
 jobs:
   test:
