@@ -170,6 +170,12 @@ fork. Active lines:
 - `backup/*` — safety snapshots (pre-rebase tip, uncommitted work); never
   delete without checking they are contained elsewhere.
 
+Since 2026-12-05 `v1.5.x-opt` keeps the crates in `crates/` and the UI in
+`frontend/`, while upstream still has them at the root. Cherry-picks follow
+the move: edits land on the moved files, and with
+`git config merge.directoryRenames true` (set in this clone) files upstream
+adds under `ps-core/` etc. are placed in `crates/ps-core/` without a conflict.
+
 Check `git log --oneline <branch>..<other>` and `git status` before assuming
 what is where; never assume the working tree matches the branch you're
 discussing.
