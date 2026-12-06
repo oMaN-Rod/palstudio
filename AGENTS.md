@@ -5,6 +5,14 @@ repository. Read this first. Deeper topic docs live in
 [docs/Arch/](docs/Arch/README.md); user/plugin guides live in
 [docs/](docs/README.md) (indexed there: `guides/`, `plugins/` + `plugins/api/`, `Arch/`).
 
+**Agent skills live in [`.skills/`](.skills/README.md)**, one folder per
+topic, each with a `SKILL.md`: orientation, dev scripts, building, release &
+install, Docker, Rust backend, testing, frontend, save files, map, breeding,
+game data, networking, remote access (Signal), plugins, mods & Amity, and the
+git workflow. After this file, open the skill that matches your task (start
+with `palstudio-orientation` if you're new). They're written for any agent;
+don't copy them into a tool-specific folder such as `.claude/`.
+
 ## What this repo is
 
 PalStudio — a Palworld save-file editor/manager (fork of `palworld-save-pal`).
