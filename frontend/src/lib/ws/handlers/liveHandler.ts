@@ -10,4 +10,12 @@ export const liveFrameHandler: WSMessageHandler = {
 	}
 };
 
-export const liveHandlers = [liveFrameHandler];
+// The server acknowledges a live subscription with `{ active: true }`; the
+// frames that follow are what matter, so the ack only needs a home (without
+// one the dispatcher warned "No handler registered" on every map visit).
+export const subscribeLiveHandler: WSMessageHandler = {
+	type: MessageType.SUBSCRIBE_LIVE,
+	async handle() {}
+};
+
+export const liveHandlers = [liveFrameHandler, subscribeLiveHandler];

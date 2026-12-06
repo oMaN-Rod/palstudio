@@ -92,6 +92,12 @@ fn is_loopback_peer(peer: SocketAddr) -> bool {
 /// True when the upgrade's `Origin` is acceptable: same authority as the
 /// request's `Host`, or a loopback origin (`localhost`, a loopback IP).
 ///
+/// A loopback origin is accepted whatever the `Host` says, port included: a
+/// dev server or proxy on `localhost:5173` that forwards to this server as
+/// `localhost:5174` presents the same host name with two different ports,
+/// and refusing that pair (while accepting `localhost` against any other
+/// host) broke every page opened at `localhost` instead of `127.0.0.1`.
+///
 /// The port comparison only applies when BOTH authorities state one: an
 /// omitted port is the scheme default (80/443 — e.g. a Tailscale Funnel
 /// hostname behind its TLS terminator) and must not fail the match, while
@@ -113,23 +119,23 @@ fn ws_origin_allowed(headers: &HeaderMap) -> bool {
     };
     let origin_authority = authority.split(['/', '?', '#']).next().unwrap_or("");
     let (origin_host, origin_port) = split_authority(origin_authority);
+    if is_loopback_host(origin_host) {
+        return true;
+    }
     let Some(host_header) = headers
         .get(axum::http::header::HOST)
         .and_then(|value| value.to_str().ok())
         .map(str::trim)
     else {
-        // No Host to compare against: only a loopback origin is trustworthy.
-        return is_loopback_host(origin_host);
+        // No Host to compare against, and the origin is not loopback.
+        return false;
     };
     let (host_name, host_port) = split_authority(host_header);
-    if origin_host.eq_ignore_ascii_case(host_name) {
-        match (origin_port, host_port) {
+    origin_host.eq_ignore_ascii_case(host_name)
+        && match (origin_port, host_port) {
             (Some(origin_port), Some(host_port)) => origin_port == host_port,
             _ => true,
         }
-    } else {
-        is_loopback_host(origin_host)
-    }
 }
 
 fn is_loopback_host(host: &str) -> bool {
@@ -445,6 +451,67 @@ mod tests {
         assert!(is_loopback_peer(peer));
         let peer: SocketAddr = "[::1]:12345".parse().unwrap();
         assert!(is_loopback_peer(peer));
+    }
+
+    fn upgrade_headers(origin: Option<&str>, host: Option<&str>) -> HeaderMap {
+        let mut headers = HeaderMap::new();
+        if let Some(origin) = origin {
+            headers.insert(axum::http::header::ORIGIN, origin.parse().unwrap());
+        }
+        if let Some(host) = host {
+            headers.insert(axum::http::header::HOST, host.parse().unwrap());
+        }
+        headers
+    }
+
+    #[test]
+    fn a_loopback_origin_is_accepted_against_any_host_and_port() {
+        for origin in [
+            "http://localhost:5173",
+            "http://127.0.0.1:5173",
+            "https://[::1]:5173",
+        ] {
+            for host in [
+                Some("localhost:5174"),
+                Some("127.0.0.1:5174"),
+                Some("palstudio.example"),
+                None,
+            ] {
+                assert!(
+                    ws_origin_allowed(&upgrade_headers(Some(origin), host)),
+                    "{origin} against {host:?}"
+                );
+            }
+        }
+    }
+
+    #[test]
+    fn a_same_authority_origin_is_accepted() {
+        let headers = upgrade_headers(Some("https://ps.example:8443"), Some("ps.example:8443"));
+        assert!(ws_origin_allowed(&headers));
+        // An omitted port is the scheme default and does not fail the match.
+        let headers = upgrade_headers(Some("https://ps.example"), Some("ps.example:443"));
+        assert!(ws_origin_allowed(&headers));
+    }
+
+    #[test]
+    fn a_cross_site_origin_is_refused() {
+        let headers = upgrade_headers(Some("https://evil.example"), Some("127.0.0.1:5174"));
+        assert!(!ws_origin_allowed(&headers));
+        let headers = upgrade_headers(Some("https://evil.example"), None);
+        assert!(!ws_origin_allowed(&headers));
+        // Same host, different explicit port, not loopback: a different origin.
+        let headers = upgrade_headers(Some("http://ps.example:8080"), Some("ps.example:5174"));
+        assert!(!ws_origin_allowed(&headers));
+        let headers = upgrade_headers(Some("null"), Some("127.0.0.1:5174"));
+        assert!(!ws_origin_allowed(&headers));
+        let headers = upgrade_headers(Some("http://localhost.evil.example"), Some("127.0.0.1:5174"));
+        assert!(!ws_origin_allowed(&headers));
+    }
+
+    #[test]
+    fn an_upgrade_without_an_origin_is_accepted() {
+        assert!(ws_origin_allowed(&upgrade_headers(None, Some("127.0.0.1:5174"))));
     }
 
     #[test]
