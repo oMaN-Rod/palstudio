@@ -109,3 +109,17 @@ worth linking.
 - Run `bun run check` before finishing (0 errors).
 - `frontend/.env` is written by `dev.sh`/`dev.ps1` and the build scripts.
   Don't commit it.
+
+## Loading indicators
+
+- `<Spinner />` (`$components/ui`) is the default loader everywhere: the
+  spinning lamball.
+- `<ChilletLoader />` (`$components/ui`, `ui/spinner/`) is an opt-in,
+  self-contained loader: Chillet's head cut live from the game model
+  (`chilletModel.ts`) and drawn as a themed hologram in a Web Worker
+  (`chilletWorker.ts`, falls back to the main thread via `chilletRenderer.ts`).
+  Props: `class` (size, default `size-10`), `tone`
+  (`primary | secondary | tertiary | current`), `label`. Before the head is
+  ready, and without WebGL, it shows a CSS silhouette
+  (`chillet-silhouette.webp`). Drop it in where you want it; nothing else
+  needs wiring.

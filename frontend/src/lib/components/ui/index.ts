@@ -19,6 +19,7 @@ import Progress from './progress/Progress.svelte';
 import SectionHeader from './section-header/SectionHeader.svelte';
 import Select from './select/Select.svelte';
 import Slider from './slider/Slider.svelte';
+import ChilletLoader from './spinner/ChilletLoader.svelte';
 import Spinner from './spinner/Spinner.svelte';
 import Stopwatch from './stopwatch/Stopwatch.svelte';
 import Table from './table/Table.svelte';
@@ -30,6 +31,7 @@ export {
 	Button,
 	Card,
 	Checkbox,
+	ChilletLoader,
 	Combobox,
 	ContextMenu,
 	CornerDotButton,
