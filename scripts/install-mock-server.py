@@ -4,7 +4,7 @@
 Serves three things on one port so the install one-liners can be exercised
 end-to-end with zero infrastructure:
 
-  /install            User-Agent sniffed, exactly like signal-broker's
+  /install            User-Agent sniffed, exactly like the Cloudflare Worker's
                       install.ts: curl/wget -> /install.sh, PowerShell ->
                       /install.ps1, browsers -> the GitHub releases page.
   /install.sh|.ps1    The repo-root installer scripts.
@@ -42,7 +42,7 @@ DOWNLOAD_RE = re.compile(r"^/([^/]+/[^/]+)/releases/download/([^/]+)/([^/]+)$")
 
 
 def install_target(user_agent):
-    # Mirrors signal-broker/src/install.ts -- keep the two in step.
+    # Mirrors cloudflare/src/install.ts -- keep the two in step.
     ua = (user_agent or "").lower()
     if "powershell" in ua:
         return "ps1"

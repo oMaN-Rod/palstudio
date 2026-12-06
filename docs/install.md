@@ -291,8 +291,8 @@ PALSTUDIO_REPO=<owner>/fork PALSTUDIO_VERSION=v1.5.0-test \
 
 (`releases/latest` ignores drafts and prereleases, so pin `PALSTUDIO_VERSION`
 when testing those.) The Worker route itself can be checked locally with
-`bun run dev` in `signal-broker/` (wrangler dev) or `python3
-scripts/install-mock-server.py --release-dir … --tag …`; `signal-broker`
+`bun run dev` in `cloudflare/` (wrangler dev) or `python3
+scripts/install-mock-server.py --release-dir … --tag …`; `cloudflare/`
 unit-tests the User-Agent routing (`bun run test`).
 
 ## Release checklist (maintainers)

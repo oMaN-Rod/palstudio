@@ -68,7 +68,7 @@ older `v1.5.x` line, which still has the plain `ws.rs` + static SPA server.
   systemd/launchd/Windows-scheduled-task service, health check with rollback.
 - `scripts/test-install-flow.sh` + `install-mock-server.py`: flow tests
   against a mock release host (desktop installer paths).
-- `signal-broker/src/install.ts`: the `palstudio.app/install` UA router
+- `cloudflare/src/install.ts`: the `palstudio.app/install` UA router
   (curl→sh, PowerShell→ps1, browser→releases) + vitest matrix;
   `PalStudio_Install/server.py` is a 1:1 self-hosted mirror of that table.
 

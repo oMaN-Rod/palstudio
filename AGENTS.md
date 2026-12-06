@@ -81,8 +81,9 @@ PalStudio/                 ← repo root (this file's directory)
 │                          bundled by Tauri/Docker/release zips. Rebuild, never edit.
 ├── ps-amity/              UE4SS C++ mod (live game bridge) — separate CMake build,
 │                          not a Cargo crate, so it stays out of crates/.
-├── signal-broker/         Cloudflare Worker: WebRTC signaling, TURN minting,
-│                          /install UA router (src/install.ts).
+├── cloudflare/            The palstudio.app Cloudflare Worker + its wrangler.jsonc: WebRTC
+│                          signaling broker, TURN minting, /install UA router
+│                          (src/install.ts), and the website (serves ui_build/).
 ├── contract/              Golden WS fixtures replayed by the wire-contract test. Load-bearing.
 ├── data/json/             Generated game data (35 files: pals, items, breeding, meshes, l10n…).
 ├── tests/fixtures/        Save fixtures shared by every crate's tests (never real saves).
@@ -133,7 +134,7 @@ Three transports behind one `Transport` interface
    response via per-type promise queues (this is the "message API": 267 wire
    strings in `crates/ps-app/src/messages.rs`; older docs saying "123" are stale).
 2. **Worker transport** — ps-web wasm engine in a Web Worker (webapp build).
-3. **Signal** — WebRTC remote access via the Cloudflare signal-broker.
+3. **Signal** — WebRTC remote access via the signaling broker in `cloudflare/`.
 
 REST is used only for `POST /api/convert/sav-to-json|json-to-sav` (raw editor,
 non-worker targets). `docs/guides/rust-dev-guide.md` describes the wire-contract

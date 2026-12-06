@@ -84,4 +84,7 @@ jobs:
           # Pinned, not `latest`: 4.34.0 is the floor that refreshes the upload
           # token mid-flight, which a 10,600-file / 334 MB asset push needs.
           wranglerVersion: "4.118.0"
-          command: deploy
+          # wrangler.jsonc lives in cloudflare/ with the Worker it deploys; its
+          # paths (src/, ../ui_build) resolve against that file, and running
+          # from the root keeps the action's install to wrangler alone.
+          command: deploy --config cloudflare/wrangler.jsonc

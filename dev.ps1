@@ -49,7 +49,7 @@ $RepoRoot       = Split-Path -Parent $MyInvocation.MyCommand.Path
 $UiDir          = Join-Path $RepoRoot "frontend"
 $PsDesktopDir  = Join-Path $RepoRoot "crates/ps-desktop"
 $PsWebDir      = Join-Path $RepoRoot "crates/ps-web"
-$BrokerDir      = Join-Path $RepoRoot "signal-broker"
+$BrokerDir      = Join-Path $RepoRoot "cloudflare"
 $AmityDir       = Join-Path $RepoRoot "ps-amity"
 $EnvFile        = Join-Path $UiDir ".env"
 $NodeModules    = Join-Path $UiDir "node_modules"
@@ -464,16 +464,16 @@ function Ensure-BrokerInstall() {
     $bun = Resolve-Tool "bun"
     if (-not $bun) { Die "bun not found — run .\dev.ps1 -Check first." }
     if (Test-Path $BrokerModules) {
-        Log-Info "signal-broker/node_modules present — skipping bun install."
+        Log-Info "cloudflare/node_modules present — skipping bun install."
         return
     }
-    Log-Info "Running 'bun install' in signal-broker/…"
+    Log-Info "Running 'bun install' in cloudflare/…"
     Push-Location $BrokerDir
     try {
         & $bun install
-        if ($LASTEXITCODE -ne 0) { Pop-Location; Die "bun install (signal-broker) failed." }
+        if ($LASTEXITCODE -ne 0) { Pop-Location; Die "bun install (cloudflare) failed." }
     } finally { Pop-Location }
-    Log-Ok "signal-broker install complete."
+    Log-Ok "cloudflare install complete."
 }
 
 # We let child processes inherit the console (no output redirection), so their
@@ -657,7 +657,7 @@ function Get-TurnMintStatus([int]$brokerPort) {
 }
 
 function Assert-LiveTurnSecret() {
-    $devVars = Join-Path $RepoRoot ".dev.vars"
+    $devVars = Join-Path $BrokerDir ".dev.vars"
     if (-not (Test-Path $devVars)) {
         Die "-LiveTurn needs the real relay secret. Create $devVars with:
     TURN_SECRET=<value of /etc/turnserver.secret on the relay host>
@@ -701,7 +701,7 @@ function Report-TurnReadiness([int]$brokerPort) {
         Log-Fail "TURN: broker $($st.Detail). -LiveTurn requires a minting broker."
         return $false
     }
-    Log-Warn "TURN: broker $($st.Detail) — sessions will be STUN-only. Put a real TURN_SECRET in .dev.vars (repo root) and add -LiveTurn to test the relay."
+    Log-Warn "TURN: broker $($st.Detail) — sessions will be STUN-only. Put a real TURN_SECRET in cloudflare/.dev.vars and add -LiveTurn to test the relay."
     return $true
 }
 
@@ -1143,7 +1143,7 @@ function Run-Signal {
     if ($LASTEXITCODE -ne 0) {
         Die "Tauri CLI not available. Install it:`n    cargo install tauri-cli --version `"^2`" --locked"
     }
-    if (-not (Test-Path (Join-Path $RepoRoot "wrangler.jsonc"))) { Die "wrangler.jsonc not found at repo root." }
+    if (-not (Test-Path (Join-Path $BrokerDir "wrangler.jsonc"))) { Die "wrangler.jsonc not found in cloudflare/." }
 
     $brokerPort = if ($BrokerPort) { $BrokerPort } else { $BrokerPortDefault }
     $webPort    = if ($WebPort)    { $WebPort }    else { $WebPortDefault }
@@ -1444,7 +1444,7 @@ options:
   -WebPort <p>      (-Signal) web site port (default 5175).
   -LocalOnly        (-Signal) bind everything to localhost; no LAN advertising.
   -LiveTurn         (-Signal) test against the LIVE coturn relay: require a real
-                    TURN_SECRET in repo-root .dev.vars, probe the relay's ports,
+                    TURN_SECRET in cloudflare/.dev.vars, probe the relay's ports,
                     fail if the broker isn't minting, and print the
                     /signal?relay=1 forced-relay test URL. Plain -Signal already
                     reports TURN status but never fails on it.

@@ -1,11 +1,11 @@
 {
-	"name": "signal-broker",
+	"name": "palstudio-cloudflare",
 	"private": true,
 	"type": "module",
 	"scripts": {
 		"test": "vitest run",
-		"dev": "wrangler dev --config ../wrangler.jsonc",
-		"deploy": "wrangler deploy --config ../wrangler.jsonc"
+		"dev": "wrangler dev",
+		"deploy": "wrangler deploy"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-pool-workers": "0.22.0",

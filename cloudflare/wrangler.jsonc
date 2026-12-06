@@ -1,7 +1,7 @@
 {
 	"name": "ps",
 	"compatibility_date": "2026-08-02",
-	"main": "signal-broker/src/index.ts",
+	"main": "src/index.ts",
 	// palworldsavepal.app stays bound to the `psp` worker until the post-beta
 	// cutover; claiming it here would move the live domain onto this worker.
 	"routes": [
@@ -15,7 +15,7 @@
 		"enabled": true
 	},
 	"assets": {
-		"directory": "./ui_build",
+		"directory": "../ui_build",
 		"binding": "ASSETS",
 		// Verified every static route is prerendered, so unknown URLs are genuinely
 		// unknown and should say so rather than returning a 200 soft-404.

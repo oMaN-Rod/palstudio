@@ -47,7 +47,7 @@ One `Transport` interface (`src/lib/states/websocketState.svelte.ts`), three imp
 2. **Worker** — webapp build (`VITE_TRANSPORT=worker`): same MessageType frames
    into the wasm engine, plus raw `convert_sav_to_json` frames and the sqlite
    OPFS bridge (`$lib/worker/sqlite.ts`).
-3. **Signal** — WebRTC via Cloudflare signal-broker (remote access; the broker
+3. **Signal** — WebRTC via the signaling broker in `cloudflare/` (remote access; the Worker
    also mints TURN creds and serves the `/install` router).
 
 `src/lib/data/` holds ~22 reactive data singletons (game-data caches).
@@ -103,5 +103,5 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
 | Mod-routing fixtures | `crates/ps-core/tests/fixtures/mods/` |
 | UI vitest unit/integration | `frontend` (`*.test.ts` colocated) |
 | Playwright e2e | `frontend/tests/{e2e,mods,responsive}` (3 configs) |
-| signal-broker | vitest (`signal-broker/test/`) |
+| cloudflare (Worker) | vitest (`cloudflare/test/`) |
 | Amity C++ | `ps-amity/core/tests/` |

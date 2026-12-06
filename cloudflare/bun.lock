@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "signal-broker",
+      "name": "palstudio-cloudflare",
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "0.22.0",
         "@cloudflare/workers-types": "5.20260830.1",
