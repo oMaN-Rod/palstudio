@@ -53,7 +53,7 @@ those files keep the docs honest.
 
 | Item | Status | Action |
 |---|---|---|
-| `psp-server/`, `psp-ui/`, `psp-desktop/` (repo root, gitignored) | Legacy naming-era runtime output. `psp-server/backups/` holds **real save backups** (Aug–Sep 2026 worlds) | Do not delete blindly. Archive when confirmed obsolete; keep backups. |
+| `psp-server/`, `psp-ui/`, `psp-desktop/` (old naming-era runtime output) | **Done:** the 25 save backups in `psp-server/backups/steam/` (Aug–Sep 2026) were moved into `crates/ps-server/backups/steam/` (no name collisions); the rest was regenerable caches and was removed. | — |
 | `ps-rs.db` + `-wal`/`-shm` at repo root | Dev-run leftovers (gitignored) | Safe to remove when no server is running. |
 | `https-cert.pem` / `https-key.pem` at repo root | Untracked dev artifacts — **private key next to a repo** | **Done:** ignored in `.gitignore`. Treat as dev-only, never commit. |
 | `frontend/src/lib/data/index.ts` + `scripts/debarrel-data.mjs` | **Done:** both gone on `v1.5.x-opt`; every importer uses the module directly. | — |

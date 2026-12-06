@@ -77,11 +77,6 @@ data/json/settings.json
 /lua-language-server/
 /plugin-workspaces/
 
-# Local runtime output of the rebranded app (data dirs it creates in cwd).
-/psp-desktop/
-/psp-server/
-/psp-ui/
-
 # Local TLS material the server generates beside the DB (dev trees put it at
 # the repo root). The key is private — never commit it.
 https-cert.pem

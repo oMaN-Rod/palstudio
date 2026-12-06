@@ -46,9 +46,9 @@ fixtures (`tests/fixtures/`, `contract/fixtures/`) — never a real save.
    `../palworld_data_parser` (game `.pak` → JSON). Never hand-edit it;
    use the `scripts/gen-*.mjs` generators (breeding has one:
    `scripts/gen-breeding-data.mjs`).
-6. **`psp-*` directories are gitignored local runtime output** from the old
-   naming era — but `psp-server/backups/` can contain real save backups.
-   Never delete blindly.
+6. **`crates/ps-server/backups/` holds real save backups** (gitignored;
+   the old `psp-server/backups/` sets were merged in there). Never delete it
+   blindly.
 
 ## Repo layout
 
@@ -76,7 +76,11 @@ PalStudio/                 ← repo root (this file's directory)
 │   └── ps-lua-sys/        Raw Lua 5.4.8 FFI (vendored), unsafe-only, wasm stubs.
 ├── frontend/              SvelteKit SPA (bun). lib/data/ = reactive singletons,
 │                          lib/worker/ (wasm + ooz), 3 transports (see below).
-├── ps-amity/              UE4SS C++ mod (live game bridge) — separate CMake build.
+├── ui_build/              (generated, gitignored) the frontend's static build output
+│                          (svelte.config.js `pages: '../ui_build'`); served by ps-server,
+│                          bundled by Tauri/Docker/release zips. Rebuild, never edit.
+├── ps-amity/              UE4SS C++ mod (live game bridge) — separate CMake build,
+│                          not a Cargo crate, so it stays out of crates/.
 ├── signal-broker/         Cloudflare Worker: WebRTC signaling, TURN minting,
 │                          /install UA router (src/install.ts).
 ├── contract/              Golden WS fixtures replayed by the wire-contract test. Load-bearing.
@@ -88,8 +92,7 @@ PalStudio/                 ← repo root (this file's directory)
 │                          Arch/ (architecture KB + dated audits).
 ├── .github/               CI (ci.yml), desktop/release/amity/web/docker workflows.
 ├── dev.sh, dev.ps1        One-shot dev launchers (all modes; --check for preflight).
-├── install.sh, install.ps1  Public one-line installers (fetched by URL: do not move).
-└── psp-*/                 gitignored legacy runtime output (may hold real backups!)
+└── install.sh, install.ps1  Public one-line installers (fetched by URL: do not move).
 ```
 
 Outside the repo (parent dir `/mnt/dev/Dev/Coding_Projects/PalStudio/`):
