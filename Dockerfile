@@ -16,9 +16,9 @@ ARG PUBLIC_WS_URL=
 
 # Copy only what the UI build reads, so Rust-only changes do not invalidate the
 # bun-install/vite layers: generate-sitemap.mjs reads ../../data/json.
-COPY ps-ui /app/ps-ui
+COPY frontend /app/frontend
 COPY data/json /app/data/json
-WORKDIR /app/ps-ui
+WORKDIR /app/frontend
 RUN echo "PUBLIC_WS_URL=${PUBLIC_WS_URL}" >.env; \
     echo "PUBLIC_DESKTOP_MODE=false" >>.env; \
     bun install --frozen-lockfile; \
@@ -30,19 +30,13 @@ FROM lukemathwalker/cargo-chef:latest-rust-1.93-bookworm AS chef
 WORKDIR /build
 
 FROM chef AS planner
-# The workspace lives at the repo root. Every member's manifest must be
-# present for `cargo metadata` (hence ps-app/ps-web too), but only
+# The workspace root is the repo root, its members are crates/*. Every
+# member's manifest must be present for `cargo metadata` (so all of crates/ is
+# copied, desktop and wasm crates included), but only
 # ps-server is ever compiled — the cook/build below scope to it, so
 # tauri/webkit and the wasm deps are not pulled into this image.
 COPY Cargo.toml Cargo.lock ./
-COPY ps-core ps-core
-COPY ps-db ps-db
-COPY ps-app ps-app
-COPY ps-lua-sys ps-lua-sys
-COPY ps-plugin ps-plugin
-COPY ps-server ps-server
-COPY ps-desktop ps-desktop
-COPY ps-web ps-web
+COPY crates crates
 RUN cargo chef prepare --recipe-path recipe.json
 
 FROM chef AS rust_builder
@@ -50,14 +44,7 @@ COPY --from=planner /build/recipe.json recipe.json
 # Dependency-only build for ps-server; cached until Cargo.toml/Cargo.lock change.
 RUN cargo chef cook --release --locked --package ps-server --recipe-path recipe.json
 COPY Cargo.toml Cargo.lock ./
-COPY ps-core ps-core
-COPY ps-db ps-db
-COPY ps-app ps-app
-COPY ps-lua-sys ps-lua-sys
-COPY ps-plugin ps-plugin
-COPY ps-server ps-server
-COPY ps-desktop ps-desktop
-COPY ps-web ps-web
+COPY crates crates
 RUN cargo build --release --locked --package ps-server
 
 # ---- Stage 3: runtime ----

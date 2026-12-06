@@ -6,7 +6,7 @@
 
 # Worked example: `delete_empty_guilds`
 
-From the bundled `pst.cleanup` plugin (`ps-app/src/bundled/pst.cleanup/main.lua`):
+From the bundled `pst.cleanup` plugin (`crates/ps-app/src/bundled/pst.cleanup/main.lua`):
 
 ```lua
 function delete_empty_guilds()
@@ -44,7 +44,7 @@ end
 
 ## The `pst.cleanup` plugin
 
-Bundled at `ps-app/src/bundled/pst.cleanup/` (`ps-app/src/bundled/pst.cleanup/main.lua`),
+Bundled at `crates/ps-app/src/bundled/pst.cleanup/` (`crates/ps-app/src/bundled/pst.cleanup/main.lua`),
 `pst.cleanup` ("Save Cleanup") ports PalworldSaveTools' Delete family: thirteen
 commands that remove dead or invalid save entries, as against resetting
 regenerable state (`pst.reset`) or clamping a value back into range
@@ -163,7 +163,7 @@ than an error by every command that sweeps it.
 
 ## The `pst.reset` plugin
 
-Bundled alongside `pst.cleanup` (`ps-app/src/bundled/pst.reset/`), `pst.reset`
+Bundled alongside `pst.cleanup` (`crates/ps-app/src/bundled/pst.reset/`), `pst.reset`
 ("World Reset") ports PalworldSaveTools' Reset family: seven commands that
 each clear save state the game regenerates on next load. Every command but
 one is a single `raw.delete` against one key under the level's
@@ -212,7 +212,7 @@ be acceptable once either exists.
 
 ## The `pst.tools` plugin
 
-Bundled at `ps-app/src/bundled/pst.tools/`, `pst.tools` ("Save Tools") ports
+Bundled at `crates/ps-app/src/bundled/pst.tools/`, `pst.tools` ("Save Tools") ports
 PalworldSaveTools' Misc family of world-clock, diagnostic, and
 inventory-resize functions. The manifest declares `save.read`, `save.write`,
 `save.raw`, and `players`: `save.write` for `container.set_slot_count()` and
@@ -289,7 +289,7 @@ it through `raw` will hit the same wall.
 
 ## The `pst.repair` plugin
 
-Bundled at `ps-app/src/bundled/pst.repair/`, `pst.repair` ("Save Repair")
+Bundled at `crates/ps-app/src/bundled/pst.repair/`, `pst.repair` ("Save Repair")
 ports PalworldSaveTools' Fix family onto the plugin API: ten commands that
 clamp an out-of-range value back into its legal range or restore a piece of
 state that has gone missing or drifted out of sync, as against removing dead
@@ -429,7 +429,7 @@ every pal in the run, not scoped to one. The reliable shape is two full
 passes: a read-only pass over every pal first, then a write-only pass over
 the results, working from values the first pass already collected rather
 than reading anything fresh. `max_all_pals`'s bundled source
-(`ps-app/src/bundled/pst.tools/main.lua`) is the worked example - it
+(`crates/ps-app/src/bundled/pst.tools/main.lua`) is the worked example - it
 collects `pal.work_suitability` for every pal in a read-only first pass,
 *then* writes every field in a second pass over the results, so no read of
 an unwritten field ever happens after the first write.

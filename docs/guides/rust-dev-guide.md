@@ -1,7 +1,7 @@
 # Rust workspace developer guide
 
-The backend is a Cargo workspace (edition 2021) living at the repo root,
-with ten crates:
+The backend is a Cargo workspace (edition 2021): the root `Cargo.toml`
+defines it, and its ten crates live in `crates/` (the UI is in `frontend/`):
 
 | Crate | Role |
 |---|---|
@@ -16,7 +16,7 @@ with ten crates:
 | `ps-plugin` | Lua plugin host: sandbox, capabilities, typed field access. |
 | `ps-lua-sys` | Vendored Lua 5.4 FFI (unsafe-only), with wasm stubs. |
 
-`ps_core::mods` is the pure half of mod management: archive analysis and routing (`build_manifest`), target layouts (`resolve_layout`), the `mods.txt` and `PalModSettings.ini` codecs, and the deployment diff (`build_plan`). It never touches the filesystem; routing rules are pinned by JSON fixtures in `ps-core/tests/fixtures/mods/` (see the README there to add one).
+`ps_core::mods` is the pure half of mod management: archive analysis and routing (`build_manifest`), target layouts (`resolve_layout`), the `mods.txt` and `PalModSettings.ini` codecs, and the deployment diff (`build_plan`). It never touches the filesystem; routing rules are pinned by JSON fixtures in `crates/ps-core/tests/fixtures/mods/` (see the README there to add one).
 
 Save parsing is provided by [uesave-rs](https://github.com/oMaN-Rod/uesave-rs),
 consumed as a **git dependency** (branch `palworld-v1`) pinned to an exact
@@ -35,7 +35,7 @@ All from the repo root:
 
 ```bash
 cargo run -p ps-server -- --dev        # backend on 127.0.0.1:5174
-(cd ps-desktop && cargo tauri dev)     # desktop app, hot-reload
+(cd crates/ps-desktop && cargo tauri dev)     # desktop app, hot-reload
 cargo fmt --all                         # see note below
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace                  # unit + integration + wire-contract
@@ -59,7 +59,7 @@ per file used to link the whole dependency graph 156 times (70 GB of
 `main.rs`; a guard test fails if a file is forgotten.
 
 A few ps-server files stay separate `[[test]]` targets in
-`ps-server/Cargo.toml`, because they change process-wide environment
+`crates/ps-server/Cargo.toml`, because they change process-wide environment
 variables (or share the locks that serialize those changes) and need a process
 of their own; `wire_contract` stays separate so it can be run by name.
 
@@ -67,7 +67,7 @@ The dev profile builds with `debug = "line-tables-only"` (panics and
 backtraces keep file:line). Use `--profile debugger` when you need locals in
 a debugger.
 
-Frontend type check: `bun run check` (from `ps-ui/`).
+Frontend type check: `bun run check` (from `frontend/`).
 
 ## Server CLI
 
@@ -80,7 +80,7 @@ a single time, records a guard, and is inert thereafter.
 
 ## Wire-contract harness
 
-`ps-server/tests/wire_contract.rs` guards the WebSocket wire protocol the
+`crates/ps-server/tests/wire_contract.rs` guards the WebSocket wire protocol the
 Svelte frontend depends on. It starts an in-process Rust server, replays each
 committed fixture under `contract/fixtures/<corpus>/<nnn>_<message_type>.json`
 in filename order, and asserts response-sequence equality

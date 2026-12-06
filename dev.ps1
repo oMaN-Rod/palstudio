@@ -46,9 +46,9 @@ $ErrorActionPreference = "Stop"
 
 # Every port/path below is load-bearing in the real config.
 $RepoRoot       = Split-Path -Parent $MyInvocation.MyCommand.Path
-$UiDir          = Join-Path $RepoRoot "ps-ui"
-$PsDesktopDir  = Join-Path $RepoRoot "ps-desktop"
-$PsWebDir      = Join-Path $RepoRoot "ps-web"
+$UiDir          = Join-Path $RepoRoot "frontend"
+$PsDesktopDir  = Join-Path $RepoRoot "crates/ps-desktop"
+$PsWebDir      = Join-Path $RepoRoot "crates/ps-web"
 $BrokerDir      = Join-Path $RepoRoot "signal-broker"
 $AmityDir       = Join-Path $RepoRoot "ps-amity"
 $EnvFile        = Join-Path $UiDir ".env"
@@ -280,11 +280,11 @@ function Check-AmityWorkspace() {
 }
 
 function Check-Repo() {
-    if ((Test-Path (Join-Path $RepoRoot "ps-server/Cargo.toml")) -and (Test-Path $UiDir)) {
+    if ((Test-Path (Join-Path $RepoRoot "crates/ps-server/Cargo.toml")) -and (Test-Path $UiDir)) {
         return $null
     }
     return @{ Name="PalStudio repo"; Status="crit";
-              Detail="ps-server/Cargo.toml or ps-ui/ not found at $RepoRoot";
+              Detail="crates/ps-server/Cargo.toml or frontend/ not found at $RepoRoot";
               Hint="Run dev.ps1 from the PalStudio repository root." }
 }
 
@@ -427,7 +427,7 @@ function Report-Preflight($mode, [bool]$asJson) {
     if ($nCrit -gt 0) { return 1 } else { return 0 }
 }
 
-# Mirrors ps-ui/scripts/ensure-{desktop,web}-env.mjs — keep both in sync.
+# Mirrors frontend/scripts/ensure-{desktop,web}-env.mjs — keep both in sync.
 function Snapshot-Env() {
     if (Test-Path $EnvFile) {
         $script:PreviousEnvExists = $true
@@ -451,13 +451,13 @@ function Write-WebEnv([string]$wsUrl) {
     New-Item -ItemType Directory -Force -Path $UiDir | Out-Null
     $val = if ($wsUrl) { $wsUrl } else { "" }
     Set-Content -NoNewline -Path $EnvFile -Value "PUBLIC_WS_URL=$val`nPUBLIC_DESKTOP_MODE=false`n"
-    Log-Info "Wrote ps-ui/.env (web mode, WS_URL=$(if ($wsUrl) { $wsUrl } else { '<empty>' }))"
+    Log-Info "Wrote frontend/.env (web mode, WS_URL=$(if ($wsUrl) { $wsUrl } else { '<empty>' }))"
 }
 
 function Write-DesktopEnv() {
     New-Item -ItemType Directory -Force -Path $UiDir | Out-Null
     Set-Content -NoNewline -Path $EnvFile -Value "PUBLIC_WS_URL=$DesktopWsUrl`nPUBLIC_DESKTOP_MODE=true`n"
-    Log-Info "Wrote ps-ui/.env (desktop mode)"
+    Log-Info "Wrote frontend/.env (desktop mode)"
 }
 
 function Ensure-BrokerInstall() {
@@ -709,10 +709,10 @@ function Ensure-BunInstall([bool]$force) {
     $bun = Resolve-Tool "bun"
     if (-not $bun) { Die "bun not found — run .\dev.ps1 -Check first." }
     if ((Test-Path $NodeModules) -and -not $force) {
-        Log-Info "ps-ui/node_modules present — skipping bun install."
+        Log-Info "frontend/node_modules present — skipping bun install."
         return
     }
-    Log-Info "Running 'bun install' in ps-ui/ (first run can take a while)…"
+    Log-Info "Running 'bun install' in frontend/ (first run can take a while)…"
     Push-Location $UiDir
     try {
         & $bun install
@@ -743,7 +743,7 @@ function Ensure-Wasm([bool]$rebuild) {
     } else {
         $wasmMtime = (Get-Item $wasmFile).LastWriteTime
         $crateDirs = @("ps-web", "ps-app", "ps-core", "ps-db") |
-            ForEach-Object { Join-Path $RepoRoot $_ } |
+            ForEach-Object { Join-Path $RepoRoot "crates/$_" } |
             Where-Object { Test-Path $_ }
         $newer = Get-ChildItem -Path $crateDirs -Recurse -File -Include *.rs, Cargo.toml -ErrorAction SilentlyContinue |
             Where-Object { $_.LastWriteTime -gt $wasmMtime } |
@@ -756,7 +756,7 @@ function Ensure-Wasm([bool]$rebuild) {
     }
 
     if (-not $reason) {
-        Log-Info "WASM up to date (ps-ui/src/lib/wasm/ps/ps_bg.wasm) (-RebuildWasm to redo)."
+        Log-Info "WASM up to date (frontend/src/lib/wasm/ps/ps_bg.wasm) (-RebuildWasm to redo)."
         return
     }
 
@@ -908,7 +908,7 @@ function Run-Webapp {
     Write-Host "  ▸ PalStudio webapp dev running:  http://${h}:$vitePort" -ForegroundColor Cyan
     Write-Host "  Local tool tier — the Network page offers the port only." -ForegroundColor DarkGray
     Write-Host "  For full network settings: .\dev.ps1 -Webhost" -ForegroundColor DarkGray
-    Write-Host "  Ctrl-C to stop. dev.ps1 restores ps-ui/.env on exit." -ForegroundColor DarkGray
+    Write-Host "  Ctrl-C to stop. dev.ps1 restores frontend/.env on exit." -ForegroundColor DarkGray
     Write-Host ""
     if ($server) { Wait-OnProcs @($vite) @($server) } else { Wait-OnProcs @($vite) @() }
 }
@@ -963,7 +963,7 @@ function Run-Webhost {
     Write-Host "  ▸ PalStudio webhost dev running:  http://${viteHost}:$vitePort" -ForegroundColor Cyan
     Write-Host "  Hosted tier — full Network settings (listen modes, allowlists, PIN)." -ForegroundColor DarkGray
     Write-Host "  Default policy is still localhost-only; open the Network page to expose." -ForegroundColor DarkGray
-    Write-Host "  Ctrl-C to stop. dev.ps1 restores ps-ui/.env on exit." -ForegroundColor DarkGray
+    Write-Host "  Ctrl-C to stop. dev.ps1 restores frontend/.env on exit." -ForegroundColor DarkGray
     Write-Host ""
     if ($server) { Wait-OnProcs @($vite) @($server) } else { Wait-OnProcs @($vite) @() }
 }
@@ -1070,7 +1070,7 @@ function Run-WebSpa {
     Report-TailscalePosture $port
     Write-Host "  One port serves app + API — funnel/LAN visitors work as they would" -ForegroundColor DarkGray
     Write-Host "  against the installed server. Rebuild the SPA after UI edits: -RebuildSpa." -ForegroundColor DarkGray
-    Write-Host "  Ctrl-C to stop. dev.ps1 restores ps-ui/.env on exit." -ForegroundColor DarkGray
+    Write-Host "  Ctrl-C to stop. dev.ps1 restores frontend/.env on exit." -ForegroundColor DarkGray
     Write-Host ""
     Wait-OnProcs @($server) @()
 }
@@ -1090,7 +1090,7 @@ function Run-Desktop {
     }
     Banner "Dev: desktop  (Tauri + embedded ps-server)"
     $tauri = Spawn-BgTagged "tauri" @($cargo, "tauri", "dev") $PsDesktopDir $null
-    Write-Host "  Ctrl-C to stop. dev.ps1 restores ps-ui/.env on exit." -ForegroundColor DarkGray
+    Write-Host "  Ctrl-C to stop. dev.ps1 restores frontend/.env on exit." -ForegroundColor DarkGray
     Write-Host ""
     Wait-OnProcs @($tauri) @()
 }
@@ -1245,7 +1245,7 @@ function Run-Signal {
     if (-not (Report-TurnReadiness $brokerPort)) { Die "-LiveTurn: broker is not minting TURN credentials (see above)." }
     if ($webStarted) { Wait-ForHttp "http://127.0.0.1:$webPort" "Vite (web)" 60 | Out-Null }
     & $summary
-    Write-Host "  Ctrl-C stops everything. dev.ps1 restores ps-ui/.env on exit." -ForegroundColor DarkGray
+    Write-Host "  Ctrl-C stops everything. dev.ps1 restores frontend/.env on exit." -ForegroundColor DarkGray
     Write-Host ""
     Wait-OnProcs $started @()
 }

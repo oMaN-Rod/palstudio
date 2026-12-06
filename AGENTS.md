@@ -54,36 +54,41 @@ fixtures (`tests/fixtures/`, `contract/fixtures/`) — never a real save.
 
 ```
 PalStudio/                 ← repo root (this file's directory)
-├── ps-core/               Domain logic: uesave-rs save sessions, DTOs, game data,
-│                          presets/transfer/steam-id, breeding solver, mods (pure half).
-│                          No web deps. Key: src/session.rs (SaveSession + world caches),
-│                          src/savio.rs (PlM/Oodle byte I/O), src/domain/ (typed models).
-├── ps-app/                Transport-agnostic app layer: AppState, dispatcher.rs routes
-│                          Envelope by MessageType (267 wire strings), handlers/ for every
-│                          feature, plugin registry (bundled pst.* Lua plugins).
-├── ps-db/                 SQLite (ps-rs.db), DbDriver trait (wasm swaps in OPFS driver),
-│                          migrations/ (0001–0011), one-time legacy psp.db importer.
-├── ps-server/             Axum host: /ws/{client_id}, POST /api/convert/*, SPA static,
-│                          mod/docker/nexus/steam services, signal/ (WebRTC remote),
-│                          network.rs + ps-network (network policy stack).
-├── ps-desktop/            Tauri v2 shell (binary `palstudio`), spawns ps-server on 127.0.0.1:5174.
-├── ps-web/                wasm-bindgen engine for the browser (worker), OPFS DB driver.
-├── ps-lua-sys/            Raw Lua 5.4.8 FFI (vendored), unsafe-only, wasm stubs.
-├── ps-plugin/             Lua plugin host: sandbox (256 MiB / 120 s / cancellable),
-│                          capabilities model, typed field access, never panics.
-├── ps-amity/              UE4SS C++ mod (live game bridge) — separate CMake build.
-├── ps-ui/                 SvelteKit SPA (bun). lib/data/ = reactive singletons,
+├── crates/                The Rust workspace members (Cargo.toml at the root lists crates/*).
+│   ├── ps-core/           Domain logic: uesave-rs save sessions, DTOs, game data,
+│   │                      presets/transfer/steam-id, breeding solver, mods (pure half).
+│   │                      No web deps. Key: src/session.rs (SaveSession + world caches),
+│   │                      src/savio.rs (PlM/Oodle byte I/O), src/domain/ (typed models).
+│   ├── ps-app/            Transport-agnostic app layer: AppState, dispatcher.rs routes
+│   │                      Envelope by MessageType (267 wire strings), handlers/ for every
+│   │                      feature, plugin registry (bundled pst.* Lua plugins).
+│   ├── ps-db/             SQLite (ps-rs.db), DbDriver trait (wasm swaps in OPFS driver),
+│   │                      migrations/ (0001–0011), one-time legacy psp.db importer.
+│   ├── ps-server/         Axum host: /ws/{client_id}, POST /api/convert/*, SPA static,
+│   │                      mod/docker/nexus/steam services, signal/ (WebRTC remote),
+│   │                      network.rs (network policy stack, with ps-network).
+│   ├── ps-network/        Pure network-policy crate: listen modes, allowlists, PIN, TLS.
+│   ├── ps-desktop/        Tauri v2 shell (binary `palstudio`), spawns ps-server on 127.0.0.1:5174.
+│   ├── palstudio/         Launcher CLI (serve, service install, first-run provisioning).
+│   ├── ps-web/            wasm-bindgen engine for the browser (worker), OPFS DB driver.
+│   ├── ps-plugin/         Lua plugin host: sandbox (256 MiB / 120 s / cancellable),
+│   │                      capabilities model, typed field access, never panics.
+│   └── ps-lua-sys/        Raw Lua 5.4.8 FFI (vendored), unsafe-only, wasm stubs.
+├── frontend/              SvelteKit SPA (bun). lib/data/ = reactive singletons,
 │                          lib/worker/ (wasm + ooz), 3 transports (see below).
-├── ps-web/ ps-web/…       (see ps-web above)
+├── ps-amity/              UE4SS C++ mod (live game bridge) — separate CMake build.
 ├── signal-broker/         Cloudflare Worker: WebRTC signaling, TURN minting,
 │                          /install UA router (src/install.ts).
 ├── contract/              Golden WS fixtures replayed by the wire-contract test. Load-bearing.
 ├── data/json/             Generated game data (35 files: pals, items, breeding, meshes, l10n…).
+├── tests/fixtures/        Save fixtures shared by every crate's tests (never real saves).
 ├── scripts/               Build/install/data tooling; catalogue in scripts/README.md.
 ├── docs/                  README.md (index), guides/ (rust-dev-guide, install),
 │                          plugins/ (authoring guide + api/ reference),
 │                          Arch/ (architecture KB + dated audits).
-├── tests/, .github/       Rust test fixtures; CI (ci.yml), desktop/release/amity/web workflows.
+├── .github/               CI (ci.yml), desktop/release/amity/web/docker workflows.
+├── dev.sh, dev.ps1        One-shot dev launchers (all modes; --check for preflight).
+├── install.sh, install.ps1  Public one-line installers (fetched by URL: do not move).
 └── psp-*/                 gitignored legacy runtime output (may hold real backups!)
 ```
 
@@ -120,10 +125,10 @@ unenforced, and a stale index silently resolves the wrong pal.
 ## Frontend ⇄ backend
 
 Three transports behind one `Transport` interface
-(`ps-ui/src/lib/states/websocketState.svelte.ts`):
+(`frontend/src/lib/states/websocketState.svelte.ts`):
 1. **WebSocket** `GET /ws/{client_id}` — JSON frames `{type, data}`, request/
    response via per-type promise queues (this is the "message API": 267 wire
-   strings in `ps-app/src/messages.rs`; older docs saying "123" are stale).
+   strings in `crates/ps-app/src/messages.rs`; older docs saying "123" are stale).
 2. **Worker transport** — ps-web wasm engine in a Web Worker (webapp build).
 3. **Signal** — WebRTC remote access via the Cloudflare signal-broker.
 
@@ -137,8 +142,8 @@ See [docs/guides/rust-dev-guide.md](docs/guides/rust-dev-guide.md) (canonical). 
 
 ```bash
 cargo run -p ps-server -- --dev        # backend 127.0.0.1:5174
-(cd ps-ui && bun install && bun run dev:web)   # or from repo root: dev.sh --web
-(cd ps-desktop && cargo tauri dev)     # desktop hot-reload
+(cd frontend && bun install && bun run dev:web)   # or from repo root: dev.sh --web
+(cd crates/ps-desktop && cargo tauri dev)     # desktop hot-reload
 cargo fmt --all && cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace                 # incl. wire contract
 ./dev.sh --check                       # environment preflight report

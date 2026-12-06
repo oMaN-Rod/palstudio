@@ -13,8 +13,8 @@ carries data and 3D assets derived from Palworld:
 
 | Path | Size | Tracked files | Contents |
 | --- | --- | --- | --- |
-| `ps-ui/static/models` | ~86 MB | 1,738 | Converted meshes for Pals, structures, scenery and map objects |
-| `ps-ui/static/maps` | ~43 MB | 1,366 | World heightmap, map tiles and scenery placement data |
+| `frontend/static/models` | ~86 MB | 1,738 | Converted meshes for Pals, structures, scenery and map objects |
+| `frontend/static/maps` | ~43 MB | 1,366 | World heightmap, map tiles and scenery placement data |
 | `data/json` | ~27 MB | 272 | Game data tables and localisation strings |
 
 **Palworld, its game data, artwork, models, names and world are the property of

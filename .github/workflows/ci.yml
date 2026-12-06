@@ -99,16 +99,16 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.bun/install/cache
-          key: bun-ci-${{ runner.os }}-${{ hashFiles('ps-ui/bun.lock', 'signal-broker/bun.lock') }}
+          key: bun-ci-${{ runner.os }}-${{ hashFiles('frontend/bun.lock', 'signal-broker/bun.lock') }}
 
       - name: Install frontend dependencies
-        working-directory: ps-ui
+        working-directory: frontend
         run: bun install --frozen-lockfile
 
       # Named files, not the whole suite: the rest of it has failures that
       # predate this workflow and would drown anything a change here breaks.
       - name: Signal frontend tests
-        working-directory: ps-ui
+        working-directory: frontend
         run: bunx vitest run src/lib/signal/crypto.test.ts src/lib/signal/session.test.ts src/lib/components/map/features/liveActorFC.test.ts
 
       - name: Install broker dependencies
@@ -120,12 +120,12 @@ jobs:
         run: bun run test
 
       - name: Desktop web build succeeds
-        working-directory: ps-ui
+        working-directory: frontend
         run: bun run build:desktop
 
       # Vite strips TypeScript without checking it, so a wrong prop type or an
       # import of a removed module only shows up here. Runs after the build,
       # which writes the .env and src/paraglide this check reads.
       - name: Type-check the UI
-        working-directory: ps-ui
+        working-directory: frontend
         run: bun run check

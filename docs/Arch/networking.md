@@ -11,7 +11,7 @@ older `v1.5.x` line, which still has the plain `ws.rs` + static SPA server.
    allowlists for connect/write + `AllowMode`, PIN/PBKDF2, funnel/HTTPS/
    asset-transport flags) as JSON in the `meta` table; `policy.rs` is the pure
    decision engine `(config, peer IP) → PeerAcl`.
-2. **Runtime** — `ps-server/src/network.rs` (`NetworkRuntime`) owns live
+2. **Runtime** — `crates/ps-server/src/network.rs` (`NetworkRuntime`) owns live
    config (RwLock + generation counter), persists it, is the single writer of
    funnel/UPnP state.
 3. **Enforcement is per-request, not per-socket** — the listener binds broadly
@@ -31,7 +31,7 @@ older `v1.5.x` line, which still has the plain `ws.rs` + static SPA server.
    (`policy_generation`); write allowlist enforced per message in the
    dispatcher (`is_read_only`).
 7. **HTTPS** — native rustls (`https_listener.rs`); self-signed cert from
-   `ps-network/src/https.rs` with tailscale IPs as IP-SANs; `asset_transport`
+   `crates/ps-network/src/https.rs` with tailscale IPs as IP-SANs; `asset_transport`
    (`https` / `https-http` / `loopback`) separately gates cleartext for
    non-loopback peers; Docker healthcheck probes http then `-k https`.
 8. **Reconcile** — boot + every 6 h (`run_network_reconciler`) best-effort
@@ -49,16 +49,16 @@ older `v1.5.x` line, which still has the plain `ws.rs` + static SPA server.
 
 | Area | Files |
 |---|---|
-| Config + validation + normalization | `ps-network/src/config.rs` |
-| Decision engine | `ps-network/src/policy.rs` |
-| HTTPS cert (self-signed, tailscale SANs) | `ps-network/src/https.rs` |
-| Tailscale CLI integration (probe/funnel/status) | `ps-network/src/tailscale.rs` |
-| PIN sessions, rate limiting | `ps-network/src/auth.rs` |
-| Listener/bind/HTTPS host | `ps-server/src/lib.rs`, `https_listener.rs` |
-| Runtime, sessions API, reconcile | `ps-server/src/network.rs` |
-| Per-request gate | `ps-server/src/router.rs` (`network_gate`) |
-| WS + per-connection ACL | `ps-server/src/ws.rs` |
-| Service control API | `ps-server/src/service_control.rs` |
+| Config + validation + normalization | `crates/ps-network/src/config.rs` |
+| Decision engine | `crates/ps-network/src/policy.rs` |
+| HTTPS cert (self-signed, tailscale SANs) | `crates/ps-network/src/https.rs` |
+| Tailscale CLI integration (probe/funnel/status) | `crates/ps-network/src/tailscale.rs` |
+| PIN sessions, rate limiting | `crates/ps-network/src/auth.rs` |
+| Listener/bind/HTTPS host | `crates/ps-server/src/lib.rs`, `https_listener.rs` |
+| Runtime, sessions API, reconcile | `crates/ps-server/src/network.rs` |
+| Per-request gate | `crates/ps-server/src/router.rs` (`network_gate`) |
+| WS + per-connection ACL | `crates/ps-server/src/ws.rs` |
+| Service control API | `crates/ps-server/src/service_control.rs` |
 
 ## Install tooling (same branch)
 

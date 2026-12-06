@@ -11,9 +11,9 @@ set -euo pipefail
 
 # Every port/path below is load-bearing in the real config.
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-UI_DIR="$REPO_ROOT/ps-ui"
-PS_DESKTOP_DIR="$REPO_ROOT/ps-desktop"
-PS_WEB_DIR="$REPO_ROOT/ps-web"
+UI_DIR="$REPO_ROOT/frontend"
+PS_DESKTOP_DIR="$REPO_ROOT/crates/ps-desktop"
+PS_WEB_DIR="$REPO_ROOT/crates/ps-web"
 ENV_FILE="$UI_DIR/.env"
 NODE_MODULES="$UI_DIR/node_modules"
 WASM_OUT="$UI_DIR/src/lib/wasm/ps"
@@ -75,10 +75,10 @@ probe_version() {
 # status ∈ ok|warn|crit. run_preflight collects them.
 
 check_repo() {
-    if [[ -f "$REPO_ROOT/ps-server/Cargo.toml" ]] && [[ -d "$UI_DIR" ]]; then
+    if [[ -f "$REPO_ROOT/crates/ps-server/Cargo.toml" ]] && [[ -d "$UI_DIR" ]]; then
         return 0
     fi
-    printf 'PalStudio repo\tcrit\tps-server/Cargo.toml or ps-ui/ not found at %s\tRun dev.sh from the PalStudio repo root.\n' "$REPO_ROOT"
+    printf 'PalStudio repo\tcrit\tps-server/Cargo.toml or frontend/ not found at %s\tRun dev.sh from the PalStudio repo root.\n' "$REPO_ROOT"
 }
 
 check_bun() {
@@ -334,7 +334,7 @@ report_preflight() {
     return 0
 }
 
-# Mirrors ps-ui/scripts/ensure-{desktop,web}-env.mjs — keep both in sync.
+# Mirrors frontend/scripts/ensure-{desktop,web}-env.mjs — keep both in sync.
 snapshot_env() {
     if [[ -f "$ENV_FILE" ]]; then
         PREVIOUS_ENV_EXISTS=1
@@ -358,13 +358,13 @@ write_web_env() {
     # $1 = ws_url (may be empty for the worker/browser-only build)
     mkdir -p "$UI_DIR"
     printf 'PUBLIC_WS_URL=%s\nPUBLIC_DESKTOP_MODE=false\n' "${1:-}" > "$ENV_FILE"
-    log_info "Wrote ps-ui/.env (web mode, WS_URL=${1:-<empty>})"
+    log_info "Wrote frontend/.env (web mode, WS_URL=${1:-<empty>})"
 }
 
 write_desktop_env() {
     mkdir -p "$UI_DIR"
     printf 'PUBLIC_WS_URL=127.0.0.1:5174/ws\nPUBLIC_DESKTOP_MODE=true\n' > "$ENV_FILE"
-    log_info "Wrote ps-ui/.env (desktop mode)"
+    log_info "Wrote frontend/.env (desktop mode)"
 }
 
 # Children run in the SCRIPT's own process group (NOT a new session via setsid).
@@ -435,7 +435,7 @@ cleanup_children() {
         # This shell is a member of the group it is about to signal. SIGTERM is
         # survivable (ignored below for the duration), but a group-wide SIGKILL
         # is not trappable and would kill us before restore_env_on_exit runs,
-        # leaving ps-ui/.env pointing at the dev build. So pass 2 enumerates the
+        # leaving frontend/.env pointing at the dev build. So pass 2 enumerates the
         # survivors and skips our own PID instead of killing the group.
         trap '' TERM
         kill -TERM -- -"$self_pgid" 2>/dev/null
@@ -488,10 +488,10 @@ ensure_bun_install() {
     bun="$(resolve_tool bun || true)"
     [[ -n "$bun" ]] || die "bun not found — run ./dev.sh --check first."
     if [[ -d "$NODE_MODULES" ]] && (( ! force )); then
-        log_info "ps-ui/node_modules present — skipping bun install."
+        log_info "frontend/node_modules present — skipping bun install."
         return
     fi
-    log_info "Running \`bun install\` in ps-ui/ (first run can take a while)…"
+    log_info "Running \`bun install\` in frontend/ (first run can take a while)…"
     ( cd "$UI_DIR" && "$bun" install ) >&2
     log_ok "bun install complete."
 }
@@ -520,8 +520,8 @@ ensure_wasm() {
     else
         # head -n1 rather than find -quit, for BSD/macOS find.
         local stale=""
-        stale="$(find "$REPO_ROOT/ps-web" "$REPO_ROOT/ps-app" "$REPO_ROOT/ps-core" \
-            "$REPO_ROOT/ps-db" \
+        stale="$(find "$REPO_ROOT/crates/ps-web" "$REPO_ROOT/crates/ps-app" "$REPO_ROOT/crates/ps-core" \
+            "$REPO_ROOT/crates/ps-db" \
             \( -name '*.rs' -o -name 'Cargo.toml' \) -newer "$wasm_file" -print 2>/dev/null \
             | head -n1 || true)"
         if [[ -z "$stale" && -f "$REPO_ROOT/Cargo.toml" && "$REPO_ROOT/Cargo.toml" -nt "$wasm_file" ]]; then
@@ -533,7 +533,7 @@ ensure_wasm() {
     fi
 
     if [[ -z "$reason" ]]; then
-        log_info "WASM up to date (ps-ui/src/lib/wasm/ps/ps_bg.wasm) (--rebuild-wasm to redo)."
+        log_info "WASM up to date (frontend/src/lib/wasm/ps/ps_bg.wasm) (--rebuild-wasm to redo)."
         return
     fi
 
@@ -658,7 +658,7 @@ run_webapp() {
         "$GREEN" "$BOLD" "$RESET" "$CYAN" "$vite_scheme" "$host" "$vite_port" "$RESET" >&2
     printf '%s  Local tool tier — the Network page offers the port only.%s\n' "$DIM" "$RESET" >&2
     printf '%s  For full network settings: ./dev.sh --webhost%s\n' "$DIM" "$RESET" >&2
-    printf '%s  Ctrl-C to stop. dev.sh restores ps-ui/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
+    printf '%s  Ctrl-C to stop. dev.sh restores frontend/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
     if [[ "${ARG_NO_SERVER:-0}" != "1" ]]; then
         wait_on_pids "$vite_pid" "$server_pid"
     else
@@ -704,7 +704,7 @@ run_webhost() {
         "$GREEN" "$BOLD" "$RESET" "$CYAN" "$vite_scheme" "$vite_host" "$vite_port" "$RESET" >&2
     printf '%s  Hosted tier — full Network settings (listen modes, allowlists, PIN).%s\n' "$DIM" "$RESET" >&2
     printf '%s  Default policy is still localhost-only; open the Network page to expose.%s\n' "$DIM" "$RESET" >&2
-    printf '%s  Ctrl-C to stop. dev.sh restores ps-ui/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
+    printf '%s  Ctrl-C to stop. dev.sh restores frontend/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
     if [[ "${ARG_NO_SERVER:-0}" != "1" ]]; then
         wait_on_pids "$vite_pid" "$server_pid"
     else
@@ -779,7 +779,7 @@ run_web_spa() {
     report_tailscale_posture "$server_port"
     printf '%s  One port serves app + API — funnel/LAN visitors work as they would%s\n' "$DIM" "$RESET" >&2
     printf '%s  against the installed server. Rebuild the SPA after UI edits: --rebuild-spa.%s\n' "$DIM" "$RESET" >&2
-    printf '%s  Ctrl-C to stop. dev.sh restores ps-ui/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
+    printf '%s  Ctrl-C to stop. dev.sh restores frontend/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
     wait_on_pids "$server_pid"
 }
 
@@ -831,10 +831,10 @@ run_desktop() {
     fi
     banner "Dev: desktop  (Tauri + embedded ps-server)"
     local tauri_pid
-    # cargo tauri dev must run from ps-desktop/.
+    # cargo tauri dev must run from crates/ps-desktop/.
     SPAWN_CWD="$PS_DESKTOP_DIR" spawn_bg_tagged tauri "$cargo" tauri dev
     tauri_pid="$LAST_BG_PID"
-    printf '%s  Ctrl-C to stop. dev.sh restores ps-ui/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
+    printf '%s  Ctrl-C to stop. dev.sh restores frontend/.env on exit.%s\n\n' "$DIM" "$RESET" >&2
     wait_on_pids "$tauri_pid"
 }
 

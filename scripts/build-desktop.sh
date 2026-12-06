@@ -24,7 +24,7 @@ if [ "${1:-}" != "--skip-ui" ]; then
   bash "$repo_root/scripts/build-ui-desktop.sh"
 fi
 
-( cd ps-desktop && cargo tauri build --bundles "$bundle" )
+( cd crates/ps-desktop && cargo tauri build --bundles "$bundle" )
 
 mkdir -p dist
 artifact="$(ls "target/release/bundle/$bundle/"*."$ext" | head -n 1)"

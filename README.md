@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="ps-ui/static/ps.png" alt="PalStudio logo" width="96" height="96">
+<img src="frontend/static/ps.png" alt="PalStudio logo" width="96" height="96">
 
 # PalStudio
 
@@ -264,7 +264,7 @@ PUBLIC_WS_URL=192.168.1.20:5174/ws \
 
 ## Developer guide
 
-PalStudio ships mainly as a desktop app for Windows, macOS and Linux, and also runs on the web and in Docker. The backend is a Rust workspace at the repo root. The full documentation index lives at [docs/README.md](docs/README.md).
+PalStudio ships mainly as a desktop app for Windows, macOS and Linux, and also runs on the web and in Docker. The Rust backend lives in `crates/` (one Cargo workspace, defined by the root `Cargo.toml`) and the SvelteKit UI in `frontend/`. The full documentation index lives at [docs/README.md](docs/README.md).
 
 | Guide | What it covers |
 | --- | --- |
@@ -278,7 +278,7 @@ PalStudio ships mainly as a desktop app for Windows, macOS and Linux, and also r
 `dev:web` starts the Vite dev server and the Rust backend together:
 
 ```bash
-cd ps-ui
+cd frontend
 bun install
 bun run dev:web
 ```
@@ -290,8 +290,8 @@ Then open <http://127.0.0.1:5173>.
 Run the app with hot reload. Tauri starts the Vite dev server for you, and needs the Tauri CLI (`cargo install tauri-cli --version "^2" --locked`):
 
 ```bash
-cd ps-ui && bun install && cd ..
-cd ps-desktop
+cd frontend && bun install && cd ..
+cd crates/ps-desktop
 cargo tauri dev
 ```
 

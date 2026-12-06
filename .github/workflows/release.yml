@@ -59,7 +59,7 @@ jobs:
           bun-version: latest
 
       - name: Install UI deps
-        working-directory: palstudio/ps-ui
+        working-directory: palstudio/frontend
         shell: bash
         run: bun install
         # The frontend itself is built by Tauri's beforeBuildCommand
@@ -100,7 +100,7 @@ jobs:
         run: ./palstudio/ps-amity/scripts/package-mod.ps1 -Root "$env:RUNNER_TEMP\amity-build" -Bundle
 
       - name: Build Tauri bundles
-        working-directory: palstudio/ps-desktop
+        working-directory: palstudio/crates/ps-desktop
         run: cargo tauri build --bundles msi
 
       - name: Set aside the desktop binary
@@ -159,14 +159,14 @@ jobs:
         working-directory: palstudio
         run: |
           $tag = "${{ github.event.inputs.version }}"
-          Remove-Item ps-desktop/resources/amity/PSAmity-UE4SS-*.zip
+          Remove-Item crates/ps-desktop/resources/amity/PSAmity-UE4SS-*.zip
           Remove-Item target/release/bundle/msi/*.msi
           # The launcher CLI build overwrote target/release/palstudio.exe (the
           # mainBinaryName tauri packages); put the desktop binary back first so
           # this MSI ships the app, not the launcher.
           Copy-Item dist-desktop.exe target/release/palstudio.exe -Force
           Copy-Item dist-desktop.exe target/release/palstudio-desktop.exe -Force
-          Push-Location ps-desktop
+          Push-Location crates/ps-desktop
           cargo tauri bundle --bundles msi
           Pop-Location
           $msi = Get-ChildItem target/release/bundle/msi/*.msi | Select-Object -First 1
@@ -193,7 +193,7 @@ jobs:
           bun-version: latest
 
       - name: Install UI deps
-        working-directory: palstudio/ps-ui
+        working-directory: palstudio/frontend
         shell: bash
         run: bun install
         # The frontend itself is built by Tauri's beforeBuildCommand
@@ -216,7 +216,7 @@ jobs:
           tool: tauri-cli@2
 
       - name: Build Tauri bundles
-        working-directory: palstudio/ps-desktop
+        working-directory: palstudio/crates/ps-desktop
         run: cargo tauri build --bundles dmg --target universal-apple-darwin
         env:
           NODE_OPTIONS: --max-old-space-size=4096
@@ -255,7 +255,7 @@ jobs:
           bun-version: latest
 
       - name: Install UI deps
-        working-directory: palstudio/ps-ui
+        working-directory: palstudio/frontend
         shell: bash
         run: bun install
         # The frontend itself is built by Tauri's beforeBuildCommand
@@ -276,7 +276,7 @@ jobs:
           tool: tauri-cli@2
 
       - name: Build Tauri bundles
-        working-directory: palstudio/ps-desktop
+        working-directory: palstudio/crates/ps-desktop
         run: cargo tauri build --bundles deb,appimage
 
       - name: Strip host-graphics libs from AppImage
@@ -318,7 +318,7 @@ jobs:
           bun-version: latest
 
       - name: Build the web UI
-        working-directory: palstudio/ps-ui
+        working-directory: palstudio/frontend
         run: |
           # Empty WS URL: the SPA derives its websocket from the page origin,
           # so one build works from localhost, a LAN IP, or a funnel domain.

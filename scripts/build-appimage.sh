@@ -21,13 +21,13 @@ fi
 version="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)"
 echo "Building PalStudio AppImage v$version"
 
-(cd ps-ui && bun install)
+(cd frontend && bun install)
 
 # linuxdeploy's bundled strip predates SHT_RELR and aborts on the libraries of
 # current distros ("unknown type [0x13]"). Those libraries ship stripped.
 export NO_STRIP=1
 # Tauri's beforeBuildCommand builds the desktop UI, as in CI.
-(cd ps-desktop && cargo tauri build --bundles appimage)
+(cd crates/ps-desktop && cargo tauri build --bundles appimage)
 
 shopt -s nullglob
 appimages=(target/release/bundle/appimage/*_"$version"_*.AppImage)

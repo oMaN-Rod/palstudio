@@ -255,7 +255,7 @@ than refusing outright.
 ### Worked example: `pst.repair`'s view
 
 From the bundled `pst.repair` plugin
-(`ps-app/src/bundled/pst.repair/manifest.json`), two of whose ten commands
+(`crates/ps-app/src/bundled/pst.repair/manifest.json`), two of whose ten commands
 are described below:
 
 ```json

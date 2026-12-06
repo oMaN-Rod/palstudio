@@ -36,9 +36,9 @@ UI (SvelteKit) ──WS /ws/{client_id}──▶ ps-server router
   ACL re-evaluation; frames are queued, never dropped
   (slow client disconnected at the 64 MiB outgoing budget; `MAX_WS_MESSAGE_BYTES`
   = 64 MiB per frame — a save import must fit).
-- `spawn_blocking` wraps parse/save work (`ps-app/src/blocking.rs`).
+- `spawn_blocking` wraps parse/save work (`crates/ps-app/src/blocking.rs`).
 
-## 3. UI transports (ps-ui)
+## 3. UI transports (frontend)
 
 One `Transport` interface (`src/lib/states/websocketState.svelte.ts`), three impls:
 
@@ -65,12 +65,12 @@ ps-server natively, or inside the wasm worker in the browser. Bundled plugins
 `/plugins/editor` with Monaco + lua-language-server LSP (native only).
 No hot reload — plugins are re-read per run; runs are cancellable.
 Docs: `docs/plugins/README.md` (authoring guide) and `docs/plugins/api/` (full
-schema/API, one file per topic; pinned by `ps-plugin/tests/docs_plugin_api_md.rs`).
+schema/API, one file per topic; pinned by `crates/ps-plugin/tests/docs_plugin_api_md.rs`).
 
 ## 5. Data pipeline (game data)
 
 `../palworld_data_parser` (C#, CUE4Parse) reads the game `.pak` → JSON/`.glb`
-artifacts → `data/json/` (35 files) + `ps-ui/static/` copies built by
+artifacts → `data/json/` (35 files) + `frontend/static/` copies built by
 `scripts/gen-json-manifest.mjs`. Mesh JSONs feed the 3D map scene. Breeding
 JSONs regenerate via `scripts/gen-breeding-data.mjs` (reference impl: the C#
 BreedingCalculator). **Never hand-edit `data/json/`** — generated.
@@ -81,7 +81,7 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
   launchers. Modes: `--web` (Vite + ps-server), `--desktop`, `--webapp`
   (worker transport), `--landing`, `--docker`, `--serve`, `--build-desktop`,
   `--build-appimage`, `--build-web`; `--check/--doctor` preflight; writes
-  `ps-ui/.env` (PUBLIC_WS_URL, PUBLIC_DESKTOP_MODE).
+  `frontend/.env` (PUBLIC_WS_URL, PUBLIC_DESKTOP_MODE).
 - `scripts/`: build, install and data-generator scripts; every one, with its
   callers, is listed in [scripts/README.md](../../scripts/README.md).
 - `Dockerfile`: 3 stages — bun UI → cargo-chef (only `-p ps-server`) →
@@ -98,9 +98,9 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
 | Suite | Where |
 |---|---|
 | Rust unit/integration | `cargo test --workspace` |
-| Wire-contract (protocol guard) | `ps-server/tests/wire_contract.rs` + `contract/fixtures/` |
-| Mod-routing fixtures | `ps-core/tests/fixtures/mods/` |
-| UI vitest unit/integration | `ps-ui` (`*.test.ts` colocated) |
-| Playwright e2e | `ps-ui/tests/{e2e,mods,responsive}` (3 configs) |
+| Wire-contract (protocol guard) | `crates/ps-server/tests/wire_contract.rs` + `contract/fixtures/` |
+| Mod-routing fixtures | `crates/ps-core/tests/fixtures/mods/` |
+| UI vitest unit/integration | `frontend` (`*.test.ts` colocated) |
+| Playwright e2e | `frontend/tests/{e2e,mods,responsive}` (3 configs) |
 | signal-broker | vitest (`signal-broker/test/`) |
 | Amity C++ | `ps-amity/core/tests/` |

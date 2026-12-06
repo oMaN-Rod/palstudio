@@ -25,17 +25,17 @@ Current outliers (2026-12-05, non-test sources; list them with
 
 | Lines | File | Split suggestion |
 |---|---|---|
-| 2418 | `ps-ui/src/lib/components/map/Map.svelte` | extract layers, popups, geolocation into children |
+| 2418 | `frontend/src/lib/components/map/Map.svelte` | extract layers, popups, geolocation into children |
 | 1569 / 1189 | `dev.ps1` / `dev.sh` | preflight vs launch modes vs build modes |
-| 1561 | `ps-app/src/handlers/plugins.rs` | install/update vs run vs capabilities |
-| 1520 | `ps-server/src/network.rs` | gate vs listeners vs config endpoints |
-| 1500 | `ps-core/src/domain/raw_path.rs` | |
-| 1411 | `ps-app/src/handlers/save_file.rs` | select/load vs backup vs write-back vs discovery |
-| 1395 | `ps-db/src/ups.rs` | |
-| 1332 | `ps-plugin/src/host/save_write.rs` | |
-| 1320 | `ps-server/src/services/mods/deploy/apply.rs` | |
-| 1242 | `ps-ui/src/lib/states/modsState.svelte.ts` | |
-| 1198 | `ps-server/src/signal/manager.rs` | peer lifecycle vs session vs relay |
+| 1561 | `crates/ps-app/src/handlers/plugins.rs` | install/update vs run vs capabilities |
+| 1520 | `crates/ps-server/src/network.rs` | gate vs listeners vs config endpoints |
+| 1500 | `crates/ps-core/src/domain/raw_path.rs` | |
+| 1411 | `crates/ps-app/src/handlers/save_file.rs` | select/load vs backup vs write-back vs discovery |
+| 1395 | `crates/ps-db/src/ups.rs` | |
+| 1332 | `crates/ps-plugin/src/host/save_write.rs` | |
+| 1320 | `crates/ps-server/src/services/mods/deploy/apply.rs` | |
+| 1242 | `frontend/src/lib/states/modsState.svelte.ts` | |
+| 1198 | `crates/ps-server/src/signal/manager.rs` | peer lifecycle vs session vs relay |
 
 Thirteen more sit between 900 and 1,100 lines.
 
@@ -45,7 +45,7 @@ by scenario when next touched.)
 Docs are covered by the same budget: the worst offender, the 1,988-line
 `docs/plugin-api.md`, was split (2026-11-05) into `docs/plugins/api/` — one
 file per topic, all under 900 lines. That directory is pinned by
-`ps-plugin/tests/docs_plugin_api_md.rs` (`API_DOC_FILES` lists the split
+`crates/ps-plugin/tests/docs_plugin_api_md.rs` (`API_DOC_FILES` lists the split
 files in document order), so the split is test-verified and future edits to
 those files keep the docs honest.
 
@@ -56,7 +56,7 @@ those files keep the docs honest.
 | `psp-server/`, `psp-ui/`, `psp-desktop/` (repo root, gitignored) | Legacy naming-era runtime output. `psp-server/backups/` holds **real save backups** (Aug–Sep 2026 worlds) | Do not delete blindly. Archive when confirmed obsolete; keep backups. |
 | `ps-rs.db` + `-wal`/`-shm` at repo root | Dev-run leftovers (gitignored) | Safe to remove when no server is running. |
 | `https-cert.pem` / `https-key.pem` at repo root | Untracked dev artifacts — **private key next to a repo** | **Done:** ignored in `.gitignore`. Treat as dev-only, never commit. |
-| `ps-ui/src/lib/data/index.ts` + `scripts/debarrel-data.mjs` | **Done:** both gone on `v1.5.x-opt`; every importer uses the module directly. | — |
+| `frontend/src/lib/data/index.ts` + `scripts/debarrel-data.mjs` | **Done:** both gone on `v1.5.x-opt`; every importer uses the module directly. | — |
 | `scripts/install-server.sh` `printf '%s\n' "$db_path" >/dev/null` | **Done:** removed. | — |
 | `docker-compose.yml` header comment | **Done:** describes same-origin dialing. | — |
 | `.mimocode/`, `.zcode/plans/` | Tool scratch | Ignore. |
@@ -94,7 +94,7 @@ Done on `v1.5.x-opt` (2026-12-05), measured cold on this machine (12 cores):
 
 - Integration tests: one binary per crate (`tests/integration/main.rs`)
   instead of one per file (156 binaries of 400-700 MB each).
-- ps-server and ps-plugin ask for ps-core/ps-db `default` features, so the
+- ps-server and ps-plugin ask for crates/ps-core/ps-db `default` features, so the
   workspace build and `-p ps-desktop` (`cargo tauri dev`) share one compiled
   copy instead of rebuilding every workspace crate on each switch.
 - `[profile.dev] debug = "line-tables-only"` (file:line in panics kept);
@@ -120,7 +120,7 @@ Remaining:
 - UI: `bun run check` (svelte-check) is at 0 errors and now runs in CI. Its
   28 warnings are mostly Svelte's "only captures the initial value" on form
   state seeded from props, and a few a11y hints; worth a pass. Needs
-  `ps-ui/.env` (written by `ps-ui/scripts/ensure-desktop-env.mjs` / the build) and
+  `frontend/.env` (written by `frontend/scripts/ensure-desktop-env.mjs` / the build) and
   the paraglide output, else it reports ~350 environment-only errors.
 
 ### Networking

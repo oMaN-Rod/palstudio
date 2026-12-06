@@ -51,7 +51,7 @@ Two commits were **skipped as superseded** by the net branch:
 Conflict patterns encountered and how they were resolved:
 
 1. **Formatting-only** (net multi-line style vs. one-line style in
-   `ps-db/migrate.rs`, `amity_instances.rs`) — kept net style, added the
+   `crates/ps-db/migrate.rs`, `amity_instances.rs`) — kept net style, added the
    commit's new entries.
 2. **Complementary struct fields** (`HandlerCtx` gained `write_allowed` from
    net, `mod_verification_subscribed` from the replay; `ServerHandle` gained
@@ -72,7 +72,7 @@ Conflict patterns encountered and how they were resolved:
    2.4.2` later.
 
 A first fixup pass re-edited three commits that had gone in with leftover
-conflict-marker lines (`ps-server/Cargo.toml` ×2, `ps-server/src/lib.rs`
+conflict-marker lines (`crates/ps-server/Cargo.toml` ×2, `crates/ps-server/src/lib.rs`
 stray `<<<<<<< HEAD` lines) via a scripted interactive rebase with `edit`
 stops and rerere disabled. Final history scan: **no conflict markers in any
 commit** (`git log -S'<<<<<<< HEAD'` clean; binary-asset coincidences
@@ -83,10 +83,10 @@ ignored).
 `git stash apply --index` restored the WIP with its staged/unstaged split.
 Three conflicts, all resolved:
 
-- `ps-server/src/servers_handlers.rs` — the user's WIP had extracted this
+- `crates/ps-server/src/servers_handlers.rs` — the user's WIP had extracted this
   5k-line file into `servers_handlers/` modules; took the facade, left the
   net delta (which was field additions + rustfmt) to the modules.
-- `ps-ui/src/routes/edit/guild/+page.svelte`, `ps-ui/src/routes/ups/+page.svelte`
+- `frontend/src/routes/edit/guild/+page.svelte`, `frontend/src/routes/ups/+page.svelte`
   — took the stash side, rewrote its barrel imports to direct modules.
 
 Docs index state (`git rm --cached` of old doc paths, local stubs kept) was
@@ -102,34 +102,34 @@ issues, not rebase-caused; **(D)** WIP-state completion.
 
 | Fix | Where |
 | --- | --- |
-| Net's hand-rolled `embedded_migrator()` never received migration 11 (mods) — every amity test failed | `ps-db/src/lib.rs` |
-| Wire-commit replay dropped `ListServerMods` / `ToggleServerMod` / `InstallServerMod` enum variants; restored + wire-name table entries | `ps-app/src/messages.rs` |
-| `start_server_with_services` shadowed its injected `services` parameter with `ServerServices::real()` — every service-injecting wire test hit production services | `ps-server/src/lib.rs` |
-| Duplicate `tokio::sync::mpsc` import lines from the emitter merge | `ps-app/src/emitter.rs` |
-| Replay resurrected 3 pre-rebrand `psp_core::` references | `ps-app/src/handlers/save_file.rs` |
-| 3 dispatcher test literals missing `mod_verification_subscribed` | `ps-app/src/dispatcher.rs` |
-| Net-added fields missing from test constructors: `port: Some(0)`, `hosted`/`websuite`/`allow_network_edits`, `network_policy`, `write_allowed`, ext-router `library`/`uploads`, 2-arg `with_docker` | `ps-server/tests/common/mod.rs`, `network_gate_http.rs`, `servers_handlers/test_env.rs`, `servers_handlers/tests/{save_ops,start}.rs` |
+| Net's hand-rolled `embedded_migrator()` never received migration 11 (mods) — every amity test failed | `crates/ps-db/src/lib.rs` |
+| Wire-commit replay dropped `ListServerMods` / `ToggleServerMod` / `InstallServerMod` enum variants; restored + wire-name table entries | `crates/ps-app/src/messages.rs` |
+| `start_server_with_services` shadowed its injected `services` parameter with `ServerServices::real()` — every service-injecting wire test hit production services | `crates/ps-server/src/lib.rs` |
+| Duplicate `tokio::sync::mpsc` import lines from the emitter merge | `crates/ps-app/src/emitter.rs` |
+| Replay resurrected 3 pre-rebrand `psp_core::` references | `crates/ps-app/src/handlers/save_file.rs` |
+| 3 dispatcher test literals missing `mod_verification_subscribed` | `crates/ps-app/src/dispatcher.rs` |
+| Net-added fields missing from test constructors: `port: Some(0)`, `hosted`/`websuite`/`allow_network_edits`, `network_policy`, `write_allowed`, ext-router `library`/`uploads`, 2-arg `with_docker` | `crates/ps-server/tests/common/mod.rs`, `network_gate_http.rs`, `servers_handlers/test_env.rs`, `servers_handlers/tests/{save_ops,start}.rs` |
 | Stale paraglide codegen (17 vs 1966 messages) → ~83 phantom i18n errors; recompiled | `bunx paraglide-js compile` |
-| 12 WIP UI files importing the removed `$lib/data` barrel | ps-ui routes/components |
+| 12 WIP UI files importing the removed `$lib/data` barrel | frontend routes/components |
 
 ### B. Real product bugs
 
 | Bug | Fix | Where |
 | --- | --- | --- |
-| retoc download never flushed the tokio file before sync-I/O extraction — truncated-archive race shipped in the replayed commit | added `file.flush().await` | `ps-server/src/services/mods/iostore.rs` |
-| `WeakEmitter::upgrade` returned a guard-less `Emitter` — link frames bypassed `charge()` while the writer still `release()`d them → usize underflow → healthy connections terminated | `WeakEmitter` now carries `max_payload_bytes` + `guard` through downgrade/upgrade | `ps-app/src/emitter.rs` |
+| retoc download never flushed the tokio file before sync-I/O extraction — truncated-archive race shipped in the replayed commit | added `file.flush().await` | `crates/ps-server/src/services/mods/iostore.rs` |
+| `WeakEmitter::upgrade` returned a guard-less `Emitter` — link frames bypassed `charge()` while the writer still `release()`d them → usize underflow → healthy connections terminated | `WeakEmitter` now carries `max_payload_bytes` + `guard` through downgrade/upgrade | `crates/ps-app/src/emitter.rs` |
 
 ### C. Pre-existing platform issues (not rebase-caused)
 
 - `bridge/binding.rs` auto-id test used a Windows-only `C:/…` fixture (not
   absolute on Linux) → fixture now OS-aware (test-only change).
-- 7 Game Pass conversion tests in `ps-server/tests/mods_iostore_ws.rs` gate
+- 7 Game Pass conversion tests in `crates/ps-server/tests/mods_iostore_ws.rs` gate
   on Windows in the product → `#[cfg(windows)]` per the repo's existing
   convention (`mods_detect.rs`, `mods_scan.rs`, `language_server.rs`).
 
 ### D. WIP-state completion (the user's in-flight extractions)
 
-- `ps-core/src/domain/pal.rs` missing `use crate::domain::world`.
+- `crates/ps-core/src/domain/pal.rs` missing `use crate::domain::world`.
 - `pub(crate)` on 5 re-exported extraction functions
   (`relic_possess_counts`, `apply_relic_counters`,
   `apply_relic_possess_counts`, `ensure_relic_possess_map_keys`,

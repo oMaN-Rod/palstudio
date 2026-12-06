@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: "npm"
-    directory: "/ps-ui"
+    directory: "/frontend"
     schedule:
       interval: "monthly"
     target-branch: "main"
