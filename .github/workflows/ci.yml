@@ -122,3 +122,10 @@ jobs:
       - name: Desktop web build succeeds
         working-directory: ps-ui
         run: bun run build:desktop
+
+      # Vite strips TypeScript without checking it, so a wrong prop type or an
+      # import of a removed module only shows up here. Runs after the build,
+      # which writes the .env and src/paraglide this check reads.
+      - name: Type-check the UI
+        working-directory: ps-ui
+        run: bun run check
