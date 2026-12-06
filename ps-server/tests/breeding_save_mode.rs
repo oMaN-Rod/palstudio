@@ -10,7 +10,7 @@
 //! inputs (the same shape `saveOwnedPals()` produces) and only computes after
 //! the player's pals are loaded.
 
-mod common;
+use crate::common;
 
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};

@@ -2,7 +2,7 @@
 //! returns the id in `loaded_save_files`; two connections loading two saves
 //! stay isolated in distinct store entries.
 
-mod common;
+use crate::common;
 
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};

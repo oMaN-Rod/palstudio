@@ -1,7 +1,7 @@
 //! UPS pal CRUD over a live WebSocket: add/get/get_ids/update/clone/stats/
 //! delete/nuke, against the real dispatcher and ps-db UPS module.
 
-mod common;
+use crate::common;
 
 fn sample_pal_dto() -> serde_json::Value {
     serde_json::json!({

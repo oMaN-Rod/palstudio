@@ -2,7 +2,7 @@
 //! `PlayerDto`, its absolute-count write-back with clamping, and its reconcile
 //! rule against the flag-delta counter writes.
 
-mod common;
+use crate::common;
 
 use ps_core::domain::{player, relic};
 use ps_core::dto::ordered_map::OrderedMap;

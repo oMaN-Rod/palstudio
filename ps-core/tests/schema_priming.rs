@@ -10,7 +10,7 @@
 //! and produces a save neither this app nor the game can read -- which is exactly
 //! what shipped when these tests only checked that serialization succeeded.
 
-mod common;
+use crate::common;
 
 use ps_core::domain::{containers, pal, player};
 use ps_core::dto::container::DynamicItemDto;

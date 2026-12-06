@@ -1,6 +1,6 @@
 //! The 18 Palworld 1.0 status-point names, verified against real 1.0 saves.
 
-mod common;
+use crate::common;
 
 use ps_core::domain::player::{self, STATUS_NAME_MAP};
 use ps_core::dto::ordered_map::OrderedMap;

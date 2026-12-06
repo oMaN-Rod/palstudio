@@ -6,6 +6,10 @@ license.workspace = true
 description = "PalStudio Lua plugin runtime and hook system"
 repository = "https://github.com/oMaN-Rod/palworld-save-pal"
 autobenches = false
+# Integration tests are ONE binary (tests/integration/main.rs) rather than one
+# per tests/*.rs file: each binary re-links the whole crate graph. Files that
+# must keep their own process are listed as [[test]] targets below.
+autotests = false
 
 [dependencies]
 chrono.workspace = true
@@ -28,3 +32,7 @@ wasm-bindgen-test = "0.3"
 [[test]]
 name = "hook_interval"
 path = "benches/hook_interval.rs"
+
+[[test]]
+name = "integration"
+path = "tests/integration/main.rs"

@@ -2,7 +2,7 @@
 //! ignores browser `<a download>`, so desktop saves the edited JSON back to a
 //! native-picked `.sav`. Driven through a queued (fake) dialog provider.
 
-mod common;
+use crate::common;
 
 use ps_server::desktop_dialogs::QueuedDialogProvider;
 

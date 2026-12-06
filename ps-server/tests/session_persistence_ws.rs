@@ -1,7 +1,7 @@
 //! Session persistence over the socket: reattach_session / eject_session,
 //! driven against temp copies of the committed `world1` fixture.
 
-mod common;
+use crate::common;
 
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};

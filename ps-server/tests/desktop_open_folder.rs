@@ -1,7 +1,7 @@
 //! Desktop-mode `open_folder`. Only the "folder type not resolved" branch is
 //! exercised: it never calls `opener::open`, so the test stays headless-safe.
 
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn unknown_folder_type_emits_warning() {

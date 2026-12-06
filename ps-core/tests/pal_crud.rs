@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 use ps_core::domain::{containers, pal, player, world};
 use ps_core::dto::pal::PalDto;

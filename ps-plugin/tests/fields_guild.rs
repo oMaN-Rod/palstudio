@@ -1,4 +1,4 @@
-mod support;
+use crate::support;
 
 use ps_plugin::manifest::Capability;
 use ps_plugin::status::RunStatus;

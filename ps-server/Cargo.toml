@@ -5,6 +5,10 @@ edition.workspace = true
 license.workspace = true
 description = "PalStudio HTTP/WebSocket server: axum backend serving the web UI and save-editing API"
 repository = "https://github.com/oMaN-Rod/palworld-save-pal"
+# Integration tests are ONE binary (tests/integration/main.rs) rather than one
+# per tests/*.rs file: each binary re-links the whole crate graph. Files that
+# must keep their own process are listed as [[test]] targets below.
+autotests = false
 
 [features]
 # Desktop-only native file dialogs (rfd) and the OS keyring that holds the
@@ -76,3 +80,55 @@ pretty_assertions = { workspace = true }
 tower = { workspace = true }
 http-body-util = { workspace = true }
 ps-core = { path = "../ps-core", features = ["test-fixtures"] }
+
+[[test]]
+name = "integration"
+path = "tests/integration/main.rs"
+
+[[test]]
+name = "bridge_client"
+path = "tests/bridge_client.rs"
+
+[[test]]
+name = "bridge_handlers_ws"
+path = "tests/bridge_handlers_ws.rs"
+
+[[test]]
+name = "bridge_instances_ws"
+path = "tests/bridge_instances_ws.rs"
+
+[[test]]
+name = "desktop_convert_extract"
+path = "tests/desktop_convert_extract.rs"
+
+[[test]]
+name = "mods_upload_ws"
+path = "tests/mods_upload_ws.rs"
+
+[[test]]
+name = "mods_verification"
+path = "tests/mods_verification.rs"
+
+[[test]]
+name = "mods_verification_ws"
+path = "tests/mods_verification_ws.rs"
+
+[[test]]
+name = "mods_worlds_ws"
+path = "tests/mods_worlds_ws.rs"
+
+[[test]]
+name = "phase4_ws"
+path = "tests/phase4_ws.rs"
+
+[[test]]
+name = "signal_armed"
+path = "tests/signal_armed.rs"
+
+[[test]]
+name = "signal_manager_ws"
+path = "tests/signal_manager_ws.rs"
+
+[[test]]
+name = "wire_contract"
+path = "tests/wire_contract.rs"

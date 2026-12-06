@@ -4,7 +4,7 @@
 //! `handleSteamToGamepass` drives), run through a queued (fake) dialog provider.
 //! In web mode the same sentinel answers "No file selected." (see `phase4_ws.rs`).
 
-mod common;
+use crate::common;
 
 use std::sync::Arc;
 

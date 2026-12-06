@@ -3,7 +3,7 @@ use std::path::Path;
 use ps_core::mods::{Role, RouteKind};
 use ps_server::services::mods::{deploy::desired, LibraryPaths};
 
-mod common;
+use crate::common;
 use common::mods::*;
 
 #[tokio::test]

@@ -1,6 +1,6 @@
 //! Smoke test: the Palworld 1.0 fixtures parse with the current reader.
 
-mod common;
+use crate::common;
 
 #[test]
 fn v1_relics_fixture_loads() {

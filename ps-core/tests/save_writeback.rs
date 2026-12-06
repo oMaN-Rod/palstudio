@@ -1,6 +1,6 @@
 //! `update_save_file` write-back: pals, players, guilds, item containers.
 
-mod common;
+use crate::common;
 
 use std::collections::{BTreeMap, BTreeSet};
 

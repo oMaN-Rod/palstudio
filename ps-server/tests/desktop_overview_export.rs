@@ -3,7 +3,7 @@
 //! report to a native-picked path instead. Driven through a queued (fake)
 //! dialog provider.
 
-mod common;
+use crate::common;
 
 use ps_server::desktop_dialogs::QueuedDialogProvider;
 

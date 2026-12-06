@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 use ps_core::domain::blueprint::place::PlacementRequest;
 use ps_core::domain::blueprint::validate::{Anchor, Finding, PlacementMode, Severity};

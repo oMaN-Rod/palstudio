@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 use ps_core::domain::raw_path::{NodeKind, RawPath, RawScalar, RawScope, VisitAction};
 

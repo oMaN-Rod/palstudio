@@ -2,7 +2,7 @@
 //! a fresh `select_save` from disk. Runs against a temp copy of the committed
 //! `world1` fixture.
 
-mod common;
+use crate::common;
 
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};

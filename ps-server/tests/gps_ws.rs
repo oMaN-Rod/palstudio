@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn request_gps_without_save_reports_error_in_gps_response() {

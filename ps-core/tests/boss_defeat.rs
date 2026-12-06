@@ -1,7 +1,7 @@
 //! `defeated_bosses`: `NormalBossDefeatFlag` + `TowerBossDefeatFlag` merged from
 //! `RecordData`, read-only (see `ps-core/src/domain/player.rs` `unlock_flag_keys`).
 
-mod common;
+use crate::common;
 
 use ps_core::domain::player;
 use ps_core::gamedata::GameData;

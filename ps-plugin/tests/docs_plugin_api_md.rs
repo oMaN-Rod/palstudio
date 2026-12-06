@@ -2,7 +2,7 @@
 //! extracted and run, and the hand-written list of `player` rows that need the
 //! `players` capability is compared against the field table that decides it.
 
-mod support;
+use crate::support;
 
 use std::collections::BTreeSet;
 use std::path::PathBuf;

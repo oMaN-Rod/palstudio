@@ -1,4 +1,4 @@
-mod support;
+use crate::support;
 
 use ps_core::dto::container::ItemContainerDto;
 use ps_plugin::manifest::Capability;

@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 use ps_core::domain::{player, world};
 use ps_core::gamedata::GameData;

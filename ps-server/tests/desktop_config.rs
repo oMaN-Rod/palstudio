@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn desktop_mode_server_starts_and_answers_get_version() {

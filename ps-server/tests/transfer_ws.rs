@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 /// Error-path and unload coverage for the player-transfer surface. Nothing is
 /// ever loaded, so the standalone-target auto-save path -- a real filesystem

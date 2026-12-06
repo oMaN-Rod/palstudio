@@ -1,7 +1,7 @@
 //! Preset CRUD over a live WebSocket: get/add/update/delete/nuke, plus the
 //! export/import paths that need a desktop file dialog.
 
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn preset_crud_over_websocket() {

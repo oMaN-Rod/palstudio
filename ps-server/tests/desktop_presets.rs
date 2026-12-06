@@ -1,7 +1,7 @@
 //! Desktop-mode `export_preset` / `import_preset`: the native-dialog branches,
 //! driven through a queued (fake) dialog provider.
 
-mod common;
+use crate::common;
 
 use ps_server::desktop_dialogs::QueuedDialogProvider;
 

@@ -2,7 +2,7 @@
 //! import_to_ups / export_ups_pal) all require a loaded save, and each must
 //! answer with the same `error` / "No save file loaded" frame without one.
 
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn session_dependent_ups_handlers_require_a_loaded_save() {

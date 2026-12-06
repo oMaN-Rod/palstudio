@@ -1,7 +1,7 @@
 //! Desktop-mode `unlock_map`: the native-file-dialog branch of
 //! `handle_unlock_map`, driven through a queued (fake) dialog provider.
 
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn canceled_unlock_map_dialog_emits_no_file_selected() {

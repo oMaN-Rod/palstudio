@@ -1,7 +1,7 @@
 //! Desktop-mode `select_save`: the native-file-dialog branch of
 //! `handle_select_save`, driven through a queued (fake) dialog provider.
 
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn canceled_dialog_emits_no_file_selected() {

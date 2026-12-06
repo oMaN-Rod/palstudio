@@ -192,7 +192,7 @@ fn an_outdated_payload_is_refused() {
     );
 }
 
-mod common;
+use crate::common;
 
 use ps_core::domain::blueprint::{capture, BlueprintStructure, CaptureOptions};
 use std::collections::BTreeSet;
@@ -238,7 +238,7 @@ fn model_instance_id(properties: &ps_core::ue::Properties) -> Option<uuid::Uuid>
 /// `capture_unscrubbed` needs `ps-core`'s `test-fixtures` feature; this workspace already
 /// enables it for every integration test via the `[dev-dependencies]` self-dependency in
 /// `ps-core/Cargo.toml`, but run with `--features test-fixtures` explicitly too:
-/// `cargo test -p ps-core --features test-fixtures --test pst_import`.
+/// `cargo test -p ps-core --features test-fixtures --test integration pst_import::`.
 #[test]
 fn a_pst_import_matches_a_native_capture_of_the_same_base() {
     let session = common::load_fixture_session("v1_relics");
@@ -794,7 +794,7 @@ fn an_imported_blueprint_places_cleanly_into_a_fixture_save() {
 /// The 9 real PST exports. Env-gated because they are large and live outside the repo:
 ///
 ///     PST_CORPUS_DIR=/o/tmp/pstbases cargo test -p ps-core --features test-fixtures \
-///         --test pst_import the_corpus -- --nocapture
+///         --test integration pst_import::the_corpus -- --nocapture
 ///
 /// Reports rather than failing on warnings: the point is to discover which adapter
 /// variants real blueprints exercise. Blocking findings and hard errors do fail.

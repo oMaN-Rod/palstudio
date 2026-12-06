@@ -1,6 +1,6 @@
 use std::path::Path;
 
-mod common;
+use crate::common;
 
 use ps_core::mods::RouteKind;
 use ps_db::mod_targets::{ModTarget, NewModTarget};

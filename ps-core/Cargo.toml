@@ -5,6 +5,10 @@ edition.workspace = true
 license.workspace = true
 description = "PalStudio core domain: Palworld save-file parsing and game data"
 repository = "https://github.com/oMaN-Rod/palworld-save-pal"
+# Integration tests are ONE binary (tests/integration/main.rs) rather than one
+# per tests/*.rs file: each binary re-links the whole crate graph. Files that
+# must keep their own process are listed as [[test]] targets below.
+autotests = false
 
 [dependencies]
 serde = { workspace = true }
@@ -35,3 +39,7 @@ default = ["oodle"]
 # files against libstdc++, which wasm32-unknown-unknown has no toolchain for.
 oodle = ["uesave/oodle"]
 test-fixtures = []
+
+[[test]]
+name = "integration"
+path = "tests/integration/main.rs"

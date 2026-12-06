@@ -5,6 +5,10 @@ edition.workspace = true
 license.workspace = true
 description = "PalStudio application services: use-cases over the save-editing core"
 repository = "https://github.com/oMaN-Rod/palworld-save-pal"
+# Integration tests are ONE binary (tests/integration/main.rs) rather than one
+# per tests/*.rs file: each binary re-links the whole crate graph. Files that
+# must keep their own process are listed as [[test]] targets below.
+autotests = false
 
 [features]
 # Exposes `test_support` to downstream crates' tests (ps-server), the way
@@ -41,3 +45,7 @@ tokio = { version = "1", features = ["macros", "rt", "rt-multi-thread", "sync", 
 # The integration tests link ps-app as an external crate, so `cfg(test)` does
 # not reach it; this is what makes the `test_support` surface visible to them.
 ps-app = { path = ".", features = ["test-support"] }
+
+[[test]]
+name = "integration"
+path = "tests/integration/main.rs"

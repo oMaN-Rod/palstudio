@@ -4,7 +4,7 @@
 //! "Desktop mode required for file selection." (see `transfer_ws.rs`); here the
 //! dialog is actually available, so the handler must drive it instead.
 
-mod common;
+use crate::common;
 
 /// A canceled dialog must answer under the `load_source_save` type (so the
 /// transfer UI's `sendAndWait`, which correlates by message type, resolves)

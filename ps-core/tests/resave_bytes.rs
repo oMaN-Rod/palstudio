@@ -5,7 +5,7 @@
 //! Mermaid/Normal settings this crate drives, so decompress -> recompress
 //! reproduces the original file exactly.
 
-mod common;
+use crate::common;
 
 use ps_core::domain::{guild_tail, pal, player};
 use ps_core::dto::ordered_map::OrderedMap;

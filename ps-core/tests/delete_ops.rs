@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 use ps_core::domain::guild_tail;
 use ps_core::domain::{guild, player, world};

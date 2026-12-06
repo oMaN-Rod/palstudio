@@ -1,6 +1,6 @@
 //! Relic type maps, rank calculation, and `relic_data.json` integrity.
 
-mod common;
+use crate::common;
 
 use ps_core::domain::player::{self, STATUS_NAME_MAP};
 use ps_core::domain::relic::{self, RELIC_TYPE_MAP, RELIC_TYPE_TO_STATUS_NAME};

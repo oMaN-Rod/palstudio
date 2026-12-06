@@ -1,4 +1,4 @@
-mod common;
+use crate::common;
 
 #[tokio::test]
 async fn convert_steam_id_handles_uid_steam_id_and_garbage() {

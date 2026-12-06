@@ -1,4 +1,4 @@
-mod support;
+use crate::support;
 
 use ps_plugin::host::MAX_TABLE_NODES;
 use ps_plugin::manifest::Capability;

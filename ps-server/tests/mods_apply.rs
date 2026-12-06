@@ -4,7 +4,7 @@ use ps_core::mods::PlanEntry;
 use ps_server::services::mods::deploy::{apply, ApplyOptions, MoveStrategy, RunningCheck};
 use ps_server::services::mods::LibraryPaths;
 
-mod common;
+use crate::common;
 use common::mods::*;
 
 struct AlwaysRunning;
