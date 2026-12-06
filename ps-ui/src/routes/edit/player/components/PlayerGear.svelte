@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { ItemHeader } from '$components/ui';
 	import { ItemBadge } from '$components/shared';
-	import { itemsData } from '$lib/data';
+	import { itemsData } from '$lib/data/items.svelte';
 	import { ASSET_DATA_PATH } from '$lib/constants';
 	import { assetLoader } from '$utils';
 	import type { ItemContainer, ItemContainerSlot } from '$types';

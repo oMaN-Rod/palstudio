@@ -7,7 +7,7 @@
 
 	import { PlayerStats, PlayerHealthBadge } from '$components/player';
 	import { PlayerPresets } from '$components/presets';
-	import { expData } from '$lib/data';
+	import { expData } from '$lib/data/exp.svelte';
 	import { staticIcons } from '$types/icons';
 	import type { Player } from '$types';
 	import * as m from '$i18n/messages';

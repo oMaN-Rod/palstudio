@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { buildingsData } from '$lib/data';
+	import { buildingsData } from '$lib/data/buildings.svelte';
 	import { ASSET_DATA_PATH } from '$lib/constants';
 	import { assetLoader } from '$utils';
 	import { staticIcons } from '$types/icons';

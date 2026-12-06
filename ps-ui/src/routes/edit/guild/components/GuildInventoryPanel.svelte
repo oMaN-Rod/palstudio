@@ -1,7 +1,8 @@
 <script lang="ts">
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { Button, Input, List } from '$components/ui';
-	import { buildingsData, itemsData } from '$lib/data';
+	import { buildingsData } from '$lib/data/buildings.svelte';
+import { itemsData } from '$lib/data/items.svelte';
 	import { ASSET_DATA_PATH } from '$lib/constants';
 	import { assetLoader } from '$utils';
 	import { staticIcons } from '$types/icons';

@@ -51,7 +51,8 @@ vi.mock('$states', async (original) => ({
 
 const { setViewport } = installViewportStub();
 const { default: PalEditModal } = await import('../PalEditModal.svelte');
-const { expData, friendshipData } = await import('$lib/data');
+const { expData } = await import('$lib/data/exp.svelte');
+const { friendshipData } = await import('$lib/data/friendship.svelte');
 
 const DESKTOP_WIDTH = 1920;
 const TABLET_WIDTH = 820;

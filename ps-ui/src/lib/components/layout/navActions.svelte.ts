@@ -1,6 +1,6 @@
 import { goto } from '$app/navigation';
 import { OpenFolder, SettingsModal } from '$components/modals';
-import { baseStructuresData } from '$lib/data';
+import { baseStructuresData } from '$lib/data/baseStructures.svelte';
 import { clearSessionPersistence, getStoredSessionId } from '$lib/utils/sessionPersistence';
 import { send } from '$lib/utils/websocketUtils';
 import { applySettings, getAppState, getModalState } from '$states';
