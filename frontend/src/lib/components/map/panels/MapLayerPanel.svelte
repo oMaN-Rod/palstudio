@@ -1,6 +1,5 @@
 <script lang="ts">
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
-	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import { mapLayers } from '$lib/data/mapLayerStore.svelte';
 	import {
 		buildPanelGroups,
@@ -92,11 +91,10 @@
 							<img src={row.icon} alt={row.label} class="mr-2 h-6 w-6" />
 							<span>{row.label}</span>
 							{#if row.loading}
-								<Spinner
-									size="size-3"
-									tone="current"
+								<Icon
+									icon="svg-spinners:180-ring"
 									data-loading={row.id}
-									class="text-surface-500"
+									class="text-surface-500 h-3 w-3"
 									aria-label={loadingLabel()}
 								/>
 							{:else if row.count !== undefined}

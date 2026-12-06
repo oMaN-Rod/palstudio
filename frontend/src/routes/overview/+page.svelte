@@ -157,11 +157,10 @@
 							onclick={() => overviewState.load(true)}
 							disabled={overviewState.loading}
 						>
-							{#if overviewState.loading}
-								<Spinner size="size-3.5" tone="current" />
-							{:else}
-								<Icon icon="tabler:refresh" size={14} />
-							{/if}
+							<Icon
+								icon={overviewState.loading ? 'svg-spinners:180-ring' : 'tabler:refresh'}
+								size={14}
+							/>
 							{m.overview_refresh()}
 						</Button>
 					</div>
