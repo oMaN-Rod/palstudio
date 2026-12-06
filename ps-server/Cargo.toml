@@ -23,8 +23,12 @@ upnp = ["ps-network/upnp"]
 
 [dependencies]
 ps-app = { workspace = true }
-ps-core = { workspace = true, features = ["oodle"] }
-ps-db = { workspace = true, features = ["sqlx-driver"] }
+# `default` is listed on purpose: a workspace build compiles ps-core/ps-db with
+# their default features (they are members), so asking for the same set here
+# keeps `cargo build -p ps-server` / `-p ps-desktop` (dev.sh, cargo tauri dev)
+# on the same compiled copy instead of rebuilding every workspace crate.
+ps-core = { workspace = true, features = ["default", "oodle"] }
+ps-db = { workspace = true, features = ["default", "sqlx-driver"] }
 ps-network = { workspace = true }
 ps-plugin = { workspace = true }
 uesave = { workspace = true }

@@ -24,7 +24,8 @@ uuid.workspace = true
 pretty_assertions.workspace = true
 
 [target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
-ps-core = { workspace = true, features = ["oodle"] }
+# `default` keeps `-p ps-plugin` on the workspace build's copy of ps-core.
+ps-core = { workspace = true, features = ["default", "oodle"] }
 
 [target.'cfg(target_arch = "wasm32")'.dev-dependencies]
 wasm-bindgen-test = "0.3"
