@@ -107,13 +107,13 @@
 		structureColors
 	} from './style/mapColors.svelte';
 	import { dungeons } from '$lib/data/dungeons.svelte';
-import { fastTravelPoints } from '$lib/data/fastTravelPoints.svelte';
-import { relics } from '$lib/data/relics.svelte';
-import { relicData } from '$lib/data/relic.svelte';
-import { bosses } from '$lib/data/bosses.svelte';
-import { palsData } from '$lib/data/pals.svelte';
-import { baseStructuresData } from '$lib/data/baseStructures.svelte';
-import { buildingsData } from '$lib/data/buildings.svelte';
+	import { fastTravelPoints } from '$lib/data/fastTravelPoints.svelte';
+	import { relics } from '$lib/data/relics.svelte';
+	import { relicData } from '$lib/data/relic.svelte';
+	import { bosses } from '$lib/data/bosses.svelte';
+	import { palsData } from '$lib/data/pals.svelte';
+	import { baseStructuresData } from '$lib/data/baseStructures.svelte';
+	import { buildingsData } from '$lib/data/buildings.svelte';
 	import { assetLoader } from '$utils';
 	import MapTooltip from './popups/MapTooltip.svelte';
 	import MapPopup from './popups/MapPopup.svelte';
@@ -158,6 +158,19 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { getWebSignalSession, getStoredDesktop } from '$lib/signal/webSession';
 	import 'maplibre-gl/dist/maplibre-gl.css';
+	import {
+		IMAGE_PRESETS,
+		motionPixelRatio,
+		QUALITY_PRESETS,
+		distanceBlurBand,
+		layerQuality,
+		resolvePixelRatio,
+		type QualityTier
+	} from './quality/mapQuality';
+	import { createAutoQuality, createFrameRateMeter } from './quality/frameRate';
+	import { mapQuality } from './quality/qualityState.svelte';
+	import { SCENERY_FOG_COLOR } from './scene/scenery/sceneryMaterial';
+	import { qualityLabel } from './quality/qualityLabels';
 
 	let {
 		map = $bindable(),
@@ -1128,6 +1141,7 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 				const layer = createSceneryLayer({ id: 'scenery-3d' });
 				mount3dLayer(instance, layer);
 				sceneryLayer = layer;
+				sceneryLayer.setQuality(untrack(() => currentLayerQuality));
 				sceneryLayer.setTint(tintMosaicsByArea[area] ?? null);
 				sceneryLayer.setOpacity(mapOpacity);
 				sceneryLayer.update(streamToMount, area, verticalScale);
@@ -1171,6 +1185,8 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 		void zoom;
 		void center;
 		void pitch;
+		// Rotating changes what is on screen (off-screen culling) without moving the centre.
+		void bearing;
 		if (!stream || !sceneryLayer) return;
 		sceneryLayer.setTint(currentTint);
 		sceneryLayer.update(stream, currentArea, vScale);
@@ -1186,6 +1202,12 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 				const layer = createPalLayer({ id: 'pals-3d' });
 				mount3dLayer(instance, layer);
 				palLayer = layer;
+				untrack(() =>
+					palLayer?.setCulling(
+						currentLayerQuality.palDrawDistance,
+						currentLayerQuality.palMinPixels
+					)
+				);
 				palLayer.update(
 					palBosses,
 					area,
@@ -1267,6 +1289,7 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 				const layer = createMapObjectLayer('map-objects-3d');
 				mount3dLayer(instance, layer);
 				mapObjectLayer = layer;
+				mapObjectLayer.setDrawDistance(untrack(() => currentLayerQuality.drawDistance));
 				mapObjectLayer.update(mapObjectItems, area, verticalScale);
 				return true;
 			};
@@ -1524,6 +1547,210 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 		if (!current) return;
 		if (!byKey.has(`${current.type}:${current.key}`)) hovered = null;
 	});
+	// ── Render quality ──────────────────────────────────────────────────────────
+	// One tier (potato..epic) drives the canvas resolution, every 3D layer's draw
+	// distance and LOD, the fog and the far-distance blur. With auto on, the tier
+	// actually rendered can drop below the chosen one while frames are slow.
+	const qualitySettings = $derived(mapQuality.settings);
+	const autoQuality = createAutoQuality(untrack(() => mapQuality.settings.tier));
+	let autoTier = $state<QualityTier>(untrack(() => mapQuality.settings.tier));
+	let measuredFps = $state<number | null>(null);
+
+	$effect(() => {
+		autoQuality.setCeiling(qualitySettings.tier);
+		autoTier = qualitySettings.tier;
+	});
+
+	const effectiveTier = $derived<QualityTier>(
+		qualitySettings.auto ? autoTier : qualitySettings.tier
+	);
+	const currentLayerQuality = $derived(layerQuality(effectiveTier, qualitySettings.fog));
+
+	// Anti-aliasing is a WebGL context attribute: it applies when the map is created.
+	const antialias = untrack(() => IMAGE_PRESETS[mapQuality.settings.image].antialias);
+
+	// Canvas resolution. In 2D too: a lower tier is what makes the flat map usable
+	// on a weak GPU or a 4K screen.
+	let devicePixelRatio = $state(typeof window !== 'undefined' ? window.devicePixelRatio : 1);
+	$effect(() => {
+		// The ratio changes when the window moves to a screen with another density.
+		const query = window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`);
+		const onChange = () => (devicePixelRatio = window.devicePixelRatio);
+		query.addEventListener('change', onChange);
+		return () => query.removeEventListener('change', onChange);
+	});
+	// Resolution while moving: the camera's movestart and moveend arrive inside
+	// MapLibre's frame, so the canvas resize lands before that frame's paint. The
+	// restore waits a moment so consecutive wheel steps or flicks don't resize the
+	// canvas back and forth.
+	// MapLibre's setPixelRatio() calls resize(), which fires movestart/moveend of
+	// its own when the camera is still; without this flag restoring the
+	// resolution would read as a new move and drop it again, forever.
+	let resizingCanvas = false;
+	let cameraMoving = $state(false);
+	$effect(() => {
+		const instance = map;
+		if (!instance || qualitySettings.motionScale >= 1) return;
+		let restore: ReturnType<typeof setTimeout> | null = null;
+		const onStart = () => {
+			if (resizingCanvas) return;
+			if (restore) clearTimeout(restore);
+			restore = null;
+			cameraMoving = true;
+		};
+		const onEnd = () => {
+			if (resizingCanvas) return;
+			if (restore) clearTimeout(restore);
+			restore = setTimeout(() => {
+				restore = null;
+				cameraMoving = false;
+			}, 180);
+		};
+		instance.on('movestart', onStart);
+		instance.on('moveend', onEnd);
+		return () => {
+			instance.off('movestart', onStart);
+			instance.off('moveend', onEnd);
+			if (restore) clearTimeout(restore);
+			cameraMoving = false;
+		};
+	});
+	$effect(() => {
+		const instance = map;
+		if (!instance) return;
+		const base = resolvePixelRatio(
+			qualitySettings.image,
+			qualitySettings.sharpIcons,
+			devicePixelRatio
+		);
+		const ratio = motionPixelRatio(base, qualitySettings.motionScale, cameraMoving);
+		if (Math.abs(instance.getPixelRatio() - ratio) <= 1e-3) return;
+		resizingCanvas = true;
+		try {
+			instance.setPixelRatio(ratio);
+		} finally {
+			resizingCanvas = false;
+		}
+	});
+
+	// The 3D layers read their quality on creation (above); this carries later
+	// changes to whichever of them exist.
+	$effect(() => {
+		const quality = currentLayerQuality;
+		void show3d;
+		sceneryLayer?.setQuality(quality);
+		palLayer?.setCulling(quality.palDrawDistance, quality.palMinPixels);
+		mapObjectLayer?.setDrawDistance(quality.drawDistance);
+	});
+
+	// Terrain fog, matched to the scenery shader's so both fade into one haze.
+	// Only with 3D on: a flat map has no distance to fog.
+	const FOG_COLOR = `#${SCENERY_FOG_COLOR.toString(16).padStart(6, '0')}`;
+	$effect(() => {
+		const instance = map;
+		if (!instance) return;
+		const fogOn = show3d && qualitySettings.fog;
+		const groundBlend = QUALITY_PRESETS[effectiveTier].terrainFog;
+		const apply = () => {
+			if (!instance.isStyleLoaded()) return false;
+			instance.setSky(
+				fogOn
+					? {
+							'sky-color': '#0f1b29',
+							'horizon-color': FOG_COLOR,
+							'fog-color': FOG_COLOR,
+							'fog-ground-blend': groundBlend,
+							'horizon-fog-blend': 0.6,
+							'sky-horizon-blend': 0.7,
+							'atmosphere-blend': 0
+						}
+					: // What MapLibre itself uses for "no sky": transparent, fog at the horizon.
+						{
+							'sky-color': 'transparent',
+							'horizon-color': 'transparent',
+							'fog-color': 'transparent',
+							'fog-ground-blend': 1,
+							'atmosphere-blend': 0
+						}
+			);
+			return true;
+		};
+		if (apply()) return;
+		const onStyle = () => {
+			if (apply()) instance.off('styledata', onStyle);
+		};
+		instance.on('styledata', onStyle);
+		return () => instance.off('styledata', onStyle);
+	});
+
+	// Far-distance blur: a tilt-shift band over the top of a tilted view, placed
+	// in MapLibre's canvas container right after the canvas so it softens the
+	// far terrain and models but never the controls, markers or popups above it.
+	const blurBand = $derived(
+		show3d && qualitySettings.distanceBlur ? distanceBlurBand(effectiveTier, pitch) : null
+	);
+	let blurElement: HTMLDivElement | null = null;
+	$effect(() => {
+		const instance = map;
+		if (!instance) return;
+		const el = document.createElement('div');
+		el.className = 'map-distance-blur';
+		el.setAttribute('aria-hidden', 'true');
+		const canvas = instance.getCanvas();
+		canvas.parentElement?.insertBefore(el, canvas.nextSibling);
+		blurElement = el;
+		return () => {
+			el.remove();
+			blurElement = null;
+		};
+	});
+	$effect(() => {
+		const band = blurBand;
+		const el = blurElement;
+		if (!el) return;
+		if (!band) {
+			el.style.display = 'none';
+			return;
+		}
+		const fadeEnd = Math.round(band.coverage * 100);
+		const mask = `linear-gradient(to bottom, #000 0%, #000 ${Math.round(fadeEnd * 0.35)}%, transparent ${fadeEnd}%)`;
+		el.style.display = 'block';
+		el.style.backdropFilter = `blur(${band.blurPx.toFixed(1)}px)`;
+		el.style.setProperty('-webkit-backdrop-filter', `blur(${band.blurPx.toFixed(1)}px)`);
+		el.style.maskImage = mask;
+		el.style.setProperty('-webkit-mask-image', mask);
+	});
+
+	// Frame rate, measured between MapLibre renders (an idle map renders nothing,
+	// which reads as "no reading" rather than 0 fps). Feeds the readout and auto.
+	$effect(() => {
+		const instance = map;
+		if (!instance) return;
+		const meter = createFrameRateMeter();
+		let lastPublished = 0;
+		const onRender = () => {
+			const now = performance.now();
+			const fps = meter.frame(now);
+			if (qualitySettings.auto && show3d) {
+				const next = autoQuality.sample(fps, now);
+				if (next) autoTier = next;
+			}
+			if (now - lastPublished > 500) {
+				lastPublished = now;
+				measuredFps = fps;
+			}
+		};
+		const onIdle = () => {
+			meter.reset();
+			measuredFps = null;
+		};
+		instance.on('render', onRender);
+		instance.on('idle', onIdle);
+		return () => {
+			instance.off('render', onRender);
+			instance.off('idle', onIdle);
+		};
+	});
 </script>
 
 <div class="relative h-full w-full">
@@ -1543,6 +1770,7 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 		pitchWithRotate={true}
 		touchZoomRotate={show3d}
 		attributionControl={false}
+		canvasContextAttributes={{ antialias }}
 		onmove={() => moveTick++}
 		ondragstart={() => (followSuppressed = true)}
 		onmousemove={handleMouseMove}
@@ -1589,6 +1817,7 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 				onRelicSizeChange={(scale) => onRelicSizeChange?.(scale)}
 				onPalHeightChange={(height) => onPalHeightChange?.(height)}
 				onMapOpacityChange={(opacity) => onMapOpacityChange?.(opacity)}
+				{effectiveTier}
 			/>
 		{/if}
 
@@ -2178,6 +2407,12 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 
 		<div class="coordinate-display">
 			{@html coordDisplayText}
+			{#if qualitySettings.showFps}
+				<div class="fps-readout" class:is-slow={measuredFps !== null && measuredFps < 30}>
+					{measuredFps === null ? '– fps' : `${Math.round(measuredFps)} fps`}
+					· {qualityLabel(effectiveTier)}{qualitySettings.auto ? ' (auto)' : ''}
+				</div>
+			{/if}
 		</div>
 	{/if}
 </div>
@@ -2326,6 +2561,21 @@ import { buildingsData } from '$lib/data/buildings.svelte';
 		.follow-chip {
 			max-width: calc(100% - 16px);
 		}
+	}
+
+	:global(.map-distance-blur) {
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		display: none;
+	}
+
+	.fps-readout {
+		margin-top: 2px;
+		color: var(--color-success-300);
+	}
+	.fps-readout.is-slow {
+		color: var(--color-warning-300);
 	}
 
 	.coordinate-display {

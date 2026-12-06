@@ -1,6 +1,8 @@
 // With at most ~90 spawns map-wide and every model distinct, this places one
 // Object3D per spawn rather than instancing -- there is nothing to instance.
 import * as THREE from 'three';
+import { FRUSTUM_MARGIN, measureView, onScreen } from '../../quality/viewScale';
+import { projectedPixelDiameter } from '../scenery/sceneryLayer';
 import { MercatorCoordinate, type CustomLayerInterface, type Map as MLMap } from 'maplibre-gl';
 import type { PredatorSpawn } from '$types';
 import { requestPalMesh, onPalMeshLoaded } from './palMeshLibrary';
@@ -83,6 +85,10 @@ export type PalLayer = CustomLayerInterface & {
 		display: PalDisplay,
 		predators?: PalPredator[]
 	): void;
+	// Culling: draw distance in view half-widths (see quality/viewScale; Infinity
+	// draws every Pal in the area) and the on-screen size below which a Pal's
+	// model is skipped (its portal ring still marks it).
+	setCulling(drawDistance: number, minPixels: number): void;
 	dispose(): void;
 	// Test-only: group building needs no GL context, so tests attach a stub map
 	// directly rather than going through onAdd.
@@ -114,6 +120,25 @@ export function createPalLayer(opts: { id: string }): PalLayer {
 	// ring cannot share that mesh with the blue boss ring.
 	let predatorPortal: THREE.InstancedMesh | null = null;
 	let disposed = false;
+	let drawDistance = Infinity;
+	let minPixels = 0;
+	// Last painted frame's mercator-to-clip matrix, for skipping off-screen Pals.
+	let lastClip: Float32Array | null = null;
+	// Bounding radius of each Pal model in its own units, measured once per key.
+	const modelRadius = new Map<string, number>();
+	const sphere = new THREE.Sphere();
+	function radiusOf(key: string, source: THREE.Object3D): number {
+		let radius = modelRadius.get(key);
+		if (radius === undefined) {
+			new THREE.Box3().setFromObject(source).getBoundingSphere(sphere);
+			radius = Number.isFinite(sphere.radius) ? sphere.radius : 0;
+			modelRadius.set(key, radius);
+		}
+		return radius;
+	}
+	// A collapsed matrix: an instanced portal past the draw distance stays in its
+	// slot (indices are per boss) but rasterizes nothing.
+	const hidden = new THREE.Matrix4().makeScale(0, 0, 0);
 
 	let bosses: PalBoss[] = [];
 	let predators: PalPredator[] = [];
@@ -183,29 +208,62 @@ export function createPalLayer(opts: { id: string }): PalLayer {
 		const cmToMerc = verticalScale * merc.meterInMercatorCoordinateUnits();
 		const bearingRad = display.autoFollow ? (map.getBearing() * Math.PI) / 180 : 0;
 
+		// Past the draw distance a Pal is skipped entirely: every boss is its own
+		// group of skinned meshes, so each one culled is several draw calls saved.
+		const view = measureView(map, area);
+		const reach = view && Number.isFinite(drawDistance) ? drawDistance * view.halfWidthWorld : Infinity;
+		const inReach = (x: number, y: number) =>
+			!view || Math.hypot(x - view.centerWorld.x, y - view.centerWorld.y) <= reach;
+		// Test stubs have no transform; size culling then lets everything through.
+		const pixelsPerUnit = map.transform?.worldSize ?? 0;
+		// A placed model is skipped when it is off screen, or smaller on screen than
+		// `minPixels` -- its centre-depth size, shrunk with distance in a tilted view.
+		const worthDrawing = (object: THREE.Object3D, key: string, x: number, y: number) => {
+			const e = object.matrix.elements;
+			if (lastClip && !onScreen(lastClip, e[12], e[13], e[14], FRUSTUM_MARGIN)) return false;
+			if (minPixels <= 0 || !(pixelsPerUnit > 0)) return true;
+			let px = projectedPixelDiameter(object.matrix, radiusOf(key, object), pixelsPerUnit);
+			if (view) {
+				const distance = Math.hypot(x - view.centerWorld.x, y - view.centerWorld.y);
+				px /= Math.max(1, distance / view.halfWidthWorld);
+			}
+			return px >= minPixels;
+		};
+
 		for (let i = 0; i < groups.length; i++) {
 			const boss = groupBosses[i];
+			groups[i].visible = inReach(boss.x, boss.y);
+			if (!groups[i].visible) continue;
 			groups[i].matrix.copy(
 				palInstanceMatrix(
 					boss.x, boss.y, boss.z, bearingRad, area, cmToMerc, display.scale, display.heightCm
 				)
 			);
+			groups[i].visible = worthDrawing(groups[i], boss.key, boss.x, boss.y);
 		}
 
 		for (let i = 0; i < predatorGroups.length; i++) {
 			const predator = groupPredators[i];
+			predatorGroups[i].visible = inReach(predator.x, predator.y);
+			if (!predatorGroups[i].visible) continue;
 			predatorGroups[i].matrix.copy(
 				palInstanceMatrix(
 					predator.x, predator.y, predator.z, bearingRad, area, cmToMerc, display.scale, display.heightCm
 				)
 			);
+			predatorGroups[i].visible = worthDrawing(predatorGroups[i], predator.key, predator.x, predator.y);
 		}
 
 		if (portals) {
 			const intensityAttr = portals.column.geometry.getAttribute('aIntensity') as THREE.BufferAttribute;
 			for (let i = 0; i < bosses.length; i++) {
 				const b = bosses[i];
-				portals.column.setMatrixAt(i, portalInstanceMatrix(b.x, b.y, b.z, area, cmToMerc, display.scale));
+				portals.column.setMatrixAt(
+					i,
+					inReach(b.x, b.y)
+						? portalInstanceMatrix(b.x, b.y, b.z, area, cmToMerc, display.scale)
+						: hidden
+				);
 				intensityAttr.setX(i, portalIntensity(b.defeated));
 			}
 			portals.column.instanceMatrix.needsUpdate = true;
@@ -215,7 +273,12 @@ export function createPalLayer(opts: { id: string }): PalLayer {
 		if (predatorPortal) {
 			for (let i = 0; i < predators.length; i++) {
 				const p = predators[i];
-				predatorPortal.setMatrixAt(i, mapObjectPortalMatrix(p.x, p.y, p.z, area, cmToMerc, display.scale));
+				predatorPortal.setMatrixAt(
+					i,
+					inReach(p.x, p.y)
+						? mapObjectPortalMatrix(p.x, p.y, p.z, area, cmToMerc, display.scale)
+						: hidden
+				);
 			}
 			predatorPortal.instanceMatrix.needsUpdate = true;
 		}
@@ -294,6 +357,13 @@ export function createPalLayer(opts: { id: string }): PalLayer {
 			renderer = getSharedRenderer(m.getCanvas(), gl as WebGLRenderingContext);
 		},
 
+		setCulling(nextDrawDistance, nextMinPixels) {
+			if (nextDrawDistance === drawDistance && nextMinPixels === minPixels) return;
+			drawDistance = nextDrawDistance;
+			minPixels = nextMinPixels;
+			refreshTransforms();
+		},
+
 		update(nextBosses, nextArea, nextScale, nextDisplay, nextPredators = []) {
 			bosses = nextBosses;
 			predators = nextPredators;
@@ -306,6 +376,10 @@ export function createPalLayer(opts: { id: string }): PalLayer {
 
 		render(_gl, args) {
 			if (!renderer) return;
+			const firstClip = lastClip === null;
+			lastClip = Float32Array.from(args.defaultProjectionData.mainMatrix as ArrayLike<number>);
+			// The first painted frame is the first chance to skip off-screen Pals.
+			if (firstClip) queueMicrotask(() => refreshTransforms());
 			camera.projectionMatrix = new THREE.Matrix4().fromArray(args.defaultProjectionData.mainMatrix);
 			renderer.resetState();
 			// Discard depth already in the buffer so nothing drawn earlier occludes a

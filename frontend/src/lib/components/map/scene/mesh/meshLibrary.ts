@@ -257,6 +257,24 @@ export function requestTexturedMesh(name: string, dir: string = MODEL_URL): Text
 	return null;
 }
 
+/**
+ * Drops a loaded mesh from the cache and frees its GPU buffers; a later
+ * requestMesh reloads it (from the browser's HTTP cache). Only for a caller
+ * that knows nothing still draws the geometry -- the scenery layer, whose
+ * hashed mesh names no other layer uses, after it has released its instances.
+ */
+export function evictMesh(name: string): boolean {
+	const geometry = cache.get(name);
+	if (!geometry) return false;
+	cache.delete(name);
+	geometry.dispose();
+	return true;
+}
+
+export function cachedMeshCount(): number {
+	return cache.size;
+}
+
 export function requestMesh(name: string, dir: string = MODEL_URL): THREE.BufferGeometry | null {
 	const hit = cache.get(name);
 	if (hit) return hit;

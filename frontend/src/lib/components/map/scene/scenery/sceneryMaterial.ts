@@ -42,6 +42,13 @@ uniform float uCliffDesat;
 uniform float uCliffDarken;
 uniform float uLift;
 uniform float uOpacity;
+// Distance fog, in mercator units from the view centre: scenery fades into the
+// haze between uFogNear and uFogFar, so the draw-distance edge is a fade rather
+// than a hard line. uFogFar <= 0 turns it off.
+uniform vec2 uFogCenter;
+uniform float uFogNear;
+uniform float uFogFar;
+uniform vec3 uFogColor;
 varying vec2 vMapUv;
 varying vec3 vNormalW;
 void main() {
@@ -58,6 +65,10 @@ void main() {
 	base = mix(base, rock, cliff);
 	float key = max(dot(n, normalize(uSun)), 0.0);
 	vec3 lit = base * (uAmbient + (1.0 - uAmbient) * key);
+	if (uFogFar > 0.0) {
+		float fog = smoothstep(uFogNear, uFogFar, distance(vMapUv, uFogCenter));
+		lit = mix(lit, uFogColor, fog);
+	}
 	gl_FragColor = vec4(lit, uOpacity);
 }
 `;
@@ -76,11 +87,38 @@ export function createSceneryMaterial(): THREE.ShaderMaterial {
 			uCliffDesat: { value: SCENERY_CLIFF_DESAT },
 			uCliffDarken: { value: SCENERY_CLIFF_DARKEN },
 			uLift: { value: SCENERY_LIFT },
-			uOpacity: { value: 1 }
+			uOpacity: { value: 1 },
+			uFogCenter: { value: new THREE.Vector2() },
+			uFogNear: { value: 0 },
+			uFogFar: { value: 0 },
+			uFogColor: { value: new THREE.Color(SCENERY_FOG_COLOR) }
 		},
 		vertexShader: VERTEX_SHADER,
 		fragmentShader: FRAGMENT_SHADER
 	});
+}
+
+// The haze far scenery fades into; matches the terrain fog (see Map.svelte's sky).
+export const SCENERY_FOG_COLOR = 0x8fa3b4;
+
+// `far <= 0` disables the fog. All values in mercator units.
+export function setSceneryMaterialFog(
+	material: THREE.ShaderMaterial,
+	center: { x: number; y: number } | null,
+	near: number,
+	far: number
+): void {
+	if (!center || !(far > 0)) {
+		material.uniforms.uFogFar.value = 0;
+		return;
+	}
+	(material.uniforms.uFogCenter.value as THREE.Vector2).set(center.x, center.y);
+	material.uniforms.uFogNear.value = Math.min(near, far);
+	material.uniforms.uFogFar.value = far;
+}
+
+export function setSceneryMaterialFogColor(material: THREE.ShaderMaterial, color: string | number): void {
+	(material.uniforms.uFogColor.value as THREE.Color).set(color);
 }
 
 export function setSceneryMaterialMap(material: THREE.ShaderMaterial, texture: THREE.Texture | null): void {

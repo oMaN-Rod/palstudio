@@ -24,6 +24,7 @@ import {
 import { lngLatToPixel, pixelToLngLat } from '../../geo/mercator';
 import { pixelToWorld, worldToPixel, type MapArea } from '../../geo/utils';
 import { createMapObjectPortalMesh, disposeMapObjectPortalMesh } from './mapObjectPortal';
+import { measureView } from '../../quality/viewScale';
 
 const MODEL_DIR = '/models/mapobjects';
 
@@ -141,7 +142,9 @@ export function bakeMapObjectInstances(
 }
 
 // Each baked cull distance is raised to `minCullCm` -- pass the camera's view radius
-// so nothing on screen is culled.
+// so nothing on screen is culled -- then capped at `maxCullCm`, the quality tier's
+// draw distance, which is what stops a tilted view drawing every statue to the
+// horizon.
 export function composeMapObjectMatrices(
 	baked: Float32Array,
 	cmToMerc: number,
@@ -149,14 +152,15 @@ export function composeMapObjectMatrices(
 	cameraWorldY: number,
 	minCullCm: number,
 	target: Float32Array,
-	offset: number
+	offset: number,
+	maxCullCm = Infinity
 ): number {
 	let written = 0;
 
 	for (let o = 0; o < baked.length; o += BAKED_STRIDE) {
 		const dx = baked[o + 3] - cameraWorldX;
 		const dy = baked[o + 4] - cameraWorldY;
-		const cull = Math.max(baked[o + 5], minCullCm);
+		const cull = Math.min(Math.max(baked[o + 5], minCullCm), maxCullCm);
 		if (dx * dx + dy * dy > cull * cull) continue;
 
 		const t = (offset + written) * 16;
@@ -223,14 +227,15 @@ export function composeMapObjectPortalMatrices(
 	minCullCm: number,
 	matrixTarget: Float32Array,
 	colorTarget: THREE.InstancedBufferAttribute,
-	offset: number
+	offset: number,
+	maxCullCm = Infinity
 ): number {
 	let written = 0;
 
 	for (let o = 0; o < baked.length; o += PORTAL_BAKED_STRIDE) {
 		const dx = baked[o + 3] - cameraWorldX;
 		const dy = baked[o + 4] - cameraWorldY;
-		const cull = Math.max(baked[o + 5], minCullCm);
+		const cull = Math.min(Math.max(baked[o + 5], minCullCm), maxCullCm);
 		if (dx * dx + dy * dy > cull * cull) continue;
 
 		const i = offset + written;
@@ -260,6 +265,9 @@ export function composeMapObjectPortalMatrices(
 
 export type MapObjectLayer = CustomLayerInterface & {
 	update(items: MapObjectItem[], area: MapArea, verticalScale: number): void;
+	// Draw distance in view half-widths (see quality/viewScale); Infinity draws
+	// everything the game itself would.
+	setDrawDistance(halfWidths: number): void;
 	// Public so a test can pin that moving the camera never re-bakes.
 	compose(): void;
 	bakeCount(): number;
@@ -321,6 +329,8 @@ export function createMapObjectLayer(id: string): MapObjectLayer {
 	let lastCameraX = Number.NaN;
 	let lastCameraY = Number.NaN;
 	let lastViewCm = Number.NaN;
+	let lastMaxCullCm = Number.NaN;
+	let drawDistance = Infinity;
 	// Forces the next compose past the early-out for changes the camera
 	// comparison cannot see (a mesh finishing loading, a new item list).
 	let dirty = true;
@@ -437,6 +447,12 @@ export function createMapObjectLayer(id: string): MapObjectLayer {
 
 		// State is saved unconditionally so a bake is never lost to mounting order;
 		// only the compose needs a map.
+		setDrawDistance(halfWidths) {
+			if (halfWidths === drawDistance) return;
+			drawDistance = halfWidths;
+			layer.compose();
+		},
+
 		update(nextItems, nextArea, nextScale) {
 			const changed = nextArea !== area || !sameItems(items, nextItems);
 			items = nextItems;
@@ -466,15 +482,18 @@ export function createMapObjectLayer(id: string): MapObjectLayer {
 				cameraWorld.worldX,
 				cameraWorld.worldY
 			);
+			const view = Number.isFinite(drawDistance) ? measureView(map, area) : null;
+			const maxCullCm = view ? drawDistance * view.halfWidthWorld : Infinity;
 
-			// The scene is a function of exactly these four things, and rotating in
+			// The scene is a function of exactly these five things, and rotating in
 			// place leaves all four untouched.
 			if (
 				!dirty &&
 				cmToMerc === lastCmToMerc &&
 				cameraWorld.worldX === lastCameraX &&
 				cameraWorld.worldY === lastCameraY &&
-				viewCm === lastViewCm
+				viewCm === lastViewCm &&
+				maxCullCm === lastMaxCullCm
 			) {
 				return;
 			}
@@ -483,6 +502,7 @@ export function createMapObjectLayer(id: string): MapObjectLayer {
 			lastCameraX = cameraWorld.worldX;
 			lastCameraY = cameraWorld.worldY;
 			lastViewCm = viewCm;
+			lastMaxCullCm = maxCullCm;
 
 			for (const [mesh, chunk] of baked) {
 				const bundle = requestMapObjectMesh(mesh, MODEL_DIR);
@@ -498,7 +518,8 @@ export function createMapObjectLayer(id: string): MapObjectLayer {
 					cameraWorld.worldY,
 					viewCm,
 					inst.instanceMatrix.array as Float32Array,
-					0
+					0,
+					maxCullCm
 				);
 				inst.count = count;
 				inst.visible = count > 0;
@@ -523,7 +544,8 @@ export function createMapObjectLayer(id: string): MapObjectLayer {
 					viewCm,
 					beam.instanceMatrix.array as Float32Array,
 					colorAttr,
-					0
+					0,
+					maxCullCm
 				);
 				beam.count = count;
 				beam.visible = count > 0;

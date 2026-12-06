@@ -12,7 +12,15 @@ import { requestMesh, onMeshLoaded } from '../mesh/meshLibrary';
 import { worldToPixel, pixelToWorld, type MapArea } from '../../geo/utils';
 import { pixelToLngLat, lngLatToPixel } from '../../geo/mercator';
 import { mosaicTexture, type TintMosaic } from './sceneryTint';
-import { createSceneryMaterial, setSceneryMaterialMap, setSceneryMaterialOpacity } from './sceneryMaterial';
+import {
+	createSceneryMaterial,
+	setSceneryMaterialFog,
+	setSceneryMaterialMap,
+	setSceneryMaterialOpacity
+} from './sceneryMaterial';
+import { DEFAULT_LAYER_QUALITY, type LayerQuality } from '../../quality/mapQuality';
+import { FRUSTUM_MARGIN, measureView, onScreen, type ViewScale } from '../../quality/viewScale';
+import { evictMesh } from '../mesh/meshLibrary';
 
 const MODEL_DIR = '/models/scenery';
 
@@ -181,20 +189,61 @@ export function bakeInstances(runs: SceneryRun[], area: MapArea): Float32Array {
 // written. Culls by the same rule as meetsScreenSizeThreshold: scaling the 3x3
 // by cmToMerc scales each column length by it, so the longest baked column times
 // cmToMerc is the matrix's largest column length.
+// With `lod` the rule becomes distance-aware: instances past `maxDistance` (mercator
+// units from the view centre) are dropped, and the size threshold grows with
+// distance (see lodMinPixels), so a tilted view sheds far-off pebbles first while
+// cliffs and landmarks stay. Without it the flat SCENERY_MIN_PIXELS rule applies.
+export type SceneryLod = {
+	centerX: number;
+	centerY: number;
+	halfWidth: number;
+	maxDistance: number;
+	minPixels: number;
+	falloff: number;
+	// Off-screen culling: MapLibre's mercator-to-clip matrix from the last painted
+	// frame. Instances outside it (plus a margin) are skipped, except big ones
+	// whose bodies can reach on screen from an off-screen anchor.
+	clip?: ArrayLike<number> | null;
+};
+
 export function composeInstanceMatrices(
 	baked: Float32Array,
 	geometryRadius: number,
 	cmToMerc: number,
 	pixelsPerMercatorUnit: number,
 	target: Float32Array,
-	offset: number
+	offset: number,
+	lod: SceneryLod | null = null
 ): number {
-	const minScale =
-		SCENERY_MIN_PIXELS / (2 * geometryRadius * Math.abs(cmToMerc) * pixelsPerMercatorUnit);
+	// Scale needed per CSS pixel of on-screen diameter; times a pixel threshold it
+	// is the minimum longest-column length an instance must have.
+	const scalePerPixel = 1 / (2 * geometryRadius * Math.abs(cmToMerc) * pixelsPerMercatorUnit);
+	const minScale = (lod ? lod.minPixels : SCENERY_MIN_PIXELS) * scalePerPixel;
+	const maxDistanceSq = lod ? lod.maxDistance * lod.maxDistance : Infinity;
+	const falloffPerUnit = lod && lod.halfWidth > 0 ? lod.falloff / lod.halfWidth : 0;
+	// Times an instance's longest column, its bounding radius in mercator units.
+	const radiusMerc = geometryRadius * Math.abs(cmToMerc);
 	let written = 0;
 
 	for (let o = 0; o < baked.length; o += BAKED_STRIDE) {
 		if (baked[o + 12] < minScale) continue;
+		if (lod) {
+			const dx = baked[o] - lod.centerX;
+			const dy = baked[o + 1] - lod.centerY;
+			const distanceSq = dx * dx + dy * dy;
+			if (distanceSq > maxDistanceSq) continue;
+			if (falloffPerUnit > 0) {
+				const beyond = Math.sqrt(distanceSq) - lod.halfWidth;
+				if (beyond > 0 && baked[o + 12] < minScale * (1 + falloffPerUnit * beyond)) continue;
+			}
+			if (
+				lod.clip &&
+				baked[o + 12] * radiusMerc < lod.halfWidth * 0.25 &&
+				!onScreen(lod.clip, baked[o], baked[o + 1], cmToMerc * baked[o + 2], FRUSTUM_MARGIN)
+			) {
+				continue;
+			}
+		}
 
 		let t = (offset + written) * 16;
 		target[t] = cmToMerc * baked[o + 3];
@@ -237,6 +286,8 @@ export const SCENERY_BASE_COLOR = 0x8a8578;
 
 export type SceneryLayer = CustomLayerInterface & {
 	update(stream: SceneryStream, area: MapArea, verticalScale: number): void;
+	// Draw distance, distance LOD and fog (see quality/mapQuality).
+	setQuality(quality: LayerQuality): void;
 	// Swaps the material's map texture in place; instances re-sample it on the
 	// next paint, so no InstancedMesh rebuild is needed.
 	setTint(mosaic: TintMosaic | null): void;
@@ -266,6 +317,16 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 	let lastCmToMerc = Number.NaN;
 	let lastPixelsPerMercatorUnit = Number.NaN;
 	let lastBucketIndices: number[] = [];
+	let quality: LayerQuality = DEFAULT_LAYER_QUALITY;
+	let lastLodCenter: { x: number; y: number } | null = null;
+	// Off-screen culling reads the last painted frame's projection; turning the
+	// camera changes what is on screen without moving the centre, so the
+	// orientation (in 3-degree steps) is part of the early-out.
+	let lastClip: Float32Array | null = null;
+	let lastOrientation = '';
+	// Despawn: when each mesh was last drawn, for unloading the long-unused ones.
+	const meshLastUsed = new Map<number, number>();
+	let lastSweep = 0;
 	// Forces the next rebuild past the early-out for changes the camera
 	// comparison cannot see (a mesh finishing loading, a new stream).
 	let dirty = true;
@@ -307,6 +368,22 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 			minY: Math.min(wSW.worldY, wNE.worldY),
 			maxY: Math.max(wSW.worldY, wNE.worldY)
 		};
+	}
+
+	// The view rectangle clipped to a square of the draw distance around the view
+	// centre: in a tilted view getBounds() reaches the horizon and would select
+	// nearly every bucket in the world.
+	function boundedViewBounds(view: ViewScale | null): ViewBounds | null {
+		const bounds = currentViewBounds();
+		if (!bounds || !view || !Number.isFinite(quality.drawDistance)) return bounds;
+		const reach = quality.drawDistance * view.halfWidthWorld;
+		const clipped = {
+			minX: Math.max(bounds.minX, view.centerWorld.x - reach),
+			maxX: Math.min(bounds.maxX, view.centerWorld.x + reach),
+			minY: Math.max(bounds.minY, view.centerWorld.y - reach),
+			maxY: Math.min(bounds.maxY, view.centerWorld.y + reach)
+		};
+		return clipped.minX <= clipped.maxX && clipped.minY <= clipped.maxY ? clipped : bounds;
 	}
 
 	function runsFor(bucketIndex: number): Map<number, SceneryRun[]> {
@@ -365,26 +442,66 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 		// Read fresh rather than cached: worldSize changes with zoom.
 		const pixelsPerMercatorUnit = stabilizeScalar(map.transform.worldSize, lastPixelsPerMercatorUnit);
 
-		const view = currentViewBounds();
+		const viewScale = measureView(map, area);
+		// Fog follows the camera on every call, ahead of the early-out below.
+		if (viewScale && quality.fog) {
+			const far = quality.fog.distance * viewScale.halfWidthMerc;
+			setSceneryMaterialFog(material, viewScale.centerMerc, far * quality.fog.start, far);
+		} else {
+			setSceneryMaterialFog(material, null, 0, 0);
+		}
+		const lod: SceneryLod | null = viewScale
+			? {
+					centerX: viewScale.centerMerc.x,
+					centerY: viewScale.centerMerc.y,
+					halfWidth: viewScale.halfWidthMerc,
+					maxDistance: quality.drawDistance * viewScale.halfWidthMerc,
+					minPixels: quality.minPixels,
+					falloff: quality.lodFalloff,
+					clip: lastClip
+				}
+			: null;
+		const orientation = lastClip
+			? `${Math.round(map.getBearing() / 3)}:${Math.round(map.getPitch() / 3)}`
+			: '';
+
+		const view = boundedViewBounds(viewScale);
 		const bucketIndices = view
 			? selectBuckets(stream.buckets, view)
 			: stream.buckets.map((_, i) => i);
 
-		// The scene is a function of exactly these three things. MapLibre calls this
-		// every frame of a camera move, but panning within one bucket, and rotating
-		// or tilting at all, leave all three untouched.
+		// Distance culling depends on where the centre is, not just which buckets
+		// are in view: re-cull once it has moved a tenth of a half-width.
+		const centerMoved =
+			!!lod &&
+			(lod.falloff > 0 || Number.isFinite(lod.maxDistance) || !!lod.clip) &&
+			(!lastLodCenter ||
+				Math.hypot(lod.centerX - lastLodCenter.x, lod.centerY - lastLodCenter.y) >
+					lod.halfWidth * 0.1);
+
+		// The scene is a function of exactly these things. MapLibre calls this every
+		// frame of a camera move; small pans and turns (under a tenth of a
+		// half-width, or 3 degrees) leave them untouched, which the culling margin
+		// (FRUSTUM_MARGIN) covers until the next rebuild.
 		if (
 			!dirty &&
+			!centerMoved &&
+			orientation === lastOrientation &&
 			cmToMerc === lastCmToMerc &&
 			pixelsPerMercatorUnit === lastPixelsPerMercatorUnit &&
 			sameBuckets(bucketIndices, lastBucketIndices)
 		) {
+			// Nothing to rebuild, but the fog centre moved with the camera. A repaint
+			// changes no camera state, so this cannot feed back into another update.
+			if (quality.fog && viewScale) map.triggerRepaint();
 			return;
 		}
 		dirty = false;
 		lastCmToMerc = cmToMerc;
 		lastPixelsPerMercatorUnit = pixelsPerMercatorUnit;
 		lastBucketIndices = bucketIndices;
+		lastLodCenter = lod ? { x: lod.centerX, y: lod.centerY } : null;
+		lastOrientation = orientation;
 
 		// Which visible buckets contribute to each mesh, so the draw-call count
 		// stays per distinct mesh rather than per (bucket x mesh) pair.
@@ -423,7 +540,8 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 					cmToMerc,
 					pixelsPerMercatorUnit,
 					target,
-					count
+					count,
+					lod
 				);
 			}
 			inst.count = count;
@@ -437,7 +555,32 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 			meshObjects.delete(meshIndex);
 		}
 
+		const now = performance.now();
+		for (const [meshIndex, inst] of meshObjects) {
+			if (inst.count > 0) meshLastUsed.set(meshIndex, now);
+		}
+		despawnUnused(now);
+
 		map.triggerRepaint();
+	}
+
+	// Unloads meshes no instance has drawn for the tier's despawn time. Checked at
+	// most every 5 s; a mesh with instances on screen is never touched.
+	function despawnUnused(now: number) {
+		if (!stream || !Number.isFinite(quality.despawnMs) || now - lastSweep < 5000) return;
+		lastSweep = now;
+		for (const [meshIndex, usedAt] of meshLastUsed) {
+			if (now - usedAt < quality.despawnMs) continue;
+			const held = meshObjects.get(meshIndex);
+			if (held && held.count > 0) continue;
+			if (held) {
+				releaseMesh(held);
+				meshObjects.delete(meshIndex);
+			}
+			meshLastUsed.delete(meshIndex);
+			const name = stream.meshes[meshIndex];
+			if (name) evictMesh(name);
+		}
 	}
 
 	const layer: SceneryLayer = {
@@ -459,12 +602,22 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 				bucketRuns.clear();
 				bakedChunks.clear();
 				clearGroups();
+				// Indices name meshes of the old stream; the new one numbers its own.
+				meshLastUsed.clear();
 			}
 			stream = next;
 			area = nextArea;
 			verticalScale = nextScale;
 			if (!map || disposed) return;
 			rebuild();
+		},
+
+		setQuality(next) {
+			quality = next;
+			dirty = true;
+			if (!map || disposed) return;
+			rebuild();
+			map.triggerRepaint();
 		},
 
 		setTint(mosaic) {
@@ -486,6 +639,10 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 
 		render(_gl, args) {
 			if (!renderer) return;
+			const firstClip = lastClip === null;
+			lastClip = Float32Array.from(args.defaultProjectionData.mainMatrix as ArrayLike<number>);
+			// The first painted frame is the first chance to cull off-screen instances.
+			if (firstClip) queueRebuild();
 			camera.projectionMatrix = new THREE.Matrix4().fromArray(args.defaultProjectionData.mainMatrix);
 			renderer.resetState();
 			renderer.render(scene, camera);
