@@ -43,7 +43,7 @@ async fn test_router_with_runtime(config: NetworkConfig) -> (axum::Router, Arc<N
     std::fs::write(ui_dir.join("index.html"), "<html></html>").unwrap();
     // Keep the tree alive for the router's lifetime by leaking — these tests
     // are short-lived processes.
-    let root = temp_dir.into_path();
+    let root = temp_dir.keep();
     let ui_dir = root.join("ui");
     let data_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../data");
     let db_path = root.join("test.db");
@@ -851,7 +851,7 @@ async fn build_router_for(runtime: NetworkRuntime) -> axum::Router {
     let ui_dir = temp_dir.path().join("ui");
     std::fs::create_dir_all(&ui_dir).unwrap();
     std::fs::write(ui_dir.join("index.html"), "<html></html>").unwrap();
-    let root = temp_dir.into_path();
+    let root = temp_dir.keep();
     let ui_dir = root.join("ui");
     let data_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../data");
     let db = ps_db::open(&root.join("test.db")).await.unwrap();

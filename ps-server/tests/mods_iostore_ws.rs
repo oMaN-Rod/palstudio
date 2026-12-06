@@ -8,6 +8,8 @@ use serde_json::json;
 
 use ps_db::mod_targets::{ModTarget, NewModTarget};
 use ps_server::desktop_dialogs::NullDialogProvider;
+// Used only by the Windows-gated conversion tests below.
+#[cfg(windows)]
 use ps_server::services::mods::frameworks::install::scratch_root;
 use ps_server::services::mods::frameworks::source::Progress;
 use ps_server::services::mods::iostore::{ConvertError, ConvertedPak, IoStoreConverter};
@@ -140,6 +142,7 @@ async fn refusal(ws: &mut common::WsClient, target_id: &str, mod_id: &str) -> se
     convert_and_wait(ws, target_id, mod_id).await.0
 }
 
+#[cfg(windows)] // only the Windows-gated conversion tests use it
 async fn conflicts(ws: &mut common::WsClient, target_id: &str) -> serde_json::Value {
     common::send_json(
         ws,
@@ -154,6 +157,7 @@ async fn conflicts(ws: &mut common::WsClient, target_id: &str) -> serde_json::Va
     reply["data"].clone()
 }
 
+#[cfg(windows)] // only the Windows-gated conversion tests use it
 fn conflicts_of_kind<'a>(data: &'a serde_json::Value, kind: &str) -> Vec<&'a serde_json::Value> {
     data["conflicts"]
         .as_array()

@@ -194,6 +194,8 @@ pub(crate) mod test_bytes {
         }
     }
 
+    // Test helper surface for byte-level tests; no current test needs it.
+    #[allow(unused_imports)]
     pub use super::shuffle_guid_bytes;
 }
 
