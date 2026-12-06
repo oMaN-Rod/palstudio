@@ -540,6 +540,55 @@ mod tests {
         assert!(db.min_steps_row("BluePlatypus").is_some());
     }
 
+    /// Regression: the legacy PST table dropped every formula pair involving an
+    /// `ignore_combi` pal, so pairs like Bastigor + Chikipi → Felbat reported
+    /// no child. The flag only bars those pals from being formula *results*
+    /// (unique-combo children breed only via their combo); they still
+    /// participate as parents. Verified structurally: every breedable pal must
+    /// pair with partners other than itself, with the reported combo as one
+    /// concrete instance.
+    #[test]
+    fn formula_pairs_cover_all_breedable_pals() {
+        let db = load_repo_db();
+        let mut parent_with_partner: std::collections::HashSet<String> =
+            std::collections::HashSet::new();
+        for tribe in db.breedable_tribes() {
+            for pair in db.child_to_parents(&tribe) {
+                if pair.parent_a != pair.parent_b {
+                    parent_with_partner.insert(pair.parent_a.clone());
+                    parent_with_partner.insert(pair.parent_b.clone());
+                }
+            }
+        }
+        // Unreleased placeholders that ship in pal_info but have no breeding
+        // data ("Unidentified Pal" entries plus the boss entries whose only rank
+        // is the 9999 sentinel). WorldTreeDragon (Astralym, CombiRank 10) is not
+        // in this list: it participates under the sentinel rule, matching the
+        // palworld_data_parser reference implementation.
+        let placeholders = [
+            "BlackFurDragon",
+            "CandleWitch",
+            "ElecLion",
+            "StrawHatCat",
+            "VolcanicTurtle",
+        ];
+        for tribe in db.breedable_tribes() {
+            if placeholders.contains(&tribe.as_str()) {
+                continue;
+            }
+            assert!(
+                parent_with_partner.contains(&tribe),
+                "{tribe} has no breeding pair with a different partner"
+            );
+        }
+
+        let rows = db.forward_all("SnowTigerBeastman", "ChickenPal");
+        assert_eq!(rows.len(), 1);
+        assert_eq!(rows[0].child, "CatVampire");
+        assert_eq!(rows[0].combo_type, ComboType::Formula);
+        assert!(db.reachable("SnowTigerBeastman", "CatVampire", 1));
+    }
+
     #[test]
     fn breedable_tribes_sorted_and_nonempty() {
         let db = load_repo_db();
