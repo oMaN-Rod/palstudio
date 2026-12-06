@@ -16,7 +16,7 @@ const PRESET_PROFILES: Record<string, { name: string; type: string; pal_preset?:
 	'preset-b': { name: 'Bravo Loadout', type: 'pal_preset', pal_preset: {} }
 };
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/presets.svelte', () => ({
 	presetsData: { presetProfiles: PRESET_PROFILES }
 }));
 

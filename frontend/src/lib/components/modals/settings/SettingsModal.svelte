@@ -5,7 +5,7 @@
 	import type { AppSettings, SelectOption } from '$types';
 	import { Switch } from '@skeletonlabs/skeleton-svelte';
 	import type { CheckedChangeDetails } from '@zag-js/switch';
-	import { onMount } from 'svelte';
+	import { onMount, untrack } from 'svelte';
 	import { focusModal } from '$utils';
 	import { cornerArt, ROSE_RED, rwbySkin, rwbyUnlocked, theme, themeOptions } from '$states';
 	import type { ThemeName } from '$states';
@@ -23,6 +23,22 @@
 		settings?: AppSettings;
 		closeModal: (value: AppSettings) => void;
 	}>();
+
+	// A working copy, so Cancel leaves the app's settings untouched. Every
+	// optional field gets a value: until the server has sent its settings the
+	// app holds only `{ language }`, and binding an <Input> to `undefined`
+	// throws in Svelte (which froze navigation for the rest of the session).
+	// Copied once, when the dialog opens (untrack: deliberately not live).
+	let draft = $state<AppSettings>(
+		untrack(() => ({
+			...settings,
+			language: settings?.language ?? 'en',
+			clone_prefix: settings?.clone_prefix ?? '',
+			new_pal_prefix: settings?.new_pal_prefix ?? '',
+			debug_mode: settings?.debug_mode ?? false,
+			cheat_mode: settings?.cheat_mode ?? false
+		}))
+	);
 
 	const languageOptions: SelectOption[] = Object.entries(languages).map(([code, name]) => ({
 		value: code,
@@ -110,14 +126,14 @@
 		<div class="min-h-0 flex-1 overflow-y-auto p-4">
 				{#if activeTab === 'general'}
 					<div class="flex flex-col gap-3">
-						<Combobox options={languageOptions} bind:value={settings.language} label={m.language()} />
-						<Input bind:value={settings.clone_prefix} label={m.clone_prefix()} />
-						<Input bind:value={settings.new_pal_prefix} label={m.new_pal_prefix()} />
+						<Combobox options={languageOptions} bind:value={draft.language} label={m.language()} />
+						<Input bind:value={draft.clone_prefix} label={m.clone_prefix()} />
+						<Input bind:value={draft.new_pal_prefix} label={m.new_pal_prefix()} />
 						<div class="flex items-center gap-2">
 							<Switch
-								checked={settings.debug_mode}
+								checked={draft.debug_mode}
 								onCheckedChange={(mode: CheckedChangeDetails) => {
-									settings.debug_mode = mode.checked;
+									draft.debug_mode = mode.checked;
 								}}
 								name="debug_mode"
 								label={m.debug_mode()}
@@ -126,9 +142,9 @@
 						</div>
 						<div class="flex items-center gap-2">
 							<Switch
-								checked={settings.cheat_mode}
+								checked={draft.cheat_mode}
 								onCheckedChange={(mode: CheckedChangeDetails) => {
-									settings.cheat_mode = mode.checked;
+									draft.cheat_mode = mode.checked;
 								}}
 								name="cheat_mode"
 								label={m.cheat_mode()}
@@ -178,7 +194,7 @@
 			{#if activeTab !== 'network'}
 			<div class="flex justify-end gap-2 border-t border-surface-800 p-3">
 				<Tooltip position="bottom" label={c.save}>
-					<Button variant="ghost" size="icon" onclick={() => closeModal(settings)} data-modal-primary>
+					<Button variant="ghost" size="icon" onclick={() => closeModal(draft)} data-modal-primary>
 						<Icon icon="tabler:device-floppy" />
 					</Button>
 				</Tooltip>

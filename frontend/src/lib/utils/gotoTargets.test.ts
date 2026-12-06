@@ -53,7 +53,7 @@ describe('goto targets', () => {
 	it('finds the targets it is meant to be checking', () => {
 		const targets = [...literalGotoTargets().keys()];
 
-		expect(targets).toContain('/overview');
+		expect(targets).toContain('/edit');
 		expect(targets.length).toBeGreaterThan(3);
 	});
 });

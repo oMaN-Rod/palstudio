@@ -20,6 +20,95 @@
 
 	const AUTHOR_URL = 'https://github.com/CyrixJD115';
 
+	// CyrixJD115's work on PalStudio, oldest first, from the commit history
+	// (`git log --author=CyrixJD115`). Add a line when a new area lands.
+	const contributions: { icon: string; color: string; title: string; detail: string; when: string }[] = [
+		{
+			icon: 'tabler:git-merge',
+			color: 'text-tertiary-400',
+			title: 'Breeding Calculator',
+			detail: 'Standalone breeding chain solver, dendrogram view and PNG export',
+			when: 'Aug 2026'
+		},
+		{
+			icon: 'tabler:palette',
+			color: 'text-secondary-400',
+			title: 'Theme UI/UX Overhaul',
+			detail: 'Frontier theme, design tokens, palette system, grouped sidebar, landing polish',
+			when: 'Aug 2026'
+		},
+		{
+			icon: 'tabler:sparkles',
+			color: 'text-primary-400',
+			title: 'Studio Revamp',
+			detail: 'Iconify icon migration, Registry, guild layouts, compact wiki explorers',
+			when: 'Aug 2026'
+		},
+		{
+			icon: 'tabler:map',
+			color: 'text-success-400',
+			title: '3D Map Performance',
+			detail: 'Ended the map page freezes: opt-in 3D, deferred loading, wider quality tiers',
+			when: 'Aug 2026'
+		},
+		{
+			icon: 'tabler:trophy',
+			color: 'text-warning-400',
+			title: 'Overview & Storage',
+			detail: 'Player rankings, illegal pal scanner, Server Shenanigans, Universal Pal Storage restyle',
+			when: 'Aug – Sep 2026'
+		},
+		{
+			icon: 'tabler:broadcast',
+			color: 'text-secondary-400',
+			title: 'Signal Live Feed',
+			detail: 'The live feed tab (and a certain RWBY secret)',
+			when: 'Aug 2026'
+		},
+		{
+			icon: 'tabler:device-desktop-cog',
+			color: 'text-tertiary-400',
+			title: 'Linux Desktop & Tray',
+			detail: 'First-run Desktop or Tray/Browser mode, browser-mode control panel, AppImage fixes',
+			when: 'Sep 2026'
+		},
+		{
+			icon: 'tabler:terminal-2',
+			color: 'text-primary-400',
+			title: 'Dev Launchers',
+			detail: 'Cross-platform dev.sh / dev.ps1, webapp, web-SPA and Tailscale dev modes, AppImage builds',
+			when: 'Aug – Sep 2026'
+		},
+		{
+			icon: 'tabler:package',
+			color: 'text-success-400',
+			title: 'Install & Service Tooling',
+			detail: 'One-line installers, the palstudio launcher, background service, Docker publishing',
+			when: 'Sep 2026'
+		},
+		{
+			icon: 'tabler:shield-lock',
+			color: 'text-warning-400',
+			title: 'Network & Security Stack',
+			detail: 'Listen modes, allowlists, PIN auth, native HTTPS, Tailscale Funnel, public hosting tier, audits',
+			when: 'Sep – Nov 2026'
+		},
+		{
+			icon: 'tabler:hierarchy-3',
+			color: 'text-secondary-400',
+			title: 'Codebase Optimization',
+			detail: 'modules/ layout, split oversized modules, faster builds, zero warnings, CI checks, docs tree',
+			when: 'Dec 2026'
+		},
+		{
+			icon: 'tabler:layout-dashboard',
+			color: 'text-primary-400',
+			title: 'Navigation & Home Overhaul',
+			detail: 'Home dashboard, no forced upload redirects, linkable tabs, customizable sidebar',
+			when: 'Dec 2026'
+		}
+	];
+
 	let hoveringTop = $state(false);
 	let easterEgg = $state(false);
 
@@ -96,7 +185,7 @@
 			transition:fade={{ duration: 150 }}
 		></button>
 		<div
-			class="border-primary-400/60 bg-surface-900/95 shadow-glow-paldium relative w-full max-w-sm rounded-lg border-2 px-6 py-5 backdrop-blur-md"
+			class="border-primary-400/60 bg-surface-900/95 shadow-glow-paldium relative flex max-h-[90vh] w-full max-w-lg flex-col rounded-lg border-2 px-5 py-5 backdrop-blur-md sm:px-6"
 			role="dialog"
 			aria-modal="true"
 			aria-label="CyrixJD115 contributions"
@@ -122,27 +211,34 @@
 				<Icon icon="tabler:brand-github" size={16} class="text-surface-400 group-hover:text-primary-300 transition-colors" />
 			</a>
 
-			<div class="mt-4 space-y-2.5">
-				<p class="text-muted text-xs font-semibold tracking-wider uppercase">Contributions</p>
-				<div class="flex items-center gap-3 rounded-md bg-surface-800/60 px-3 py-2">
-					<Icon icon="tabler:palette" size={18} class="text-secondary-400 shrink-0" />
-					<div>
-						<p class="text-surface-50 text-sm font-medium">Theme UI/UX Overhaul</p>
-						<p class="text-muted text-xs">Frontier theme, design tokens, palette system</p>
-					</div>
-				</div>
-				<div class="flex items-center gap-3 rounded-md bg-surface-800/60 px-3 py-2">
-					<Icon icon="tabler:git-merge" size={18} class="text-tertiary-400 shrink-0" />
-					<div>
-						<p class="text-surface-50 text-sm font-medium">Breeding Calculator</p>
-						<p class="text-muted text-xs">Standalone breeding chain solver + dendrogram</p>
-					</div>
-				</div>
+			<div class="mt-4 flex min-h-0 flex-col gap-2.5">
+				<p class="text-muted text-xs font-semibold tracking-wider uppercase">
+					Contributions · {contributions.length}
+				</p>
+				<ul class="-mr-2 flex max-h-[min(55vh,28rem)] flex-col gap-2 overflow-y-auto pr-2">
+					{#each contributions as item (item.title)}
+						<li class="flex items-start gap-3 rounded-md bg-surface-800/60 px-3 py-2">
+							<Icon icon={item.icon} size={18} class="{item.color} mt-0.5 shrink-0" />
+							<div class="min-w-0 flex-1">
+								<div class="flex items-baseline justify-between gap-2">
+									<p class="text-surface-50 text-sm font-medium">{item.title}</p>
+									<span class="text-surface-500 shrink-0 text-[10px] whitespace-nowrap">{item.when}</span>
+								</div>
+								<p class="text-muted text-xs">{item.detail}</p>
+							</div>
+						</li>
+					{/each}
+				</ul>
 			</div>
 
-			<p class="text-muted mt-4 text-center text-xs">
-				{m.easter_egg_credit()}
-			</p>
+			<div class="mt-4 flex flex-col items-center gap-1 text-center text-xs">
+				<p class="text-muted">{m.easter_egg_credit()}</p>
+				<p class="text-surface-300 flex items-center gap-1">
+					Made with
+					<Icon icon="tabler:heart-filled" size={13} class="text-error-400" aria-label="love" />
+					alongside AI
+				</p>
+			</div>
 		</div>
 	</div>
 {/if}

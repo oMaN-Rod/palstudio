@@ -1,6 +1,6 @@
-import { goto } from '$app/navigation';
 import * as m from '$i18n/messages';
 import { recordSession } from '$lib/fs';
+import { showBusy } from '$lib/utils/busyNavigation';
 import { pushProgressMessage, sendBytes } from '$lib/utils/websocketUtils';
 import { getAppState, getToastState } from '$states';
 import { MessageType } from '$types';
@@ -11,7 +11,7 @@ export async function startSaveLoad(
 	source?: { handle?: FileSystemDirectoryHandle; writable?: boolean }
 ): Promise<void> {
 	const appState = getAppState();
-	await goto('/loading');
+	await showBusy();
 	appState.resetState();
 	pushProgressMessage(m.upload_loading_save());
 	// A copy, because the worker transport transfers the buffer it is given and

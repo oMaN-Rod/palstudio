@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
+	import { showBusy } from '$lib/utils/busyNavigation';
 	import * as m from '$i18n/messages';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { Button, Input, Spinner } from '$components/ui';
@@ -146,12 +147,12 @@
 	}
 
 	async function loadSteamSave(path: string) {
-		await goto('/loading');
+		await showBusy();
 		send(MessageType.SELECT_SAVE, { type: 'steam', path, local: false });
 	}
 
 	async function loadGamepassSave(saveId: string) {
-		await goto('/loading');
+		await showBusy();
 		send(MessageType.SELECT_GAMEPASS_SAVE, saveId);
 	}
 

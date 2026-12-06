@@ -5,7 +5,8 @@ import {
 	isPipWindow,
 	isPublicShell,
 	isSaveRequiredRoute,
-	landingRedirect,
+	homeView,
+	needsSaveGate,
 	shellNav
 } from './shellRoutes';
 
@@ -131,27 +132,42 @@ describe('isPipWindow', () => {
 	});
 });
 
-describe('landingRedirect', () => {
-	const at = (search = '') => new URL(`http://127.0.0.1:5174/${search}`);
-	const base = { desktop: false, webBuild: false, hasSave: false, url: at() };
-
-	it('sends each build to its own start page', () => {
-		expect(landingRedirect({ ...base, desktop: true })).toBe('/overview');
-		expect(landingRedirect({ ...base, desktop: true, hasSave: true })).toBeNull();
-		expect(landingRedirect({ ...base, hasSave: true })).toBe('/edit');
-		expect(landingRedirect(base)).toBe('/upload');
-		expect(landingRedirect({ ...base, webBuild: true })).toBeNull();
+describe('needsSaveGate', () => {
+	it('gates the save-only pages on every build', () => {
+		for (const publicShell of [true, false]) {
+			expect(needsSaveGate('/edit', publicShell)).toBe(true);
+			expect(needsSaveGate('/edit/palbox', publicShell)).toBe(true);
+			expect(needsSaveGate('/registry', publicShell)).toBe(true);
+			expect(needsSaveGate('/gps', publicShell)).toBe(true);
+			expect(needsSaveGate('/overview', publicShell)).toBe(true);
+			expect(needsSaveGate('/debug', publicShell)).toBe(true);
+		}
 	});
 
-	it('yields to a ?path= restore so a reloaded route is not overridden', () => {
-		const url = at('?path=/mods');
-		expect(landingRedirect({ ...base, url })).toBeNull();
-		expect(landingRedirect({ ...base, desktop: true, url })).toBeNull();
-		expect(landingRedirect({ ...base, hasSave: true, url })).toBeNull();
+	it('gates the backend-backed pages only in the public web shell', () => {
+		for (const route of ['/ups', '/blueprints', '/servers']) {
+			expect(needsSaveGate(route, true)).toBe(true);
+			expect(needsSaveGate(route, false)).toBe(false);
+		}
 	});
 
-	it('ignores an empty path parameter', () => {
-		expect(landingRedirect({ ...base, url: at('?path=') })).toBe('/upload');
+	it('never gates home, upload or the pages that work without a save', () => {
+		for (const route of ['/', '/upload', '/map', '/breeding', '/wiki', '/editor', '/mods', '/signal']) {
+			expect(needsSaveGate(route, true)).toBe(false);
+			expect(needsSaveGate(route, false)).toBe(false);
+		}
+	});
+
+	it('does not match on bare string prefixes', () => {
+		expect(needsSaveGate('/editor', false)).toBe(false);
+		expect(needsSaveGate('/overviewx', false)).toBe(false);
+	});
+});
+
+describe('homeView', () => {
+	it('keeps the marketing landing for the public web shell only', () => {
+		expect(homeView(true)).toBe('landing');
+		expect(homeView(false)).toBe('dashboard');
 	});
 });
 

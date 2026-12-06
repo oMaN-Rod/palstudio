@@ -12,7 +12,7 @@ const { send, goto, appState, modal, baseStructuresData, persistence } = vi.hois
 
 vi.mock('$lib/utils/websocketUtils', () => ({ send }));
 vi.mock('$app/navigation', () => ({ goto }));
-vi.mock('$lib/data', () => ({ baseStructuresData }));
+vi.mock('$lib/data/baseStructures.svelte', () => ({ baseStructuresData }));
 vi.mock('$lib/utils/sessionPersistence', () => ({
 	getStoredSessionId: () => persistence.sessionId,
 	clearSessionPersistence: persistence.clear
@@ -40,14 +40,14 @@ describe('createNavActions', () => {
 		expect(appState.writeSave).toHaveBeenCalledOnce();
 	});
 
-	it('eject ends the server session, clears state and routes to the overview', async () => {
+	it('eject ends the server session, clears state and goes home', async () => {
 		await createNavActions().eject();
 
 		expect(send).toHaveBeenCalledWith(MessageType.EJECT_SESSION, { session_id: 'sess-1' });
 		expect(appState.resetState).toHaveBeenCalledOnce();
 		expect(baseStructuresData.reset).toHaveBeenCalledOnce();
 		expect(persistence.clear).toHaveBeenCalledOnce();
-		expect(goto).toHaveBeenCalledWith('/overview');
+		expect(goto).toHaveBeenCalledWith('/');
 	});
 
 	it('eject still resets locally when there is no stored session', async () => {
@@ -57,7 +57,7 @@ describe('createNavActions', () => {
 
 		expect(send).not.toHaveBeenCalled();
 		expect(appState.resetState).toHaveBeenCalledOnce();
-		expect(goto).toHaveBeenCalledWith('/overview');
+		expect(goto).toHaveBeenCalledWith('/');
 	});
 
 	it('openFolder opens the folder modal', async () => {

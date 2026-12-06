@@ -10,13 +10,22 @@
 		UidSwapTab
 	} from '$components/tools';
 	import * as m from '$i18n/messages';
+	import { queryParam } from '$lib/utils/urlState.svelte';
 
-	let activeTab = $state('convert');
+	// The tab lives in the URL (?tab=transfer), so it survives a reload and can be linked.
+	const tab = queryParam(
+		'tab',
+		['convert', 'gamepass', 'steamid', 'uidswap', 'transfer'] as const,
+		'convert'
+	);
 </script>
 
 <div class="flex min-h-[calc(100vh-var(--titlebar-h))] w-full flex-col items-center py-8">
 	<div class="flex w-full max-w-3xl flex-col gap-8">
-		<Tabs value={activeTab} onValueChange={(e: ValueChangeDetails) => (activeTab = e.value)}>
+		<Tabs
+			value={tab.current}
+			onValueChange={(e: ValueChangeDetails) => (tab.current = e.value as typeof tab.current)}
+		>
 			{#snippet list()}
 				<Tabs.Control value="convert">
 					{#snippet lead()}<Icon icon="tabler:transfer" size={16} />{/snippet}
@@ -42,7 +51,7 @@
 			{#snippet content()}
 				<Tabs.Panel value="convert"><ConvertTab /></Tabs.Panel>
 				<Tabs.Panel value="gamepass">
-					<GamepassBrowserTab active={activeTab === 'gamepass'} />
+					<GamepassBrowserTab active={tab.current === 'gamepass'} />
 				</Tabs.Panel>
 				<Tabs.Panel value="steamid"><SteamIdTab /></Tabs.Panel>
 				<Tabs.Panel value="uidswap"><UidSwapTab /></Tabs.Panel>

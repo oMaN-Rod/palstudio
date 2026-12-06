@@ -9,6 +9,8 @@ import {
 	setStoredSessionId
 } from '$lib/utils/sessionPersistence';
 import { getAppState, getToastState } from '$states';
+import { sessionRestore } from '$states/sessionRestore.svelte';
+import { afterLoadTarget, busyReturnTo, clearBusyReturn, leaveBusy } from '$lib/utils/busyNavigation';
 import { MessageType } from '$types';
 import { unzipSync } from 'fflate';
 import type { WSMessageHandler } from '../types';
@@ -18,7 +20,8 @@ export const noFileSelectedHandler: WSMessageHandler = {
 	async handle(_: string, { goto }) {
 		const toast = getToastState();
 		toast.add(m.save_no_file_selected(), m.warning(), 'warning');
-		await goto('/overview');
+		// Back to whichever picker the user cancelled from.
+		await leaveBusy('/', goto);
 	}
 };
 
@@ -44,6 +47,7 @@ export const loadedSaveFilesHandler: WSMessageHandler = {
 		if (session_id) {
 			setStoredSessionId(session_id);
 		}
+		sessionRestore.done();
 
 		// This overview came from a reattach — re-select the player the user had
 		// open before the refresh.
@@ -54,8 +58,14 @@ export const loadedSaveFilesHandler: WSMessageHandler = {
 			}
 		}
 
-		if (!page.url.pathname.startsWith('/registry')) {
-			await goto('/edit');
+		// Only a load the user started (it put up the working screen) moves them:
+		// to the page they started it from, or the save's overview when that page
+		// was just a picker. A reattach after a refresh or a reconnect leaves them
+		// exactly where they are.
+		if (page.url.pathname === '/loading') {
+			const target = afterLoadTarget(busyReturnTo());
+			clearBusyReturn();
+			await goto(target, { replaceState: true });
 		}
 	}
 };
@@ -64,7 +74,9 @@ export const sessionNotFoundHandler: WSMessageHandler = {
 	type: MessageType.SESSION_NOT_FOUND,
 	async handle(_, { goto }) {
 		clearSessionPersistence();
-		await goto('/overview');
+		sessionRestore.done();
+		// The page stays put; a save-only page shows its "open a save" gate.
+		await leaveBusy('/', goto);
 	}
 };
 
@@ -73,7 +85,7 @@ export const saveModdedSaveHandler: WSMessageHandler = {
 	async handle(data, { goto }) {
 		const toast = getToastState();
 		toast.add(data, m.toast_saved(), 'success');
-		await goto('/overview');
+		await leaveBusy('/overview', goto);
 	}
 };
 
@@ -123,9 +135,8 @@ export const downloadSaveFileHandler: WSMessageHandler = {
 		const mode = await handleSaveOutput(files, download, Date.now());
 		if (mode === 'folder') {
 			toast.add(m.save_saved_to_folder(), m.toast_saved(), 'success');
-		} else {
-			await goto('/overview');
 		}
+		await leaveBusy('/overview', goto);
 	}
 };
 
@@ -146,7 +157,8 @@ export const selectGamepassSaveHandler: WSMessageHandler = {
 		appState.resetState();
 		baseStructuresData.reset();
 		appState.gamepassSaves = data;
-		await goto('/overview');
+		// The picker the user came from lists these saves (SaveSourcePicker).
+		await leaveBusy('/', goto);
 	}
 };
 

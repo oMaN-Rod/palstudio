@@ -4,7 +4,7 @@ import { baseStructuresData } from '$lib/data/baseStructures.svelte';
 import { clearSessionPersistence, getStoredSessionId } from '$lib/utils/sessionPersistence';
 import { send } from '$lib/utils/websocketUtils';
 import { applySettings, getAppState, getModalState } from '$states';
-import { MessageType } from '$types';
+import { MessageType, type AppSettings } from '$types';
 import * as m from '$i18n/messages';
 
 export type NavActions = {
@@ -35,7 +35,7 @@ export function createNavActions(): NavActions {
 			appState.resetState();
 			baseStructuresData.reset();
 			clearSessionPersistence();
-			await goto('/overview');
+			await goto('/');
 		},
 
 		async openFolder() {
@@ -45,12 +45,14 @@ export function createNavActions(): NavActions {
 
 		async settings() {
 			// @ts-ignore
-			const result = await modal.showModal<string>(SettingsModal, {
+			// The dialog edits a copy and returns it on Save (null on Cancel).
+			const result = await modal.showModal<AppSettings | null>(SettingsModal, {
 				title: m.settings(),
 				settings: appState.settings
 			});
 
 			if (result) {
+				appState.settings = { ...appState.settings, ...result };
 				applySettings();
 				setTimeout(() => {
 					location.reload();

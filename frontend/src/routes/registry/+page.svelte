@@ -7,9 +7,12 @@
 	import GuildsTable from '$lib/components/bulk/GuildsTable.svelte';
 	import PalsTable from '$lib/components/bulk/PalsTable.svelte';
 	import Icon from '$components/ui/icons/Icon.svelte';
+	import { queryParam } from '$lib/utils/urlState.svelte';
 
 	const SECTION_ID_PREFIX = 'registry';
-	let selectedTab = $state('players');
+	// The tab lives in the URL (?tab=pals), so it survives a reload and can be linked.
+	const tab = queryParam('tab', ['players', 'pals', 'guilds'] as const, 'players');
+	const selectedTab = $derived(tab.current);
 	let playerSelection = $state(new Set<string>());
 	let guildSelection = $state(new Set<string>());
 	let palSelection = $state(new Set<string>());
@@ -47,7 +50,7 @@
 		</header>
 		<SectionTabs
 			{tabs}
-			bind:active={selectedTab}
+			bind:active={tab.current}
 			label={m.entity_registry()}
 			idPrefix={SECTION_ID_PREFIX}
 		/>

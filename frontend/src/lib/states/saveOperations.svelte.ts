@@ -1,7 +1,7 @@
-import { goto } from '$app/navigation';
 // Deep import: this store sits in the root layout graph; see modalState.svelte.ts.
 import TextInputModal from '$components/modals/text-input/TextInputModal.svelte';
 import { send, sendAndWait } from '$lib/utils/websocketUtils';
+import { showBusy } from '$lib/utils/busyNavigation';
 import { upsState } from '$states';
 import type { GuildDTO, ItemContainer, UPSPal } from '$types';
 import { EntryState, MessageType, type Pal, type Player } from '$types';
@@ -316,11 +316,11 @@ export async function writeSave(state: AppState) {
 
 		if (!result) return;
 
-		await goto('/loading');
+		await showBusy();
 
 		send(MessageType.SAVE_MODDED_SAVE, result);
 	} else if (state.saveFile.type === 'steam') {
-		await goto('/loading');
+		await showBusy();
 
 		send(MessageType.SAVE_MODDED_SAVE, null);
 	}

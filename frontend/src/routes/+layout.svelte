@@ -22,7 +22,7 @@
 	} from '$states';
 	import { goto } from '$app/navigation';
 	import {
-		isSaveRequiredRoute,
+		needsSaveGate,
 		isFullBleedRoute,
 		isPipWindow,
 		isPublicShell,
@@ -39,9 +39,10 @@
 	import {
 		setStoredSelectedPlayerUid,
 		clearStoredSelectedPlayerUid,
-		clearSessionPersistence,
-		getStoredSessionId
+		clearSessionPersistence
 	} from '$lib/utils/sessionPersistence';
+	import { SaveGate } from '$components/home';
+	import { launchStartPage } from '$lib/utils/startPage';
 	import { desktopChrome, isWebBuild } from '$lib/utils/platform';
 	import { syncLocaleToPath } from '$lib/i18n/appLocale';
 	import { browser } from '$app/environment';
@@ -129,16 +130,17 @@
 		return () => window.removeEventListener('beforeunload', handleBeforeUnload);
 	});
 
-	// Only redirect when no session could possibly reattach — a stored session
-	// id means bootstrap() may still populate saveFile, so let that race resolve
-	// instead of bouncing a refreshing editor user off their save-only route.
-	// Save-less visitors land on the upload page, matching where the sidebar
-	// links already point.
-	$effect(() => {
-		if (publicShell && !getStoredSessionId() && isSaveRequiredRoute(page.url.pathname)) {
-			goto('/upload');
-		}
-	});
+	// Save-only pages render the "open a save" gate in place of their content
+	// while no save is loaded (it shows a spinner while a refresh reattaches).
+	// Nothing redirects: the URL stays where the user put it.
+	const gated = $derived(!appState.saveFile && needsSaveGate(page.url.pathname, publicShell));
+
+	// Route transitions: the page fades in, but the outgoing one is removed at
+	// once. Fading both at the same time stacked two pages in the same box for
+	// 150 ms (the "ghost" artifacts on every navigation). Keyed on the first
+	// path segment, so moving between tabs of one section (the /edit tabs,
+	// /docs pages) keeps that section's layout mounted instead of rebuilding it.
+	const sectionKey = $derived(page.url.pathname.split('/')[1] ?? '');
 
 	let signalSeeded = false;
 	$effect(() => {
@@ -204,6 +206,9 @@
 		}
 		pinGate = 'open';
 
+		const start = launchStartPage(page.url);
+		if (start) goto(start, { replaceState: true });
+
 		if (blocked) return;
 		ws.connect({ goto });
 
@@ -262,13 +267,17 @@
 							</div>
 						{/if}
 						<div class="relative flex-1 overflow-hidden">
-							{#key page.url.pathname}
+							{#key sectionKey}
 								<main
 									class="absolute inset-0 overflow-y-auto"
 									class:public-shell-main={publicShell && !isFullBleedRoute(page.url.pathname)}
-									transition:fade={{ duration: 150 }}
+									in:fade={{ duration: 120 }}
 								>
-									{@render children()}
+									{#if gated}
+										<SaveGate />
+									{:else}
+										{@render children()}
+									{/if}
 								</main>
 							{/key}
 						</div>

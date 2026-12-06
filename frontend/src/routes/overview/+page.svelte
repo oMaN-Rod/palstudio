@@ -1,19 +1,15 @@
 <script lang="ts">
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { PUBLIC_DESKTOP_MODE } from '$env/static/public';
-	import { goto } from '$app/navigation';
 	import { getAppState, getModalState, getOverviewState, overviewViewMode } from '$states';
 	import { Button, Spinner } from '$components/ui';
-	import { GamepassBrowser } from '$components/gamepass';
 	import { TextInputModal } from '$components/modals';
 	import { openWorldOptionModal } from '$components/worldoption';
 	import { send, pushProgressMessage } from '$lib/utils/websocketUtils';
+	import { showBusy } from '$lib/utils/busyNavigation';
 	import { getRemoteMode } from '$lib/signal/remoteMode.svelte';
 	import { MessageType } from '$types';
-	import type { GamepassSave } from '$types';
 	import { untrack } from 'svelte';
-	import { ASSET_DATA_PATH } from '$lib/constants';
-	import { assetLoader } from '$utils';
 	import { cn } from '$theme';
 	import * as m from '$i18n/messages';
 	import { c } from '$lib/utils/commonTranslations';
@@ -32,9 +28,6 @@
 	const remoteMode = getRemoteMode();
 	const isDesktopMode = PUBLIC_DESKTOP_MODE === 'true';
 
-	const steamIcon = assetLoader.loadSvg(`${ASSET_DATA_PATH}/img/app/steam.svg`);
-	const xboxIcon = assetLoader.loadSvg(`${ASSET_DATA_PATH}/img/app/xbox.svg`);
-
 	const viewMode = overviewViewMode;
 
 	function formatBytes(bytes?: number): string {
@@ -42,19 +35,6 @@
 		const units = ['B', 'KB', 'MB', 'GB'];
 		const index = Math.min(units.length - 1, Math.floor(Math.log(bytes) / Math.log(1024)));
 		return `${(bytes / 1024 ** index).toFixed(index === 0 ? 0 : 1)} ${units[index]}`;
-	}
-
-	async function handleSelectSave(saveType: string) {
-		await goto('/loading');
-		send(MessageType.SELECT_SAVE, {
-			type: saveType,
-			local: isDesktopMode
-		});
-	}
-
-	async function handleSelectGamepassSave(save: GamepassSave) {
-		await goto('/loading');
-		send(MessageType.SELECT_GAMEPASS_SAVE, save.save_id);
 	}
 
 	async function handleEditWorldName() {
@@ -80,7 +60,7 @@
 
 	async function handleDownloadSaveFile() {
 		send(MessageType.DOWNLOAD_SAVE_FILE);
-		await goto('/loading');
+		await showBusy();
 		pushProgressMessage(m.upload_starting_to_cook());
 	}
 
@@ -108,23 +88,6 @@
 				: 'text-surface-400 hover:bg-surface-800/60 hover:text-surface-200 border border-transparent'
 		);
 	}
-
-	const saveOptions = $derived([
-		{
-			type: 'steam',
-			title: m.steam(),
-			icon: steamIcon,
-			description: m.steam_description(),
-			disabled: false
-		},
-		{
-			type: 'gamepass',
-			title: m.xbox_game_pass(),
-			icon: xboxIcon,
-			description: m.xbox_game_pass_description(),
-			disabled: false
-		}
-	]);
 
 	const stats = $derived(overviewState.stats);
 </script>
@@ -371,56 +334,6 @@
 						<Icon icon="tabler:shield-check" size={18} />
 						{m.overview_no_flagged()}
 					</div>
-				{/if}
-			{:else}
-				<div class="flex h-64 items-center justify-center">
-					<Spinner size="size-12" />
-				</div>
-			{/if}
-		{:else}
-			<!-- ── No save loaded: the save picker (desktop). On the web build the
-				 save-required shell routes to /upload, so this branch only ever
-				 flashes here during the bootstrap race; the spinner below covers it. -->
-			{#if isDesktopMode}
-				<section class="w-full">
-					<h1 class="heading-gradient mb-6 text-center text-4xl font-extrabold tracking-tight">
-						{m.select_entity({ entity: m.save_platform() })}
-					</h1>
-					<div
-						class="mx-auto grid w-full max-w-3xl grid-cols-1 justify-center gap-8 sm:grid-cols-2"
-					>
-						{#each saveOptions as option (option.type)}
-							<button
-								type="button"
-								class={cn(
-									'group card-hover bg-surface-800/70 dark:bg-surface-800/70 flex flex-col items-center justify-between rounded-md border-2 p-8 shadow-md backdrop-blur-md',
-									option.disabled
-										? 'border-surface-700 cursor-not-allowed opacity-50'
-										: 'border-surface-700/60 cursor-pointer'
-								)}
-								onclick={() => !option.disabled && handleSelectSave(option.type)}
-								disabled={option.disabled}
-							>
-								<div class="flex flex-col items-center gap-2">
-									<div
-										class="bg-surface-900/60 group-hover:shadow-glow-paldium mb-2 flex h-24 w-24 items-center justify-center rounded-full p-4 shadow transition-all duration-200"
-									>
-										{@html option.icon}
-									</div>
-									<span class="text-surface-50 text-xl font-semibold">{option.title}</span>
-									<span class="text-surface-400 text-center text-base">{option.description}</span>
-								</div>
-							</button>
-						{/each}
-					</div>
-				</section>
-
-				{#if appState.gamepassSaves && Object.keys(appState.gamepassSaves).length > 0}
-					<GamepassBrowser
-						saves={appState.gamepassSaves}
-						selectable={true}
-						onselect={handleSelectGamepassSave}
-					/>
 				{/if}
 			{:else}
 				<div class="flex h-64 items-center justify-center">

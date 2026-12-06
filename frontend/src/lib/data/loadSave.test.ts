@@ -1,7 +1,8 @@
-import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const nav = vi.hoisted(() => ({ goto: vi.fn(async () => {}) }));
 vi.mock('$app/navigation', () => ({ goto: nav.goto }));
+vi.mock('$app/state', () => ({ page: { url: new URL('http://localhost/map') } }));
 const ws = vi.hoisted(() => ({ sendBytes: vi.fn(), push: vi.fn() }));
 vi.mock('$lib/utils/websocketUtils', () => ({
 	sendBytes: ws.sendBytes,

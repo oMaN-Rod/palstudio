@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { queryParam } from '$lib/utils/urlState.svelte';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import { Seo } from '$lib/components/seo';
 	import { onMount, type Snippet } from 'svelte';
@@ -46,7 +47,13 @@
 
 	const appState = getAppState();
 
-	let mode = $state<Mode>('direct');
+	// The mode lives in the URL (?mode=selection), so it survives a reload and can
+	// be linked; a mode this visitor cannot use falls back to 'direct' (below).
+	const modeParam = queryParam<Mode>('mode', ['direct', 'selection', 'save'], 'direct');
+	// The save tab is hidden from a public-shell visitor with no save (see `tabs`).
+	const mode = $derived<Mode>(
+		modeParam.current === 'save' && isWebBuild && !appState.saveFile ? 'direct' : modeParam.current
+	);
 	let directSub = $state<DirectSub>('forward');
 
 	let pals = $state<BreedablePal[]>([]);
@@ -245,8 +252,8 @@
 		selectedPool = selectedPool.map((p) => (p.tribe === tribe ? { ...p, gender } : p));
 	}
 
-	function switchMode(m: Mode) {
-		mode = m;
+	function switchMode(next: Mode) {
+		modeParam.current = next;
 		error = null;
 		activeChainIndex = 0;
 		selectedTreeNode = null;

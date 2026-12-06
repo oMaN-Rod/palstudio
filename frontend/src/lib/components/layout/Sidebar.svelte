@@ -1,90 +1,25 @@
 <script lang="ts">
-	import { getAppState } from '$states';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
-
-	import { PUBLIC_DESKTOP_MODE } from '$env/static/public';
-	import { page } from '$app/state';
 	import * as m from '$i18n/messages';
 	import { persistedState } from 'svelte-persisted-state';
-	import { createNavActions } from './navActions.svelte';
-	import { desktopChrome } from '$lib/utils/platform';
-	import {
-		activeNavId,
-		navItems,
-		navGroups,
-		type NavAction,
-		type NavContext,
-		type NavItem,
-		type NavGroup,
-		isTitleBarAction
-	} from './navItems';
+	import { createNavModel } from './navModel.svelte';
+	import { navItems, type NavAction, type NavItem } from './navItems';
 
-	let appState = getAppState();
 	let expanded = persistedState('navbar.expanded', false);
-	const actions = createNavActions();
-
-	const desktop = PUBLIC_DESKTOP_MODE === 'true';
-	// The sidebar never renders in the PiP window, so desktopChrome() alone is the
-	// right gate here; +layout.svelte additionally excludes PiP.
-	const ctx = $derived<NavContext>({
-		appState,
-		desktop,
-		expanded: expanded.current,
-		titleBar: desktopChrome()
-	});
-
-	const activeTile = $derived(activeNavId(page.url.pathname, ctx));
-	const menuItem = $derived(navItems.find((item) => item.id === 'menu')!);
-	const actionItems = $derived([
-		...itemsFor('header').filter((item) => item.id !== 'menu'),
-		...itemsFor('footer')
-	]);
-
-	function itemsFor(section: 'header' | 'footer'): NavItem[] {
-		return navItems.filter(
-			(item) =>
-				item.section === section &&
-				(item.visible?.(ctx) ?? true) &&
-				!(ctx.titleBar && isTitleBarAction(item.id))
-		);
-	}
-
-	function tilesForGroup(group: NavGroup): NavItem[] {
-		return navItems.filter(
-			(item) => item.section === 'tiles' && item.group === group && (item.visible?.(ctx) ?? true)
-		);
-	}
-
-	function hrefFor(item: NavItem): string | undefined {
-		return typeof item.href === 'string' ? item.href : item.href?.(ctx);
-	}
-
-	// Leaving a section flushes pending edits to the backend.
-	function handleNavigate(item: NavItem): void {
-		if (item.id === activeTile || !appState.saveFile) return;
-		appState.saveState().catch((error) => {
-			console.error('Error saving state on navigate:', error);
-		});
-	}
+	const nav = createNavModel({ expanded: () => expanded.current });
+	const ctx = $derived(nav.ctx);
+	const activeTile = $derived(nav.activeTile);
+	const menuItem = navItems.find((item) => item.id === 'menu')!;
+	const actionItems = $derived(nav.actionItems());
 
 	function runAction(action: NavAction): void {
-		switch (action) {
-			case 'toggle-expanded':
-				expanded.current = !expanded.current;
-				break;
-			case 'save':
-				actions.save();
-				break;
-			case 'eject':
-				void actions.eject();
-				break;
-			case 'open-folder':
-				void actions.openFolder();
-				break;
-			case 'settings':
-				void actions.settings();
-				break;
-		}
+		if (action === 'toggle-expanded') expanded.current = !expanded.current;
+		else nav.runAction(action);
+	}
+
+	function handleNavigate(item: NavItem): void {
+		if (item.action) runAction(item.action);
+		else nav.onNavigate(item);
 	}
 </script>
 
@@ -103,17 +38,17 @@
 
 <aside class="sidebar flex flex-col" class:collapsed={!expanded.current}>
 	<nav class="flex-1 overflow-y-auto py-2">
-		{#each navGroups as group (group.id)}
-			{@const tiles = tilesForGroup(group.id)}
+		{#each nav.groups as group (group.id)}
+			{@const tiles = nav.tilesForGroup(group.id)}
 			{#if tiles.length > 0}
 				<div class="nav-group-label">{group.label()}</div>
 				{#each tiles as item (item.id)}
 					{@const badge = item.badge?.(ctx) ?? null}
 					<a
-						href={hrefFor(item)}
+						href={nav.hrefFor(item)}
 						class="nav-link nav-link-{item.id === activeTile ? 'active' : 'inactive'}"
 						title={(item.title ?? item.label)?.()}
-						onclick={() => (item.action ? runAction(item.action) : handleNavigate(item))}
+						onclick={() => handleNavigate(item)}
 					>
 						<span class="relative shrink-0">
 							<Icon icon={item.icon(ctx)} class="h-4 w-4" />

@@ -1,11 +1,9 @@
 <script lang="ts">
-	import { getAppState, getToastState } from '$states';
+	import { getAppState } from '$states';
 	import { browser } from '$app/environment';
-	import { goto } from '$app/navigation';
-	import { page } from '$app/state';
-	import { PUBLIC_DESKTOP_MODE } from '$env/static/public';
 	import { isWebBuild } from '$lib/utils/platform';
-	import { landingRedirect } from '$lib/utils/shellRoutes';
+	import { homeView, isPublicShell } from '$lib/utils/shellRoutes';
+	import { getRemoteMode } from '$lib/signal/remoteMode.svelte';
 	import {
 		Hero,
 		MapAdvantage,
@@ -17,41 +15,41 @@
 		Faq,
 		Cta
 	} from '$components/landing';
-	import { restoreMostRecent, hasRecent } from '$lib/fs';
-	import { send, sendBytes, pushProgressMessage } from '$lib/utils/websocketUtils';
-	import { MessageType } from '$types';
+	import { HomeDashboard } from '$components/home';
+	import { hasRecent } from '$lib/fs';
 	import { startSaveLoad } from '$lib/data/loadSave';
+	import { showBusy, leaveBusy } from '$lib/utils/busyNavigation';
+	import { restoreMostRecent } from '$lib/fs';
+	import { sendBytes, pushProgressMessage } from '$lib/utils/websocketUtils';
+	import { getToastState } from '$states';
+	import { MessageType } from '$types';
 	import * as m from '$i18n/messages';
 	import { Seo, faqPageSchema, webApplicationSchema } from '$lib/components/seo';
 	import { faqEntries } from '$components/landing/Faq.svelte';
 
 	const appState = getAppState();
 	const toast = getToastState();
-	const desktop = PUBLIC_DESKTOP_MODE === 'true';
+	const remoteMode = getRemoteMode();
+
+	// `/` never redirects by itself. The public web build without a save shows
+	// the marketing landing (palstudio.app's front door); everything else is
+	// the home dashboard.
+	const view = $derived(
+		homeView(isPublicShell(isWebBuild, appState.saveFile, remoteMode.active))
+	);
 
 	let resumeName = $state<string | null>(null);
-
-	if (browser) {
-		const target = landingRedirect({
-			desktop,
-			webBuild: isWebBuild,
-			hasSave: !!appState.saveFile,
-			url: page.url
-		});
-		if (target) {
-			goto(target);
-		} else if (!desktop && isWebBuild && !appState.saveFile) {
-			hasRecent().then((r) => (resumeName = r?.worldName ?? null));
-		}
-	}
+	$effect(() => {
+		if (view === 'landing') hasRecent().then((r) => (resumeName = r?.worldName ?? null));
+	});
 
 	async function resume() {
-		await goto('/loading');
+		await showBusy();
 		appState.resetState();
 		pushProgressMessage(m.upload_restoring());
 		const r = await restoreMostRecent((bytes) => sendBytes(MessageType.LOAD_ZIP_FILE, bytes));
 		if (!r.restored) {
-			await goto('/upload');
+			await leaveBusy('/');
 			toast.add(
 				r.needsPermission ? m.upload_reconnect_folder() : m.upload_restore_failed(),
 				m.toast_heads_up(),
@@ -70,7 +68,7 @@
 	structuredData={[webApplicationSchema(), faqPageSchema(faqEntries())]}
 />
 
-{#if (isWebBuild || !browser) && !appState.saveFile}
+{#snippet landing()}
 	<main class="landing-page animate-fade-in flex w-full flex-col items-center">
 		<Hero onLoad={startSaveLoad} onResume={resume} {resumeName} />
 		<MapAdvantage />
@@ -82,6 +80,19 @@
 		<Faq />
 		<Cta />
 	</main>
+{/snippet}
+
+{#if !browser}
+	<!-- Prerender: only the web build's front door is baked into HTML. The
+	     desktop and server builds render nothing here, so their first paint
+	     is not a marketing page that vanishes on hydration. -->
+	{#if isWebBuild}
+		{@render landing()}
+	{/if}
+{:else if view === 'landing'}
+	{@render landing()}
+{:else}
+	<HomeDashboard />
 {/if}
 
 <style>

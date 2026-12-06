@@ -1,6 +1,7 @@
 import { send } from '$lib/utils/websocketUtils';
 import { getStoredSessionId, markReattachPending } from '$lib/utils/sessionPersistence';
 import { getUpsState } from '$states/upsState.svelte';
+import { sessionRestore } from '$states/sessionRestore.svelte';
 import { MessageType } from '$types';
 import { activeSkillsData } from './activeSkills.svelte';
 import { bosses } from './bosses.svelte';
@@ -52,6 +53,9 @@ export const bootstrap = async () => {
 	const storedSessionId = getStoredSessionId();
 	if (storedSessionId) {
 		markReattachPending();
+		sessionRestore.start();
 		send(MessageType.REATTACH_SESSION, { session_id: storedSessionId });
+	} else {
+		sessionRestore.done();
 	}
 };

@@ -9,7 +9,7 @@ import { getSignalState, type AppState } from '$states';
 
 export type NavSection = 'header' | 'tiles' | 'footer';
 
-export type NavGroup = 'main' | 'tools' | 'help';
+export type NavGroup = 'main' | 'save' | 'tools' | 'host' | 'help';
 
 export type NavAction = 'toggle-expanded' | 'save' | 'eject' | 'open-folder' | 'settings';
 
@@ -30,7 +30,11 @@ export type NavItem = {
 	/** Iconify icon name, e.g. `tabler:map`. */
 	icon: (ctx: NavContext) => string;
 	label?: () => string;
+	/** One line for the home dashboard's page list. */
+	description?: () => string;
 	title?: () => string;
+	/** The page shows the "open a save" gate until a save is loaded. */
+	needsSave?: boolean;
 	href?: string | ((ctx: NavContext) => string);
 	action?: NavAction;
 	visible?: (ctx: NavContext) => boolean;
@@ -40,7 +44,9 @@ export type NavItem = {
 // Labels are functions, not strings, so a locale switch re-reads them.
 export const navGroups: { id: NavGroup; label: () => string }[] = [
 	{ id: 'main', label: () => m.nav_group_main() },
+	{ id: 'save', label: () => m.nav_group_save() },
 	{ id: 'tools', label: () => m.tools() },
+	{ id: 'host', label: () => m.nav_group_host() },
 	{ id: 'help', label: () => m.nav_group_help() }
 ];
 
@@ -70,41 +76,14 @@ export const navItems: NavItem[] = [
 		action: 'eject',
 		visible: (ctx) => Boolean(ctx.appState.saveFile)
 	},
-
 	{
-		id: 'overview',
+		id: 'home',
 		section: 'tiles',
 		group: 'main',
-		icon: () => 'tabler:layout-grid',
-		label: () => m.overview(),
-		// The overview is the file tab on both builds once a save is loaded;
-		// on the web build without a save it points at the dropzone.
-		href: (ctx) => (ctx.desktop || ctx.appState.saveFile ? '/overview' : '/upload')
-	},
-	{
-		id: 'edit',
-		section: 'tiles',
-		group: 'main',
-		icon: () => 'tabler:pencil',
-		label: () => m.edit(),
-		href: '/edit'
-	},
-	{
-		id: 'gps',
-		section: 'tiles',
-		group: 'main',
-		icon: () => 'tabler:world',
-		label: () => m.gps(),
-		href: '/gps',
-		visible: (ctx) => ctx.appState.hasGpsAvailable
-	},
-	{
-		id: 'registry',
-		section: 'tiles',
-		group: 'main',
-		icon: () => 'tabler:stack-2',
-		label: () => m.entity_registry(),
-		href: '/registry'
+		icon: () => 'tabler:home',
+		label: () => m.nav_home(),
+		description: () => m.nav_desc_home(),
+		href: '/'
 	},
 	{
 		id: 'map',
@@ -112,7 +91,17 @@ export const navItems: NavItem[] = [
 		group: 'main',
 		icon: () => 'tabler:map',
 		label: () => m.map(),
+		description: () => m.nav_desc_map(),
 		href: '/map'
+	},
+	{
+		id: 'breeding',
+		section: 'tiles',
+		group: 'main',
+		icon: () => 'tabler:flask',
+		label: () => m.breeding(),
+		description: () => m.nav_desc_breeding(),
+		href: '/breeding'
 	},
 	{
 		id: 'presets',
@@ -120,15 +109,68 @@ export const navItems: NavItem[] = [
 		group: 'main',
 		icon: () => 'tabler:file-like',
 		label: () => c.presets,
+		description: () => m.nav_desc_presets(),
 		href: '/presets'
 	},
-
+	{
+		id: 'overview',
+		section: 'tiles',
+		group: 'save',
+		icon: () => 'tabler:layout-grid',
+		label: () => m.overview(),
+		description: () => m.nav_desc_overview(),
+		href: '/overview',
+		needsSave: true
+	},
+	{
+		id: 'edit',
+		section: 'tiles',
+		group: 'save',
+		icon: () => 'tabler:pencil',
+		label: () => m.edit(),
+		description: () => m.nav_desc_edit(),
+		needsSave: true,
+		href: '/edit'
+	},
+	{
+		id: 'registry',
+		section: 'tiles',
+		group: 'save',
+		icon: () => 'tabler:stack-2',
+		label: () => m.entity_registry(),
+		description: () => m.nav_desc_registry(),
+		needsSave: true,
+		href: '/registry'
+	},
+	{
+		id: 'gps',
+		section: 'tiles',
+		group: 'save',
+		icon: () => 'tabler:world',
+		label: () => m.gps(),
+		description: () => m.nav_desc_gps(),
+		needsSave: true,
+		href: '/gps',
+		visible: (ctx) => ctx.appState.hasGpsAvailable
+	},
+	{
+		id: 'debug',
+		section: 'tiles',
+		group: 'save',
+		icon: () => 'tabler:bug',
+		label: () => m.debug(),
+		description: () => m.nav_desc_debug(),
+		needsSave: true,
+		href: '/debug',
+		visible: (ctx) => Boolean(ctx.appState.settings.debug_mode)
+	},
 	{
 		id: 'blueprints',
 		section: 'tiles',
 		group: 'tools',
 		icon: () => 'tabler:blocks',
 		label: () => 'Blueprints',
+		description: () => m.nav_desc_blueprints(),
 		href: '/blueprints'
 	},
 	{
@@ -137,32 +179,74 @@ export const navItems: NavItem[] = [
 		group: 'tools',
 		icon: () => 'tabler:database',
 		label: () => m.ups(),
+		description: () => m.nav_desc_ups(),
 		href: '/ups'
+	},
+	{
+		id: 'editor',
+		section: 'tiles',
+		group: 'tools',
+		icon: () => 'tabler:notebook',
+		label: () => m.editor(),
+		description: () => m.nav_desc_editor(),
+		href: '/editor',
+		visible: () => !layout.phone
+	},
+	{
+		id: 'tools',
+		section: 'tiles',
+		group: 'tools',
+		icon: () => 'tabler:transform-filled',
+		label: () => m.save_migration(),
+		description: () => m.nav_desc_tools(),
+		href: '/tools',
+		visible: () => !layout.phone
+	},
+	{
+		id: 'plugins',
+		section: 'tiles',
+		group: 'tools',
+		icon: () => 'tabler:puzzle',
+		label: () => 'Plugins',
+		description: () => m.nav_desc_plugins(),
+		href: '/plugins'
 	},
 	{
 		id: 'servers',
 		section: 'tiles',
-		group: 'main',
+		group: 'host',
 		icon: () => 'tabler:server',
 		label: () => 'Servers',
+		description: () => m.nav_desc_servers(),
 		href: '/servers',
 		visible: () => !isWebBuild || getRemoteMode().active
 	},
 	{
 		id: 'mods',
 		section: 'tiles',
-		group: 'main',
+		group: 'host',
 		icon: () => 'tabler:packages',
 		label: () => m.mods_nav(),
+		description: () => m.nav_desc_mods(),
 		href: '/mods',
 		visible: () => !isWebBuild || getRemoteMode().active
 	},
 	{
+		id: 'live',
+		section: 'tiles',
+		group: 'host',
+		icon: () => 'tabler:activity',
+		label: () => m.live_nav(),
+		description: () => m.nav_desc_live(),
+		href: '/live'
+	},
+	{
 		id: 'signal',
 		section: 'tiles',
-		group: 'main',
+		group: 'host',
 		icon: () => 'tabler:broadcast',
 		label: () => m.signal(),
+		description: () => m.nav_desc_signal(),
 		href: '/signal',
 		visible: () => !isWebBuild || getRemoteMode().active,
 		badge: () => {
@@ -172,62 +256,12 @@ export const navItems: NavItem[] = [
 		}
 	},
 	{
-		id: 'live',
-		section: 'tiles',
-		group: 'main',
-		icon: () => 'tabler:activity',
-		label: () => m.live_nav(),
-		href: '/live'
-	},
-	{
-		id: 'editor',
-		section: 'tiles',
-		group: 'tools',
-		icon: () => 'tabler:notebook',
-		label: () => m.editor(),
-		href: '/editor',
-		visible: () => !layout.phone
-	},
-	{
-		id: 'plugins',
-		section: 'tiles',
-		group: 'tools',
-		icon: () => 'tabler:puzzle',
-		label: () => 'Plugins',
-		href: '/plugins'
-	},
-	{
-		id: 'debug',
-		section: 'tiles',
-		group: 'tools',
-		icon: () => 'tabler:bug',
-		label: () => m.debug(),
-		href: '/debug',
-		visible: (ctx) => Boolean(ctx.appState.settings.debug_mode)
-	},
-	{
-		id: 'breeding',
-		section: 'tiles',
-		group: 'tools',
-		icon: () => 'tabler:flask',
-		label: () => m.breeding(),
-		href: '/breeding'
-	},
-	{
-		id: 'tools',
-		section: 'tiles',
-		group: 'tools',
-		icon: () => 'tabler:transform-filled',
-		label: () => m.save_migration(),
-		href: '/tools',
-		visible: () => !layout.phone
-	},
-	{
 		id: 'docs',
 		section: 'tiles',
 		group: 'help',
 		icon: () => 'tabler:file-text',
 		label: () => m.docs(),
+		description: () => m.nav_desc_docs(),
 		href: '/docs'
 	},
 	{
@@ -236,6 +270,7 @@ export const navItems: NavItem[] = [
 		group: 'help',
 		icon: () => 'tabler:book',
 		label: () => m.docs_wiki(),
+		description: () => m.nav_desc_wiki(),
 		href: '/wiki'
 	},
 	{
@@ -244,9 +279,9 @@ export const navItems: NavItem[] = [
 		group: 'help',
 		icon: () => 'tabler:info-circle',
 		label: () => m.about(),
+		description: () => m.nav_desc_about(),
 		href: '/about'
 	},
-
 	{
 		id: 'open-folder',
 		section: 'footer',

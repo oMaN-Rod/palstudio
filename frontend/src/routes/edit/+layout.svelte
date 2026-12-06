@@ -114,8 +114,10 @@
 		<ContextBar id="player-tabs" items={contextItems} activeId={activeTabId ?? ''} />
 	</div>
 	<div class="relative flex-1 overflow-hidden">
+		<!-- Fade the new tab in only; fading the old one out at the same time
+		     stacked both tabs in this box mid-switch. -->
 		{#key page.url.pathname}
-			<div class="absolute inset-0 overflow-y-auto" transition:fade={{ duration: 150 }}>
+			<div class="absolute inset-0 overflow-y-auto" in:fade={{ duration: 120 }}>
 				{@render children()}
 			</div>
 		{/key}
