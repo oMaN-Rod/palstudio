@@ -31,7 +31,7 @@ fn utf16(body: &[u8], unit: fn([u8; 2]) -> u16) -> std::io::Result<String> {
         ));
     }
     let units: Vec<u16> = body
-        .chunks_exact(2)
+        .as_chunks::<2>().0.iter()
         .map(|pair| unit([pair[0], pair[1]]))
         .collect();
     String::from_utf16(&units).map_err(|error| Error::new(ErrorKind::InvalidData, error))

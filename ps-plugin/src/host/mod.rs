@@ -159,41 +159,6 @@ fn flush_error_status(status: &RunStatus, message: &str) -> Option<RunStatus> {
     }
 }
 
-#[cfg(test)]
-mod flush_error_tests {
-    use super::*;
-
-    #[test]
-    fn a_clean_run_takes_the_flush_failure_as_its_own() {
-        assert_eq!(
-            flush_error_status(&RunStatus::Ok, "disk gone"),
-            Some(RunStatus::Error("disk gone".to_string()))
-        );
-    }
-
-    /// The case the old code dropped: an already-failed run still has to report
-    /// which half of the save was written, and that is in the flush's message.
-    #[test]
-    fn an_already_failed_run_keeps_its_own_message_and_gains_the_flushs() {
-        let folded = flush_error_status(&RunStatus::Error("bad level".to_string()), "disk gone");
-        let RunStatus::Error(message) = folded.expect("a status") else {
-            panic!("expected an error status")
-        };
-        assert!(message.contains("bad level"), "the run's own message must survive: {message:?}");
-        assert!(message.contains("disk gone"), "the flush's message must be added: {message:?}");
-    }
-
-    /// A timeout that also failed to flush is still a timeout: the status is how
-    /// a caller tells "too big a world" from "a bug", and overwriting it would
-    /// trade one report for another rather than adding to it.
-    #[test]
-    fn a_message_less_terminating_status_is_left_alone_for_the_caller_to_log() {
-        for status in [RunStatus::Timeout, RunStatus::Cancelled, RunStatus::MemoryExceeded] {
-            assert_eq!(flush_error_status(&status, "disk gone"), None, "{status:?}");
-        }
-    }
-}
-
 /// Its address is the key; the byte's value is never read.
 static CONTEXT_KEY: u8 = 0;
 
@@ -313,4 +278,39 @@ pub unsafe fn install_globals(state: *mut lua_State) -> Result<(), HostError> {
 pub unsafe fn clear_context(state: *mut lua_State) {
     lua_pushnil(state);
     lua_rawsetp(state, LUA_REGISTRYINDEX, &CONTEXT_KEY as *const u8 as *const c_void);
+}
+
+#[cfg(test)]
+mod flush_error_tests {
+    use super::*;
+
+    #[test]
+    fn a_clean_run_takes_the_flush_failure_as_its_own() {
+        assert_eq!(
+            flush_error_status(&RunStatus::Ok, "disk gone"),
+            Some(RunStatus::Error("disk gone".to_string()))
+        );
+    }
+
+    /// The case the old code dropped: an already-failed run still has to report
+    /// which half of the save was written, and that is in the flush's message.
+    #[test]
+    fn an_already_failed_run_keeps_its_own_message_and_gains_the_flushs() {
+        let folded = flush_error_status(&RunStatus::Error("bad level".to_string()), "disk gone");
+        let RunStatus::Error(message) = folded.expect("a status") else {
+            panic!("expected an error status")
+        };
+        assert!(message.contains("bad level"), "the run's own message must survive: {message:?}");
+        assert!(message.contains("disk gone"), "the flush's message must be added: {message:?}");
+    }
+
+    /// A timeout that also failed to flush is still a timeout: the status is how
+    /// a caller tells "too big a world" from "a bug", and overwriting it would
+    /// trade one report for another rather than adding to it.
+    #[test]
+    fn a_message_less_terminating_status_is_left_alone_for_the_caller_to_log() {
+        for status in [RunStatus::Timeout, RunStatus::Cancelled, RunStatus::MemoryExceeded] {
+            assert_eq!(flush_error_status(&status, "disk gone"), None, "{status:?}");
+        }
+    }
 }

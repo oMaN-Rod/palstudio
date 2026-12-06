@@ -280,7 +280,7 @@ fn run_with_limits(
     };
     let services = RunServices {
         session: &mut session,
-        game_data: &game_data,
+        game_data,
         progress: None,
         storage: &storage,
         confirm: None,
@@ -315,7 +315,7 @@ pub fn run_multi(
     };
     let services = RunServices {
         session: &mut session,
-        game_data: &game_data,
+        game_data,
         progress: None,
         storage: &storage,
         confirm: None,
@@ -395,7 +395,7 @@ pub fn run_with_granted(
     };
     let services = RunServices {
         session: &mut session,
-        game_data: &game_data,
+        game_data,
         progress: None,
         storage: &storage,
         confirm: None,

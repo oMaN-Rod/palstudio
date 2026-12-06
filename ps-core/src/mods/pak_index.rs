@@ -174,7 +174,7 @@ impl<'a> Buf<'a> {
                 .ok_or(PakIndexError::Malformed("fstring length overflow"))?;
             let bytes = self.take(byte_len)?;
             let mut units: Vec<u16> = bytes
-                .chunks_exact(2)
+                .as_chunks::<2>().0.iter()
                 .map(|c| u16::from_le_bytes([c[0], c[1]]))
                 .collect();
             units.pop();

@@ -18,7 +18,7 @@ fn the_length_is_bytes_not_characters() {
         .trim_start_matches("Content-Length: ")
         .parse()
         .expect("a number");
-    assert_eq!(declared, body.as_bytes().len());
+    assert_eq!(declared, body.len());
     assert_ne!(
         declared,
         body.chars().count(),

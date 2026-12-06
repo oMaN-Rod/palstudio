@@ -806,7 +806,7 @@ fn seed_base_worker(h: &mut support::Harness) -> uuid::Uuid {
     let game_data = support::load_game_data();
     let mut pairs: Vec<(uuid::Uuid, uuid::Uuid)> = {
         let summaries =
-            ps_core::domain::pal::pal_summaries(h.session(), &game_data).expect("summaries build");
+            ps_core::domain::pal::pal_summaries(h.session(), game_data).expect("summaries build");
         summaries.iter().filter_map(|s| s.guild_id.zip(s.base_id)).collect()
     };
     pairs.sort();
@@ -814,12 +814,12 @@ fn seed_base_worker(h: &mut support::Harness) -> uuid::Uuid {
     assert!(!pairs.is_empty(), "the corpus fixture has at least one base worker pal");
 
     for (guild_id, base_id) in pairs {
-        ps_core::domain::guild::get_guild_details(h.session_mut(), &game_data, guild_id)
+        ps_core::domain::guild::get_guild_details(h.session_mut(), game_data, guild_id)
             .expect("guild details load")
             .expect("the guild exists");
         let added = ps_core::domain::pal::add_guild_pal(
             h.session_mut(),
-            &game_data,
+            game_data,
             guild_id,
             base_id,
             "Lamball",

@@ -82,7 +82,7 @@ async fn send_envelope(
         data,
     };
     let text = serde_json::to_string(&envelope).map_err(|_| ())?;
-    write.send(Message::Text(text.into())).await.map_err(|_| ())
+    write.send(Message::Text(text)).await.map_err(|_| ())
 }
 
 enum RecvOutcome {
@@ -223,7 +223,7 @@ pub async fn pump(
                             }
                         };
                         pending.insert(id, reply);
-                        if write.send(Message::Text(text.into())).await.is_err() {
+                        if write.send(Message::Text(text)).await.is_err() {
                             break ConnectionEnd::Disconnected;
                         }
                     }
@@ -304,7 +304,7 @@ mod tests {
                 "type": "error",
                 "data": { "code": "protocol_version_unsupported", "message": "unsupported protocol version" },
             });
-            let _ = ws.send(Message::Text(error.to_string().into())).await;
+            let _ = ws.send(Message::Text(error.to_string())).await;
         });
 
         let target = BridgeTarget {

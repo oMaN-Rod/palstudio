@@ -223,7 +223,6 @@ fn unknown_flag(output: &std::process::Output) -> Option<String> {
     );
     text.split("flag provided but not defined:")
         .nth(1)?
-        .trim()
         .split_whitespace()
         .next()
         .map(|flag| flag.trim_start_matches('-').to_owned())

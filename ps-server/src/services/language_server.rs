@@ -148,7 +148,7 @@ fn installed_version_matches(root: &Path, version: &str) -> bool {
 
 pub fn verify_sha256(bytes: &[u8], expected: &str) -> bool {
     let computed = format!("{:x}", Sha256::digest(bytes));
-    computed.to_ascii_lowercase() == expected.to_ascii_lowercase()
+    computed.eq_ignore_ascii_case(expected)
 }
 
 /// Downloads, verifies, and extracts the pinned release for this host.

@@ -118,7 +118,7 @@ impl<'a> BlobReader<'a> {
             })?;
             let raw = self.take(byte_count)?;
             let mut units: Vec<u16> = raw
-                .chunks_exact(2)
+                .as_chunks::<2>().0.iter()
                 .map(|pair| u16::from_le_bytes([pair[0], pair[1]]))
                 .collect();
             // length < 0 means unit_count >= 1, so this pop cannot panic.

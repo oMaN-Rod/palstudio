@@ -86,7 +86,7 @@ fn read_utf16_string(reader: &mut impl Read) -> Result<String, CoreError> {
     let mut bytes = vec![0u8; unit_count * 2];
     reader.read_exact(&mut bytes)?;
     let units: Vec<u16> = bytes
-        .chunks_exact(2)
+        .as_chunks::<2>().0.iter()
         .map(|pair| u16::from_le_bytes([pair[0], pair[1]]))
         .collect();
     String::from_utf16(&units)
@@ -108,7 +108,7 @@ fn read_utf16_fixed(reader: &mut impl Read, char_count: usize) -> Result<String,
     let mut bytes = vec![0u8; char_count * 2];
     reader.read_exact(&mut bytes)?;
     let units: Vec<u16> = bytes
-        .chunks_exact(2)
+        .as_chunks::<2>().0.iter()
         .map(|pair| u16::from_le_bytes([pair[0], pair[1]]))
         .collect();
     let value = String::from_utf16(&units)

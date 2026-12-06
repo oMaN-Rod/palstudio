@@ -409,7 +409,7 @@ pub(crate) fn player_write(
 /// Whether `field` has a pending, not-yet-flushed write for this player this
 /// run.
 pub(crate) fn player_field_was_written(ctx: &RunContext<'_>, uid: Uuid, field: &str) -> bool {
-    ctx.dto_cache.player.get(&uid).is_some_and(|cached| cached.written.iter().any(|written| *written == field))
+    ctx.dto_cache.player.get(&uid).is_some_and(|cached| cached.written.contains(&field))
 }
 
 /// The stat keys `field`'s list had a row for in the save this run started
@@ -905,7 +905,7 @@ fn flush_bases(ctx: &mut RunContext<'_>) -> Result<usize, HostError> {
 /// run. `false` once the entry has flushed (real run) or was never written
 /// (both runs) -- either way the pal summary is the right source then.
 pub(crate) fn pal_field_was_written(ctx: &RunContext<'_>, id: Uuid, field: &str) -> bool {
-    ctx.dto_cache.pal.get(&id).is_some_and(|cached| cached.written.iter().any(|written| *written == field))
+    ctx.dto_cache.pal.get(&id).is_some_and(|cached| cached.written.contains(&field))
 }
 
 /// Writes every dirty pal DTO back to the save, returning how many were
