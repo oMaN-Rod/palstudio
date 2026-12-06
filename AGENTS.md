@@ -46,9 +46,8 @@ fixtures (`tests/fixtures/`, `contract/fixtures/`) — never a real save.
    `../palworld_data_parser` (game `.pak` → JSON). Never hand-edit it;
    use the `scripts/gen-*.mjs` generators (breeding has one:
    `scripts/gen-breeding-data.mjs`).
-6. **`modules/ps-server/backups/` holds real save backups** (gitignored;
-   the old `psp-server/backups/` sets were merged in there). Never delete it
-   blindly.
+6. **`modules/ps-server/backups/` holds real save backups** (gitignored).
+   Never delete it blindly.
 
 ## Repo layout
 

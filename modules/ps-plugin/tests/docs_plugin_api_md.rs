@@ -456,10 +456,10 @@ fn the_two_pass_raw_delete_sample_walks_every_player_without_raising() {
 #[test]
 fn the_worked_example_is_the_bundled_plugins_own_code_and_still_runs() {
     let sample = block("function delete_empty_guilds()");
-    let bundled = read_normalized("ps-app/src/bundled/pst.cleanup/main.lua");
+    let bundled = read_normalized("modules/ps-app/src/bundled/pst.cleanup/main.lua");
     assert!(
         bundled.contains(&sample),
-        "the worked example no longer appears in ps-app/src/bundled/pst.cleanup/main.lua, \
+        "the worked example no longer appears in modules/ps-app/src/bundled/pst.cleanup/main.lua, \
          which is where the docs say it comes from"
     );
 

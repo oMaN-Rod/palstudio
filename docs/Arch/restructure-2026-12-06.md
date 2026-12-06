@@ -26,13 +26,13 @@ Contents:
 
 ## 1. Why
 
-Before the move, the repo root held fourteen code folders side by side with
-build scripts, compose files, the Worker config and gitignored leftovers:
+Before the move, the repo root held thirteen code folders side by side with
+build scripts, compose files and the Worker config:
 `ps-app ps-core ps-db ps-desktop ps-lua-sys ps-network ps-plugin ps-server
-ps-ui ps-web palstudio ps-amity signal-broker` plus `psp-desktop psp-server
-psp-ui` (old-name runtime output). Nothing at the top level said which
+ps-ui ps-web palstudio ps-amity signal-broker`, plus gitignored leftovers
+from the project's earlier name. Nothing at the top level said which
 folders were Rust, which was the UI, which was a game mod and which was a
-cloud service, and three of the folders were stale copies of an earlier name.
+cloud service.
 
 Goals, as the branch owner put them: a clean folder setup where all the
 `ps-*` modules sit in one subfolder and the UI in its own, docs and scripts
@@ -60,11 +60,9 @@ says what is inside.
 | `ps-lua-sys/` | `modules/ps-lua-sys/` | Rust crate. |
 | `palstudio/` | `modules/palstudio/` | Rust crate (launcher CLI). |
 | `ps-amity/` | `modules/ps-amity/` | C++ UE4SS mod; **not** a Cargo crate (see [§4](#4-rules-the-layout-follows)). |
-| `ps-ui/` | `frontend/` | SvelteKit UI. Was `psp-ui/` before the PalStudio rebrand. |
+| `ps-ui/` | `frontend/` | SvelteKit UI. |
 | `signal-broker/` | `cloudflare/` | The palstudio.app Cloudflare Worker. |
 | `wrangler.jsonc` (root) | `cloudflare/wrangler.jsonc` | Lives beside the Worker it configures. |
-| `psp-server/backups/` (gitignored) | `modules/ps-server/backups/steam/` | 25 real save backups (Aug–Sep 2026), merged with the 42 newer ones; no name collisions. |
-| `psp-ui/`, `psp-desktop/` (gitignored) | removed | Only regenerable caches. |
 | `crates/` (2026-12-05 → 2026-12-06) | `modules/` | Interim name; see [§9](#9-decisions-considered-and-rejected). |
 
 Unchanged: `contract/`, `data/`, `docs/`, `scripts/`, `tests/`, `.github/`,
@@ -175,6 +173,11 @@ Everything below was rewritten in the move commits and checked afterwards
     e.g. `repo_root()` in `modules/ps-desktop/src/main.rs`.
 - The `crates/` → `modules/` rename kept the depth, so only the folder name
   in paths changed.
+- Paths written relative to the **repo root** inside Rust code (not starting
+  with `../`) need the `modules/` prefix too. The first move missed one: the
+  ps-plugin doc test opened `ps-app/src/bundled/pst.cleanup/main.lua`; it now
+  opens `modules/ps-app/...`. A search found no others, but only the full
+  test suite proves it (see [§11](#11-verification-status)).
 - `ps-amity` went from the root to `modules/`, two levels deeper. The
   ps-server bridge tests read its protocol fixtures as
   `include_str!("../../ps-amity/fixtures/...")` (from `modules/ps-server/tests/`).
@@ -246,7 +249,7 @@ Every workflow parses, and every `working-directory` it names exists.
 
 ### Git ignore files and docs
 
-- `.gitignore`: the `psp-*` entries are gone; the UI entries are
+- `.gitignore`: the entries for the old-name leftover folders are gone; the UI entries are
   `/frontend/...`. Module-local ignores (`modules/ps-desktop/.gitignore`,
   `modules/ps-amity/.gitignore`, `frontend/.gitignore`) moved with their
   folders unchanged.
@@ -286,7 +289,7 @@ once.
 
 | Path | What it is |
 |---|---|
-| `modules/ps-server/backups/` | real save backups from dev runs (67 world snapshots as of 2026-12-06, including the 25 recovered from `psp-server/`) |
+| `modules/ps-server/backups/` | real save backups from dev runs (67 world snapshots as of 2026-12-06) |
 | `ps-rs.db`, `ps-rs.db-shm`, `ps-rs.db-wal` | the dev database the unpackaged desktop app uses |
 | `https-cert.pem`, `https-key.pem` | the dev server's TLS certificate and **private key**; deleting makes a new one that devices must trust again; never commit |
 | `frontend/.env` | written by `frontend/scripts/ensure-desktop-env.mjs`; small, recreated by `build:desktop` |
@@ -366,7 +369,7 @@ Not folder moves, but part of the same cleanup:
 
 | Option | Decision | Why |
 |---|---|---|
-| Keep every crate at the root | Rejected | The original problem: fourteen code folders with no grouping. |
+| Keep every crate at the root | Rejected | The original problem: thirteen code folders with no grouping. |
 | `crates/` for the Rust code | Used 2026-12-05, then renamed | The standard Rust name, but Rust-only; once `ps-amity` (C++) joined, the folder needed a language-neutral name. |
 | `src/` for the code folder | Rejected | Every crate already has its own `src/`, giving `src/ps-core/src/lib.rs`; a root `src/` also suggests a single root program to Rust tooling and readers. |
 | `packages/`, `components/` | Not chosen | `packages/` was the alternative; `components/` clashes with UI components (`frontend/src/lib/components/`). `modules/` matches how the project talks about its `ps-*` parts. |
@@ -462,7 +465,7 @@ On `v1.5.x-opt`, oldest first (after the merge of the two v1.5.x lines):
 | `0cc64cff` | Catalogue scripts/ and bring the docs up to date with the branch |
 | `36ab5cd9` | Move the Rust crates into `crates/` and the UI into `frontend/` |
 | `bdf140c2` | Note how upstream cherry-picks cross the new layout |
-| `60c64409` | Retire the `psp-*` leftovers; document `ui_build` and `ps-amity`'s place |
+| `60c64409` | Retire the old-name leftover folders; document `ui_build` and `ps-amity`'s place |
 | `e965316d` | CI: run the frontend checks in their own job |
 | `52ce5964` | Rename `signal-broker/` to `cloudflare/` and move `wrangler.jsonc` into it |
 | (this change) | Rename `crates/` to `modules/`, move `ps-amity` into it, add this document |

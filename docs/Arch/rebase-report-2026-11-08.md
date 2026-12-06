@@ -22,7 +22,7 @@ fast-forward of the net branch into this one. **Pushing `v1.5.x` requires
 - Repo was on `v1.5.x` @ `c96b5d62`, 48 dirty entries: staged docs renames
   (`docs/guides/`, `docs/plugins/`), ~18 modified files, untracked work
   (AGENTS.md, `docs/Arch/`, `docs/README.md`, domain/handler module splits,
-  `psp-desktop/`, `psp-ui/`, cert PEMs, breeding-data script).
+  cert PEMs, breeding-data script).
 - `v1.5.x-install-networking` was checked out in a dead worktree
   (`/tmp/palstudio-net`, prunable). Pruned first.
 - Branches diverged at `307060b8`; net branch = install tooling + network
