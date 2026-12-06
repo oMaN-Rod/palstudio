@@ -2,7 +2,6 @@
 	import { SvelteSet } from 'svelte/reactivity';
 
 	import { palsData } from '$lib/data/pals.svelte';
-import { itemsData } from '$lib/data/items.svelte';
 import { presetsData } from '$lib/data/presets.svelte';
 	import { getAppState, getModalState, getPalEditorState, getToastState } from '$states';
 	import { Input, Spinner } from '$components/ui';
@@ -32,20 +31,31 @@ import { presetsData } from '$lib/data/presets.svelte';
 	import { goto } from '$app/navigation';
 	import { LabResearchControls } from '$components/guilds';
 	import * as m from '$i18n/messages';
-	import { c, p } from '$lib/utils/commonTranslations';
+	import { c } from '$lib/utils/commonTranslations';
 
 	import GuildBasePager from './components/GuildBasePager.svelte';
 	import GuildHeader from './components/GuildHeader.svelte';
 	import GuildInventoryPanel from './components/GuildInventoryPanel.svelte';
 	import GuildChest from './components/GuildChest.svelte';
 	import GuildStorage from './components/GuildStorage.svelte';
-	import { IGNORED_CONTAINER_KEYS, type GuildInventoryItem } from './guildStorage';
 	import { buildGuildActions } from './guildActions';
-
-	interface PalWithBaseId {
-		pal: Pal;
-		baseId: string;
-	}
+	import {
+		aggregateBaseInventory,
+		displayBasePals,
+		filterBaseStorageContainers,
+		isRealPal,
+		nicknameOf,
+		paddedGuildChestSlots,
+		paddedStorageSlots,
+		selectAllBasePals,
+		type PalWithBaseId
+	} from './guildPageHelpers';
+	import {
+		copyPasteItem,
+		guildPalActions,
+		healAllBasePals,
+		healSelectedBasePals
+	} from './guildPageActions';
 
 	const appState = getAppState();
 	const modal = getModalState();
@@ -89,134 +99,15 @@ import { presetsData } from '$lib/data/presets.svelte';
 	const currentBaseStorageContainers = $derived.by(() => {
 		if (!currentBase) return null;
 		const [_, base] = currentBase;
-		return Object.values(base.storage_containers)
-			.filter(
-				(container) =>
-					container.slot_num !== 0 &&
-					!IGNORED_CONTAINER_KEYS.some((key) => container.key.includes(key))
-			)
-			.filter(
-				(container) =>
-					(container.slots.some((s) => {
-						const itemData = itemsData.getByKey(s.static_id);
-						return (
-							s.static_id.toLowerCase().includes(selectedInventoryItem.toLowerCase()) ||
-							(itemData &&
-								itemData.info.localized_name
-									.toLowerCase()
-									.includes(selectedInventoryItem.toLowerCase()))
-						);
-					}) &&
-						container.slots.some((s) => {
-							const itemData = itemsData.getByKey(s.static_id);
-							return (
-								s.static_id.toLowerCase().includes(inventorySearchQuery.toLowerCase()) ||
-								(itemData &&
-									itemData.info.localized_name
-										.toLowerCase()
-										.includes(inventorySearchQuery.toLowerCase()))
-							);
-						})) ||
-					container.slots.every((s) => s.static_id === 'None')
-			)
-			.sort((a, b) => a.key.localeCompare(b.key));
+		return filterBaseStorageContainers(base, selectedInventoryItem, inventorySearchQuery);
 	});
 
-	const currentBaseInventory = $derived.by(() => {
-		if (!currentBase) return { current: [] };
-		const [_, base] = currentBase;
-		let inventoryItems: Record<string, Omit<GuildInventoryItem, 'static_id'>> = {};
-		for (const container of Object.values(currentBaseStorageContainers || {})) {
-			for (const slot of container.slots) {
-				if (slot.static_id !== 'None') {
-					if (!inventoryItems[slot.static_id]) {
-						inventoryItems[slot.static_id] = {
-							containers: {},
-							total_count: 0
-						};
-					}
-					inventoryItems[slot.static_id].containers[container.key] =
-						(inventoryItems[slot.static_id].containers[container.key] || 0) + slot.count;
-					inventoryItems[slot.static_id].total_count += slot.count;
-				}
-			}
-		}
-		const items = Object.entries(inventoryItems)
-			.filter(([static_id, _]) => {
-				const itemData = itemsData.getByKey(static_id);
-				return (
-					static_id.toLowerCase().includes(inventorySearchQuery.toLowerCase()) ||
-					(itemData &&
-						itemData.info.localized_name.toLowerCase().includes(inventorySearchQuery.toLowerCase()))
-				);
-			})
-			.map(([static_id, info]) => ({
-				static_id,
-				containers: info.containers,
-				total_count: info.total_count
-			}))
-			.sort((a, b) => {
-				const itemA = itemsData.getByKey(a.static_id);
-				const itemB = itemsData.getByKey(b.static_id);
-				if (itemA && itemB) {
-					return itemA.info.localized_name.localeCompare(itemB.info.localized_name);
-				}
-				return a.static_id.localeCompare(b.static_id);
-			});
-		return {
-			current: items
-		};
-	});
-
-	const matchingPals = $derived.by((): PalWithBaseId[] => {
-		if (!guildBases || !palSearchQuery) return [];
-		const query = palSearchQuery.toLowerCase();
-		return Object.entries(guildBases).flatMap(([baseId, base]) =>
-			Object.values(base.pals)
-				.filter(
-					(pal) =>
-						pal.character_id !== 'None' &&
-						(pal.name.toLowerCase().includes(query) ||
-							pal.nickname?.toLowerCase().includes(query) ||
-							pal.character_id.toLowerCase().includes(query))
-				)
-				.map((pal) => ({ pal, baseId }))
-		);
-	});
+	const currentBaseInventory = $derived(
+		aggregateBaseInventory(currentBase, currentBaseStorageContainers, inventorySearchQuery)
+	);
 
 	// A search spans every base, so empty slots (which belong to one base) are dropped.
-	const displayPals = $derived.by((): PalWithBaseId[] => {
-		if (palSearchQuery) return matchingPals;
-		if (!currentBase) return [];
-		const [baseId, base] = currentBase;
-
-		const palsBySlot = new Map<number, (typeof base.pals)[string]>();
-		for (const pal of Object.values(base.pals)) {
-			if (!palsBySlot.has(pal.storage_slot)) palsBySlot.set(pal.storage_slot, pal);
-		}
-
-		return Array(base.slot_count)
-			.fill(undefined)
-			.map((_, index) => {
-				const existingPal = palsBySlot.get(index);
-				if (existingPal) {
-					return {
-						pal: existingPal,
-						baseId: baseId
-					};
-				}
-				return {
-					pal: {
-						character_id: 'None',
-						character_key: 'None',
-						storage_slot: index,
-						instance_id: `empty-${index}`,
-						storage_id: base.container_id
-					},
-					baseId: baseId
-				} as PalWithBaseId;
-			});
-	});
+	const displayPals = $derived(displayBasePals(guildBases, currentBase, palSearchQuery));
 
 	// An empty slot has no record, so no bulk operation could resolve its id.
 	const selectablePals = $derived(
@@ -274,14 +165,6 @@ import { presetsData } from '$lib/data/presets.svelte';
 		clearBaseStorageView();
 	}
 
-	function isRealPal(item: PalWithBaseId): boolean {
-		return item.pal.character_id !== 'None';
-	}
-
-	function nicknameOf(item: PalWithBaseId): string {
-		return item.pal.nickname || item.pal.name || item.pal.character_id;
-	}
-
 	function toggleSelected(id: string): void {
 		if (!selectablePals.has(id)) return;
 		if (selectedIds.has(id)) {
@@ -299,34 +182,12 @@ import { presetsData } from '$lib/data/presets.svelte';
 		palEditor.open(item.pal);
 	}
 
-	// The base comes off the item: a search result may live outside `currentBase`.
 	function palActions(item: PalWithBaseId): ActionDescriptor[] {
-		if (!isRealPal(item)) {
-			return [
-				{
-					id: 'guild-pal-add',
-					label: m.add_new_pal(p.pal),
-					icon: 'tabler:plus',
-					run: () => handleAddPal(item.baseId, item.pal.storage_slot)
-				}
-			];
-		}
-
-		return [
-			{
-				id: 'guild-pal-clone',
-				label: m.clone_selected_pal(p.pal),
-				icon: 'tabler:copy',
-				run: () => handleClonePal(item)
-			},
-			{
-				id: 'guild-pal-delete',
-				label: m.delete_entity({ entity: c.pal }),
-				icon: 'tabler:trash',
-				run: () => handleDeletePal(item.baseId, item.pal),
-				danger: true
-			}
-		];
+		return guildPalActions(item, {
+			onAdd: handleAddPal,
+			onClone: handleClonePal,
+			onDelete: handleDeletePal
+		});
 	}
 
 	async function handleAddPal(baseId: string, index?: number) {
@@ -444,123 +305,20 @@ import { presetsData } from '$lib/data/presets.svelte';
 	}
 
 	function handleSelectAll() {
-		if (!currentBase) return;
-		const [, base] = currentBase;
-
-		const basePalIds = Object.values(base.pals).map((pal) => pal.instance_id);
-		// A count comparison, not a subset test, so a second press clears.
-		const wasComplete = selectedIds.size === basePalIds.length;
-
-		selectedIds.clear();
-		if (wasComplete) return;
-		for (const id of basePalIds) selectedIds.add(id);
+		selectAllBasePals(currentBase, selectedIds);
 	}
 
 	async function healSelectedPals() {
-		if (!guildBases || selectedIds.size === 0) return;
-		send(MessageType.HEAL_PALS, selectedIdList);
-
-		Object.values(guildBases).forEach((base) => {
-			Object.values(base.pals).forEach((pal) => {
-				if (selectedIds.has(pal.instance_id)) {
-					pal.hp = pal.max_hp;
-					pal.sanity = 100;
-					const palData = palsData.getByKey(pal.character_key);
-					if (palData) {
-						pal.stomach = palData.max_full_stomach;
-					}
-				}
-			});
-		});
-
-		selectedIds.clear();
+		await healSelectedBasePals(guildBases, selectedIds, selectedIdList);
 	}
 
 	function handleHealAll() {
-		if (!guildBases || !playerGuild || !currentBase) return;
-		send(MessageType.HEAL_ALL_PALS, {
-			guild_id: playerGuild.id,
-			base_id: currentBase[0]
-		});
-		Object.values(guildBases).forEach((base) => {
-			Object.values(base.pals).forEach((pal) => {
-				pal.hp = pal.max_hp;
-				pal.sanity = 100;
-				pal.is_sick = false;
-				const palData = palsData.getByKey(pal.character_key);
-				if (palData) {
-					pal.stomach = palData.max_full_stomach;
-				}
-			});
-		});
+		healAllBasePals(guildBases, playerGuild, currentBase);
 	}
 
 	function handleSelectStorageContainer(container: ItemContainer): void {
-		let containerSlots = [];
-		for (let i = 0; i < container.slot_num; i++) {
-			const slot = container.slots.find((slot: ItemContainerSlot) => slot.slot_index === i);
-			if (!slot) {
-				const emptySlot = {
-					static_id: 'None',
-					slot_index: i,
-					count: 0,
-					dynamic_item: undefined
-				};
-				containerSlots.push(emptySlot);
-			} else {
-				containerSlots.push(slot);
-			}
-		}
-		container.slots = containerSlots;
+		container.slots = paddedStorageSlots(container);
 		currentStorageContainer = container;
-	}
-
-	async function copyItem(slot: ItemContainerSlot) {
-		if (slot.static_id !== 'None') {
-			appState.clipboardItem = slot;
-			let itemName = slot.static_id;
-			const itemData = itemsData.getByKey(slot.static_id);
-			if (itemData) {
-				itemName = itemData.info.localized_name;
-			}
-			toast.add(m.item_copied({ name: itemName }));
-		} else {
-			appState.clipboardItem = null;
-			toast.add(m.clipboard_cleared());
-		}
-	}
-
-	function clearItem(slot: ItemContainerSlot) {
-		slot.static_id = 'None';
-		slot.count = 0;
-		slot.dynamic_item = undefined;
-	}
-
-	function pasteItem(slot: ItemContainerSlot) {
-		if (appState.clipboardItem) {
-			slot.static_id = appState.clipboardItem.static_id;
-			slot.count = appState.clipboardItem.count;
-			slot.dynamic_item = appState.clipboardItem.dynamic_item;
-			if (slot.dynamic_item) {
-				slot.dynamic_item.local_id = '00000000-0000-0000-0000-000000000000';
-			}
-		} else {
-			clearItem(slot);
-		}
-	}
-
-	async function handleCopyPaste(event: MouseEvent, slot: ItemContainerSlot, canPaste = true) {
-		if (event.button === 0) return;
-		event.preventDefault();
-		if (event.ctrlKey && event.button === 2 && canPaste) {
-			pasteItem(slot);
-		} else if (event.ctrlKey && event.button === 1) {
-			clearItem(slot);
-		} else if (!event.ctrlKey && event.button === 2) {
-			await copyItem(slot);
-		} else {
-			toast.add(m.cannot_paste_here(), undefined, 'warning');
-		}
 	}
 
 	async function handleSelectPreset() {
@@ -599,22 +357,7 @@ import { presetsData } from '$lib/data/presets.svelte';
 
 	function handleSelectGuildChest() {
 		if (playerGuild?.guild_chest) {
-			let chestSlots = [];
-			for (let i = 0; i < playerGuild.guild_chest.slot_num; i++) {
-				const slot = playerGuild.guild_chest.slots.find((slot) => slot.slot_index === i);
-				if (!slot) {
-					const emptySlot = {
-						static_id: 'None',
-						slot_index: i,
-						count: 0,
-						dynamic_item: undefined
-					};
-					chestSlots.push(emptySlot);
-				} else {
-					chestSlots.push(slot);
-				}
-			}
-			playerGuild.guild_chest.slots = chestSlots;
+			playerGuild.guild_chest.slots = paddedGuildChestSlots(playerGuild.guild_chest);
 		}
 		activeTab = 'guildChest';
 	}
@@ -900,7 +643,7 @@ import { presetsData } from '$lib/data/presets.svelte';
 							currentStorageContainer!.state = EntryState.MODIFIED;
 						}}
 						onCopyPaste={(event, slot) => {
-							handleCopyPaste(event, slot, true);
+							copyPasteItem(event, slot, true);
 							currentStorageContainer!.state = EntryState.MODIFIED;
 						}}
 					/>
@@ -911,7 +654,7 @@ import { presetsData } from '$lib/data/presets.svelte';
 							playerGuild.guild_chest!.state = EntryState.MODIFIED;
 						}}
 						onCopyPaste={(event, slot) => {
-							handleCopyPaste(event, slot, true);
+							copyPasteItem(event, slot, true);
 							playerGuild.guild_chest!.state = EntryState.MODIFIED;
 						}}
 					/>

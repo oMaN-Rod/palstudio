@@ -8,15 +8,9 @@
 	import * as m from '$i18n/messages';
 	import { getAppState } from '$states/appState.svelte';
 	import { isWebBuild } from '$lib/utils/platform';
-	import { send } from '$lib/utils/websocketUtils';
-	import { MessageType } from '$types';
 	import { breedingApi } from '$lib/breeding/api';
 	import { passiveSkillsData } from '$lib/data/passiveSkills.svelte';
-	import { palSkillName } from '$lib/utils/breedingHelpers';
 	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
-	import PalPicker from '$lib/components/breeding/PalPicker.svelte';
-	import OwnerSelect from '$lib/components/breeding/OwnerSelect.svelte';
-	import DirectResult from '$lib/components/breeding/DirectResult.svelte';
 	import ChainCard from '$lib/components/breeding/ChainCard.svelte';
 	import GraphView from '$lib/components/breeding/GraphView.svelte';
 	import BreedingSidePanel from '$lib/components/breeding/BreedingSidePanel.svelte';
@@ -25,21 +19,32 @@
 	import { directToTreeNode, chainToTree } from '$lib/breeding/dendrogram/treeBuilder';
 	import type {
 		BreedablePal,
-		Chain as ChainT,
 		ChainResponse,
 		ChainRequest,
 		DirectChildResponse,
 		DirectParentsResponse,
 		DirectPartnersResponse,
-		PalInput,
 		PlayerSummaryT
 	} from '$lib/breeding/types';
-	import type { Pal, PlayerSummary } from '$types';
+	import type { PlayerSummary } from '$types';
+
+	import BreedingDirectView from './components/BreedingDirectView.svelte';
+	import BreedingChainControls from './components/BreedingChainControls.svelte';
+	import {
+		ensurePlayerLoaded,
+		passiveName,
+		saveOwnedPals,
+		selectionPals,
+		tabPill,
+		type ChainResults,
+		type ChainViewMode,
+		type DirectSub,
+		type GraphLayout,
+		type Mode,
+		type NodeDetail
+	} from './breedingPageHelpers';
 
 	const appState = getAppState();
-
-	type Mode = 'direct' | 'selection' | 'save';
-	type DirectSub = 'forward' | 'reverse' | 'parents';
 
 	let mode = $state<Mode>('direct');
 	let directSub = $state<DirectSub>('forward');
@@ -75,11 +80,6 @@
 		}));
 	});
 
-	interface ChainResults {
-		chains: ChainT[];
-		elapsedMs: number | null;
-		warnings: string[];
-	}
 	let chainResults = $state<Record<'selection' | 'save', ChainResults>>({
 		selection: { chains: [], elapsedMs: null, warnings: [] },
 		save: { chains: [], elapsedMs: null, warnings: [] }
@@ -92,22 +92,10 @@
 	let directLoading = $state(false);
 	let error = $state<string | null>(null);
 
-	type ChainViewMode = 'list' | 'graph';
 	let chainViewMode = $state<ChainViewMode>('list');
 	let activeChainIndex = $state(0);
 	let selectedTreeNode = $state<TreeNode | null>(null);
 
-	type NodeDetail = {
-		id: string;
-		tribe: string;
-		display: string;
-		gender?: string | null;
-		passives: string[];
-		sourceType?: string;
-		isBred: boolean;
-		isTarget?: boolean;
-		stepIndex?: number;
-	};
 	const selectedNodeDetail = $derived.by<NodeDetail | null>(() => {
 		const n = selectedTreeNode;
 		if (!n) return null;
@@ -124,7 +112,6 @@
 		};
 	});
 
-	type GraphLayout = 'all-in-one' | 'per-gen';
 	let graphLayout = $state<GraphLayout>('all-in-one');
 	let currentGen = $state(1);
 	let sidePanelCollapsed = $state(false);
@@ -179,10 +166,6 @@
 		}
 	});
 
-	function passiveName(asset: string): string {
-		return palSkillName(asset);
-	}
-
 	async function runDirect() {
 		directLoading = true;
 		error = null;
@@ -217,7 +200,7 @@
 		chainResults[chainModeKey] = { chains: [], elapsedMs: null, warnings: [] };
 		try {
 			if (mode === 'save') {
-				const loaded = await ensurePlayerLoaded(ownerUid);
+				const loaded = await ensurePlayerLoaded(appState.players, ownerUid);
 				if (!loaded) {
 					error = ownerUid ? m.breeding_loading_player_failed() : m.breeding_no_loaded_players();
 					computing = false;
@@ -231,7 +214,7 @@
 				max_generations: chainGens,
 				max_results: chainMaxResults,
 				include_wild: mode === 'save' ? includeWild : false,
-				pals: mode === 'save' ? saveOwnedPals() : selectionPals()
+				pals: mode === 'save' ? saveOwnedPals(appState.players, ownerUid) : selectionPals(selectedPool)
 			};
 			const res: ChainResponse = await breedingApi.breedingChain(req);
 			chainResults[chainModeKey] = {
@@ -246,62 +229,8 @@
 		}
 	}
 
-	// Reads from `appState.players` (the full player map), not `selectedPlayer`
-	// (the editor's pick, unrelated to the breeding owner dropdown).
-	function saveOwnedPals(): PalInput[] {
-		const playerMap = appState.players ?? {};
-		const players = ownerUid
-			? playerMap[ownerUid]
-				? [playerMap[ownerUid]]
-				: []
-			: Object.values(playerMap);
-		const pals: Pal[] = [];
-		for (const player of players) {
-			if (player?.pals) {
-				pals.push(...Object.values(player.pals));
-			}
-		}
-		return pals.map((p) => ({
-			character_id: p.character_id,
-			gender: p.gender,
-			passive_skills: p.passive_skills,
-			origin: 'owned' as const,
-			instance_id: p.instance_id,
-			nickname: p.nickname,
-			level: p.level,
-			owner_uid: p.owner_uid
-		}));
-	}
-
-	async function ensurePlayerLoaded(uid: string | null): Promise<boolean> {
-		if (!uid) {
-			return Object.values(appState.players ?? {}).some((p) => p?.pals);
-		}
-		if (appState.players?.[uid]?.pals) return true;
-		// `sendAndWait` can't be used here: its queue resolves only when a
-		// message of the REQUEST's own type arrives, but the backend answers
-		// under GET_PLAYER_DETAILS_RESPONSE — so the await would never resolve
-		// and Save Mode would hang. Fire the request and poll for the pals.
-		send(MessageType.REQUEST_PLAYER_DETAILS, { player_id: uid, origin: 'breeding' });
-		const deadline = Date.now() + 20_000;
-		while (Date.now() < deadline) {
-			if (appState.players?.[uid]?.pals) return true;
-			await new Promise((r) => setTimeout(r, 120));
-		}
-		return false;
-	}
-
 	function clearSaveResults() {
 		chainResults.save = { chains: [], elapsedMs: null, warnings: [] };
-	}
-
-	function selectionPals(): PalInput[] {
-		return selectedPool.map((p) => ({
-			character_id: p.tribe,
-			gender: p.gender,
-			passive_skills: [],
-			origin: 'selected' as const
-		}));
 	}
 
 	function addToPool(tribe: string) {
@@ -321,12 +250,6 @@
 		error = null;
 		activeChainIndex = 0;
 		selectedTreeNode = null;
-	}
-
-	function tabPill(active: boolean): string {
-		return active
-			? 'bg-primary-500/15 text-primary-300 border-primary-500/40 border'
-			: 'text-surface-300 hover:bg-surface-800 border border-transparent';
 	}
 
 	$effect(() => {
@@ -436,137 +359,22 @@
 		{#if palsLoading}
 			<div class="flex justify-center py-12"><Spinner size="size-6" /></div>
 		{:else if mode === 'direct' && chainViewMode === 'list'}
-			<div class="space-y-4">
-				<div class="flex gap-1.5">
-					{#each [{ id: 'forward', label: m.breeding_parent_a_b() }, { id: 'reverse', label: m.breeding_parent_a_target() }, { id: 'parents', label: m.breeding_target_only() }] as sub}
-						<button
-							class="rounded-sm px-3.5 py-1.5 text-xs font-medium transition-all {directSub ===
-							sub.id
-								? 'bg-surface-800 text-surface-50 border-surface-600/60 border'
-								: 'text-surface-400 hover:text-surface-200 border border-transparent'}"
-							onclick={() => (directSub = sub.id as DirectSub)}
-						>
-							{sub.label}
-						</button>
-					{/each}
-				</div>
-
-				<div class="card space-y-3">
-					<div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-						{#if directSub !== 'parents'}
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_parent_a()}
-								</span>
-								<PalPicker {pals} value={parentA} onselect={(t) => (parentA = t)} />
-							</div>
-						{/if}
-						{#if directSub === 'forward'}
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_parent_b()}
-								</span>
-								<PalPicker
-									{pals}
-									value={parentB}
-									onselect={(t) => (parentB = t)}
-									exclude={parentA ? [parentA] : []}
-								/>
-							</div>
-						{:else if directSub === 'reverse' || directSub === 'parents'}
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_target_child()}
-								</span>
-								<PalPicker {pals} value={directTarget} onselect={(t) => (directTarget = t)} />
-							</div>
-						{/if}
-					</div>
-					<button
-						class="btn btn-primary text-sm"
-						disabled={!canRunDirect || directLoading}
-						onclick={runDirect}
-					>
-						{#if directLoading}<Spinner size="size-4" />{:else}<Icon
-								icon="tabler:player-play"
-								size={15}
-							/>{/if}
-						{m.breeding_compute()}
-					</button>
-				</div>
-
-				{#if error}<div
-						class="bg-error-500/10 border-error-500/30 text-error-300 flex items-center gap-1.5 rounded-md border px-3 py-2 text-xs"
-					>
-						<Icon icon="tabler:alert-triangle" size={13} class="shrink-0" /><span>{error}</span>
-					</div>{/if}
-
-				{#if directSub === 'forward' && directResult}
-					<div class="space-y-2">
-						<h3 class="text-surface-400 text-xs font-semibold tracking-wider uppercase">
-							{m.breeding_result()}
-						</h3>
-						{#if directForwardResults.length}
-							<div class="breed-list">
-								{#each directForwardResults as row (`${row.child}-${row.parent_a_gender ?? ''}`)}
-									<DirectResult result={row} {palMap} />
-								{/each}
-							</div>
-						{:else}
-							<div class="text-surface-400 flex flex-col items-center justify-center gap-2 py-8">
-								<Icon icon="tabler:ban" size={24} />
-								<span class="text-xs">{m.breeding_no_combo()}</span>
-							</div>
-						{/if}
-					</div>
-				{/if}
-
-				{#if directSub === 'reverse' && partnersResult}
-					<div class="space-y-2">
-						<h3 class="text-surface-400 text-xs font-semibold tracking-wider uppercase">
-							{m.breeding_partners()} ({partnersResult.partners.length})
-						</h3>
-						{#if partnersResult.partners.length}
-							<div class="breed-list">
-								{#each partnersResult.partners as p, i (i)}
-									<DirectResult result={p} {palMap} />
-								{/each}
-							</div>
-						{:else}
-							<div class="text-surface-400 flex flex-col items-center justify-center gap-2 py-8">
-								<Icon icon="tabler:ban" size={24} />
-								<span class="text-xs">{m.breeding_no_combo()}</span>
-							</div>
-						{/if}
-					</div>
-				{/if}
-
-				{#if directSub === 'parents' && parentsResult}
-					<div class="space-y-2">
-						<h3 class="text-surface-400 text-xs font-semibold tracking-wider uppercase">
-							{m.breeding_partners()} ({parentsResult.parents.length})
-						</h3>
-						{#if parentsResult.parents.length}
-							<div class="breed-list">
-								{#each parentsResult.parents as p, i (i)}
-									<DirectResult result={p} {palMap} />
-								{/each}
-							</div>
-						{:else}
-							<div class="text-surface-400 flex flex-col items-center justify-center gap-2 py-8">
-								<Icon icon="tabler:ban" size={24} />
-								<span class="text-xs">{m.breeding_no_combo()}</span>
-							</div>
-						{/if}
-					</div>
-				{/if}
-			</div>
+			<BreedingDirectView
+				{pals}
+				bind:directSub
+				bind:parentA
+				bind:parentB
+				bind:directTarget
+				{canRunDirect}
+				{directLoading}
+				onRunDirect={runDirect}
+				{error}
+				{directResult}
+				{partnersResult}
+				{parentsResult}
+				{directForwardResults}
+				{palMap}
+			/>
 		{:else if mode === 'direct' && chainViewMode === 'graph'}
 			{#if error && !directTrees.length}
 				<div
@@ -666,140 +474,30 @@
 						<p class="text-xs">{m.breeding_save_required_hint()}</p>
 					</div>
 				{:else}
-					<div class="card space-y-3">
-						<div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_target()}
-								</span>
-								<PalPicker {pals} value={chainTarget} onselect={(t) => (chainTarget = t)} />
-							</div>
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_gender()}
-								</span>
-								<select bind:value={chainGender} class="input text-xs">
-									<option value={null}>{m.breeding_any_gender()}</option>
-									<option value="Male">{m.breeding_male()}</option>
-									<option value="Female">{m.breeding_female()}</option>
-								</select>
-							</div>
-						</div>
-
-						<div class="grid grid-cols-2 gap-3">
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_max_generations()}
-								</span>
-								<input type="number" min="1" max="6" bind:value={chainGens} class="input text-xs" />
-							</div>
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_max_results()}
-								</span>
-								<input
-									type="number"
-									min="1"
-									max="10"
-									bind:value={chainMaxResults}
-									class="input text-xs"
-								/>
-							</div>
-						</div>
-
-						{#if mode === 'selection'}
-							<div>
-								<span
-									class="text-surface-400 mb-1 block text-xs font-semibold tracking-wider uppercase"
-								>
-									{m.breeding_pool()} ({selectedPool.length})
-								</span>
-								<PalPicker
-									{pals}
-									placeholder={m.breeding_add_to_pool()}
-									onselect={(t) => addToPool(t)}
-									exclude={selectedPool.map((p) => p.tribe)}
-								/>
-								{#if selectedPool.length}
-									<div class="mt-2 flex flex-wrap gap-1.5">
-										{#each selectedPool as member (member.tribe)}
-											<div
-												class="bg-surface-950/50 border-surface-700/30 flex items-center gap-1 rounded-sm border px-1.5 py-0.5"
-											>
-												<button
-													class="flex items-center gap-1 text-xs"
-													onclick={() =>
-														setPoolGender(
-															member.tribe,
-															member.gender === 'Male'
-																? 'Female'
-																: member.gender === 'Female'
-																	? null
-																	: 'Male'
-														)}
-													title={m.breeding_toggle_gender()}
-												>
-													{member.gender ?? m.breeding_any()}
-												</button>
-												<span class="text-surface-200 text-xs"
-													>{palMap.get(member.tribe)?.display_name ?? member.tribe}</span
-												>
-												<button
-													class="text-surface-400 hover:text-error-400 transition-colors"
-													onclick={() => removeFromPool(member.tribe)}
-													title={m.breeding_remove()}
-												>
-													<Icon icon="tabler:x" size={10} />
-												</button>
-											</div>
-										{/each}
-									</div>
-								{/if}
-							</div>
-						{:else}
-							<div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-								<OwnerSelect
-									{players}
-									{ownerUid}
-									onownerUidChange={(uid) => {
-										ownerUid = uid;
-										clearSaveResults();
-									}}
-								/>
-								<div class="flex flex-col gap-1">
-									<label class="text-surface-200 flex cursor-pointer items-center gap-2 text-xs">
-										<input type="checkbox" bind:checked={includeWild} class="accent-primary-500" />
-										{m.breeding_include_wild()}
-									</label>
-									<p class="text-surface-400 text-xs">
-										{ownedPalCount > 0
-											? m.breeding_owned_count({ n: ownedPalCount })
-											: m.breeding_no_pals_loaded()}
-									</p>
-								</div>
-							</div>
-						{/if}
-
-						<button
-							class="btn btn-primary text-sm"
-							disabled={!canRunChain || computing}
-							onclick={runChain}
-						>
-							{#if computing}<Spinner size="size-4" />{:else}<Icon
-									icon="tabler:route"
-									size={15}
-								/>{/if}
-							{m.breeding_find_chains()}
-						</button>
-					</div>
+					<BreedingChainControls
+						{pals}
+						{mode}
+						{palMap}
+						bind:chainTarget
+						bind:chainGender
+						bind:chainGens
+						bind:chainMaxResults
+						{selectedPool}
+						{players}
+						{ownerUid}
+						bind:includeWild
+						{ownedPalCount}
+						{canRunChain}
+						{computing}
+						onRunChain={runChain}
+						onAddToPool={addToPool}
+						onRemoveFromPool={removeFromPool}
+						onSetPoolGender={setPoolGender}
+						onOwnerUidChange={(uid) => {
+							ownerUid = uid;
+							clearSaveResults();
+						}}
+					/>
 
 					{#if error}<div
 							class="bg-error-500/10 border-error-500/30 text-error-300 flex items-center gap-1.5 rounded-md border px-3 py-2 text-xs"

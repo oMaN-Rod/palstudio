@@ -1,18 +1,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { Accordion } from '@skeletonlabs/skeleton-svelte';
 
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
-	import { Button, Input, Nuke, Spinner, Tooltip, TooltipButton } from '$components/ui';
+	import { Button, Nuke, Spinner, TooltipButton } from '$components/ui';
 	import { ActionGroup, type ActionDescriptor } from '$components/ui/actions';
-	import {
-		ImportToUpsModal,
-		EditTagsModal,
-		AddToCollectionModal,
-		ExportPalModal,
-		NukeUpsConfirmModal,
-		PalSelectModal
-	} from '$components/modals';
 	import { PalContainerView } from '$components/pal/container';
 	import DetailPresentation from '$components/layout/DetailPresentation.svelte';
 	import { layout } from '$utils/layout.svelte';
@@ -20,30 +11,8 @@
 		PalContainerSelection,
 		PalContainerServerPaging
 	} from '$states/palContainer.svelte';
-	import { cn } from '$theme';
-	import {
-		getUpsState,
-		getModalState,
-		getAppState,
-		getPalEditorState,
-		getToastState
-	} from '$states';
-	import { elementsData } from '$lib/data/elements.svelte';
-import { palsData } from '$lib/data/pals.svelte';
-	import { ASSET_DATA_PATH } from '$lib/constants';
-	import { assetLoader } from '$utils';
-	import { staticIcons } from '$types/icons';
-	import {
-		type Pal,
-		type UPSPal,
-		type UPSSortBy,
-		type UPSSortOrder,
-		type ImportToUpsModalResults,
-		type AddToCollectionResult,
-		EntryState,
-		PalGender,
-		type WorkSuitability
-	} from '$types';
+	import { getAppState, getUpsState } from '$states';
+	import type { UPSPal, UPSSortBy, UPSSortOrder } from '$types';
 	import * as m from '$i18n/messages';
 	import { c } from '$lib/utils/commonTranslations';
 
@@ -51,13 +20,27 @@ import { palsData } from '$lib/data/pals.svelte';
 	import UPSCollectionsPanel from './components/UPSCollectionsPanel.svelte';
 	import UPSTagsPanel from './components/UPSTagsPanel.svelte';
 	import UPSStatsPanel from './components/UPSStatsPanel.svelte';
+	import UPSFilters from './components/UPSFilters.svelte';
 	import { buildUpsActions } from './upsActions';
+	import {
+		deleteSelected,
+		handleAddPal,
+		handleAddPalToCollection,
+		handleBulkAddToCollection,
+		handleBulkEditTags,
+		handleBulkExport,
+		handleClonePal,
+		handleDeletePal,
+		handleEditPalTags,
+		handleExportPal,
+		handleImportFromSave,
+		handleNukeUps,
+		handleOpenPal
+	} from './upsPageActions';
+	import { formatDate, nicknameOf } from './upsPageHelpers';
 
 	const upsState = getUpsState();
-	const modal = getModalState();
 	const appState = getAppState();
-	const palEditor = getPalEditorState();
-	const toast = getToastState();
 
 	const openPanel = $derived(
 		upsState.showCollectionsPanel
@@ -87,20 +70,6 @@ import { palsData } from '$lib/data/pals.svelte';
 			upsState.loadPals(true);
 		}, 300);
 	}
-
-	const elementTypes = $derived(Object.keys(elementsData.elements));
-	const elementIcons = $derived.by(() => {
-		let elementIcons: Record<string, string> = {};
-		for (const element of elementTypes) {
-			const elementData = elementsData.elements[element];
-			if (elementData) {
-				elementIcons[element] = assetLoader.loadImage(
-					`${ASSET_DATA_PATH}/img/${elementData.icon}.webp`
-				) as string;
-			}
-		}
-		return elementIcons;
-	});
 
 	// `pageSize` must be passed: the view's default of 30 would mismatch server pages.
 	// Getters so every read reaches the current `pagination`.
@@ -152,15 +121,6 @@ import { palsData } from '$lib/data/pals.svelte';
 		upsState.loadPals(true);
 	}
 
-	function getSortIcon(sortBy: UPSSortBy) {
-		if (upsState.filters.sortBy !== sortBy) {
-			return 'tabler:arrows-sort';
-		}
-		return upsState.filters.sortOrder === 'asc'
-			? 'tabler:sort-ascending-numbers'
-			: 'tabler:sort-descending-numbers';
-	}
-
 	function clearFilters() {
 		searchInput = '';
 		upsState.clearFilters();
@@ -208,14 +168,6 @@ import { palsData } from '$lib/data/pals.svelte';
 			: 'text-surface-300 hover:bg-surface-800 border border-transparent';
 	}
 
-	function getElementButtonClass(element: string) {
-		return cn('btn', upsState.filters.elementTypes.includes(element) ? 'bg-secondary-500/25' : '');
-	}
-
-	function getPalTypeButtonClass(palType: string) {
-		return cn('btn', upsState.filters.palTypes.includes(palType) ? 'bg-secondary-500/25' : '');
-	}
-
 	function hasActiveFilters(): boolean {
 		return (
 			!!upsState.filters.search ||
@@ -224,406 +176,6 @@ import { palsData } from '$lib/data/pals.svelte';
 			upsState.filters.elementTypes.length > 0 ||
 			upsState.filters.palTypes.length > 0
 		);
-	}
-
-	function nicknameOf(upsPal: UPSPal): string {
-		return upsPal.nickname || upsPal.character_id;
-	}
-
-	function formatDate(dateString: string): string {
-		return new Date(dateString).toLocaleString();
-	}
-
-	// Assigned before `open` so the `__ups_*` markers dodge excess-property checks.
-	function handleOpenPal(upsPal: UPSPal): void {
-		// Via `Partial<Pal>`: svelte-check rejects a bare `as Pal` on the spread.
-		const pal = { ...(upsPal.pal_data as Partial<Pal>), id: upsPal.id } as Pal;
-		if (!pal.character_key && upsPal.character_key) {
-			pal.character_key = upsPal.character_key;
-		}
-		const palWithMetadata = {
-			...pal,
-			__ups_source: true,
-			__ups_id: upsPal.id
-		};
-		palEditor.open(palWithMetadata);
-	}
-
-	async function deleteSelected() {
-		if (upsState.selectedPals.size === 0) return;
-
-		const confirmed = await modal.showConfirmModal({
-			title: m.delete_selected_entity({ entity: m.pal({ count: upsState.selectedPals.size }) }),
-			message: m.delete_entity_confirm({ entity: m.pal({ count: upsState.selectedPals.size }) }),
-			confirmText: m.delete(),
-			cancelText: m.cancel()
-		});
-
-		if (confirmed) {
-			await upsState.deleteSelectedPals();
-		}
-	}
-
-	async function handleImportFromSave() {
-		if (!appState.saveFile) {
-			toast.add(m.no_save_loaded(), m.error(), 'error');
-			return;
-		}
-
-		// @ts-ignore
-		const result = await modal.showModal<ImportToUpsModalResults[]>(ImportToUpsModal, {
-			title: m.save_file_to_ups(),
-			message: m.import_to_ups_message({ pals: c.pals })
-		});
-
-		if (!result) return;
-
-		for (const importData of result) {
-			const { sourceType, sourceSlot, collectionId, tags, notes, palId, playerId } = importData;
-
-			try {
-				await upsState.importFromSave(
-					sourceType,
-					palId,
-					sourceSlot,
-					playerId,
-					collectionId,
-					tags.length > 0 ? tags : undefined,
-					notes || undefined
-				);
-
-				await upsState.loadAll();
-			} catch (error) {
-				console.error('Import failed:', error);
-				toast.add(m.import_failed(), m.error(), 'error');
-			}
-		}
-	}
-
-	async function handleBulkEditTags() {
-		if (upsState.selectedPals.size === 0) return;
-
-		const selectedPalIds = Array.from(upsState.selectedPals);
-		const selectedUpsPals = upsState.pals.filter((pal) => selectedPalIds.includes(pal.id));
-
-		// @ts-ignore
-		const result = await modal.showModal<string[]>(EditTagsModal, {
-			title: m.edit_tags_for_pals({
-				pals: m.pal({ count: selectedUpsPals.length }),
-				count: selectedUpsPals.length
-			}),
-			pals: selectedUpsPals
-		});
-
-		if (result) {
-			for (const palId of selectedPalIds) {
-				await upsState.updatePal(palId, { tags: result });
-			}
-
-			await upsState.loadPals();
-			toast.add(
-				m.updated_tags_for_pals({
-					pals: m.pal({ count: selectedUpsPals.length }),
-					count: selectedPalIds.length
-				}),
-				m.success(),
-				'success'
-			);
-		}
-	}
-
-	async function handleBulkAddToCollection() {
-		if (upsState.selectedPals.size === 0) return;
-
-		const selectedPalIds = Array.from(upsState.selectedPals);
-		const selectedUpsPals = upsState.pals.filter((pal) => selectedPalIds.includes(pal.id));
-
-		// @ts-ignore
-		const result = await modal.showModal<AddToCollectionResult>(AddToCollectionModal, {
-			title: m.manage_collection_for_pals({
-				pals: m.pal({ count: selectedUpsPals.length }),
-				count: selectedUpsPals.length
-			}),
-			pals: selectedUpsPals
-		});
-
-		if (result) {
-			const collectionId = result.removeFromCollection ? undefined : result.collectionId;
-
-			for (const palId of selectedPalIds) {
-				await upsState.updatePal(palId, { collection_id: collectionId });
-			}
-
-			await upsState.loadAll();
-
-			if (result.removeFromCollection) {
-				toast.add(
-					m.removed_pals_from_collections({
-						pals: m.pal({ count: selectedPalIds.length }),
-						count: selectedPalIds.length
-					}),
-					m.success(),
-					'success'
-				);
-			} else {
-				toast.add(
-					m.moved_pals_to_collection({
-						pals: m.pal({ count: selectedPalIds.length }),
-						count: selectedPalIds.length
-					}),
-					m.success(),
-					'success'
-				);
-			}
-		}
-	}
-
-	async function handleBulkExport() {
-		if (upsState.selectedPals.size === 0) return;
-
-		const selectedPalIds = Array.from(upsState.selectedPals);
-		const selectedUpsPals = upsState.pals.filter((pal) => selectedPalIds.includes(pal.id));
-
-		// @ts-ignore
-		const result = await modal.showModal<{ target: string; playerId?: string }>(ExportPalModal, {
-			title: m.export_pals({
-				pals: m.pal({ count: selectedUpsPals.length }),
-				count: selectedUpsPals.length
-			}),
-			pals: selectedUpsPals
-		});
-
-		if (result) {
-			let successCount = 0;
-			const errors = [];
-
-			for (const palId of selectedPalIds) {
-				const target = result.target as 'pal_box' | 'dps' | 'gps';
-				try {
-					await upsState.exportPal(palId, target, result.playerId);
-					successCount++;
-				} catch (error) {
-					console.error(`Failed to export pal ${palId}:`, error);
-					errors.push(`Pal ${palId}: ${error}`);
-				}
-			}
-
-			if (successCount > 0) {
-				toast.add(
-					m.successfully_exported_pals({
-						pals: m.pal({ count: selectedPalIds.length }),
-						count: successCount,
-						total: selectedPalIds.length
-					}),
-					m.success(),
-					'success'
-				);
-			}
-
-			if (errors.length > 0) {
-				console.error('Export errors:', errors);
-				toast.add(
-					m.failed_export_pals({
-						pals: m.pal({ count: selectedPalIds.length }),
-						count: errors.length
-					}),
-					m.warning(),
-					'warning'
-				);
-			}
-		}
-	}
-
-	async function handleClonePal(upsPal: UPSPal) {
-		const confirmed = await modal.showConfirmModal({
-			title: m.clone_selected_pal({ pal: c.pal }),
-			message: m.clone_pal_to_entity({ pal: nicknameOf(upsPal), entity: c.universalPalStorage }),
-			confirmText: m.clone_selected_pal({ pal: '' }),
-			cancelText: m.cancel()
-		});
-
-		if (confirmed) {
-			await upsState.clonePal(upsPal.id);
-		}
-	}
-
-	async function handleExportPal(upsPal: UPSPal) {
-		// @ts-ignore
-		const result = await modal.showModal<{ target: string; playerId?: string }>(ExportPalModal, {
-			title: m.export_pals({ pals: c.pal, count: 1 }),
-			pals: [upsPal]
-		});
-
-		if (!result) return;
-
-		const target = result.target as 'pal_box' | 'dps' | 'gps';
-		try {
-			await upsState.exportPal(upsPal.id, target, result.playerId);
-			toast.add(
-				m.successfully_cloned_pal_to_entity({
-					pal: nicknameOf(upsPal),
-					entity: result.target.toUpperCase()
-				}),
-				m.success(),
-				'success'
-			);
-		} catch (error) {
-			console.error('Export failed:', error);
-			toast.add(m.import_failed(), m.error(), 'error');
-		}
-	}
-
-	async function handleAddPalToCollection(upsPal: UPSPal) {
-		// @ts-ignore
-		const result = await modal.showModal<AddToCollectionResult>(AddToCollectionModal, {
-			title: m.add_to_collection(),
-			pals: [upsPal]
-		});
-
-		if (!result) return;
-
-		const collectionId = result.removeFromCollection ? undefined : result.collectionId;
-		await upsState.updatePal(upsPal.id, { collection_id: collectionId });
-		await upsState.loadAll();
-	}
-
-	async function handleEditPalTags(upsPal: UPSPal) {
-		// @ts-ignore
-		const result = await modal.showModal<string[]>(EditTagsModal, {
-			title: m.edit_entity({ entity: c.tags }),
-			pals: [upsPal]
-		});
-
-		if (!result) return;
-
-		await upsState.updatePal(upsPal.id, { tags: result });
-		await upsState.loadAll();
-	}
-
-	async function handleDeletePal(upsPal: UPSPal) {
-		const confirmed = await modal.showConfirmModal({
-			title: m.delete_entity({ entity: c.pal }),
-			message: m.delete_entity_by_name_confirm({ name: nicknameOf(upsPal) }),
-			confirmText: m.delete(),
-			cancelText: m.cancel()
-		});
-
-		if (confirmed) {
-			await upsState.deletePals([upsPal.id]);
-		}
-	}
-
-	async function handleNukeUps() {
-		try {
-			// @ts-ignore
-			const confirmed = await modal.showModal<boolean>(NukeUpsConfirmModal, {
-				totalPals: upsState.pagination.totalCount
-			});
-
-			if (!confirmed) {
-				return;
-			}
-
-			const result = await upsState.nukeAllPals();
-
-			if (result.success) {
-				if (result.deletedCount > 0) {
-					toast.add(
-						m.successfully_deleted_entity({
-							pals: c.pals,
-							count: result.deletedCount,
-							entity: m.universal_pal_storage({ pal: c.pal })
-						}),
-						m.success(),
-						'success'
-					);
-				} else {
-					toast.add(m.ups_already_empty(), m.info(), 'info');
-				}
-			} else {
-				toast.add(m.failed_nuke_ups(), m.error(), 'error');
-			}
-		} catch (error) {
-			console.error('Error during nuke operation:', error);
-			toast.add(m.error_nuke_operation(), m.error(), 'error');
-		}
-	}
-
-	async function handleAddPal() {
-		// @ts-ignore
-		const result = await modal.showModal<[string, string] | undefined>(PalSelectModal, {
-			title: m.add_new_pal_to_entity({
-				entity: m.universal_pal_storage({ pal: c.pal })
-			})
-		});
-
-		if (!result) return;
-
-		const [selectedPal, nickname] = result;
-		const palData = palsData.getByKey(selectedPal);
-
-		if (!palData) {
-			toast.add(m.failed_get_pal_data(), m.error(), 'error');
-			return;
-		}
-
-		try {
-			let character_key = selectedPal.toLowerCase();
-			if (character_key.startsWith('boss_')) {
-				character_key = character_key.slice(5);
-			} else if (character_key.startsWith('predator_')) {
-				character_key = character_key.slice(9);
-			} else if (character_key.endsWith('_avatar')) {
-				character_key = character_key.slice(0, -7);
-			}
-
-			const newPal = {
-				instance_id: '00000000-0000-0000-0000-000000000000',
-				character_id: selectedPal,
-				character_key: character_key,
-				nickname: nickname || palData.localized_name,
-				name: palData.localized_name,
-				level: 1,
-				exp: 0,
-				rank: 1,
-				rank_hp: 0,
-				rank_attack: 0,
-				rank_defense: 0,
-				rank_craftspeed: 0,
-				talent_hp: 50,
-				talent_shot: 50,
-				talent_defense: 50,
-				hp: 100,
-				max_hp: 100,
-				sanity: 100,
-				stomach: 100,
-				is_lucky: false,
-				is_boss: false,
-				is_predator: false,
-				is_awakened: false,
-				is_imported: false,
-				is_tower: false,
-				is_sick: false,
-				gender: PalGender.MALE,
-				friendship_point: 0,
-				storage_id: '00000000-0000-0000-0000-000000000000',
-				storage_slot: 0,
-				group_id: null,
-				learned_skills: [],
-				active_skills: [],
-				passive_skills: [],
-				work_suitability: {} as Record<WorkSuitability, number>,
-				elements: palData.element_types || [],
-				state: EntryState.MODIFIED,
-				__ups_source: true,
-				__ups_new: true
-			};
-
-			appState.addNewUpspal(newPal);
-		} catch (error) {
-			console.error('Failed to create new pal:', error);
-			toast.add(m.failed_create_pal(), m.error(), 'error');
-		}
 	}
 
 	// Mirrors `UPSPalBadge`'s context menu, which touch devices cannot open.
@@ -668,195 +220,19 @@ import { palsData } from '$lib/data/pals.svelte';
 	});
 </script>
 
-<!-- The page's own search box: UPS searches on the server, so no `matches` predicate. -->
 {#snippet filters()}
-	<div id="ups-filters" class="flex flex-col gap-4">
-		<Input
-			bind:value={searchInput}
-			oninput={handleSearchInput}
-			placeholder={m.search_entity({ entity: c.pals })}
-		/>
-
-		<Accordion base="w-full" collapsible>
-			<Accordion.Item
-				value="filters"
-				base="rounded-sm bg-surface-900"
-				controlHover="hover:bg-secondary-500/25"
-			>
-				{#snippet control()}
-					<div class="flex items-center gap-2">
-						<Icon icon="tabler:filter" class="h-4 w-4" />
-						<span class="font-bold">{m.filter_and_sort()}</span>
-						{#if hasActiveFilters()}
-							<span class="bg-secondary-500/25 text-secondary-300 rounded-full px-2 py-0.5 text-xs"
-								>{m.active()}</span
-							>
-						{/if}
-					</div>
-				{/snippet}
-				{#snippet panel()}
-					<div class="flex flex-col gap-4">
-						<div class="space-y-4">
-							<legend class="font-bold">{m.element_and_type()}</legend>
-							<div class="space-y-3">
-								<div>
-									<div class="mb-1 flex items-center justify-between">
-										<span class="text-surface-400 text-xs font-medium">
-											{m.element_types()}
-										</span>
-										{#if upsState.filters.elementTypes.length > 0}
-											<button
-												class="text-primary-400 hover:text-primary-300 text-xs"
-												onclick={clearElementTypeFilters}
-											>
-												{m.clear()} ({upsState.filters.elementTypes.length})
-											</button>
-										{/if}
-									</div>
-									<div class="grid grid-cols-3 gap-1 sm:grid-cols-4 md:grid-cols-5">
-										{#each elementTypes as element}
-											{@const elementData = elementsData.getByKey(element)}
-											{@const localizedName = elementData?.localized_name || element}
-											<Tooltip label={localizedName}>
-												<button
-													class={getElementButtonClass(element)}
-													onclick={() => handleElementTypeFilter(element)}
-													aria-label={localizedName}
-												>
-													<img
-														src={elementIcons[element]}
-														alt={localizedName}
-														class="pal-element-badge"
-													/>
-												</button>
-											</Tooltip>
-										{/each}
-									</div>
-								</div>
-
-								<div>
-									<div class="mb-1 flex items-center justify-between">
-										<span class="text-surface-400 text-xs font-medium">
-											{m.pal_types()}
-										</span>
-										{#if upsState.filters.palTypes.length > 0}
-											<button
-												class="text-primary-400 hover:text-primary-300 text-xs"
-												onclick={clearPalTypeFilters}
-											>
-												{m.clear()} ({upsState.filters.palTypes.length})
-											</button>
-										{/if}
-									</div>
-									<div class="grid grid-cols-3 gap-1 sm:grid-cols-4 md:grid-cols-6">
-										<TooltipButton
-											popupLabel={m.alpha_pal({ pals: c.pals })}
-											onclick={() => handlePalTypeFilter('alpha')}
-											buttonClass={getPalTypeButtonClass('alpha')}
-										>
-											<img src={staticIcons.alphaIcon} alt="Alpha" class="pal-element-badge" />
-										</TooltipButton>
-										<TooltipButton
-											popupLabel={m.lucky_pals({ pals: c.pals })}
-											onclick={() => handlePalTypeFilter('lucky')}
-											buttonClass={getPalTypeButtonClass('lucky')}
-										>
-											<img src={staticIcons.luckyIcon} alt="Lucky" class="pal-element-badge" />
-										</TooltipButton>
-										<TooltipButton
-											popupLabel={m.awakened()}
-											onclick={() => handlePalTypeFilter('awakened')}
-											buttonClass={getPalTypeButtonClass('awakened')}
-										>
-											<img
-												src={staticIcons.awakeningIcon}
-												alt="Awakened"
-												class="pal-element-badge"
-											/>
-										</TooltipButton>
-										<TooltipButton
-											popupLabel={m.imported()}
-											onclick={() => handlePalTypeFilter('imported')}
-											buttonClass={getPalTypeButtonClass('imported')}
-										>
-											<img
-												src={staticIcons.importedIcon}
-												alt="Imported"
-												class="pal-element-badge"
-											/>
-										</TooltipButton>
-										<TooltipButton
-											popupLabel={m.human({ count: 2 })}
-											buttonClass={getPalTypeButtonClass('human')}
-											onclick={() => handlePalTypeFilter('human')}
-										>
-											<Icon icon="tabler:user" />
-										</TooltipButton>
-										<TooltipButton
-											popupLabel={m.predator_pals({ pals: c.pals })}
-											buttonClass={getPalTypeButtonClass('predator')}
-											onclick={() => handlePalTypeFilter('predator')}
-										>
-											<img
-												src={staticIcons.predatorIcon}
-												alt="Predator"
-												class="pal-element-badge"
-											/>
-										</TooltipButton>
-										<TooltipButton
-											popupLabel={m.oil_rig_pals({ pals: c.pals })}
-											buttonClass={getPalTypeButtonClass('oilrig')}
-											onclick={() => handlePalTypeFilter('oilrig')}
-										>
-											<img src={staticIcons.oilrigIcon} alt="Oil Rig" class="pal-element-badge" />
-										</TooltipButton>
-										<TooltipButton
-											popupLabel={m.summoned_pals({ pals: c.pals })}
-											buttonClass={getPalTypeButtonClass('summon')}
-											onclick={() => handlePalTypeFilter('summon')}
-										>
-											<img src={staticIcons.altarIcon} alt="Summoned" class="pal-element-badge" />
-										</TooltipButton>
-									</div>
-								</div>
-							</div>
-						</div>
-
-						<div>
-							<legend class="mb-2 font-bold">{m.sort_by()}</legend>
-							<div class="flex flex-wrap gap-2">
-								{#each [{ key: 'created_at', label: m.created() }, { key: 'updated_at', label: m.modified() }, { key: 'character_id', label: m.character() }, { key: 'nickname', label: m.name() }, { key: 'level', label: m.level() }, { key: 'transfer_count', label: m.transfer( { count: 2 } ) }, { key: 'clone_count', label: m.clones() }] as sortOption}
-									{@const sortIcon = getSortIcon(sortOption.key as UPSSortBy)}
-									<button
-										class={cn(
-											'btn btn-sm',
-											upsState.filters.sortBy === sortOption.key ? 'bg-secondary-500/25' : ''
-										)}
-										onclick={() => handleSort(sortOption.key as UPSSortBy)}
-									>
-										{sortOption.label}
-										<Icon icon={sortIcon} class="h-3 w-3" />
-									</button>
-								{/each}
-							</div>
-						</div>
-
-						{#if hasActiveFilters()}
-							<div class="border-surface-700/60 border-t pt-2">
-								<button
-									onclick={clearFilters}
-									class="text-primary-400 hover:text-primary-300 flex items-center gap-1 text-sm"
-								>
-									<Icon icon="tabler:x" class="h-3 w-3" />
-									{m.clear_all_entity({ entity: m.filter({ count: 2 }) })}
-								</button>
-							</div>
-						{/if}
-					</div>
-				{/snippet}
-			</Accordion.Item>
-		</Accordion>
-	</div>
+	<UPSFilters
+		bind:searchInput
+		filters={upsState.filters}
+		activeFilters={hasActiveFilters()}
+		onSearchInput={handleSearchInput}
+		onElementFilter={handleElementTypeFilter}
+		onPalTypeFilter={handlePalTypeFilter}
+		onClearElementFilters={clearElementTypeFilters}
+		onClearPalFilters={clearPalTypeFilters}
+		onSort={handleSort}
+		onClearFilters={clearFilters}
+	/>
 {/snippet}
 
 {#snippet portrait(upsPal: UPSPal)}
@@ -1133,10 +509,3 @@ import { palsData } from '$lib/data/pals.svelte';
 		</div>
 	</div>
 </div>
-
-<style>
-	.pal-element-badge {
-		width: 24px;
-		height: 24px;
-	}
-</style>
