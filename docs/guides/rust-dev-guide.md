@@ -117,7 +117,7 @@ mount.
 
 | Workflow | Runs |
 |---|---|
-| `ci.yml` | On push/PR: dependency guard for `ps-app`, wasm32 checks, unit + integration + doc tests, selected UI tests, broker tests, desktop web build, UI type-check (`bun run check`). |
+| `ci.yml` | On push/PR (not for docs-only or mod-source-only changes). Two parallel jobs. `test`: dependency guard for `ps-app`, wasm32 checks, unit + integration + doc tests. `frontend`: selected UI tests, broker tests, desktop web build, UI type-check (`bun run check`). |
 | `release.yml` | Manual: installers, standalone zips, server bundles, checksums and signatures for a release draft. |
 | `desktop-rust.yml` | Manual: Tauri desktop bundles for Windows, Linux and macOS. |
 | `docker-publish.yml` | On release (and Docker-file changes on `main`): builds and pushes the multi-arch GHCR image. |

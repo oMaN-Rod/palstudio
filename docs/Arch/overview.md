@@ -86,9 +86,10 @@ BreedingCalculator). **Never hand-edit `data/json/`** — generated.
   callers, is listed in [scripts/README.md](../../scripts/README.md).
 - `Dockerfile`: 3 stages — bun UI → cargo-chef (only `-p ps-server`) →
   debian-slim runtime. Healthcheck probes http then `-k https` (TLS-aware).
-- `.github/workflows/`: `ci.yml` (ps-app dependency guard, wasm32 checks,
-  unit/integration/doc tests, signal + broker tests, desktop web build, UI
-  type-check; no fmt or clippy step yet),
+- `.github/workflows/`: `ci.yml` (two parallel jobs: `test` = ps-app
+  dependency guard, wasm32 checks, unit/integration/doc tests; `frontend` =
+  signal + broker tests, desktop web build, UI type-check; no fmt or clippy
+  step yet),
   `desktop-rust.yml` (Tauri bundles), `release.yml` (signed manifests —
   Ed25519; private key only in CI secret), `deploy-web.yml` (Cloudflare),
   `amity.yml`, `nexus-upload.yml`, `discord.yml`.

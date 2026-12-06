@@ -1,18 +1,27 @@
 name: CI
 
+# `paths` with negations (later patterns win): docs and the C++ mod's own
+# sources skip CI (amity.yml builds the mod), but the mod's protocol
+# fixtures do not: the ps-server bridge tests include_str! them.
 on:
   push:
-    paths-ignore:
-      - "README.md"
-      - "THIRD_PARTY_NOTICES.md"
-      - "LICENSE"
-      - "docs/**"
+    paths:
+      - "**"
+      - "!README.md"
+      - "!THIRD_PARTY_NOTICES.md"
+      - "!LICENSE"
+      - "!docs/**"
+      - "!ps-amity/**"
+      - "ps-amity/fixtures/**"
   pull_request:
-    paths-ignore:
-      - "README.md"
-      - "THIRD_PARTY_NOTICES.md"
-      - "LICENSE"
-      - "docs/**"
+    paths:
+      - "**"
+      - "!README.md"
+      - "!THIRD_PARTY_NOTICES.md"
+      - "!LICENSE"
+      - "!docs/**"
+      - "!ps-amity/**"
+      - "ps-amity/fixtures/**"
 
 # Superseded PR runs are cancelled; main-branch pushes stay serialized.
 concurrency:
@@ -89,6 +98,15 @@ jobs:
 
       - name: Doc tests
         run: cargo test --workspace --doc --no-fail-fast
+
+  # Needs neither Rust nor WebKit, so it runs beside the Rust job instead of
+  # waiting for the test suites to finish.
+  frontend:
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
 
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2
