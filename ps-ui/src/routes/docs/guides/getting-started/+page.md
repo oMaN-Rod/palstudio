@@ -17,13 +17,15 @@ Welcome to **PalStudio** — a save file editor for Palworld that lets you modif
 
 ### Docker
 
-For server environments or advanced users, build and run the image from the repository:
+For server environments or advanced users, a prebuilt image is published to GHCR. Fetch the compose file and start it:
 
 ```bash
-git clone https://github.com/oMaN-Rod/palstudio.git
-cd palstudio
-docker compose up -d --build
+mkdir palstudio && cd palstudio
+curl -fsSLO https://raw.githubusercontent.com/oMaN-Rod/palworld-save-pal/main/docker-compose.yml
+docker compose up -d
 ```
+
+To serve browsers on other machines, build the image from the repository instead so your host's address is baked in (see the README's Docker section).
 
 ## Loading a Save File {.toc}
 
