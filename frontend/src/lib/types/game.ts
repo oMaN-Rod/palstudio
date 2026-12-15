@@ -939,6 +939,7 @@ export interface TechnologyDetails {
 	unlock_item_recipes: string[];
 	icon_name: string;
 	require_defeat_tower_boss: string;
+	require_defeat_ultra_tower_boss?: string;
 	require_technology: string;
 	require_research_id: string;
 	is_boss_technology: boolean;

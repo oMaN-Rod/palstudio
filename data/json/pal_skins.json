@@ -1,0 +1,252 @@
+{
+  "PinkCat_Skin001": {
+    "target": "PinkCat",
+    "icon": "t_pinkcat_skin001_icon_normal",
+    "model": "pinkcat_skin001"
+  },
+  "WeaselDragon_Skin001": {
+    "target": "WeaselDragon",
+    "icon": "t_weaseldragon_skin001_icon_normal",
+    "model": "weaseldragon_skin001"
+  },
+  "LazyDragon_Skin001": {
+    "target": "LazyDragon",
+    "icon": "t_lazydragon_skin001_icon_normal",
+    "model": "lazydragon_skin001"
+  },
+  "SkyDragon_Skin001": {
+    "target": "SkyDragon",
+    "icon": "t_skydragon_skin001_icon_normal",
+    "model": "skydragon_skin001"
+  },
+  "PlantSlime_Skin001": {
+    "target": "PlantSlime",
+    "icon": "t_plantslime_skin001_icon_normal",
+    "model": "plantslime_skin001"
+  },
+  "IceHorse_Skin001": {
+    "target": "IceHorse",
+    "icon": "t_icehorse_skin001_icon_normal",
+    "model": "icehorse_skin001"
+  },
+  "Penguin_Skin001": {
+    "target": "Penguin",
+    "icon": "t_penguin_skin001_icon_normal",
+    "model": "penguin_skin001"
+  },
+  "NegativeKoala_Skin001": {
+    "target": "NegativeKoala",
+    "icon": "t_negativekoala_skin001_icon_normal",
+    "model": "negativekoala_skin001"
+  },
+  "CatMage_Skin001": {
+    "target": "CatMage",
+    "icon": "t_catmage_skin001_icon_normal",
+    "model": "catmage_skin001"
+  },
+  "NegativeKoala_Skin002": {
+    "target": "NegativeKoala",
+    "icon": "t_negativekoala_skin002_icon_normal",
+    "model": "negativekoala_skin002"
+  },
+  "LilyQueen_Skin001": {
+    "target": "LilyQueen",
+    "icon": "t_lilyqueen_skin001_icon_normal",
+    "model": "lilyqueen_skin001"
+  },
+  "PinkCat_Skin002": {
+    "target": "PinkCat",
+    "icon": "t_pinkcat_skin002_icon_normal",
+    "model": "pinkcat_skin002"
+  },
+  "ThunderDragonMan_Skin001": {
+    "target": "ThunderDragonMan",
+    "icon": "t_thunderdragonman_skin001_icon_normal",
+    "model": "thunderdragonman_skin001"
+  },
+  "JetDragon_Skin001": {
+    "target": "JetDragon",
+    "icon": "t_jetdragon_skin001_icon_normal",
+    "model": "jetdragon_skin001"
+  },
+  "WeaselDragon_Skin002": {
+    "target": "WeaselDragon",
+    "icon": "t_weaseldragon_skin002_icon_normal",
+    "model": "weaseldragon_skin002"
+  },
+  "Anubis_Skin001": {
+    "target": "Anubis",
+    "icon": "t_anubis_skin001_icon_normal",
+    "model": "anubis_skin001"
+  },
+  "IceHorse_Skin002": {
+    "target": "IceHorse",
+    "icon": "t_icehorse_skin002_icon_normal",
+    "model": "icehorse_skin002"
+  },
+  "BlackGriffon_Skin001": {
+    "target": "BlackGriffon",
+    "icon": "t_blackgriffon_skin001_icon_normal",
+    "model": "blackgriffon_skin001"
+  },
+  "PinkCat_Skin003": {
+    "target": "PinkCat",
+    "icon": "t_pinkcat_skin003_icon_normal",
+    "model": "pinkcat_skin003"
+  },
+  "KendoFrog_Skin001": {
+    "target": "KendoFrog",
+    "icon": "t_kendofrog_skin001_icon_normal",
+    "model": "kendofrog_skin001"
+  },
+  "WeaselDragon_Fire_Skin002": {
+    "target": "WeaselDragon_Fire",
+    "icon": "t_weaseldragon_fire_skin002_icon_normal",
+    "model": "weaseldragon_fire_skin002"
+  },
+  "PinkCat_Skin004": {
+    "target": "PinkCat",
+    "icon": "t_pinkcat_skin004_icon_normal",
+    "model": "pinkcat_skin004"
+  },
+  "WeaselDragon_Skin003": {
+    "target": "WeaselDragon",
+    "icon": "t_weaseldragon_skin003_icon_normal",
+    "model": "weaseldragon_skin003"
+  },
+  "WeaselDragon_Fire_Skin003": {
+    "target": "WeaselDragon_Fire",
+    "icon": "t_weaseldragon_fire_skin003_icon_normal",
+    "model": "weaseldragon_fire_skin003"
+  },
+  "LilyQueen_Skin002": {
+    "target": "LilyQueen",
+    "icon": "t_lilyqueen_skin002_icon_normal",
+    "model": "lilyqueen_skin002"
+  },
+  "LilyQueen_Dark_Skin002": {
+    "target": "LilyQueen_Dark",
+    "icon": "t_lilyqueen_dark_skin002_icon_normal",
+    "model": "lilyqueen_ice_skin002"
+  },
+  "WeaselDragon_Skin004": {
+    "target": "WeaselDragon",
+    "icon": "t_weaseldragon_skin004_icon_normal",
+    "model": "weaseldragon_skin004"
+  },
+  "GrassBoss_Skin001": {
+    "target": "GrassBoss",
+    "icon": "t_human_grassboss_skin001_icon_normal",
+    "model": "grassboss_skin001"
+  },
+  "GYM_ElecPanda_Otomo_Skin001": {
+    "target": "GYM_ElecPanda_Otomo",
+    "icon": "t_human_gym_elecpanda_otomo_skin001_icon_normal",
+    "model": "grassboss_skin001"
+  },
+  "ClownRabbit_Skin001": {
+    "target": "ClownRabbit",
+    "icon": "t_clownrabbit_skin001_icon_normal",
+    "model": "clownrabbit_skin001"
+  },
+  "GhostDragon_Skin001": {
+    "target": "GhostDragon",
+    "icon": "t_ghostdragon_skin001_icon_normal",
+    "model": "ghostdragon_skin001"
+  },
+  "GhostDragon_Fire_Skin001": {
+    "target": "GhostDragon_Fire",
+    "icon": "t_ghostdragon_fire_skin001_icon_normal",
+    "model": "ghostdragon_fire_skin001"
+  },
+  "GrassGolem_Skin001": {
+    "target": "GrassGolem",
+    "icon": "t_grassgolem_skin001_icon_normal",
+    "model": "grassgolem_skin001"
+  },
+  "GrassGolem_Dark_Skin001": {
+    "target": "GrassGolem_Dark",
+    "icon": "t_grassgolem_dark_skin001_icon_normal",
+    "model": "grassgolem_dark_skin001"
+  },
+  "PandaGirl_Skin001": {
+    "target": "PandaGirl",
+    "icon": "t_pandagirl_skin001_icon_normal",
+    "model": "pandagirl_skin001"
+  },
+  "SamuraiDog_Skin001": {
+    "target": "SamuraiDog",
+    "icon": "t_samuraidog_skin001_icon_normal",
+    "model": "samuraidog_skin001"
+  },
+  "Sekhmet_Skin001": {
+    "target": "Sekhmet",
+    "icon": "t_sekhmet_skin001_icon_normal",
+    "model": "sekhmet_skin001"
+  },
+  "ThunderFluffyBird_Skin001": {
+    "target": "ThunderFluffyBird",
+    "icon": "t_thunderfluffybird_skin001_icon_normal",
+    "model": "thunderfluffybird_skin001"
+  },
+  "DreamDemon_Skin001": {
+    "target": "DreamDemon",
+    "icon": "t_dreamdemon_skin001_icon_normal",
+    "model": "dreamdemon_skin001"
+  },
+  "GhostBlackCat_Skin001": {
+    "target": "GhostBlackCat",
+    "icon": "t_ghostblackcat_skin001_icon_normal",
+    "model": "ghostblackcat_skin001"
+  },
+  "LeafMomonga_Skin001": {
+    "target": "LeafMomonga",
+    "icon": "t_leafmomonga_skin001_icon_normal",
+    "model": "leafmomonga_skin001"
+  },
+  "PurpleSpider_Skin001": {
+    "target": "PurpleSpider",
+    "icon": "t_purplespider_skin001_icon_normal",
+    "model": "purplespider_skin001"
+  },
+  "Sheepball_Skin002": {
+    "target": "SheepBall",
+    "icon": "t_sheepbal_skin002l_icon_normal",
+    "model": "sheepball_skin002"
+  },
+  "WingGolem_Skin001": {
+    "target": "WingGolem",
+    "icon": "t_winggolem_skin001_icon_normal",
+    "model": "winggolem_skin001"
+  },
+  "WingGolem_Fire_Skin001": {
+    "target": "WingGolem_Fire",
+    "icon": "t_winggolem_fire_skin001_icon_normal",
+    "model": "winggolem_fire_skin001"
+  },
+  "Mutant_Skin001": {
+    "target": "Mutant",
+    "icon": "t_mutant_skin001_icon_normal",
+    "model": "mutant_skin001"
+  },
+  "GYM_LilyQueen_Otomo_Skin001": {
+    "target": "GYM_LilyQueen_otomo",
+    "icon": "t_human_gym_lilyqueen_otomo_skin001_icon_normal",
+    "model": "lilyqueen_skin001"
+  },
+  "GYM_LilyQueen_Otomo_Skin002": {
+    "target": "GYM_LilyQueen_otomo",
+    "icon": "t_human_gym_lilyqueen_otomo_skin002_icon_normal",
+    "model": "lilyqueen_skin002"
+  },
+  "GYM_BlackGriffon_Otomo_Skin001": {
+    "target": "GYM_BlackGriffon_otomo",
+    "icon": "t_human_gym_blackgriffon_otomo_skin001_icon_normal",
+    "model": "blackgriffon_skin001"
+  },
+  "GYM_ThunderDragonMan_Otomo_Skin001": {
+    "target": "GYM_ThunderDragonMan_otomo",
+    "icon": "t_human_gym_thunderdragonman_otomo_skin001_icon_normal",
+    "model": "thunderdragonman_skin001"
+  }
+}

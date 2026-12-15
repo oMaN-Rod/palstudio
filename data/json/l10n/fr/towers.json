@@ -11,16 +11,31 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "Tour du Syndicat de Rayne"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "？？？"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "Tour du clan des Fleurs lunaires"
   },
   "BOSS_BATTLE_NAME_SnowBoss": {
-    "localized_name": "Tour de l’Unité de recherche génétique"
+    "localized_name": "Tour de l'Unité de recherche génétique"
   },
   "BOSS_BATTLE_NAME_SorajimaBoss": {
-    "localized_name": "Tour de l’Alliance Azurée"
+    "localized_name": "Tour de l'Alliance azurée"
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
-    "localized_name": "Tour du Paradis Déchu"
+    "localized_name": "Tour du Paradis déchu"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "？？？"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "Source de la brume corrosive"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "Source des spores phosphorescentes"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "Laboratoire interdit"
   }
 }

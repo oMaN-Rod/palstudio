@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "Rayne Syndicate Tower"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "？？？"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "Moonflower Tower"
   },
@@ -22,5 +25,17 @@
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "Feybreak Tower"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "？？？"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "Rotmist Root"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "Shinespore Root"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "Forbidden Laboratory"
   }
 }

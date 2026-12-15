@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Creeping Bubbles",
-    "description": "Panthalus's exclusive skill. Generates a multitude of bubbles around the enemy to surround and attack them."
+    "description": "Panthalus's exclusive skill. Generates a multitude of bubbles that surround the enemy. The bubbles converge toward the center and then explode."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Apex Creeping Bubbles",
+    "description": "[Apex] Panthalus' exclusive skill. Generates a multitude of bubbles that surround the enemy. The bubbles converge toward the center and then explode violently."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Crosswind",
@@ -133,7 +137,7 @@
   },
   "EPalWazaID::FireSeed": {
     "localized_name": "Spirit Fire",
-    "description": "Shoots fireballs towards an enemy. The fireballs explode after a short distance, generating smaller fireballs that spread forward."
+    "description": "Shoots a fireball toward an enemy. The fireball explodes after a short distance, generating smaller fireballs that spread forward."
   },
   "EPalWazaID::FlameFunnel": {
     "localized_name": "Flame Funnel",
@@ -449,7 +453,7 @@
   },
   "EPalWazaID::Unique_Anubis_GroundPunch": {
     "localized_name": "Ground Smash",
-    "description": "Anubis' exclusive skill. Leaps high into the air and strikes a punch to the ground, causing a shockwave that deals damge over a wide area."
+    "description": "Anubis' exclusive skill. Leaps high into the air and strikes a punch to the ground, causing a shockwave that deals damage over a wide area."
   },
   "EPalWazaID::Unique_Anubis_LowRoundKick": {
     "localized_name": "Spinning Roundhouse",
@@ -469,7 +473,7 @@
   },
   "EPalWazaID::Unique_BirdDragon_FireBreath": {
     "localized_name": "Flame Breath",
-    "description": "Vanwyrms exclusive skill. Advances while breathing fire from its mouth."
+    "description": "Vanwyrm's exclusive skill. Advances while breathing fire from its mouth."
   },
   "EPalWazaID::Unique_BirdDragon_Ice_IceBreath": {
     "localized_name": "Tempest Blizzard",
@@ -481,7 +485,7 @@
   },
   "EPalWazaID::Unique_BlackGriffon_TackleLaser": {
     "localized_name": "Divine Disaster",
-    "description": "Charges forward, generating orbs of light that automatically target enemies and unleash a barrage of lasers."
+    "description": "Shadowbeak's exclusive skill. Charges forward, generating orbs of light that automatically target enemies and unleash a barrage of lasers."
   },
   "EPalWazaID::Unique_BlackGriffon_TackleLaser2": {
     "localized_name": "Divine Disaster II",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Cube Press",
-    "description": "Tetroise 's exclusive skill. Leaps into the air and crushes enemies with its massive weight."
+    "description": "Tetroise's exclusive skill. Leaps into the air and crushes enemies with its massive weight."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Holy Press",
@@ -645,7 +649,7 @@
   },
   "EPalWazaID::Unique_FengyunDeeper_Electric_ThunderTempest": {
     "localized_name": "Thunder Tempest",
-    "description": "Charges forward while manipulating the atmosphere and enveloping itself in thunderclouds."
+    "description": "Fenglope Lux's exclusive skill. Charges forward while manipulating the atmosphere and enveloping itself in thunderclouds."
   },
   "EPalWazaID::Unique_FireKirin_Dark_DarkTossin": {
     "localized_name": "Dark Charge",
@@ -675,13 +679,17 @@
     "localized_name": "Poison Promenade",
     "description": "Dandilord's exclusive skill. Charges forward while sliding along the ground, spraying corrosive mist. The mist remains in the area for a limited time."
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Defender's Spear",
+    "description": "Attacks an enemy with a spear. A unique spear technique Lily honed to protect Pals."
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Fierce Fang",
-    "description": "Swiftly leaps at an enemy and bites into them."
+    "description": "Quickly lunges at the enemy and bites to deal damage."
   },
   "EPalWazaID::Unique_Garm_BiteV2": {
     "localized_name": "Double Fang",
-    "description": "Launches a rapid succession of bites at the enemy."
+    "description": "Bites rapidly in succession to attack enemies."
   },
   "EPalWazaID::Unique_GhostAnglerfish_Fire_SweepBait_Fire": {
     "localized_name": "Scorching Lantern Sweep",
@@ -725,15 +733,15 @@
   },
   "EPalWazaID::Unique_GrassGolem_ArmCannon": {
     "localized_name": "Root Cannon",
-    "description": "Dualiths exclusive skill. Fires a Grass-elemental energy projectile from its arm. Upon impact, the blast transforms into persistent roots that track and pierce the enemy from below."
+    "description": "Dualith's exclusive skill. Fires a Grass-elemental energy projectile from its arm. Upon impact, the blast transforms into persistent roots that track and pierce the enemy from below."
   },
   "EPalWazaID::Unique_GrassGolem_Dark_DarkArmCannon": {
     "localized_name": "Dark Root",
-    "description": "Dualith Nocts exclusive skill. Fires a Dark-elemental energy projectile from its arm. Upon impact, the blast transforms into persistent roots that track and pierce the enemy from below."
+    "description": "Dualith Noct's exclusive skill. Fires a Dark-elemental energy projectile from its arm. Upon impact, the blast transforms into persistent roots that track and pierce the enemy from below."
   },
   "EPalWazaID::Unique_GrassGolem_RocketPunch": {
     "localized_name": "Rocket Arm",
-    "description": "Dualiths exclusive skill. Detaches its left arm to sweep enemies, then launches its right arm."
+    "description": "Dualith's exclusive skill. Detaches its left arm to sweep enemies, then launches its right arm."
   },
   "EPalWazaID::Unique_GrassMinotaur_BullRush": {
     "localized_name": "Raging Bull Rush",
@@ -821,7 +829,7 @@
   },
   "EPalWazaID::Unique_JetDragon_JumpBeam": {
     "localized_name": "Beam Comet",
-    "description": "Jetragon's exclusive skill. Illuminates its wings and fires innumerable beams as it flies towards the enemy. The beams explode on impact."
+    "description": "Jetragon's exclusive skill. Illuminates its wings and fires innumerable beams that fly towards the enemy. The beams explode on impact."
   },
   "EPalWazaID::Unique_KingAlpaca_BodyPress": {
     "localized_name": "Kingly Slam",
@@ -843,25 +851,49 @@
     "localized_name": "Aqua Blade",
     "description": "Panthalus's exclusive skill. Launches sharp water blades at enemies."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Apex Aqua Blade",
+    "description": "[Apex] Panthalus' exclusive skill. Launches three sharp water blades at the enemy in quick succession."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Aqua Tornado",
     "description": "Panthalus's exclusive skill. Soars into the sky and generates multiple massive tornadoes that slowly track enemies."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Apex Aqua Tornado",
+    "description": "[Apex] Panthalus' exclusive skill. Generates multiple massive tornadoes that slowly track enemies."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "Grand Breach",
     "description": "Panthalus's exclusive skill. Dives underwater and leaps out after a short delay. The momentum of the leap creates ripples that damage the surrounding area."
   },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Apex Grand Breach",
+    "description": "[Apex] Panthalus' exclusive skill. Dives underwater and leaps out after a short delay. The momentum of the leap creates ripples that damage the surrounding area."
+  },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Bubble Rain",
     "description": "Panthalus's exclusive skill. Fires a large cluster of homing bubbles that remain in place upon landing. Bubbles burst and deal damage upon contact or after several seconds."
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Apex Bubble Rain",
+    "description": "[Apex] Panthalus' exclusive skill. Fires a large cluster of homing bubbles that remain in place upon landing. Bubbles burst and deal damage upon contact or after several seconds."
   },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Maelstrom",
     "description": "Panthalus's exclusive skill. Creates a vortex around the enemy. The vortex pulls targets toward its center while shrinking, ending in a high-pressure water pillar explosion."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Apex Maelstrom",
+    "description": "[Apex] Panthalus' exclusive skill. Creates a vortex around the enemy. The vortex pulls targets toward its center while shrinking, ending in a high-pressure water pillar explosion."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Tidal Charge",
     "description": "Panthalus's exclusive skill. Slams the body into the enemy, generating a massive wave on impact."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Apex Tidal Charge",
+    "description": "[Apex] Panthalus' exclusive skill. Slams the body into the enemy, generating a massive wave on impact."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Ice Gale Strike",
@@ -937,7 +969,7 @@
   },
   "EPalWazaID::Unique_MysteryMask_LifeSteal": {
     "localized_name": "Soul Drain",
-    "description": "Omasculs exclusive skill. Suddenly appears near the enemy, firmly restraining them with its arms, and absorbs the HP of the restrained enemy."
+    "description": "Omascul's exclusive skill. Suddenly appears near the enemy, firmly restraining them with its arms, and absorbs Health of the restrained enemy."
   },
   "EPalWazaID::Unique_NaughtyCat_CatPress": {
     "localized_name": "Cat Press",
@@ -977,7 +1009,7 @@
   },
   "EPalWazaID::Unique_PandaGirl_RapidKick": {
     "localized_name": "Rapid Kick",
-    "description": "Leafan's exclusive skill. Rapidly delivers a series of consecutive roundhouse kicks, finishing with an engery blast."
+    "description": "Leafan's exclusive skill. Rapidly delivers a series of consecutive roundhouse kicks, finishing with an energy blast."
   },
   "EPalWazaID::Unique_PinkCat_CatPunch": {
     "localized_name": "Punch Flurry",
@@ -1039,6 +1071,10 @@
     "localized_name": "Splash Tackle",
     "description": "Broncherry Aqua's exclusive skill. Turns sideways before tackling enemies in front of it, sending them flying with a burst of water."
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Moonflower Dance",
+    "description": "Attacks an enemy with a sword. The bladework is reminiscent of dance, like cherry blossoms twirling on the breeze."
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Fierce Fang (Ground)",
     "description": "Quickly lunges at the enemy and bites to deal damage."
@@ -1053,7 +1089,7 @@
   },
   "EPalWazaID::Unique_ScorpionMan_Erectric_UpperThunder": {
     "localized_name": "Thunder Uppercut",
-    "description": "ScorpionMan_Erectric's exclusive skill. Uses superconductivity to closes the distance to the enemy at high speed, then swings its pincers upward with full force."
+    "description": "Prixter Lux's exclusive skill. Uses superconductivity to closes the distance to the enemy at high speed, then swings its pincers upward with full force."
   },
   "EPalWazaID::Unique_ScorpionMan_Uppercut": {
     "localized_name": "Upper Smash",
@@ -1061,11 +1097,11 @@
   },
   "EPalWazaID::Unique_Sekhmet_RollingScratch": {
     "localized_name": "Rolling Scratch",
-    "description": "Sekhmets exclusive skill. Spins forward to quickly close the distance and scratch the enemy."
+    "description": "Sekhmet's exclusive skill. Spins forward to quickly close the distance and scratch the enemy."
   },
   "EPalWazaID::Unique_Sekhmet_SomersaultScratch": {
     "localized_name": "Somersault Scratch",
-    "description": "Sekhmets exclusive skill. Scratches the enemy while performing a backward somersault to create distance."
+    "description": "Sekhmet's exclusive skill. Scratches the enemy while performing a backward somersault to create distance."
   },
   "EPalWazaID::Unique_SheepBall_Roll": {
     "localized_name": "Roly Poly",
@@ -1073,7 +1109,7 @@
   },
   "EPalWazaID::Unique_SifuDog_Counter": {
     "localized_name": "Wholehearted Stance",
-    "description": "Dogen's exclusive skill. Adopts an aiki stance. While in this stance, nulify any incoming attack, instantly close in on the enemy, and counter with a full-forced palm strike."
+    "description": "Dogen's exclusive skill. Adopts an aiki stance. While in this stance, nullify any incoming attack, instantly close in on the enemy, and counter with a full-forced palm strike."
   },
   "EPalWazaID::Unique_SnakeGirl_SnakeShot": {
     "localized_name": "Poison Scatter",
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "Needle Spear",
     "description": "Beegarde's exclusive skill. Charges at the enemy at high speed, delivering a final thrust with a spear."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Azure Dracofist",
+    "description": "Attacks an enemy with a flurry of fists. The fluid blows delivered in succession can even shatter boulders."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Trigger Happy",
@@ -1155,6 +1195,10 @@
     "localized_name": "Slither Slam",
     "description": "Jormuntide's exclusive skill. Letting out a roar, it charges toward the enemy, twisting its water-covered body as it advances."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Ice-Shattering Hammer",
+    "description": "Attacks an enemy with a large hammer. Mercilessly crushes opponents with a mighty swing."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Frost Burst",
     "description": "Reptyro Cryst's exclusive skill. Raises its front legs and slams them into the ground, causing a frozen blast under its enemies. It simultaneously bombards them with snow balls from above."
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "Ground Cutter",
     "description": "Knocklem's exclusive skill. Takes a big swing and throws the ring from its back. The ring flies in a circular trajectory."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Eclipse",
+    "description": "Astralym's exclusive skill. Only usable while being boosted by Partner Skill. Releases an ultra-powered beam from a rotating ring. The ring rotates a full 360° while firing, destroying everything in its path. Moving the camera up or down will adjust the beam's angle."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Arc Pulsar",
+    "description": "Astralym's exclusive skill. Only usable while being boosted by Partner Skill. Flings out a rapidly spinning ring that slices enemies to ribbons. Repeats three times."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Hyper Blazar",
+    "description": "Astralym's exclusive skill. Leans forward and gathers power to then release as a high-output energy blast."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Cascade Shower",
+    "description": "Astralym's exclusive skill. Fires multiple light bullets into the sky to rain down on enemies. Fires more light bullets when boosted by Partner Skill."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Earthgrazer",
+    "description": "Astralym's exclusive skill. Fires multiple light bullets straight ahead that chase down enemies. Fires more light bullets when boosted by Partner Skill."
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Ocular Rush",

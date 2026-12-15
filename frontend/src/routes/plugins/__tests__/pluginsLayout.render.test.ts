@@ -11,7 +11,7 @@ const { pageState, goto } = vi.hoisted(() => ({
 vi.mock('$app/state', () => ({ page: pageState }));
 vi.mock('$app/navigation', () => ({ goto, beforeNavigate: vi.fn() }));
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/plugins.svelte', () => ({
 	pluginsData: { plugins: [], list: vi.fn().mockResolvedValue(undefined) }
 }));
 vi.mock('$lib/plugins/pluginEditor.svelte', () => ({ pluginEditor: { dirty: false } }));

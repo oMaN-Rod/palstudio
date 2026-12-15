@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Marsz baniek",
-    "description": "Umiejętność wyłączna dla: Panthalus. Wytwarza wokół przeciwnika chmarę baniek, które osaczają go i atakują ze wszystkich stron."
+    "description": "Umiejętność wyłączna dla: Panthalus. Wytwarza wokół przeciwnika mnóstwo baniek, które otaczają go, a następnie zbiegają się ku środkowi i eksplodują."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Marsz baniek ultra",
+    "description": "Wzmocniona umiejętność wyłączna dla: Panthalus. Wytwarza wokół przeciwnika mnóstwo baniek, które otaczają go, a następnie zbiegają się ku środkowi i wywołują potężną eksplozję."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Krzyżowy podmuch",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Kamienne zmiażdżenie",
-    "description": "Umiejętność wyłączna dla: Tetroise . Wybija się wysoko w górę, by z impetem zmiażdżyć przeciwników swoją przytłaczającą masą."
+    "description": "Umiejętność wyłączna dla: Tetroise. Wybija się wysoko w górę, by z impetem zmiażdżyć przeciwników swoją przytłaczającą masą."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Święte przygniecenie",
@@ -674,6 +678,10 @@
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
     "localized_name": "Trująca promenada",
     "description": "Umiejętność wyłączna dla: Dandilord. Mknie w niskim ślizgu, rozpylając za sobą żrącą mgłę, która przez pewien czas unosi się nad ziemią."
+  },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Opiekuńcza włócznia",
+    "description": "Atakuje wrogów włócznią. Technika walki włócznią, którą Lily samodzielnie doskonaliła, by chronić Pale."
   },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Zaciekły kieł",
@@ -843,25 +851,49 @@
     "localized_name": "Morskie ostrze",
     "description": "Umiejętność wyłączna dla: Panthalus. Wystrzeliwuje tnące wodne ostrza w stronę przeciwników."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Morskie ostrze ultra",
+    "description": "Wzmocniona umiejętność wyłączna dla: Panthalus. Atakuje, wystrzeliwując trzy ostre wodne ostrza jedno po drugim."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Wodne tornado",
-    "description": "Umiejętność wyłączna dla: Panthalus. Wzbija się w niebo, by wywołać potężne tornada, które powoli śledzą przeciwników."
+    "description": "Umiejętność wyłączna dla: Panthalus. Tworzy kilka ogromnych tornad, które powoli podążają za przeciwnikiem."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Wodne tornado ultra",
+    "description": "Wzmocniona umiejętność wyłączna dla: Panthalus. Tworzy kilka ogromnych tornad, które powoli podążają za przeciwnikiem."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "Potężne wynurzenie",
-    "description": "Umiejętność wyłączna dla: Panthalus. Zanurza się pod wodę, by po chwili wyskoczyć z ogromną siłą. Impet wyskoku tworzy fale rozchodzące się po okolicy."
+    "description": "Umiejętność wyłączna dla: Panthalus. Nurkuje pod wodę, a po chwili wyskakuje wysoko w powietrze. Impet wyskoku tworzy fale rozchodzące się po okolicy."
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Potężne wynurzenie ultra",
+    "description": "Wzmocniona umiejętność wyłączna dla: Panthalus. Zanurza się pod wodę, by po chwili wyskoczyć z ogromną siłą. Impet wyskoku tworzy fale rozchodzące się po okolicy."
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Deszcz baniek",
     "description": "Umiejętność wyłączna dla: Panthalus. Wystrzeliwuje dużą chmurę naprowadzanych baniek, które po uderzeniu pozostają w miejscu. Bańki pękają przy kontakcie lub po kilku sekundach, raniąc pobliskich wrogów."
   },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Deszcz baniek ultra",
+    "description": "Wzmocniona umiejętność wyłączna dla: Panthalus. Wystrzeliwuje dużą chmurę naprowadzanych baniek, które po uderzeniu pozostają w miejscu. Bańki pękają po dotknięciu lub po kilku sekundach, zadając obrażenia."
+  },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Maelstrom",
     "description": "Umiejętność wyłączna dla: Panthalus. Wytwarza wokół przeciwnika wir, który wciąga cele do środka, a następnie eksploduje potężnym słupem wody."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Maelstrom ultra",
+    "description": "Wzmocniona umiejętność wyłączna dla: Panthalus. Wytwarza wokół przeciwnika wir, który wciąga cele do środka, a na koniec eksploduje, wzbijając słup wody."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Szarża przypływu",
     "description": "Umiejętność wyłączna dla: Panthalus. Uderza całym ciałem w przeciwnika, wywołując przy zderzeniu potężną falę."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Szarża przypływu ultra",
+    "description": "Wzmocniona umiejętność wyłączna dla: Panthalus. Uderza całym ciałem w przeciwnika, wywołując przy zderzeniu potężną falę."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Uderzenie lodowego wichru",
@@ -1013,11 +1045,11 @@
   },
   "EPalWazaID::Unique_RockBeast_Ice_IceHorn": {
     "localized_name": "Lodowa eksplozja rogu",
-    "description": "Umiejętność wyłączna dla: Kuprok Cryst. Ryje rogiem w ziemi, po czym wykonuje zamach, by cisnąć w stronę wrogów śnieżną bryłą."
+    "description": "Umiejętność wyłączna dla: Pierdon Cryst. Ryje rogiem w ziemi, po czym wykonuje zamach, by cisnąć w stronę wrogów śnieżną bryłą."
   },
   "EPalWazaID::Unique_RockBeast_RockHorn": {
     "localized_name": "Eksplozja rogu",
-    "description": "Umiejętność wyłączna dla: Kuprok. Ryje rogiem w ziemi, po czym wykonuje zamach, by cisnąć w stronę wrogów skalnym pociskiem."
+    "description": "Umiejętność wyłączna dla: Pierdon. Ryje rogiem w ziemi, po czym wykonuje zamach, by cisnąć w stronę wrogów skalnym pociskiem."
   },
   "EPalWazaID::Unique_Ronin_Iai": {
     "localized_name": "Iaigiri",
@@ -1038,6 +1070,10 @@
   "EPalWazaID::Unique_SakuraSaurus_Water_SplashTackle": {
     "localized_name": "Wodny taran",
     "description": "Umiejętność wyłączna dla Broncherry Aqua. Ustawia się bokiem i szarżuje do przodu, odrzucając wroga wśród rozprysku wody."
+  },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Taniec księżycowego kwiatu",
+    "description": "Atakuje wrogów kataną. Władanie kataną przypomina taniec kwiatów wiśni na wietrze."
   },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Zaciekły kieł (ziemny)",
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "Szarża igłą",
     "description": "Umiejętność wyłączna dla Beegarde. Szarżuje na wroga z zawrotną prędkością, zadając końcowe pchnięcie włócznią."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Pięść lazurowego smoka",
+    "description": "Atakuje wrogów pięściami. Ciosy wyprowadzane płynnymi ruchami są w stanie skruszyć nawet skałę."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Maniak spustowy",
@@ -1155,6 +1195,10 @@
     "localized_name": "Pełznące uderzenie",
     "description": "Umiejętność wyłączna dla Jormuntide. Wydając ryk, szarżuje w stronę wroga, wyginając swoje mokre ciało w wirującym ataku."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Lodokruszyciel",
+    "description": "Atakuje wrogów wielkim młotem. Potężnym zamachem bezlitośnie miażdży przeciwników."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Mroźny wybuch",
     "description": "Umiejętność wyłączna dla Reptyro Cryst. Unosi przednie łapy i uderza nimi w ziemię, wywołując lodowy wybuch pod wrogami. Jednocześnie bombarduje ich śnieżnymi kulami z powietrza."
@@ -1219,6 +1263,26 @@
     "localized_name": "Tnący pierścień",
     "description": "Umiejętność wyłączna dla Knocklema. Wykonuje potężny zamach i wyrzuca pierścień z pleców. Pierścień lecąc, zatacza krąg."
   },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Zaćmienie",
+    "description": "Umiejętność wyłączna dla: Astralym. Można jej użyć tylko podczas wzmocnienia przez Umiejętność Partnera. Wystrzeliwuje niezwykle potężny promień z obracającego się pierścienia. Pierścień obraca się o 360°, nie przerywając emisji promienia, niszcząc wszystko dookoła. Kąt promienia można zmieniać, poruszając kamerą w górę i w dół."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Tnący pulsar",
+    "description": "Umiejętność wyłączna dla: Astralym. Można jej użyć tylko podczas wzmocnienia przez Umiejętność Partnera. Wystrzeliwuje szybko wirujący pierścień, który tnie przeciwników. Powtarza ten atak trzykrotnie."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Hiperwiązka",
+    "description": "Umiejętność wyłączna dla: Astralym. Pochyla się do przodu, gromadząc energię, po czym wystrzeliwuje potężne działo energetyczne."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Kaskadowa ulewa",
+    "description": "Umiejętność wyłączna dla: Astralym. Wystrzeliwuje w niebo kilka świetlnych pocisków, które spadają na przeciwnika. Podczas wzmocnienia przez Umiejętność Partnera liczba wystrzeliwanych pocisków zwiększa się."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Ziemny ostrzał",
+    "description": "Umiejętność wyłączna dla: Astralym. Wystrzeliwuje przed siebie kilka świetlnych pocisków, które naprowadzają się na przeciwnika. Podczas wzmocnienia przez Umiejętność Partnera liczba wystrzeliwanych pocisków zwiększa się."
+  },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Szarża okiem",
     "description": "Umiejętność wyłączna dla: Demoniczne oko. Szarżuje w stronę wroga. Odbija się po uderzeniu w ziemię lub ścianę."
@@ -1265,7 +1329,7 @@
   },
   "EPalWazaID::Unique_Yakushima_SummonServant": {
     "localized_name": "Przywołanie sługi",
-    "description": "Umiejętność wyłączna dla: Oko Cthulhu. Przywołuje czterech sługów, którzy szarżują na wrogów, zadając obrażenia przy zderzeniu. Znikają po trafieniu przez przeciwnika lub upływie określonego czasu."
+    "description": "Umiejętność wyłączna dla: Oko Cthulhu. Przywołuje cztery sługi, które szarżują na wrogów, zadając obrażenia przy zderzeniu. Znikają po trafieniu przez przeciwnika lub po upływie określonego czasu."
   },
   "EPalWazaID::Unique_Yeti_Grass_GrassBall": {
     "localized_name": "Trawiasta kula",

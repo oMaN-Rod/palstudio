@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "Rayne Örgütü Kulesi"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "???"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "Ay Goncası Kulesi"
   },
@@ -18,9 +21,21 @@
     "localized_name": "PAL Genetik Araştırma Birimi Kulesi"
   },
   "BOSS_BATTLE_NAME_SorajimaBoss": {
-    "localized_name": "Müttefiklik Kulesi"
+    "localized_name": "Ahit Kulesi"
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "Feybreak Kulesi"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "???"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "Çürütücü Sisin Kaynağı"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "Fosforlu Sporların Kaynağı"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "Yasaklı Araştırma Laboratuvarı"
   }
 }

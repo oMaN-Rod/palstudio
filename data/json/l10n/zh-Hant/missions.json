@@ -21,7 +21,7 @@
   },
   "Main_BuildWorkbench": {
     "localized_name": "設置工作台",
-    "description": "收集木材，設置工作台： 這座島嶼資源豐富，可以找到各種木材、石材等等。 我們攜帶的物資有限，所以為了滿足長期調查的要求，自然要就地取材、加以利用。 首先，地上可以撿到木材，也可以攻擊生長在附近的樹木來收集木材。 之後，一旦找到足夠寬闊並能確保安全的土地， 應就地規劃並設置工作台。"
+    "description": "確保木材與設置工作台： 這座島富含木材、石材等各種資源。 為了在節省有限物資的同時進行長期調查，沒有理由不好好利用。 首先是木材。撿拾掉在地上的木材，或攻擊附近生長的樹木收集木材。 之後，如果找到空間足夠又能確保安全的土地， 應該就地規劃工作台的位置，並實際設置工作台。"
   },
   "Main_Capture30Pal": {
     "localized_name": "捕獲30隻任意帕魯",
@@ -37,7 +37,7 @@
   },
   "Main_CaptureSheepBall": {
     "localized_name": "最弱小的帕魯",
-    "description": "利用SheepBall： SheepBall戰鬥力很低，非常容易捕獲。牠們靈巧的雙手可以協助完成各種原本只有人類能勝任的工作。 作為壯大據點的第一批夥伴，牠們必將成為可靠的幫手。 此外，SheepBall還能提供羊毛、棉悠悠羊肉等生活中必需的材料。 先捕捉一些這種帕魯，之後擴張據點也會順利很多。"
+    "description": "活用SheepBall： SheepBall戰鬥力很低，非常容易捕獲。 牠們靈巧的雙手可以幫忙處理各種原本需由人類完成的手工作業。 作為壯大據點的第一批夥伴，牠們將成為可靠的幫手。 此外，還能從SheepBall身上取得羊毛、棉悠悠羊肉等生活中必需的材料。 先捕捉一些這種帕魯，擴張據點時會更加順利。"
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "最弱小的帕魯",
@@ -45,7 +45,7 @@
   },
   "Main_CatchPal": {
     "localized_name": "捕獲帕魯",
-    "description": "製作帕魯球並捕獲帕魯： 你可能已經發現了，這座島上棲息著大量的未知生物。 我們調查發現，這些統稱為「帕魯」的生物生態習性豐富，並且擁有較高的智力， 能為我們的調查行動帶來很大幫助。 帕魯可以使用「帕魯球」來捕獲。 雖然不太清楚個中原理……一般在被捕獲之後，帕魯就會聽從人的命令。 開啟選單中的科技頁面，查看帕魯球的製作方法後， 去收集帕魯礦碎片來製作。 這種神秘碎片會發出藍色的光，似乎能從常形成在水邊的礦石中取得。 之後利用初階工作台做出帕魯球，就可以去捕捉帕魯了。 捕獲前盡可能削弱捕獲對象的體力，就能提升成功率。 另外，大多數帕魯都會反擊，因此在裝備不全的情況下，最好先從戰鬥力較弱的小型帕魯開始捕捉。"
+    "description": "製作帕魯球與捕獲帕魯： 你可能已經注意到了，這座島上棲息著大量未知生物。 我們調查發現，這些被稱為「帕魯」的生物生態習性豐富且擁有較高的智力， 能為我們的調查行動帶來很大幫助。 帕魯可以使用名為「帕魯球」的道具捕獲。 雖然原理不明……但被捕獲的帕魯基本上就會聽從人類的命令。 從選單開啟科技介面，確認帕魯球的製作方法後， 取得作為材料的帕魯礦碎片。 這種泛著藍光的神奇碎片，似乎可以從常形成於水邊的礦石中取得。 之後在初階工作台製作帕魯球，就完成捕獲的準備了。 捕獲前盡量先削減目標的體力，就能降低牠的抵抗程度，提高成功率。 另外，多數帕魯都會反擊，在裝備尚未齊全時，最好先以戰鬥力較弱的小型帕魯為目標。"
   },
   "Main_CollectCrystal": {
     "localized_name": "帕魯礦",
@@ -53,7 +53,7 @@
   },
   "Main_CollectKeySpheres": {
     "localized_name": "收集密鑰球",
-    "description": "根據佐伊的情報，這群島上一共有八座高塔，每一座各封印著一個密鑰球。 集齊所有密鑰球的話，說不定能知道點什麼。"
+    "description": "根據佐伊的情報，群島上一共有八座高塔，每一座各封印著一顆密鑰球。 集齊所有密鑰球的話，說不定能知道點什麼。"
   },
   "Main_CraftMealPouch": {
     "localized_name": "飢餓是最危險的敵人",
@@ -61,7 +61,7 @@
   },
   "Main_CraftPalGear": {
     "localized_name": "製作帕魯裝備",
-    "description": "小村落的村長建議你，如果想了解帕洛斯群島的歷史， 可以去拜訪盜獵集團團長的獨生女「佐伊」。 但首先應該按照村長所說，捕捉火絨狐並製作「帕魯裝備」， 為前往高塔做好萬全的準備。"
+    "description": "小型聚落的村長建議你，如果想了解帕洛斯群島的過去， 可以去拜訪盜獵集團團長的獨生女「佐伊」。 但首先應該按照村長所說，捕捉火絨狐並製作「帕魯裝備」， 為前往高塔做好萬全的準備。"
   },
   "Main_CraftPalSphere": {
     "localized_name": "捕捉器具",
@@ -69,7 +69,7 @@
   },
   "Main_CraftShield": {
     "localized_name": "帕魯礦的庇護",
-    "description": "一旦爆發戰鬥，想永遠躲避攻擊是不可能的。 是時候借助帕魯礦的力量取得防御手段了。 解鎖普通護盾的科技，並在初階工作台進行製作吧。 平常就要做到未雨綢繆，如此才能臨危不亂。"
+    "description": "一旦爆發戰鬥，想永遠躲避攻擊是不可能的。 是時候借助帕魯礦的力量取得防禦手段了。 解鎖普通護盾的科技，並在初階工作台進行製作吧。 平常就要做到未雨綢繆，如此才能臨危不亂。"
   },
   "Main_CraftTools": {
     "localized_name": "製作斧頭和十字鎬",
@@ -97,7 +97,7 @@
   },
   "Main_DefeatKingWhale": {
     "localized_name": "奧滄鯨",
-    "description": "想要進入世界樹，必須藉助奧滄鯨的力量。 找到奧滄鯨，證明你的力量吧。"
+    "description": "想要進入世界樹，必須取得奧滄鯨的協助。 找到奧滄鯨，證明你的力量吧。"
   },
   "Main_DefeatSakurajimaBoss": {
     "localized_name": "今宵美酒惹人醉",
@@ -129,7 +129,7 @@
   },
   "Main_DefeatWorldTreeMiddleBoss": {
     "localized_name": "通往深淵之路",
-    "description": "你在靠近世界樹最深處的地方， 聽到了某位守護者留下的一段錄音。 根據附帶的座標數據，去找線索吧。"
+    "description": "你在靠近世界樹最深處的地方， 聽到了某位守護者留下的一段錄音。 根據附帶的座標資料，去找線索吧。"
   },
   "Main_EatFood": {
     "localized_name": "填飽肚子",
@@ -145,19 +145,19 @@
   },
   "Main_Meal": {
     "localized_name": "填飽肚子",
-    "description": "吃飯皇帝大，填飽肚子才有力氣進行戰鬥與冒險。 幸運的是，這座島上分佈著許多能結出美味果實的植物。 找一找名為紅色莓果的果實吧。 如果能找到，那就在採摘後打開物品欄，食用紅色莓果來填飽肚子吧。"
+    "description": "進食是戰鬥與冒險都不可或缺的基礎。 幸運的是，這座島上分佈著許多能結出美味果實的植物。 找一找名為紅色莓果的果實吧。 如果能找到，那就在採摘後打開物品欄，食用紅色莓果來填飽肚子吧。"
   },
   "Main_OpenSurvivalGuide": {
     "localized_name": "傳承至今的生存知識",
-    "description": "前言： 本生存指南是基於我們先遣部隊在帕洛斯群島上實地生存的經驗而撰寫。 不可用普通人的常識去理解這座島上發生的一切。 對事物產生疑問時，請參考本指南。"
+    "description": "前言： 本求生指南是根據我們先遣隊在帕洛斯群島上實地生存的經驗所撰寫而成。 不可用普通人的常識去理解這座島上發生的一切。 對事物產生疑問時，請參考本指南。"
   },
   "Main_PickupWood": {
     "localized_name": "首次收集素材",
-    "description": "在所有自然資源中，木材是建造各種設施與工具的基礎材料。 你可以透過撿起地上的樹枝，或攻擊附近的樹木來收集木材。"
+    "description": "在所有自然資源中，木材是建造各種設施與工具的基礎材料。 透過撿起掉在地上的樹枝，或是攻擊附近的樹木，來收集木材吧。"
   },
   "Main_PrepareEquipment": {
-    "localized_name": "整理裝備",
-    "description": "製作裝備： 我們先使用工作台，將從SheepBall身上獲得的羊毛加工為布，再製作成布衣。 之後再利用帕魯礦的自我修復特性，開發出普通護盾。 最後，製作用來探索高低起伏較大的地形的普通滑翔傘。 有了這些裝備，之後調查時應該可以提升不少效率。"
+    "localized_name": "備妥裝備",
+    "description": "製作裝備： 我們首先使用工作台將從SheepBall身上取得的羊毛加工成布，再製作成布衣。 之後再利用帕魯礦的自我修復特性，開發出普通護盾。 最後，製作用來探索高低起伏較大的地形的普通滑翔傘。 有了這些裝備，應該就能比較有效率地進行調查了。"
   },
   "Main_RayneSyndicate": {
     "localized_name": "雷恩盜獵集團",
@@ -165,23 +165,23 @@
   },
   "Main_ReachWorldTree": {
     "localized_name": "前往世界樹",
-    "description": "你成功向奧滄鯨證明了自己的實力，並贏得了牠的協助。 奧滄鯨是進入世界樹的關鍵。 前往世界樹，尋找進入其內部的方法。"
+    "description": "你成功向奧滄鯨證明了自己的實力，並贏得了牠的協助。 奧滄鯨是進入世界樹的關鍵。 前往世界樹，尋找進入其內部的方法吧。"
   },
   "Main_ReturnSmallVillage": {
     "localized_name": "密鑰球",
-    "description": "你打敗了疑似佐伊的少女，並將掉落在她旁邊的類似帕魯球的物品一併帶了出來。 先返回小型聚落，向聚落首領打聽一下狀況。"
+    "description": "你擊退了疑似佐伊的少女，並將掉落在她旁邊的類似帕魯球的物品一併帶了出來。 先返回小型聚落，向村長打聽一下狀況吧。"
   },
   "Main_SmallVillage": {
     "localized_name": "小型聚落",
-    "description": "你實踐了終端上顯示的所有項目，並牢牢記住了。 根據先遣部隊的倖存者說，盜獵團高塔附近有個小聚落。 抵達之後，或許可以找村長來打聽一下狀況。"
+    "description": "你實踐了終端上顯示的所有項目，並牢牢記住了。 根據先遣隊的倖存者所說，盜獵集團的高塔附近似乎有一座聚落。 找到之後，或許可以去找聚落頭目打聽一下狀況。"
   },
   "Main_StatusUp": {
-    "localized_name": "強化屬性",
-    "description": "強化能力值： 不斷累積經驗，提升自身能力，是克服難關的關鍵。 角色等級提升後，打開物品欄，強化任意能力值， 想必能對提高調查效率大有幫助。"
+    "localized_name": "強化能力值",
+    "description": "強化能力值： 不斷累積經驗，提升自身能力，是克服難關的關鍵。 角色等級提升後，打開物品欄，強化任意能力值， 將能更有效率地進行調查活動。"
   },
   "Main_TalkGrassBoss": {
     "localized_name": "佐伊·雷恩",
-    "description": "聚落首領建議你向佐伊打聽詳細情況。 再去一趟雷恩盜獵集團的高塔吧。"
+    "description": "村長建議你向佐伊打聽詳細情況。 再去一趟雷恩盜獵集團的高塔吧。"
   },
   "Main_TalkSkyBoss": {
     "localized_name": "知道天空之人",
@@ -197,7 +197,7 @@
   },
   "Main_TutorialStart": {
     "localized_name": "第一島民",
-    "description": "你在陌生的海濱醒來，卻發現自己記憶混亂。 這裡是哪裡，自己又是什麼人… 你正尋找線索，忽然在遠處看到一個人影。"
+    "description": "你在陌生的海灘上醒來，卻發現自己記憶一片混亂。 這裡是哪裡？自己又是誰…… 你正在尋找線索時，發現稍遠處有個人影。"
   },
   "Main_UnlockFastTravel": {
     "localized_name": "啟動巨鷲之像",
@@ -209,7 +209,7 @@
   },
   "Main_UnlockPalSphere": {
     "localized_name": "解鎖科技",
-    "description": "如何與帕魯共處是在這座島上生存下去的關鍵。 而開啟這一切的起點，就是一個名為帕魯球的球體。 開啟選單中的科技介面，解析其中記錄的設計藍圖。 你將重新掌握那失傳已久的古老技術。"
+    "description": "如何與帕魯共處是在這座島上生存下去的關鍵。 而開啟這一切的起點，就是一顆名為帕魯球的球體。 開啟選單中的科技介面，解析其中記錄的設計藍圖。 重新掌握古代技術的時刻已經到來。"
   },
   "Main_UseGlider": {
     "localized_name": "安全對策",
@@ -217,7 +217,7 @@
   },
   "Main_WorkPal": {
     "localized_name": "安排帕魯工作",
-    "description": "讓帕魯充當勞動力： 將抓到的帕魯收入帕魯球後，可以利用名為「帕魯終端」的設備，高效管理及運用這些帕魯。 首先在科技頁面查看帕魯終端的製作方法後，選定地點並建造帕魯終端。 帕魯終端可以收納手上持有的帕魯，也能將牠們召喚到帕魯終端週邊。 另外，用帕魯終端召喚出的帕魯只會在以終端為中心的特定範圍內活動， 這個範圍就是實質上的據點範圍，因此在設置帕魯終端時最好謹慎選擇地點。 配置在據點的帕魯會根據自身特徵，自行尋找附近能勝任的工作。 因此，今後捕捉的帕魯種類越多，據點的運作也會越有效率。"
+    "description": "將帕魯作為勞動力： 成功捕獲並收進帕魯球的帕魯，可以透過名為「帕魯終端」的設備有效率地管理與運用。 首先在科技介面查看帕魯終端的製作方法後，選定地點並建造帕魯終端。 帕魯終端可以收納身上攜帶的帕魯，也能將牠們召喚到帕魯終端周圍。 另外，從帕魯終端召喚出的帕魯只會在以終端為中心的一定範圍內活動， 這個範圍就是實質上的據點範圍，因此在設置帕魯終端時最好謹慎選擇地點。 從帕魯終端召喚出的帕魯會根據自身的特性，主動找出並進行能勝任的工作。 因此，今後捕捉的帕魯種類越多，據點的運作也會越有效率。"
   },
   "Main_WorkerPal": {
     "localized_name": "派帕魯去工作吧",
@@ -225,15 +225,51 @@
   },
   "Main_WorldTreeAbyss": {
     "localized_name": "被封印的災厄",
-    "description": "你從世界樹的守護者那裡，得知瞭如今世界樹內發生的一切，以及沉睡在最深處的災厄的真相。 終結之時，已近在眼前。"
+    "description": "你從世界樹的守護者那裡，得知了如今世界樹內發生的一切，以及沉睡在最深處的災厄的真相。 終結之時，已近在眼前。"
   },
   "Sub_Angler01": {
     "localized_name": "絕佳釣魚日",
     "description": "釣得怎麼樣？ {PalName}應該就出沒在這附近的水邊。 要是你要弄到{PalName}的肉，一定要分我點！"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "千秋萬載，春終至",
+    "description": "天陽鄉居民拜託你幫助蒼璃。"
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "獄中霸主",
+    "description": "沙漠居民拜託你 去讓獄中的馬庫斯乖乖配合。"
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "靈魂之火，再度燃起",
+    "description": "永炎同心會的信徒拜託你 重新點燃阿克塞爾靈魂的火焰。"
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "汝毋自欺",
+    "description": "竹林居民拜託你尋找莉莉。"
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "陶醉於自由",
+    "description": "紗夜拜託你幫忙收集某樣東西。"
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "重點觀察對象",
+    "description": "基因研究部隊的隊員 拜託你前去尋找維克托。"
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "真正的王者",
+    "description": "天墜之民拜託你尋找比約恩。"
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "星球的終焉",
+    "description": "你在風起之島的海濱再一次見到了澤娜拉。"
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "老手帕魯獵人的委託",
-    "description": "閣下的眼神，不是一般人啊... 宛如獵人般的銳利眼神，實在令人讚嘆。 對有著如此實力的閣下，在下有一事相求。"
+    "description": "閣下的眼神非比尋常…… 宛如敏銳獵人般的目光，實在了得。 在下看中閣下的實力，有一事相託。"
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "新生",
+    "description": "澤娜拉似乎希望你幫她收集一些材料。"
   },
   "Sub_Breeder01": {
     "localized_name": "配種的第一步",
@@ -289,7 +325,7 @@
   },
   "Sub_FoodReward": {
     "localized_name": "傲慢的美食家的委託",
-    "description": "哦...我可是美食評論家，同時也是帕洛斯美食會的最高顧問。 就讓我這個老饕，特別品嚐一下你的料理吧。 嘛，想必像你這樣的流浪者是無法讓我滿足的。"
+    "description": "呵……我乃美食評論家，亦是帕洛斯美食會的最高顧問。 就由我這條挑剔的舌頭，破例品鑑一下你的料理吧。 不過，像你這樣的流浪之人，想必是無法令我滿意的。"
   },
   "Sub_HowSurviveWorldTree": {
     "localized_name": "世界樹中的生存之道",
@@ -333,7 +369,7 @@
   },
   "Sub_PalCaptureCountReward": {
     "localized_name": "聰明的獵人的委託",
-    "description": "唷...我是為了維持這個地區的生態平衡而監控帕魯數量的人員， 現在我正在找能幫忙減少帕魯數量的人。"
+    "description": "唷……我是為了維持這一帶的生態平衡， 負責監控帕魯數量的人。 總之現在，我正在找能減少帕魯數量的人。"
   },
   "Sub_PalDisplay_A_01": {
     "localized_name": "帕魯鑑賞家的委託",
@@ -373,7 +409,7 @@
   },
   "Sub_PaldexReward": {
     "localized_name": "帕魯生態調查員的委託",
-    "description": "初次見面，我是調查帕魯物種的調查員。 在此地進行未確認物種的生態調查... 你有帕魯圖鑑對吧？能作為資料讓我看看嗎？"
+    "description": "初次見面，我是從事帕魯物種研究調查工作的調查員。 目前正在這一帶進行包含未確認物種在內的生態調查…… 你手上有帕魯圖鑑吧？方便借我當作資料看一看嗎？"
   },
   "Sub_Ranger01": {
     "localized_name": "狩獵所需之物",
@@ -397,7 +433,7 @@
   },
   "Sub_RookieExpeditionTeam02": {
     "localized_name": "萌芽",
-    "description": "你再次遇見了之前救下的調查隊。 然而，似乎沒見到卡拉的身影…"
+    "description": "你再次遇見了之前救下的調查隊。 然而，似乎沒見到卡拉的身影……"
   },
   "Sub_RookieExpeditionTeam03": {
     "localized_name": "生長",
@@ -409,7 +445,7 @@
   },
   "Sub_Scholar01": {
     "localized_name": "證明傳說！",
-    "description": "快去尋找傳說中的帕魯吧！ 北邊的白銀靈峰、東邊的沙漠沙丘，還有那片被稱為「天陽鄉」的遙遠之地―― 據說每一處都至少棲息過一隻傳說中的帕魯。 爬上那一大片岩壁，就能一眼望到遠方。 我等著你的好消息！"
+    "description": "快去尋找傳說中的帕魯吧！ 北邊的白銀靈峰、東邊的荒漠沙丘，還有那片被稱為「天陽鄉」的遙遠之地── 據說每一處都至少棲息過一隻傳說中的帕魯。 爬上那一大片岩壁，就能一眼望到遠方。 我等著你的好消息！"
   },
   "Sub_Scholar02": {
     "localized_name": "幹勁開關",
@@ -423,9 +459,13 @@
     "localized_name": "探測金屬",
     "description": "怎麼樣？鉻鐵礦都收集好了嗎？ 如果有金屬探測器，或許就能找到地下埋藏的鉻鐵礦了。"
   },
+  "Sub_SkinChange": {
+    "localized_name": "帕魯也靠衣裝",
+    "description": "你從一位時髦的帕魯馴養師那裡，瞭解到了「帕魯裝扮機」。"
+  },
   "Sub_StrongOldMan01": {
     "localized_name": "被囚禁的冒險家",
-    "description": "你從牢籠中救出了疑似島民的人物， 但似乎被盜獵團發現了，他們紛紛趕來阻攔。 先擊退他們，確保自身的安全吧。"
+    "description": "你從牢籠中救出了疑似島民的人物， 但似乎被盜獵集團發現了，他們紛紛趕來阻攔。 先擊退他們，確保自身的安全吧。"
   },
   "Sub_StrongOldMan02": {
     "localized_name": "打倒通緝犯",
@@ -433,34 +473,130 @@
   },
   "Sub_StrongOldMan03": {
     "localized_name": "代行者",
-    "description": "再次遇到哈羅德時，卻不見他平常的那股開朗。 他從附近村莊接到的委託，是去討伐發狂的帕魯。 神情陰鬱的哈羅德介紹完委託內容後，提出建議。 「這項委託，由你來完成好嗎？」 你同意後，哈羅德一瞬間似乎鬆了一口氣… 但他很快又低下頭，表情覆上了更深的陰影。"
+    "description": "再次遇到哈羅德時，卻不見他平常的那股開朗。 他從附近村莊接到的委託，是去討伐發狂的帕魯。 神情陰鬱的哈羅德介紹完委託內容後，提出建議。 「這項委託，由你來完成好嗎？」 你同意後，哈羅德一瞬間似乎鬆了一口氣…… 但他很快又低下頭，表情覆上了更深的陰影。"
   },
   "Sub_StrongOldMan04": {
     "localized_name": "過往",
-    "description": "站在世界樹下的哈羅德似乎想跟你坦白一些事。 他是想藉此面對過去，懺悔自己的過錯， 還是想讓他的足跡存留在某人的記憶中呢？ 從那張充滿決心的側臉，尚無法讀取他的真實意圖。"
+    "description": "哈羅德似乎想跟你坦白一些事。 他是想藉此面對過去，懺悔自己的過錯， 還是想讓他的足跡存留在某人的記憶中呢？ 從那張充滿決心的側臉，還無法看出他的真實意圖。"
   },
   "Sub_StrongOldMan05": {
     "localized_name": "騎士的終焉",
     "description": "你見證了他們的結局。"
   },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "弱肉強食",
+    "description": "從你口中得知世界樹與災厄之事後，馬庫斯似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "邁向更高的境界",
+    "description": "從你口中得知世界樹與災厄之事後，阿克塞爾似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "跟你一起倒也行",
+    "description": "從你口中得知世界樹與災厄之事後，佐伊似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "為了履行約定",
+    "description": "從你口中得知世界樹與災厄之事後，莉莉似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "誓破永恆",
+    "description": "從你口中得知世界樹與災厄之事後，紗夜似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "能力提升實驗",
+    "description": "為了做好應對災厄的萬全準備， 維克托似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "夜盡天明，赴未來",
+    "description": "下定決心的蒼璃，似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "與吾共赴疆場",
+    "description": "為了打倒災厄， 比約恩似乎渴望獲得更強大的力量。"
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "馬庫斯的委託",
+    "description": "馬庫斯似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "阿克塞爾的委託",
+    "description": "阿克塞爾似乎想要與你再戰一場。"
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "紗夜的委託",
+    "description": "紗夜似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "維克托的委託",
+    "description": "維克托似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "蒼璃的委託",
+    "description": "蒼璃似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "比約恩的委託",
+    "description": "比約恩似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "馬庫斯的委託",
+    "description": "馬庫斯似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "阿克塞爾的委託",
+    "description": "阿克塞爾似乎想要與你再戰一場。"
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "莉莉的委託",
+    "description": "莉莉似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "莉莉的委託",
+    "description": "莉莉似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "紗夜的委託",
+    "description": "紗夜似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "維克托的委託",
+    "description": "維克托似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "蒼璃的委託",
+    "description": "蒼璃似乎有事想找你幫忙。"
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "比約恩的委託",
+    "description": "比約恩似乎有事想找你幫忙。"
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "來自月球背面",
+    "description": "你接受了「邊遠漁村」帕魯馴養師的進一步調查委託。 依照設計圖製作天界符， 並獻給建造在據點的召喚的祭壇吧。"
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "跨越次元",
+    "description": "你接受了一位帶著奇妙生物的帕魯馴養師的委託， 調查突然出現在「邊遠漁村」附近的小島。"
+  },
   "Sub_Zoe01": {
     "localized_name": "別以為贏了就了不起了",
-    "description": "你抓到暴電熊了嗎？ 第一禁獵區好像還有很多其他強大的帕魯，我想你是沒辦法的。 你要是想讓我認可你，就自己好好努力吧！"
+    "description": "暴電熊抓到了沒？ 聽說第一禁獵區還有很多其他很強的帕魯，你大概不行吧。 想讓我認可你的話，就好好努力吧！"
   },
   "Sub_Zoe02": {
     "localized_name": "我才不信任你",
-    "description": "教訓過帕魯保護團體的那些傢伙了嗎？ 還是說你被嚇破膽了？ 看來我就不該指望你的。 唉，說不定最後還是得靠我親自出馬。"
+    "description": "帕魯保護團體那些傢伙，你幫我教訓了沒？ 該不會是怕了吧？ 看來拜託你果然是個錯誤。 結果，還是得我自己出手嗎。"
   },
   "Sub_Zoe03": {
     "localized_name": "溫暖的回憶",
-    "description": "找到我要的東西了嗎？ 我記得好像是放在某個類似遺跡遺址的地方了。 ……不過仔細想想的確不可能找得到吧，畢竟是好多年前的事了。 別在意，我從一開始就沒有抱任何期望。"
+    "description": "我拜託你的東西，找到了嗎？ 我記得是留在一個像遺跡廢墟的地方。 ……怎麼可能找得到嘛。都已經是好幾年前的事了。 別在意。我本來就沒抱什麼期待。"
   },
   "Sub_Zoe04": {
     "localized_name": "佐伊的帕魯球",
-    "description": "還沒解決嗎？ 我說過了，只要你去痛扁那些傢伙一頓，我就給你帕魯球。"
+    "description": "還沒搞定喔？ 我不是說了嗎，只要你去給那些傢伙一點顏色瞧瞧，我就準備帕魯球給你。"
   },
   "Sub_Zoe_Halloween": {
     "localized_name": "萬聖節快樂！",
-    "description": "（……要是有像搗蛋貓那樣的耳朵，感覺滿可愛的……？ 既然要加耳朵，那尾巴也不能少了… 然後嘛，嗯…）"
+    "description": "（……要是有像搗蛋貓那樣的耳朵，感覺會蠻可愛的……？ 要加耳朵的話，尾巴也是一定要的吧…… 然後，嗯……）"
   }
 }

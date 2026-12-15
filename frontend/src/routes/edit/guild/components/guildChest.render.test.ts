@@ -3,16 +3,21 @@ import '$utils/__tests__/fixtures/animatePolyfill';
 import { render, screen } from '@testing-library/svelte';
 import { describe, expect, it, vi } from 'vitest';
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/buildings.svelte', () => ({
 	buildingsData: {
 		getByKey: (key: string) =>
 			key === 'GuildChest'
 				? { localized_name: 'Guild Chest', icon: 'guild-chest', type_a: 0 }
 				: undefined
-	},
-	itemsData: { getByKey: () => undefined },
+	}
+}));
+vi.mock('$lib/data/items.svelte', () => ({
+	itemsData: { getByKey: () => undefined }
+}));
+vi.mock('$lib/data/pals.svelte', () => ({
 	palsData: { getByKey: () => undefined }
 }));
+
 
 vi.mock('$components/presets', () => ({ StoragePresets: vi.fn() }));
 

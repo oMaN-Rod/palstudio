@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Marcia delle bolle",
-    "description": "Abilità del Pal Panthalus. Circonda e attacca il nemico con un mare di bolle."
+    "description": "Abilità del Pal Panthalus. Circonda e attacca il nemico con un mare di bolle. Le bolle si concentrano verso il centro, per poi esplodere."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Super Marcia delle bolle",
+    "description": "Abilità potenziata del Pal Panthalus. Circonda e attacca il nemico con un mare di bolle. Le bolle si concentrano verso il centro, per poi causare un'enorme esplosione."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Croce di vento",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Schianto roccioso",
-    "description": "Abilità del Pal Tetroise . Salta in cielo con agilità, per poi schiantarsi sui nemici con tutto il suo peso."
+    "description": "Abilità del Pal Tetroise. Salta in cielo con agilità, per poi schiantarsi sui nemici con tutto il suo peso."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Schianto sacro",
@@ -674,6 +678,10 @@
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
     "localized_name": "Passeggiata velenosa",
     "description": "Abilità del Pal Dandilord. Carica scivolando sul terreno mentre sparge la sua nebbia marcescente. La nebbia aleggia sul posto per un certo tempo."
+  },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Lancia fedele",
+    "description": "Colpisce il nemico con la lancia. È una tecnica di lancia sviluppata personalmente da Lily per proteggere i Pal."
   },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Zanne selvagge",
@@ -843,25 +851,49 @@
     "localized_name": "Lama marina",
     "description": "Abilità del Pal Panthalus. Scaglia affilate lame d'acqua contro il nemico."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Super Lama marina",
+    "description": "Abilità potenziata del Pal Panthalus. Scaglia a raffica tre affilate lame d'acqua contro il nemico."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Tornado d'acqua",
-    "description": "Abilità del Pal Panthalus. Saltando verso il cielo, genera numerosi vortici di grandi dimensioni, che inseguono lentamente i nemici."
+    "description": "Abilità del Pal Panthalus. Genera numerosi vortici di grandi dimensioni, che inseguono lentamente i nemici."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Super Tornado d'acqua",
+    "description": "Abilità potenziata del Pal Panthalus. Genera numerosi vortici di grandi dimensioni, che inseguono lentamente i nemici."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "Salto della balena",
-    "description": "Abilità del Pal Panthalus. Si tuffa nell'acqua e riemerge dopo una breve attesa. Il salto innalza onde d'acqua intorno a sé."
+    "description": "Abilità del Pal Panthalus. Si tuffa nell'acqua e riemerge dopo una breve attesa. L'impatto innalza onde d'acqua intorno a sé."
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Super Salto della balena",
+    "description": "Abilità potenziata del Pal Panthalus. Si tuffa nell'acqua e riemerge dopo una breve attesa. L'impatto innalza onde d'acqua intorno a sé."
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Pioggia di bolle",
     "description": "Abilità del Pal Panthalus. Spara una grande quantità di bolle che inseguono i nemici. Le bolle rimangono sul posto anche dopo l'impatto. Esplodono dopo pochi secondi o se toccate, infliggendo danni."
   },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Super Pioggia di bolle",
+    "description": "Abilità potenziata del Pal Panthalus. Spara una grande quantità di bolle che inseguono i nemici. Le bolle rimangono sul posto anche dopo l'impatto. Esplodono dopo pochi secondi o se toccate, infliggendo danni."
+  },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Maelstrom",
     "description": "Abilità del Pal Panthalus. Crea un vortice intorno al nemico. Mentre si riduce, il vortice trascina il nemico verso il suo centro, per poi esplodere in una colonna d'acqua."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Super Maelstrom",
+    "description": "Abilità potenziata del Pal Panthalus. Crea un vortice intorno al nemico. Mentre si riduce, il vortice trascina il nemico verso il suo centro, per poi esplodere in una colonna d'acqua."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Carica oceanica",
     "description": "Abilità del Pal Panthalus. Si scaglia a corpo morto sul nemico, generando un'onda."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Super Carica oceanica",
+    "description": "Abilità potenziata del Pal Panthalus. Si scaglia a corpo morto sul nemico, generando un'onda enorme."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Folata di gelo",
@@ -1039,6 +1071,10 @@
     "localized_name": "Schianto d'acqua",
     "description": "Abilità del Pal Broncherry Aqua. Si gira di lato e poi scatta avanti, travolgendo il nemico in un'esplosione d'acqua."
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Danza dei fiori di luna",
+    "description": "Colpisce il nemico con la katana. Brandisce la spada come se danzasse, richiamando il movimento dei petali di ciliegio nel vento."
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Zanne selvagge (Terra)",
     "description": "Si lancia verso un nemico ad alta velocità e lo attacca con un morso."
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "Pungiglione d'assalto",
     "description": "Abilità del Pal Beegarde. Si lancia sull'avversario ad alta velocità. Per il colpo finale, usa la lancia."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Pugno del drago blu",
+    "description": "Colpisce il nemico con i pugni. Una raffica di colpi incessante ma elegante, capace di spaccare la roccia."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Grilletto facile",
@@ -1155,6 +1195,10 @@
     "localized_name": "Serpe oceanica",
     "description": "Abilità del Pal Jormuntide. Lanciato il suo grido di guerra, si avventa sul nemico contorcendo il proprio corpo avvolto dall'acqua."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Schianto dell'iceberg",
+    "description": "Colpisce il nemico con un grande martello. È un colpo devastante che schiaccia il nemico senza pietà."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Impulso glaciale",
     "description": "Abilità del Pal Reptyro Cryst. Colpisce il terreno con le zampe anteriori e soffia una tempesta di neve sul nemico. La zona circostante viene ricoperta di palle di neve."
@@ -1219,6 +1263,26 @@
     "localized_name": "Falce terrestre",
     "description": "Abilità del Pal Knocklem. Lancia con grande forza l'anello sulla sua schiena. L'anello colpisce seguendo una traiettoria circolare."
   },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Eclissi",
+    "description": "Abilità di Astralym. È utilizzabile solo durante il potenziamento dell'abilità compagno. Spara raggi ultra-potenti dal disco roteante. Il disco colpisce a 360° intorno a sé, causando una vasta distruzione. Con i comandi per alzare o abbassare l'inquadratura è possibile orientare il raggio."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Pulsar ad arco",
+    "description": "Abilità di Astralym. È utilizzabile solo durante il potenziamento dell'abilità compagno. Lancia un disco che ruota ad alta velocità, falciando i nemici. Lo ripete per tre volte."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Iperfiammata",
+    "description": "Abilità di Astralym. Si china in avanti, concentra l'energia, e spara un potente raggio."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Pioggia particellare",
+    "description": "Abilità di Astralym. Scaglia verso l'alto numerosi colpi di luce, che precipitano sul nemico. Durante il potenziamento dell'abilità compagno, aumenta il numero dei colpi di luce."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Spostamento tettonico",
+    "description": "Abilità di Astralym. Scaglia di fronte a sé numerosi colpi di luce che inseguono il nemico. Durante il potenziamento dell'abilità compagno, aumenta il numero dei colpi di luce."
+  },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Carica dell'occhio",
     "description": "Abilità del Pal Occhio del Demone. Punta il nemico e si lancia alla carica. Rimbalza se incontra nemici e ostacoli."
@@ -1265,7 +1329,7 @@
   },
   "EPalWazaID::Unique_Yakushima_SummonServant": {
     "localized_name": "Evoca servitori",
-    "description": "Abilità del Pal Occhio di Cthulhu. Evoca quattro servitori, che si lanciano contro il nemico e lo danneggiano sbattendogli contro. Spariscono se colpiti o dopo un po' tempo."
+    "description": "Abilità esclusiva di Occhio di Cthulhu. Evoca quattro servitori, che si lanciano contro il nemico e lo danneggiano sbattendogli contro. Spariscono se vengono colpiti o dopo un certo periodo di tempo."
   },
   "EPalWazaID::Unique_Yeti_Grass_GrassBall": {
     "localized_name": "Erba rotolante",

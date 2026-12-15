@@ -7,12 +7,12 @@
   "clear": "Завершено",
   "defense": "Защита",
   "edit": "Изменить",
-  "element": "Тип",
+  "element": "Элемент",
   "filter": "Фильтрация",
   "food": "Еда",
   "glider": "Глайдеры",
   "head": "Голова",
-  "health": "ОЗ",
+  "health": "HP",
   "inventory": "ИНВЕНТАРЬ",
   "key_items": "Ключевые предметы",
   "level": "УРОВЕНЬ",
@@ -28,5 +28,5 @@
   "weapon": "Оружие",
   "weight": "Вес",
   "work_speed": "Скорость работы",
-  "work_suitability": "Рабочее умение"
+  "work_suitability": "Рабочие умения"
 }

@@ -1,74 +1,74 @@
 {
   "Cool1": {
-    "localized_name": "Kühllagerung Lv. 1",
+    "localized_name": "Kühllagerung 1",
     "description": null
   },
   "Cool1_2": {
-    "localized_name": "Kühltempo Lv. 1",
+    "localized_name": "Kühltempo 1",
     "description": null
   },
   "Cool1_3": {
-    "localized_name": "Kühltempo Lv. 2",
+    "localized_name": "Kühltempo 2",
     "description": null
   },
   "Cool1_4": {
-    "localized_name": "Kühltempo Lv. 3",
+    "localized_name": "Kühltempo 3",
     "description": null
   },
   "Cool1_5": {
-    "localized_name": "Kühltempo Lv. 4",
+    "localized_name": "Kühltempo 4",
     "description": null
   },
   "Cool1_6": {
-    "localized_name": "Kühltempo Lv. 5",
+    "localized_name": "Kühltempo 5",
     "description": null
   },
   "Cool2": {
-    "localized_name": "Brutbeschleunigung Lv. 1",
+    "localized_name": "Brutbeschleunigung 1",
     "description": null
   },
   "Cool2_2": {
-    "localized_name": "Brutbeschleunigung Lv. 2",
+    "localized_name": "Brutbeschleunigung 2",
     "description": null
   },
   "Cool2_3": {
-    "localized_name": "Brutbeschleunigung Lv. 3",
+    "localized_name": "Brutbeschleunigung 3",
     "description": null
   },
   "Cool2_4": {
-    "localized_name": "Brutbeschleunigung Lv. 4",
+    "localized_name": "Brutbeschleunigung 4",
     "description": null
   },
   "Cool3": {
-    "localized_name": "Tipps zur Kühlforschung Lv. 1",
+    "localized_name": "Kühlforschung 1",
     "description": null
   },
   "Cool3_2": {
-    "localized_name": "Tipps zur Kühlforschung Lv. 2",
+    "localized_name": "Kühlforschung 2",
     "description": null
   },
   "Cool3_3": {
-    "localized_name": "Wehrdienst Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "Cool3_4": {
-    "localized_name": "Wehrdienst Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "Cool3_5": {
-    "localized_name": "Wehrdienst Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "Cool4": {
-    "localized_name": "Kühllagerung Lv. 2",
+    "localized_name": "Kühllagerung 2",
     "description": null
   },
   "Cool4_2": {
-    "localized_name": "Kühllagerung Lv. 3",
+    "localized_name": "Kühllagerung 3",
     "description": null
   },
   "Cool4_3": {
-    "localized_name": "Kühllagerung Lv. 4",
+    "localized_name": "Kühllagerung 4",
     "description": null
   },
   "Cool5": {
@@ -76,71 +76,71 @@
     "description": null
   },
   "Deforest1": {
-    "localized_name": "Holzfälltempo Lv. 1",
+    "localized_name": "Holzfälltempo 1",
     "description": null
   },
   "Deforest1_2": {
-    "localized_name": "Holzfälltempo Lv. 2",
+    "localized_name": "Holzfälltempo 2",
     "description": null
   },
   "Deforest1_3": {
-    "localized_name": "Holzfälltempo Lv. 3",
+    "localized_name": "Holzfälltempo 3",
     "description": null
   },
   "Deforest1_4": {
-    "localized_name": "Holzfälltempo Lv. 4",
+    "localized_name": "Holzfälltempo 4",
     "description": null
   },
   "Deforest1_5": {
-    "localized_name": "Holzfälltempo Lv. 5",
+    "localized_name": "Holzfälltempo 5",
     "description": null
   },
   "Deforest1_6": {
-    "localized_name": "Holzfälltempo Lv. 6",
+    "localized_name": "Holzfälltempo 6",
     "description": null
   },
   "Deforest2": {
-    "localized_name": "Schnellexpedition Lv. 1",
+    "localized_name": "Schnellexpedition 1",
     "description": null
   },
   "Deforest2_2": {
-    "localized_name": "Expeditionswissen Lv. 1",
+    "localized_name": "Expeditionswissen 1",
     "description": null
   },
   "Deforest2_3": {
-    "localized_name": "Schnellexpedition Lv. 2",
+    "localized_name": "Schnellexpedition 2",
     "description": null
   },
   "Deforest2_4": {
-    "localized_name": "Expeditionswissen Lv. 2",
+    "localized_name": "Expeditionswissen 2",
     "description": null
   },
   "Deforest2_5": {
-    "localized_name": "Schnellexpedition Lv. 3",
+    "localized_name": "Schnellexpedition 3",
     "description": null
   },
   "Deforest2_6": {
-    "localized_name": "Expeditionswissen Lv. 3",
+    "localized_name": "Expeditionswissen 3",
     "description": null
   },
   "Deforest3": {
-    "localized_name": "Holzfällforschung Lv. 1",
+    "localized_name": "Holzfällforschung 1",
     "description": null
   },
   "Deforest3_2": {
-    "localized_name": "Holzfällforschung Lv. 2",
+    "localized_name": "Holzfällforschung 2",
     "description": null
   },
   "Deforest3_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "Deforest3_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "Deforest3_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "Deforest4": {
@@ -148,151 +148,151 @@
     "description": null
   },
   "EmitFlame1": {
-    "localized_name": "Feuererzeugungstempo Lv. 1",
+    "localized_name": "Feuererzeugungstempo 1",
     "description": null
   },
   "EmitFlame1_2": {
-    "localized_name": "Feuererzeugungstempo Lv. 2",
+    "localized_name": "Feuererzeugungstempo 2",
     "description": null
   },
   "EmitFlame1_3": {
-    "localized_name": "Feuererzeugungstempo Lv. 3",
+    "localized_name": "Feuererzeugungstempo 3",
     "description": null
   },
   "EmitFlame1_4": {
-    "localized_name": "Feuererzeugungstempo Lv. 4",
+    "localized_name": "Feuererzeugungstempo 4",
     "description": null
   },
   "EmitFlame1_5": {
-    "localized_name": "Feuererzeugungstempo Lv. 5",
+    "localized_name": "Feuererzeugungstempo 5",
     "description": null
   },
   "EmitFlame1_6": {
-    "localized_name": "Feuererzeugungstempo Lv. 6",
+    "localized_name": "Feuererzeugungstempo 6",
     "description": null
   },
   "EmitFlame2": {
-    "localized_name": "Brutbeschleunigung Lv. 1",
+    "localized_name": "Brutbeschleunigung 1",
     "description": null
   },
   "EmitFlame2_2": {
-    "localized_name": "Brutbeschleunigung Lv. 2",
+    "localized_name": "Brutbeschleunigung 2",
     "description": null
   },
   "EmitFlame2_3": {
-    "localized_name": "Brutbeschleunigung Lv. 3",
+    "localized_name": "Brutbeschleunigung 3",
     "description": null
   },
   "EmitFlame2_4": {
-    "localized_name": "Brutbeschleunigung Lv. 4",
+    "localized_name": "Brutbeschleunigung 4",
     "description": null
   },
   "EmitFlame3": {
-    "localized_name": "Feuererzeugungsforschung Lv. 1",
+    "localized_name": "Feuererzeugungsforschung 1",
     "description": null
   },
   "EmitFlame3_2": {
-    "localized_name": "Feuererzeugungsforschung Lv. 2",
+    "localized_name": "Feuererzeugungsforschung 2",
     "description": null
   },
   "EmitFlame3_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "EmitFlame3_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "EmitFlame3_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "EmitFlame4": {
-    "localized_name": "Massenverpflegung Lv. 1",
+    "localized_name": "Massenverpflegung 1",
     "description": null
   },
   "EmitFlame4_2": {
-    "localized_name": "Metallurgie Lv. 1",
+    "localized_name": "Metallurgie 1",
     "description": null
   },
   "EmitFlame4_3": {
-    "localized_name": "Massenverpflegung Lv. 2",
+    "localized_name": "Massenverpflegung 2",
     "description": null
   },
   "EmitFlame4_4": {
-    "localized_name": "Metallurgie Lv. 2",
+    "localized_name": "Metallurgie 2",
     "description": null
   },
   "EmitFlame5": {
-    "localized_name": "„Olympisches Feuer“-Entwicklung",
+    "localized_name": "Olympisches Feuer-Entwicklung",
     "description": null
   },
   "GenerateEnergy1": {
-    "localized_name": "Stromerzeugungstempo Lv. 1",
+    "localized_name": "Stromerzeugungstempo 1",
     "description": null
   },
   "GenerateEnergy1_2": {
-    "localized_name": "Stromerzeugungstempo Lv. 2",
+    "localized_name": "Stromerzeugungstempo 2",
     "description": null
   },
   "GenerateEnergy1_3": {
-    "localized_name": "Stromerzeugungstempo Lv. 3",
+    "localized_name": "Stromerzeugungstempo 3",
     "description": null
   },
   "GenerateEnergy1_4": {
-    "localized_name": "Stromerzeugungstempo Lv. 4",
+    "localized_name": "Stromerzeugungstempo 4",
     "description": null
   },
   "GenerateEnergy1_5": {
-    "localized_name": "Stromerzeugungstempo Lv. 5",
+    "localized_name": "Stromerzeugungstempo 5",
     "description": null
   },
   "GenerateEnergy1_6": {
-    "localized_name": "Stromerzeugungstempo Lv. 6",
+    "localized_name": "Stromerzeugungstempo 6",
     "description": null
   },
   "GenerateEnergy2": {
-    "localized_name": "Stromspartechniken Lv. 1",
+    "localized_name": "Optimierte Energiespeicherung 1",
     "description": null
   },
   "GenerateEnergy2_2": {
-    "localized_name": "Stromspartechniken Lv. 2",
+    "localized_name": "Optimierte Energiespeicherung 2",
     "description": null
   },
   "GenerateEnergy2_3": {
-    "localized_name": "Stromspartechniken Lv. 3",
+    "localized_name": "Optimierte Energiespeicherung 3",
     "description": null
   },
   "GenerateEnergy3": {
-    "localized_name": "Stromerzeugungsforschung Lv. 1",
+    "localized_name": "Stromerzeugungsforschung 1",
     "description": null
   },
   "GenerateEnergy3_2": {
-    "localized_name": "Stromerzeugungsforschung Lv. 2",
+    "localized_name": "Stromerzeugungsforschung 2",
     "description": null
   },
   "GenerateEnergy3_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "GenerateEnergy3_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "GenerateEnergy3_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "GenerateEnergy4": {
-    "localized_name": "Stromspar-Experte Lv. 1",
+    "localized_name": "Stromspartechniken 1",
     "description": null
   },
   "GenerateEnergy4_2": {
-    "localized_name": "Stromspar-Experte Lv. 2",
+    "localized_name": "Stromspartechniken 2",
     "description": null
   },
   "GenerateEnergy4_3": {
-    "localized_name": "Stromspar-Experte Lv. 3",
+    "localized_name": "Stromspartechniken 3",
     "description": null
   },
   "GenerateEnergy5": {
@@ -300,147 +300,147 @@
     "description": null
   },
   "Handcraft1": {
-    "localized_name": "Handwerkstempo Lv. 1",
+    "localized_name": "Handwerkstempo 1",
     "description": null
   },
   "Handcraft1_2": {
-    "localized_name": "Handwerkstempo Lv. 2",
+    "localized_name": "Handwerkstempo 2",
     "description": null
   },
   "Handcraft1_3": {
-    "localized_name": "Handwerkstempo Lv. 3",
+    "localized_name": "Handwerkstempo 3",
     "description": null
   },
   "Handcraft1_4": {
-    "localized_name": "Handwerkstempo Lv. 4",
+    "localized_name": "Handwerkstempo 4",
     "description": null
   },
   "Handcraft1_5": {
-    "localized_name": "Handwerkstempo Lv. 5",
+    "localized_name": "Handwerkstempo 5",
     "description": null
   },
   "Handcraft1_6": {
-    "localized_name": "Handwerkstempo Lv. 6",
+    "localized_name": "Handwerkstempo 6",
     "description": null
   },
   "Handcraft2": {
-    "localized_name": "Effiziente Rüstungsfertigung Lv. 1",
+    "localized_name": "Effiziente Rüstungsfertigung 1",
     "description": null
   },
   "Handcraft2_2": {
-    "localized_name": "Effiziente Pal-Ausrüstungsfertigung Lv. 1",
+    "localized_name": "Effiziente Pal-Ausrüstungsfertigung 1",
     "description": null
   },
   "Handcraft2_3": {
-    "localized_name": "Effiziente Waffenfertigung Lv. 1",
+    "localized_name": "Effiziente Waffenfertigung 1",
     "description": null
   },
   "Handcraft2_4": {
-    "localized_name": "Effiziente Rüstungsfertigung Lv. 2",
+    "localized_name": "Effiziente Rüstungsfertigung 2",
     "description": null
   },
   "Handcraft2_5": {
-    "localized_name": "Effiziente Pal-Ausrüstungsfertigung Lv. 2",
+    "localized_name": "Effiziente Pal-Ausrüstungsfertigung 2",
     "description": null
   },
   "Handcraft2_6": {
-    "localized_name": "Effiziente Waffenfertigung Lv. 2",
+    "localized_name": "Effiziente Waffenfertigung 2",
     "description": null
   },
   "Handcraft3": {
-    "localized_name": "Handwerksforschung Lv. 1",
+    "localized_name": "Handwerksforschung 1",
     "description": null
   },
   "Handcraft3_2": {
-    "localized_name": "Handwerksforschung Lv. 2",
+    "localized_name": "Handwerksforschung 2",
     "description": null
   },
   "Handcraft3_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "Handcraft3_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "Handcraft3_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "Handcraft4": {
-    "localized_name": "Sphären-Überschussproduktion Lv. 1",
+    "localized_name": "Sphären-Überschussproduktion 1",
     "description": null
   },
   "Handcraft4_2": {
-    "localized_name": "Munition-Überschussproduktion Lv. 1",
+    "localized_name": "Munitions-Überschussproduktion 1",
     "description": null
   },
   "Handcraft4_3": {
-    "localized_name": "Sphären-Überschussproduktion Lv. 2",
+    "localized_name": "Sphären-Überschussproduktion 2",
     "description": null
   },
   "Handcraft4_4": {
-    "localized_name": "Munition-Überschussproduktion Lv. 2",
+    "localized_name": "Munitions-Überschussproduktion 2",
     "description": null
   },
   "Handcraft5": {
-    "localized_name": "„Große Werkzeugkiste“-Entwicklung",
+    "localized_name": "Große Werkzeugkiste-Entwicklung",
     "description": null
   },
   "Medicine1": {
-    "localized_name": "Arzneiherstellungstempo Lv. 1",
+    "localized_name": "Arzneiherstellungstempo 1",
     "description": null
   },
   "Medicine1_2": {
-    "localized_name": "Arzneiherstellungstempo Lv. 2",
+    "localized_name": "Arzneiherstellungstempo 2",
     "description": null
   },
   "Medicine1_3": {
-    "localized_name": "Arzneiherstellungstempo Lv. 3",
+    "localized_name": "Arzneiherstellungstempo 3",
     "description": null
   },
   "Medicine1_4": {
-    "localized_name": "Arzneiherstellungstempo Lv. 4",
+    "localized_name": "Arzneiherstellungstempo 4",
     "description": null
   },
   "Medicine1_5": {
-    "localized_name": "Arzneiherstellungstempo Lv. 5",
+    "localized_name": "Arzneiherstellungstempo 5",
     "description": null
   },
   "Medicine1_6": {
-    "localized_name": "Arzneiherstellungstempo Lv. 6",
+    "localized_name": "Arzneiherstellungstempo 6",
     "description": null
   },
   "Medicine2": {
-    "localized_name": "Tipps zur Arzneimittelforschung Lv. 1",
+    "localized_name": "Arzneimittelforschung 1",
     "description": null
   },
   "Medicine2_2": {
-    "localized_name": "Tipps zur Arzneimittelforschung Lv. 2",
+    "localized_name": "Arzneimittelforschung 2",
     "description": null
   },
   "Medicine2_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "Medicine2_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "Medicine2_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "Medicine3": {
-    "localized_name": "Effiziente Arzneiherstellung Lv. 1",
+    "localized_name": "Effiziente Arzneiherstellung 1",
     "description": null
   },
   "Medicine3_2": {
-    "localized_name": "Effiziente Arzneiherstellung Lv. 2",
+    "localized_name": "Effiziente Arzneiherstellung 2",
     "description": null
   },
   "Medicine3_3": {
-    "localized_name": "Effiziente Arzneiherstellung Lv. 3",
+    "localized_name": "Effiziente Arzneiherstellung 3",
     "description": null
   },
   "Medicine4": {
@@ -448,75 +448,75 @@
     "description": null
   },
   "Mining1": {
-    "localized_name": "Bergbautempo Lv. 1",
+    "localized_name": "Bergbautempo 1",
     "description": null
   },
   "Mining1_2": {
-    "localized_name": "Bergbautempo Lv. 2",
+    "localized_name": "Bergbautempo 2",
     "description": null
   },
   "Mining1_3": {
-    "localized_name": "Bergbautempo Lv. 3",
+    "localized_name": "Bergbautempo 3",
     "description": null
   },
   "Mining1_4": {
-    "localized_name": "Bergbautempo Lv. 4",
+    "localized_name": "Bergbautempo 4",
     "description": null
   },
   "Mining1_5": {
-    "localized_name": "Bergbautempo Lv. 5",
+    "localized_name": "Bergbautempo 5",
     "description": null
   },
   "Mining1_6": {
-    "localized_name": "Bergbautempo Lv. 6",
+    "localized_name": "Bergbautempo 6",
     "description": null
   },
   "Mining2": {
-    "localized_name": "Schnellexpedition Lv. 1",
+    "localized_name": "Schnellexpedition 1",
     "description": null
   },
   "Mining2_2": {
-    "localized_name": "Expeditionswissen Lv. 1",
+    "localized_name": "Expeditionswissen 1",
     "description": null
   },
   "Mining2_3": {
-    "localized_name": "Schnellexpedition Lv. 2",
+    "localized_name": "Schnellexpedition 2",
     "description": null
   },
   "Mining2_4": {
-    "localized_name": "Expeditionswissen Lv. 2",
+    "localized_name": "Expeditionswissen 2",
     "description": null
   },
   "Mining3": {
-    "localized_name": "Bergbauforschung Lv. 1",
+    "localized_name": "Bergbauforschung 1",
     "description": null
   },
   "Mining3_2": {
-    "localized_name": "Bergbauforschung Lv. 2",
+    "localized_name": "Bergbauforschung 2",
     "description": null
   },
   "Mining3_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "Mining3_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "Mining3_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "Mining4": {
-    "localized_name": "Optimierte Ölförderung Lv. 1",
+    "localized_name": "Optimierte Ölförderung 1",
     "description": null
   },
   "Mining4_2": {
-    "localized_name": "Optimierte Ölförderung Lv. 2",
+    "localized_name": "Optimierte Ölförderung 2",
     "description": null
   },
   "Mining4_3": {
-    "localized_name": "Optimierte Ölförderung Lv. 3",
+    "localized_name": "Optimierte Ölförderung 3",
     "description": null
   },
   "Mining5": {
@@ -524,71 +524,71 @@
     "description": null
   },
   "Seeding1": {
-    "localized_name": "Aussaattempo Lv. 1",
+    "localized_name": "Aussaattempo 1",
     "description": null
   },
   "Seeding1_2": {
-    "localized_name": "Aussaattempo Lv. 2",
+    "localized_name": "Aussaattempo 2",
     "description": null
   },
   "Seeding1_3": {
-    "localized_name": "Aussaattempo Lv. 3",
+    "localized_name": "Aussaattempo 3",
     "description": null
   },
   "Seeding1_4": {
-    "localized_name": "Aussaattempo Lv. 4",
+    "localized_name": "Aussaattempo 4",
     "description": null
   },
   "Seeding1_5": {
-    "localized_name": "Aussaattempo Lv. 5",
+    "localized_name": "Aussaattempo 5",
     "description": null
   },
   "Seeding1_6": {
-    "localized_name": "Aussaattempo Lv. 6",
+    "localized_name": "Aussaattempo 6",
     "description": null
   },
   "Seeding2": {
-    "localized_name": "Erntewissen Lv. 1",
+    "localized_name": "Anbauwissen 1",
     "description": null
   },
   "Seeding2_2": {
-    "localized_name": "Anbauwissen Lv. 1",
+    "localized_name": "Erntewissen 1",
     "description": null
   },
   "Seeding2_3": {
-    "localized_name": "Erntewissen Lv. 2",
+    "localized_name": "Anbauwissen 2",
     "description": null
   },
   "Seeding2_4": {
-    "localized_name": "Erntewissen Lv. 3",
+    "localized_name": "Anbauwissen 3",
     "description": null
   },
   "Seeding2_5": {
-    "localized_name": "Anbauwissen Lv. 2",
+    "localized_name": "Erntewissen 2",
     "description": null
   },
   "Seeding2_6": {
-    "localized_name": "Anbauwissen Lv. 3",
+    "localized_name": "Erntewissen 3",
     "description": null
   },
   "Seeding3": {
-    "localized_name": "Aussaatforschung Lv. 1",
+    "localized_name": "Aussaatforschung 1",
     "description": null
   },
   "Seeding3_2": {
-    "localized_name": "Aussaatforschung Lv. 2",
+    "localized_name": "Aussaatforschung 2",
     "description": null
   },
   "Seeding3_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "Seeding3_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "Seeding3_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "Seeding4": {
@@ -600,71 +600,71 @@
     "description": null
   },
   "Watering1": {
-    "localized_name": "Gießtempo Lv. 1",
+    "localized_name": "Bewässerungstempo 1",
     "description": null
   },
   "Watering1_2": {
-    "localized_name": "Gießtempo Lv. 2",
+    "localized_name": "Bewässerungstempo 2",
     "description": null
   },
   "Watering1_3": {
-    "localized_name": "Gießtempo Lv. 3",
+    "localized_name": "Bewässerungstempo 3",
     "description": null
   },
   "Watering1_4": {
-    "localized_name": "Gießtempo Lv. 4",
+    "localized_name": "Bewässerungstempo 4",
     "description": null
   },
   "Watering1_5": {
-    "localized_name": "Gießtempo Lv. 5",
+    "localized_name": "Bewässerungstempo 5",
     "description": null
   },
   "Watering1_6": {
-    "localized_name": "Gießtempo Lv. 6",
+    "localized_name": "Bewässerungstempo 6",
     "description": null
   },
   "Watering2": {
-    "localized_name": "Erntewissen Lv. 1",
+    "localized_name": "Anbauwissen 1",
     "description": null
   },
   "Watering2_2": {
-    "localized_name": "Anbauwissen Lv. 1",
+    "localized_name": "Erntewissen 1",
     "description": null
   },
   "Watering2_3": {
-    "localized_name": "Erntewissen Lv. 2",
+    "localized_name": "Anbauwissen 2",
     "description": null
   },
   "Watering2_4": {
-    "localized_name": "Anbauwissen Lv. 2",
+    "localized_name": "Erntewissen 2",
     "description": null
   },
   "Watering3": {
-    "localized_name": "Bewässerungsforschung Lv. 1",
+    "localized_name": "Bewässerungsforschung 1",
     "description": null
   },
   "Watering3_2": {
-    "localized_name": "Bewässerungsforschung Lv. 2",
+    "localized_name": "Bewässerungsforschung 2",
     "description": null
   },
   "Watering3_3": {
-    "localized_name": "Lagerverteidigung Lv. 1",
+    "localized_name": "Lagerverteidigung 1",
     "description": null
   },
   "Watering3_4": {
-    "localized_name": "Lagerverteidigung Lv. 2",
+    "localized_name": "Lagerverteidigung 2",
     "description": null
   },
   "Watering3_5": {
-    "localized_name": "Lagerverteidigung Lv. 3",
+    "localized_name": "Lagerverteidigung 3",
     "description": null
   },
   "Watering4": {
-    "localized_name": "Paldiumzerkleinerung Lv. 1",
+    "localized_name": "Paldiumzerkleinerung 1",
     "description": null
   },
   "Watering4_2": {
-    "localized_name": "Paldiumzerkleinerung Lv. 2",
+    "localized_name": "Paldiumzerkleinerung 2",
     "description": null
   },
   "Watering5": {

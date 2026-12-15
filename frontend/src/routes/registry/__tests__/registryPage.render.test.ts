@@ -11,6 +11,7 @@ const { appState } = vi.hoisted(() => ({
 	}
 }));
 
+vi.mock('$app/navigation', () => ({ goto: vi.fn() }));
 vi.mock('$states', () => ({ getAppState: () => appState }));
 
 vi.mock('$lib/components/bulk/PlayersTable.svelte', async () => ({

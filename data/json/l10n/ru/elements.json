@@ -20,15 +20,15 @@
     "description": null
   },
   "Ice": {
-    "localized_name": "Лед",
+    "localized_name": "Лёд",
     "description": null
   },
   "Leaf": {
-    "localized_name": "Природа",
+    "localized_name": "Трава",
     "description": null
   },
   "Normal": {
-    "localized_name": "Обычный",
+    "localized_name": "Нейтральный",
     "description": null
   },
   "Water": {

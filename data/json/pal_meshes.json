@@ -1,1622 +1,1787 @@
 {
   "alpaca": {
     "file": "alpaca_8e715b.glb",
-    "bytes": 119424,
-    "triangles": 13904
+    "bytes": 289556,
+    "triangles": 12212
   },
   "amaterasuwolf": {
     "file": "amaterasuwolf_89bf39.glb",
-    "bytes": 103528,
-    "triangles": 9934
+    "bytes": 226732,
+    "triangles": 8451
   },
   "amaterasuwolf_dark": {
     "file": "amaterasuwolf_dark_bc271f.glb",
-    "bytes": 95624,
-    "triangles": 9934
+    "bytes": 218836,
+    "triangles": 8451
   },
   "anubis": {
     "file": "anubis_e1dc5e.glb",
-    "bytes": 91428,
-    "triangles": 8428
+    "bytes": 210116,
+    "triangles": 6902
   },
   "anubis_skin001": {
     "file": "anubis_skin001_c45a43.glb",
-    "bytes": 158776,
-    "triangles": 10754
+    "bytes": 315284,
+    "triangles": 9414
   },
   "badcatgirl": {
     "file": "badcatgirl_01f9ef.glb",
-    "bytes": 141812,
-    "triangles": 12824
+    "bytes": 300108,
+    "triangles": 10574
   },
   "baphomet": {
     "file": "baphomet_11663b.glb",
-    "bytes": 114244,
-    "triangles": 9758
+    "bytes": 226196,
+    "triangles": 7590
   },
   "baphomet_dark": {
     "file": "baphomet_dark_9193d3.glb",
-    "bytes": 127956,
-    "triangles": 11494
+    "bytes": 262004,
+    "triangles": 8630
   },
   "bastet": {
     "file": "bastet_88c3ae.glb",
-    "bytes": 82456,
-    "triangles": 4476
+    "bytes": 146504,
+    "triangles": 3562
   },
   "bastet_ice": {
     "file": "bastet_ice_e0bc08.glb",
-    "bytes": 116376,
-    "triangles": 4529
+    "bytes": 182708,
+    "triangles": 3759
   },
   "berrygoat": {
     "file": "berrygoat_c698c1.glb",
-    "bytes": 173580,
-    "triangles": 13520
+    "bytes": 355212,
+    "triangles": 11797
   },
   "berrygoat_dark": {
     "file": "berrygoat_dark_06d9b0.glb",
-    "bytes": 175032,
-    "triangles": 13520
+    "bytes": 356672,
+    "triangles": 11797
   },
   "birddragon": {
     "file": "birddragon_035261.glb",
-    "bytes": 86744,
-    "triangles": 7856
+    "bytes": 199244,
+    "triangles": 6177
   },
   "birddragon_ice": {
     "file": "birddragon_ice_193857.glb",
-    "bytes": 117216,
-    "triangles": 7825
+    "bytes": 232660,
+    "triangles": 6489
   },
   "blackcentaur": {
     "file": "blackcentaur_31f23b.glb",
-    "bytes": 139152,
-    "triangles": 9714
+    "bytes": 255996,
+    "triangles": 7180
   },
   "blackgriffon": {
     "file": "blackgriffon_03d432.glb",
-    "bytes": 105552,
-    "triangles": 9502
+    "bytes": 223100,
+    "triangles": 7060
   },
   "blackgriffon_skin001": {
     "file": "blackgriffon_skin001_f6f9b9.glb",
-    "bytes": 171144,
-    "triangles": 12812
+    "bytes": 384948,
+    "triangles": 10940
   },
   "blackmetaldragon": {
     "file": "blackmetaldragon_c79e17.glb",
-    "bytes": 155764,
-    "triangles": 13206
+    "bytes": 338400,
+    "triangles": 10646
   },
   "blackpuppy": {
     "file": "blackpuppy_2c49dc.glb",
-    "bytes": 101148,
-    "triangles": 9178
+    "bytes": 229368,
+    "triangles": 8500
   },
   "blackpuppy_ice": {
     "file": "blackpuppy_ice_24e6ba.glb",
-    "bytes": 107092,
-    "triangles": 9178
+    "bytes": 235320,
+    "triangles": 8500
   },
   "blueberryfairy": {
     "file": "blueberryfairy_a80dca.glb",
-    "bytes": 102820,
-    "triangles": 9188
+    "bytes": 216884,
+    "triangles": 7370
   },
   "bluedragon": {
     "file": "bluedragon_b1c71d.glb",
-    "bytes": 79940,
-    "triangles": 6081
+    "bytes": 178328,
+    "triangles": 4994
   },
   "bluedragon_ice": {
     "file": "bluedragon_ice_875712.glb",
-    "bytes": 79492,
-    "triangles": 6081
+    "bytes": 177888,
+    "triangles": 4994
   },
   "blueplatypus": {
     "file": "blueplatypus_c7cd0a.glb",
-    "bytes": 80700,
-    "triangles": 7396
+    "bytes": 181408,
+    "triangles": 5658
   },
   "blueplatypus_fire": {
     "file": "blueplatypus_fire_33a5ac.glb",
-    "bytes": 79604,
-    "triangles": 7396
+    "bytes": 180320,
+    "triangles": 5658
   },
   "blueskydragon": {
     "file": "blueskydragon_dbc5b3.glb",
-    "bytes": 132372,
-    "triangles": 11168
+    "bytes": 325208,
+    "triangles": 9358
   },
   "bluethunderhorse": {
     "file": "bluethunderhorse_74e39f.glb",
-    "bytes": 118904,
-    "triangles": 6666
+    "bytes": 261016,
+    "triangles": 5670
   },
   "boar": {
     "file": "boar_957f55.glb",
-    "bytes": 59848,
-    "triangles": 4821
+    "bytes": 119264,
+    "triangles": 3756
   },
   "brownrabbit": {
     "file": "brownrabbit_5639ee.glb",
-    "bytes": 121288,
-    "triangles": 10860
+    "bytes": 259228,
+    "triangles": 8586
   },
   "cactusdoll": {
     "file": "cactusdoll_bc9782.glb",
-    "bytes": 80080,
-    "triangles": 7726
+    "bytes": 192792,
+    "triangles": 6804
   },
   "cactusdoll_dark": {
     "file": "cactusdoll_dark_62dd63.glb",
-    "bytes": 68228,
-    "triangles": 7726
+    "bytes": 181020,
+    "triangles": 6804
   },
   "candleghost": {
     "file": "candleghost_cedccf.glb",
-    "bytes": 98340,
-    "triangles": 10294
+    "bytes": 227480,
+    "triangles": 9500
   },
   "captainpenguin": {
     "file": "captainpenguin_15545e.glb",
-    "bytes": 154312,
-    "triangles": 15756
+    "bytes": 334840,
+    "triangles": 13262
   },
   "captainpenguin_black": {
     "file": "captainpenguin_black_8f8d47.glb",
-    "bytes": 152456,
-    "triangles": 15756
+    "bytes": 332996,
+    "triangles": 13262
   },
   "carbunclo": {
     "file": "carbunclo_58be9a.glb",
-    "bytes": 82356,
-    "triangles": 7154
+    "bytes": 176532,
+    "triangles": 6020
   },
   "catbat": {
     "file": "catbat_3c49ee.glb",
-    "bytes": 114796,
-    "triangles": 11090
+    "bytes": 248280,
+    "triangles": 8966
   },
   "catmage": {
     "file": "catmage_d9230f.glb",
-    "bytes": 103888,
-    "triangles": 9334
+    "bytes": 204116,
+    "triangles": 7904
   },
   "catmage_fire": {
     "file": "catmage_fire_8d7b15.glb",
-    "bytes": 105348,
-    "triangles": 9334
+    "bytes": 205588,
+    "triangles": 7904
   },
   "catmage_skin001": {
     "file": "catmage_skin001_7ce948.glb",
-    "bytes": 116328,
-    "triangles": 10500
+    "bytes": 251664,
+    "triangles": 9916
   },
   "catvampire": {
     "file": "catvampire_0a8fe5.glb",
-    "bytes": 70192,
-    "triangles": 6040
+    "bytes": 145792,
+    "triangles": 4989
   },
   "chickenpal": {
     "file": "chickenpal_ee188a.glb",
-    "bytes": 73828,
-    "triangles": 7350
+    "bytes": 149972,
+    "triangles": 6612
+  },
+  "chickenpal_gold": {
+    "file": "chickenpal_gold_62f548.glb",
+    "bytes": 145680,
+    "triangles": 6612
   },
   "clionetwins": {
     "file": "clionetwins_7ba6bd.glb",
-    "bytes": 122716,
-    "triangles": 12312
+    "bytes": 291712,
+    "triangles": 9515
   },
   "cloverfairy": {
     "file": "cloverfairy_65c516.glb",
-    "bytes": 101868,
-    "triangles": 10276
+    "bytes": 220604,
+    "triangles": 8299
   },
   "clownrabbit": {
     "file": "clownrabbit_41b2a4.glb",
-    "bytes": 142264,
-    "triangles": 12078
+    "bytes": 310748,
+    "triangles": 11104
+  },
+  "clownrabbit_skin001": {
+    "file": "clownrabbit_skin001_2d9908.glb",
+    "bytes": 510532,
+    "triangles": 16981
   },
   "colorfulbird": {
     "file": "colorfulbird_f95021.glb",
-    "bytes": 75436,
-    "triangles": 5899
+    "bytes": 216580,
+    "triangles": 5510
   },
   "cowpal": {
     "file": "cowpal_859148.glb",
-    "bytes": 64768,
-    "triangles": 5027
+    "bytes": 126612,
+    "triangles": 4464
   },
   "cubeturtle": {
     "file": "cubeturtle_3bd163.glb",
-    "bytes": 137804,
-    "triangles": 11611
+    "bytes": 297520,
+    "triangles": 9438
   },
   "cubeturtle_neutral": {
     "file": "cubeturtle_neutral_f01b46.glb",
-    "bytes": 136016,
-    "triangles": 11611
+    "bytes": 295748,
+    "triangles": 9438
   },
   "cutebutterfly": {
     "file": "cutebutterfly_de21e1.glb",
-    "bytes": 86608,
-    "triangles": 5996
+    "bytes": 174396,
+    "triangles": 4792
   },
   "cutefox": {
     "file": "cutefox_331042.glb",
-    "bytes": 70168,
-    "triangles": 5318
+    "bytes": 134900,
+    "triangles": 4430
   },
   "cutemole": {
     "file": "cutemole_282e1a.glb",
-    "bytes": 70084,
-    "triangles": 6008
+    "bytes": 135600,
+    "triangles": 5410
   },
   "dandeliongirl": {
     "file": "dandeliongirl_4a29f8.glb",
-    "bytes": 101020,
-    "triangles": 8538
+    "bytes": 225584,
+    "triangles": 7764
   },
   "darkalien": {
     "file": "darkalien_3b6216.glb",
-    "bytes": 118108,
-    "triangles": 11696
+    "bytes": 236184,
+    "triangles": 8780
   },
   "darkcrow": {
     "file": "darkcrow_9e80f4.glb",
-    "bytes": 69284,
-    "triangles": 6010
+    "bytes": 138432,
+    "triangles": 5016
   },
   "darkflamefox": {
     "file": "darkflamefox_fab612.glb",
-    "bytes": 120544,
-    "triangles": 11630
+    "bytes": 290416,
+    "triangles": 10534
   },
   "darkmechadragon": {
     "file": "darkmechadragon_346746.glb",
-    "bytes": 123432,
-    "triangles": 10814
+    "bytes": 259352,
+    "triangles": 8715
   },
   "darkscorpion": {
     "file": "darkscorpion_f1f1fe.glb",
-    "bytes": 140064,
-    "triangles": 13208
+    "bytes": 294692,
+    "triangles": 11351
   },
   "darkscorpion_ground": {
     "file": "darkscorpion_ground_9eda9f.glb",
-    "bytes": 131240,
-    "triangles": 13208
+    "bytes": 285880,
+    "triangles": 11351
   },
   "deer": {
     "file": "deer_f6f4ab.glb",
-    "bytes": 122928,
-    "triangles": 9134
+    "bytes": 238756,
+    "triangles": 7284
   },
   "deer_ground": {
     "file": "deer_ground_a43a8d.glb",
-    "bytes": 115044,
-    "triangles": 9134
+    "bytes": 230884,
+    "triangles": 7284
+  },
+  "desertboss": {
+    "file": "desertboss_131ffd.glb",
+    "bytes": 1167356,
+    "triangles": 42044
   },
   "domearmordragon": {
     "file": "domearmordragon_541136.glb",
-    "bytes": 118172,
-    "triangles": 7872
+    "bytes": 219212,
+    "triangles": 5838
   },
   "dreamdemon": {
     "file": "dreamdemon_9ab17b.glb",
-    "bytes": 98596,
-    "triangles": 9242
+    "bytes": 204848,
+    "triangles": 7898
+  },
+  "dreamdemon_skin001": {
+    "file": "dreamdemon_skin001_fc375b.glb",
+    "bytes": 425556,
+    "triangles": 14172
   },
   "drillgame": {
     "file": "drillgame_6875f5.glb",
-    "bytes": 113704,
-    "triangles": 9103
+    "bytes": 218616,
+    "triangles": 7898
   },
   "eagle": {
     "file": "eagle_c29e4d.glb",
-    "bytes": 133316,
-    "triangles": 9616
+    "bytes": 287392,
+    "triangles": 8050
   },
   "eleccat": {
     "file": "eleccat_aebe03.glb",
-    "bytes": 99144,
-    "triangles": 8920
+    "bytes": 217316,
+    "triangles": 7208
   },
   "eleclizard": {
     "file": "eleclizard_14727e.glb",
-    "bytes": 71500,
-    "triangles": 6412
+    "bytes": 150136,
+    "triangles": 5608
   },
   "elecpanda": {
     "file": "elecpanda_f53e97.glb",
-    "bytes": 84780,
-    "triangles": 6954
+    "bytes": 155024,
+    "triangles": 5839
   },
   "elecpomeranian": {
     "file": "elecpomeranian_631680.glb",
-    "bytes": 90480,
-    "triangles": 8733
+    "bytes": 191116,
+    "triangles": 6937
   },
   "elecsnail": {
     "file": "elecsnail_ff5408.glb",
-    "bytes": 110488,
-    "triangles": 9278
+    "bytes": 214768,
+    "triangles": 7296
   },
   "elecsnail_ground": {
     "file": "elecsnail_ground_ad2f36.glb",
-    "bytes": 108712,
-    "triangles": 9217
+    "bytes": 215220,
+    "triangles": 7776
+  },
+  "electricboss": {
+    "file": "electricboss_dfbb39.glb",
+    "bytes": 545016,
+    "triangles": 19851
   },
   "fairydragon": {
     "file": "fairydragon_2d89e9.glb",
-    "bytes": 83704,
-    "triangles": 6813
+    "bytes": 184028,
+    "triangles": 5402
   },
   "fairydragon_water": {
     "file": "fairydragon_water_e6147c.glb",
-    "bytes": 88804,
-    "triangles": 6977
+    "bytes": 189240,
+    "triangles": 5506
   },
   "featherostrich": {
     "file": "featherostrich_e92db4.glb",
-    "bytes": 113880,
-    "triangles": 9496
+    "bytes": 293008,
+    "triangles": 7549
   },
   "fengyundeeper": {
     "file": "fengyundeeper_b87495.glb",
-    "bytes": 125132,
-    "triangles": 10700
+    "bytes": 262068,
+    "triangles": 9224
   },
   "fengyundeeper_electric": {
     "file": "fengyundeeper_electric_1aa43b.glb",
-    "bytes": 123468,
-    "triangles": 10700
+    "bytes": 260424,
+    "triangles": 9224
   },
   "firekirin": {
     "file": "firekirin_d0198a.glb",
-    "bytes": 101212,
-    "triangles": 9592
+    "bytes": 223172,
+    "triangles": 8132
   },
   "firekirin_dark": {
     "file": "firekirin_dark_c5326d.glb",
-    "bytes": 94696,
-    "triangles": 9566
+    "bytes": 222540,
+    "triangles": 8152
   },
   "flamebambi": {
     "file": "flamebambi_083eec.glb",
-    "bytes": 95592,
-    "triangles": 7968
+    "bytes": 248640,
+    "triangles": 7544
   },
   "flamebuffalo": {
     "file": "flamebuffalo_7509c9.glb",
-    "bytes": 145716,
-    "triangles": 16603
+    "bytes": 315056,
+    "triangles": 14275
   },
   "flowerdinosaur": {
     "file": "flowerdinosaur_050255.glb",
-    "bytes": 102888,
-    "triangles": 10200
+    "bytes": 221728,
+    "triangles": 8206
   },
   "flowerdinosaur_electric": {
     "file": "flowerdinosaur_electric_691a47.glb",
-    "bytes": 103336,
-    "triangles": 10200
+    "bytes": 222196,
+    "triangles": 8206
   },
   "flowerdoll": {
     "file": "flowerdoll_ec93d2.glb",
-    "bytes": 146564,
-    "triangles": 14499
+    "bytes": 336616,
+    "triangles": 11412
   },
   "flowerdoll_fire": {
     "file": "flowerdoll_fire_8eda6b.glb",
-    "bytes": 142852,
-    "triangles": 14499
+    "bytes": 332916,
+    "triangles": 11412
   },
   "flowerprince": {
     "file": "flowerprince_b7fdda.glb",
-    "bytes": 109664,
-    "triangles": 13479
+    "bytes": 288808,
+    "triangles": 10317
   },
   "flowerrabbit": {
     "file": "flowerrabbit_cce092.glb",
-    "bytes": 102992,
-    "triangles": 9426
+    "bytes": 211260,
+    "triangles": 7944
   },
   "fluffybird": {
     "file": "fluffybird_b5ed03.glb",
-    "bytes": 85216,
-    "triangles": 8836
+    "bytes": 214680,
+    "triangles": 7363
   },
   "flyingmanta": {
     "file": "flyingmanta_b8cd73.glb",
-    "bytes": 59616,
-    "triangles": 4192
+    "bytes": 138308,
+    "triangles": 4252
   },
   "flyingmanta_thunder": {
     "file": "flyingmanta_thunder_dbb3d9.glb",
-    "bytes": 66656,
-    "triangles": 4192
+    "bytes": 145364,
+    "triangles": 4252
+  },
+  "forestboss": {
+    "file": "forestboss_d53994.glb",
+    "bytes": 973352,
+    "triangles": 38360
   },
   "foxexorcist": {
     "file": "foxexorcist_160188.glb",
-    "bytes": 113696,
-    "triangles": 10442
+    "bytes": 260848,
+    "triangles": 8566
   },
   "foxmage": {
     "file": "foxmage_f105ca.glb",
-    "bytes": 124068,
-    "triangles": 11156
+    "bytes": 253524,
+    "triangles": 10086
   },
   "foxmage_dark": {
     "file": "foxmage_dark_c0584f.glb",
-    "bytes": 122700,
-    "triangles": 11156
+    "bytes": 252168,
+    "triangles": 10086
   },
   "ganesha": {
     "file": "ganesha_7d8782.glb",
-    "bytes": 58348,
-    "triangles": 3182
+    "bytes": 92792,
+    "triangles": 2723
   },
   "garm": {
     "file": "garm_d03759.glb",
-    "bytes": 77748,
-    "triangles": 5582
+    "bytes": 150020,
+    "triangles": 4610
   },
   "ghostanglerfish": {
     "file": "ghostanglerfish_6cb2e5.glb",
-    "bytes": 93872,
-    "triangles": 8408
+    "bytes": 222428,
+    "triangles": 7162
   },
   "ghostanglerfish_fire": {
     "file": "ghostanglerfish_fire_58dd88.glb",
-    "bytes": 96356,
-    "triangles": 8408
+    "bytes": 224920,
+    "triangles": 7162
   },
   "ghostbeast": {
     "file": "ghostbeast_a80d81.glb",
-    "bytes": 87124,
-    "triangles": 7910
+    "bytes": 183672,
+    "triangles": 6488
   },
   "ghostblackcat": {
     "file": "ghostblackcat_b2bdcb.glb",
-    "bytes": 114720,
-    "triangles": 9811
+    "bytes": 272376,
+    "triangles": 9414
+  },
+  "ghostblackcat_skin001": {
+    "file": "ghostblackcat_skin001_a06f72.glb",
+    "bytes": 317508,
+    "triangles": 10799
   },
   "ghostdragon": {
     "file": "ghostdragon_fefbbc.glb",
-    "bytes": 125616,
-    "triangles": 8930
+    "bytes": 319876,
+    "triangles": 8973
   },
   "ghostdragon_fire": {
     "file": "ghostdragon_fire_688828.glb",
-    "bytes": 101540,
-    "triangles": 8930
+    "bytes": 295852,
+    "triangles": 8973
+  },
+  "ghostdragon_fire_skin001": {
+    "file": "ghostdragon_fire_skin001_e657ae.glb",
+    "bytes": 474836,
+    "triangles": 12068
+  },
+  "ghostdragon_skin001": {
+    "file": "ghostdragon_skin001_7c4379.glb",
+    "bytes": 493728,
+    "triangles": 12068
   },
   "ghostrabbit": {
     "file": "ghostrabbit_e5792b.glb",
-    "bytes": 123536,
-    "triangles": 10274
+    "bytes": 258364,
+    "triangles": 9188
   },
   "ghostrabbit_grass": {
     "file": "ghostrabbit_grass_1859c2.glb",
-    "bytes": 124372,
-    "triangles": 10274
+    "bytes": 259212,
+    "triangles": 9188
   },
   "goldenhorse": {
     "file": "goldenhorse_b5cce5.glb",
-    "bytes": 122608,
-    "triangles": 10192
+    "bytes": 266316,
+    "triangles": 7098
   },
   "gorilla": {
     "file": "gorilla_a48853.glb",
-    "bytes": 124864,
-    "triangles": 11897
+    "bytes": 263024,
+    "triangles": 9644
   },
   "gorilla_ground": {
     "file": "gorilla_ground_c97c25.glb",
-    "bytes": 117516,
-    "triangles": 11897
+    "bytes": 255688,
+    "triangles": 9644
+  },
+  "grassboss": {
+    "file": "grassboss_c9497a.glb",
+    "bytes": 797572,
+    "triangles": 30062
+  },
+  "grassboss_skin001": {
+    "file": "grassboss_skin001_698795.glb",
+    "bytes": 1002592,
+    "triangles": 38204
   },
   "grassgolem": {
     "file": "grassgolem_284221.glb",
-    "bytes": 221304,
-    "triangles": 9262
+    "bytes": 425628,
+    "triangles": 10033
   },
   "grassgolem_dark": {
     "file": "grassgolem_dark_2aacb3.glb",
-    "bytes": 164680,
-    "triangles": 9262
+    "bytes": 369012,
+    "triangles": 10033
+  },
+  "grassgolem_dark_skin001": {
+    "file": "grassgolem_dark_skin001_028927.glb",
+    "bytes": 623668,
+    "triangles": 9680
+  },
+  "grassgolem_skin001": {
+    "file": "grassgolem_skin001_79d48a.glb",
+    "bytes": 403936,
+    "triangles": 7616
   },
   "grassmammoth": {
     "file": "grassmammoth_b6b34b.glb",
-    "bytes": 139820,
-    "triangles": 14992
+    "bytes": 302888,
+    "triangles": 11361
   },
   "grassmammoth_ice": {
     "file": "grassmammoth_ice_d756a5.glb",
-    "bytes": 162456,
-    "triangles": 14980
+    "bytes": 327044,
+    "triangles": 11564
   },
   "grassminotaur": {
     "file": "grassminotaur_617dd9.glb",
-    "bytes": 140248,
-    "triangles": 15395
+    "bytes": 327272,
+    "triangles": 12678
   },
   "grassminotaur_ice": {
     "file": "grassminotaur_ice_0b4500.glb",
-    "bytes": 154924,
-    "triangles": 15493
+    "bytes": 344988,
+    "triangles": 12906
   },
   "grasspanda": {
     "file": "grasspanda_aea987.glb",
-    "bytes": 77108,
-    "triangles": 7467
+    "bytes": 164304,
+    "triangles": 6581
   },
   "grasspanda_electric": {
     "file": "grasspanda_electric_5761e8.glb",
-    "bytes": 92016,
-    "triangles": 7706
+    "bytes": 186572,
+    "triangles": 7086
   },
   "grassrabbitman": {
     "file": "grassrabbitman_d7008a.glb",
-    "bytes": 120576,
-    "triangles": 10907
+    "bytes": 287492,
+    "triangles": 8883
   },
   "grimgirl": {
     "file": "grimgirl_60500e.glb",
-    "bytes": 86416,
-    "triangles": 7134
+    "bytes": 242600,
+    "triangles": 7214
   },
   "guardiandog": {
     "file": "guardiandog_67779f.glb",
-    "bytes": 137112,
-    "triangles": 12603
+    "bytes": 322944,
+    "triangles": 10566
   },
   "hadesbird": {
     "file": "hadesbird_269e55.glb",
-    "bytes": 124444,
-    "triangles": 12401
+    "bytes": 380004,
+    "triangles": 13212
   },
   "hadesbird_electric": {
     "file": "hadesbird_electric_eb7b99.glb",
-    "bytes": 128368,
-    "triangles": 12401
+    "bytes": 383952,
+    "triangles": 13212
   },
   "hawkbird": {
     "file": "hawkbird_a9cf73.glb",
-    "bytes": 106856,
-    "triangles": 9260
+    "bytes": 269684,
+    "triangles": 8145
   },
   "hedgehog": {
     "file": "hedgehog_c5b221.glb",
-    "bytes": 85432,
-    "triangles": 6828
+    "bytes": 157780,
+    "triangles": 5335
   },
   "hedgehog_ice": {
     "file": "hedgehog_ice_f096cc.glb",
-    "bytes": 117544,
-    "triangles": 6819
+    "bytes": 190404,
+    "triangles": 5378
   },
   "herculesbeetle": {
     "file": "herculesbeetle_0df2b9.glb",
-    "bytes": 156024,
-    "triangles": 12050
+    "bytes": 273392,
+    "triangles": 10141
   },
   "herculesbeetle_ground": {
     "file": "herculesbeetle_ground_109fa6.glb",
-    "bytes": 158980,
-    "triangles": 12050
+    "bytes": 276360,
+    "triangles": 10141
   },
   "hoodghost": {
     "file": "hoodghost_a391de.glb",
-    "bytes": 85348,
-    "triangles": 7725
+    "bytes": 216548,
+    "triangles": 6583
   },
   "horus": {
     "file": "horus_5b9d56.glb",
-    "bytes": 131956,
-    "triangles": 9570
+    "bytes": 280420,
+    "triangles": 7193
   },
   "horus_unique": {
     "file": "horus_unique_9c6134.glb",
-    "bytes": 131956,
-    "triangles": 9570
+    "bytes": 280316,
+    "triangles": 7193
   },
   "horus_water": {
     "file": "horus_water_5b19a8.glb",
-    "bytes": 133020,
-    "triangles": 9570
+    "bytes": 281380,
+    "triangles": 7193
   },
   "icecrocodile": {
     "file": "icecrocodile_f63b2b.glb",
-    "bytes": 74832,
-    "triangles": 6889
+    "bytes": 158168,
+    "triangles": 5655
   },
   "icedeer": {
     "file": "icedeer_f19198.glb",
-    "bytes": 177272,
-    "triangles": 13480
+    "bytes": 326208,
+    "triangles": 9839
   },
   "icefox": {
     "file": "icefox_a7175c.glb",
-    "bytes": 86776,
-    "triangles": 8131
+    "bytes": 176748,
+    "triangles": 5860
   },
   "icehorse": {
     "file": "icehorse_b50751.glb",
-    "bytes": 122968,
-    "triangles": 8842
+    "bytes": 242268,
+    "triangles": 6440
   },
   "icehorse_dark": {
     "file": "icehorse_dark_67d231.glb",
-    "bytes": 112696,
-    "triangles": 8842
+    "bytes": 232008,
+    "triangles": 6440
+  },
+  "icehorse_skin001": {
+    "file": "icehorse_skin001_303cc1.glb",
+    "bytes": 334740,
+    "triangles": 8900
   },
   "icehorse_skin002": {
     "file": "icehorse_skin002_2f3639.glb",
-    "bytes": 214896,
-    "triangles": 12855
+    "bytes": 479584,
+    "triangles": 11368
   },
   "icenarwhal": {
     "file": "icenarwhal_0b7255.glb",
-    "bytes": 79308,
-    "triangles": 6114
+    "bytes": 165308,
+    "triangles": 5143
   },
   "icenarwhal_fire": {
     "file": "icenarwhal_fire_08b1ca.glb",
-    "bytes": 77332,
-    "triangles": 6114
+    "bytes": 163340,
+    "triangles": 5143
   },
   "iceseal": {
     "file": "iceseal_3c03af.glb",
-    "bytes": 81960,
-    "triangles": 7078
+    "bytes": 159044,
+    "triangles": 6288
   },
   "iceseal_ground": {
     "file": "iceseal_ground_1f9a10.glb",
-    "bytes": 78464,
-    "triangles": 7078
+    "bytes": 155560,
+    "triangles": 6288
   },
   "icewitch": {
     "file": "icewitch_65eed6.glb",
-    "bytes": 202924,
-    "triangles": 11789
+    "bytes": 349356,
+    "triangles": 10274
   },
   "jellyfishfairy": {
     "file": "jellyfishfairy_8071b5.glb",
-    "bytes": 118764,
-    "triangles": 13344
+    "bytes": 278944,
+    "triangles": 11868
   },
   "jellyfishghost": {
     "file": "jellyfishghost_794d6f.glb",
-    "bytes": 87044,
-    "triangles": 9586
+    "bytes": 199952,
+    "triangles": 8080
   },
   "jetdragon": {
     "file": "jetdragon_fb3c01.glb",
-    "bytes": 73460,
-    "triangles": 5265
+    "bytes": 175044,
+    "triangles": 5090
   },
   "jetdragon_skin001": {
     "file": "jetdragon_skin001_ce44ae.glb",
-    "bytes": 127484,
-    "triangles": 7585
+    "bytes": 304868,
+    "triangles": 7551
   },
   "kabukiman": {
     "file": "kabukiman_eaeb62.glb",
-    "bytes": 154088,
-    "triangles": 16071
+    "bytes": 347508,
+    "triangles": 13536
   },
   "kelpie": {
     "file": "kelpie_8d972c.glb",
-    "bytes": 51300,
-    "triangles": 3940
+    "bytes": 97520,
+    "triangles": 2960
   },
   "kelpie_fire": {
     "file": "kelpie_fire_6925d8.glb",
-    "bytes": 49516,
-    "triangles": 3940
+    "bytes": 95744,
+    "triangles": 2960
   },
   "kendofrog": {
     "file": "kendofrog_99ec3d.glb",
-    "bytes": 91356,
-    "triangles": 6958
+    "bytes": 173168,
+    "triangles": 5884
   },
   "kendofrog_dark": {
     "file": "kendofrog_dark_c5d27f.glb",
-    "bytes": 91312,
-    "triangles": 6923
+    "bytes": 172784,
+    "triangles": 5801
   },
   "kendofrog_skin001": {
     "file": "kendofrog_skin001_90f87e.glb",
-    "bytes": 105704,
-    "triangles": 8002
+    "bytes": 197808,
+    "triangles": 6822
   },
   "kingalpaca": {
     "file": "kingalpaca_bba5f2.glb",
-    "bytes": 149756,
-    "triangles": 16800
+    "bytes": 328232,
+    "triangles": 13908
   },
   "kingalpaca_ice": {
     "file": "kingalpaca_ice_5d04c3.glb",
-    "bytes": 175904,
-    "triangles": 17120
+    "bytes": 354164,
+    "triangles": 14443
   },
   "kingbahamut": {
     "file": "kingbahamut_ea4266.glb",
-    "bytes": 165292,
-    "triangles": 15593
+    "bytes": 311848,
+    "triangles": 13236
   },
   "kingbahamut_dragon": {
     "file": "kingbahamut_dragon_f0d54b.glb",
-    "bytes": 160292,
-    "triangles": 15593
+    "bytes": 306860,
+    "triangles": 13236
   },
   "kingsunfish": {
     "file": "kingsunfish_43211a.glb",
-    "bytes": 85872,
-    "triangles": 8598
+    "bytes": 184304,
+    "triangles": 7488
   },
   "kingsunfish_thunder": {
     "file": "kingsunfish_thunder_b694d2.glb",
-    "bytes": 85812,
-    "triangles": 8598
+    "bytes": 184260,
+    "triangles": 7488
   },
   "kingwhale": {
     "file": "kingwhale_a88185.glb",
-    "bytes": 113768,
-    "triangles": 7032
+    "bytes": 244624,
+    "triangles": 6677
   },
   "kirin": {
     "file": "kirin_06043b.glb",
-    "bytes": 75424,
-    "triangles": 4756
+    "bytes": 140396,
+    "triangles": 3478
   },
   "kirin_ice": {
     "file": "kirin_ice_df59fe.glb",
-    "bytes": 76908,
-    "triangles": 4756
+    "bytes": 141888,
+    "triangles": 3478
   },
   "kitsunebi": {
     "file": "kitsunebi_afd50d.glb",
-    "bytes": 66860,
-    "triangles": 4768
+    "bytes": 126728,
+    "triangles": 4138
   },
   "kitsunebi_ice": {
     "file": "kitsunebi_ice_25f614.glb",
-    "bytes": 79412,
-    "triangles": 4768
+    "bytes": 139404,
+    "triangles": 4134
   },
   "lanternbutler": {
     "file": "lanternbutler_111ad1.glb",
-    "bytes": 140608,
-    "triangles": 13535
+    "bytes": 322732,
+    "triangles": 11437
   },
   "lavagirl": {
     "file": "lavagirl_086a2f.glb",
-    "bytes": 101096,
-    "triangles": 9692
+    "bytes": 197780,
+    "triangles": 8766
   },
   "lazycatfish": {
     "file": "lazycatfish_803f4b.glb",
-    "bytes": 59068,
-    "triangles": 4524
+    "bytes": 118840,
+    "triangles": 3720
   },
   "lazycatfish_gold": {
     "file": "lazycatfish_gold_12e2f2.glb",
-    "bytes": 56896,
-    "triangles": 4524
+    "bytes": 116680,
+    "triangles": 3720
   },
   "lazydragon": {
     "file": "lazydragon_5662d9.glb",
-    "bytes": 46376,
-    "triangles": 4348
+    "bytes": 98160,
+    "triangles": 3646
   },
   "lazydragon_electric": {
     "file": "lazydragon_electric_fd5631.glb",
-    "bytes": 52784,
-    "triangles": 4416
+    "bytes": 106496,
+    "triangles": 3714
   },
   "lazydragon_skin001": {
     "file": "lazydragon_skin001_8718b8.glb",
-    "bytes": 67056,
-    "triangles": 6209
+    "bytes": 164180,
+    "triangles": 6733
   },
   "leafmomonga": {
     "file": "leafmomonga_1b7947.glb",
-    "bytes": 87616,
-    "triangles": 8560
+    "bytes": 228148,
+    "triangles": 8606
+  },
+  "leafmomonga_skin001": {
+    "file": "leafmomonga_skin001_e7fada.glb",
+    "bytes": 295112,
+    "triangles": 10584
   },
   "leafprincess": {
     "file": "leafprincess_5c5c20.glb",
-    "bytes": 114496,
-    "triangles": 11502
+    "bytes": 267116,
+    "triangles": 10470
   },
   "legenddeer": {
     "file": "legenddeer_daa83a.glb",
-    "bytes": 118540,
-    "triangles": 11312
+    "bytes": 270856,
+    "triangles": 8582
   },
   "lilyqueen": {
     "file": "lilyqueen_fa2d25.glb",
-    "bytes": 117612,
-    "triangles": 11087
+    "bytes": 284640,
+    "triangles": 8710
   },
   "lilyqueen_ice": {
     "file": "lilyqueen_ice_83a152.glb",
-    "bytes": 151940,
-    "triangles": 13254
+    "bytes": 375972,
+    "triangles": 11192
   },
   "lilyqueen_ice_skin002": {
     "file": "lilyqueen_ice_skin002_de9510.glb",
-    "bytes": 199356,
-    "triangles": 15135
+    "bytes": 482572,
+    "triangles": 13374
+  },
+  "lilyqueen_skin001": {
+    "file": "lilyqueen_skin001_a60fd1.glb",
+    "bytes": 356252,
+    "triangles": 10637
   },
   "lilyqueen_skin002": {
     "file": "lilyqueen_skin002_f33421.glb",
-    "bytes": 193740,
-    "triangles": 15135
+    "bytes": 476864,
+    "triangles": 13373
   },
   "littlebriarrose": {
     "file": "littlebriarrose_33a678.glb",
-    "bytes": 101224,
-    "triangles": 8354
+    "bytes": 214460,
+    "triangles": 7580
   },
   "lizardman": {
     "file": "lizardman_ffe6ad.glb",
-    "bytes": 92776,
-    "triangles": 8986
+    "bytes": 186456,
+    "triangles": 7656
   },
   "lizardman_fire": {
     "file": "lizardman_fire_7ab8ba.glb",
-    "bytes": 93788,
-    "triangles": 8986
+    "bytes": 187476,
+    "triangles": 7656
   },
   "longcat": {
     "file": "longcat_4e2b41.glb",
-    "bytes": 111372,
-    "triangles": 10450
+    "bytes": 235032,
+    "triangles": 8446
   },
   "lotusdragon": {
     "file": "lotusdragon_37c55f.glb",
-    "bytes": 113876,
-    "triangles": 10183
+    "bytes": 372492,
+    "triangles": 10156
   },
   "manticore": {
     "file": "manticore_a191b3.glb",
-    "bytes": 137728,
-    "triangles": 16225
+    "bytes": 346484,
+    "triangles": 15085
   },
   "manticore_dark": {
     "file": "manticore_dark_92fb89.glb",
-    "bytes": 141708,
-    "triangles": 16225
+    "bytes": 350420,
+    "triangles": 15085
   },
   "mimicdog": {
     "file": "mimicdog_7679a4.glb",
-    "bytes": 94932,
-    "triangles": 8704
+    "bytes": 251020,
+    "triangles": 7994
   },
   "monkey": {
     "file": "monkey_ab87d2.glb",
-    "bytes": 93772,
-    "triangles": 7741
+    "bytes": 198000,
+    "triangles": 6558
   },
   "monkey_fire": {
     "file": "monkey_fire_ce7fa5.glb",
-    "bytes": 92028,
-    "triangles": 7741
+    "bytes": 196268,
+    "triangles": 6558
   },
   "monochromequeen": {
     "file": "monochromequeen_a95ca6.glb",
-    "bytes": 107592,
-    "triangles": 9547
+    "bytes": 247944,
+    "triangles": 7442
   },
   "moonchild": {
     "file": "moonchild_a31d04.glb",
-    "bytes": 102172,
-    "triangles": 9927
+    "bytes": 230836,
+    "triangles": 8212
   },
   "moonqueen": {
     "file": "moonqueen_4f7efc.glb",
-    "bytes": 114236,
-    "triangles": 10621
+    "bytes": 298308,
+    "triangles": 9246
   },
   "mopbaby": {
     "file": "mopbaby_459309.glb",
-    "bytes": 70516,
-    "triangles": 6156
+    "bytes": 146840,
+    "triangles": 4490
   },
   "mopking": {
     "file": "mopking_c6a09d.glb",
-    "bytes": 70844,
-    "triangles": 6892
+    "bytes": 150700,
+    "triangles": 5422
   },
   "mothman": {
     "file": "mothman_43ac04.glb",
-    "bytes": 115044,
-    "triangles": 11508
+    "bytes": 272068,
+    "triangles": 8908
   },
   "mummypal": {
     "file": "mummypal_3a5d49.glb",
-    "bytes": 122048,
-    "triangles": 11472
+    "bytes": 278248,
+    "triangles": 10353
   },
   "mushroomdragon": {
     "file": "mushroomdragon_fc3e39.glb",
-    "bytes": 63320,
-    "triangles": 5948
+    "bytes": 136368,
+    "triangles": 4996
   },
   "mushroomdragon_dark": {
     "file": "mushroomdragon_dark_95f8bf.glb",
-    "bytes": 63508,
-    "triangles": 5948
+    "bytes": 136568,
+    "triangles": 4996
   },
   "mushroomlady": {
     "file": "mushroomlady_4290b4.glb",
-    "bytes": 107328,
-    "triangles": 10414
+    "bytes": 250176,
+    "triangles": 9027
   },
   "mutant": {
     "file": "mutant_040feb.glb",
-    "bytes": 78776,
-    "triangles": 6408
+    "bytes": 169932,
+    "triangles": 5266
+  },
+  "mutant_skin001": {
+    "file": "mutant_skin001_0d762b.glb",
+    "bytes": 185152,
+    "triangles": 4984
   },
   "mysterymask": {
     "file": "mysterymask_394200.glb",
-    "bytes": 102928,
-    "triangles": 8489
+    "bytes": 254924,
+    "triangles": 7653
   },
   "naughtycat": {
     "file": "naughtycat_eba74a.glb",
-    "bytes": 102184,
-    "triangles": 9098
+    "bytes": 200084,
+    "triangles": 7291
   },
   "negativekoala": {
     "file": "negativekoala_783513.glb",
-    "bytes": 59296,
-    "triangles": 5042
+    "bytes": 123848,
+    "triangles": 4510
   },
   "negativekoala_skin001": {
     "file": "negativekoala_skin001_375da8.glb",
-    "bytes": 89700,
-    "triangles": 6058
+    "bytes": 169668,
+    "triangles": 5548
+  },
+  "negativekoala_skin002": {
+    "file": "negativekoala_skin002_edd923.glb",
+    "bytes": 219300,
+    "triangles": 7942
   },
   "negativeoctopus": {
     "file": "negativeoctopus_0d4f9e.glb",
-    "bytes": 80528,
-    "triangles": 6028
+    "bytes": 175212,
+    "triangles": 5188
   },
   "negativeoctopus_neutral": {
     "file": "negativeoctopus_neutral_57fb17.glb",
-    "bytes": 81280,
-    "triangles": 6028
+    "bytes": 175980,
+    "triangles": 5188
   },
   "nightbluehorse": {
     "file": "nightbluehorse_307639.glb",
-    "bytes": 131256,
-    "triangles": 11530
+    "bytes": 311120,
+    "triangles": 9759
   },
   "nightbluehorse_neutral": {
     "file": "nightbluehorse_neutral_24b81b.glb",
-    "bytes": 120220,
-    "triangles": 11530
+    "bytes": 300100,
+    "triangles": 9759
   },
   "nightfox": {
     "file": "nightfox_d65457.glb",
-    "bytes": 137264,
-    "triangles": 8358
+    "bytes": 293888,
+    "triangles": 7294
   },
   "nightlady": {
     "file": "nightlady_514cda.glb",
-    "bytes": 122316,
-    "triangles": 11802
+    "bytes": 341856,
+    "triangles": 10937
   },
   "nightlady_pink": {
     "file": "nightlady_pink_146e6e.glb",
-    "bytes": 130984,
-    "triangles": 11802
+    "bytes": 350532,
+    "triangles": 10937
   },
   "octopusgirl": {
     "file": "octopusgirl_021ab2.glb",
-    "bytes": 115840,
-    "triangles": 11908
+    "bytes": 340304,
+    "triangles": 10650
   },
   "octopusgirl_neutral": {
     "file": "octopusgirl_neutral_f0d118.glb",
-    "bytes": 116392,
-    "triangles": 11908
+    "bytes": 340872,
+    "triangles": 10650
   },
   "onighostgirl": {
     "file": "onighostgirl_d098b5.glb",
-    "bytes": 92240,
-    "triangles": 7754
+    "bytes": 185572,
+    "triangles": 7146
   },
   "pandagirl": {
     "file": "pandagirl_6adb5c.glb",
-    "bytes": 109180,
-    "triangles": 9715
+    "bytes": 224332,
+    "triangles": 8630
+  },
+  "pandagirl_skin001": {
+    "file": "pandagirl_skin001_eff432.glb",
+    "bytes": 380852,
+    "triangles": 13581
   },
   "penguin": {
     "file": "penguin_73335c.glb",
-    "bytes": 56400,
-    "triangles": 4690
+    "bytes": 105324,
+    "triangles": 3992
   },
   "penguin_electric": {
     "file": "penguin_electric_c75a87.glb",
-    "bytes": 56776,
-    "triangles": 4690
+    "bytes": 105712,
+    "triangles": 3992
   },
   "penguin_skin001": {
     "file": "penguin_skin001_4cc7e5.glb",
-    "bytes": 79104,
-    "triangles": 6536
+    "bytes": 154196,
+    "triangles": 5860
   },
   "pinkcat": {
     "file": "pinkcat_f87873.glb",
-    "bytes": 79640,
-    "triangles": 5550
+    "bytes": 140960,
+    "triangles": 4956
   },
   "pinkcat_skin001": {
     "file": "pinkcat_skin001_0c525e.glb",
-    "bytes": 85496,
-    "triangles": 5956
+    "bytes": 163456,
+    "triangles": 5484
+  },
+  "pinkcat_skin002": {
+    "file": "pinkcat_skin002_b83351.glb",
+    "bytes": 268136,
+    "triangles": 8000
   },
   "pinkcat_skin003": {
     "file": "pinkcat_skin003_a844da.glb",
-    "bytes": 81476,
-    "triangles": 6088
+    "bytes": 155112,
+    "triangles": 5696
   },
   "pinkcat_skin004": {
     "file": "pinkcat_skin004_d3f49c.glb",
-    "bytes": 146040,
-    "triangles": 11892
+    "bytes": 276816,
+    "triangles": 11360
   },
   "pinklizard": {
     "file": "pinklizard_604c67.glb",
-    "bytes": 111060,
-    "triangles": 9831
+    "bytes": 262884,
+    "triangles": 7745
   },
   "pinkrabbit": {
     "file": "pinkrabbit_1fb3ca.glb",
-    "bytes": 96356,
-    "triangles": 9544
+    "bytes": 202840,
+    "triangles": 7916
   },
   "pinkrabbit_grass": {
     "file": "pinkrabbit_grass_0f6bd4.glb",
-    "bytes": 96696,
-    "triangles": 9544
+    "bytes": 203192,
+    "triangles": 7916
   },
   "plantslime": {
     "file": "plantslime_031c2b.glb",
-    "bytes": 53264,
-    "triangles": 4278
+    "bytes": 100008,
+    "triangles": 4060
   },
   "plantslime_skin001": {
     "file": "plantslime_skin001_892f53.glb",
-    "bytes": 82096,
-    "triangles": 5734
+    "bytes": 155168,
+    "triangles": 5594
   },
   "plesiosaur": {
     "file": "plesiosaur_7ddbac.glb",
-    "bytes": 107852,
-    "triangles": 9221
+    "bytes": 306620,
+    "triangles": 9278
   },
   "poseidonorca": {
     "file": "poseidonorca_ec7e31.glb",
-    "bytes": 124616,
-    "triangles": 10179
+    "bytes": 257276,
+    "triangles": 8230
   },
   "purplespider": {
     "file": "purplespider_4bd2a8.glb",
-    "bytes": 122292,
-    "triangles": 12449
+    "bytes": 267436,
+    "triangles": 10870
+  },
+  "purplespider_skin001": {
+    "file": "purplespider_skin001_d0fa3b.glb",
+    "bytes": 449932,
+    "triangles": 16327
   },
   "queenbee": {
     "file": "queenbee_770fbb.glb",
-    "bytes": 95500,
-    "triangles": 7666
+    "bytes": 218248,
+    "triangles": 6978
   },
   "raijindaughter": {
     "file": "raijindaughter_98cdff.glb",
-    "bytes": 92036,
-    "triangles": 11318
+    "bytes": 218160,
+    "triangles": 9025
   },
   "raijindaughter_water": {
     "file": "raijindaughter_water_aa2cf2.glb",
-    "bytes": 91412,
-    "triangles": 11318
+    "bytes": 217548,
+    "triangles": 9025
   },
   "redarmorbird": {
     "file": "redarmorbird_8fb5b0.glb",
-    "bytes": 173488,
-    "triangles": 17841
+    "bytes": 397572,
+    "triangles": 12662
   },
   "redflowerbird": {
     "file": "redflowerbird_3d90be.glb",
-    "bytes": 119432,
-    "triangles": 9837
+    "bytes": 254116,
+    "triangles": 7954
   },
   "robinhood": {
     "file": "robinhood_2d57cb.glb",
-    "bytes": 102312,
-    "triangles": 8398
+    "bytes": 232820,
+    "triangles": 6470
   },
   "robinhood_ground": {
     "file": "robinhood_ground_92c7d9.glb",
-    "bytes": 105056,
-    "triangles": 8346
+    "bytes": 242312,
+    "triangles": 6470
   },
   "rockbeast": {
     "file": "rockbeast_6e8dca.glb",
-    "bytes": 101536,
-    "triangles": 5902
+    "bytes": 228636,
+    "triangles": 5147
   },
   "rockbeast_ice": {
     "file": "rockbeast_ice_1a9f20.glb",
-    "bytes": 108184,
-    "triangles": 6016
+    "bytes": 235524,
+    "triangles": 5451
   },
   "ronin": {
     "file": "ronin_5d2db1.glb",
-    "bytes": 144168,
-    "triangles": 11727
+    "bytes": 313812,
+    "triangles": 10462
   },
   "ronin_dark": {
     "file": "ronin_dark_fcd59a.glb",
-    "bytes": 142608,
-    "triangles": 11727
+    "bytes": 312264,
+    "triangles": 10462
   },
   "saintcentaur": {
     "file": "saintcentaur_5d5c91.glb",
-    "bytes": 162208,
-    "triangles": 9938
+    "bytes": 274960,
+    "triangles": 7968
+  },
+  "sakurajimaboss": {
+    "file": "sakurajimaboss_f73ab5.glb",
+    "bytes": 1011312,
+    "triangles": 36607
   },
   "sakurasaurus": {
     "file": "sakurasaurus_991875.glb",
-    "bytes": 126644,
-    "triangles": 7982
+    "bytes": 260516,
+    "triangles": 6530
   },
   "sakurasaurus_water": {
     "file": "sakurasaurus_water_6c2417.glb",
-    "bytes": 125740,
-    "triangles": 8152
+    "bytes": 263288,
+    "triangles": 6718
   },
   "samuraidog": {
     "file": "samuraidog_4a9d6e.glb",
-    "bytes": 123672,
-    "triangles": 10806
+    "bytes": 307236,
+    "triangles": 9155
+  },
+  "samuraidog_skin001": {
+    "file": "samuraidog_skin001_488ad5.glb",
+    "bytes": 393580,
+    "triangles": 11097
   },
   "scorpionman": {
     "file": "scorpionman_c0f0f2.glb",
-    "bytes": 137488,
-    "triangles": 10840
+    "bytes": 359756,
+    "triangles": 10264
   },
   "scorpionman_electric": {
     "file": "scorpionman_electric_c3a6ca.glb",
-    "bytes": 130692,
-    "triangles": 10840
+    "bytes": 352980,
+    "triangles": 10264
   },
   "sekhmet": {
     "file": "sekhmet_1b4ffc.glb",
-    "bytes": 140596,
-    "triangles": 10397
+    "bytes": 297800,
+    "triangles": 8107
+  },
+  "sekhmet_skin001": {
+    "file": "sekhmet_skin001_2d7106.glb",
+    "bytes": 605864,
+    "triangles": 16941
   },
   "serpent": {
     "file": "serpent_60a316.glb",
-    "bytes": 81028,
-    "triangles": 8209
+    "bytes": 219992,
+    "triangles": 8208
   },
   "serpent_ground": {
     "file": "serpent_ground_f38cef.glb",
-    "bytes": 76776,
-    "triangles": 6997
+    "bytes": 196244,
+    "triangles": 6996
   },
   "sharkkid": {
     "file": "sharkkid_13c123.glb",
-    "bytes": 76768,
-    "triangles": 7494
+    "bytes": 155684,
+    "triangles": 6512
   },
   "sharkkid_fire": {
     "file": "sharkkid_fire_6d80db.glb",
-    "bytes": 74140,
-    "triangles": 7494
+    "bytes": 153068,
+    "triangles": 6512
   },
   "sheepball": {
     "file": "sheepball_041597.glb",
-    "bytes": 84836,
-    "triangles": 6706
+    "bytes": 144600,
+    "triangles": 6234
+  },
+  "sheepball_skin002": {
+    "file": "sheepball_skin002_fa36b7.glb",
+    "bytes": 224456,
+    "triangles": 8243
   },
   "sifudog": {
     "file": "sifudog_90b0ad.glb",
-    "bytes": 128872,
-    "triangles": 13074
+    "bytes": 339696,
+    "triangles": 11348
   },
   "skydragon": {
     "file": "skydragon_115635.glb",
-    "bytes": 90136,
-    "triangles": 8323
+    "bytes": 206524,
+    "triangles": 6316
   },
   "skydragon_grass": {
     "file": "skydragon_grass_1d379f.glb",
-    "bytes": 92612,
-    "triangles": 8323
+    "bytes": 209016,
+    "triangles": 6316
   },
   "skydragon_skin001": {
     "file": "skydragon_skin001_89f1fa.glb",
-    "bytes": 116148,
-    "triangles": 9696
+    "bytes": 270688,
+    "triangles": 7929
   },
   "sleeverabbit": {
     "file": "sleeverabbit_aeb948.glb",
-    "bytes": 111608,
-    "triangles": 10135
+    "bytes": 242300,
+    "triangles": 8199
   },
   "smallarmadillo": {
     "file": "smallarmadillo_3df6c0.glb",
-    "bytes": 70136,
-    "triangles": 4398
+    "bytes": 115924,
+    "triangles": 3758
   },
   "smallyeti": {
     "file": "smallyeti_cbe052.glb",
-    "bytes": 109812,
-    "triangles": 11834
+    "bytes": 240604,
+    "triangles": 10365
   },
   "snakegirl": {
     "file": "snakegirl_0e697e.glb",
-    "bytes": 121724,
-    "triangles": 9612
+    "bytes": 262372,
+    "triangles": 8356
+  },
+  "snowboss": {
+    "file": "snowboss_a5891b.glb",
+    "bytes": 653552,
+    "triangles": 26082
   },
   "snowpeafowl": {
     "file": "snowpeafowl_de5b04.glb",
-    "bytes": 134620,
-    "triangles": 8318
+    "bytes": 276276,
+    "triangles": 6825
   },
   "snowtigerbeastman": {
     "file": "snowtigerbeastman_eccba1.glb",
-    "bytes": 149484,
-    "triangles": 15131
+    "bytes": 417040,
+    "triangles": 13423
   },
   "soldierbee": {
     "file": "soldierbee_dbae03.glb",
-    "bytes": 95060,
-    "triangles": 7439
+    "bytes": 207708,
+    "triangles": 6526
+  },
+  "sorajimaboss": {
+    "file": "sorajimaboss_0f3050.glb",
+    "bytes": 978884,
+    "triangles": 31507
   },
   "stuffedshark": {
     "file": "stuffedshark_dc728a.glb",
-    "bytes": 62252,
-    "triangles": 6549
+    "bytes": 168624,
+    "triangles": 5943
   },
   "stuffedshark_fire": {
     "file": "stuffedshark_fire_715dfc.glb",
-    "bytes": 61436,
-    "triangles": 6532
+    "bytes": 167556,
+    "triangles": 5923
   },
   "sumodog": {
     "file": "sumodog_11c5da.glb",
-    "bytes": 105100,
-    "triangles": 10838
+    "bytes": 217192,
+    "triangles": 8662
   },
   "suzaku": {
     "file": "suzaku_de42d3.glb",
-    "bytes": 67144,
-    "triangles": 4734
+    "bytes": 127304,
+    "triangles": 3424
   },
   "suzaku_water": {
     "file": "suzaku_water_42582c.glb",
-    "bytes": 97856,
-    "triangles": 4757
+    "bytes": 169892,
+    "triangles": 3704
   },
   "sweetssheep": {
     "file": "sweetssheep_754a91.glb",
-    "bytes": 72028,
-    "triangles": 6638
+    "bytes": 132436,
+    "triangles": 6336
   },
   "sweetssheep_ground": {
     "file": "sweetssheep_ground_f27533.glb",
-    "bytes": 73496,
-    "triangles": 6638
+    "bytes": 133920,
+    "triangles": 6336
   },
   "swordcutlassfish": {
     "file": "swordcutlassfish_47325b.glb",
-    "bytes": 84868,
-    "triangles": 5822
+    "bytes": 256768,
+    "triangles": 5842
   },
   "swordcutlassfish_fire": {
     "file": "swordcutlassfish_fire_7f0efe.glb",
-    "bytes": 84096,
-    "triangles": 5822
+    "bytes": 256004,
+    "triangles": 5842
   },
   "tentacleturtle": {
     "file": "tentacleturtle_ca2972.glb",
-    "bytes": 97600,
-    "triangles": 6814
+    "bytes": 196108,
+    "triangles": 6003
   },
   "tentacleturtle_ground": {
     "file": "tentacleturtle_ground_9e075f.glb",
-    "bytes": 96492,
-    "triangles": 6814
+    "bytes": 195016,
+    "triangles": 6003
   },
   "thiefbird": {
     "file": "thiefbird_c3a19f.glb",
-    "bytes": 122024,
-    "triangles": 11581
+    "bytes": 314604,
+    "triangles": 9332
   },
   "thunderbird": {
     "file": "thunderbird_674bd6.glb",
-    "bytes": 125504,
-    "triangles": 11273
+    "bytes": 343924,
+    "triangles": 11300
   },
   "thunderbird_ice": {
     "file": "thunderbird_ice_d64a8f.glb",
-    "bytes": 130692,
-    "triangles": 11353
+    "bytes": 350092,
+    "triangles": 11299
   },
   "thunderdog": {
     "file": "thunderdog_6192b5.glb",
-    "bytes": 89036,
-    "triangles": 8184
+    "bytes": 192704,
+    "triangles": 5669
   },
   "thunderdog_ice": {
     "file": "thunderdog_ice_4d730b.glb",
-    "bytes": 91624,
-    "triangles": 8184
+    "bytes": 195300,
+    "triangles": 5669
   },
   "thunderdragonman": {
     "file": "thunderdragonman_fd6859.glb",
-    "bytes": 179168,
-    "triangles": 9951
+    "bytes": 327912,
+    "triangles": 7505
+  },
+  "thunderdragonman_skin001": {
+    "file": "thunderdragonman_skin001_f178e9.glb",
+    "bytes": 325376,
+    "triangles": 7505
   },
   "thunderfluffybird": {
     "file": "thunderfluffybird_73fe96.glb",
-    "bytes": 95052,
-    "triangles": 10120
+    "bytes": 211276,
+    "triangles": 8904
+  },
+  "thunderfluffybird_skin001": {
+    "file": "thunderfluffybird_skin001_e83dab.glb",
+    "bytes": 582200,
+    "triangles": 18182
   },
   "tropicalostrich": {
     "file": "tropicalostrich_2c04e8.glb",
-    "bytes": 140436,
-    "triangles": 12729
+    "bytes": 324360,
+    "triangles": 10333
   },
   "umihebi": {
     "file": "umihebi_96e9d5.glb",
-    "bytes": 137664,
-    "triangles": 9046
+    "bytes": 279148,
+    "triangles": 6338
   },
   "umihebi_fire": {
     "file": "umihebi_fire_6233c0.glb",
-    "bytes": 136724,
-    "triangles": 9046
+    "bytes": 278220,
+    "triangles": 6338
   },
   "venusflytrap": {
     "file": "venusflytrap_b61539.glb",
-    "bytes": 118928,
-    "triangles": 10583
+    "bytes": 266340,
+    "triangles": 8478
+  },
+  "vikingboss": {
+    "file": "vikingboss_579388.glb",
+    "bytes": 997676,
+    "triangles": 42268
   },
   "violetfairy": {
     "file": "violetfairy_50543c.glb",
-    "bytes": 92640,
-    "triangles": 8467
+    "bytes": 195464,
+    "triangles": 6989
   },
   "volcanicmonster": {
     "file": "volcanicmonster_6a9350.glb",
-    "bytes": 121088,
-    "triangles": 11413
+    "bytes": 263016,
+    "triangles": 9528
   },
   "volcanicmonster_ice": {
     "file": "volcanicmonster_ice_5eafbf.glb",
-    "bytes": 132960,
-    "triangles": 11387
+    "bytes": 276500,
+    "triangles": 9931
   },
   "volcanodragon": {
     "file": "volcanodragon_6c876e.glb",
-    "bytes": 149532,
-    "triangles": 14965
+    "bytes": 364604,
+    "triangles": 12602
   },
   "volcanodragon_ice": {
     "file": "volcanodragon_ice_c545e8.glb",
-    "bytes": 149220,
-    "triangles": 14965
+    "bytes": 364300,
+    "triangles": 12602
   },
   "weaseldragon": {
     "file": "weaseldragon_6ed23f.glb",
-    "bytes": 79236,
-    "triangles": 5900
+    "bytes": 158308,
+    "triangles": 5092
   },
   "weaseldragon_fire": {
     "file": "weaseldragon_fire_feee0e.glb",
-    "bytes": 78316,
-    "triangles": 5900
+    "bytes": 157400,
+    "triangles": 5092
   },
   "weaseldragon_fire_skin002": {
     "file": "weaseldragon_fire_skin002_17c060.glb",
-    "bytes": 163792,
-    "triangles": 11232
+    "bytes": 307444,
+    "triangles": 10500
   },
   "weaseldragon_fire_skin003": {
     "file": "weaseldragon_fire_skin003_28448c.glb",
-    "bytes": 168588,
-    "triangles": 15311
+    "bytes": 353088,
+    "triangles": 13943
   },
   "weaseldragon_skin001": {
     "file": "weaseldragon_skin001_ff5c02.glb",
-    "bytes": 114032,
-    "triangles": 7644
+    "bytes": 219124,
+    "triangles": 7064
   },
   "weaseldragon_skin002": {
     "file": "weaseldragon_skin002_be36b7.glb",
-    "bytes": 165148,
-    "triangles": 11232
+    "bytes": 308788,
+    "triangles": 10500
   },
   "weaseldragon_skin003": {
     "file": "weaseldragon_skin003_b297b6.glb",
-    "bytes": 171344,
-    "triangles": 15311
+    "bytes": 355836,
+    "triangles": 13943
   },
   "weaseldragon_skin004": {
     "file": "weaseldragon_skin004_5bccdb.glb",
-    "bytes": 156512,
-    "triangles": 13118
+    "bytes": 339772,
+    "triangles": 12104
   },
   "werewolf": {
     "file": "werewolf_a9c3a6.glb",
-    "bytes": 107168,
-    "triangles": 10002
+    "bytes": 221356,
+    "triangles": 7436
   },
   "werewolf_ice": {
     "file": "werewolf_ice_f86eaa.glb",
-    "bytes": 110976,
-    "triangles": 10002
+    "bytes": 225172,
+    "triangles": 7436
   },
   "whitealiendragon": {
     "file": "whitealiendragon_1ddaf7.glb",
-    "bytes": 133304,
-    "triangles": 9054
+    "bytes": 335848,
+    "triangles": 9078
   },
   "whitedeer": {
     "file": "whitedeer_01614a.glb",
-    "bytes": 102812,
-    "triangles": 10598
+    "bytes": 237116,
+    "triangles": 8158
   },
   "whitedeer_dark": {
     "file": "whitedeer_dark_d8d9b2.glb",
-    "bytes": 104796,
-    "triangles": 10598
+    "bytes": 239160,
+    "triangles": 8158
   },
   "whitemoth": {
     "file": "whitemoth_3564c3.glb",
-    "bytes": 86128,
-    "triangles": 6620
+    "bytes": 213072,
+    "triangles": 5646
   },
   "whitemoth_neutral": {
     "file": "whitemoth_neutral_851b4e.glb",
-    "bytes": 87252,
-    "triangles": 6620
+    "bytes": 214216,
+    "triangles": 5646
   },
   "whiteshielddragon": {
     "file": "whiteshielddragon_ad0b24.glb",
-    "bytes": 117532,
-    "triangles": 10206
+    "bytes": 256992,
+    "triangles": 7820
   },
   "whitetiger": {
     "file": "whitetiger_178342.glb",
-    "bytes": 85420,
-    "triangles": 7364
+    "bytes": 169576,
+    "triangles": 5872
   },
   "whitetiger_ground": {
     "file": "whitetiger_ground_fab894.glb",
-    "bytes": 87152,
-    "triangles": 7364
+    "bytes": 171320,
+    "triangles": 5872
   },
   "windchimes": {
     "file": "windchimes_016c48.glb",
-    "bytes": 50964,
-    "triangles": 3472
+    "bytes": 98852,
+    "triangles": 3002
   },
   "windchimes_ice": {
     "file": "windchimes_ice_18a523.glb",
-    "bytes": 52576,
-    "triangles": 3472
+    "bytes": 100480,
+    "triangles": 3002
   },
   "winggolem": {
     "file": "winggolem_b48266.glb",
-    "bytes": 140732,
-    "triangles": 11056
+    "bytes": 279284,
+    "triangles": 9972
   },
   "winggolem_fire": {
     "file": "winggolem_fire_366df6.glb",
-    "bytes": 132012,
-    "triangles": 11064
+    "bytes": 274112,
+    "triangles": 10026
+  },
+  "winggolem_fire_skin001": {
+    "file": "winggolem_fire_skin001_9388b0.glb",
+    "bytes": 345272,
+    "triangles": 11923
+  },
+  "winggolem_skin001": {
+    "file": "winggolem_skin001_d3db85.glb",
+    "bytes": 354016,
+    "triangles": 11911
   },
   "wizardowl": {
     "file": "wizardowl_131551.glb",
-    "bytes": 83248,
-    "triangles": 6662
+    "bytes": 160144,
+    "triangles": 5586
   },
   "woolfox": {
     "file": "woolfox_a506df.glb",
-    "bytes": 119916,
-    "triangles": 12898
+    "bytes": 253572,
+    "triangles": 11758
+  },
+  "worldtreeboss": {
+    "file": "worldtreeboss_edef35.glb",
+    "bytes": 895088,
+    "triangles": 30898
   },
   "worldtreedragon": {
     "file": "worldtreedragon_cd9608.glb",
-    "bytes": 174260,
-    "triangles": 14353
+    "bytes": 469924,
+    "triangles": 14354
   },
   "worldtreedragon_form2": {
     "file": "worldtreedragon_form2_9baaf4.glb",
-    "bytes": 193472,
+    "bytes": 526900,
     "triangles": 16464
   },
   "yakushimaboss001": {
     "file": "yakushimaboss001_5443f6.glb",
-    "bytes": 150612,
-    "triangles": 11710
+    "bytes": 305228,
+    "triangles": 10982
   },
   "yakushimaboss001_green": {
     "file": "yakushimaboss001_green_df77c8.glb",
-    "bytes": 149400,
-    "triangles": 11710
+    "bytes": 304028,
+    "triangles": 10982
   },
   "yakushimaboss002": {
     "file": "yakushimaboss002_a831ea.glb",
-    "bytes": 209372,
-    "triangles": 20418
+    "bytes": 493012,
+    "triangles": 17257
   },
   "yakushimamonster001": {
     "file": "yakushimamonster001_4e3c1d.glb",
-    "bytes": 16104,
-    "triangles": 1484
+    "bytes": 31620,
+    "triangles": 1472
   },
   "yakushimamonster001_blue": {
     "file": "yakushimamonster001_blue_c1794b.glb",
-    "bytes": 16080,
-    "triangles": 1484
+    "bytes": 30912,
+    "triangles": 1472
   },
   "yakushimamonster001_pink": {
     "file": "yakushimamonster001_pink_fa7c9d.glb",
-    "bytes": 16080,
-    "triangles": 1484
+    "bytes": 30912,
+    "triangles": 1472
   },
   "yakushimamonster001_purple": {
     "file": "yakushimamonster001_purple_cb1375.glb",
-    "bytes": 16084,
-    "triangles": 1484
+    "bytes": 30920,
+    "triangles": 1472
   },
   "yakushimamonster001_rainbow": {
     "file": "yakushimamonster001_rainbow_6260e3.glb",
-    "bytes": 16088,
-    "triangles": 1484
+    "bytes": 30924,
+    "triangles": 1472
   },
   "yakushimamonster001_red": {
     "file": "yakushimamonster001_red_1df4c8.glb",
-    "bytes": 16120,
-    "triangles": 1484
+    "bytes": 30916,
+    "triangles": 1472
   },
   "yakushimamonster002": {
     "file": "yakushimamonster002_df294c.glb",
-    "bytes": 34744,
-    "triangles": 1746
+    "bytes": 56692,
+    "triangles": 1192
   },
   "yakushimamonster003": {
     "file": "yakushimamonster003_058d6e.glb",
-    "bytes": 60384,
-    "triangles": 2745
+    "bytes": 114852,
+    "triangles": 3470
   },
   "yakushimamonster003_purple": {
     "file": "yakushimamonster003_purple_66e3d7.glb",
-    "bytes": 59072,
-    "triangles": 2745
+    "bytes": 113556,
+    "triangles": 3470
   },
   "yeti": {
     "file": "yeti_7ceb7c.glb",
-    "bytes": 86896,
-    "triangles": 7422
+    "bytes": 168012,
+    "triangles": 6306
   },
   "yeti_grass": {
     "file": "yeti_grass_a256fd.glb",
-    "bytes": 114420,
-    "triangles": 8789
+    "bytes": 234416,
+    "triangles": 8271
   }
 }

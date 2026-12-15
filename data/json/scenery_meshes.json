@@ -9,8 +9,8 @@
       "category": "rock",
       "extentM": 23.737171,
       "triangles": 878,
-      "placements": 919,
-      "meanScale": 0.8622866510793615
+      "placements": 922,
+      "meanScale": 0.8604652194585045
     },
     {
       "name": "SM_pal_b00_cliff_customlarge_01_34764f",
@@ -36,8 +36,8 @@
       "category": "rock",
       "extentM": 16.361864,
       "triangles": 1702,
-      "placements": 3430,
-      "meanScale": 0.8891322292039937
+      "placements": 3434,
+      "meanScale": 0.8891954438551506
     },
     {
       "name": "SM_Cliff_Formation_3_50757e",
@@ -45,35 +45,35 @@
       "category": "rock",
       "extentM": 24.111343,
       "triangles": 2882,
-      "placements": 1818,
-      "meanScale": 1.0629328964370313
+      "placements": 1820,
+      "meanScale": 1.0622362755320884
     },
     {
       "name": "SM_Cliff_Formation_2_4f41e9",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/SM_Cliff_Formation_2",
       "category": "rock",
       "extentM": 22.393183,
-      "triangles": 3299,
-      "placements": 1451,
-      "meanScale": 0.9129887906100208
+      "triangles": 3300,
+      "placements": 1457,
+      "meanScale": 0.9108700499983022
     },
     {
       "name": "SM_Cliff_Formation_5_56b30a",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/SM_Cliff_Formation_5",
       "category": "rock",
       "extentM": 16.85096,
-      "triangles": 2388,
+      "triangles": 2384,
       "placements": 2155,
-      "meanScale": 0.9026201954020702
+      "meanScale": 0.9026201957616341
     },
     {
       "name": "SM_Cliff_Formation_4_549108",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/SM_Cliff_Formation_4",
       "category": "rock",
       "extentM": 29.901567,
-      "triangles": 2674,
-      "placements": 1109,
-      "meanScale": 0.7167772202138647
+      "triangles": 2668,
+      "placements": 1110,
+      "meanScale": 0.7163260883106305
     },
     {
       "name": "S_undersea_Nordic_Beach_Rock_Formation_vjunffdfa_lod5_Var1_2779e2",
@@ -89,7 +89,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/under_sea/S_undersea_Nordic_Beach_Rock_Formation_ukolajj_lod3_Var1",
       "category": "rock",
       "extentM": 1.9520909,
-      "triangles": 733,
+      "triangles": 729,
       "placements": 755,
       "meanScale": 16.801512625833222
     },
@@ -97,10 +97,10 @@
       "name": "S_Massive_Sandstone_Cliff_vmodcha_lod3_Var1_ad054e",
       "objectPath": "Pal/Content/Megascans/3D_Assets/Massive_Sandstone_Cliff_vmodcha/S_Massive_Sandstone_Cliff_vmodcha_lod3_Var1",
       "category": "rock",
-      "extentM": 21.76477,
-      "triangles": 682,
-      "placements": 170,
-      "meanScale": 0.9483803047853357
+      "extentM": 21.727905,
+      "triangles": 340,
+      "placements": 169,
+      "meanScale": 0.9421577030385034
     },
     {
       "name": "S_Huge_Nordic_Coastal_Cliff_ullqbb1ga_lod3_a3674f",
@@ -117,15 +117,15 @@
       "category": "rock",
       "extentM": 22.399057,
       "triangles": 1270,
-      "placements": 157,
-      "meanScale": 0.9076900546717795
+      "placements": 158,
+      "meanScale": 0.9053744790674765
     },
     {
       "name": "pal_b00_cliff_quarrywall3_c966b5",
       "objectPath": "Pal/Content/Pal/Model/Stage/cliff_rock_stone/b00/pal_b00_cliff_quarrywall3",
       "category": "rock",
       "extentM": 14.277698,
-      "triangles": 1158,
+      "triangles": 1156,
       "placements": 137,
       "meanScale": 1.3539175828442955
     },
@@ -142,10 +142,10 @@
       "name": "S_Massive_Sandstone_Cliff_vmodbbe_lod3_Var1_419603",
       "objectPath": "Pal/Content/Megascans/3D_Assets/Massive_Sandstone_Cliff_vmodbbe/S_Massive_Sandstone_Cliff_vmodbbe_lod3_Var1",
       "category": "rock",
-      "extentM": 11.111914,
-      "triangles": 1110,
-      "placements": 375,
-      "meanScale": 1.7121006783246995
+      "extentM": 11.173776,
+      "triangles": 916,
+      "placements": 371,
+      "meanScale": 1.7197783136705183
     },
     {
       "name": "S_Huge_Sandstone_Cliff_vmjecjd_lod3_Var1_883234",
@@ -206,7 +206,7 @@
       "objectPath": "Pal/Content/Megascans/3D_Assets/Icelandic_Lava_Spire_sjbrG/S_Icelandic_Lava_Spire_sjbrG_lod3",
       "category": "feature",
       "extentM": 7.636243,
-      "triangles": 1906,
+      "triangles": 1902,
       "placements": 104,
       "meanScale": 2.4410662318651495
     },
@@ -224,9 +224,9 @@
       "objectPath": "Pal/Content/Megascans/3D_Assets/Huge_Icelandic_Lava_Cliff_siEoZ/S_Huge_Icelandic_Lava_Cliff_siEoZ_lod3",
       "category": "rock",
       "extentM": 7.6915746,
-      "triangles": 1364,
+      "triangles": 1362,
       "placements": 355,
-      "meanScale": 2.3588087340475807
+      "meanScale": 2.3619811800164237
     },
     {
       "name": "SM_WhaleBone_05_7edd52",
@@ -296,7 +296,7 @@
       "objectPath": "Pal/Content/MWLavaDesert/Meshes/Lava/SM_LSC_LavaLake",
       "category": "other",
       "extentM": 6.9999995,
-      "triangles": 154,
+      "triangles": 153,
       "placements": 74,
       "meanScale": 7.450071644138646
     },
@@ -307,7 +307,7 @@
       "extentM": 21.045252,
       "triangles": 2852,
       "placements": 1267,
-      "meanScale": 0.8511611876072804
+      "meanScale": 0.8511611878425
     },
     {
       "name": "SM_WhaleBone_06_d238cb",
@@ -333,8 +333,8 @@
       "category": "rock",
       "extentM": 16.353867,
       "triangles": 1134,
-      "placements": 600,
-      "meanScale": 0.8159230380753676
+      "placements": 602,
+      "meanScale": 0.8159514977983462
     },
     {
       "name": "SM_Cliff_Formation_4_LavaRock_a123e2",
@@ -351,15 +351,15 @@
       "category": "rock",
       "extentM": 24.11134,
       "triangles": 2882,
-      "placements": 713,
-      "meanScale": 0.6798744033839225
+      "placements": 714,
+      "meanScale": 0.679762534505012
     },
     {
       "name": "SM_structure_1_cp_ace636",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Temple_of_Insight/Meshes/SM_structure_1_cp",
       "category": "other",
       "extentM": 66.47545,
-      "triangles": 1539,
+      "triangles": 3084,
       "placements": 101,
       "meanScale": 0.44300186241248457
     },
@@ -368,7 +368,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_Fartower_03_TOP",
       "category": "other",
       "extentM": 25.035767,
-      "triangles": 96,
+      "triangles": 194,
       "placements": 252,
       "meanScale": 0.8590496377575965
     },
@@ -377,25 +377,25 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_GateTower_04_ForStage",
       "category": "other",
       "extentM": 30.096846,
-      "triangles": 250,
-      "placements": 23,
-      "meanScale": 0.9282514841660209
+      "triangles": 500,
+      "placements": 27,
+      "meanScale": 0.9040577014287313
     },
     {
       "name": "SM_pal_boss_building_Fartower_05_ForStage_6b3b95",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_Fartower_05_ForStage",
       "category": "other",
       "extentM": 26.04012,
-      "triangles": 192,
-      "placements": 60,
-      "meanScale": 0.8270833333333333
+      "triangles": 382,
+      "placements": 61,
+      "meanScale": 0.8299180327868853
     },
     {
       "name": "SM_pal_b00_BigStone_NatureCaveCliff_03_B_951a85",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/NatureCaveCliff/Mesh/SM_pal_b00_BigStone_NatureCaveCliff_03_B",
       "category": "rock",
       "extentM": 3.3836372,
-      "triangles": 1352,
+      "triangles": 1338,
       "placements": 398,
       "meanScale": 3.560455427097915
     },
@@ -404,7 +404,7 @@
       "objectPath": "Pal/Content/Megascans/3D_Assets/Weathered_Icelandic_Lava_Spire_sinxD/S_Weathered_Icelandic_Lava_Spire_sinxD_lod3",
       "category": "feature",
       "extentM": 4.4849997,
-      "triangles": 1472,
+      "triangles": 1470,
       "placements": 21,
       "meanScale": 2.897557338078817
     },
@@ -441,8 +441,8 @@
       "category": "other",
       "extentM": 28.021303,
       "triangles": 344,
-      "placements": 13,
-      "meanScale": 0.8115376761326423
+      "placements": 26,
+      "meanScale": 0.6256759132330234
     },
     {
       "name": "SM_pal_b00_cliff_FieldAssetCliff_04_b3915b",
@@ -451,7 +451,7 @@
       "extentM": 5.0160027,
       "triangles": 598,
       "placements": 142,
-      "meanScale": 2.8818700909614563
+      "meanScale": 2.8818700892824523
     },
     {
       "name": "SM_pal_b00_cliff_FieldAssetCliff_03_7c1d00",
@@ -476,7 +476,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Asian_Temple/model/SM_Cliff_02a",
       "category": "rock",
       "extentM": 6.6188025,
-      "triangles": 610,
+      "triangles": 608,
       "placements": 101,
       "meanScale": 2.6104174156000117
     },
@@ -485,7 +485,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/SM_pal_b00_cliff_FieldAssetCliff_02",
       "category": "rock",
       "extentM": 5.222063,
-      "triangles": 598,
+      "triangles": 596,
       "placements": 160,
       "meanScale": 4.138743818551302
     },
@@ -494,7 +494,7 @@
       "objectPath": "Pal/Content/Megascans/3D_Assets/Nordic_Beach_Rock_Formation_vkujfekfa/S_Nordic_Beach_Rock_Formation_vkujfekfa_high_Var1_02",
       "category": "rock",
       "extentM": 2.396967,
-      "triangles": 1997,
+      "triangles": 1974,
       "placements": 227,
       "meanScale": 9.064687713652456
     },
@@ -548,7 +548,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/church/Meshes/SM_pal_b00_church_wall01",
       "category": "other",
       "extentM": 13.040409,
-      "triangles": 1670,
+      "triangles": 1696,
       "placements": 4,
       "meanScale": 1
     },
@@ -557,7 +557,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/church/Meshes/SM_pal_b00_church_wall02",
       "category": "other",
       "extentM": 13.042455,
-      "triangles": 2379,
+      "triangles": 2380,
       "placements": 4,
       "meanScale": 1
     },
@@ -566,7 +566,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/cliff_rock_stone/b00/SM_pal_b00_cliff_modularCliffsCliff01green_CliffMI",
       "category": "rock",
       "extentM": 6.919242,
-      "triangles": 1152,
+      "triangles": 1144,
       "placements": 16,
       "meanScale": 2.0233681723475456
     },
@@ -575,7 +575,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Temple_of_Insight/Meshes/SM_wall_small_1_reduction",
       "category": "other",
       "extentM": 3.312934,
-      "triangles": 1698,
+      "triangles": 3398,
       "placements": 55,
       "meanScale": 6.126486158370971
     },
@@ -584,7 +584,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Temple_of_Insight/Meshes/SM_ruins_6_cp",
       "category": "feature",
       "extentM": 70.12156,
-      "triangles": 1438,
+      "triangles": 2974,
       "placements": 118,
       "meanScale": 0.5910207763061686
     },
@@ -621,15 +621,15 @@
       "category": "rock",
       "extentM": 28.965294,
       "triangles": 800,
-      "placements": 15,
-      "meanScale": 1.0026000261306762
+      "placements": 17,
+      "meanScale": 1.0166109660092522
     },
     {
       "name": "pal_b00_cliff_quarrywall2_9b1b00",
       "objectPath": "Pal/Content/Pal/Model/Stage/cliff_rock_stone/b00/pal_b00_cliff_quarrywall2",
       "category": "rock",
       "extentM": 9.269901,
-      "triangles": 4132,
+      "triangles": 4130,
       "placements": 132,
       "meanScale": 1.415861733935096
     },
@@ -638,7 +638,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/cliff_rock_stone/b00/pal_b00_cliff_beschislandcliff_360",
       "category": "rock",
       "extentM": 12.231331,
-      "triangles": 2236,
+      "triangles": 2230,
       "placements": 23,
       "meanScale": 1.179309044195258
     },
@@ -656,7 +656,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/StoneBoulders/Mesh/SM_pal_b00_stone_StoneBoulder_11",
       "category": "rock",
       "extentM": 9.130008,
-      "triangles": 1068,
+      "triangles": 988,
       "placements": 51,
       "meanScale": 1.373375093235689
     },
@@ -666,15 +666,15 @@
       "category": "rock",
       "extentM": 16.353867,
       "triangles": 2270,
-      "placements": 380,
-      "meanScale": 0.8646212500176932
+      "placements": 392,
+      "meanScale": 0.8543199002742767
     },
     {
       "name": "SM_Cliff_Formation_2_noTop_092e08",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/noTop/SM_Cliff_Formation_2_noTop",
       "category": "rock",
       "extentM": 22.399057,
-      "triangles": 2537,
+      "triangles": 2539,
       "placements": 183,
       "meanScale": 0.8859684667626365
     },
@@ -683,7 +683,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/cliff_rock_stone/b00/pal_b00_cliff_quarrywall1_curved_inside",
       "category": "rock",
       "extentM": 9.048208,
-      "triangles": 1498,
+      "triangles": 1496,
       "placements": 21,
       "meanScale": 1.6799881571815127
     },
@@ -704,15 +704,6 @@
       "triangles": 2206,
       "placements": 10,
       "meanScale": 1.375
-    },
-    {
-      "name": "SM_pal_boss_building_GateTower_02_ForStage_cbfcb9",
-      "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_GateTower_02_ForStage",
-      "category": "other",
-      "extentM": 15.2098255,
-      "triangles": 140,
-      "placements": 114,
-      "meanScale": 0.7979851351364663
     },
     {
       "name": "SM_LSC_LavaRipple_fd5147",
@@ -737,7 +728,7 @@
       "objectPath": "Pal/Content/MWLavaDesert/Meshes/Lava/SM_LSC_LavaCrater",
       "category": "other",
       "extentM": 17.451551,
-      "triangles": 1151,
+      "triangles": 1149,
       "placements": 10,
       "meanScale": 0.9950199007987977
     },
@@ -747,8 +738,8 @@
       "category": "rock",
       "extentM": 24.093102,
       "triangles": 1440,
-      "placements": 199,
-      "meanScale": 0.9870363577226897
+      "placements": 200,
+      "meanScale": 0.9883511759340763
     },
     {
       "name": "SM_pal_b00_cliff_customlarge_01_LavaRock_44d06f",
@@ -809,7 +800,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/LavaRock/SM_Cliff_Formation_7_LavaRock",
       "category": "rock",
       "extentM": 21.082996,
-      "triangles": 1166,
+      "triangles": 1164,
       "placements": 48,
       "meanScale": 0.7237820476293564
     },
@@ -863,7 +854,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Cliffs_and_Rocks_Pack/Mesh/SM_pal_b00_cliff_CliffsAndRocksPack_TOP_02",
       "category": "rock",
       "extentM": 3.5093827,
-      "triangles": 1176,
+      "triangles": 1174,
       "placements": 91,
       "meanScale": 5.712578362815982
     },
@@ -872,7 +863,7 @@
       "objectPath": "Pal/Content/Pal/Effect/Mesh/Waterfall/SM_Waterfall05",
       "category": "other",
       "extentM": 25.18697,
-      "triangles": 221,
+      "triangles": 191,
       "placements": 137,
       "meanScale": 1.090600378974511
     },
@@ -881,7 +872,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Cliffs_and_Rocks_Pack/Mesh/SM_pal_b00_cliff_split_CliffsAndRocksPack_02",
       "category": "rock",
       "extentM": 5.989862,
-      "triangles": 1234,
+      "triangles": 1218,
       "placements": 17,
       "meanScale": 4.430824658449958
     },
@@ -909,8 +900,8 @@
       "category": "rock",
       "extentM": 24.093102,
       "triangles": 2882,
-      "placements": 224,
-      "meanScale": 0.8626370311249048
+      "placements": 225,
+      "meanScale": 0.8601724211043782
     },
     {
       "name": "SM_pal_b08_SM_Cliff_Rock_5_f00156",
@@ -935,7 +926,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/noTop/SM_Cliff_Formation_5_noTop",
       "category": "rock",
       "extentM": 16.865711,
-      "triangles": 2388,
+      "triangles": 2384,
       "placements": 163,
       "meanScale": 0.9095068433167744
     },
@@ -953,7 +944,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/noTop/SM_Cliff_Formation_7_noTop",
       "category": "rock",
       "extentM": 21.082996,
-      "triangles": 1166,
+      "triangles": 1164,
       "placements": 121,
       "meanScale": 0.9649372854508644
     },
@@ -962,7 +953,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/noTop/SM_pal_b00_cliff_FieldAssetCliff_02_noTop",
       "category": "rock",
       "extentM": 5.2252073,
-      "triangles": 798,
+      "triangles": 788,
       "placements": 44,
       "meanScale": 2.451560600237413
     },
@@ -1034,7 +1025,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/RealBiomes/Mesh/SM_pal_b00_cliff_Pine_Cliff_Large_01_Concave_RealBiomes",
       "category": "rock",
       "extentM": 15.529807,
-      "triangles": 2888,
+      "triangles": 2868,
       "placements": 3,
       "meanScale": 1.0833333333333333
     },
@@ -1052,7 +1043,7 @@
       "objectPath": "Pal/Content/Pal/Model/Other/JetDragonStatue/SM_JetDragonStatue",
       "category": "other",
       "extentM": 16.656431,
-      "triangles": 1971,
+      "triangles": 1972,
       "placements": 1,
       "meanScale": 1
     },
@@ -1061,7 +1052,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_Fartower_04_TOP",
       "category": "other",
       "extentM": 22.31114,
-      "triangles": 52,
+      "triangles": 106,
       "placements": 24,
       "meanScale": 0.9273848608136177
     },
@@ -1088,7 +1079,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/nature_test/nature_asset/cliff/SM_Rockprop_volcano",
       "category": "rock",
       "extentM": 6.598402,
-      "triangles": 2262,
+      "triangles": 2254,
       "placements": 108,
       "meanScale": 2.7179675002892814
     },
@@ -1106,7 +1097,7 @@
       "objectPath": "Pal/Content/Pal/Effect/Mesh/Waterfall/SM_Waterfall04",
       "category": "other",
       "extentM": 12.589812,
-      "triangles": 222,
+      "triangles": 208,
       "placements": 307,
       "meanScale": 0.974706815391876
     },
@@ -1142,7 +1133,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/cliff_rock_stone/b00/pal_b00_cliff_quarryledge1_straight",
       "category": "rock",
       "extentM": 5.2199984,
-      "triangles": 1514,
+      "triangles": 1274,
       "placements": 18,
       "meanScale": 2.5120904313193426
     },
@@ -1187,7 +1178,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/church/Meshes/SM_pal_b00_church_wall04",
       "category": "other",
       "extentM": 18.573313,
-      "triangles": 8940,
+      "triangles": 9190,
       "placements": 2,
       "meanScale": 1
     },
@@ -1223,18 +1214,9 @@
       "objectPath": "Pal/Content/Megascans/3D_Assets/Nordic_Beach_Rock_Formation_ukolajj/S_Nordic_Beach_Rock_Formation_ukolajj_lod3_Var1",
       "category": "rock",
       "extentM": 1.9520909,
-      "triangles": 733,
+      "triangles": 729,
       "placements": 72,
       "meanScale": 11.777565280596415
-    },
-    {
-      "name": "SM_BendWatermesh_001_9649ed",
-      "objectPath": "Pal/Content/Others/UltimateRiverTool/Meshes/River/SM_BendWatermesh_001",
-      "category": "other",
-      "extentM": 104.675934,
-      "triangles": 82,
-      "placements": 1,
-      "meanScale": 1
     },
     {
       "name": "SM_Rock_Snow_Formation_4_901a49",
@@ -1286,7 +1268,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b01/lava/mesh/kitbash/SM_dungeon_volcano_kitbash_03",
       "category": "other",
       "extentM": 3.8847656,
-      "triangles": 264,
+      "triangles": 250,
       "placements": 1,
       "meanScale": 7.078404903411865
     },
@@ -1295,7 +1277,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Modular_Rock/Modular_Rock_CS",
       "category": "rock",
       "extentM": 9.630193,
-      "triangles": 1982,
+      "triangles": 1980,
       "placements": 67,
       "meanScale": 1.4106862780763143
     },
@@ -1313,7 +1295,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Rocks_and_Cliffs/Mesh/SM_pal_b03_rock_DesertRocksandCliffsRock_02",
       "category": "rock",
       "extentM": 2.43854,
-      "triangles": 1248,
+      "triangles": 1236,
       "placements": 68,
       "meanScale": 5.673371669124155
     },
@@ -1322,7 +1304,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Island_Rock/Meshes/SM_pal_b03_cliff_island_cliff_03",
       "category": "rock",
       "extentM": 28.965034,
-      "triangles": 3256,
+      "triangles": 1684,
       "placements": 13,
       "meanScale": 0.9807692307692307
     },
@@ -1331,7 +1313,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Island_Rock/Meshes/SM_pal_b03_cliff_island_cliff_02",
       "category": "rock",
       "extentM": 50.220917,
-      "triangles": 4460,
+      "triangles": 2226,
       "placements": 9,
       "meanScale": 1.407622946633233
     },
@@ -1349,7 +1331,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Rocks_and_Cliffs/Mesh/SM_pal_b03_rock_DesertRocksandCliffsRock_01",
       "category": "rock",
       "extentM": 1.9598407,
-      "triangles": 1216,
+      "triangles": 1210,
       "placements": 31,
       "meanScale": 16.424741406594553
     },
@@ -1358,7 +1340,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Mega3D_Low_Poly_Sandstone_Cliffs/model/c02-10k",
       "category": "other",
       "extentM": 5.974103,
-      "triangles": 1500,
+      "triangles": 1490,
       "placements": 96,
       "meanScale": 3.2060326983531318
     },
@@ -1376,16 +1358,16 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Mega3D_Low_Poly_Sandstone_Cliffs/model/c04-10k",
       "category": "other",
       "extentM": 6.650137,
-      "triangles": 1500,
-      "placements": 137,
-      "meanScale": 2.5188592563580423
+      "triangles": 1498,
+      "placements": 138,
+      "meanScale": 2.507853029862694
     },
     {
       "name": "SM_pal_b03_cliff_island_cliff_04_66366f",
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Island_Rock/Meshes/SM_pal_b03_cliff_island_cliff_04",
       "category": "rock",
       "extentM": 79.65723,
-      "triangles": 660,
+      "triangles": 1318,
       "placements": 9,
       "meanScale": 0.7967535654703776
     },
@@ -1403,7 +1385,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/CrystalPack/Crystal/New/Meshes/SM_Crystal_Plume",
       "category": "feature",
       "extentM": 1.255677,
-      "triangles": 2262,
+      "triangles": 950,
       "placements": 18,
       "meanScale": 21.786916097005207
     },
@@ -1412,7 +1394,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Island_Rock/Meshes/SM_pal_b03_cliff_island_cliff_07",
       "category": "rock",
       "extentM": 24.758673,
-      "triangles": 4219,
+      "triangles": 1370,
       "placements": 2,
       "meanScale": 0.875
     },
@@ -1421,7 +1403,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Cliffs_and_Rocks_Pack/Mesh/SM_pal_b00_cliff_split_CliffsAndRocksPack_TOP_03",
       "category": "rock",
       "extentM": 5.9971547,
-      "triangles": 926,
+      "triangles": 924,
       "placements": 6,
       "meanScale": 3.980072259902954
     },
@@ -1430,7 +1412,7 @@
       "objectPath": "Pal/Content/Pal/Model/Other/AnubisStatue/SM_Anubisstatue",
       "category": "other",
       "extentM": 27.535385,
-      "triangles": 5865,
+      "triangles": 5825,
       "placements": 2,
       "meanScale": 0.988362044095993
     },
@@ -1448,7 +1430,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Mega3D_Low_Poly_Sandstone_Cliffs/model/c08-10k",
       "category": "other",
       "extentM": 9.675219,
-      "triangles": 1498,
+      "triangles": 1500,
       "placements": 108,
       "meanScale": 2.7538367918244115
     },
@@ -1457,7 +1439,7 @@
       "objectPath": "Pal/Content/Pal/Effect/Mesh/Waterfall/SM_Waterfall06",
       "category": "other",
       "extentM": 37.68697,
-      "triangles": 213,
+      "triangles": 167,
       "placements": 99,
       "meanScale": 1.1234329418100493
     },
@@ -1466,9 +1448,9 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Mega3D_Low_Poly_Sandstone_Cliffs/model/c01-10k",
       "category": "other",
       "extentM": 4.9368668,
-      "triangles": 1500,
-      "placements": 59,
-      "meanScale": 4.101848543700525
+      "triangles": 1498,
+      "placements": 61,
+      "meanScale": 4.178368582100164
     },
     {
       "name": "SM_pal_b03_BigStone_NatureCaveCliff_01_A_2_548a2b",
@@ -1476,8 +1458,8 @@
       "category": "rock",
       "extentM": 3.8957806,
       "triangles": 128,
-      "placements": 181,
-      "meanScale": 3.218864776811547
+      "placements": 182,
+      "meanScale": 3.2368929923235714
     },
     {
       "name": "S_Beach_Cliff_wdelca0_lod3_Var1_9b638b",
@@ -1511,7 +1493,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b09/Meshes/SM_pal_b09_barrier",
       "category": "other",
       "extentM": 47.473965,
-      "triangles": 1973,
+      "triangles": 2065,
       "placements": 25,
       "meanScale": 1
     },
@@ -1520,7 +1502,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Rocks_and_Cliffs/Mesh/SM_pal_b03_rock_DesertRocksandCliffsRock_06",
       "category": "rock",
       "extentM": 1.351326,
-      "triangles": 766,
+      "triangles": 762,
       "placements": 101,
       "meanScale": 18.294554455445546
     },
@@ -1529,7 +1511,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Island_Rock/Meshes/SM_pal_b03_cliff_island_cliff_06",
       "category": "rock",
       "extentM": 57.561943,
-      "triangles": 742,
+      "triangles": 1444,
       "placements": 2,
       "meanScale": 1.1169902384281158
     },
@@ -1538,25 +1520,25 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_Fartower_06_ForStage",
       "category": "other",
       "extentM": 19.613209,
-      "triangles": 496,
-      "placements": 19,
-      "meanScale": 0.8534424273591292
+      "triangles": 992,
+      "placements": 22,
+      "meanScale": 0.8254347673871301
     },
     {
       "name": "SM_pal_boss_building_Fartower_02_ForStage_0e0134",
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_Fartower_02_ForStage",
       "category": "other",
       "extentM": 34.400253,
-      "triangles": 112,
-      "placements": 25,
-      "meanScale": 0.7891048312187194
+      "triangles": 174,
+      "placements": 26,
+      "meanScale": 0.780034989118576
     },
     {
       "name": "c09-10k_8d0e91",
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Mega3D_Low_Poly_Sandstone_Cliffs/model/c09-10k",
       "category": "other",
       "extentM": 7.156236,
-      "triangles": 1498,
+      "triangles": 1496,
       "placements": 32,
       "meanScale": 2.1817166209220886
     },
@@ -1592,7 +1574,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Lordenfel/Meshes/Architecture/Floors/SM_Pal_b00_hurou_pPlane14",
       "category": "other",
       "extentM": 13.646636,
-      "triangles": 1024,
+      "triangles": 864,
       "placements": 2,
       "meanScale": 0.949999988079071
     },
@@ -1619,7 +1601,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Rock_Filler_1",
       "category": "rock",
       "extentM": 8.383413,
-      "triangles": 1605,
+      "triangles": 1601,
       "placements": 31,
       "meanScale": 1.6929736118162833
     },
@@ -1628,7 +1610,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Rock_Filler_2",
       "category": "rock",
       "extentM": 13.04929,
-      "triangles": 1764,
+      "triangles": 1760,
       "placements": 35,
       "meanScale": 1.1889362684317997
     },
@@ -1647,8 +1629,8 @@
       "category": "rock",
       "extentM": 24.093102,
       "triangles": 1440,
-      "placements": 688,
-      "meanScale": 0.9683757820924701
+      "placements": 691,
+      "meanScale": 0.9661418464999814
     },
     {
       "name": "SM_Cliff_Snow_Formation_6_320947",
@@ -1656,8 +1638,8 @@
       "category": "rock",
       "extentM": 16.353867,
       "triangles": 1134,
-      "placements": 1414,
-      "meanScale": 0.8675425617706658
+      "placements": 1418,
+      "meanScale": 0.8683680753487626
     },
     {
       "name": "SM_Cliff_Snow_Formation_4_3823ba",
@@ -1672,8 +1654,8 @@
       "name": "S_Massive_Sandstone_Cliff_vmodbbe_lod3_top_snow_9e590c",
       "objectPath": "Pal/Content/Megascans/3D_Assets/Massive_Sandstone_Cliff_vmodbbe/S_Massive_Sandstone_Cliff_vmodbbe_lod3_top_snow",
       "category": "rock",
-      "extentM": 11.181648,
-      "triangles": 1841,
+      "extentM": 11.173776,
+      "triangles": 1098,
       "placements": 252,
       "meanScale": 2.2747932246753146
     },
@@ -1683,8 +1665,8 @@
       "category": "rock",
       "extentM": 22.399057,
       "triangles": 1270,
-      "placements": 283,
-      "meanScale": 0.8997288351556016
+      "placements": 292,
+      "meanScale": 0.8933889176951696
     },
     {
       "name": "S_Massive_Sandstone_Cliff_vmkbfgx_lod3_top_snow_2d9e01",
@@ -1709,7 +1691,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/CompleteRockPack/Mesh/SM_Wall_Rock_4",
       "category": "rock",
       "extentM": 4.353712,
-      "triangles": 1048,
+      "triangles": 1046,
       "placements": 29,
       "meanScale": 7.586497783660889
     },
@@ -1719,8 +1701,8 @@
       "category": "rock",
       "extentM": 11.572696,
       "triangles": 1251,
-      "placements": 176,
-      "meanScale": 4.864443297751925
+      "placements": 177,
+      "meanScale": 4.844108550225274
     },
     {
       "name": "SM_Wall_Rock_Set_10_f1c7a4",
@@ -1738,7 +1720,7 @@
       "extentM": 17.93431,
       "triangles": 216,
       "placements": 70,
-      "meanScale": 4.254987204926355
+      "meanScale": 4.256052792923791
     },
     {
       "name": "SM_Wall_Rock_Set_3_13b00c",
@@ -1781,7 +1763,7 @@
       "objectPath": "Pal/Content/Megascans/3D_Assets/Icelandic_Lava_Spire_sjbrG/S_Icelandic_Lava_Spire_sjbrG_lod4_top_snow",
       "category": "feature",
       "extentM": 7.636243,
-      "triangles": 1906,
+      "triangles": 1902,
       "placements": 49,
       "meanScale": 2.2452076284252867
     },
@@ -1817,7 +1799,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_b05_rock3",
       "category": "rock",
       "extentM": 5.6616893,
-      "triangles": 3199,
+      "triangles": 3133,
       "placements": 53,
       "meanScale": 3.387507733309044
     },
@@ -1827,8 +1809,8 @@
       "category": "rock",
       "extentM": 16.361864,
       "triangles": 1702,
-      "placements": 515,
-      "meanScale": 1.1703992888765429
+      "placements": 516,
+      "meanScale": 1.16907960401718
     },
     {
       "name": "SM_b05_Cliff_Formation_6_23ee1a",
@@ -1836,8 +1818,8 @@
       "category": "rock",
       "extentM": 16.361864,
       "triangles": 1702,
-      "placements": 2979,
-      "meanScale": 1.3017711810675112
+      "placements": 2981,
+      "meanScale": 1.3010655311640777
     },
     {
       "name": "SM_b05_Cliff_01c_c125e3",
@@ -1862,9 +1844,9 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_b05_Cliff_01d_red",
       "category": "rock",
       "extentM": 34.19931,
-      "triangles": 2816,
-      "placements": 341,
-      "meanScale": 0.8333202679573266
+      "triangles": 2820,
+      "placements": 344,
+      "meanScale": 0.8268705272483964
     },
     {
       "name": "SM_b05_Cliff_Formation_3_f5085a",
@@ -1874,15 +1856,6 @@
       "triangles": 1440,
       "placements": 116,
       "meanScale": 1.277324997145554
-    },
-    {
-      "name": "SM_b05_Cliff_Formation_2_red_876803",
-      "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_b05_Cliff_Formation_2_red",
-      "category": "rock",
-      "extentM": 22.392061,
-      "triangles": 1901,
-      "placements": 109,
-      "meanScale": 0.5940412560460764
     },
     {
       "name": "SM_b05_CliffBig7_red_f362f5",
@@ -1916,7 +1889,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/White_Desert/Mesh/SM_pal_b03_sand_dune_10",
       "category": "other",
       "extentM": 87.806816,
-      "triangles": 1941,
+      "triangles": 1322,
       "placements": 8,
       "meanScale": 0.5262099020183086
     },
@@ -1925,7 +1898,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/White_Desert/Mesh/SM_pal_b03_sand_dune_11",
       "category": "other",
       "extentM": 85.66654,
-      "triangles": 2250,
+      "triangles": 1671,
       "placements": 3,
       "meanScale": 0.6072076459725698
     },
@@ -1934,7 +1907,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/ModularRockCliffSlab/SM_palb05_modular_rock_cliff_slab",
       "category": "rock",
       "extentM": 4.704389,
-      "triangles": 2220,
+      "triangles": 2144,
       "placements": 5,
       "meanScale": 4.466366767883301
     },
@@ -1951,8 +1924,8 @@
       "name": "SM_pal_b03_sand_dune_8_62fed6",
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/White_Desert/Mesh/SM_pal_b03_sand_dune_8",
       "category": "other",
-      "extentM": 87.92366,
-      "triangles": 2564,
+      "extentM": 97.98543,
+      "triangles": 1830,
       "placements": 4,
       "meanScale": 0.6072797775268555
     },
@@ -1970,7 +1943,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/FloatingIslands/FloatingIsland_04/S_FloatingMountain_04",
       "category": "other",
       "extentM": 124.71541,
-      "triangles": 3636,
+      "triangles": 3688,
       "placements": 24,
       "meanScale": 0.5782674451669058
     },
@@ -1979,7 +1952,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/FloatingIslands/FloatingIsland_01/S_FloatingMountain_01",
       "category": "other",
       "extentM": 101.58951,
-      "triangles": 5350,
+      "triangles": 5462,
       "placements": 133,
       "meanScale": 0.5340904903815205
     },
@@ -1988,7 +1961,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/FloatingIslands/FloatingIsland_02/S_FloatingMountain_02",
       "category": "other",
       "extentM": 107.97334,
-      "triangles": 3396,
+      "triangles": 3446,
       "placements": 25,
       "meanScale": 0.7228882741928101
     },
@@ -1997,7 +1970,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_Pillars_Bent_01",
       "category": "feature",
       "extentM": 5.341324,
-      "triangles": 1996,
+      "triangles": 1986,
       "placements": 710,
       "meanScale": 3.9941999287672445
     },
@@ -2015,7 +1988,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b04/Field_Asset_CustomLargeCliff/Mesh/Ice/SM_b05_rock5",
       "category": "rock",
       "extentM": 4.0301423,
-      "triangles": 4915,
+      "triangles": 4733,
       "placements": 2,
       "meanScale": 15.3125
     },
@@ -2043,17 +2016,26 @@
       "category": "rock",
       "extentM": 2.381881,
       "triangles": 1040,
-      "placements": 131,
-      "meanScale": 6.716090640038934
+      "placements": 135,
+      "meanScale": 6.687073390572159
     },
     {
       "name": "SM_Rock_Single_Bent_02_be37cd",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_Rock_Single_Bent_02",
       "category": "rock",
       "extentM": 2.9071898,
-      "triangles": 1214,
-      "placements": 61,
-      "meanScale": 8.291046117172867
+      "triangles": 1212,
+      "placements": 65,
+      "meanScale": 8.218920771892254
+    },
+    {
+      "name": "SM_Rock_Pack_01_98d391",
+      "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Piles/SM_Rock_Pack_01",
+      "category": "rock",
+      "extentM": 2.9956613,
+      "triangles": 886,
+      "placements": 1397,
+      "meanScale": 4.992224421258816
     },
     {
       "name": "sop_pal1_cave_tool_rock_18170_15205_0_collision_geo_76167910_4660f3",
@@ -2069,7 +2051,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_18170_15228_0_main_geo_76167910",
       "category": "rock",
       "extentM": 79.61186,
-      "triangles": 6444,
+      "triangles": 6404,
       "placements": 1,
       "meanScale": 1
     },
@@ -2087,27 +2069,18 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/Seaside_Arches/Meshes/SM_Stone_03",
       "category": "rock",
       "extentM": 2.234086,
-      "triangles": 586,
+      "triangles": 578,
       "placements": 10,
       "meanScale": 6.834865379333496
-    },
-    {
-      "name": "SM_Rock_Pillar_Spline_04_539832",
-      "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Pillars/SM_Rock_Pillar_Spline_04",
-      "category": "rock",
-      "extentM": 2.25,
-      "triangles": 964,
-      "placements": 17,
-      "meanScale": 5.463743700700648
     },
     {
       "name": "SM_Rock_Pillar_Spline_03_db1f98",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Pillars/SM_Rock_Pillar_Spline_03",
       "category": "rock",
       "extentM": 3.000378,
-      "triangles": 422,
-      "placements": 41,
-      "meanScale": 4.434215272345194
+      "triangles": 394,
+      "placements": 47,
+      "meanScale": 4.342081419965054
     },
     {
       "name": "SM_Rock_Pillar_03_fc9875",
@@ -2115,8 +2088,8 @@
       "category": "rock",
       "extentM": 2.9571989,
       "triangles": 298,
-      "placements": 13,
-      "meanScale": 5.627807690547063
+      "placements": 26,
+      "meanScale": 6.958333969116211
     },
     {
       "name": "sop_pal1_cave_tool_rock_3031_3122_0_main_geo_F1D479E9_983777",
@@ -2132,7 +2105,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_3031_3124_0_collision_geo_F1D479E9",
       "category": "rock",
       "extentM": 34.986385,
-      "triangles": 1342,
+      "triangles": 1032,
       "placements": 1,
       "meanScale": 1
     },
@@ -2151,17 +2124,17 @@
       "category": "rock",
       "extentM": 3.8318224,
       "triangles": 648,
-      "placements": 134,
-      "meanScale": 4.076632925823553
+      "placements": 226,
+      "meanScale": 4.292683090256379
     },
     {
       "name": "SM_Rock_Wall_01_aa130b",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Walls/SM_Rock_Wall_01",
       "category": "rock",
       "extentM": 3.0098085,
-      "triangles": 606,
-      "placements": 35,
-      "meanScale": 6.075870565005711
+      "triangles": 600,
+      "placements": 56,
+      "meanScale": 6.642995202115604
     },
     {
       "name": "S_Stalagtite_01_b5e988",
@@ -2169,15 +2142,15 @@
       "category": "other",
       "extentM": 42.511875,
       "triangles": 2866,
-      "placements": 147,
-      "meanScale": 0.800468544773504
+      "placements": 149,
+      "meanScale": 0.7964909398715768
     },
     {
       "name": "SM_MERGED_StaticMeshActor_UAID_5811222B9317682F02_2136502458_e8bed1",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_MERGED_StaticMeshActor_UAID_5811222B9317682F02_2136502458",
       "category": "other",
       "extentM": 118.739044,
-      "triangles": 5064,
+      "triangles": 4960,
       "placements": 1,
       "meanScale": 1
     },
@@ -2186,7 +2159,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Floor/SM_Floor_Tile_Shape_02",
       "category": "other",
       "extentM": 6.581081,
-      "triangles": 922,
+      "triangles": 902,
       "placements": 4,
       "meanScale": 7.036028683185577
     },
@@ -2196,17 +2169,17 @@
       "category": "rock",
       "extentM": 2.9570737,
       "triangles": 246,
-      "placements": 11,
-      "meanScale": 5.012209675528786
+      "placements": 24,
+      "meanScale": 6.787062068780263
     },
     {
       "name": "SM_Rock_Pillar_02_cc8d8e",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Pillars/SM_Rock_Pillar_02",
       "category": "rock",
       "extentM": 2.966388,
-      "triangles": 306,
-      "placements": 12,
-      "meanScale": 5.303301731745402
+      "triangles": 304,
+      "placements": 39,
+      "meanScale": 5.599669450368637
     },
     {
       "name": "sop_pal1_cave_tool_rock_18170_15234_0_main_geo_76167910_e1e31d",
@@ -2231,16 +2204,16 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Pillars/SM_Rock_Pillar_04",
       "category": "rock",
       "extentM": 2.180646,
-      "triangles": 206,
-      "placements": 35,
-      "meanScale": 6.954001334735326
+      "triangles": 204,
+      "placements": 64,
+      "meanScale": 6.326367726549506
     },
     {
       "name": "SM_Stone_07_ea2108",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/Seaside_Arches/Meshes/SM_Stone_07",
       "category": "rock",
       "extentM": 2.8625815,
-      "triangles": 382,
+      "triangles": 384,
       "placements": 11,
       "meanScale": 5.8329214182767
     },
@@ -2263,6 +2236,15 @@
       "meanScale": 1
     },
     {
+      "name": "SM_Rock_Pillar_Spline_01_e8b0cd",
+      "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Pillars/SM_Rock_Pillar_Spline_01",
+      "category": "rock",
+      "extentM": 3.0002623,
+      "triangles": 316,
+      "placements": 23,
+      "meanScale": 4.199569038722826
+    },
+    {
       "name": "SM_Floor_Tile_Shape_01_398959",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Floor/SM_Floor_Tile_Shape_01",
       "category": "other",
@@ -2276,7 +2258,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SmallRocks/SM_SmallRock_Scattered_05",
       "category": "rock",
       "extentM": 2.2126243,
-      "triangles": 2906,
+      "triangles": 2884,
       "placements": 1,
       "meanScale": 5.482471466064453
     },
@@ -2285,7 +2267,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/Seaside_Arches/Meshes/SM_Stone_05",
       "category": "rock",
       "extentM": 3.084741,
-      "triangles": 976,
+      "triangles": 964,
       "placements": 1,
       "meanScale": 9.916258811950684
     },
@@ -2330,7 +2312,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_MERGED_BP_RockPillar_Single_03_C_UAID_A8A159F9704AE60B02_1656949017",
       "category": "rock",
       "extentM": 56.97899,
-      "triangles": 2076,
+      "triangles": 1054,
       "placements": 1,
       "meanScale": 1
     },
@@ -2339,7 +2321,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_MERGED_BP_RockPillar_Single_02_C_UAID_A8A159F9704AE60B02_1656924011",
       "category": "rock",
       "extentM": 28.496628,
-      "triangles": 880,
+      "triangles": 712,
       "placements": 1,
       "meanScale": 1
     },
@@ -2348,7 +2330,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_MERGED_StaticMeshActor_UAID_5811222B9317672F02_1815431256",
       "category": "other",
       "extentM": 140.58974,
-      "triangles": 5624,
+      "triangles": 5350,
       "placements": 1,
       "meanScale": 1
     },
@@ -2367,17 +2349,17 @@
       "category": "rock",
       "extentM": 37.03109,
       "triangles": 1224,
-      "placements": 50,
-      "meanScale": 0.8615894642472267
+      "placements": 54,
+      "meanScale": 0.8070272817103951
     },
     {
       "name": "SM_b05_Cliff_01d_0187b5",
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_b05_Cliff_01d",
       "category": "rock",
       "extentM": 34.19931,
-      "triangles": 2816,
-      "placements": 138,
-      "meanScale": 0.9452816915252934
+      "triangles": 2820,
+      "placements": 139,
+      "meanScale": 0.9411789455430971
     },
     {
       "name": "SM_CrystalPoint_Tall01_5a02c8",
@@ -2429,7 +2411,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_3030_88_0_main_geo_5E7200C1",
       "category": "rock",
       "extentM": 106.051994,
-      "triangles": 5594,
+      "triangles": 5474,
       "placements": 1,
       "meanScale": 1
     },
@@ -2447,7 +2429,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_3030_96_0_collision_geo_5E7200C1",
       "category": "rock",
       "extentM": 35.00004,
-      "triangles": 1282,
+      "triangles": 832,
       "placements": 1,
       "meanScale": 1
     },
@@ -2456,7 +2438,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_12115_12177_0_collision_geo_66BCD073",
       "category": "rock",
       "extentM": 168.45317,
-      "triangles": 934,
+      "triangles": 932,
       "placements": 1,
       "meanScale": 1
     },
@@ -2465,7 +2447,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_12115_12200_0_main_geo_66BCD073",
       "category": "rock",
       "extentM": 168.49858,
-      "triangles": 9501,
+      "triangles": 7711,
       "placements": 1,
       "meanScale": 1
     },
@@ -2483,7 +2465,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_12115_12208_0_collision_geo_66BCD073",
       "category": "rock",
       "extentM": 34.999943,
-      "triangles": 1266,
+      "triangles": 934,
       "placements": 1,
       "meanScale": 1
     },
@@ -2492,25 +2474,16 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_MERGED_BP_RockPillar_Single_02_C_UAID_A8A159F9704AE60B02_1656916009",
       "category": "rock",
       "extentM": 68.006256,
-      "triangles": 1712,
+      "triangles": 880,
       "placements": 1,
       "meanScale": 1
-    },
-    {
-      "name": "SM_Rock_Pillar_Spline_02_a1389e",
-      "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/Pillars/SM_Rock_Pillar_Spline_02",
-      "category": "rock",
-      "extentM": 3.0020218,
-      "triangles": 440,
-      "placements": 1,
-      "meanScale": 4.4039998054504395
     },
     {
       "name": "SM_MERGED_BP_RockPillar_Single_03_C_UAID_A8A159F9704AE60B02_1656937014_f83835",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AbyssalGrottos/Meshes/SingleRocks/SM_MERGED_BP_RockPillar_Single_03_C_UAID_A8A159F9704AE60B02_1656937014",
       "category": "rock",
       "extentM": 17.006407,
-      "triangles": 844,
+      "triangles": 692,
       "placements": 1,
       "meanScale": 1
     },
@@ -2546,7 +2519,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/rock/SM_RockWallArchway_Long",
       "category": "rock",
       "extentM": 3.2059913,
-      "triangles": 1724,
+      "triangles": 1722,
       "placements": 20,
       "meanScale": 4.976052260398864
     },
@@ -2555,7 +2528,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/statue/SM_MERGED_StaticMeshActor_UAID_A8A159F9704A732902_1406747550",
       "category": "other",
       "extentM": 27.504473,
-      "triangles": 6150,
+      "triangles": 6262,
       "placements": 2,
       "meanScale": 1
     },
@@ -2591,7 +2564,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/FloatingIslands/S_FloatingMountain_01_blue",
       "category": "other",
       "extentM": 101.58951,
-      "triangles": 5356,
+      "triangles": 5466,
       "placements": 78,
       "meanScale": 0.4301326326452769
     },
@@ -2601,15 +2574,15 @@
       "category": "rock",
       "extentM": 24.093102,
       "triangles": 1440,
-      "placements": 205,
-      "meanScale": 0.8631798718760654
+      "placements": 242,
+      "meanScale": 0.7646513377462537
     },
     {
       "name": "S_FloatingMountain_04_blue_401205",
       "objectPath": "Pal/Content/Others/nakano_test/model_check/FloatingIslands/S_FloatingMountain_04_blue",
       "category": "other",
       "extentM": 124.71541,
-      "triangles": 3636,
+      "triangles": 3688,
       "placements": 14,
       "meanScale": 0.45292159808533533
     },
@@ -2636,7 +2609,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_6059_6121_0_collision_geo_0CEFEDFD",
       "category": "rock",
       "extentM": 142.52007,
-      "triangles": 966,
+      "triangles": 964,
       "placements": 1,
       "meanScale": 1
     },
@@ -2645,7 +2618,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_6059_6144_0_main_geo_0CEFEDFD",
       "category": "rock",
       "extentM": 142.56596,
-      "triangles": 9889,
+      "triangles": 8890,
       "placements": 1,
       "meanScale": 1
     },
@@ -2668,15 +2641,6 @@
       "meanScale": 1
     },
     {
-      "name": "SM_pal_b05_cliff_FieldAssetCliff_03_6474a1",
-      "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_pal_b05_cliff_FieldAssetCliff_03",
-      "category": "rock",
-      "extentM": 5.2080116,
-      "triangles": 598,
-      "placements": 33,
-      "meanScale": 2.5460105339686074
-    },
-    {
       "name": "SM_b05_Cliff_b05_Formation_5_blue_bea57b",
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_b05_Cliff_b05_Formation_5_blue",
       "category": "rock",
@@ -2690,9 +2654,9 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_GateTower_03_ForStage",
       "category": "other",
       "extentM": 14.045769,
-      "triangles": 84,
-      "placements": 16,
-      "meanScale": 0.9773864801973104
+      "triangles": 170,
+      "placements": 24,
+      "meanScale": 0.9531407890220484
     },
     {
       "name": "sop_pal1_cave_tool_rock_9087_9178_0_main_geo_F29552B8_9342ab",
@@ -2726,7 +2690,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/SM_pal_b07_cliff_split_CliffsAndRocksPack_03",
       "category": "rock",
       "extentM": 5.996073,
-      "triangles": 1608,
+      "triangles": 1588,
       "placements": 9,
       "meanScale": 5.2872088882658215
     },
@@ -2735,9 +2699,9 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/SM_pal_b07_cliff_split_CliffsAndRocksPack_02",
       "category": "rock",
       "extentM": 6.629032,
-      "triangles": 4648,
-      "placements": 27,
-      "meanScale": 5.458396593729655
+      "triangles": 4040,
+      "placements": 48,
+      "meanScale": 3.6899834970633187
     },
     {
       "name": "SM_pal_b07_small_rock_pillarA_ccb5ed",
@@ -2771,7 +2735,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/suibokuga/b07_SM_Vertical_Cliff_Bent_Suibokuga_02",
       "category": "rock",
       "extentM": 38.74221,
-      "triangles": 2640,
+      "triangles": 2540,
       "placements": 63,
       "meanScale": 1.0261808936558072
     },
@@ -2780,7 +2744,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/suibokuga/SM_pal_b07_cliff_split_CliffsAndRocksPack_02",
       "category": "rock",
       "extentM": 5.989862,
-      "triangles": 1158,
+      "triangles": 1146,
       "placements": 129,
       "meanScale": 5.273123683855515
     },
@@ -2789,9 +2753,9 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Suibokuga/Asian_Temple/mesh/SM_pal_b07_Cliff_02a_01",
       "category": "rock",
       "extentM": 6.6188025,
-      "triangles": 610,
-      "placements": 379,
-      "meanScale": 2.532327867434962
+      "triangles": 608,
+      "placements": 384,
+      "meanScale": 2.514654327494403
     },
     {
       "name": "SM_pal_b07_Cliff_Formation_3_372194",
@@ -2807,7 +2771,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/ModularRockCliff/mesh/SM_pal_b07_modular_rock_cliff_slab_02",
       "category": "rock",
       "extentM": 4.704389,
-      "triangles": 2220,
+      "triangles": 2144,
       "placements": 11,
       "meanScale": 6.533027280460704
     },
@@ -2817,15 +2781,15 @@
       "category": "rock",
       "extentM": 16.361864,
       "triangles": 1702,
-      "placements": 811,
-      "meanScale": 0.8126444840383441
+      "placements": 816,
+      "meanScale": 0.8126156183197072
     },
     {
       "name": "SM_pal_b07_Medium_Cliff_1_suibokuga_1dbe4e",
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/suibokuga/SM_pal_b07_Medium_Cliff_1_suibokuga",
       "category": "rock",
       "extentM": 12.722042,
-      "triangles": 1694,
+      "triangles": 1692,
       "placements": 236,
       "meanScale": 1.5613285976193718
     },
@@ -2834,16 +2798,16 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/suibokuga/SM_pal_b07_cliff_split_CliffsAndRocksPack_01",
       "category": "rock",
       "extentM": 6.632416,
-      "triangles": 1452,
-      "placements": 46,
-      "meanScale": 2.9777226137078325
+      "triangles": 1438,
+      "placements": 47,
+      "meanScale": 2.9906193601324205
     },
     {
       "name": "b07_SM_Vertical_Cliff_Bent_Suibokuga_01_372772",
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/suibokuga/b07_SM_Vertical_Cliff_Bent_Suibokuga_01",
       "category": "rock",
       "extentM": 38.855927,
-      "triangles": 2642,
+      "triangles": 2546,
       "placements": 48,
       "meanScale": 1.031276931365331
     },
@@ -2879,7 +2843,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/suibokuga/Vertical_Cliff_3_suibokuga",
       "category": "rock",
       "extentM": 40.03918,
-      "triangles": 2640,
+      "triangles": 2532,
       "placements": 4,
       "meanScale": 1.5942369550466537
     },
@@ -2915,7 +2879,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Suibokuga/cliff_rock_stone/mesh/SM_pal_b07_cliff_FieldAssetCliff_02_suibokuga",
       "category": "rock",
       "extentM": 5.222063,
-      "triangles": 598,
+      "triangles": 596,
       "placements": 25,
       "meanScale": 4.646203775405883
     },
@@ -2960,7 +2924,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/roots/mesh/SM_MERGED_BP_Vines_C_UAID_A8A159F9704A02AA02_1720707302",
       "category": "other",
       "extentM": 28.496252,
-      "triangles": 2750,
+      "triangles": 2670,
       "placements": 8,
       "meanScale": 0.9092590138316154
     },
@@ -3023,7 +2987,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Mega3D_GrayCliffRock/mesh/c10-10k",
       "category": "other",
       "extentM": 5.655714,
-      "triangles": 1500,
+      "triangles": 1498,
       "placements": 5,
       "meanScale": 17.304220533370973
     },
@@ -3032,7 +2996,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Mega3D_GrayCliffRock/mesh/c01-5k",
       "category": "other",
       "extentM": 4.2991924,
-      "triangles": 1122,
+      "triangles": 1114,
       "placements": 30,
       "meanScale": 4.337758294741312
     },
@@ -3050,7 +3014,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Seashell/Meshes/SM_pal_b06_Tcom_Seashell_26",
       "category": "other",
       "extentM": 2.353521,
-      "triangles": 9916,
+      "triangles": 7670,
       "placements": 2,
       "meanScale": 6
     },
@@ -3059,7 +3023,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Seashell/Meshes/SM_pal_b06_Tcom_Seashell_05",
       "category": "other",
       "extentM": 1.5705557,
-      "triangles": 10118,
+      "triangles": 9858,
       "placements": 1,
       "meanScale": 8
     },
@@ -3068,7 +3032,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Seashell/Meshes/SM_pal_b06_Tcom_Seashell_13",
       "category": "other",
       "extentM": 1.3386664,
-      "triangles": 8120,
+      "triangles": 7258,
       "placements": 1,
       "meanScale": 9
     },
@@ -3077,7 +3041,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/stairs_tool_3_36_0_main_geo_6",
       "category": "other",
       "extentM": 16.61586,
-      "triangles": 30167,
+      "triangles": 30156,
       "placements": 1,
       "meanScale": 1
     },
@@ -3086,7 +3050,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Boss_Stage_ForStage/model/SM_pal_boss_building_Gatetower_01_ForStage",
       "category": "other",
       "extentM": 37.258873,
-      "triangles": 382,
+      "triangles": 825,
       "placements": 4,
       "meanScale": 1
     },
@@ -3095,7 +3059,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Tower_01",
       "category": "other",
       "extentM": 12.120942,
-      "triangles": 192,
+      "triangles": 384,
       "placements": 29,
       "meanScale": 1
     },
@@ -3104,7 +3068,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Gatetower_01",
       "category": "other",
       "extentM": 37.258873,
-      "triangles": 391,
+      "triangles": 825,
       "placements": 4,
       "meanScale": 0.4375
     },
@@ -3113,7 +3077,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/FloatingIslands/S_FloatingMountain_01_yellow",
       "category": "other",
       "extentM": 101.58951,
-      "triangles": 5356,
+      "triangles": 5466,
       "placements": 2,
       "meanScale": 0.47090695798397064
     },
@@ -3131,7 +3095,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/MysteryCave/SM_stal_Pillar_2",
       "category": "feature",
       "extentM": 11.054,
-      "triangles": 1786,
+      "triangles": 1782,
       "placements": 12,
       "meanScale": 1.1460769772529602
     },
@@ -3149,7 +3113,7 @@
       "objectPath": "Pal/Content/HoudiniEngine/Bake/sop_pal1_cave_tool_rock_9087_9172_0_main_geo_F29552B8",
       "category": "rock",
       "extentM": 106.65375,
-      "triangles": 7391,
+      "triangles": 7258,
       "placements": 1,
       "meanScale": 1
     },
@@ -3158,7 +3122,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/SM_pal_b07_cliff_split_CliffsAndRocksPack_02_Emissive",
       "category": "rock",
       "extentM": 6.629032,
-      "triangles": 4648,
+      "triangles": 4040,
       "placements": 214,
       "meanScale": 4.297687253662359
     },
@@ -3203,7 +3167,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/suibokuga/SM_pal_b07_cliff_SlopeRocks_CliffMI_suibokuga",
       "category": "rock",
       "extentM": 6.0964637,
-      "triangles": 1317,
+      "triangles": 1315,
       "placements": 48,
       "meanScale": 2.6684533829490342
     },
@@ -3239,9 +3203,9 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Field_Asset_CustomLargeCliff/Mesh/blue/SM_pal_b07_Cliff_Formation_4",
       "category": "rock",
       "extentM": 29.901567,
-      "triangles": 2674,
-      "placements": 32,
-      "meanScale": 1.1041555125266314
+      "triangles": 2668,
+      "placements": 33,
+      "meanScale": 1.0768038513082447
     },
     {
       "name": "SM_pal_b07_cliff_customlarge_03_45af39",
@@ -3257,16 +3221,16 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/SM_pal_b07_cliff_CliffsAndRocksPack_01_Emissive",
       "category": "rock",
       "extentM": 3.4035783,
-      "triangles": 2428,
-      "placements": 371,
-      "meanScale": 4.606111666584272
+      "triangles": 2302,
+      "placements": 375,
+      "meanScale": 4.582313142140706
     },
     {
       "name": "Vertical_Cliff_3_48e315",
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/Vertical_Cliff_3",
       "category": "rock",
       "extentM": 40.03918,
-      "triangles": 2640,
+      "triangles": 2532,
       "placements": 11,
       "meanScale": 0.687948847358877
     },
@@ -3284,7 +3248,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/SM_pal_b07_cliff_split_CliffsAndRocksPack_01",
       "category": "rock",
       "extentM": 6.629032,
-      "triangles": 4648,
+      "triangles": 4040,
       "placements": 5,
       "meanScale": 2.1427752494812013
     },
@@ -3293,7 +3257,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Field_Asset_CustomLargeCliff/Mesh/blue/SM_pal_b07_Cliff_Formation_2",
       "category": "rock",
       "extentM": 22.393183,
-      "triangles": 3299,
+      "triangles": 3301,
       "placements": 60,
       "meanScale": 1.637227868537108
     },
@@ -3302,7 +3266,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Field_Asset_CustomLargeCliff/Mesh/blue/SM_pal_b07_Cliff_Formation_5",
       "category": "rock",
       "extentM": 16.85096,
-      "triangles": 2388,
+      "triangles": 2384,
       "placements": 63,
       "meanScale": 1.6328617282330045
     },
@@ -3311,7 +3275,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/Medium_Cliff_1",
       "category": "rock",
       "extentM": 12.721767,
-      "triangles": 2168,
+      "triangles": 2148,
       "placements": 78,
       "meanScale": 1.568388860959273
     },
@@ -3338,7 +3302,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/SM_pal_b07_cliff_CliffsAndRocksPack_01",
       "category": "rock",
       "extentM": 3.4035783,
-      "triangles": 2428,
+      "triangles": 2302,
       "placements": 19,
       "meanScale": 8.766526284970736
     },
@@ -3347,7 +3311,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/roots/mesh/SM_MERGED_BP_Vines_C_UAID_A8A159F9704AF4AB02_1663655196",
       "category": "other",
       "extentM": 66.475746,
-      "triangles": 7764,
+      "triangles": 4296,
       "placements": 18,
       "meanScale": 0.8011107792456945
     },
@@ -3383,7 +3347,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/wetland/Mesh/SM_pal_b07_Medium_Cliff_1_wetland",
       "category": "rock",
       "extentM": 12.722042,
-      "triangles": 1694,
+      "triangles": 1692,
       "placements": 25,
       "meanScale": 1.2719999933242798
     },
@@ -3411,15 +3375,15 @@
       "category": "rock",
       "extentM": 24.11644,
       "triangles": 1800,
-      "placements": 403,
-      "meanScale": 1.3697127422535094
+      "placements": 404,
+      "meanScale": 1.3675599879410008
     },
     {
       "name": "pal_b08_cliff_SM_Cliff_Formation_06_B_fcd424",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/pal_b08_cliff_SM_Cliff_Formation_06_B",
       "category": "rock",
       "extentM": 21.044294,
-      "triangles": 2378,
+      "triangles": 2380,
       "placements": 46,
       "meanScale": 0.6465100704327874
     },
@@ -3428,7 +3392,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Pillar_Rock_3",
       "category": "rock",
       "extentM": 23.46835,
-      "triangles": 3884,
+      "triangles": 3834,
       "placements": 119,
       "meanScale": 1.6146372423953368
     },
@@ -3437,7 +3401,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Pillar_Rock_1",
       "category": "rock",
       "extentM": 23.923697,
-      "triangles": 3778,
+      "triangles": 3756,
       "placements": 111,
       "meanScale": 1.1530567982175328
     },
@@ -3455,7 +3419,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Terrain/meshes/SM_LAN_clas_mntn_01_01_LOD00",
       "category": "other",
       "extentM": 20,
-      "triangles": 419,
+      "triangles": 418,
       "placements": 2,
       "meanScale": 0.6500000059604645
     },
@@ -3482,7 +3446,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/ship/SM_pal_b05_ship_2",
       "category": "other",
       "extentM": 17.933844,
-      "triangles": 10590,
+      "triangles": 10310,
       "placements": 1,
       "meanScale": 2
     },
@@ -3500,7 +3464,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/b07_SM_Vertical_Cliff_Bent_01",
       "category": "rock",
       "extentM": 38.855927,
-      "triangles": 2642,
+      "triangles": 2546,
       "placements": 22,
       "meanScale": 0.8942244242538105
     },
@@ -3509,7 +3473,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/b07_SM_Vertical_Cliff_Bent_02",
       "category": "rock",
       "extentM": 38.74221,
-      "triangles": 2640,
+      "triangles": 2540,
       "placements": 32,
       "meanScale": 0.9260426666587591
     },
@@ -3518,7 +3482,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Cliff_Rock_4",
       "category": "rock",
       "extentM": 19.547462,
-      "triangles": 1584,
+      "triangles": 1582,
       "placements": 433,
       "meanScale": 0.7967723878853316
     },
@@ -3545,7 +3509,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/roots/mesh/SM_MERGED_BP_Vines_C_UAID_A8A159F9704A11A802_1512741896",
       "category": "other",
       "extentM": 22.547451,
-      "triangles": 4340,
+      "triangles": 3782,
       "placements": 22,
       "meanScale": 0.9279475591399453
     },
@@ -3563,7 +3527,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Cliffs_Rock_Pack/mesh/SM_pal_b07_cliff_CliffsAndRocksPack_03",
       "category": "rock",
       "extentM": 3.4035783,
-      "triangles": 2428,
+      "triangles": 2302,
       "placements": 39,
       "meanScale": 5.932634005179772
     },
@@ -3581,7 +3545,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/Bay_submerged_ships/Meshes/SM_ship_1_Re",
       "category": "other",
       "extentM": 27.595512,
-      "triangles": 26378,
+      "triangles": 24217,
       "placements": 1,
       "meanScale": 2.5
     },
@@ -3590,7 +3554,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/roots/mesh/SM_MERGED_BP_Vines_C_UAID_A8A159F9704A08A802_1610835381",
       "category": "other",
       "extentM": 16.559881,
-      "triangles": 2406,
+      "triangles": 2404,
       "placements": 14,
       "meanScale": 1.0275245777198247
     },
@@ -3608,7 +3572,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/roots/SM_pal_b08_Roots_17",
       "category": "other",
       "extentM": 8.691847,
-      "triangles": 1790,
+      "triangles": 1786,
       "placements": 14,
       "meanScale": 3.0951556648526872
     },
@@ -3617,7 +3581,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/ship/SM_pal_b05_ship_1",
       "category": "other",
       "extentM": 19.460373,
-      "triangles": 16232,
+      "triangles": 16180,
       "placements": 1,
       "meanScale": 2
     },
@@ -3644,7 +3608,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/RiverLake/Mesh/SM_pal_b07_WaterMesh",
       "category": "other",
       "extentM": 4.9999995,
-      "triangles": 143,
+      "triangles": 144,
       "placements": 32,
       "meanScale": 7
     },
@@ -3653,7 +3617,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/Field_Asset_CustomLargeCliff/Mesh/top_green/SM_pal_b07_Cliff_Formation_2_top_green",
       "category": "rock",
       "extentM": 22.393183,
-      "triangles": 3299,
+      "triangles": 3301,
       "placements": 37,
       "meanScale": 1.064864867442363
     },
@@ -3707,7 +3671,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/modular_rock/mesh/suibokuga/SM_pal_b07_Modular_Rock_CS_TOP_suibokuga",
       "category": "rock",
       "extentM": 9.630193,
-      "triangles": 1982,
+      "triangles": 1980,
       "placements": 12,
       "meanScale": 1.475000003973643
     },
@@ -3743,7 +3707,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/RiverLake/Mesh/SM_pal_b07_cliff_RiverLakeB_rock",
       "category": "rock",
       "extentM": 23.189014,
-      "triangles": 1408,
+      "triangles": 1397,
       "placements": 3,
       "meanScale": 1
     },
@@ -3752,7 +3716,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b07/RiverLake/Mesh/SM_pal_b07_cliff_RiverLakeC_rock",
       "category": "rock",
       "extentM": 27.513466,
-      "triangles": 1058,
+      "triangles": 1038,
       "placements": 1,
       "meanScale": 1
     },
@@ -3797,7 +3761,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/FloatingIslands/S_FloatingMountain_02_blue",
       "category": "other",
       "extentM": 108.11904,
-      "triangles": 2054,
+      "triangles": 2068,
       "placements": 5,
       "meanScale": 0.5808512449264527
     },
@@ -3806,7 +3770,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/White_Desert/Mesh/SM_pal_b03_sand_dune_08",
       "category": "other",
       "extentM": 89.586136,
-      "triangles": 3290,
+      "triangles": 3020,
       "placements": 32,
       "meanScale": 0.40092821000143886
     },
@@ -3815,7 +3779,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/White_Desert/Mesh/SM_pal_b03_sand_dune_07",
       "category": "other",
       "extentM": 87.92366,
-      "triangles": 2564,
+      "triangles": 1793,
       "placements": 8,
       "meanScale": 0.3776660282164812
     },
@@ -3833,7 +3797,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/White_Desert/Mesh/SM_pal_b03_sand_dune_06",
       "category": "other",
       "extentM": 87.806816,
-      "triangles": 1941,
+      "triangles": 1322,
       "placements": 4,
       "meanScale": 0.38544920831918716
     },
@@ -3851,7 +3815,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/White_Desert/Mesh/SM_pal_b03_sand_dune_09",
       "category": "other",
       "extentM": 85.66654,
-      "triangles": 2250,
+      "triangles": 1671,
       "placements": 3,
       "meanScale": 0.37291937073071796
     },
@@ -3860,7 +3824,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/cliff_rock_stone/b00/pal_b00_cliff_quarrywall1_straight",
       "category": "rock",
       "extentM": 11.544214,
-      "triangles": 1510,
+      "triangles": 1508,
       "placements": 66,
       "meanScale": 1.411012477947004
     },
@@ -3896,7 +3860,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/Field_Asset_CustomLargeCliff/Mesh/top_burnt/SM_Cliff_Formation_7_top_top_burnt",
       "category": "rock",
       "extentM": 21.083557,
-      "triangles": 1143,
+      "triangles": 1141,
       "placements": 5,
       "meanScale": 0.8340850532054901
     },
@@ -3914,7 +3878,7 @@
       "objectPath": "Pal/Content/Developers/kawasumikoki/Collections/map/procedual_landscape/mesh/SM_MERGED_Spline_desert_C_UAID_5811222FBD1E569501_1840113248",
       "category": "other",
       "extentM": 42.81171,
-      "triangles": 642,
+      "triangles": 610,
       "placements": 3,
       "meanScale": 1
     },
@@ -3923,7 +3887,7 @@
       "objectPath": "Pal/Content/Middle_eastern_Fortress/Meshes/Cliffs/SM_Cliff_C",
       "category": "rock",
       "extentM": 53.923084,
-      "triangles": 47,
+      "triangles": 95,
       "placements": 1,
       "meanScale": 1.4598989486694336
     },
@@ -3977,7 +3941,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/ModularRockCliffSlab/SM_palb00_modular_rock_cliff_slab",
       "category": "rock",
       "extentM": 4.704389,
-      "triangles": 2220,
+      "triangles": 2144,
       "placements": 18,
       "meanScale": 9.514276226361593
     },
@@ -4031,7 +3995,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_b05_rock5_dungeon",
       "category": "rock",
       "extentM": 4.032329,
-      "triangles": 4195,
+      "triangles": 4051,
       "placements": 1,
       "meanScale": 15.604646682739258
     },
@@ -4040,7 +4004,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b01/lava/mesh/kitbash/SM_pal_b01_lava_big_11",
       "category": "other",
       "extentM": 35.692867,
-      "triangles": 7396,
+      "triangles": 7128,
       "placements": 2,
       "meanScale": 1.5006020069122314
     },
@@ -4049,7 +4013,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b01/lava/mesh/kitbash/SM_b01_rock5",
       "category": "rock",
       "extentM": 3.973363,
-      "triangles": 9432,
+      "triangles": 8560,
       "placements": 2,
       "meanScale": 19.542569160461426
     },
@@ -4058,7 +4022,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b01/lava/mesh/kitbash/SM_pal_b01_lava_big_7_02",
       "category": "other",
       "extentM": 84.45031,
-      "triangles": 1972,
+      "triangles": 1958,
       "placements": 4,
       "meanScale": 0.682885929942131
     },
@@ -4076,7 +4040,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b01/lava/mesh/kitbash/SM_pal_b01_lava_big_14",
       "category": "other",
       "extentM": 12.963286,
-      "triangles": 1634,
+      "triangles": 1464,
       "placements": 2,
       "meanScale": 1.2911279797554016
     },
@@ -4085,7 +4049,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b05/cliff/SM_b05_rock3_dungeon",
       "category": "rock",
       "extentM": 5.6686625,
-      "triangles": 1151,
+      "triangles": 1143,
       "placements": 1,
       "meanScale": 9.2672119140625
     },
@@ -4112,7 +4076,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Cliff/SM_pal_b06_cliff_005",
       "category": "rock",
       "extentM": 37.263885,
-      "triangles": 5871,
+      "triangles": 6907,
       "placements": 26,
       "meanScale": 0.45384616347459644
     },
@@ -4121,7 +4085,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Cliff/SM_pal_b06_cliff_006",
       "category": "rock",
       "extentM": 15.787312,
-      "triangles": 6616,
+      "triangles": 6234,
       "placements": 21,
       "meanScale": 0.9141948989459446
     },
@@ -4130,7 +4094,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Cliff/SM_pal_b06_cliff_003",
       "category": "rock",
       "extentM": 23.266918,
-      "triangles": 10599,
+      "triangles": 10929,
       "placements": 10,
       "meanScale": 1
     },
@@ -4139,7 +4103,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Cliff/SM_pal_b06_cliff_008",
       "category": "rock",
       "extentM": 31.155151,
-      "triangles": 8662,
+      "triangles": 8344,
       "placements": 34,
       "meanScale": 0.6823529303073883
     },
@@ -4148,7 +4112,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/ship/SM_pal_b06_ship_1_Flag",
       "category": "other",
       "extentM": 11.396244,
-      "triangles": 307,
+      "triangles": 285,
       "placements": 2,
       "meanScale": 2.4000000953674316
     },
@@ -4157,7 +4121,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/ship/SM_pal_b06_ship_2_Flag",
       "category": "other",
       "extentM": 10.068877,
-      "triangles": 270,
+      "triangles": 265,
       "placements": 2,
       "meanScale": 2.4000000953674316
     },
@@ -4166,7 +4130,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/ship/SM_pal_b06_ship_1",
       "category": "other",
       "extentM": 19.46035,
-      "triangles": 27964,
+      "triangles": 28618,
       "placements": 2,
       "meanScale": 2.4000000953674316
     },
@@ -4175,7 +4139,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/ship/SM_pal_b06_ship_2",
       "category": "other",
       "extentM": 17.934158,
-      "triangles": 19220,
+      "triangles": 17552,
       "placements": 2,
       "meanScale": 2.4000000953674316
     },
@@ -4184,7 +4148,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Cliff/SM_pal_b06_cliff_004",
       "category": "rock",
       "extentM": 24.30829,
-      "triangles": 9991,
+      "triangles": 11677,
       "placements": 2,
       "meanScale": 0.5
     },
@@ -4193,7 +4157,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b06/Cliff/SM_pal_b06_cliff_002",
       "category": "rock",
       "extentM": 23.264015,
-      "triangles": 10135,
+      "triangles": 10465,
       "placements": 2,
       "meanScale": 1
     },
@@ -4202,7 +4166,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Rock_Filler_3",
       "category": "rock",
       "extentM": 10.807681,
-      "triangles": 1454,
+      "triangles": 1452,
       "placements": 13,
       "meanScale": 1.7451102687762334
     },
@@ -4229,7 +4193,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/CompleteRockPack/Mesh/SM_Wall_Rock_3",
       "category": "rock",
       "extentM": 11.383844,
-      "triangles": 3435,
+      "triangles": 3273,
       "placements": 15,
       "meanScale": 3.0833333333333335
     },
@@ -4238,7 +4202,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b04/Field_Asset_CustomLargeCliff/Mesh/Ice/SM_ice_Block_002",
       "category": "feature",
       "extentM": 36.6825,
-      "triangles": 486,
+      "triangles": 482,
       "placements": 5,
       "meanScale": 0.4000000014901161
     },
@@ -4247,7 +4211,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b04/Field_Asset_CustomLargeCliff/Mesh/Ice/SM_ice_Block_006",
       "category": "feature",
       "extentM": 33.69056,
-      "triangles": 958,
+      "triangles": 960,
       "placements": 6,
       "meanScale": 0.6347133591771126
     },
@@ -4293,8 +4257,8 @@
       "category": "rock",
       "extentM": 16.358467,
       "triangles": 1334,
-      "placements": 761,
-      "meanScale": 1.1115487162978357
+      "placements": 762,
+      "meanScale": 1.1105792246211388
     },
     {
       "name": "SM_Cliff_Snow_Formation_5_top_df663b",
@@ -4337,7 +4301,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Explosive_Spores/Cliff/Meshes/SM_pal_b08_cliff_Cliff_Formation_03",
       "category": "rock",
       "extentM": 29.890537,
-      "triangles": 2340,
+      "triangles": 2338,
       "placements": 231,
       "meanScale": 0.9377780566999923
     },
@@ -4364,7 +4328,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Explosive_Spores/Cliff/Meshes/SM_pal_b08_cliff_Cliff_Formation_04",
       "category": "rock",
       "extentM": 16.865612,
-      "triangles": 1794,
+      "triangles": 1796,
       "placements": 95,
       "meanScale": 0.8493452950527793
     },
@@ -4391,7 +4355,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Medium_Rock_2",
       "category": "rock",
       "extentM": 5.1787953,
-      "triangles": 1165,
+      "triangles": 1145,
       "placements": 111,
       "meanScale": 2.3768588143426017
     },
@@ -4455,8 +4419,8 @@
       "category": "rock",
       "extentM": 95.624275,
       "triangles": 2530,
-      "placements": 112,
-      "meanScale": 0.5684844496260796
+      "placements": 115,
+      "meanScale": 0.562350072938463
     },
     {
       "name": "SM_pal_b08_propsground_Cliff_Root_01_825279",
@@ -4499,7 +4463,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Explosive_Spores/Cliff/Meshes/SM_pal_b08_SM_Pillar_Rock_3",
       "category": "rock",
       "extentM": 23.46835,
-      "triangles": 3884,
+      "triangles": 3834,
       "placements": 35,
       "meanScale": 1.0495657690933773
     },
@@ -4545,8 +4509,8 @@
       "category": "rock",
       "extentM": 25.491426,
       "triangles": 292,
-      "placements": 634,
-      "meanScale": 1.4007439133402677
+      "placements": 635,
+      "meanScale": 1.4008366986053196
     },
     {
       "name": "SM_pal_b08_cliff_CliffsAndRocksPack_TOP_blue_02_f07951",
@@ -4580,7 +4544,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/roots/SM_pal_b08_propsground_Root_03",
       "category": "other",
       "extentM": 29.941496,
-      "triangles": 9496,
+      "triangles": 9470,
       "placements": 2,
       "meanScale": 0.800000011920929
     },
@@ -4607,7 +4571,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Explosive_Spores/Cliff/Meshes/SM_pal_b08_SM_Pillar_Rock_1",
       "category": "rock",
       "extentM": 23.923697,
-      "triangles": 3778,
+      "triangles": 3756,
       "placements": 26,
       "meanScale": 1.164029632623379
     },
@@ -4616,7 +4580,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Explosive_Spores/Cliff/Meshes/SM_pal_b08_SM_Pillar_Rock_2",
       "category": "rock",
       "extentM": 18.224396,
-      "triangles": 3348,
+      "triangles": 3328,
       "placements": 34,
       "meanScale": 1.1734933371053022
     },
@@ -4671,8 +4635,8 @@
       "category": "rock",
       "extentM": 16.36427,
       "triangles": 800,
-      "placements": 450,
-      "meanScale": 1.14924982700083
+      "placements": 456,
+      "meanScale": 1.1632623640460926
     },
     {
       "name": "SM_b08_Rock_10_Moss_521a27",
@@ -4706,7 +4670,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_N/Mesh/SM_pal_b08_Area_N_Cliff_14",
       "category": "rock",
       "extentM": 16.85096,
-      "triangles": 2388,
+      "triangles": 2384,
       "placements": 4,
       "meanScale": 0.8348736763000488
     },
@@ -4724,7 +4688,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_N/Mesh/SM_pal_b08_Area_N_Cliff_12",
       "category": "rock",
       "extentM": 22.393183,
-      "triangles": 3299,
+      "triangles": 3301,
       "placements": 8,
       "meanScale": 1.0544161796569824
     },
@@ -4733,7 +4697,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_N/Mesh/SM_pal_b08_Area_N_Cliff_13",
       "category": "rock",
       "extentM": 29.901567,
-      "triangles": 2674,
+      "triangles": 2668,
       "placements": 7,
       "meanScale": 0.8628536803381783
     },
@@ -4751,7 +4715,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_N/Mesh/SM_pal_b08_Area_N_Cliff_17",
       "category": "rock",
       "extentM": 23.918335,
-      "triangles": 2518,
+      "triangles": 2512,
       "placements": 5,
       "meanScale": 1.1990848183631897
     },
@@ -4787,7 +4751,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/pal_b08_cliff_SM_Cliff_Formation_5",
       "category": "rock",
       "extentM": 16.865612,
-      "triangles": 1794,
+      "triangles": 1796,
       "placements": 61,
       "meanScale": 0.7578307803048462
     },
@@ -4805,7 +4769,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/pal_b08_cliff_SM_Cliff_Formation_2",
       "category": "rock",
       "extentM": 22.396519,
-      "triangles": 1901,
+      "triangles": 1903,
       "placements": 58,
       "meanScale": 0.9849301761594312
     },
@@ -4823,7 +4787,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/SM_pal_b08_SM_Pillar_Rock_6",
       "category": "rock",
       "extentM": 18.224396,
-      "triangles": 1744,
+      "triangles": 1742,
       "placements": 21,
       "meanScale": 1.0906194093681516
     },
@@ -4832,7 +4796,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/SM_pal_b08_SM_Pillar_Rock_7",
       "category": "rock",
       "extentM": 23.490965,
-      "triangles": 1618,
+      "triangles": 1616,
       "placements": 8,
       "meanScale": 1.0568675845861435
     },
@@ -4878,8 +4842,8 @@
       "category": "rock",
       "extentM": 25.491426,
       "triangles": 588,
-      "placements": 123,
-      "meanScale": 1.0466909687208936
+      "placements": 126,
+      "meanScale": 1.0398868026714476
     },
     {
       "name": "SM_pal_b08_cliff_curve_01_3d7d3f",
@@ -4888,7 +4852,7 @@
       "extentM": 6.107437,
       "triangles": 2006,
       "placements": 156,
-      "meanScale": 3.472640965993588
+      "meanScale": 3.4764613058322515
     },
     {
       "name": "SM_pal_b08_cliff_Worldtree_rock004_b8ed75",
@@ -4913,7 +4877,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Cave_Drip_Pillar5",
       "category": "feature",
       "extentM": 9.968171,
-      "triangles": 1276,
+      "triangles": 1260,
       "placements": 13,
       "meanScale": 2.160731709920443
     },
@@ -4931,7 +4895,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Rock_Shard_1",
       "category": "rock",
       "extentM": 8.605918,
-      "triangles": 1476,
+      "triangles": 1466,
       "placements": 36,
       "meanScale": 2.1810881810055838
     },
@@ -4976,7 +4940,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/SM_pal_b08_SM_Pillar_Rock_2",
       "category": "rock",
       "extentM": 18.224396,
-      "triangles": 1744,
+      "triangles": 1742,
       "placements": 25,
       "meanScale": 1.0494294798374175
     },
@@ -4985,7 +4949,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/pal_b08_cliff_SM_Cliff_Formation_01",
       "category": "rock",
       "extentM": 22.396519,
-      "triangles": 1901,
+      "triangles": 1903,
       "placements": 36,
       "meanScale": 0.9527309098177486
     },
@@ -5003,7 +4967,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/SM_pal_b08_SM_Pillar_Rock_1",
       "category": "rock",
       "extentM": 23.923697,
-      "triangles": 1967,
+      "triangles": 1965,
       "placements": 28,
       "meanScale": 0.8751000283019883
     },
@@ -5021,7 +4985,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/SM_pal_b08_SM_Cliff_Rock_1",
       "category": "rock",
       "extentM": 9.763126,
-      "triangles": 996,
+      "triangles": 990,
       "placements": 107,
       "meanScale": 1.5165158304098612
     },
@@ -5057,7 +5021,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_Cliff_Formation_4_yellow",
       "category": "rock",
       "extentM": 29.901567,
-      "triangles": 2006,
+      "triangles": 2004,
       "placements": 115,
       "meanScale": 0.7710572823234226
     },
@@ -5075,7 +5039,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rock/Mesh/SM_pal_b08_SM_Cliff_Rock_7",
       "category": "rock",
       "extentM": 10.327675,
-      "triangles": 1092,
+      "triangles": 1086,
       "placements": 19,
       "meanScale": 1.3305283533899408
     },
@@ -5084,7 +5048,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_tower_A",
       "category": "other",
       "extentM": 26.945435,
-      "triangles": 1812,
+      "triangles": 1816,
       "placements": 8,
       "meanScale": 1.2061369568109512
     },
@@ -5147,7 +5111,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/roots/SM_pal_b08_wisteria_trellis001",
       "category": "other",
       "extentM": 6.0933356,
-      "triangles": 910,
+      "triangles": 906,
       "placements": 8,
       "meanScale": 2.009702667593956
     },
@@ -5174,7 +5138,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_Worldtree_Cliff_Formation_5",
       "category": "rock",
       "extentM": 16.85096,
-      "triangles": 2388,
+      "triangles": 2384,
       "placements": 6,
       "meanScale": 0.9710923433303833
     },
@@ -5202,8 +5166,8 @@
       "category": "rock",
       "extentM": 19.547462,
       "triangles": 990,
-      "placements": 21,
-      "meanScale": 0.8818311230057762
+      "placements": 22,
+      "meanScale": 0.8553842543201013
     },
     {
       "name": "SM_pal_b08_SM_Soil_Steep4_c40dd8",
@@ -5291,7 +5255,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_tower_B",
       "category": "other",
       "extentM": 16.385262,
-      "triangles": 2698,
+      "triangles": 2730,
       "placements": 18,
       "meanScale": 1
     },
@@ -5309,7 +5273,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Tower_01",
       "category": "other",
       "extentM": 15.046778,
-      "triangles": 3093,
+      "triangles": 2983,
       "placements": 14,
       "meanScale": 1.014376435961042
     },
@@ -5318,7 +5282,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Wall_01",
       "category": "other",
       "extentM": 27.400017,
-      "triangles": 15756,
+      "triangles": 14186,
       "placements": 3,
       "meanScale": 1
     },
@@ -5345,7 +5309,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Wall_04",
       "category": "other",
       "extentM": 18.18254,
-      "triangles": 5332,
+      "triangles": 5049,
       "placements": 3,
       "meanScale": 1
     },
@@ -5355,15 +5319,15 @@
       "category": "rock",
       "extentM": 11.274489,
       "triangles": 1178,
-      "placements": 47,
-      "meanScale": 1.103856751893429
+      "placements": 48,
+      "meanScale": 1.0948260830094416
     },
     {
       "name": "SM_pal_b08_babel_big_bridge_corner_cc9639",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_big_bridge_corner",
       "category": "other",
       "extentM": 22.86915,
-      "triangles": 1164,
+      "triangles": 1165,
       "placements": 2,
       "meanScale": 1
     },
@@ -5372,7 +5336,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/building/house/test/SM_pal_b08_elf_housea_A",
       "category": "other",
       "extentM": 10.116827,
-      "triangles": 9866,
+      "triangles": 9780,
       "placements": 1,
       "meanScale": 1.5
     },
@@ -5400,7 +5364,7 @@
       "category": "other",
       "extentM": 32.46226,
       "triangles": 1898,
-      "placements": 3,
+      "placements": 1,
       "meanScale": 1
     },
     {
@@ -5408,7 +5372,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/roots/SM_pal_b08_wisteria_trellis003",
       "category": "other",
       "extentM": 6.1296105,
-      "triangles": 761,
+      "triangles": 768,
       "placements": 5,
       "meanScale": 2.1319700956344603
     },
@@ -5417,7 +5381,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/ElvenForestCity/Mesh/Props/SM_Chandelier",
       "category": "other",
       "extentM": 1.658734,
-      "triangles": 502,
+      "triangles": 504,
       "placements": 1,
       "meanScale": 11.853013038635254
     },
@@ -5426,7 +5390,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_goal_A",
       "category": "other",
       "extentM": 52.311264,
-      "triangles": 4637,
+      "triangles": 4655,
       "placements": 1,
       "meanScale": 1
     },
@@ -5462,7 +5426,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_goal_D",
       "category": "other",
       "extentM": 28.190208,
-      "triangles": 1952,
+      "triangles": 1964,
       "placements": 1,
       "meanScale": 1
     },
@@ -5471,7 +5435,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_goal_B",
       "category": "other",
       "extentM": 48.704456,
-      "triangles": 11459,
+      "triangles": 11584,
       "placements": 2,
       "meanScale": 1
     },
@@ -5480,7 +5444,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_goal_C",
       "category": "other",
       "extentM": 28.190197,
-      "triangles": 1885,
+      "triangles": 1898,
       "placements": 1,
       "meanScale": 1
     },
@@ -5521,6 +5485,15 @@
       "meanScale": 1
     },
     {
+      "name": "SM_bossgate_coll_4e391c",
+      "objectPath": "Pal/Content/Pal/Model/Other/BossGate/SM_bossgate_coll",
+      "category": "other",
+      "extentM": 1.5472424,
+      "triangles": 48,
+      "placements": 1,
+      "meanScale": 10
+    },
+    {
       "name": "SM_pal_b08_babel_main_goal_O_dd3226",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_goal_O",
       "category": "other",
@@ -5534,7 +5507,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_gate_pillar_tower",
       "category": "feature",
       "extentM": 33.599426,
-      "triangles": 3514,
+      "triangles": 3634,
       "placements": 2,
       "meanScale": 1
     },
@@ -5543,7 +5516,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_gate_pillar_wall",
       "category": "feature",
       "extentM": 40.935688,
-      "triangles": 2153,
+      "triangles": 2155,
       "placements": 2,
       "meanScale": 1
     },
@@ -5561,7 +5534,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_gate_wall",
       "category": "other",
       "extentM": 38.65383,
-      "triangles": 3256,
+      "triangles": 3268,
       "placements": 2,
       "meanScale": 1
     },
@@ -5570,7 +5543,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_gate_wall_leaking",
       "category": "other",
       "extentM": 38.014687,
-      "triangles": 1207,
+      "triangles": 1211,
       "placements": 2,
       "meanScale": 1
     },
@@ -5579,7 +5552,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_goal_E",
       "category": "other",
       "extentM": 24.954937,
-      "triangles": 1949,
+      "triangles": 1961,
       "placements": 1,
       "meanScale": 1
     },
@@ -5597,7 +5570,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_gate_01_towerA",
       "category": "other",
       "extentM": 30.360567,
-      "triangles": 3540,
+      "triangles": 3634,
       "placements": 2,
       "meanScale": 1
     },
@@ -5615,7 +5588,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_fort_bridge",
       "category": "other",
       "extentM": 83.57425,
-      "triangles": 1177,
+      "triangles": 1201,
       "placements": 1,
       "meanScale": 1
     },
@@ -5624,7 +5597,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_gate_01_entrance",
       "category": "other",
       "extentM": 28.903467,
-      "triangles": 6623,
+      "triangles": 6581,
       "placements": 1,
       "meanScale": 1
     },
@@ -5651,7 +5624,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/CliffLands/Mesh/SM_CliffBig3",
       "category": "rock",
       "extentM": 6.3312516,
-      "triangles": 5593,
+      "triangles": 5345,
       "placements": 1,
       "meanScale": 2.6389317512512207
     },
@@ -5660,7 +5633,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/building/SM_pal_b08_building_entrance_02",
       "category": "other",
       "extentM": 38.597675,
-      "triangles": 14180,
+      "triangles": 14155,
       "placements": 1,
       "meanScale": 1
     },
@@ -5668,8 +5641,8 @@
       "name": "SM_pal_boss_LastBoss_Cliff_01_7e5086",
       "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Last_Boss/mesh/SM_pal_boss_LastBoss_Cliff_01",
       "category": "rock",
-      "extentM": 19.493576,
-      "triangles": 6596,
+      "extentM": 19.547474,
+      "triangles": 824,
       "placements": 1,
       "meanScale": 5
     },
@@ -5678,7 +5651,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/roots/SM_pal_b08_propsground_Root_02",
       "category": "other",
       "extentM": 35.670395,
-      "triangles": 6408,
+      "triangles": 6242,
       "placements": 2,
       "meanScale": 0.8983498811721802
     },
@@ -5705,7 +5678,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_SM_Cave_Drip_Pillar4",
       "category": "feature",
       "extentM": 5.9349523,
-      "triangles": 838,
+      "triangles": 836,
       "placements": 5,
       "meanScale": 2.369256019592285
     },
@@ -5723,7 +5696,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Snow/Meshes/SM_pal_b08_SM_Pillar_Rock_Snow_1",
       "category": "rock",
       "extentM": 23.923697,
-      "triangles": 3149,
+      "triangles": 3133,
       "placements": 146,
       "meanScale": 1.8119309397592938
     },
@@ -5733,17 +5706,17 @@
       "category": "rock",
       "extentM": 22.394741,
       "triangles": 2260,
-      "placements": 110,
-      "meanScale": 1.5596209038387645
+      "placements": 112,
+      "meanScale": 1.5440764826323305
     },
     {
       "name": "SM_pal_b08_SM_Pillar_Rock_Snow_3_a0a29d",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Snow/Meshes/SM_pal_b08_SM_Pillar_Rock_Snow_3",
       "category": "rock",
       "extentM": 23.455261,
-      "triangles": 3238,
+      "triangles": 3208,
       "placements": 120,
-      "meanScale": 1.6555973966916402
+      "meanScale": 1.6579473435878753
     },
     {
       "name": "SM_pal_b08_Tundra_Rock_02_d0ebc6",
@@ -5759,16 +5732,16 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Snow/Meshes/SM_pal_b08_SM_Pillar_Rock_Snow_2",
       "category": "rock",
       "extentM": 18.221779,
-      "triangles": 2790,
+      "triangles": 2784,
       "placements": 178,
-      "meanScale": 1.9084591952602514
+      "meanScale": 1.909343665235498
     },
     {
       "name": "SM_pal_b08_babel_tower_A_brokenB_2a8318",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_tower_A_brokenB",
       "category": "other",
       "extentM": 12.422452,
-      "triangles": 1701,
+      "triangles": 1747,
       "placements": 3,
       "meanScale": 1
     },
@@ -5777,7 +5750,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_bigwall_brokenD",
       "category": "other",
       "extentM": 13.000304,
-      "triangles": 2111,
+      "triangles": 2091,
       "placements": 1,
       "meanScale": 1
     },
@@ -5786,7 +5759,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_bigwall_brokenE",
       "category": "other",
       "extentM": 13.000666,
-      "triangles": 1579,
+      "triangles": 1587,
       "placements": 7,
       "meanScale": 1
     },
@@ -5795,7 +5768,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_bigwall_brokenC",
       "category": "other",
       "extentM": 14.018524,
-      "triangles": 1853,
+      "triangles": 1855,
       "placements": 1,
       "meanScale": 1
     },
@@ -5804,7 +5777,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_bigwall_brokenA",
       "category": "other",
       "extentM": 13.001117,
-      "triangles": 1327,
+      "triangles": 1335,
       "placements": 4,
       "meanScale": 1
     },
@@ -5823,8 +5796,8 @@
       "category": "rock",
       "extentM": 24.11644,
       "triangles": 1800,
-      "placements": 101,
-      "meanScale": 1.3970412213613492
+      "placements": 102,
+      "meanScale": 1.3865815915313422
     },
     {
       "name": "SM_pal_b08_Snow_Cliff_03_21bdd4",
@@ -5859,8 +5832,8 @@
       "category": "rock",
       "extentM": 16.86623,
       "triangles": 1284,
-      "placements": 105,
-      "meanScale": 1.2025086664018176
+      "placements": 106,
+      "meanScale": 1.1998757675008953
     },
     {
       "name": "SM_pal_b08_Snow_Cliff_05_f536bd",
@@ -5869,7 +5842,7 @@
       "extentM": 16.358467,
       "triangles": 1334,
       "placements": 75,
-      "meanScale": 1.173809735774994
+      "meanScale": 1.1792073607444764
     },
     {
       "name": "SM_pal_b08_Snow_Cliff_06_0a604d",
@@ -5885,7 +5858,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_Decorative_Arch",
       "category": "other",
       "extentM": 4.496704,
-      "triangles": 1440,
+      "triangles": 1446,
       "placements": 3,
       "meanScale": 6.6075119972229
     },
@@ -5903,7 +5876,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Broken_Wall_06",
       "category": "other",
       "extentM": 13.170498,
-      "triangles": 5278,
+      "triangles": 5284,
       "placements": 1,
       "meanScale": 1
     },
@@ -5912,7 +5885,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Floor_01",
       "category": "other",
       "extentM": 40.850155,
-      "triangles": 5417,
+      "triangles": 4558,
       "placements": 1,
       "meanScale": 1
     },
@@ -5939,7 +5912,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_wall_leakingA",
       "category": "other",
       "extentM": 16.883852,
-      "triangles": 296,
+      "triangles": 305,
       "placements": 1,
       "meanScale": 1
     },
@@ -5966,7 +5939,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_fort",
       "category": "other",
       "extentM": 48.92257,
-      "triangles": 3178,
+      "triangles": 3182,
       "placements": 1,
       "meanScale": 1
     },
@@ -6002,7 +5975,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Broken_Wall_01",
       "category": "other",
       "extentM": 29.149336,
-      "triangles": 11516,
+      "triangles": 11733,
       "placements": 1,
       "meanScale": 1
     },
@@ -6011,7 +5984,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Broken_Wall_04",
       "category": "other",
       "extentM": 27.429592,
-      "triangles": 14269,
+      "triangles": 14292,
       "placements": 1,
       "meanScale": 1
     },
@@ -6020,7 +5993,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Wall_02",
       "category": "other",
       "extentM": 16.250391,
-      "triangles": 3239,
+      "triangles": 3161,
       "placements": 2,
       "meanScale": 1
     },
@@ -6029,7 +6002,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Broken_Wall_02",
       "category": "other",
       "extentM": 19.304571,
-      "triangles": 9767,
+      "triangles": 9783,
       "placements": 1,
       "meanScale": 1
     },
@@ -6038,7 +6011,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Broken_Wall_03",
       "category": "other",
       "extentM": 24.43587,
-      "triangles": 11643,
+      "triangles": 11651,
       "placements": 1,
       "meanScale": 1
     },
@@ -6047,7 +6020,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Broken_Wall_05",
       "category": "other",
       "extentM": 23.854841,
-      "triangles": 17715,
+      "triangles": 17632,
       "placements": 1,
       "meanScale": 1
     },
@@ -6056,7 +6029,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Building/Mesh/SM_pal_b08_Area_M_Marge_Floor_02",
       "category": "other",
       "extentM": 15.27875,
-      "triangles": 2104,
+      "triangles": 1362,
       "placements": 1,
       "meanScale": 1
     },
@@ -6092,7 +6065,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_fort_towerC",
       "category": "other",
       "extentM": 57.318527,
-      "triangles": 2168,
+      "triangles": 2184,
       "placements": 1,
       "meanScale": 1
     },
@@ -6101,7 +6074,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_fort_towerE",
       "category": "other",
       "extentM": 39.027233,
-      "triangles": 2171,
+      "triangles": 2187,
       "placements": 1,
       "meanScale": 1
     },
@@ -6110,7 +6083,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/babel/SM_pal_b08_babel_main_fort_towerF",
       "category": "other",
       "extentM": 57.318527,
-      "triangles": 2148,
+      "triangles": 2166,
       "placements": 1,
       "meanScale": 1
     },
@@ -6119,16 +6092,16 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Snow/Meshes/SM_pal_b08_SM_Pillar_Rock_Snow_5",
       "category": "rock",
       "extentM": 23.923697,
-      "triangles": 2362,
+      "triangles": 2358,
       "placements": 50,
-      "meanScale": 1.267959988117218
+      "meanScale": 1.2771282362937928
     },
     {
       "name": "SM_pal_b08_SM_Pillar_Rock_Snow_6_63e58c",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Snow/Meshes/SM_pal_b08_SM_Pillar_Rock_Snow_6",
       "category": "rock",
       "extentM": 18.221779,
-      "triangles": 2790,
+      "triangles": 2784,
       "placements": 65,
       "meanScale": 1.8064520679987395
     },
@@ -6137,7 +6110,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Snow/Meshes/SM_pal_b08_SM_Pillar_Rock_Snow_7",
       "category": "rock",
       "extentM": 23.46835,
-      "triangles": 2428,
+      "triangles": 2422,
       "placements": 59,
       "meanScale": 1.4697262432615636
     },
@@ -6147,8 +6120,8 @@
       "category": "rock",
       "extentM": 22.394741,
       "triangles": 2260,
-      "placements": 50,
-      "meanScale": 1.381628205180168
+      "placements": 51,
+      "meanScale": 1.4133609854707532
     },
     {
       "name": "pal_b08_WorldTree_cliff_Cliff_Formation_swamp_b1901e",
@@ -6164,7 +6137,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_cliff_003",
       "category": "rock",
       "extentM": 23.266918,
-      "triangles": 10599,
+      "triangles": 10929,
       "placements": 9,
       "meanScale": 1.033950474527147
     },
@@ -6173,7 +6146,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_cliff_002",
       "category": "rock",
       "extentM": 23.264015,
-      "triangles": 10135,
+      "triangles": 10465,
       "placements": 43,
       "meanScale": 1.0065119425917781
     },
@@ -6182,7 +6155,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_03",
       "category": "other",
       "extentM": 1.8517408,
-      "triangles": 1430,
+      "triangles": 1428,
       "placements": 16,
       "meanScale": 7.050728663802147
     },
@@ -6200,16 +6173,16 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_cliff_005",
       "category": "rock",
       "extentM": 37.263885,
-      "triangles": 5871,
+      "triangles": 6907,
       "placements": 59,
-      "meanScale": 0.8067493782205096
+      "meanScale": 0.809469237165936
     },
     {
       "name": "SM_pal_b08_cliff_006_8f2e69",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_cliff_006",
       "category": "rock",
       "extentM": 15.787312,
-      "triangles": 6616,
+      "triangles": 6234,
       "placements": 125,
       "meanScale": 1.8725634737014771
     },
@@ -6218,7 +6191,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_cliff_008",
       "category": "rock",
       "extentM": 31.155151,
-      "triangles": 8662,
+      "triangles": 8344,
       "placements": 69,
       "meanScale": 0.958915919713352
     },
@@ -6227,7 +6200,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AncientCavernSet_II/Meshes/Baked_Silver/SM_AncientPillarBig_Silver_B",
       "category": "feature",
       "extentM": 3.3701742,
-      "triangles": 1498,
+      "triangles": 1494,
       "placements": 5,
       "meanScale": 4.782015943527222
     },
@@ -6254,7 +6227,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_12",
       "category": "other",
       "extentM": 1.1769516,
-      "triangles": 3792,
+      "triangles": 3786,
       "placements": 5,
       "meanScale": 10.431821727752686
     },
@@ -6272,7 +6245,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cliff/SM_pal_b08_cliff_004",
       "category": "rock",
       "extentM": 24.30829,
-      "triangles": 9991,
+      "triangles": 11677,
       "placements": 203,
       "meanScale": 1.2176037026303155
     },
@@ -6281,7 +6254,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cave/SM_pal_b08_LAN_clas_mntn_01_02_LOD00",
       "category": "other",
       "extentM": 17.879711,
-      "triangles": 1032,
+      "triangles": 1024,
       "placements": 38,
       "meanScale": 0.9424271324747487
     },
@@ -6299,7 +6272,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_09",
       "category": "other",
       "extentM": 2.2751017,
-      "triangles": 2714,
+      "triangles": 2712,
       "placements": 4,
       "meanScale": 7.1142648458480835
     },
@@ -6308,7 +6281,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_02",
       "category": "other",
       "extentM": 2.7529645,
-      "triangles": 3336,
+      "triangles": 3332,
       "placements": 12,
       "meanScale": 4.830981492996216
     },
@@ -6317,7 +6290,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AncientCavernSet_II/Meshes/Baked_Silver/SM_AncientAbstractShape_Silver_C",
       "category": "other",
       "extentM": 2.6090117,
-      "triangles": 1710,
+      "triangles": 1706,
       "placements": 4,
       "meanScale": 4.78114116191864
     },
@@ -6326,7 +6299,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AncientCavernSet_II/Meshes/Baked_Silver/SM_AncientPillarBig_Silver_A",
       "category": "feature",
       "extentM": 3.6072958,
-      "triangles": 1798,
+      "triangles": 1788,
       "placements": 2,
       "meanScale": 3.9741328954696655
     },
@@ -6344,7 +6317,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_04",
       "category": "other",
       "extentM": 3.1412144,
-      "triangles": 4868,
+      "triangles": 4866,
       "placements": 9,
       "meanScale": 6.0839762687683105
     },
@@ -6353,7 +6326,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_14",
       "category": "other",
       "extentM": 0.98540205,
-      "triangles": 1630,
+      "triangles": 1626,
       "placements": 6,
       "meanScale": 14.585218588511148
     },
@@ -6362,7 +6335,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_13",
       "category": "other",
       "extentM": 0.9712102,
-      "triangles": 1082,
+      "triangles": 1076,
       "placements": 1,
       "meanScale": 15.222322463989258
     },
@@ -6380,7 +6353,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AncientCavernSet_II/Meshes/Baked_Silver/SM_AncientAbstractShape_Silver_F",
       "category": "other",
       "extentM": 2.8619163,
-      "triangles": 1680,
+      "triangles": 1672,
       "placements": 2,
       "meanScale": 4.302114248275757
     },
@@ -6398,7 +6371,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AncientCavernSet_II/Meshes/Baked_Silver/SM_AncientAbstractShape_Silver_A",
       "category": "other",
       "extentM": 2.58171,
-      "triangles": 4996,
+      "triangles": 4994,
       "placements": 1,
       "meanScale": 6.636685371398926
     },
@@ -6407,7 +6380,7 @@
       "objectPath": "Pal/Content/Others/nakano_test/model_check/AncientCavernSet_II/Meshes/Baked_Silver/SM_AncientRockDecor_Silver_B",
       "category": "rock",
       "extentM": 1.990293,
-      "triangles": 1198,
+      "triangles": 1194,
       "placements": 2,
       "meanScale": 6.570489406585693
     },
@@ -6416,7 +6389,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cave/SM_pal_b08_lan_fault_02_LOD00",
       "category": "other",
       "extentM": 10.006759,
-      "triangles": 5233,
+      "triangles": 5029,
       "placements": 7,
       "meanScale": 1.366483245577131
     },
@@ -6425,7 +6398,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Worldtree/mesh/cave/SM_pal_b08_lan_voronoi_05_LOD00",
       "category": "other",
       "extentM": 10.0044365,
-      "triangles": 5233,
+      "triangles": 4452,
       "placements": 3,
       "meanScale": 1.798213005065918
     },
@@ -6434,7 +6407,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_D/mesh/SM_pal_b08_TwistedSnag_19",
       "category": "other",
       "extentM": 1.9871392,
-      "triangles": 3301,
+      "triangles": 3299,
       "placements": 2,
       "meanScale": 7.935966730117798
     },
@@ -6461,7 +6434,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Snow/Meshes/SM_Rock_05_Snow",
       "category": "rock",
       "extentM": 3.868656,
-      "triangles": 974,
+      "triangles": 972,
       "placements": 3,
       "meanScale": 4.266837437947591
     },
@@ -6479,7 +6452,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b00/CustomRockVariations/Meshes/SM_pal_b00_cliff_CustomRockVariations__Var_4",
       "category": "rock",
       "extentM": 1.0542846,
-      "triangles": 1276,
+      "triangles": 1228,
       "placements": 1,
       "meanScale": 100
     },
@@ -6497,7 +6470,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Area_M/Rubble/Mesh/SM_pal_b08_AreaM_Rubble_Pie_02",
       "category": "other",
       "extentM": 3.2285995,
-      "triangles": 220,
+      "triangles": 208,
       "placements": 3,
       "meanScale": 4.477216402689616
     },
@@ -6515,7 +6488,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Library/Meshes/SM_pal_b08_Library_Floor_04",
       "category": "other",
       "extentM": 12.000003,
-      "triangles": 1855,
+      "triangles": 2567,
       "placements": 3,
       "meanScale": 1.391266107559204
     },
@@ -6524,7 +6497,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Reserch_Institute/Meshes/SM_pal_b08_Reserch_Institute_Boss_Area_01",
       "category": "other",
       "extentM": 30.075397,
-      "triangles": 3964,
+      "triangles": 4343,
       "placements": 1,
       "meanScale": 1
     },
@@ -6533,7 +6506,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Library/Meshes/SM_pal_b08_Library_Ceiling_4",
       "category": "other",
       "extentM": 7.5857134,
-      "triangles": 252,
+      "triangles": 280,
       "placements": 2,
       "meanScale": 2
     },
@@ -6542,7 +6515,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Library/Meshes/SM_pal_b08_Library_Ceiling_5",
       "category": "other",
       "extentM": 7.5857134,
-      "triangles": 250,
+      "triangles": 274,
       "placements": 2,
       "meanScale": 2
     },
@@ -6551,7 +6524,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Library/Meshes/SM_pal_b08_Library_Ceiling_3",
       "category": "other",
       "extentM": 7.5857134,
-      "triangles": 204,
+      "triangles": 300,
       "placements": 1,
       "meanScale": 2
     },
@@ -6587,7 +6560,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b04/Field_Asset_CustomLargeCliff/Mesh/SM_pal_b04_snowPile",
       "category": "other",
       "extentM": 2.6840699,
-      "triangles": 690,
+      "triangles": 673,
       "placements": 8,
       "meanScale": 10.323796272277832
     },
@@ -6623,7 +6596,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b04/Field_Asset_CustomLargeCliff/Mesh/Ice/SM_Crystal_Spear",
       "category": "feature",
       "extentM": 1.8245369,
-      "triangles": 2086,
+      "triangles": 1232,
       "placements": 1,
       "meanScale": 10.591552734375
     },
@@ -6659,7 +6632,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Planet/Meshes/SM_Rock_Holes_04",
       "category": "rock",
       "extentM": 2.9459577,
-      "triangles": 2662,
+      "triangles": 2652,
       "placements": 41,
       "meanScale": 4.713131346353671
     },
@@ -6668,7 +6641,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Planet/Meshes/SM_Rock_Holes_01",
       "category": "rock",
       "extentM": 2.409399,
-      "triangles": 3622,
+      "triangles": 3592,
       "placements": 10,
       "meanScale": 5.9201723575592045
     },
@@ -6736,20 +6709,11 @@
       "meanScale": 1.397471308708191
     },
     {
-      "name": "SM_pal_boss_building_Fartower_06_f56008",
-      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_06",
-      "category": "other",
-      "extentM": 19.613209,
-      "triangles": 1788,
-      "placements": 4,
-      "meanScale": 0.7360396906733513
-    },
-    {
       "name": "SM_lan_fractal_03_01_1a5fe4",
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Terrain/meshes/SM_lan_fractal_03/SM_lan_fractal_03_01",
       "category": "other",
       "extentM": 8.342114,
-      "triangles": 3624,
+      "triangles": 3610,
       "placements": 1,
       "meanScale": 10.092143058776855
     },
@@ -6758,7 +6722,7 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Planet/Meshes/SM_Branches_Thinner_05",
       "category": "other",
       "extentM": 5.2828455,
-      "triangles": 1662,
+      "triangles": 1630,
       "placements": 4,
       "meanScale": 2.883481442928314
     },
@@ -6776,61 +6740,16 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/b03/Desert_Planet/Meshes/SM_Mushroom_Dome_01",
       "category": "feature",
       "extentM": 6.80756,
-      "triangles": 5290,
+      "triangles": 5228,
       "placements": 1,
       "meanScale": 10.749871253967285
-    },
-    {
-      "name": "SM_pal_boss_building_Fartower_05_bdaa30",
-      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_05",
-      "category": "other",
-      "extentM": 26.04012,
-      "triangles": 192,
-      "placements": 2,
-      "meanScale": 0.8163410723209381
-    },
-    {
-      "name": "SM_pal_boss_building_Fartower_01_6b938c",
-      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_01",
-      "category": "other",
-      "extentM": 28.021303,
-      "triangles": 344,
-      "placements": 15,
-      "meanScale": 0.49699376821517943
-    },
-    {
-      "name": "SM_pal_boss_building_GateTower_03_71881e",
-      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_GateTower_03",
-      "category": "other",
-      "extentM": 14.045769,
-      "triangles": 338,
-      "placements": 9,
-      "meanScale": 0.8741636673609415
-    },
-    {
-      "name": "SM_pal_boss_building_GateTower_04_e9feb4",
-      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_GateTower_04",
-      "category": "other",
-      "extentM": 30.096846,
-      "triangles": 686,
-      "placements": 5,
-      "meanScale": 0.8119547605514527
-    },
-    {
-      "name": "SM_pal_boss_building_Fartower_02_afb2df",
-      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_02",
-      "category": "other",
-      "extentM": 34.400253,
-      "triangles": 112,
-      "placements": 3,
-      "meanScale": 0.8510963122049967
     },
     {
       "name": "SM_pal_b08_Beachstones_stage_5739d3",
       "objectPath": "Pal/Content/Pal/Model/Stage/b08/Beach_Stoneset/mesh/SM_pal_b08_Beachstones_stage",
       "category": "rock",
       "extentM": 27.132055,
-      "triangles": 2999,
+      "triangles": 3149,
       "placements": 3,
       "meanScale": 1
     },
@@ -6839,8 +6758,35 @@
       "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Paladius/Meshes/SM_Wall02",
       "category": "other",
       "extentM": 13.318367,
-      "triangles": 3735,
+      "triangles": 3807,
       "placements": 7,
+      "meanScale": 1
+    },
+    {
+      "name": "SM_pal_boss_building_Fartower_05_bdaa30",
+      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_05",
+      "category": "other",
+      "extentM": 26.04012,
+      "triangles": 192,
+      "placements": 1,
+      "meanScale": 0.6326821446418762
+    },
+    {
+      "name": "SM_pal_boss_building_Fartower_01_6b938c",
+      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_01",
+      "category": "other",
+      "extentM": 28.021303,
+      "triangles": 344,
+      "placements": 2,
+      "meanScale": 0.8686612844467163
+    },
+    {
+      "name": "SM_pal_boss_building_Fartower_02_afb2df",
+      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_02",
+      "category": "other",
+      "extentM": 34.400253,
+      "triangles": 112,
+      "placements": 2,
       "meanScale": 1
     },
     {
@@ -6851,22 +6797,40 @@
       "triangles": 1766,
       "placements": 1,
       "meanScale": 2.3919222354888916
+    },
+    {
+      "name": "SM_pal_boss_building_GateTower_04_e9feb4",
+      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_GateTower_04",
+      "category": "other",
+      "extentM": 30.096846,
+      "triangles": 702,
+      "placements": 1,
+      "meanScale": 1
+    },
+    {
+      "name": "SM_pal_boss_building_Fartower_06_f56008",
+      "objectPath": "Pal/Content/Pal/Model/Stage/Boss/Mesh/SM_pal_boss_building_Fartower_06",
+      "category": "other",
+      "extentM": 19.613209,
+      "triangles": 1788,
+      "placements": 1,
+      "meanScale": 1
     }
   ],
-  "keptInstances": 64967,
-  "droppedVegetation": 28320685,
-  "droppedBySize": 343399,
+  "keptInstances": 66480,
+  "droppedVegetation": 26427619,
+  "droppedBySize": 344049,
   "areas": [
     {
       "area": "MainMap",
       "file": "scenery_instances_mainmap.bin",
-      "instances": 49682,
+      "instances": 51183,
       "buckets": 106
     },
     {
       "area": "Tree",
       "file": "scenery_instances_tree.bin",
-      "instances": 15285,
+      "instances": 15297,
       "buckets": 137
     }
   ]

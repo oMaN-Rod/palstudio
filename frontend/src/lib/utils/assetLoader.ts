@@ -57,6 +57,7 @@ class AssetLoader {
 	cleanseCharacterId(character_id: string): string {
 		return character_id
 			.toLocaleLowerCase()
+			.replace(/_quest_.+$/, '')
 			.replace('predator_', '')
 			.replace('_oilrig', '')
 			.replace('raid_', '')
@@ -68,10 +69,20 @@ class AssetLoader {
 			.replace('_otomo', '');
 	}
 
+	// Recruitable leaders and their partners have dedicated portraits. Resolve
+	// these before normalizing humans to commonhuman or stripping _Otomo.
+	private companionIcon(characterId: string): string | undefined {
+		const path = `${ASSET_DATA_PATH}/img/t_human_${characterId.toLowerCase()}_icon_normal.webp`;
+		return this.webpGlob[path] as string | undefined;
+	}
+
 	loadPalImage(character_id: string, is_pal: boolean = true): string {
 		if (!character_id) return this.unknownIcon;
+		const portrait = this.companionIcon(character_id);
+		if (portrait) return portrait;
 		character_id = is_pal ? this.cleanseCharacterId(character_id) : 'commonhuman';
-		let image = this.loadImage(`${ASSET_DATA_PATH}/img/${character_id}.webp`);
+		const path = `${ASSET_DATA_PATH}/img/${character_id}.webp`;
+		let image = this.webpGlob[path] as string | undefined;
 		if (image) {
 			return image;
 		} else {
@@ -82,6 +93,8 @@ class AssetLoader {
 
 	loadMenuImage(character_id: string, is_pal: boolean = true): string {
 		if (!character_id) return this.unknownIcon;
+		const portrait = this.companionIcon(character_id);
+		if (portrait) return portrait;
 		character_id = is_pal ? this.cleanseCharacterId(character_id) : 'commonhuman';
 		const image = this.loadImage(`${ASSET_DATA_PATH}/img/t_${character_id}_icon_normal.webp`);
 		if (image) {

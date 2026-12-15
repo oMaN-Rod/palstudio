@@ -4,14 +4,19 @@ import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/exp.svelte', () => ({
 	expData: {
 		expData: { 11: { TotalEXP: 1000, NextEXP: 400 } },
 		getExpDataByLevel: vi.fn()
-	},
-	itemsData: { getByKey: () => undefined },
+	}
+}));
+vi.mock('$lib/data/items.svelte', () => ({
+	itemsData: { getByKey: () => undefined }
+}));
+vi.mock('$lib/data/pals.svelte', () => ({
 	palsData: { getByKey: () => undefined }
 }));
+
 
 vi.mock('$components/player', () => ({ PlayerStats: vi.fn(), PlayerHealthBadge: vi.fn() }));
 vi.mock('$components/presets', () => ({ PlayerPresets: vi.fn() }));

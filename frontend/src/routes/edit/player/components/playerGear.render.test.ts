@@ -4,7 +4,7 @@ import { render, screen, waitFor } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/items.svelte', () => ({
 	itemsData: {
 		getByKey: (key: string) =>
 			key === 'Helmet'
@@ -21,10 +21,15 @@ vi.mock('$lib/data', () => ({
 						}
 					}
 				: undefined
-	},
-	palsData: { getByKey: () => undefined },
+	}
+}));
+vi.mock('$lib/data/pals.svelte', () => ({
+	palsData: { getByKey: () => undefined }
+}));
+vi.mock('$lib/data/buildings.svelte', () => ({
 	buildingsData: { getByKey: () => undefined }
 }));
+
 
 vi.mock('$utils', async (importOriginal) => {
 	const actual = await importOriginal<Record<string, unknown>>();

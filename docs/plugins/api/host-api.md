@@ -69,7 +69,7 @@ Per-plugin key/value persistence across runs.
 - `gamedata.keys(catalog) -> string[]|nil` - the named catalog's top-level
   keys. `nil` if no catalog by that name exists. A catalog that exists but is
   not a JSON object answers an empty table rather than `nil` - five of the
-  loaded game data's 33 top-level catalogs (`camps`, `eggs_spawners`,
+  loaded game data's 34 top-level catalogs (`camps`, `eggs_spawners`,
   `kinship_peach`, `presets`, `skill_fruits`) are JSON arrays and hit this
   today. Unlike the catalog name - and unlike `is_valid_item` and
   `is_valid_pal`, which both fold case - a catalog's own keys are
@@ -187,17 +187,15 @@ of keys `gamedata.keys` lists.
 Measured against the currently loaded game data, **every catalog and every
 entry fits**, so no fetch refuses today:
 
-- `gamedata.get('breeding')` (138,704 nodes) is the largest whole catalog,
+- `gamedata.get('breeding')` (139,860 nodes) is the largest whole catalog,
   and its largest single entry,
-  `gamedata.get('breeding', 'child_to_parents_formula')` (133,988 nodes),
+  `gamedata.get('breeding', 'child_to_parents_formula')` (135,765 nodes),
   fetches on its own too.
-- `gamedata.get('breeding_distance')` (92,720 nodes) is the next largest
-  catalog, then `gamedata.get('pals')` (51,680 nodes).
+- `gamedata.get('breeding_distance')` (93,942 nodes) is the next largest
+  catalog, then `gamedata.get('pals')` (53,604 nodes).
 
-The cap leaves the largest catalog room to grow by about 40% before it would
-begin refusing. It is not a budget for the whole data set: each call builds
-one table, and the 33 catalogs total roughly 390,000 nodes between them, so
-loading every catalog means 33 separate fetches rather than one.
+The largest catalog has room for about 7% more nodes. Each call builds
+one table. Reading all 34 catalogs takes 34 separate fetches.
 
 ### `save` - read half requires `save.read`
 

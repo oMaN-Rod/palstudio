@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "泡沫聚涌",
-    "description": "奥沧鲸的专用技能。 在敌人周围生成大量泡泡，将其团团包围并发动攻击。"
+    "description": "奥沧鲸的专用技能。 在敌人周围生成大量泡泡，将其团团包围后， 向中心收缩并产生爆炸。"
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "泡沫漫涌",
+    "description": "强化后的奥沧鲸的专用技能。 在敌人周围生成大量泡泡将其包围， 向内收缩逼近后引发大爆炸。"
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "十字风切",
@@ -392,7 +396,7 @@
     "description": "发射雷电球 并缓慢追击敌人。"
   },
   "EPalWazaID::ThunderFunnel": {
-    "localized_name": "等离子浮游砲",
+    "localized_name": "等离子浮游炮",
     "description": "生成两个蕴含雷电能量的球 然后瞄准敌人，从中发射无数雷球。"
   },
   "EPalWazaID::ThunderRain": {
@@ -449,7 +453,7 @@
   },
   "EPalWazaID::Unique_Anubis_GroundPunch": {
     "localized_name": "粉碎大地",
-    "description": "阿努比斯的专用技能。 高高跃起后，对地面使出猛力一击。 产生的衝击波将对大范围的目标造成伤害。"
+    "description": "阿努比斯的专用技能。 高高跃起后，对地面使出猛力一击。 产生的冲击波将对大范围的目标造成伤害。"
   },
   "EPalWazaID::Unique_Anubis_LowRoundKick": {
     "localized_name": "回旋踢",
@@ -485,7 +489,7 @@
   },
   "EPalWazaID::Unique_BlackGriffon_TackleLaser2": {
     "localized_name": "神圣灾祸Ⅱ",
-    "description": "异构格里芬的专用技能。 一边突进，一边从身体的圆环出射出无数的蓝色光束。 光束会自动追踪敌人。"
+    "description": "异构格里芬的专用技能。 一边突进，一边从身体的圆环射出无数的蓝色光束。 光束会自动追踪敌人。"
   },
   "EPalWazaID::Unique_BlackMetalDragon_FirePunch": {
     "localized_name": "魔龙焚炎",
@@ -675,6 +679,10 @@
     "localized_name": "毒雾花滑",
     "description": "夜蔓爵的专用技能。 喷吐腐蚀雾的同时贴地滑行突进。 雾气会在原地残留一段时间。"
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "守护枪术",
+    "description": "用枪攻击敌人。 这是莉莉为了保护帕鲁而独自磨炼出的枪术。"
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "狂野獠牙",
     "description": "快速地向敌人飞扑，咬住敌人进行攻击。"
@@ -701,7 +709,7 @@
   },
   "EPalWazaID::Unique_GhostDragon_TailSlash": {
     "localized_name": "曳尾斩",
-    "description": "灵曦龙的专用技能。 高速逼近敌人，以尾巴进行斩击。"
+    "description": "灵曦龙及亚种的专用技能。 高速逼近敌人，以尾巴进行斩击。"
   },
   "EPalWazaID::Unique_GoldenHorse_Bite": {
     "localized_name": "碎岩之牙",
@@ -843,25 +851,49 @@
     "localized_name": "波涛万仞",
     "description": "奥沧鲸的专用技能。 释放锋利的水刃，对敌人进行攻击。"
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "惊涛万仞",
+    "description": "强化后的奥沧鲸的专用技能。 连续释放3次锋利的水刃，对敌人进行攻击。"
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "风暴召唤",
     "description": "奥沧鲸的专用技能。 腾空而起，召唤多个巨型龙卷风。 龙卷风会缓慢追踪敌人。"
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "飓风召来",
+    "description": "强化后的奥沧鲸的专用技能。 腾空而起，召唤多个巨型龙卷风。 龙卷风会缓慢追踪敌人。"
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "巨鲸跃",
     "description": "奥沧鲸的专用技能。 潜入水中，片刻后破水而出。 借鲸跃之势，在周围掀起扩散的波纹。"
   },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "巨鲸覆海",
+    "description": "强化后的奥沧鲸的专用技能。 潜入水中，片刻后破水而出。 借鲸跃之势，在周围掀起扩散的波纹。"
+  },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "泡沫之雨",
     "description": "奥沧鲸的专用技能。 发射大量追踪泡泡。 泡泡着地后会停留在原地。 触碰或数秒后爆裂，对周围造成伤害。"
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "泡沫骤雨",
+    "description": "强化后的奥沧鲸的专用技能。 发射大量追踪泡泡。 泡泡着地时会停留在原地。 触碰或数秒后爆裂，对周围造成伤害。"
   },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "漩涡风暴",
     "description": "奥沧鲸的专用技能。 在敌人周围生成漩涡。 将敌人卷入并不断向中心收缩， 最终爆裂，掀起水柱。"
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "漩涡狂澜",
+    "description": "强化后的奥沧鲸的专用技能。 在敌人周围生成漩涡。 将敌人卷入并不断向中心收缩， 最终爆裂，掀起水柱。"
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "潮涌袭浪",
     "description": "奥沧鲸的专用技能。 利用全身猛然撞击敌人，掀起波浪。"
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "潮涌骇浪",
+    "description": "强化后的奥沧鲸的专用技能。 利用全身猛然撞击敌人，掀起巨大波浪。"
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "疾风冰击",
@@ -961,7 +993,7 @@
   },
   "EPalWazaID::Unique_NightLady_FlameNightmare": {
     "localized_name": "烈焰华尔兹",
-    "description": "贝菈露洁的专用技能。 在摇曳起舞的同时製造一圈圈火焰， 使之向周围扩散， 并发射妖异的火球来追击敌人。"
+    "description": "贝菈露洁的专用技能。 在摇曳起舞的同时制造一圈圈火焰， 使之向周围扩散， 并发射妖异的火球来追击敌人。"
   },
   "EPalWazaID::Unique_NightLady_WarpBeam": {
     "localized_name": "噩梦绽放",
@@ -1039,6 +1071,10 @@
     "localized_name": "凌波铁山靠",
     "description": "海誓龙的专用技能。 侧身站立，然后向前猛撞敌人， 溅起水花并将其击飞。"
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "月花之舞",
+    "description": "用刀攻击敌人。 舞动的刀刃宛若风中飞舞的樱花。"
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "碎岩之牙",
     "description": "快速地向敌人飞扑，咬住敌人进行攻击。"
@@ -1091,6 +1127,10 @@
     "localized_name": "针刺长矛",
     "description": "骑士蜂的专用技能。 朝向敌人高速突刺。 最后使出致命一击贯穿敌人。"
   },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "苍龙拳",
+    "description": "用拳头攻击敌人。 行云流水般的拳法，甚至能击碎岩石。"
+  },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "午时已到",
     "description": "布偶鲨及亚种的专用技能。 从口中取出两把水枪， 左右轮流射出6发水弹。 最后双枪合并，射出一发强力水弹。"
@@ -1137,7 +1177,7 @@
   },
   "EPalWazaID::Unique_ThunderDragonMan_NumerousSwordAttack": {
     "localized_name": "雷神之怒",
-    "description": "波鲁杰克斯的专用技能。 召唤数把雷枪，向敌人投掷而出，并引发爆炸。"
+    "description": "波鲁杰克斯的专用技能。 召唤数把雷枪后，向敌人投掷而出。 第一把雷枪会积蓄雷之力，于数秒后爆炸。"
   },
   "EPalWazaID::Unique_ThunderDragonMan_ThunderSwordAttack": {
     "localized_name": "雷神之枪",
@@ -1154,6 +1194,10 @@
   "EPalWazaID::Unique_Umihebi_WindingTackle": {
     "localized_name": "断海覆潮",
     "description": "覆海龙的专用技能。 起身咆哮，使用身缠浪涛的巨大身躯蛇形向敌人突进。"
+  },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "碎冰锤",
+    "description": "用大锤攻击敌人。 豪迈地挥动大锤，将敌人砸得粉碎。"
   },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "霜冻爆裂",
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "回旋岩锯",
     "description": "泰锋的专用技能。 大幅回旋身体投掷出背后的岩盘。 岩盘将会以圆弧轨道状飞行。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "日环蚀",
+    "description": "枯星龙的专用技能。 仅可在伙伴技能强化期间发动。 从旋转的光轮中释放威力极其强大的光束。 光轮在持续发射光束的同时360°旋转， 将周围的一切尽数消灭。 可通过上下移动镜头调整光束的照射角度。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "脉冲星环",
+    "description": "枯星龙的专用技能。 仅可在伙伴技能强化期间发动。 发射高速旋转的光轮，切割敌人。 该动作会重复三次。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "耀变喷流",
+    "description": "枯星龙的专用技能。 摆出前倾姿势蓄力后， 发射高威力的能量炮。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "簇射星雨",
+    "description": "枯星龙的专用技能。 向空中发射数枚光弹，使其如雨点般落向敌人。 伙伴技能强化期间， 发射的光弹数量增加。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "掠地流星",
+    "description": "枯星龙的专用技能。 向前方发射数枚追踪敌人的光弹。 伙伴技能强化期间， 发射的光弹数量增加。"
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "眼球突击",

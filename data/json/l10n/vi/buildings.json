@@ -21,7 +21,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "Máy Tạo Vật Chất Văn Minh Cổ Đại",
-    "description": "Máy tạo tài nguyên của nền văn minh cổ đại khai thác sức mạnh Cây Thế Giới để tạo ra mọi loại gỗ và quặng. Bạn có thể chọn loại tài nguyên muốn thu thập, nhưng hiệu suất khai thác không đổi. Do cấu trúc phức tạp, nên mỗi máy chỉ có thể giao cho 1 Pal."
+    "description": "Cỗ máy tạo tài nguyên của nền văn minh cổ đại, khai thác sức mạnh Cây Thế Giới để tạo ra mọi loại gỗ và quặng. Do cấu trúc phức tạp, nên ở mỗi máy chỉ có thể giao việc cho 1 Pal."
   },
   "AncientRelicRecycler": {
     "localized_name": "Máy Chuyển Hóa Di Vật Văn Minh Cổ Đại",
@@ -39,6 +39,10 @@
     "localized_name": "Trạm Y Tế Văn Minh Cổ Đại",
     "description": "Cơ sở y tế tối tân, áp dụng các kỹ thuật y học tiên tiến cổ đại vào hiện tại. Có khả năng chăm sóc vượt trội so với trạm y tế thông thường. Chỉ cần chỉ định Pal bậc thầy về Chế Thuốc, cơ sở này có thể duy trì mức độ lành mạnh cao nhất, ngay cả khi căn cứ có điều kiện làm việc khắc nghiệt."
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Hàng Rào Chéo Văn Minh Cổ Đại",
+    "description": "Hàng rào được xây dựng trên nền nhà hoặc mái nhà để ngăn rơi ngã. Được thiết kế theo phong cách kiến trúc văn minh cổ đại."
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "Tường Chéo Văn Minh Cổ Đại",
     "description": "Tường chéo dựng trên nền tam giác, để ngăn chặn kẻ xâm nhập. Được thiết kế theo phong cách kiến trúc văn minh cổ đại."
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Giường Pal Văn Minh Cổ Đại",
-    "description": "Chiếc giường cao cấp nhất cho Pal, được làm từ kén trị liệu cổ đại và lớp vải lót mềm mại. Có khả năng phục hồi chỉ số Minh Mẫn cao nhất trong tất cả các loại giường Pal, giúp xua tan mệt mỏi nhanh chóng. Kích thước tương đương với Giường Pal Cỡ Lớn, các Pal to lớn cũng có thể nằm thoải mái."
+    "description": "Chiếc giường cao cấp nhất cho Pal, được làm từ kén trị liệu cổ đại và lớp vải lót mềm mại. Có khả năng phục hồi cao nhất trong tất cả các loại Giường Pal, đồng thời giúp hồi phục cả chỉ số Minh Mẫn. Kích thước tương đương với Giường Pal Cỡ Lớn, các Pal to lớn cũng có thể nằm thoải mái."
   },
   "Ancient_Pillars": {
     "localized_name": "Cột Văn Minh Cổ Đại",
@@ -187,6 +191,10 @@
     "localized_name": "Ghế Dài Gỗ",
     "description": "Ghế dài bằng gỗ dùng để trang trí."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Tượng Necromus",
+    "description": "Tượng Necromus dùng để trang trí."
+  },
   "BlastFurnace": {
     "localized_name": "Lò Nguyên Thủy",
     "description": "Có thể tinh luyện Thỏi Kim Loại. Chất lượng có hơi kém và tốc độ chậm. Cần Pal hệ Lửa để đốt lửa."
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "Lò Khổng Lồ",
     "description": "Có thể tinh luyện Hexolite. Nhiều Pal có thể cùng hợp lực tinh luyện nhờ được mở rộng quy mô. Cần Pal hệ Lửa để đốt lửa."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "Bản Thiết Kế",
+    "description": "Bản thiết kế dùng để trang trí."
   },
   "Bonsai": {
     "localized_name": "Cây Cảnh Bonsai",
@@ -246,6 +258,14 @@
   "CandleStand": {
     "localized_name": "Chân Đèn Trang Nghiêm",
     "description": "Chân đèn uy nghi thắp lên ngọn lửa được Đồng Minh Ngọn Lửa Vĩnh Cửu tôn thờ. Có thể đặt trên sàn để chiếu sáng. Cần có Pal hệ Lửa để thắp sáng."
+  },
+  "CannonDecoration": {
+    "localized_name": "Mô Hình Đại Bác",
+    "description": "Mô hình Đại Bác dùng để trang trí. Không thể bắn đạn đại bác."
+  },
+  "CartDecoration": {
+    "localized_name": "Xe Kéo Hàng",
+    "description": "Xe kéo hàng dùng để trang trí."
   },
   "Cauldron": {
     "localized_name": "Vạc Phù Thủy",
@@ -423,6 +443,10 @@
     "localized_name": "Lồng Quan Sát",
     "description": "Lồng dùng để quan sát Pal đã bắt được. Pal ở trong đó không thể chiến đấu hoặc làm việc, nhưng cũng không bị đói."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Mô Hình Tượng Đại Bàng",
+    "description": "Tượng Đại Bàng Mô Hình dùng để trang trí. Không có chức năng Dịch Chuyển Nhanh."
+  },
   "ElectricCooler": {
     "localized_name": "Máy Làm Mát Dùng Điện",
     "description": "Thiết bị thổi gió lạnh để giảm nhiệt độ căn cứ. Có thể giảm nhiệt độ bằng cách sử dụng năng lượng từ điện. Cần Pal hệ Băng để làm mát."
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "Trạm Phái Cử Pal",
     "description": "Cơ sở cho Pal đi thám hiểm hầm ngục hoặc nơi tương tự. Pal được cử đi sẽ thu thập và chiến đấu ở nhiều nơi, mang tài nguyên về căn cứ."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Trạm Phái Cử Pal Dịch Chuyển",
+    "description": "Cơ sở để phái cử Pal đi thám hiểm hầm ngục hoặc nơi tương tự. Nhờ sử dụng thiết bị dịch chuyển của nền văn minh cổ đại, cơ sở đã được thu nhỏ và lượng phần thưởng nhận được cũng tăng lên."
   },
   "Factory_Hard_01": {
     "localized_name": "Bàn Gia Công Cao Cấp",
@@ -671,9 +699,101 @@
     "localized_name": "Mô Hình Cây Lá Vàng C",
     "description": "Mô hình cây lá vàng dùng để trang trí. Không thể thu thập nguyên liệu từ công trình này."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Mô Hình Trứng Thường",
+    "description": "Mô hình Trứng Thường dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Mô Hình Trứng Hắc Ám",
+    "description": "Mô hình Trứng Hắc Ám dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Mô Hình Trứng Rồng",
+    "description": "Mô hình Trứng Rồng dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Mô Hình Trứng Sần Sùi",
+    "description": "Mô hình Trứng Sần Sùi dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Mô Hình Trứng Tích Điện",
+    "description": "Mô hình Trứng Tích Điện dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Mô Hình Trứng Tỏa Nhiệt",
+    "description": "Mô hình Trứng Tỏa Nhiệt dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Mô Hình Trứng Băng Giá",
+    "description": "Mô hình Trứng Băng Giá dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Mô Hình Trứng Xanh Tươi",
+    "description": "Mô hình Trứng Xanh Tươi dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Mô Hình Trứng Ẩm Ướt",
+    "description": "Mô hình Trứng Ẩm Ướt dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Mô Hình Trứng Astralym",
+    "description": "Mô hình Trứng Astralym dùng để trang trí. Pal sẽ không nở ra từ công trình này."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Mô Hình Quả Cầu Pal",
+    "description": "Mô hình Quả Cầu Pal dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Mô Hình Quả Cầu Soralite",
+    "description": "Mô hình Quả Cầu Soralite dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Mô Hình Quả Cầu Pal Cổ Đại",
+    "description": "Mô hình Quả Cầu Pal Cổ Đại dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Mô Hình Quả Cầu Exotic",
+    "description": "Mô hình Quả Cầu Exotic dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Mô Hình Quả Cầu Giga",
+    "description": "Mô hình Quả Cầu Giga dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Mô Hình Quả Cầu Legendary",
+    "description": "Mô hình Quả Cầu Legendary dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Mô Hình Quả Cầu Ultra",
+    "description": "Mô hình Quả Cầu Ultra dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Mô Hình Quả Cầu Mega",
+    "description": "Mô hình Quả Cầu Mega dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Mô Hình Quả Cầu Hyper",
+    "description": "Mô hình Quả Cầu Hyper dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Mô Hình Quả Cầu Ultimate",
+    "description": "Mô hình Quả Cầu Ultimate dùng để trang trí. Không thể dùng công trình này để bắt Pal."
+  },
+  "GangTent": {
+    "localized_name": "Lều Trại Của Tổ Chức Săn Trộm",
+    "description": "Lều trại của Tổ Chức Săn Trộm dùng để trang trí."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Túi Rác",
     "description": "Túi rác dùng để trang trí."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Bình Chứa Khí",
+    "description": "Bình chứa khí dùng để trang trí. Không phát nổ ngay cả khi bị tấn công."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Hàng Rào Chéo Thủy Tinh",
+    "description": "Hàng rào được xây dựng trên nền nhà hoặc mái nhà để ngăn rơi ngã. Vì làm bằng thủy tinh cứng cáp nên rất chắc chắn."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Tường Chéo Thủy Tinh",
@@ -759,6 +879,10 @@
     "localized_name": "Khung Thành Bóng Đá",
     "description": "Khung thành bóng đá dùng để trang trí. Không thể ghi điểm dù có đặt SheepBall vào."
   },
+  "GoldBars": {
+    "localized_name": "Thỏi Vàng Giả",
+    "description": "Thỏi vàng dùng để trang trí. Vì là hàng giả nên không có giá trị về mặt tiền bạc."
+  },
   "GuardianDogStatue": {
     "localized_name": "Tượng Yakumo",
     "description": "Bức tượng Yakumo dùng để trang trí."
@@ -802,6 +926,14 @@
   "IceHorseStatue": {
     "localized_name": "Tượng Frostallion",
     "description": "Tượng Frostallion dùng để trang trí."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Tượng Frostallion Noct",
+    "description": "Tượng Frostallion Noct dùng để trang trí."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Hàng Rào Chéo Kim Loại",
+    "description": "Hàng rào được xây dựng trên nền nhà hoặc mái nhà để ngăn rơi ngã. Vì làm bằng kim loại nên rất chắc chắn."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Tường Chéo Kim Loại",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "Cây Thường Xuân Ngang Treo Tường",
     "description": "Cây thường xuân ngang dùng để trang trí. Có thể gắn trên tường."
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Hàng Rào Chéo Kiểu Nhật",
+    "description": "Hàng rào được xây dựng trên nền nhà hoặc mái nhà để ngăn rơi ngã. Có thể xây dựng theo phong cách Nhật Bản trang nhã."
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Tường Chéo Kiểu Nhật",
@@ -971,6 +1107,10 @@
     "localized_name": "Tường Kiểu Nhật",
     "description": "Tường để dựng trên nền nhà và ngăn chặn kẻ xâm nhập. Có thể xây dựng theo phong cách Nhật Bản trang nhã."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Ô Kiểu Nhật",
+    "description": "Ô kiểu Nhật dùng để trang trí. Thích hợp sử dụng khi xây dựng theo phong cách Nhật Bản."
+  },
   "JetDragonStatue": {
     "localized_name": "Tượng Jetragon",
     "description": "Tượng Jetragon dùng để trang trí."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "Tranh Cuộn Treo Tường",
     "description": "Tranh cuộn treo tường dùng để trang trí. Hãy sử dụng khi xây dựng theo phong cách Nhật Bản."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Tượng Panthalus",
+    "description": "Tượng Panthalus dùng để trang trí."
   },
   "Koro": {
     "localized_name": "Lư Hương",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Máy Bán Nước Ngọt Tự Động",
     "description": "Máy bán nước ngọt tự động dùng để trang trí. Không thể mua vật phẩm."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Mỏ Khai Thác Coralum",
+    "description": "Cơ sở sản xuất Quặng Coralum. Công việc khai thác Quặng Coralum rất vất vả và đòi hỏi thể lực. Hãy giao cho những Pal giỏi Khai Thác."
   },
   "ManualElectricGenerator": {
     "localized_name": "Máy Phát Điện Bằng Sức Người",
@@ -1175,6 +1323,10 @@
     "localized_name": "Bệ Đuốc Thiêng",
     "description": "Nếu đặt ở căn cứ tốc độ đốt lửa sẽ tăng lên. Đặt từ 2 cái trở lên sẽ không có hiệu quả."
   },
+  "OpenTent": {
+    "localized_name": "Lều Trại",
+    "description": "Lều trại dùng để trang trí."
+  },
   "OperatingTable": {
     "localized_name": "Bàn Phẫu Thuật Pal",
     "description": "Cơ sở dùng để tiến hành phẫu thuật cho Pal, giúp thay đổi giới tính và kỹ năng bị động của Pal."
@@ -1247,6 +1399,10 @@
     "localized_name": "Cờ Hiệu Của Đội Tự Vệ",
     "description": "Lá cờ hiệu của Đội Tự Vệ dùng để trang trí."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Tượng Neptilius",
+    "description": "Tượng Neptilius dùng để trang trí."
+  },
   "QuartzPit": {
     "localized_name": "Mỏ Khai Thác Thạch Anh Tinh Khiết",
     "description": "Cơ sở để sản xuất Thạch Anh Tinh Khiết. Công việc đào Thạch Anh Tinh Khiết rất vất vả và tốn sức. Hãy giao cho Pal giỏi công việc đào."
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "Bàn Kiểu Phòng Nghiên Cứu",
     "description": "Bàn kiểu phòng nghiên cứu dùng để trang trí."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "Hàng Rào Chéo Sạch Sẽ",
+    "description": "Hàng rào được xây dựng trên nền nhà hoặc mái nhà để ngăn rơi ngã. Có thể xây dựng theo phong cách sạch sẽ, hiện đại."
   },
   "SF_DiagonalWall": {
     "localized_name": "Tường Chéo Tinh Tế",
@@ -1358,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "Tường Sạch Sẽ",
     "description": "Tường được xây trên nền nhà để ngăn chặn kẻ xâm nhập. Mang phong cách sạch sẽ, hiện đại."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Tượng Paladius",
+    "description": "Tượng Paladius dùng để trang trí."
   },
   "SanityDecrease1": {
     "localized_name": "Thiết Bị Tạo Sóng Alpha",
@@ -1547,6 +1711,10 @@
     "localized_name": "Mỏ Đá",
     "description": "Cơ sở để sản xuất Đá. Công việc đào Đá rất vất vả và tốn sức. Hãy giao cho Pal giỏi công việc đào."
   },
+  "Stone_DiagonalFence": {
+    "localized_name": "Hàng Rào Chéo Đá",
+    "description": "Hàng rào được xây dựng trên nền nhà hoặc mái nhà để ngăn rơi ngã. Vì làm bằng đá nên khá chắc chắn."
+  },
   "Stone_DiagonalWall": {
     "localized_name": "Tường Chéo Đá",
     "description": "Tường chéo dựng trên nền tam giác, để ngăn chặn kẻ xâm nhập. Vì làm bằng đá nên khá chắc chắn."
@@ -1723,6 +1891,10 @@
     "localized_name": "Đuốc Đứng",
     "description": "Nguồn sáng để chiếu sáng căn cứ ngay cả trong đêm tối. Cần Pal hệ Lửa để đốt lửa."
   },
+  "ToriiDecoration": {
+    "localized_name": "Cổng Torii",
+    "description": "Cổng Torii dùng để trang trí. Thích hợp sử dụng khi xây dựng theo phong cách Nhật Bản."
+  },
   "Toro": {
     "localized_name": "Đèn Lồng Đá",
     "description": "Đèn lồng đá dùng để trang trí. Hãy sử dụng khi xây dựng theo phong cách Nhật Bản."
@@ -1827,6 +1999,14 @@
     "localized_name": "Đuốc Treo Tường Trang Nghiêm",
     "description": "Đuốc thiêng rực cháy ngọn lửa được Đồng Minh Ngọn Lửa Vĩnh Cửu tôn thờ. Có thể gắn lên tường để chiếu sáng. Cần có Pal hệ Lửa để thắp sáng."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Giá Trưng Bày Vũ Khí (Đặt Ngang)",
+    "description": "Giá đỡ dùng để trưng bày vũ khí. Có thể đặt trên sàn nhà hoặc trên bàn."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Giá Trưng Bày Vũ Khí (Treo Tường)",
+    "description": "Giá đỡ dùng để trưng bày vũ khí. Có thể treo trên tường."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Bàn Chế Tạo Vũ Khí",
     "description": "Bàn gia công để sản xuất vũ khí và đạn dược. Xưởng vẫn còn nhỏ, không thể chế tạo vũ khí cấp cao. Cần Pal có khả năng làm việc thủ công."
@@ -1840,12 +2020,24 @@
     "description": "Nhà máy sản xuất vũ khí và đạn dược. Công việc được chia nhỏ, có thể chế tạo vũ khí cấp cao nhanh chóng. Cần Pal có khả năng làm việc thủ công."
   },
   "WeaponFactory_Dirty_04": {
-    "localized_name": "Dây Chuyền Lắp Ráp Văn Minh Tiên Tiến",
+    "localized_name": "Xưởng Vũ Khí Văn Minh Tiên Tiến",
     "description": "Nhà máy sản xuất vũ khí và đạn dược. Sử dụng máy móc hiệu suất cao nên có thể sản xuất vũ khí ở tốc độ cao. Cần Pal có khả năng làm việc thủ công."
+  },
+  "WellDecoration": {
+    "localized_name": "Giếng Nước",
+    "description": "Giếng nước dùng để trang trí."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Mô Hình Miếu Thờ Vọng Âm",
+    "description": "Mô hình Miếu Thờ Vọng Âm dùng để trang trí. Chạm vào cũng không có gì xảy ra."
   },
   "Wire_Fence": {
     "localized_name": "Hàng Rào Dây Thép",
     "description": "Hàng rào dây thép dùng để trang trí."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Hàng Rào Chéo Gỗ",
+    "description": "Hàng rào được xây dựng trên nền nhà hoặc mái nhà để ngăn rơi ngã. Vì làm bằng gỗ nên khá yếu."
   },
   "Wood_Fence": {
     "localized_name": "Hàng Rào Gỗ",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Rào Chắn Gỗ",
     "description": "Rào chắn bằng gỗ, dùng để trang trí."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Thuyền Gỗ Nhỏ",
+    "description": "Thuyền gỗ nhỏ dùng để trang trí. Có thể xây dựng trên mặt nước."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Tường Chéo Gỗ",
@@ -1943,9 +2139,73 @@
     "localized_name": "Thiết Bị Tạo Sóng Beta",
     "description": "Thiết bị tạo sóng beta kích thích hoạt động của Pal. Tăng tốc độ làm việc của Pal trong căn cứ. Đặt từ 2 cái trở lên sẽ không có hiệu quả."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Đèn Đường Lớn Cố Đô",
+    "description": "Đèn đường lớn của Cố Đô, dùng làm nguồn sáng. Cần có điện để thắp sáng."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Tượng Astralym",
+    "description": "Tượng Astralym dùng để trang trí."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Đèn Trần Cố Đô",
+    "description": "Đèn trần của Cố Đô, dùng làm nguồn sáng. Cần điện để sáng. Có thể lắp trên trần nhà."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Đèn Đường Cố Đô",
+    "description": "Đèn đường của Cố Đô, dùng làm nguồn sáng. Cần có điện để thắp sáng."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Tượng Chúa Tể Mặt Trăng",
-    "description": "[Hợp tác với Terraria] Bức tượngChúa Tể Mặt Trăngtỏa sáng ánh vàng. Minh chứng cho một chiến binh đã vượt qua trận chiến khốc liệt tưởng chừng vô vọng."
+    "description": "[Hợp tác với Terraria] Bức tượng Chúa Tể Mặt Trăng tỏa sáng ánh vàng. Minh chứng cho một chiến binh đã vượt qua trận chiến khốc liệt tưởng chừng vô vọng."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Tượng Anh Hùng",
+    "description": "[Hợp tác với Terraria] Tượng anh hùng khoác trên mình bộ giáp thiêng."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Nấm Khổng Lồ",
+    "description": "[Hợp tác với Terraria] Nấm khổng lồ dùng để trang trí. Không thể thu thập nguyên liệu từ công trình này."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "“Sự Tồn Tại Tà Ác”",
+    "description": "[Hợp tác với Terraria] Tranh treo tường trang trí."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "“Cồn Cát Khát Khô”",
+    "description": "[Hợp tác với Terraria] Tranh treo tường trang trí."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "“Thị Trấn Sa Mạc”",
+    "description": "[Hợp tác với Terraria] Tranh treo tường trang trí."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "“Minh Chứng Sự Sống”",
+    "description": "[Hợp tác với Terraria] Tranh treo tường trang trí."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "“Ma Vật Đầu Tiên”",
+    "description": "[Hợp tác với Terraria] Tranh treo tường trang trí."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "“Cây Hạnh Phúc”",
+    "description": "[Hợp tác với Terraria] Tranh treo tường trang trí."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Hoa Hướng Dương",
+    "description": "[Hợp tác với Terraria] Hoa hướng dương dùng để trang trí. Không thể thu thập nguyên liệu từ công trình này."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Mô Hình Cây Xanh Terraria A",
+    "description": "[Hợp tác với Terraria] Mô hình cây dùng để trang trí. Không thể thu thập nguyên liệu từ công trình này."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Mô Hình Cây Xanh Terraria B",
+    "description": "[Hợp tác với Terraria] Mô hình cây dùng để trang trí. Không thể thu thập nguyên liệu từ công trình này."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Mô Hình Cây Xanh Terraria C",
+    "description": "[Hợp tác với Terraria] Mô hình cây dùng để trang trí. Không thể thu thập nguyên liệu từ công trình này."
   },
   "Zabuton": {
     "localized_name": "Đệm Ngồi Nhật Bản",

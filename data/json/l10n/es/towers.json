@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "Torre del Sindicato Rayne"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "？？？"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "Torre de las Flores Lunares"
   },
@@ -22,5 +25,17 @@
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "Torre de Tenraku"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "？？？"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "La fuente de la niebla putrefacta"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "El origen de las esporas fosforescentes"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "El laboratorio prohibido"
   }
 }

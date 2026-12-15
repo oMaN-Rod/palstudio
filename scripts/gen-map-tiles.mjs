@@ -3,9 +3,10 @@
 //
 // Row 0 is the north edge, matching the XYZ convention MapLibre expects.
 
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import sharp from 'sharp';
+import { createRequire } from 'node:module';
+const sharp = createRequire(new URL('../frontend/package.json', import.meta.url))('sharp');
 
 const [, , contentRoot] = process.argv;
 if (!contentRoot) {
@@ -29,7 +30,6 @@ let bytes = 0;
 
 for (const { dir, src } of AREAS) {
 	const outRoot = join('frontend', 'static', 'maps', dir);
-	rmSync(outRoot, { recursive: true, force: true });
 
 	const meta = await sharp(src).metadata();
 	if (meta.width !== SOURCE_SIZE || meta.height !== SOURCE_SIZE) {

@@ -63,7 +63,7 @@ fn every_supported_language_resolves_its_l10n_tables() {
     let data = game_data();
     let mut broken = Vec::new();
     for locale in APP_LOCALES {
-        for table in ["pals", "items", "relics"] {
+        for table in ["pals", "items", "relics", "fast_travel_points", "towers"] {
             if data.get(&format!("l10n/{locale}/{table}")).is_none() {
                 broken.push(format!("l10n/{locale}/{table}"));
             }

@@ -17,7 +17,7 @@
   "key_items": "Wichtige Objekte",
   "level": "LEVEL",
   "max": "MAX",
-  "next": "NOCH",
+  "next": "NEXT",
   "passive_skills": "Passivfähigkeiten",
   "san": "GEI",
   "search": "Suchen",
@@ -28,5 +28,5 @@
   "weapon": "Waffen",
   "weight": "Gewicht",
   "work_speed": "Arbeitstempo",
-  "work_suitability": "Eignung"
+  "work_suitability": "Arbeitseignung"
 }

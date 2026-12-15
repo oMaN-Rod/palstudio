@@ -25,7 +25,7 @@
   },
   "Main_Capture30Pal": {
     "localized_name": "Captura 30 Pals",
-    "description": "Este dispositivo incluye una función llamada Paldex, que registra información sobre los Pals. Puedes almacenar hasta 12 datos por especie de Pal. Al capturar muchos Pals, obtendrás experiencia adicional. Comienza capturando 30 Pals. Con compañeros diversos y capaces a tu lado, enfrentarás incluso a los enemigos más poderosos."
+    "description": "Este dispositivo incluye una función llamada Paldex, que registra información sobre los Pals. Puedes almacenar hasta 12 datos por especie de Pal. Al capturar muchos Pals, obtendrás EXP adicional. Comienza capturando 30 Pals. Con compañeros diversos y capaces a tu lado, enfrentarás incluso a los enemigos más poderosos."
   },
   "Main_CaptureDeerGround": {
     "localized_name": "Área protegida",
@@ -41,7 +41,7 @@
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "Pal más débil",
-    "description": "La isla Palápagos es un mundo donde rige la ley del más fuerte. SheepBall es un Pal que se encuentra en la base de la cadena alimenticia, por lo que es fácil de capturar. Sin embargo, gracias a sus hábiles manos, puede ayudarte en múltiples tareas. Intenta capturar 5 ejemplares de SheepBall. Serán grandes aliados para ampliar tu base. Además, puedes obtener materiales útiles como Lana y Carne de Lamball de SheepBall. En este mundo hostil, es crucial aprender a aprovechar todos los recursos disponibles."
+    "description": "La isla Palápagos es un mundo donde rige la ley del más fuerte. SheepBall es un Pal que se encuentra en la base de la cadena alimenticia, por lo que es fácil de capturar. Sin embargo, gracias a sus hábiles manos, puede ayudarte en múltiples tareas. Intenta capturar 5 ejemplares de SheepBall. Serán grandes aliados para ampliar tu base. Además, puedes obtener materiales útiles comoLanayCarne de LamballdeSheepBall. En este mundo hostil, es crucial aprender a aprovechar todos los recursos disponibles."
   },
   "Main_CatchPal": {
     "localized_name": "Captura de Pals",
@@ -77,7 +77,7 @@
   },
   "Main_Craft_PalGear": {
     "localized_name": "Habilidad de compañero",
-    "description": "Todos los Pals poseen una habilidades de compañero, y cada especie tiene características únicas. Algunos Pals pueden ser controlados directamente como equipamiento o servir como medio de transporte. Primero, desbloquea la tecnología de Mesa de fabricación de Equipamiento Pal y colócala en tu base. Luego, desbloquea la tecnología de Arnés de Foxparks y fabrícalo en unaMesa de fabricación de Equipamiento Pal. A diferencia del equipamiento normal, el equipamiento Pal se guarda en la sección de objetos importantes, junto al inventario."
+    "description": "Todos los Pals poseen una habilidades de compañero, y cada especie tiene características únicas. Algunos Pals pueden ser controlados directamente como equipamiento o servir como medio de transporte. Primero, desbloquea la tecnología de Mesa de fabricación de Equipamiento Pal y colócala en tu base. Luego, desbloquea la tecnología de Arnés de Foxparks y fabrícalo en una Mesa de fabricación de Equipamiento Pal. A diferencia del equipamiento normal, el equipamiento Pal se guarda en la sección de objetos importantes, junto al inventario."
   },
   "Main_DefeatDesertBoss": {
     "localized_name": "El amo de la caja de arena",
@@ -133,7 +133,7 @@
   },
   "Main_EatFood": {
     "localized_name": "Satisfacer el hambre",
-    "description": "Abastecimiento de comida: Para realizar actividades a largo plazo, asegurar una fuente estable de alimento es indispensable. Por suerte, las Bayas rojas se encuentran en distintos lugares, pueden comerse sin necesidad de procesarlas, y algunos Pals también pueden usarlas como alimento. Duele pensarlo, pero es un sacrificio inevitable para sobrevivir."
+    "description": "Abastecimiento de comida: Para realizar actividades a largo plazo, asegurar una fuente estable de alimento es indispensable. Por suerte, las Bayas rojas crecen en distintos lugares y pueden comerse sin necesidad de procesarlas. Además, algunos Pals también pueden servir como alimento. Duele pensarlo... pero es un sacrificio inevitable para sobrevivir."
   },
   "Main_EquipClothArmor": {
     "localized_name": "Protegerse",
@@ -213,7 +213,7 @@
   },
   "Main_UseGlider": {
     "localized_name": "Medidas de seguridad",
-    "description": "Esta isla está llena de peligros. Uno de ellos son los acantilados. Un mal paso en falso y podría ser tu fin. Desbloquea la tecnología de Paracaídas normal y fabrícala en unaMesa de trabajo primitiva. Con este equipo, podrás descender por acantilados de forma segura."
+    "description": "Esta isla está llena de peligros. Uno de ellos son los acantilados. Un mal paso en falso y podría ser tu fin. Desbloquea la tecnología de Paracaídas normal y fabrícala en una Mesa de trabajo primitiva. Con este equipo, podrás descender por acantilados de forma segura."
   },
   "Main_WorkPal": {
     "localized_name": "Haz trabajar a los Pals",
@@ -231,9 +231,45 @@
     "localized_name": "Día perfecto para pescar",
     "description": "¿Y cómo va la pesca? {PalName} debería andar por las aguas de estos alrededores. ¡Si consigues algo de su carne, no olvides compartírmela!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "La primavera llega tras una eternidad",
+    "description": "Un habitante de Edén del sol celestial te pidió que ayudaras a Auri."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "El amo de la prisión",
+    "description": "Un habitante del desierto te pidió que hicieras entrar en razón a Marcus, que está encarcelado."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Un alma que vuelve a arder",
+    "description": "Un seguidor de los Hermanos de la Llama Eterna te pidió que reavivaras el fuego que alberga el alma de Axel."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "No te engañes a ti mismo",
+    "description": "Un habitante del bosque de bambú te pidió que buscaras a Lily."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Embriagada de libertad",
+    "description": "Saya te pidió que recolectaras ciertos objetos."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Sujeto bajo observación",
+    "description": "Un miembro del Escuadrón de Investigación Genética te pidió que fueras a ver a Victor."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Un verdadero rey",
+    "description": "Un habitante de las Tenraku te pidió que buscaras a Bjorn."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "El fin del planeta",
+    "description": "Te reencontraste con Zenara en la playa de la Isla del viento naciente."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Solicitud del Cazapals veterano",
     "description": "Tus ojos no son los de cualquiera... Esa mirada aguda es digna de un cazador admirable. Tengo un favor que pedirte, confiando en tu habilidad."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Renacimiento",
+    "description": "Parece que Zenara quiere que recolectes algunos materiales."
   },
   "Sub_Breeder01": {
     "localized_name": "Primer paso en la crianza",
@@ -389,7 +425,7 @@
   },
   "Sub_Ranger04": {
     "localized_name": "Recolección de néctar en el campo floral",
-    "description": "¿Encontraste algún Beegarde o Elizabee? ¡Con tres será suficiente!"
+    "description": "¿Encontraste algún Beegarde o Elizabee? ¡Con 3 será suficiente!"
   },
   "Sub_RookieExpeditionTeam01": {
     "localized_name": "Escuadrón de investigación principiante",
@@ -423,6 +459,10 @@
     "localized_name": "Detección de metales",
     "description": "¿Qué tal? ¿Lograste reunir Cromita? Si tuvieras un detector de metales, podrías encontrarla enterrada en alguna parte de esta isla."
   },
+  "Sub_SkinChange": {
+    "localized_name": "Los Pals también se visten",
+    "description": "Una elegante entrenadora Pal te enseñó cómo funciona el Dispositivo de cambio de look Pal."
+  },
   "Sub_StrongOldMan01": {
     "localized_name": "Aventurero cautivo",
     "description": "Rescataste a alguien que parecía un isleño atrapado en una jaula, pero los miembros del grupo de cazadores furtivos se dieron cuenta y comenzaron a reunirse. Primero debemos repelerlos y asegurar la zona."
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "El pasado",
-    "description": "Harold te espera al pie del Árbol del Mundo, como si tuviera algo que confesarte. ¿Busca enfrentar su pasado y redimirse? ¿O dejar su historia en la memoria de alguien? No fue posible descifrarlo en la determinación de su mirada."
+    "description": "Harold te espera, como si tuviera algo que confesarte. ¿Busca enfrentar su pasado y redimirse? ¿O dejar su historia en la memoria de alguien? No fue posible descifrarlo en la determinación de su mirada."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "El final del caballero",
     "description": "Presencias el desenlace de ambos."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "La ley del más fuerte",
+    "description": "Después de escuchar lo que le contaste sobre el Árbol del Mundo y la Calamidad, parece que Marcus quiere volverse aún más fuerte."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "Hacia nuevas alturas",
+    "description": "Después de escuchar lo que le contaste sobre el Árbol del Mundo y la Calamidad, parece que Axel quiere volverse aún más fuerte."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Si es contigo",
+    "description": "Después de escuchar lo que le contaste sobre el Árbol del Mundo y la Calamidad, parece que Zoe quiere volverse aún más fuerte."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Para cumplir una promesa",
+    "description": "Después de escuchar lo que le contaste sobre el Árbol del Mundo y la Calamidad, parece que Lily quiere volverse aún más fuerte."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Derrotar a la eternidad",
+    "description": "Después de escuchar lo que le contaste sobre el Árbol del Mundo y la Calamidad, parece que Saya quiere volverse aún más fuerte."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Experimento de mejora de capacidades",
+    "description": "Parece que Victor quiere volverse aún más fuerte para prepararse adecuadamente contra la Calamidad."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Para abrir paso al amanecer",
+    "description": "Parece que Auri, ahora que ha tomado una decisión, quiere volverse aún más fuerte."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Marchemos juntos",
+    "description": "Parece que Bjorn quiere volverse aún más fuerte para derrotar a la Calamidad."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Petición de Marcus",
+    "description": "Parece que Marcus necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Petición de Axel",
+    "description": "Parece que Axel quiere volver a enfrentarse contigo."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Petición de Saya",
+    "description": "Parece que Saya necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Petición de Victor",
+    "description": "Parece que Victor necesita de tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Petición de Auri",
+    "description": "Parece que Auri necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Petición de Bjorn",
+    "description": "Parece que Bjorn necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Petición de Marcus",
+    "description": "Parece que Marcus necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Petición de Axel",
+    "description": "Parece que Axel quiere volver a enfrentarse contigo."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Petición de Lily",
+    "description": "Parece que Lily necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Petición de Lily",
+    "description": "Parece que Lily necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Petición de Saya",
+    "description": "Parece que Saya necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Petición de Victor",
+    "description": "Parece que Victor necesita de tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Petición de Auri",
+    "description": "Parece que Auri necesita tu ayuda con algo."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Petición de Bjorn",
+    "description": "Parece que Bjorn necesita tu ayuda con algo."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Desde la cara oculta de la Luna",
+    "description": "El Entrenador Pal que conociste en la Aldea pesquera en los confines te encargó una nueva investigación. Fabrica Sello celestial siguiendo los planos y ofrécelo en el Altar de invocación que construiste en tu base."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Más allá de las dimensiones",
+    "description": "Un entrenador Pal acompañado de una extraña criatura te pidió investigar una pequeña isla que, según dice, apareció de repente cerca de la Aldea Pesquera Remota."
   },
   "Sub_Zoe01": {
     "localized_name": "No te sientas bien solo porque ganaste",

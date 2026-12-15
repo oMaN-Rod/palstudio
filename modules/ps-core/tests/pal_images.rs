@@ -51,6 +51,9 @@ fn game_data() -> GameData {
 /// Mirrors `AssetLoader.cleanseCharacterId` in `frontend/src/lib/utils/assetLoader.ts`.
 fn cleanse_character_id(key: &str) -> String {
     let mut s = key.to_lowercase();
+    if let Some(start) = s.find("_quest_") {
+        s.truncate(start);
+    }
     s = s.replace("predator_", "");
     s = s.replace("_oilrig", "");
     s = s.replace("raid_", "");

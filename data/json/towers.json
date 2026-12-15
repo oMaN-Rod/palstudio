@@ -2,14 +2,14 @@
   "BOSS_BATTLE_NAME_DesertBoss": {
     "class": "BP_PalBossTower_C",
     "x": 29975.28,
-    "y": 413325.0,
-    "z": 15514.0,
+    "y": 413325,
+    "z": 15514,
     "boss_type": "DesertBoss"
   },
   "BOSS_BATTLE_NAME_ElectricBoss": {
     "class": "BP_PalBossTower_C",
-    "x": -361695.0,
-    "y": -112009.0,
+    "x": -361695,
+    "y": -112009,
     "z": 61207.5,
     "boss_type": "ElectricBoss"
   },
@@ -23,9 +23,16 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "class": "BP_PalBossTower_C",
     "x": -321596.25,
-    "y": 209085.0,
-    "z": -45.0,
+    "y": 209085,
+    "z": -45,
     "boss_type": "GrassBoss"
+  },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "class": "BP_PalBossTower_KingWhale_C",
+    "x": -108093.81,
+    "y": 77936.07,
+    "z": 547.61,
+    "boss_type": "KingWhaleBoss"
   },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "class": "BP_PalBossTower_C",
@@ -36,23 +43,51 @@
   },
   "BOSS_BATTLE_NAME_SnowBoss": {
     "class": "BP_PalBossTower_C",
-    "x": 81363.0,
-    "y": 90183.0,
-    "z": 63796.0,
+    "x": 81363,
+    "y": 90183,
+    "z": 63796,
     "boss_type": "SnowBoss"
   },
   "BOSS_BATTLE_NAME_SorajimaBoss": {
     "class": "BP_PalBossTower_C",
     "x": -778215.9,
-    "y": -36026.0,
+    "y": -36026,
     "z": 60693.29,
     "boss_type": "SorajimaBoss"
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "class": "BP_PalBossTower_C",
     "x": -889805.2,
-    "y": -435828.0,
+    "y": -435828,
     "z": 19038.92,
     "boss_type": "VikingBoss"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "class": "BP_PalBossTower_LastBoss_C",
+    "x": 495634.25,
+    "y": -756824.4,
+    "z": 42595,
+    "boss_type": "WorldTreeBoss"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "class": "BP_PalBossTower_MiddleBoss_C",
+    "x": 630703.1,
+    "y": -612728.6,
+    "z": 28495,
+    "boss_type": "WorldTreeMiddleBoss1"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "class": "BP_PalBossTower_MiddleBoss_C",
+    "x": 405135,
+    "y": -730345,
+    "z": 22864,
+    "boss_type": "WorldTreeMiddleBoss2"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "class": "BP_PalBossTower_MiddleBoss_C",
+    "x": 622547.5,
+    "y": -759171.06,
+    "z": 21255.78,
+    "boss_type": "WorldTreeMiddleBoss3"
   }
 }

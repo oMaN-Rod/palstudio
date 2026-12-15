@@ -40,7 +40,7 @@
     "description": "使出渾身力量 向各個方向噴灑毒球。"
   },
   "EPalWazaID::ChargeCanon": {
-    "localized_name": "龍息炮",
+    "localized_name": "龍息砲",
     "description": "向敵人發射積蓄著龍屬性力量的能量彈。 能量彈在著彈時將引發大範圍爆炸。"
   },
   "EPalWazaID::Commet": {
@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "泡沫聚湧",
-    "description": "奧滄鯨的專屬技能。 在敵人周圍生成大量泡泡，將其團團包圍並發動攻擊。"
+    "description": "奧滄鯨的專屬技能。 在敵人周圍生成大量泡泡，將其團團包圍後， 向中心收縮並產生爆炸。"
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "泡沫漫湧",
+    "description": "強化後的奧滄鯨的專屬技能。 在敵人周圍生成大量泡泡將其包圍， 向內收縮逼近後引發大爆炸。"
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "十字風切",
@@ -180,7 +184,7 @@
     "description": "相信自己的拳頭，出拳攻擊。"
   },
   "EPalWazaID::HydroPump": {
-    "localized_name": "高壓水炮",
+    "localized_name": "高壓水砲",
     "description": "以驚人氣勢噴出水柱， 橫掃前方大範圍的目標。"
   },
   "EPalWazaID::HydroSlicer": {
@@ -485,7 +489,7 @@
   },
   "EPalWazaID::Unique_BlackGriffon_TackleLaser2": {
     "localized_name": "神聖災禍Ⅱ",
-    "description": "異構格里芬的專屬技能。 一邊突進，一邊從身體的圓環出射出無數的藍色光束。 光束會自動追蹤敵人。"
+    "description": "異構格里芬的專屬技能。 一邊突進，一邊從身體的圓環射出無數的藍色光束。 光束會自動追蹤敵人。"
   },
   "EPalWazaID::Unique_BlackMetalDragon_FirePunch": {
     "localized_name": "魔龍焚炎",
@@ -517,7 +521,7 @@
   },
   "EPalWazaID::Unique_BlueSkyDragon_Tossin": {
     "localized_name": "水龍突進",
-    "description": "霄龍的專屬技能。 周身纏繞水流，筆直地向前衝。"
+    "description": "霄龍的專屬技能。 全身纏繞水流，筆直地向前衝。"
   },
   "EPalWazaID::Unique_BlueThunderHorse_FlashDash": {
     "localized_name": "風馳電掣",
@@ -572,7 +576,7 @@
     "description": "傑諾多蘭的專屬技能。 在右手生成高功率的光劍， 高速移動同時進行二連斬擊。"
   },
   "EPalWazaID::Unique_DarkMechaDragon_ConvergentBeam": {
-    "localized_name": "星幽炮",
+    "localized_name": "星幽砲",
     "description": "傑諾多蘭的專屬技能。 凝聚充滿暗黑力量的能量， 一口氣釋放出直線光束。"
   },
   "EPalWazaID::Unique_DarkMechaDragon_FunnelLaser": {
@@ -675,6 +679,10 @@
     "localized_name": "毒霧花滑",
     "description": "夜蔓爵的專屬技能。 噴吐腐蝕霧氣的同時貼地滑行突進。 霧氣會在原地殘留一段時間。"
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "守護槍術",
+    "description": "用槍攻擊敵人。 這是莉莉為了保護帕魯而獨自磨練出的槍術。"
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "狂野獠牙",
     "description": "迅速撲向敵人，以撕咬的方式發動攻擊。"
@@ -701,7 +709,7 @@
   },
   "EPalWazaID::Unique_GhostDragon_TailSlash": {
     "localized_name": "曳尾斬",
-    "description": "靈曦龍的專屬技能。 高速逼近敵人，以尾巴斬擊。"
+    "description": "靈曦龍及亞種的專屬技能。 高速逼近敵人，以尾巴斬擊。"
   },
   "EPalWazaID::Unique_GoldenHorse_Bite": {
     "localized_name": "碎岩之牙",
@@ -843,25 +851,49 @@
     "localized_name": "波濤萬仞",
     "description": "奧滄鯨的專屬技能。 釋放鋒利的水刃，對敵人進行攻擊。"
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "驚濤萬仞",
+    "description": "強化後的奧滄鯨的專屬技能。 連續釋放3次鋒利的水刃，對敵人進行攻擊。"
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "風暴召喚",
     "description": "奧滄鯨的專屬技能。 騰空而起，召喚多個巨型龍捲風。 龍捲風會緩慢追蹤敵人。"
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "颶風召來",
+    "description": "強化後的奧滄鯨的專屬技能。 騰空而起，召喚多個巨型龍捲風。 龍捲風會緩慢追蹤敵人。"
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "巨鯨躍",
     "description": "奧滄鯨的專屬技能。 潛入水中，片刻後破水而出。 藉著鯨躍之勢，在周圍掀起擴散的波紋。"
   },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "巨鯨覆海",
+    "description": "強化後的奧滄鯨的專屬技能。 潛入水中，片刻後破水而出。 藉著鯨躍之勢，在周圍掀起擴散的波紋。"
+  },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "泡沫之雨",
     "description": "奧滄鯨的專屬技能。 發射大量追蹤泡泡。 泡泡著落後會停留在原地。 觸碰或數秒後爆裂，對周圍造成傷害。"
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "泡沫驟雨",
+    "description": "強化後的奧滄鯨的專屬技能。 發射大量追蹤泡泡。 泡泡著地時會殘留在原地。 觸碰或數秒後爆裂，對周圍造成傷害。"
   },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "漩渦風暴",
     "description": "奧滄鯨的專屬技能。 在敵人周圍生成漩渦。 將敵人捲入並不斷向中心收縮， 最終爆裂，掀起水柱。"
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "漩渦狂瀾",
+    "description": "強化後的奧滄鯨的專屬技能。 在敵人周圍生成漩渦。 將敵人捲入並不斷向中心收縮， 最終爆裂，掀起水柱。"
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "潮湧襲浪",
     "description": "奧滄鯨的專屬技能。 利用全身猛然撞擊敵人，掀起波浪。"
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "潮湧駭浪",
+    "description": "強化後的奧滄鯨的專屬技能。 利用全身猛然撞擊敵人，掀起巨大波浪。"
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "疾風冰擊",
@@ -941,7 +973,7 @@
   },
   "EPalWazaID::Unique_NaughtyCat_CatPress": {
     "localized_name": "喵咪撲擊",
-    "description": "笑魘猫的專屬技能。 帶著無所畏懼的笑容跳起， 再用全身的力量輾壓敵人。"
+    "description": "笑魘貓的專屬技能。 帶著無所畏懼的笑容跳起， 再用全身的力量輾壓敵人。"
   },
   "EPalWazaID::Unique_NightBlueHorse_DeathStep": {
     "localized_name": "致命舞步",
@@ -1039,6 +1071,10 @@
     "localized_name": "凌波鐵山靠",
     "description": "海誓龍的專屬技能。 側身站立，然後向前猛撞敵人， 濺起水花並將其擊飛。"
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "月花之舞",
+    "description": "用刀攻擊敵人。 舞動的刀刃宛若風中飛舞的櫻花。"
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "碎岩之牙",
     "description": "迅速撲向敵人，以撕咬的方式發動攻擊。"
@@ -1091,6 +1127,10 @@
     "localized_name": "針刺長矛",
     "description": "騎士蜂的專屬技能。 朝向敵人高速突刺。 最後使出致命一擊貫穿敵人。"
   },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "蒼龍拳",
+    "description": "用拳頭攻擊敵人。 行雲流水般的拳法，甚至能擊碎岩石。"
+  },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "狂瀾彈幕",
     "description": "布偶鯊及亞種的專屬技能。 從口中取出兩把水槍， 左右輪流射出6發水彈。 最後雙槍合併，射出一發強力水彈。"
@@ -1137,7 +1177,7 @@
   },
   "EPalWazaID::Unique_ThunderDragonMan_NumerousSwordAttack": {
     "localized_name": "雷神之怒",
-    "description": "波魯傑克斯的專屬技能。 召喚數把雷槍，向敵人投擲而出，並引發爆炸。"
+    "description": "波魯傑克斯的專屬技能。 召喚數把雷槍後，向敵人投擲而出。 第一把雷槍會積蓄雷之力，在數秒後爆炸。"
   },
   "EPalWazaID::Unique_ThunderDragonMan_ThunderSwordAttack": {
     "localized_name": "雷神之槍",
@@ -1154,6 +1194,10 @@
   "EPalWazaID::Unique_Umihebi_WindingTackle": {
     "localized_name": "斷海覆潮",
     "description": "覆海龍的專屬技能。 氣勢勇猛的咆哮，使用身纏浪濤的巨大身軀蛇形向敵人突進。"
+  },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "碎冰錘",
+    "description": "用大錘攻擊敵人。 豪邁地揮動大錘，將敵人砸得粉碎。"
   },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "霜凍爆裂",
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "迴旋岩鋸",
     "description": "泰鋒的專屬技能。 大幅回旋身體投擲出背後的岩盤。 岩盤將會以圓弧軌道狀飛行。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "日環蝕",
+    "description": "枯星龍的專屬技能。 僅可在夥伴技能強化期間發動。 從旋轉的光輪中釋放威力極其強大的光束。 光輪在持續發射光束的同時360°旋轉， 將周圍的一切盡數消滅。 可透過上下移動鏡頭調整光束的照射角度。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "脈衝星環",
+    "description": "枯星龍的專屬技能。 僅可在夥伴技能強化期間發動。 發射高速旋轉的光輪，切割敵人。 該動作會重複三次。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "耀變噴流",
+    "description": "枯星龍的專屬技能。 擺出前傾姿勢蓄力後， 發射高威力的能量砲。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "簇射星雨",
+    "description": "枯星龍的專屬技能。 向空中發射數枚光彈，使其如雨點般落向敵人。 夥伴技能強化期間， 發射的光彈數量增加。"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "掠地流星",
+    "description": "枯星龍的專屬技能。 向前方發射數枚追蹤敵人的光彈。 夥伴技能強化期間， 發射的光彈數量增加。"
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "眼球突擊",

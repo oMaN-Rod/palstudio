@@ -34,10 +34,10 @@
 	let expanded: string[] = $state(['stats']);
 
 	let { levelProgressToNext, levelProgressValue, levelProgressMax } = $derived.by(() => {
-		if (player.level >= maxLevel) {
+		const nextExp = player.level < maxLevel ? expData.expData[player.level + 1] : undefined;
+		if (!nextExp) {
 			return { levelProgressToNext: 0, levelProgressValue: 0, levelProgressMax: 1 };
 		}
-		const nextExp = expData.expData[player.level + 1];
 		return {
 			levelProgressToNext: nextExp.TotalEXP - player.exp || 0,
 			levelProgressValue: nextExp.NextEXP - (nextExp.TotalEXP - player.exp),

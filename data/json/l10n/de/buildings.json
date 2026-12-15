@@ -16,7 +16,7 @@
     "description": "Ein Hochleistungsgenerator, der auf Grundlage verlorengeglaubter antiker Technologien entwickelt wurde. Damit lassen sich gewaltige Mengen Strom erzeugen, während des Betriebs besteht jedoch Überhitzungsgefahr. Für die Arbeit benötigt man deshalb neben einem Pal mit hohem Eignungslevel für Stromerzeugung auch einen Pal, der Bewässerung beherrscht."
   },
   "AncientFarmBlock": {
-    "localized_name": "Antiker Kultivator",
+    "localized_name": "Antikes Anbaugerät",
     "description": "Eine antike Kultivierungsanlage, die mit der Kraft des Weltenbaums jede beliebige Pflanze, die auf Palapagos vorkommt, wachsen lassen kann. Benötigt weit weniger Fläche als ein Beerengarten und kann auch drinnen aufgestellt werden, doch der Anbau folgt weiterhin dem herkömmlichen Ablauf. Für den Betrieb werden Pals mit hohem Eignungslevel für Aussaat, Bewässerung und Sammeln benötigt."
   },
   "AncientMultiProduct": {
@@ -29,7 +29,7 @@
   },
   "AncientWorkBench": {
     "localized_name": "Antike Werkbank",
-    "description": "Eine multifunktionale Anlage, mit der sich alle Gegenstände an einem Ort von Pals fertigen lassen. Du selbst kannst dort nicht arbeiten, und auch die Fertigungsdauer ist nicht kürzer als bei gewöhnlichen Anlagen. Aufgrund der hohen Komplexität werden für die Arbeit Pals mit hohem Eignungslevel für Handwerk und Arzneimittelherstellung benötigt."
+    "description": "Eine multifunktionale Anlage, mit der sich alle Gegenstände an einem Ort von Pals fertigen lassen. Du selbst kannst dort nicht arbeiten, und auch die Fertigungsdauer ist nicht kürzer als bei gewöhnlichen Anlagen. Da es sich um eine hochentwickelte Technologie handelt, werden für die Arbeit Pals mit hohem Eignungslevel für Handwerk und Arzneimittelherstellung benötigt."
   },
   "Ancient_AirConditioner": {
     "localized_name": "Antike Klimaanlage",
@@ -38,6 +38,10 @@
   "Ancient_Clinic": {
     "localized_name": "Antike Klinik",
     "description": "Eine hochmoderne medizinische Einrichtung, die fortschrittliche antike Heiltechnologie nutzt. Die Gesundheitsversorgung übertrifft die einer gewöhnlichen Klinik bei Weitem. Wird ein Pal mit hohem Eignungslevel für Pharmazie zugewiesen, kann selbst in einem Lager mit härtesten Arbeitsbedingungen ein maximales Hygienelevel aufrechterhalten werden."
+  },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Antiker Schrägzaun",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Ist dem Baustil der antiken Zivilisation nachempfunden."
   },
   "Ancient_DiagonalWall": {
     "localized_name": "Antike diagonale Wand",
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Antikes Palbett",
-    "description": "Ein luxuriöses Palbett, das auf einem antiken Heilpod basiert und weich gepolstert ist. Es bietet die höchste GEI-Regeneration aller Palbetten und beseitigt Erschöpfung im Handumdrehen. Hat die gleiche Größe wie ein großes Palbett, sodass auch große Pals bequem darauf Platz finden."
+    "description": "Ein luxuriöses Palbett, das auf einem antiken Heilpod basiert und weich gepolstert ist. Es bietet eine der höchsten Regenerationsraten aller Palbetten und stellt zusätzlich GEI wieder her. Hat die gleiche Größe wie ein großes Palbett, sodass auch große Pals bequem darauf Platz finden."
   },
   "Ancient_Pillars": {
     "localized_name": "Antike Säule",
@@ -125,7 +129,7 @@
   },
   "Andon": {
     "localized_name": "Papierlaterne",
-    "description": "Eine dekorative Papierlaterne. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Eine dekorative Papierlaterne. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "ArcadeVideoGame": {
     "localized_name": "Arcade-Automat",
@@ -161,11 +165,11 @@
   },
   "BaseCampWorkHard02": {
     "localized_name": "Optimierte Aufsichtskanzel",
-    "description": "Überarbeitete Aufsichtskanzel mit optimierter Materialwahl und Konstruktion. Verfügt über die gewohnten Zuweisungsfunktionen und verlangsamt zusätzlich den GEI-Verlust von Arbeitspals. Die Arbeitsbedingungen verbessern sich etwas, sodass Unzufriedenheit unter den Pals seltener aufkommt."
+    "description": "Überarbeitete Aufsichtskanzel aus hochwertigeren Materialien und mit verbesserter Konstruktion. Verfügt über die gewohnten Zuweisungsfunktionen und verlangsamt zusätzlich den GEI-Verlust von Arbeitspals. Die Arbeitsbedingungen verbessern sich etwas, sodass Unzufriedenheit unter den Pals seltener aufkommt."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Antike Aufsichtskanzel",
-    "description": "Eine Aufsichtskanzel mit rotem Paldium, die antike Technologie nutzt. Über eine holografische Schnittstelle können dem gesamten Lager Anweisungen erteilt werden, während zugleich der Rückgang des GEI-Werts deiner Pals verlangsamt wird. Eine besondere Wellenfrequenz durchströmt das Lager und sorgt dafür, dass deine Pals selbst unter härtesten Arbeitsbedingungen gelassen bleiben."
+    "description": "Eine Aufsichtskanzel, in die rotes Paldium eingelassen ist und die antike Technologie nutzt. Über eine holografische Schnittstelle können dem gesamten Lager Anweisungen erteilt werden, während zugleich der Rückgang des GEI-Werts deiner Pals verlangsamt wird. Eine besondere Wellenfrequenz durchströmt das Lager und sorgt dafür, dass deine Pals selbst unter härtesten Arbeitsbedingungen gelassen bleiben."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Pal-Box-Bedienterminal",
@@ -187,6 +191,10 @@
     "localized_name": "Holzbank",
     "description": "Eine dekorative Holzbank."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Necromus-Statue",
+    "description": "Eine dekorative Necromus-Statue."
+  },
   "BlastFurnace": {
     "localized_name": "Primitiver Hochofen",
     "description": "Eine Anlage, in der Metallbarren raffiniert werden kann. Die Qualität ist nicht besonders gut und der Prozess langsam. Muss von einem Feuer-Pal angefacht werden."
@@ -203,9 +211,13 @@
     "localized_name": "Industrieller Hochofen",
     "description": "Eine Anlage, in der Hexolit raffiniert werden kann. Dank ihrer Größe können hier mehrere Pals gemeinsam arbeiten. Muss von einem Feuer-Pal angefacht werden."
   },
+  "BlueprintDecoration": {
+    "localized_name": "Baupläne",
+    "description": "Ein dekorativer Bauplan."
+  },
   "Bonsai": {
     "localized_name": "Bonsai",
-    "description": "Ein dekorativer Bonsai. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Ein dekorativer Bonsai. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "Box01_Iron": {
     "localized_name": "Kleine Kiste",
@@ -225,7 +237,7 @@
   },
   "BreedFarm": {
     "localized_name": "Zuchtfarm",
-    "description": "Hier kannst du zwei Pals (♂ und ♀) hinschicken, um sie Eier legen zu lassen. Als Motivation zum Eierlegen wird „Torte| benötigt."
+    "description": "Hier kannst du zwei Pals (♂ und ♀) zuweisen, um sie Eier legen zu lassen. Zum Eierlegen wird „Torte| benötigt."
   },
   "BuildableGoddessStatue": {
     "localized_name": "Statue der Kraft",
@@ -233,7 +245,7 @@
   },
   "Byobu": {
     "localized_name": "Paravent",
-    "description": "Ein dekorativer Paravent. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Ein dekorativer Paravent. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "CableCoil01_Iron": {
     "localized_name": "Kabeltrommel",
@@ -246,6 +258,14 @@
   "CandleStand": {
     "localized_name": "Feierlicher Leuchter",
     "description": "Ein pompöser Leuchter, dessen Flamme von der Bruderschaft der ewigen Lohe verehrt wird. Dient als Lichtquelle und kann auf dem Boden aufgestellt werden. Muss von einem Feuer-Pal angefacht werden."
+  },
+  "CannonDecoration": {
+    "localized_name": "Dekorative Kanone",
+    "description": "Eine dekorative Kanone. Für den Ernstfall leider nicht zu gebrauchen."
+  },
+  "CartDecoration": {
+    "localized_name": "Karren",
+    "description": "Ein dekorativer Karren."
   },
   "Cauldron": {
     "localized_name": "Hexenkessel",
@@ -345,7 +365,7 @@
   },
   "Crusher": {
     "localized_name": "Zerkleinerer",
-    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Stein und Holz. Um das Wasserrad zu drehen, benötigt man einen Pal, der „Gießen| beherrscht."
+    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Stein und Holz. Um das Wasserrad zu drehen, benötigt man einen Pal, der „Bewässern“ beherrscht."
   },
   "CrystalPit": {
     "localized_name": "Hexoquarzmine",
@@ -423,6 +443,10 @@
     "localized_name": "Schaukäfig",
     "description": "Käfig zum Ausstellen gefangener Pals. Ausgestellte Pals können weder mitkämpfen noch Arbeiten verrichten, werden dafür aber auch nicht hungrig."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Adlerstatue (Modell)",
+    "description": "Eine dekorative Replik einer Adlerstatue. Schnellreise ist damit nicht möglich."
+  },
   "ElectricCooler": {
     "localized_name": "Elektrokühler",
     "description": "Ein Gerät, das Kälte verströmt und dein Lager kühlt. Durch den zusätzlichen elektrischen Betrieb lassen sich tiefere Temperaturen erreichen. Muss von einem Eis-Pal abgekühlt werden."
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "Expeditionszentrale",
     "description": "Eine Einrichtung, von wo aus du Pals auf Expeditionen entsenden kannst. Die entsandten Pals führen am jeweiligen Zielort Kämpfe durch, sammeln Ressourcen und bringen ihre Beute ins Lager zurück."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Antike Expeditionszentrale",
+    "description": "Eine Einrichtung, von wo aus du Pals auf Expeditionen entsenden kannst. Mithilfe antiker Teleportationstechnologie ist nun der Bau dieser kleineren Expeditionszentrale möglich, bei der man außerdem mehr Expeditionsbelohnungen erhält."
   },
   "Factory_Hard_01": {
     "localized_name": "Hochwertige Werkbank",
@@ -504,7 +532,7 @@
     "description": "Ein Feld zum Anbau von Weizen. Kann durchschnittlich schnell geerntet werden. Zum Säen, Bewässern und Ernten werden mehrere Pals benötigt."
   },
   "Farm_SkillFruits": {
-    "localized_name": "Technikfruchtgarten",
+    "localized_name": "Skillfruchtgarten",
     "description": "Ein Garten, in dem du Technikfrüchte kultivieren kannst. Pflanze hier eine Technikfrucht ein, um später mehrere Früchte der gleichen Sorte zu ernten."
   },
   "FastTravelPoint": {
@@ -533,7 +561,7 @@
   },
   "FlourMill": {
     "localized_name": "Mühle",
-    "description": "Eine Anlage, um aus Weizen Mehl zu mahlen. Um das Wasserrad zu drehen, benötigt man einen Pal, der „Gießen| beherrscht."
+    "description": "Eine Anlage, um aus Weizen Mehl zu mahlen. Um das Wasserrad zu drehen, benötigt man einen Pal, der „Bewässern“ beherrscht."
   },
   "FlowerBed": {
     "localized_name": "Blumenbeet",
@@ -541,11 +569,11 @@
   },
   "Fountain": {
     "localized_name": "Springbrunnen",
-    "description": "Kann im Lager aufgestellt werden und erhöht das Arbeitstempo beim Gießen. Mehrere aufzustellen, bringt keinen zusätzlichen Nutzen."
+    "description": "Kann im Lager aufgestellt werden und erhöht das Arbeitstempo beim Bewässern. Mehrere aufzustellen, bringt keinen zusätzlichen Nutzen."
   },
   "Fudukue": {
-    "localized_name": "Fernöstlicher Schreibtisch",
-    "description": "Ein dekorativer fernöstlicher Schreibtisch. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "localized_name": "Japanischer Schreibtisch",
+    "description": "Ein dekorativer japanischer Schreibtisch. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "FurnitureBush01_Flower": {
     "localized_name": "Künstlicher blühender Strauch A",
@@ -671,81 +699,173 @@
     "localized_name": "Künstlicher Goldlaubbaum C",
     "description": "Ein dekorativer künstlicher Goldlaubbaum. Von diesem Bauwerk können keine Materialien gewonnen werden."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Gewöhnliches Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines gewöhnlichen Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Düsteres Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines düsteren Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Drachen-Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines Drachen-Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Zerfurchtes Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines zerfurchten Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Knisterndes Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines knisternden Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Heißes Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines heißen Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Gefrorenes Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines gefrorenen Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Saftig grünes Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines saftig grünen Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Feuchtes Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines feuchten Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Astralym Ei (Modell)",
+    "description": "Eine dekorative Nachbildung eines Astralym-Eis. Aus diesem Bauwerk schlüpfen keine Pals."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Pal-Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Pal-Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Soralitsphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Soralitsphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Antike Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Antike Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Exotische Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Exotische Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Giga-Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Giga-Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Legendäre Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Legendäre Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Ultra-Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Ultra-Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Mega-Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Mega-Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Tera-Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Tera-Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Ultimative Sphäre (Modell)",
+    "description": "Eine dekorative Nachbildung einer Ultimative Sphäre. Mit diesem Bauwerk können keine Pals gefangen werden."
+  },
+  "GangTent": {
+    "localized_name": "Wildererzelt",
+    "description": "Ein dekoratives Zelt der Wilderer."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Müllsack",
-    "description": "Dekorative Müllsäcke. Wem’s gefällt..."
+    "description": "Dekorative Müllsäcke."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Gastank",
+    "description": "Ein dekorativer Gastank. Explodiert nicht, wenn er getroffen wird."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Diagonaler Glaszaun",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Diagonale Glaswand",
-    "description": "Eine diagonale Wand, die du auf einem dreieckigen Fundament errichten kannst, um Eindringlinge fernzuhalten. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Eine diagonale Wand, die du auf einem dreieckigen Fundament errichten kannst, um Eindringlinge fernzuhalten. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_DoorWall": {
     "localized_name": "Glaswand mit Tür",
-    "description": "Eine Eingangstür, die du auf einem Fundament errichten kannst. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Eine Eingangstür, die du auf einem Fundament errichten kannst. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_Fence": {
     "localized_name": "Glasgeländer",
-    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_PyramidRoof": {
     "localized_name": "Pyramidenförmiges Glasdach",
-    "description": "Ein pyramidenförmiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein pyramidenförmiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_SlantedRoof": {
     "localized_name": "Schräges Glasdach",
-    "description": "Ein Schrägdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein Schrägdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_SlopedRoofCorner": {
     "localized_name": "Dreieckiges Glasschrägdach",
-    "description": "Ein dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_SlopedRoofCornerReverse": {
     "localized_name": "Dreieckiges Glasschrägdach (umgedreht)",
-    "description": "Ein umgekehrtes dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein umgekehrtes dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_TriangleFoundation": {
     "localized_name": "Dreieckiges Glasfundament",
-    "description": "Ein dreieckiges Fundament, worauf du Wände oder Gebäude errichten kannst. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein dreieckiges Fundament, worauf du Wände oder Gebäude errichten kannst. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_TriangleRoof": {
     "localized_name": "Dreieckiges Glasdach",
-    "description": "Ein dreieckiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein dreieckiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_TriangleStairsCorner": {
     "localized_name": "Glaseckdach",
-    "description": "Ein Eckdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein Eckdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_TriangleWall": {
     "localized_name": "Dreieckige Glaswand",
-    "description": "Eine dreieckige Wand, die du auf einem Fundament errichten kannst. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Eine dreieckige Wand, die du auf einem Fundament errichten kannst. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_TriangleWallReverse": {
     "localized_name": "Dreieckige Glaswand (umgedreht)",
-    "description": "Eine umgekehrte dreieckige Wand, die du auf einem Fundament errichten kannst. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Eine umgekehrte dreieckige Wand, die du auf einem Fundament errichten kannst. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_WallGate": {
     "localized_name": "Glasdurchgang für Pals",
-    "description": "Ein Durchgang für Pals, den du auf einem Fundament errichten kannst. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein Durchgang für Pals, den du auf einem Fundament errichten kannst. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_WindowWall": {
     "localized_name": "Glaswand mit Fenster",
-    "description": "Eine Wand mit Fenster, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Eine Wand mit Fenster, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_foundation": {
     "localized_name": "Glasfundament",
-    "description": "Ein Fundament, worauf du Wände oder Gebäude errichten kannst. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein Fundament, worauf du Wände oder Gebäude errichten kannst. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_roof": {
     "localized_name": "Glasdach",
-    "description": "Ein Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Ein Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_stair": {
     "localized_name": "Glastreppe",
-    "description": "Eine Treppe, mit der du auf Fundamente oder Dächer steigen kannst. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Eine Treppe, mit der du auf Fundamente oder Dächer steigen kannst. Ist aus hartem Glas und dadurch sehr robust."
   },
   "Glass_wall": {
     "localized_name": "Glaswand",
-    "description": "Eine Wand, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Ist aus Hartglas und dadurch sehr robust."
+    "description": "Eine Wand, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Ist aus hartem Glas und dadurch sehr robust."
   },
   "GlobalPalStorage": {
     "localized_name": "Globale Pal-Box",
@@ -758,6 +878,10 @@
   "GoalSoccer_Iron": {
     "localized_name": "Fußballtor",
     "description": "Ein dekoratives Fußballtor. Auch wenn du ein SheepBall reinbolzt, kriegst du keine EP."
+  },
+  "GoldBars": {
+    "localized_name": "Gefälschter Goldbarren",
+    "description": "Dekorative Goldbarren. Da es sich um Fälschungen handelt, haben sie keinen Geldwert."
   },
   "GuardianDogStatue": {
     "localized_name": "Yakumo-Statue",
@@ -797,11 +921,19 @@
   },
   "IceCrusher": {
     "localized_name": "Gefrierzerkleinerer",
-    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Erz. Für den Betrieb benötigt man Strom sowie einen Pal, der „Kühlung| beherrscht. Sehr effizient."
+    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Erz. Für den Betrieb benötigt man Strom sowie einen Pal, der „Kühlung“ beherrscht. Sehr effizient."
   },
   "IceHorseStatue": {
     "localized_name": "Frostallion-Statue",
     "description": "Eine dekorative Frostallion-Statue."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Frostallion-Noct-Statue",
+    "description": "Eine dekorative Frostallion-Noct-Statue."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Diagonaler Metallzaun",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Ist aus Metall und dadurch extrem solide."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Diagonale Metallwand",
@@ -844,8 +976,8 @@
     "description": "Ein Durchgang für Pals, den du auf einem Fundament errichten kannst. Ist aus Metall und dadurch extrem solide."
   },
   "Irori": {
-    "localized_name": "Fernöstliche Feuerstelle",
-    "description": "Eine dekorative fernöstliche Feuerstelle. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "localized_name": "Japanische Feuerstelle",
+    "description": "Eine dekorative japanische Feuerstelle. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "ItemBooth": {
     "localized_name": "Flohmarkt (Gegenstände)",
@@ -879,97 +1011,105 @@
     "localized_name": "Breiter Wand-Efeu",
     "description": "Eine dekorative breite Efeupflanze. Muss an einer Wand angebracht werden."
   },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Japanischer Schrägzaun",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Besticht mit japanischer Eleganz."
+  },
   "JapaneseStyle_DiagonalWall": {
-    "localized_name": "Fernöstliche diagonale Wand",
-    "description": "Eine diagonale Wand, die du auf einem dreieckigen Fundament errichten kannst, um Eindringlinge fernzuhalten. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische diagonale Wand",
+    "description": "Eine diagonale Wand, die du auf einem dreieckigen Fundament errichten kannst, um Eindringlinge fernzuhalten. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_DoorWall_01": {
-    "localized_name": "Fernöstliche Wand mit Tür A",
-    "description": "Eine Eingangstür, die du auf einem Fundament errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische Wand mit Tür A",
+    "description": "Eine Eingangstür, die du auf einem Fundament errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_DoorWall_02": {
-    "localized_name": "Fernöstliche Wand mit Tür B",
-    "description": "Eine Schiebetür aus Papier für drinnen, die du auf einem Fundament errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische Wand mit Tür B",
+    "description": "Eine Schiebetür aus Papier für drinnen, die du auf einem Fundament errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_DoorWall_03": {
-    "localized_name": "Fernöstliche Wand mit Tür C",
-    "description": "Eine Schiebetür für drinnen, die du auf einem Fundament errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische Wand mit Tür C",
+    "description": "Eine Schiebetür für drinnen, die du auf einem Fundament errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_Fence": {
-    "localized_name": "Fernöstliches Geländer",
-    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches Geländer",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_Pillar": {
-    "localized_name": "Fernöstliche Säule",
-    "description": "Eine Säule zum Abstützen von Gebäuden. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische Säule",
+    "description": "Eine Säule zum Abstützen von Gebäuden. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_PyramidRoof": {
-    "localized_name": "Fernöstliches pyramidenförmiges Dach",
-    "description": "Ein pyramidenförmiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches pyramidenförmiges Dach",
+    "description": "Ein pyramidenförmiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_SlantedRoof": {
-    "localized_name": "Fernöstliches Schrägdach",
-    "description": "Ein Schrägdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches Schrägdach",
+    "description": "Ein Schrägdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_SlopedRoofCorner": {
-    "localized_name": "Fernöstliches dreieckiges Schrägdach",
-    "description": "Ein dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches dreieckiges Schrägdach",
+    "description": "Ein dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_SlopedRoofCornerReverse": {
-    "localized_name": "Fernöstliches dreieckiges Schrägdach (umgedreht)",
-    "description": "Ein umgekehrtes dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches dreieckiges Schrägdach (umgedreht)",
+    "description": "Ein umgekehrtes dreieckiges Schrägdach, mit dem du diagonale Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_TriangleFoundation": {
-    "localized_name": "Fernöstliches dreieckiges Fundament",
-    "description": "Ein dreieckiges Fundament, worauf du Wände oder Gebäude errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches dreieckiges Fundament",
+    "description": "Ein dreieckiges Fundament, worauf du Wände oder Gebäude errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_TriangleRoof_01": {
-    "localized_name": "Fernöstliches dreieckiges Dach A",
-    "description": "Ein dreieckiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Tatami-Matten. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches dreieckiges Dach A",
+    "description": "Ein dreieckiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Tatami-Matten. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_TriangleRoof_02": {
-    "localized_name": "Fernöstliches dreieckiges Dach B",
-    "description": "Ein dreieckiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Ziegeln. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches dreieckiges Dach B",
+    "description": "Ein dreieckiges Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Ziegeln. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_TriangleStairsCorner_01": {
-    "localized_name": "Fernöstliches Eckdach",
-    "description": "Ein Eckdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches Eckdach",
+    "description": "Ein Eckdach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_TriangleWall": {
-    "localized_name": "Fernöstliche dreieckige Wand",
-    "description": "Eine dreieckige Wand, die du auf einem Fundament errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische dreieckige Wand",
+    "description": "Eine dreieckige Wand, die du auf einem Fundament errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_TriangleWallReverse": {
-    "localized_name": "Fernöstliche dreieckige Wand (umgedreht)",
-    "description": "Eine umgekehrte dreieckige Wand, die du auf einem Fundament errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische dreieckige Wand (umgedreht)",
+    "description": "Eine umgekehrte dreieckige Wand, die du auf einem Fundament errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_WallGate": {
-    "localized_name": "Fernöstlicher Durchgang für Pals",
-    "description": "Ein Durchgang für Pals, den du auf einem Fundament errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanischer Durchgang für Pals",
+    "description": "Ein Durchgang für Pals, den du auf einem Fundament errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_WindowWall": {
-    "localized_name": "Fernöstliche Wand mit Fenster",
-    "description": "Eine Wand mit Fenster, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische Wand mit Fenster",
+    "description": "Eine Wand mit Fenster, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_foundation": {
-    "localized_name": "Fernöstliches Fundament",
-    "description": "Ein Fundament, worauf du Wände oder Gebäude errichten kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches Fundament",
+    "description": "Ein Fundament, worauf du Wände oder Gebäude errichten kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_roof_01": {
-    "localized_name": "Fernöstliches Dach A",
-    "description": "Ein Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Tatami-Matten. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches Dach A",
+    "description": "Ein Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Tatami-Matten. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_roof_02": {
-    "localized_name": "Fernöstliches Dach B",
-    "description": "Ein Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Ziegeln. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanisches Dach B",
+    "description": "Ein Dach, mit dem du Wände überdachen kannst und das dir Schutz vor den Elementen bietet. Die Oberseite ist aus Ziegeln. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_stair": {
-    "localized_name": "Fernöstliche Treppe",
-    "description": "Eine Treppe, mit der du auf Fundamente oder Dächer steigen kannst. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische Treppe",
+    "description": "Eine Treppe, mit der du auf Fundamente oder Dächer steigen kannst. Besticht mit japanischer Eleganz."
   },
   "JapaneseStyle_wall_01": {
-    "localized_name": "Fernöstliche Wand",
-    "description": "Eine Wand, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Besticht mit fernöstlicher Eleganz."
+    "localized_name": "Japanische Wand",
+    "description": "Eine Wand, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Besticht mit japanischer Eleganz."
+  },
+  "JapaneseUmbrella": {
+    "localized_name": "Japanischer Schirm",
+    "description": "Ein dekorativer fernöstlicher Schirm. Passt perfekt zu Gebäuden im fernöstlichen Stil."
   },
   "JetDragonStatue": {
     "localized_name": "Jetragon-Statue",
@@ -977,11 +1117,15 @@
   },
   "Kakejiku": {
     "localized_name": "Hängebild",
-    "description": "Ein dekoratives Hängebild. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Ein dekoratives Hängebild. Passt perfekt zu Gebäuden im japanischen Stil."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Panthalus-Statue",
+    "description": "Eine dekorative Panthalus-Statue."
   },
   "Koro": {
     "localized_name": "Weihrauchbecken",
-    "description": "Ein dekoratives Weihrauchbecken. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Ein dekoratives Weihrauchbecken. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "Lab": {
     "localized_name": "Pal-Arbeitsinstitut",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Cola-Automat",
     "description": "Ein dekorativer Cola-Automat. Gegenstände lassen sich hier keine kaufen."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Korallium-Mine",
+    "description": "Eine Anlage zur Gewinnung von Korallium-Erz. Der Korallium-Erz-Abbau ist körperlich anstrengend. Überlasse die Arbeit Pals, die sich mit Bergbau auskennen."
   },
   "ManualElectricGenerator": {
     "localized_name": "Manueller Stromgenerator",
@@ -1152,7 +1300,7 @@
     "description": "Eine hochentwickelte antike Zuchtanlage mit Brutzylinder aus Elektroglas. Die Produktion und das Ausbrüten von Eiern erfolgen schnell und vollautomatisch. Zudem wird die Vererbungsrate seltener Fähigkeiten begünstigt. Die Haltung erfolgt holografisch, wodurch der Bedarf für einen großen Weidebereich entfällt."
   },
   "MultiHatchingPalEgg": {
-    "localized_name": "Große Brutmaschine",
+    "localized_name": "Großer Brutkasten",
     "description": "Ein Gerät zum Ausbrüten von Pal-Eiern. Die Temperatur wird automatisch eingestellt, sodass mehrere Eier gleichzeitig bei optimaler Temperatur ausgebrütet werden können."
   },
   "Ninja_Banner": {
@@ -1174,6 +1322,10 @@
   "OlympicCauldron": {
     "localized_name": "Olympisches Feuer",
     "description": "Kann im Lager aufgestellt werden und erhöht das Arbeitstempo beim Arbeiten mit Feuer. Mehrere aufzustellen, bringt keinen zusätzlichen Nutzen."
+  },
+  "OpenTent": {
+    "localized_name": "Zelt",
+    "description": "Ein dekoratives Zelt."
   },
   "OperatingTable": {
     "localized_name": "Pal-OP-Tisch",
@@ -1247,6 +1399,10 @@
     "localized_name": "Miliz-Standarte",
     "description": "Eine dekorative Standarte der Miliz."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Neptilius-Statue",
+    "description": "Eine dekorative Neptilius-Statue."
+  },
   "QuartzPit": {
     "localized_name": "Reinquarzmine",
     "description": "Eine Anlage zur Gewinnung von Reinquarz. Der Reinquarz-Abbau ist körperlich anstrengend. Überlasse die Arbeit Pals, die sich mit Bergbau auskennen."
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "Tisch im Laborstil",
     "description": "Ein dekorativer Schreibtisch im Laborstil."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "Futuristischer Schrägzaun",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Für Liebhaber steriler Futuristik."
   },
   "SF_DiagonalWall": {
     "localized_name": "Futuristische diagonale Wand",
@@ -1359,6 +1519,10 @@
     "localized_name": "Futuristische Wand",
     "description": "Eine Wand, die du auf einem Fundament errichten kannst, um Eindringlinge fernzuhalten. Für Liebhaber steriler Futuristik."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Paladius-Statue",
+    "description": "Eine dekorative Paladius-Statue."
+  },
   "SanityDecrease1": {
     "localized_name": "Alphawellengenerator",
     "description": "Diese Maschine generiert Alphawellen, die auf Pals eine entspannende Wirkung haben. Die GEI von Pals im Lager sinkt dadurch langsamer. Mehrere aufzustellen, bringt keinen zusätzlichen Nutzen."
@@ -1373,7 +1537,7 @@
   },
   "Seika": {
     "localized_name": "Ikebana",
-    "description": "Ein dekoratives Ikebana-Blumengesteck. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Ein dekoratives Ikebana-Blumengesteck. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "Shelf01_Iron": {
     "localized_name": "Metallregal",
@@ -1445,7 +1609,7 @@
   },
   "Shishiodoshi": {
     "localized_name": "Rehscheuche",
-    "description": "Eine dekorative Rehscheuche. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Eine dekorative Rehscheuche. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "Shrine_Lantern": {
     "localized_name": "Tempellaterne",
@@ -1516,8 +1680,8 @@
     "description": "Eine Anlage, in der müde Pals sich von ihrer Arbeit noch besser entspannen und ihre GEI schneller regenerieren können."
   },
   "Spa3": {
-    "localized_name": "Fernöstliche heiße Quelle",
-    "description": "Eine Anlage, in der müde Pals sich von ihrer Arbeit ausruhen können. Das fernöstliche Ambiente trägt zu einer noch besseren GEI-Regeneration bei."
+    "localized_name": "Japanische heiße Quelle",
+    "description": "Eine Anlage, in der müde Pals sich von ihrer Arbeit ausruhen können. Das japanische Ambiente ermöglicht eine noch bessere GEI-Regeneration."
   },
   "SphereFactory_Black_01": {
     "localized_name": "Pal-Sphären-Werkbank",
@@ -1546,6 +1710,10 @@
   "StonePit": {
     "localized_name": "Steinbruch",
     "description": "Eine Anlage zur Gewinnung von Stein. Der Stein-Abbau ist körperlich anstrengend. Überlasse die Arbeit Pals, die sich mit Bergbau auskennen."
+  },
+  "Stone_DiagonalFence": {
+    "localized_name": "Diagonaler Steinzaun",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Ist aus Stein und dadurch ziemlich robust."
   },
   "Stone_DiagonalWall": {
     "localized_name": "Diagonale Steinwand",
@@ -1696,8 +1864,8 @@
     "description": "Ein dekorativer, aufgeräumter viereckiger Tisch."
   },
   "Tansu": {
-    "localized_name": "Fernöstliche Kommode",
-    "description": "Eine fernöstliche Kommode zur Aufbewahrung von Gegenständen. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "localized_name": "Japanische Kommode",
+    "description": "Eine japanische Kommode zur Aufbewahrung von Gegenständen. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "Television01_Iron": {
     "localized_name": "Alter Fernseher",
@@ -1723,9 +1891,13 @@
     "localized_name": "Standfackel",
     "description": "Eine Lichtquelle, die dein Lager auch in dunklen Nächten erhellt. Muss von einem Feuer-Pal angefacht werden."
   },
+  "ToriiDecoration": {
+    "localized_name": "Torii",
+    "description": "Ein dekoratives japanisches Schreintor. Passt perfekt zu Gebäuden im japanischen Stil."
+  },
   "Toro": {
     "localized_name": "Steinlaterne",
-    "description": "Eine dekorative Steinlaterne. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Eine dekorative Steinlaterne. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "TowlRack01_Stone": {
     "localized_name": "Viktorianischer Handtuchhalter",
@@ -1769,19 +1941,19 @@
   },
   "TrafficSign01_Iron": {
     "localized_name": "Verkehrsschild „Keine Pals“",
-    "description": "Ein dekoratives Verkehrsschild „Keine Pals|. Heutzutage hält sich keiner mehr dran."
+    "description": "Ein dekoratives Verkehrsschild „Keine Pals“. Heutzutage hält sich keiner mehr dran."
   },
   "TrafficSign02_Iron": {
-    "localized_name": "Verkehrsschild „Vorfahrt gewähren“",
-    "description": "Ein dekoratives Verkehrsschild „Vorfahrt gewähren|. Heutzutage hält sich keiner mehr dran."
+    "localized_name": "Verkehrsschild „Stop“",
+    "description": "Ein dekoratives Verkehrsschild „Stoppschild “. Heutzutage hält sich keiner mehr dran."
   },
   "TrafficSign03_Iron": {
     "localized_name": "Verkehrsschild „Vorsicht, Eikthyrdeer“",
-    "description": "Ein dekoratives Verkehrsschild „Vorsicht, Eikthyrdeer|. Zu Zeiten der antiken Zivilisation soll es öfters zu Wildunfällen zwischen Eikthyrdeer und anderen Pals gekommen sein."
+    "description": "Ein dekoratives Verkehrsschild „Vorsicht, Eikthyrdeer“. Zu Zeiten der antiken Zivilisation soll es öfters zu Wildunfällen zwischen Eikthyrdeer und anderen Pals gekommen sein."
   },
   "TrafficSign04_Iron": {
     "localized_name": "Verkehrsschild „Vorsicht, Mammorest“",
-    "description": "Ein dekoratives Verkehrsschild „Vorsicht, Mammorest|. Zu Zeiten der antiken Zivilisation soll es öfters tödliche Unfälle mit wütenden Mammorest gegeben haben."
+    "description": "Ein dekoratives Verkehrsschild „Vorsicht, Mammorest“. Zu Zeiten der antiken Zivilisation soll es häufig vorgekommen sein, dass Menschen, die den Zorn eines Mammorest auf sich zogen, ums Leben kamen."
   },
   "TransmissionTower": {
     "localized_name": "Strommast",
@@ -1827,6 +1999,14 @@
     "localized_name": "Feierliche Wandfackel",
     "description": "Eine pompöse Fackel, deren Flamme von der Bruderschaft der ewigen Lohe verehrt wird. Dient als Lichtquelle und kann an Wänden angebracht werden. Muss von einem Feuer-Pal angefacht werden."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Waffenständer",
+    "description": "Ein Ständer zum Ausstellen von Waffen. Kann auf dem Boden oder einem Tisch platziert werden."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Hängender Waffenständer",
+    "description": "Ein Ständer zum Ausstellen von Waffen. Muss an einer Wand angebracht werden."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Waffen-Werkbank",
     "description": "Eine Werkbank zur Fertigung von Waffen und Munition. Bietet noch wenig Platz und allzu gute Waffen können hier nicht gebaut werden. Für die Arbeit benötigt man Pals, die Handwerk beherrschen."
@@ -1843,9 +2023,21 @@
     "localized_name": "Hightech-Waffenfabrik",
     "description": "Eine Werkstatt zur Fertigung von Waffen und Munition. Mithilfe modernster Maschinen läuft die Waffenfertigung jetzt blitzschnell. Für die Arbeit benötigt man Pals, die Handwerk beherrschen."
   },
+  "WellDecoration": {
+    "localized_name": "Brunnen",
+    "description": "Ein dekorativer Brunnen."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Schrein des Nachhalls (Modell)",
+    "description": "Eine dekorative Nachbildung des Gezeitenschreins. Wenn man sie berührt, geschieht nichts."
+  },
   "Wire_Fence": {
     "localized_name": "Maschendrahtzaun",
     "description": "Ein dekorativer Maschendrahtzaun."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Diagonaler Holzzaun",
+    "description": "Ein Geländer, das du auf einem Fundament oder einem Dach errichten kannst, um Absturzunfällen vorzubeugen. Ist aus Holz und nicht sonderlich stabil."
   },
   "Wood_Fence": {
     "localized_name": "Holzgeländer",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Holzbarrikade",
     "description": "Eine dekorative Holzbarrikade."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Kleines Holzboot",
+    "description": "Ein dekoratives hölzernes Boot. Kann auch auf dem Wasser gebaut werden."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Diagonale Holzwand",
@@ -1933,7 +2129,7 @@
   },
   "WorkBench": {
     "localized_name": "Primitive Werkbank",
-    "description": "Eine Primitive Werkbank zur Fertigung einfacher Gegenstände. Für die Arbeit benötigt man Pals, die Handwerk beherrschen."
+    "description": "Eine Primitive Werkbank zur Fertigung einfacher Gegenstände. Für die Arbeit benötigt man Pals, die „Handwerk“ beherrschen."
   },
   "WorkBench_SkillUnlock": {
     "localized_name": "Pal-Ausrüstungs-Werkbank",
@@ -1943,16 +2139,80 @@
     "localized_name": "Betawellengenerator",
     "description": "Diese Maschine generiert Betawellen, die auf Pals eine anregende Wirkung haben. Das Arbeitstempo von Pals im Lager wird dadurch erhöht. Mehrere aufzustellen, bringt keinen zusätzlichen Nutzen."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Große Laterne der Ruinenstadt",
+    "description": "Eine große Straßenlaterne im Stil der Ruinenstadt. Benötigt zum Leuchten Strom."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Astralym-Statue",
+    "description": "Eine dekorative Astralym-Statue."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Deckenlampe der Ruinenstadt",
+    "description": "Eine große Deckenlampe im Stil der Ruinenstadt. Benötigt zum Leuchten Strom. Kann an Decken angebracht werden."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Straßenlaterne der Ruinenstadt",
+    "description": "Eine Straßenlaterne im Stil der Ruinenstadt. Benötigt zum Leuchten Strom."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Mondherrenstatue",
     "description": "[Terraria-Collab] Eine goldglänzende Mondherr-Statue. Ein Zeichen der Stärke, errungen in einem Kampf jenseits aller Hoffnung."
   },
+  "YakushimaKnightStatue": {
+    "localized_name": "Heldenstatue",
+    "description": "[Terraria-Collab] Statue eines Helden in heiliger Rüstung."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Riesenpilz",
+    "description": "[Terraria-Collab] Ein dekorativer Riesenpilz. Von diesem Bauwerk können keine Materialien gewonnen werden."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "Böse Präsenz",
+    "description": "[Terraria-Collab] Ein Gemälde, das an der Wand angebracht werden kann."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "Durstdünen",
+    "description": "[Terraria-Collab] Ein Gemälde, das an der Wand angebracht werden kann."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "Wüstenstadt",
+    "description": "[Terraria-Collab] Ein Gemälde, das an der Wand angebracht werden kann."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "Untergrund-Belohnung",
+    "description": "[Terraria-Collab] Ein Gemälde, das an der Wand angebracht werden kann."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "Erstes Aufeinandertreffen",
+    "description": "[Terraria-Collab] Ein Gemälde, das an der Wand angebracht werden kann."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "Glücklicher kleiner Baum",
+    "description": "[Terraria-Collab] Ein Gemälde, das an der Wand angebracht werden kann."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Sonnenblume",
+    "description": "[Terraria-Collab] Eine dekorative Sonnenblume. Von diesem Bauwerk können keine Materialien gewonnen werden."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Terraria-Kunstbaum A",
+    "description": "[Terraria-Collab] Ein dekorativer künstlicher Baum. Von diesem Bauwerk können keine Materialien gewonnen werden."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Terraria-Kunstbaum B",
+    "description": "[Terraria-Collab] Ein dekorativer künstlicher Baum. Von diesem Bauwerk können keine Materialien gewonnen werden."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Terraria-Kunstbaum C",
+    "description": "[Terraria-Collab] Ein dekorativer künstlicher Baum. Von diesem Bauwerk können keine Materialien gewonnen werden."
+  },
   "Zabuton": {
     "localized_name": "Sitzkissen",
-    "description": "Ein dekoratives Sitzkissen. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Ein dekoratives Sitzkissen. Passt perfekt zu Gebäuden im japanischen Stil."
   },
   "Zaisu": {
     "localized_name": "Bodensessel",
-    "description": "Ein dekorativer Bodensessel. Passt perfekt zu Gebäuden im fernöstlichen Stil."
+    "description": "Ein dekorativer Bodensessel. Passt perfekt zu Gebäuden im japanischen Stil."
   }
 }

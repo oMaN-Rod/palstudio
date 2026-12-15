@@ -24,7 +24,7 @@
     "description": "Pozyskanie drewna i budowa stołu warsztatowego: Ta wyspa obfituje w różnorodne zasoby, takie jak drewno czy kamień. Aby prowadzić długofalowe badania przy jednoczesnym oszczędzaniu ograniczonych zasobów, należy z nich w pełni skorzystać. Na początek zajmij się drewnem. Możesz je podnieść prosto z ziemi lub pozyskać, atakując rosnące w pobliżu drzewa. Gdy znajdziesz już bezpieczne miejsce z odpowiednią ilością wolnej przestrzeni, wyznacz teren pod budowę stołu warsztatowego i ustaw go."
   },
   "Main_Capture30Pal": {
-    "localized_name": "Złap 30 dowolnych Pali.",
+    "localized_name": "Złap 30 dowolnych Pali",
     "description": "To urządzenie posiada funkcję gromadzenia informacji o Palach, zwaną Palpedią. Na każdy gatunek można zapisać dane maksymalnie dla 12 osobników. Im więcej Pali złapiesz, tym więcej dodatkowych punktów doświadczenia zdobędziesz. Na początek spróbuj złapać 30 Pali. Gdy zbierzesz zróżnicowaną drużynę, poradzisz sobie nawet z najpotężniejszymi wrogami."
   },
   "Main_CaptureDeerGround": {
@@ -37,19 +37,19 @@
   },
   "Main_CaptureSheepBall": {
     "localized_name": "Najsłabszy Pal",
-    "description": "SheepBall — wykorzystanie: SheepBall ma niską siłę bojową i łatwo go schwytać, ale jest zręczny i pomaga przy różnych pracach, które zwykle wykonują ludzie. Jako jeden z pierwszych towarzyszy przy rozbudowie bazy powinien okazać się naprawdę pomocny. Można z niego również pozyskać materiały potrzebne do codziennego życia, takie jak Wełna czy Baranina z Lamballa . Na początek warto schwytać kilka Pali tego typu, bo dzięki nim rozbudowa bazy będzie przebiegać sprawniej."
+    "description": "SheepBall – wykorzystanie: SheepBall ma niską siłę bojową i łatwo go schwytać, ale jest zręczny i pomaga przy różnych pracach, które zwykle wykonują ludzie. Jako jeden z pierwszych towarzyszy przy rozbudowie bazy powinien okazać się naprawdę pomocny. Można z niego również pozyskać materiały potrzebne do codziennego życia, takie jak Wełna czy Baranina z Lamballa. Na początek warto schwytać kilka Pali tego typu, bo dzięki nim rozbudowa bazy będzie przebiegać sprawniej."
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "Najsłabszy Pal",
-    "description": "Wyspa Palpagos to świat rządzony przez prawo silniejszego. SheepBall znajduje się na samym dole łańcucha pokarmowego i można go schwytać bez większego trudu. Jednak dzięki zręcznym łapkom SheepBall może wykonywać za ciebie wiele prac. Spróbuj złapać pięć takich Pali — będą to twoi pierwsi, całkiem użyteczni pomocnicy w rozbudowie bazy. Oprócz tego Lamball mogą dostarczyć ci surowców potrzebnych do przetrwania, takich jak Wełna czy Baranina z Lamballa . W tym brutalnym świecie przetrwa tylko ten, kto nauczy się wykorzystywać wszystko, co ma pod ręką."
+    "description": "Wyspa Palpagos to świat rządzony przez prawo silniejszego. SheepBall znajduje się na samym dole łańcucha pokarmowego i można go schwytać bez większego trudu. Jednak dzięki swoim zręcznym łapkom może wykonywać za ciebie wiele prac. Spróbuj złapać pięć takich Pali. Będą to twoi pierwsi pomocnicy w rozbudowie bazy. Oprócz tego SheepBall może też dostarczyć ci materiałów potrzebnych do przetrwania, takich jak Wełna czy Baranina z Lamballa. W tym brutalnym świecie przetrwa tylko ten, kto nauczy się wykorzystywać wszystko, co ma pod ręką."
   },
   "Main_CatchPal": {
     "localized_name": "Schwytanie Pala",
-    "description": "Pal Sfera i łapanie Pali: Ta wyspa jest domem dla ogromnej liczby nieznanych stworzeń, co zapewne już udało ci się zauważyć. Istoty te, zwane „Palami”, wyróżniają się bogatą różnorodnością cech biologicznych oraz wysoką inteligencją, a przy tym, jak się okazało, mogą bardzo pomóc w naszych badaniach. Do łapania Pali służy Pal Sfera. Nie wiadomo, na jakiej zasadzie to działa, ale schwytane Pale z reguły stają się posłuszne ludziom. Otwórz w menu ekran technologii i znajdź Pal Sfera. Następnie zdobądź potrzebny surowiec: rudę Fragment Paldium. Ten zagadkowy minerał, emitujący niebieski blask, często można znaleźć w pobliżu wody. Gdy już to zrobisz, wytwórz: Pal Sfera przy użyciu: Prymitywny stół warsztatowy , a przygotowania do łapania będą zakończone. Podczas próby schwytania warto wcześniej osłabić cel, bo mniejsza odporność zwiększa szanse powodzenia. Trzeba jednak pamiętać, że wiele Pali kontratakuje, więc dopóki twój ekwipunek nie będzie wystarczająco dobrej jakości, najlepiej wybierać małe Pale o niskiej sile bojowej."
+    "description": "Pal Sfera i łapanie Pali: Ta wyspa jest domem dla ogromnej liczby nieznanych stworzeń, co zapewne już udało ci się zauważyć. Istoty te, zwane „Palami”, wyróżniają się bogatą różnorodnością cech biologicznych oraz wysoką inteligencją, a przy tym, jak się okazało, mogą bardzo pomóc w naszych badaniach. Do łapania Pali służy Pal Sfera. Nie wiadomo, na jakiej zasadzie to działa, ale schwytane Pale z reguły stają się posłuszne ludziom. Otwórz w menu ekran technologii i znajdź Pal Sfera. Następnie zdobądź potrzebny surowiec: rudę Fragment Paldium. Ten zagadkowy minerał, emitujący niebieski blask, często można znaleźć w pobliżu wody. Gdy już to zrobisz, wytwórz: Pal Sfera przy użyciu: Prymitywny stół warsztatowy, a przygotowania do łapania będą zakończone. Podczas próby schwytania warto wcześniej osłabić cel, bo mniejsza odporność zwiększa szanse powodzenia. Trzeba jednak pamiętać, że wiele Pali kontratakuje, więc dopóki twój ekwipunek nie będzie wystarczająco dobrej jakości, najlepiej wybierać małe Pale o niskiej sile bojowej."
   },
   "Main_CollectCrystal": {
     "localized_name": "Paldium",
-    "description": "Na tej wyspie występuje rzadki minerał o nazwie Paldium, który skrywa w sobie nadprzyrodzoną moc. Podobno ma związek z tym ogromnym drzewem, które widać gdzieś daleko na horyzoncie, choć szczegóły pozostają nieznane. Ten tajemniczy minerał ma wiele zastosowań — Pal Sfera to jeden z przedmiotów, do których jego użycie jest niezbędne. Wiadomo, że Paldium można znaleźć w pobliżu wody. Przeszukuj brzegi rzek i inne tereny podmokłe — jeśli zauważysz niebiesko połyskujący kamień, uderz go kilofem. Prymitywny stół warsztatowy umożliwia stworzenia kilofa, jeśli posiadaszKamień i Drewno."
+    "description": "Na tej wyspie występuje rzadki minerał o nazwie Paldium, który skrywa w sobie nadprzyrodzoną moc. Podobno ma związek z tym ogromnym drzewem, które widać gdzieś daleko na horyzoncie, choć szczegóły pozostają nieznane. Ten tajemniczy minerał ma wiele zastosowań — Pal Sfera to jeden z przedmiotów, do których jego użycie jest niezbędne. Wiadomo, że Paldium można znaleźć w pobliżu wody. Przeszukuj brzegi rzek i inne tereny podmokłe — jeśli zauważysz niebiesko połyskujący kamień, uderz go kilofem. Prymitywny stół warsztatowy umożliwia stworzenie kilofa, jeśli posiadasz Kamień i Drewno."
   },
   "Main_CollectKeySpheres": {
     "localized_name": "Zbieranie Kluczowych Sfer",
@@ -97,7 +97,7 @@
   },
   "Main_DefeatKingWhale": {
     "localized_name": "Panthalus",
-    "description": "Aby dostać się do Drzewa Świata, potrzebne będzie wsparcie. Kluczem do dalszej drogi jest Panthalus . Najpierw trzeba udowodnić swoją siłę — wtedy Panthalus otworzy drogę dalej."
+    "description": "Aby dostać się do Drzewa Świata, potrzebne będzie wsparcie. Kluczem do dalszej drogi jest Panthalus. Najpierw trzeba udowodnić swoją siłę — wtedy Panthalus otworzy drogę dalej."
   },
   "Main_DefeatSakurajimaBoss": {
     "localized_name": "Dzisiejsza sake smakuje wybornie",
@@ -137,7 +137,7 @@
   },
   "Main_EquipClothArmor": {
     "localized_name": "Chroń się",
-    "description": "Przyroda na wyspie Palpagos bywa surowai bezlitosna. Dla ochrony przed zimnem i obrażeniami warto najpierw przygotować coś do ubrania. Odblokuj technologię: Odzież z sukna i wytwórz ją przy użyciu: Prymitywny stół warsztatowy. Do produkcji potrzebne jest Sukno , które wytwarza się z materiału takiego jak Wełna pochodząca od Pali. Rozejrzyj się za czymś puszystym!"
+    "description": "Przyroda na wyspie Palpagos bywa surowa i bezlitosna. Dla ochrony przed zimnem i obrażeniami warto najpierw przygotować coś do ubrania. Odblokuj technologię: Odzież z sukna i wytwórz ją przy użyciu: Prymitywny stół warsztatowy. Do produkcji potrzebne jest Sukno, które wytwarza się z materiału takiego jak Wełna pochodząca od Pali. Rozejrzyj się za czymś puszystym!"
   },
   "Main_GainStatus": {
     "localized_name": "Wzmocnienie statystyk",
@@ -157,7 +157,7 @@
   },
   "Main_PrepareEquipment": {
     "localized_name": "Przygotuj wyposażenie",
-    "description": "Tworzenie wyposażenia: Najpierw przy stole warsztatowym z wełny pozyskanej od Pala Lamball powstaje Sukno , a następnie Odzież z sukna . Kolejny element to Zwykła tarcza, wykorzystująca zdolność samoregeneracji Paldium. Na koniec Zwykły spadochron — pomoże ci w przemierzaniu terenu o dużych różnicach wysokości. Gdy wszystko to będzie już gotowe, dalsze badania powinny przebiegać znacznie sprawniej."
+    "description": "Tworzenie wyposażenia: Najpierw przy stole warsztatowym z wełny pozyskanej od Pala SheepBall powstaje Sukno, a następnie Odzież z sukna. Kolejny element to Zwykła tarcza, wykorzystująca zdolność samoregeneracji Paldium. Na koniec Zwykły spadochron — pomoże ci w przemierzaniu terenu o dużych różnicach wysokości. Gdy wszystko to będzie już gotowe, dalsze badania powinny przebiegać znacznie sprawniej."
   },
   "Main_RayneSyndicate": {
     "localized_name": "Syndykat Rayne",
@@ -165,7 +165,7 @@
   },
   "Main_ReachWorldTree": {
     "localized_name": "Do Drzewa Świata",
-    "description": "Udało ci się udowodnić swoją siłę i zyskać wsparcie, którym jest Panthalus. Panthalusto kluczem do Drzewa Świata . Udaj się do tam i poszukaj sposobu, by dostać się do środka."
+    "description": "Udało ci się udowodnić swoją siłę i zyskać wsparcie, którym jest Panthalus. Panthalus jest kluczem do Drzewa Świata. Udaj się tam i poszukaj sposobu, by dostać się do środka."
   },
   "Main_ReturnSmallVillage": {
     "localized_name": "Kluczowa Sfera",
@@ -189,7 +189,7 @@
   },
   "Main_TalkSkyBossAgain": {
     "localized_name": "Kataklizm",
-    "description": "Auri chce przekazać ci informacje na temat Drzewa Świata. Zanosi się na dłuższą rozmowę. Wróć do niej, gdy znajdziesz czas, ."
+    "description": "Auri chce przekazać ci informacje na temat Drzewa Świata. Zanosi się na dłuższą rozmowę. Wróć do niej, gdy znajdziesz czas."
   },
   "Main_TalkWorldTreeNPC": {
     "localized_name": "Brzemię win",
@@ -221,7 +221,7 @@
   },
   "Main_WorkerPal": {
     "localized_name": "Nakłoń Pala do pracy",
-    "description": "Pale mogą pracować razem z tobą i stać się ważnym wsparciem dla twojej bazy. Otwórz Palbox , a następnie wybierz jednego ze złapanych Pali w menu zarządzania , by przywołać go do bazy."
+    "description": "Pale mogą pracować razem z tobą i wspierać twoją bazę. Otwórz Palbox, a następnie w menu zarządzania wybierz jednego ze złapanych Pali i przydziel go do bazy."
   },
   "Main_WorldTreeAbyss": {
     "localized_name": "Zapieczętowany kataklizm",
@@ -231,9 +231,45 @@
     "localized_name": "Idealny dzień na wędkowanie",
     "description": "Jak tam? Biorą? {PalName} powinien zamieszkiwać tutejsze wody. Jeśli uda ci się jednego złowić, proszę odstąp mi jeden kąsek!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "Po wiekach zimy nadchodzi wiosna",
+    "description": "Jeden z mieszkańców Niebiańskiej Krainy Słońca poprosił cię o odnalezienie Auri."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "Władca zza krat",
+    "description": "Mieszkaniec pustyni poprosił cię, by przemówić do rozsądku uwięzionemu Marcusowi."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Dusza rozpalona na nowo",
+    "description": "Wyznawcy z Bractwa Wiecznego Płomienia poprosili cię o przywrócenie ognia w duszy Axela."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Nie uciekaj przed prawdą o sobie",
+    "description": "Mieszkaniec bambusowego gąszczu poprosił cię o odnalezienie Lily."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "W upojeniu wolnością",
+    "description": "Saya poprosiła cię o zdobycie pewnej rzeczy."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Pod ścisłą obserwacją",
+    "description": "Członek Jednostki Badań Genetycznych PAL poprosił cię o udanie się do Victora."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Prawdziwy król",
+    "description": "Jeden z mieszkańców Feybreak poprosił cię o odnalezienie Bjorna."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "Zmierzch świata",
+    "description": "Ponownie spotykasz Zenarę na plaży Wichrowej Wyspy."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Zlecenie doświadczonego łowcy Pali",
     "description": "Cóż za niezwykłe oczy... Spojrzenie bystre jak u myśliwego, naprawdę imponujące. Mam zadanie, które chciałbym powierzyć komuś o twoich umiejętnościach."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Odrodzenie",
+    "description": "Wygląda na to, że Zenara potrzebuje pomocy w zbieraniu materiałów."
   },
   "Sub_Breeder01": {
     "localized_name": "Do rozmnażania jeden krok",
@@ -272,7 +308,7 @@
     "description": "Zbierz: Twarde drewno × 10, a następnie dostarcz je zleceniodawcy."
   },
   "Sub_Farmer01": {
-    "localized_name": "Hydro-pomocnik",
+    "localized_name": "Błogosławieństwo Pala",
     "description": "Masz może Pala, który umie podlewać? Myślisz, że mógłby mi podlać tamte grządki? Niby mogę przynieść wodę z rzeki, ale mam wrażenie, że ta pochodząca od Pali, ma w sobie coś wyjątkowego. Warzywa rosną po niej jak na drożdżach. Proszę, pomóż mi!"
   },
   "Sub_Farmer02": {
@@ -423,6 +459,10 @@
     "localized_name": "Wykrywacz metali",
     "description": "I jak? Udało ci się zebrać chromit? Jeśli masz wykrywacz metalu, ułatwi ci to znalezienie ukrytych złóż na tej wyspie."
   },
+  "Sub_SkinChange": {
+    "localized_name": "Strój czyni Pala",
+    "description": "Pewna stylowa Poskramiaczka opowiedziała ci o „Urządzeniu do stylizacji Pali”."
+  },
   "Sub_StrongOldMan01": {
     "localized_name": "Uwięziony poszukiwacz przygód",
     "description": "Udało ci się uratować osobę, która wyglądała na mieszkańca wyspy przetrzymywanego w klatce, ale członkowie gangu kłusowników najwyraźniej to zauważyli i zaczęli się zbierać. Na razie trzeba ich odeprzeć i zadbać o bezpieczeństwo."
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "Przeszłość",
-    "description": "Harold, stojący u stóp Drzewa Świata, wygląda, jakby chciał ci powiedzieć coś ważnego. Czy pragnie zmierzyć się ze swoją przeszłością i wyznać winy? A może chce pozostawić po sobie ślad w czyjejś pamięci? Z wyrazu jego twarzy, naznaczonej determinacją, nie dało się nic wyczytać."
+    "description": "Harold najwyraźniej chce ci się z czegoś zwierzyć. Czy pragnie zmierzyć się ze swoją przeszłością i wyznać swoje winy? A może chce pozostawić po sobie ślad w czyjejś pamięci? Z jego twarzy, na której malowała się determinacja, nie dało się jednak wyczytać odpowiedzi."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "Ostatni bój rycerza",
     "description": "Będziesz świadkiem ich końca."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "Prawo dżungli",
+    "description": "Po tym, jak Marcus usłyszał od ciebie o Drzewie Świata i Kataklizmie, zapragnął zdobyć jeszcze większą moc."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "Sięgnąć jeszcze wyżej",
+    "description": "Po tym, jak Axel usłyszał od ciebie o Drzewie Świata i Kataklizmie, zapragnął zdobyć jeszcze większą moc."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Z tobą dam radę",
+    "description": "Po tym, jak Zoe usłyszała od ciebie o Drzewie Świata i Kataklizmie, zapragnęła zdobyć jeszcze większą moc."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "W imię danej obietnicy",
+    "description": "Po tym, jak Lily usłyszała od ciebie o Drzewie Świata i Kataklizmie, zapragnęła zdobyć jeszcze większą moc."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Położyć kres wieczności",
+    "description": "Po tym, jak Saya usłyszała od ciebie o Drzewie Świata i Kataklizmie, zapragnęła zdobyć jeszcze większą moc."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Eksperymentalne doskonalenie zdolności",
+    "description": "Aby jak najlepiej przygotować się na Kataklizm, Victor zapragnął zdobyć jeszcze większą moc."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Droga ku świtowi",
+    "description": "Zdecydowana podążać wybraną drogą, Auri pragnie zdobyć jeszcze większą moc."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "A więc ruszajmy, razem",
+    "description": "Bjorn pragnie zdobyć jeszcze większą moc, by pokonać Kataklizm."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Prośba Marcusa",
+    "description": "Wygląda na to, że Marcus potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Prośba Axela",
+    "description": "Wygląda na to, że Axel chce ponownie się z tobą zmierzyć."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Prośba Sayi",
+    "description": "Wygląda na to, że Saya potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Prośba Victora",
+    "description": "Wygląda na to, że Victor potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Prośba Auri",
+    "description": "Wygląda na to, że Auri potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Prośba Bjorna",
+    "description": "Wygląda na to, że Bjorn potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Prośba Marcusa",
+    "description": "Wygląda na to, że Marcus potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Prośba Axela",
+    "description": "Wygląda na to, że Axel chce ponownie się z tobą zmierzyć."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Prośba Lily",
+    "description": "Wygląda na to, że Lily potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Prośba Lily",
+    "description": "Wygląda na to, że Lily potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Prośba Sayi",
+    "description": "Wygląda na to, że Saya potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Prośba Victora",
+    "description": "Wygląda na to, że Victor potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Prośba Auri",
+    "description": "Wygląda na to, że Auri potrzebuje twojej pomocy."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Prośba Bjorna",
+    "description": "Wygląda na to, że Bjorn potrzebuje twojej pomocy."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Z drugiej strony Księżyca",
+    "description": "Od Poskramiacza Pali z Przylądka Rybaka otrzymujesz kolejne zlecenie badawcze. Na podstawie schematu wytwórz przedmiot Niebiańska pieczęć i złóż go w ofierze na zbudowanym w bazie obiekcie Ołtarz przywołania."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Poza wymiarami",
+    "description": "Poskramiacz Pali, któremu towarzyszyło dziwne stworzenie, poprosił cię o zbadanie wysepki, która podobno pojawiła się nagle w pobliżu Przylądka Rybaka."
   },
   "Sub_Zoe01": {
     "localized_name": "To tylko jedna wygrana",

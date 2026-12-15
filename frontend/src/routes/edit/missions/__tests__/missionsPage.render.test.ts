@@ -39,9 +39,10 @@ const MISSIONS = {
 	}
 };
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/missions.svelte', () => ({
 	missionsData: { getByKey: (key: string) => MISSIONS[key as keyof typeof MISSIONS] }
 }));
+
 
 vi.mock('$utils', async (importOriginal) => {
 	const actual = await importOriginal<Record<string, unknown>>();

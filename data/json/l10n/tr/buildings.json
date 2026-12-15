@@ -5,27 +5,27 @@
   },
   "AncientBlastFurnace": {
     "localized_name": "Antik Medeniyet Ocağı",
-    "description": "Her türlü külçeyi işleyebilen, kadim uygarlık teknolojisi uygulanmış özel bir ocak. Malzemeleri ateşin ısısıyla eritip buzun gücüyle bir kerede soğutarak döküm yapar. Çalıştırmak için Ateş Yakma ve Soğutma uygunluğu olan Pal'lar gerekir."
+    "description": "Antik Medeniyet teknolojisi kullanılarak tasarlanmış, tüm külçeleri rafine edebilen özel bir ocak. Malzemeleri ateşin ısısıyla eritip buzun gücüyle hızla soğutarak katılaştırır ve böylece rafine eder. Çalışması için yüksek seviyeli Ateş Yakma ve Soğutma iş uygunluğuna sahip Pal'lar gerekir."
   },
   "AncientCookingStove": {
     "localized_name": "Antik Medeniyet Mutfağı",
-    "description": "Mevcut yemeklerden bilinmeyen yeni tariflere kadar her şeyi yapabilen kadim uygarlık mutfağı. Ateşle ısıyı hapsedip el işçiliğiyle tamamlayarak her türlü yemeği hazırlar. Çalıştırmak için yüksek seviyeli Ateş Yakma ve El İşçiliği uygunluğu olan Pal'lar gerekir."
+    "description": "Mevcut yemeklerden bilinmeyen yeni tariflere kadar her şeyi hazırlayabilen Antik Medeniyet mutfağı. Ateşle ısıyı depolayıp el işçiliğiyle tamamlayarak her türlü yemeği hazırlar. Çalışması için yüksek seviyeli Ateş Yakma ve El İşçiliği iş uygunluğuna sahip Pal'lar gerekir."
   },
   "AncientElectricGenerator": {
     "localized_name": "Antik Medeniyet Jeneratörü",
-    "description": "Kayıp kadim teknolojinin yeniden oluşturulmasıyla geliştirilmiş, son derece yüksek verimli bir jeneratör. Muazzam miktarda elektrik üretebilir, ancak çalışırken aşırı ısınma riski taşır. Kullanımı için yüksek seviyede elektrik üretimi uygunluğuna sahip Pal’ların yanı sıra, sulama uygunluğuna sahip Pal’lar da gereklidir."
+    "description": "Kayıp antik teknoloji kullanılarak yeniden oluşturulmuş, son derece verimli bir güç jeneratörü. Muazzam miktarda elektrik üretir ancak çalışırken aşırı ısınmaya yatkındır. Çalışması için yüksek seviyeli Elektrik Üretimi iş uygunluğuna sahip Pal'ların yanı sıra, Sulama iş uygunluğuna sahip Pal'lar da gerekir."
   },
   "AncientFarmBlock": {
     "localized_name": "Antik Medeniyet Yetiştiricisi",
-    "description": "Dünya Ağacı’nın gücüyle Palpagos Adası’ndaki her türlü bitkiyi yetiştirebilen, kadim uygarlığa ait bir yetiştirme cihazı. Berry tarlasına kıyasla çok daha küçüktür ve iç mekâna da yerleştirilebilir, ancak yetiştirme süreci eskisiyle aynıdır. Çalışması için yüksek seviyede ekim, sulama ve hasat uygunluğuna sahip Pal’lar gereklidir."
+    "description": "Dünya Ağacı'nın gücüyle Palpagos Adası'ndaki her türlü bitkiyi yetiştirebilen, Antik Medeniyet'e ait bir yetiştirme cihazı. Meyve Tarlası'na kıyasla çok daha küçüktür ve iç mekâna da yerleştirilebilir, ancak yetiştirme süreci eskisiyle aynıdır. Çalışması için yüksek seviyeli Ekim, Sulama ve Hasat iş uygunluğuna sahip Pal'lar gerekir."
   },
   "AncientMultiProduct": {
     "localized_name": "Antik Medeniyet Madde Oluşturucusu",
-    "description": "Dünya Ağacı'nın gücünü kullanarak her türlü odun ve cevheri üretebilen antik medeniyet jeneratörü. İstediğiniz kaynağı seçip elde edebilirsiniz ancak madencilik verimliliği geleneksel tesislerden farklı değildir. Karmaşık yapısı nedeniyle buraya yalnızca 1 Pal atanabilir."
+    "description": "Dünya Ağacı'nın gücünü kullanarak her türlü kereste ve cevheri üretebilen, Antik Medeniyet'e ait bir üretim makinesi. Karmaşık yapısı nedeniyle yalnızca 1 Pal atanabilir."
   },
   "AncientRelicRecycler": {
     "localized_name": "Antik Medeniyet Kalıntı Dönüştürücüsü",
-    "description": "Kayıp bir medeniyetin teknolojisi devşirilerek yapılmış, antik bir madde dönüştürme cihazı. |Antik Medeniyet Kalıntıları|nda bırakılan teknolojiyi çözerek, onları yeni formlara yüceltir. Kalıntıları israf etmeden kullanmak için tasarlanmış, son derece özel bir tesistir."
+    "description": "Kayıp bir medeniyetin teknolojisi devşirilerek yapılmış, antik bir madde dönüştürme aygıtı. |Antik Medeniyet Kalıntıları|nda bırakılan teknolojiyi çözerek, onları yeni formlara yüceltir. Kalıntıları israf etmeden kullanmak için tasarlanmış, son derece özel bir tesistir."
   },
   "AncientWorkBench": {
     "localized_name": "Antik Medeniyet Tezgahı",
@@ -39,6 +39,10 @@
     "localized_name": "Antik Medeniyet Kliniği",
     "description": "Antik çağın ileri tıbbi teknolojisini günümüze taşıyan, en üst düzey sağlık tesisi. Sıradan bir klinikten çok daha yüksek bir koruma kapasitesine sahiptir. Uzman bir ilaç yapım Pal'ı görevlendirilirse, ağır çalışma koşullarına sahip üslerde bile en yüksek hijyen seviyesini korumak mümkündür."
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Antik Medeniyet Çapraz Çiti",
+    "description": "Düşmeyi önlemek için temel veya çatının üzerine inşa edilen bir çit. Antik Medeniyetin mimari tarzını yeniden canlandırır."
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "Antik Medeniyet Çapraz Duvarı",
     "description": "Davetsiz misafirleri önlemek için üçgen temel üzerine inşa edilen çapraz duvar. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
@@ -49,11 +53,11 @@
   },
   "Ancient_Fence": {
     "localized_name": "Antik Medeniyet Çiti",
-    "description": "Temel veya çatının üzerine inşa edilerek düşmeyi önleyen çit. Kadim uygarlık mimari tarzını yeniden canlandırır."
+    "description": "Düşmeyi önlemek için temel veya çatının üzerine inşa edilen bir çit. Antik Medeniyetin mimari tarzını yeniden canlandırır."
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Antik Medeniyet Pal Yatağı",
-    "description": "Yaşamı iyileştiren kadim bir kapsülün içine yumuşak kumaş serilerek yapılmış, en üst kalite Pal yatağı. Tüm Pal yatakları arasında özellikle yüksek AKL değeri yenileme oranına sahiptir ve yorgunluğu hızla giderir. Büyük Pal Yatağı ile aynı boyuttadır, böylece büyük boyutlu Pal'lar bile rahatça dinlenebilir."
+    "description": "Yaşamı iyileştiren antik bir kapsülün içine yumuşak kumaş serilerek yapılmış, Pal'lar için en üst düzey yatak. Tüm Pal yatakları arasında en yüksek iyileştirme kapasitesine sahiptir ve aynı zamanda AKL değerini de yeniler. Büyük Pal Yatağı ile aynı boyuttadır ve büyük boyutlu Pal'ların da rahatça dinlenmesini sağlar."
   },
   "Ancient_Pillars": {
     "localized_name": "Antik Medeniyet Sütunu",
@@ -72,12 +76,12 @@
     "description": "Rüzgar ve yağmurdan korunmak için çapraz duvar üzerine inşa edilen eğimli üçgen çatı. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Ancient_SlopedRoofCornerReverse": {
-    "localized_name": "Kadim Uygarlık Tarzı Eğimli Üçgen Çatı (Ters)",
-    "description": "Diyagonal duvarın üzerine inşa edilerek yağmur ve rüzgârdan korunmayı sağlayan ters eğimli üçgen bir çatı. Kadim uygarlığın mimari tarzını yansıtır."
+    "localized_name": "Antik Medeniyet Eğimli Üçgen Çatısı (Ters)",
+    "description": "Yağmur ve rüzgârı engellemek için diyagonal duvarların üzerine inşa edilen ters eğimli üçgen bir çatı. Antik Medeniyetin mimari tarzını yeniden canlandırır."
   },
   "Ancient_Spa": {
-    "localized_name": "Kadim Teknoloji Kaplıcası",
-    "description": "Palsium bileşenleri eritilmiş özel bir suyla dolu, kadim teknoloji ürünü bir kaplıca. Tüm kaplıcalar arasında en üst sınıf AKL değeri yenileme oranına sahiptir ve aynı zamanda sağlığı da yeniler. Boyutu geleneksel kaplıcalarla aynıdır; yaralı Pal'ları en üst seviyede iyileştirir."
+    "localized_name": "Antik Medeniyet Kaplıcası",
+    "description": "Paldiyum bileşenleri çözündürülmüş özel suyla dolu, Antik Teknoloji ürünü bir kaplıca. Tüm kaplıcalar arasında en üst sınıf Akıl Sağlığı Yenilenmesi oranına sahiptir ve aynı zamanda sağlığı da yeniler. Boyutu geleneksel kaplıcalarla aynıdır; yaralı Pal'ları en üst seviyede iyileştirir."
   },
   "Ancient_TriangleFoundation": {
     "localized_name": "Antik Medeniyet Üçgen Temeli",
@@ -96,7 +100,7 @@
     "description": "Temel üzerine inşa etmek için üçgen duvar. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Ancient_TriangleWallReverse": {
-    "localized_name": "Antik Medeniyet Üçgen Duvarı",
+    "localized_name": "Antik Medeniyet Üçgen Duvarı (Ters)",
     "description": "Temel üzerine inşa edilen üçgen duvar (ters). Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Ancient_WallGate": {
@@ -108,11 +112,11 @@
     "description": "Temel üzerine inşa edilerek istilacıları önlemek için pencereli duvar. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Ancient_foundation": {
-    "localized_name": "Antik Medeniyet Ocağı",
+    "localized_name": "Antik Medeniyet Temeli",
     "description": "Üzerine duvar veya tesis inşa etmek için temel. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Ancient_roof": {
-    "localized_name": "Antik Medeniyet Köşe Çatısı",
+    "localized_name": "Antik Medeniyet Çatısı",
     "description": "Duvarın üzerine inşa edilerek rüzgar ve yağmurdan korunmak için çatı. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Ancient_stair": {
@@ -120,7 +124,7 @@
     "description": "Temellerin veya çatıların altına yerleştirilerek tırmanmayı sağlayan merdiven. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Ancient_wall": {
-    "localized_name": "Antik Medeniyet Ocağı",
+    "localized_name": "Antik Medeniyet Duvarı",
     "description": "Temel üzerine inşa edilerek istilacıları önlemek için duvar. Antik medeniyetin mimari tarzını yeniden canlandırıyor."
   },
   "Andon": {
@@ -129,7 +133,7 @@
   },
   "ArcadeVideoGame": {
     "localized_name": "Atari Oyunu Makinesi",
-    "description": "Dekoratif oyuncak yakalama makinesi. Bozuktur, oynanamaz."
+    "description": "Dekoratif atari oyun makinesi. Bozuk olduğu için oynanamaz."
   },
   "Barrel01_Iron": {
     "localized_name": "Kırmızı Metal Fıçı",
@@ -149,23 +153,23 @@
   },
   "BaseCampBattleDirector": {
     "localized_name": "Alarm Zili",
-    "description": "Üsteki Pal'ları alarm durumuna sokan bir zil. Pal davranışlarını işgalci düşmanlara saldırmak veya sadece kendi seçeceğin bir işe odaklanmak olarak belirleyebilirsin."
+    "description": "Üsteki Pal'ların alarm durumunu değiştiren bir zil. İstediğin zaman Pal'ları işgalci düşmanlara karşı koyacak duruma veya tamamen işe odaklanacak duruma geçirebilirsin."
   },
   "BaseCampItemDispenser": {
     "localized_name": "Eşya Geri Alma Makinesi",
-    "description": "Üsteki tüm sandıklarda bulunan eşyalara özgürce erişmeni sağlayan bir cihaz."
+    "description": "Üsteki tüm sandıklarda bulunan eşyalara özgürce erişmeni sağlayan bir aygıt."
   },
   "BaseCampWorkHard": {
-    "localized_name": "İzleme Kürsüsü",
+    "localized_name": "Gözetleme Kulesi",
     "description": "Pal'larına bir üsteki çeşitli işlerde çalışmalarını emret. Belirli türlerden işlere izin verebilir veya bazı işleri yasaklayabilirsin."
   },
   "BaseCampWorkHard02": {
-    "localized_name": "Yüksek Kaliteli Gözlem Kulesi",
-    "description": "Malzemeleri ve yapısı gözden geçirilerek daha rafine hale getirilmiş bir gözlem kulesi. Geleneksel iş emirleri verilebildiği gibi, üsteki Pal'ların AKL değerlerinin düşmesini de zorlaştırır. Çalışma ortamı biraz iyileştiği için Pal'lar daha az memnuniyetsizlik duyacaktır."
+    "localized_name": "Yüksek Kaliteli Gözetleme Kulesi",
+    "description": "Malzemeler ve yapısı gözden geçirilerek daha rafine hale getirilmiş bir gözetleme kulesi. İş Tercihlerini Ayarla komutları verilebildiği gibi, üsteki Pal'ların Akıl Sağlığı değerlerinin düşmesini de zorlaştırır. Çalışma ortamı biraz iyileştiği için Pal'lar daha az memnuniyetsizlik duyacaktır."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Antik Medeniyet Gözetleme Kulesi",
-    "description": "Kırmızı Paldium yerleştirilmiş, antik teknolojiye dayalı bir gözlem kulesi. Hologram arayüzü ile tüm üsse talimatlar verirken, Palların Akıl Sağlığı (SAN) değerinin düşmesini engeller. Özel bir dalga boyu üssü çevreleyerek, zorlu çalışma koşullarında bile Palların zihnini sakin tutar."
+    "description": "Kırmızı Paldiyum yerleştirilmiş, Antik Teknoloji ürünü bir gözetleme kulesi. Hologram arayüzü ile tüm üsse talimatlar verirken, Pal'ların Akıl Sağlığı değerinin düşmesini engeller. Özel bir dalga boyu üssü çevreleyerek, zorlu çalışma koşullarında bile Pal'ların zihnini sakin tutar."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Palbox Kontrol Terminali",
@@ -177,19 +181,23 @@
   },
   "Believer_Banner": {
     "localized_name": "Hür Pal İttifakı Dikey Flaması",
-    "description": "Dekoratif Hür Pal İttikafı dikey flaması."
+    "description": "Dekoratif Hür Pal İttifakı dikey flaması."
   },
   "Believer_Flag": {
     "localized_name": "Hür Pal İttifakı Örgüt Bayrağı",
-    "description": "Dekoratif Hür Pal İttikafı örgüt bayrağı."
+    "description": "Dekoratif Hür Pal İttifakı örgüt bayrağı."
   },
   "Bench_Wood": {
     "localized_name": "Tahta Sıra",
     "description": "Dekoratif tahta sıra."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Necromus Heykeli",
+    "description": "Dekoratif Necromus Heykeli."
+  },
   "BlastFurnace": {
     "localized_name": "İlkel Ocak",
-    "description": "Külçe saflaştırma işlemlerine olanak tanır. Kalitesi oldukça yetersizdir ve işleme süresi uzundur. Ateş yakmak için bir Ateş Pal'ı gerekir."
+    "description": "Metal Külçe saflaştırma işlemlerine olanak tanır. Kalitesi oldukça yetersizdir ve işleme süresi uzundur. Ateş yakmak için bir Ateş Pal'ı gerekir."
   },
   "BlastFurnace2": {
     "localized_name": "Geliştirilmiş Ocak",
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "Devasa Ocak",
     "description": "Heksolit saflaştırma işlemlerine olanak tanır. Artan boyutu sayesinde birden fazla Pal eritme işlerinde birlikte çalışabilir. Ateş yakmak için bir Ateş Pal'ı gerekir."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "Şema",
+    "description": "Dekoratif Şema."
   },
   "Bonsai": {
     "localized_name": "Bonsai",
@@ -247,6 +259,14 @@
     "localized_name": "Görkemli Şamdan",
     "description": "Ebedi alevin yoldaşlarının tapındığı ateşle yakilmış heybetli şamdan. Yere yerleştirilebilen bir ışık kaynağıdır. Alev Pal’ının ateşi yakması gerekmektedir."
   },
+  "CannonDecoration": {
+    "localized_name": "Top Maketi",
+    "description": "Dekoratif Top Maketi. Mermi ateşleyemez."
+  },
+  "CartDecoration": {
+    "localized_name": "Yük Arabası",
+    "description": "Dekoratif Yük Arabası."
+  },
   "Cauldron": {
     "localized_name": "Cadı Kazanı",
     "description": "İlaç üretme hızını artırmak için üsse yerleştir. Birden fazla yerleştirmenin ilave etkisi olmaz."
@@ -273,7 +293,7 @@
   },
   "Chair02_Iron": {
     "localized_name": "Demir Sandalye",
-    "description": "Dekoratif tahta sandalye."
+    "description": "Dekoratif demir sandalye."
   },
   "Chair02_Stone": {
     "localized_name": "Antika Yeşil Tahta Sandalye",
@@ -285,7 +305,7 @@
   },
   "Clinic": {
     "localized_name": "Muayenehane",
-    "description": "Üste çalışan Palların sağlığını yönetmek için temel tıbbi tesis. İlaç yapımında uzman bir Pal görevlendirilerek, SAN değerindeki düşüş yavaşlatılabilir, hastalık ve yaralanma riski azaltılabilir. ağlayabildiği hijyenik ortamın belli bir sınırı olsa da, oyunun başlarında üs yönetimindeki hijyen kontrolünün temel taşıdır."
+    "description": "Üste çalışan Palların sağlığını yönetmek için temel tıbbi tesis. İlaç yapımında uzman bir Pal görevlendirilerek, AKL değerindeki düşüş yavaşlatılabilir, hastalık ve yaralanma riski azaltılabilir. ağlayabildiği hijyenik ortamın belli bir sınırı olsa da, oyunun başlarında üs yönetimindeki hijyen kontrolünün temel taşıdır."
   },
   "Clock01_Stone": {
     "localized_name": "Antika Sarkaçlı Saat",
@@ -304,16 +324,16 @@
     "description": "Birden fazla şemayı birleştirerek daha gelişmiş şemalar oluşturmanı sağlayan bir tesis."
   },
   "ConservationGroupBannerA": {
-    "localized_name": "Pal Koruma Derneği Bayrağı",
-    "description": "Dekorasyon amaçlı Pal Koruma Derneği bayrağı."
+    "localized_name": "Hür Pal İttifakı Bayrağı",
+    "description": "Dekorasyon amaçlı Hür Pal İttifakı bayrağı."
   },
   "ConservationGroupBannerB": {
-    "localized_name": "Pal Koruma Derneği Afişi",
-    "description": "Dekorasyon amaçlı Pal Koruma Derneği pankartı."
+    "localized_name": "Hür Pal İttifakı Afişi",
+    "description": "Dekorasyon amaçlı Hür Pal İttifakı pankartı."
   },
   "Container01_Iron": {
     "localized_name": "Konteyner",
-    "description": "Eşyaları saklamak için bir konteyner. Kadim ve zengin bir medeniyet tarafından bırakılan tasarımları taklit eder."
+    "description": "Eşyaları saklamak için bir konteyner. Antik ve zengin bir medeniyet tarafından bırakılan tasarımları taklit eder."
   },
   "CookingStove": {
     "localized_name": "Kazan",
@@ -321,11 +341,11 @@
   },
   "Cooler": {
     "localized_name": "Soğutucu",
-    "description": "Soğuk hava üfleyerek bir üssün sıcaklığını düşüren bir cihaz. Fazla serinlik sağlamaz ama sıcak ortamlara dayanabilmeye yardımcı olur. Soğutma için bir Buz Pal'ı gerekir."
+    "description": "Soğuk hava üfleyerek bir üssün sıcaklığını düşüren bir aygıt. Fazla serinlik sağlamaz ama sıcak ortamlara dayanabilmeye yardımcı olur. Soğutma için bir Buz Pal'ı gerekir."
   },
   "CoolerBox": {
     "localized_name": "Soğutucu Kutu",
-    "description": "Küçük yiyecek kasası. İçinde saklanan yiyeceklerin bozulmasını engellemek için bir Buz Pal'ı ata."
+    "description": "Küçük bir yiyecek deposu. Bir Buz Pal'ı atandığında, içindeki yiyecekler daha zor bozulur."
   },
   "CoolerPalFoodBox": {
     "localized_name": "Soğuk Yiyecek Kutusu",
@@ -345,11 +365,11 @@
   },
   "Crusher": {
     "localized_name": "Öğütücü",
-    "description": "Diğer malzemelerle takas etmek için Taş ve Odun öğüten bir tesis. Su türbinin dönmesi için Sulama özelliğine sahip bir Pal gerekir."
+    "description": "Taş ve Odun öğüterek başka malzemelere dönüştürebilen bir tesis. Su çarkını döndürmek için Sulama iş uygunluğuna sahip bir Pal gerekir."
   },
   "CrystalPit": {
     "localized_name": "Hexoquartz Madeni",
-    "description": "Heksolit Kuvarsı üretmek için bir tesis. Heksolit Kuvarsı kazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal’lere bırakın."
+    "description": "Heksolit Kuvarsı üretmek için bir tesis. Heksolit Kuvarsı kazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal'lara bırakın."
   },
   "Curtain01_Wall_Stone": {
     "localized_name": "Antika Perde",
@@ -381,7 +401,7 @@
   },
   "DefenseMachinegun_AutoTurret": {
     "localized_name": "Antik Medeniyet Tareti",
-    "description": "Roketatar sınıfı boyut ve ateş gücüne sahip, antik medeniyete ait insansız bir taret. Mühimmata veya Pal görevlendirmeye gerek duymadan, sadece elektrikle tam otomatik önleme yapar. Çok güçlü olmasının yanı sıra, çalışması için devasa miktarda elektrik gerektirir."
+    "description": "Roketatar sınıfı boyut ve ateş gücüne sahip, Antik Medeniyet'e ait insansız bir taret. Mühimmata veya Pal görevlendirmeye gerek duymadan, sadece elektrikle tam otomatik önleme yapar. Çok güçlü olmasının yanı sıra, çalışması için devasa miktarda elektrik gerektirir."
   },
   "DefenseMissile": {
     "localized_name": "Sabitlenmiş Füzeatar",
@@ -397,7 +417,7 @@
   },
   "DefenseWall_Metal": {
     "localized_name": "Metal Savunma Duvarı",
-    "description": "Düşman müdahalesini engellemek için yapılmış devasa savunma duvarı. Metalden yapılmıştır ve son derece sağlamdır."
+    "description": "Dış düşmanların içeri girmesini engellemek için yapılmış devasa bir savunma duvarı. Metalden yapıldığı için son derece sağlamdır."
   },
   "DefenseWall_Wood": {
     "localized_name": "Tahta Savunma Duvarı",
@@ -421,27 +441,31 @@
   },
   "DisplayCharacter": {
     "localized_name": "Sergileme Kafesi",
-    "description": "Yakaladığın Pal'ları izlemek için bir yapı. İçindeki Pal'lar savaşa veya üretime katılamaz ancak karınları da acıkmaz."
+    "description": "Yakaladığın Pal'ları izlemek için bir yapı. İçindeki Pal'lar savaşa veya üretime katılamaz, ancak karınları da acıkmaz."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Büyük Kartal Heykeli Maketi",
+    "description": "Dekoratif Büyük Kartal Heykeli Maketi. Hızlı seyahat için kullanılamaz."
   },
   "ElectricCooler": {
     "localized_name": "Elektrikli Soğutucu",
-    "description": "Soğuk hava üfleyerek bir üssün sıcaklığını düşüren bir cihaz. Elektrik kullanarak etrafını çok iyi soğutabilir. Soğutma için bir Buz Pal'ı gerekir."
+    "description": "Soğuk hava üfleyerek bir üssün sıcaklığını düşüren bir aygıt. Elektrik kullanarak etrafını çok iyi soğutabilir. Soğutma için bir Buz Pal'ı gerekir."
   },
   "ElectricGenerator": {
     "localized_name": "Güç Jeneratörü",
-    "description": "Elektrik Pal'larıyla çalışan bir güç jeneratörü. Elektrikli ekipmanlar bu olmadan çalışamaz."
+    "description": "Elektrik tipi Pal'ların ürettiği elektriği depolayan bir tesis. Bu tesis olmadan elektrikli yapılar çalışmaz."
   },
   "ElectricGenerator_Large": {
     "localized_name": "Büyük Güç Jeneratörü",
-    "description": "Elektrik Pal'larıyla çalışan bir güç jeneratörü. Daha büyüktür ve güç üretimi verimliliği artmıştır."
+    "description": "Elektrik tipi Pal'ların ürettiği elektriği depolayan bir tesis. Büyütülmüş ve enerji depolama verimliliği artırılmıştır."
   },
   "ElectricHatchingPalEgg": {
     "localized_name": "Elektrikli Kuluçka Makinesi",
-    "description": "Pal yumurtalarını kuluçkaya sokan bir cihaz. Elektrik olmadan çalışmaz; ancak çalıştığında, kuluçka makinesinin içi otomatik olarak olması gereken sıcaklıklarda tutulur."
+    "description": "Pal yumurtalarını kuluçkaya sokan bir aygıt. Elektrik olmadan çalışmaz; ancak çalıştığında, kuluçka makinesinin içi otomatik olarak olması gereken sıcaklıklarda tutulur."
   },
   "ElectricHeater": {
     "localized_name": "Elektrikli Isıtıcı",
-    "description": "Sıcak hava üfleyerek bir üssün sıcaklığını yükselten bir cihaz. Elektrik kullanarak etrafını çok iyi ısıtabilir. Ateş yakmak için bir Ateş Pal'ı gerekir."
+    "description": "Sıcak hava üfleyerek bir üssün sıcaklığını yükselten bir aygıt. Elektrik kullanarak etrafını çok iyi ısıtabilir. Ateş yakmak için bir Ateş Pal'ı gerekir."
   },
   "ElectricKitchen": {
     "localized_name": "Elektrikli Mutfak",
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "Pal Seferi İstasyonu",
     "description": "Pal'ların zindan gibi yerlere seferlere gönderilmesine olanak tanıyan bir tesis. Gönderilen Pal'lar dövüşlere girer ve eşyalar toplar, ardından kaynakları üsse getirir."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Işınlamalı Pal Seferi İstasyonu",
+    "description": "Pal'ları zindan gibi yerlere keşif görevlerine göndermeyi sağlayan bir tesis. Antik Medeniyet'e ait ışınlanma aygıtı kullanılarak küçültülmesi başarıldı ve elde edilen ödül miktarı da artırıldı."
   },
   "Factory_Hard_01": {
     "localized_name": "Yüksek Kaliteli Çalışma Tezgâhı",
@@ -469,11 +497,11 @@
   },
   "Factory_Hard_04": {
     "localized_name": "Gelişmiş medeniyetin iş fabrikası",
-    "description": "Eşya ve teçhizat üretmek için bir Montaj Hattı. Gelişmiş makinelerin takviyesiyle yüksek hızda küre üretimi mümkün hâle gelmiştir. Ellerini kullanabilen Pal'lar olmadan çalışmaz."
+    "description": "Eşya ve teçhizat üretmek için bir fabrika. Gelişmiş makineler sayesinde eşyalar ve teçhizat daha hızlı üretilebilir. Ellerini kullanabilen Pal'lar gerektirir."
   },
   "Factory_Money": {
     "localized_name": "Altın Para Montaj Hattı",
-    "description": "Altın Para üreten bir fabrika. Zihne yük bindiği için çalışanların SAN değeri (Akıl Sağlığı) düşer. El işçiliği yapabilen bir Pal gereklidir. Bunu inşa ederseniz, Asayiş Güçleri'nin sert baskınlarına maruz kalabilirsiniz, bu yüzden dikkatli olun."
+    "description": "Altın Para üreten bir fabrika. Zihne yük bindiği için çalışanların AKL değeri düşer. El işçiliği yapabilen bir Pal gereklidir. Bunu inşa ederseniz, Asayiş Güçleri'nin sert baskınlarına maruz kalabilirsiniz, bu yüzden dikkatli olun."
   },
   "FarmBlockV2_Berries": {
     "localized_name": "Meyve Tarlası",
@@ -533,7 +561,7 @@
   },
   "FlourMill": {
     "localized_name": "Değirmen",
-    "description": "Un üretmek için Buğday öğüten bir tesis. Su türbinin dönmesi için Sulama özelliğine sahip bir Pal gerekir."
+    "description": "Un üretmek için Buğday öğüten bir tesis. Su çarkını döndürmek için Sulama iş uygunluğuna sahip bir Pal gerekir."
   },
   "FlowerBed": {
     "localized_name": "Çiçek Tarhı",
@@ -671,9 +699,101 @@
     "localized_name": "Model Sarı Yapraklı Ağaç C",
     "description": "Dekoratif amaçlı model sarı yapraklı ağaç. Bu yapıdan materyal elde edilemez."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Sıradan Yumurta Maketi",
+    "description": "Dekoratif Maket Sıradan Yumurta. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Karanlık Yumurta Maketi",
+    "description": "Dekoratif Maket Karanlık Yumurta. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Ejderha Yumurtası Maketi",
+    "description": "Dekoratif Maket Ejderha Yumurtası. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Taşsı Yumurta Maketi",
+    "description": "Dekoratif Maket Taşsı Yumurta. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Elektrik Yumurtası Maketi",
+    "description": "Dekoratif Maket Elektrik Yumurtası. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Kavurucu Yumurta Maketi",
+    "description": "Dekoratif Maket Kavurucu Yumurta. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Donmuş Yumurta Maketi",
+    "description": "Dekoratif Maket Donmuş Yumurta. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Yemyeşil Yumurta Maketi",
+    "description": "Dekoratif Maket Yemyeşil Yumurta. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Nemli Yumurta Maketi",
+    "description": "Dekoratif Maket Nemli Yumurta. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Astralym Yumurtası Maketi",
+    "description": "Dekoratif Maket Astralym Yumurtası. Bu yapıda Pal yumurtadan çıkmaz."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Pal Küresi Maketi",
+    "description": "Dekoratif Maket Pal Küresi. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Sol-Küre Maketi",
+    "description": "Dekoratif Maket Sol-Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Kadim Küre Maketi",
+    "description": "Dekoratif Maket Kadim Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Egzotik Küre Maketi",
+    "description": "Dekoratif Maket Egzotik Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Giga Küre Maketi",
+    "description": "Dekoratif Maket Giga Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Efsanevi Küre Maketi",
+    "description": "Dekoratif Maket Efsanevi Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Ultra Küre Maketi",
+    "description": "Dekoratif Maket Ultra Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Mega Küre Maketi",
+    "description": "Dekoratif Maket Mega Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Hiper Küre Maketi",
+    "description": "Dekoratif Maket Hiper Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Nihai Küre Maketi",
+    "description": "Dekoratif Maket Nihai Küre. Bu yapıda Pal yakalanamaz."
+  },
+  "GangTent": {
+    "localized_name": "Kaçak Avcı Çetesi Çadırı",
+    "description": "Dekoratif Kaçak Avcı Çetesi Çadırı."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Çöp Poşeti",
     "description": "Dekoratif çöp poşeti."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Gaz Tankı",
+    "description": "Dekoratif Gaz Tankı. Saldırıya maruz kaldığında patlamaz."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Cam Diyagonal Çit",
+    "description": "Düşmeyi önlemek için temel veya çatının üzerine inşa edilen parmaklık. Sert camdan yapıldığı için çok sağlamdır."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Cam Diyagonal Duvar",
@@ -759,6 +879,10 @@
     "localized_name": "Futbol Kalesi",
     "description": "Dekoratif futbol kalesi. Vurduğun SheepBall içine girerse golün sayılmaz."
   },
+  "GoldBars": {
+    "localized_name": "Sahte Altın Külçe",
+    "description": "Dekoratif Altın Külçe. Sahte olduğu için maddi bir değeri yoktur."
+  },
   "GuardianDogStatue": {
     "localized_name": "Yakumo Heykeli",
     "description": "Dekoratif Yakumo heykeli."
@@ -777,10 +901,10 @@
   },
   "Heater": {
     "localized_name": "Isıtıcı",
-    "description": "Sıcak hava üfleyerek bir üssün sıcaklığını yükselten bir cihaz. Fazla sıcaklık sağlamaz ama soğuk ortamlara dayanabilmeye yardımcı olur. Ateş yakmak için bir Ateş Pal'ı gerekir."
+    "description": "Sıcak hava üfleyerek bir üssün sıcaklığını yükselten bir aygıt. Fazla sıcaklık sağlamaz ama soğuk ortamlara dayanabilmeye yardımcı olur. Ateş yakmak için bir Ateş Pal'ı gerekir."
   },
   "HugeKitchen": {
-    "localized_name": "Büyük Ölçekli Taş Fırın",
+    "localized_name": "Büyük Mutfak",
     "description": "Yemek pişirmek için gereklidir. Daha büyük olduğu için birden fazla Pal birlikte çalışarak yemek yapabilir. Ateş yakmak için bir Ateş Pal'ı gerekir."
   },
   "Hunter_Banner": {
@@ -802,6 +926,14 @@
   "IceHorseStatue": {
     "localized_name": "Buzul Heykeli",
     "description": "Dekoratif Buzul Heykeli"
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Frostallion Noct Heykeli",
+    "description": "Dekoratif Frostallion Noct Heykeli."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Metal Diyagonal Çit",
+    "description": "Düşmeyi önlemek için temel veya çatının üzerine inşa edilen parmaklık. Metalden yapıldığı için çok sağlamdır."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Metal Diyagonal Duvar",
@@ -879,6 +1011,10 @@
     "localized_name": "Yatay Duvar Sarmaşığı",
     "description": "Dekoratif yatay sarmaşık. Bir duvara yerleştirilebilir."
   },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Japon Tarzı Diyagonal Çit",
+    "description": "Düşmeyi önlemek için temel veya çatının üzerine inşa edilen parmaklık. Japon tarzı şık bir mimari ile yapılabilir."
+  },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Japon Tarzı Diyagonal Duvar",
     "description": "Üçgen temelin üzerine inşa edilerek istilacılara karşı koruma sağlamak için kullanılan diyagonal bir duvar. Japon tarzında şık yapılar inşa etmeye olanak tanır."
@@ -925,11 +1061,11 @@
   },
   "JapaneseStyle_TriangleRoof_01": {
     "localized_name": "Japon Tarzı Üçgen Çatı A",
-    "description": "Duvarların üzerine inşa edilerek yağmur ve rüzgârdan korunmak için kullanılan üçgen bir çatı. Japon tarzında şık yapılar inşa etmeye olanak tanır."
+    "description": "Duvarların üzerine inşa edilerek yağmur ve rüzgârdan korunmak için kullanılan üçgen bir çatı. Üst yüzeyi tatami ile kaplıdır. Japon tarzında şık yapılar inşa etmeye olanak tanır."
   },
   "JapaneseStyle_TriangleRoof_02": {
     "localized_name": "Japon Tarzı Üçgen Çatı B",
-    "description": "Duvarların üzerine inşa edilerek yağmur ve rüzgârdan korunmak için kullanılan üçgen bir çatı. Japon tarzında şık yapılar inşa etmeye olanak tanır."
+    "description": "Duvarların üzerine inşa edilerek yağmur ve rüzgârdan korunmak için kullanılan üçgen bir çatı. Üst yüzeyi kiremitlerle kaplıdır. Japon tarzında şık yapılar inşa etmeye olanak tanır."
   },
   "JapaneseStyle_TriangleStairsCorner_01": {
     "localized_name": "Japon Tarzı Köşe Çatı",
@@ -957,11 +1093,11 @@
   },
   "JapaneseStyle_roof_01": {
     "localized_name": "Japon Tarzı Çatı A",
-    "description": "Yağmuru ve rüzgârı uzak tutmak için duvarların üzerine inşa edilmiş bir çatı. Japon tarzı, şık mimariler tasarlayabilirsin."
+    "description": "Yağmur ve rüzgârdan korunmak için duvarların üzerine inşa edilen bir çatı. Üst yüzeyi tatami ile kaplıdır. Japon tarzında şık yapılar inşa etmeyi sağlar."
   },
   "JapaneseStyle_roof_02": {
     "localized_name": "Japon Tarzı Çatı B",
-    "description": "Yağmuru ve rüzgârı uzak tutmak için duvarların üzerine inşa edilmiş bir çatı. Japon tarzı, şık mimariler tasarlayabilirsin."
+    "description": "Yağmur ve rüzgârdan korunmak için duvarların üzerine inşa edilen bir çatı. Üst yüzeyi kiremitlerle kaplıdır. Japon tarzında şık yapılar inşa etmeyi sağlar."
   },
   "JapaneseStyle_stair": {
     "localized_name": "Japon Tarzı Merdiven",
@@ -971,6 +1107,10 @@
     "localized_name": "Japon Tarzı Duvar",
     "description": "Davetsiz misafirleri uzak tutmak için zemin üzerine inşa edilmiş duvarlar. Japon tarzı, şık mimariler tasarlayabilirsin."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Japon Şemsiyesi",
+    "description": "Dekoratif Japon şemsiyesi. Japon tarzı yapılar inşa ederken kullanın."
+  },
   "JetDragonStatue": {
     "localized_name": "Jedrun Heykeli",
     "description": "Dekoratif Jedrun Heykeli."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "Asılı Parşömen",
     "description": "Dekoratif asılı parşömen. Japon tarzı binalar için mükemmel."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Panthalus Heykeli",
+    "description": "Dekoratif Panthalus Heykeli."
   },
   "Koro": {
     "localized_name": "Tütsülük",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Kola Otomatı",
     "description": "Dekoratif kola otomatı. Eşya satın almak için kullanılamaz."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Koralum Madeni",
+    "description": "Koralum Cevheri üretmek için kullanılan bir tesis. Koralum Cevheri çıkarmak zorlu ve güç gerektiren bir iştir. Bu işi madencilikte uzmanlaşmış bir Pal'a bırak."
   },
   "ManualElectricGenerator": {
     "localized_name": "İnsan Enerjili Jeneratör",
@@ -1145,15 +1293,15 @@
   },
   "MultiElectricHatchingPalEgg": {
     "localized_name": "Büyük Ölçekli Elektrikli Kuluçka Makinesi",
-    "description": "Pal yumurtalarını kuluçkaya sokan bir cihaz. Güç kaynağı gereklidir ancak birden fazla yumurtanın en uygun sıcaklıkta aynı anda kuluçkaya girmesini sağlar."
+    "description": "Pal yumurtalarını kuluçkaya sokan bir aygıt. Güç kaynağı gereklidir ancak birden fazla yumurtanın en uygun sıcaklıkta aynı anda kuluçkaya girmesini sağlar."
   },
   "MultiElectricHatchingPalEggWithBreed": {
     "localized_name": "Antik Medeniyet Birleştiricisi",
-    "description": "Elektronik camla kaplı, antik medeniyete ait gelişmiş bir çiftleştirme tesisi. Yumurta üretiminden kuluçkaya kadar her şeyi tam otomatik ve hızlı bir şekilde yapar; ayrıca nadir becerilerin kalıtım oranını artırır. Pallar hologram kontrolüyle yönetildiği için geniş bir çiftlik alanına ihtiyaç duymaz."
+    "description": "Elektronik camla kaplı, Antik Medeniyet'e ait gelişmiş bir çiftleştirme tesisi. Yumurta üretiminden kuluçkaya kadar her şeyi tam otomatik ve hızlı bir şekilde yapar; ayrıca nadir becerilerin kalıtım oranını artırır. Pal'lar hologram kontrolüyle yönetildiği için geniş bir çiftlik alanına ihtiyaç duymaz."
   },
   "MultiHatchingPalEgg": {
     "localized_name": "Büyük Yumurta Kuluçka Makinesi",
-    "description": "Pal yumurtalarını çatlatmak için kullanılan cihaz. Otomatik olarak uygun sıcaklığa gelir ve birden fazla yumurtayı aynı anda çatlatabilir."
+    "description": "Pal yumurtalarını çatlatmak için kullanılan aygıt. Otomatik olarak uygun sıcaklığa gelir ve birden fazla yumurtayı aynı anda çatlatabilir."
   },
   "Ninja_Banner": {
     "localized_name": "Ay Goncası Dikey Flaması",
@@ -1169,15 +1317,19 @@
   },
   "OilPump02": {
     "localized_name": "Ham Petrol Çıkarıcı - Yüksek Basınçlı Model",
-    "description": "Yer altının derinliklerinden Ham Petrol pompalayıp çıkaran bir cihaz. Petrol sahası olmayan yerlerde bile Ham Petrol'ü üretebilir, ancak yalnızca üzerinde yapı bulunmayan zemine yerleştirilebilir. Ham Petrol Çıkarıcı'den çok daha fazla elektrik gücü gerektirir."
+    "description": "Yer altının derinliklerinden Ham Petrol pompalayıp çıkaran bir aygıt. Petrol sahası olmayan yerlerde bile Ham Petrol'ü üretebilir, ancak yalnızca üzerinde yapı bulunmayan zemine yerleştirilebilir. Ham Petrol Çıkarıcı'dan çok daha fazla elektrik gücü gerektirir."
   },
   "OlympicCauldron": {
     "localized_name": "Ateş Kazanı",
     "description": "Ateş yakma hızını artırmak için üsse yerleştir. Birden fazla yerleştirmenin ilave etkisi olmaz."
   },
+  "OpenTent": {
+    "localized_name": "Çadır",
+    "description": "Dekoratif Çadır."
+  },
   "OperatingTable": {
     "localized_name": "Pal Ameliyat Masası",
-    "description": "Pal üzerinde ameliyat yaparak, Pal’in cinsiyetini ve pasif yeteneklerini değiştirebileceğiniz bir tesistir."
+    "description": "Pal üzerinde ameliyat yaparak, Pal'ın cinsiyetini ve pasif yeteneklerini değiştirebileceğiniz bir tesistir."
   },
   "PalBooth": {
     "localized_name": "Bit Pazarı (Pal'lar)",
@@ -1212,7 +1364,7 @@
     "description": "Dekoratif duvar piyanosu. Çalışmıyor."
   },
   "PipeClay01_Iron": {
-    "localized_name": "Beton Boru",
+    "localized_name": "Seramik Boru",
     "description": "Dekoratif beton boru."
   },
   "Plant01_Plant": {
@@ -1247,13 +1399,17 @@
     "localized_name": "PASG Örgüt Bayrağı",
     "description": "Dekoratif PASG örgüt bayrağı."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Neptilius Heykeli",
+    "description": "Dekoratif Neptilius Heykeli."
+  },
   "QuartzPit": {
     "localized_name": "Saf Kuvars Madeni",
     "description": "Saf Kuvars üretmek için bir tesis. Saf Kuvars çıkarmak fiziksel dayanıklılık isteyen zor bir iştir. Bu işi madencilikte yetenekli Pal'lara bırak."
   },
   "Refrigerator": {
     "localized_name": "Buzdolabı",
-    "description": "Büyük yiyecek kasası. İçinde saklanan yiyeceklerin bozulmasını engellemek için bir Buz Pal'ı ata."
+    "description": "Yüksek kapasiteli bir yiyecek deposu. Bir Buz Pal'ı atandığında, içindeki yiyecekler daha zor bozulur."
   },
   "RepairBench": {
     "localized_name": "Tamir Tezgâhı",
@@ -1287,6 +1443,10 @@
     "localized_name": "Araştırma Odası Tipi Masa",
     "description": "Dekoratif araştırma odası tipi masa."
   },
+  "SF_DiagonalFence": {
+    "localized_name": "Temiz Diyagonal Çit",
+    "description": "Düşmeyi önlemek için temel veya çatının üzerine inşa edilen parmaklık. Temiz ve yakın geleceğe ait tarzda bir mimari ile yapılabilir."
+  },
   "SF_DiagonalWall": {
     "localized_name": "Fütüristik Diyagonal Duvar",
     "description": "Üçgen temelin üzerine inşa edilerek istilacılara karşı koruma sağlamak için kullanılan diyagonal bir duvar. Sade ve fütüristik tarzda yapılar inşa etmeye olanak tanır."
@@ -1313,7 +1473,7 @@
   },
   "SF_SlopedRoofCornerReverse": {
     "localized_name": "Fütüristik Eğimli Üçgen Çatı (Ters)",
-    "description": "Diyagonal duvarın üzerine inşa edilerek yağmur ve rüzgârdan korunmayı sağlayan üçgen eğimli bir çatı. Sade ve fütüristik tarzda yapılar inşa etmeye olanak tanır."
+    "description": "Diyagonal duvarın üzerine inşa edilerek yağmur ve rüzgârdan korunmayı sağlayan üçgen eğimli bir çatı (ters). Sade ve fütüristik tarzda yapılar inşa etmeye olanak tanır."
   },
   "SF_TriangleFoundation": {
     "localized_name": "Fütüristik Üçgen Temel",
@@ -1359,9 +1519,13 @@
     "localized_name": "Temiz Duvar",
     "description": "Temel üzerine inşa edilip, istilacıları engellemek için kullanılan duvar Temiz ve fütüristik bir mimari inşa etmeye olanak tanır."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Paladius Heykeli",
+    "description": "Dekoratif Paladius Heykeli."
+  },
   "SanityDecrease1": {
     "localized_name": "Alfa Dalga Jeneratörü",
-    "description": "Pal'ları rahatlatmak için alfa dalgaları üreten bir cihaz. Üsteki müttefiklerinin AKL değerlerinin düşme hızını azaltır. Bu cihazdan iki veya daha fazla yerleştirmenin ek bir etkisi olmaz."
+    "description": "Pal'ları rahatlatmak için alfa dalgaları üreten bir aygıt. Üsteki müttefiklerinin AKL değerlerinin düşme hızını azaltır. Bu aygıttan iki veya daha fazla yerleştirmenin ek bir etkisi olmaz."
   },
   "Scientist_Banner": {
     "localized_name": "PAL Genetik Araştırma Birimi Dikey Flaması",
@@ -1472,8 +1636,8 @@
     "description": "Pal Kostüm Tesisi. Pal'larına yeni bir görünüm kazandır! Oyunun içinde ve dışında kazanılan kostümler burada uygulanır!"
   },
   "SkyIslandOrePit": {
-    "localized_name": "Sorlit Kazı Alanı",
-    "description": "Güneş Taşıüretmek için bir tesis. Güneş Taşıkazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal’lere bırakın."
+    "localized_name": "Soralite Kazı Alanı",
+    "description": "Soralite üretmek için bir tesis. Soralite kazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal'lara bırakın."
   },
   "SkyIsland_Banner": {
     "localized_name": "Gök Mavisi İttifak Dikey Sancağı",
@@ -1517,7 +1681,7 @@
   },
   "Spa3": {
     "localized_name": "Japon tarzı kaplıca",
-    "description": "Yorgun Pal’ların dinlenmesi için kullanılan bir tesis. Japon tarzı rahatlatıcı bir ortam sunar ve SAN değerini iyileştirmeye olanak sağlar."
+    "description": "Yorgun Pal'ların dinlenmesi için kullanılan bir tesis. Japon tarzı rahatlatıcı bir ortam sunar ve Akıl Sağlığı değerini iyileştirmeye olanak sağlar."
   },
   "SphereFactory_Black_01": {
     "localized_name": "Küre Tezgâhı",
@@ -1546,6 +1710,10 @@
   "StonePit": {
     "localized_name": "Taş Ocağı",
     "description": "Taş üretmek için bir tesis. Taş çıkarmak büyük fiziksel dayanıklılık isteyen zor bir iştir. Bu işi madencilikte yetenekli Pal'lara bırak."
+  },
+  "Stone_DiagonalFence": {
+    "localized_name": "Taş Diyagonal Çit",
+    "description": "Düşmeyi önlemek için temel veya çatının üzerine inşa edilen parmaklık. Taştan yapıldığı için oldukça sağlamdır."
   },
   "Stone_DiagonalWall": {
     "localized_name": "Taş Diyagonal Duvar",
@@ -1701,7 +1869,7 @@
   },
   "Television01_Iron": {
     "localized_name": "Eski Televizyon",
-    "description": "Dekoratif, eski bir televizyon. Kadim bir medeniyetten kalmış. Artık sadece Pengullet görüntüleri gösteriyor."
+    "description": "Dekoratif eski bir televizyon. Antik Medeniyetten kalmadır. Artık yalnızca Pengullet'ların görüntülerini gösterir."
   },
   "Tire01_Iron": {
     "localized_name": "Lastik",
@@ -1722,6 +1890,10 @@
   "Torch": {
     "localized_name": "Sabitlenmiş Meşale",
     "description": "Bir üssü geceleri bile aydınlatabilen bir ışık kaynağı. Ateş yakmak için bir Ateş Pal'ı gerekir."
+  },
+  "ToriiDecoration": {
+    "localized_name": "Torii Kapısı",
+    "description": "Dekoratif Torii Kapısı. Japon tarzı yapılar inşa ederken kullanın."
   },
   "Toro": {
     "localized_name": "Taş Fener",
@@ -1769,19 +1941,19 @@
   },
   "TrafficSign01_Iron": {
     "localized_name": "Pal Giremez Tabelası",
-    "description": "Dekoratif Pal Giremez tabelası. Kadim zamanlarda kullanılırdı, artık bir amacı yok."
+    "description": "Dekoratif Pal Giremez tabelası. Antik zamanlarda kullanılırdı, artık bir amacı yok."
   },
   "TrafficSign02_Iron": {
     "localized_name": "Dur Tabelası",
-    "description": "Dekoratif Dur tabelası. Kadim zamanlarda kullanılırdı, artık bir amacı yok."
+    "description": "Dekoratif Dur tabelası. Antik çağlarda kullanılırdı, ancak artık işlevini yitirmiştir."
   },
   "TrafficSign03_Iron": {
     "localized_name": "Eikthyrdeer Çıkabilir Tabelası",
-    "description": "Dekoratif Eikthyrdeer Çıkabilir tabelası. Kadim zamanlarda Eikthyrdeer türü ve diğer Pal'ların çarpışması sık görülürdü."
+    "description": "Dekoratif Eikthyrdeer Çıkabilir tabelası. Antik zamanlarda Eikthyrdeer türü ve diğer Pal'ların çarpışması sık görülürdü."
   },
   "TrafficSign04_Iron": {
     "localized_name": "Mammorest Çıkabilir Tabelası",
-    "description": "Dekoratif Mammorest Çıkabilir tabelası. Kadim zamanlarda bir Mammorest'i öfkelendirenler çoğu zamanlar ölürdü."
+    "description": "Dekoratif “Mammorest'e Dikkat” tabelası. Antik Medeniyet döneminde Mammorest'i öfkelendirenlerin öldüğü olayların sıkça yaşandığı söylenir."
   },
   "TransmissionTower": {
     "localized_name": "Elektrik Direği",
@@ -1827,9 +1999,17 @@
     "localized_name": "Görkemli Duvar Meşalesi",
     "description": "Ebedi alevin yoldaşlarının tapındığı ateşle yakılmış heybetli meşale. Duvarda asilan bir ışık kaynağıdır. Alev Pal’ının ateşi yakması gerekmektedir."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Silah Sergileme Standı (Yatay)",
+    "description": "Silah Sergileme Standı. Zemine veya masanın üzerine yerleştirilebilir."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Silah Sergileme Standı (Duvara Monte)",
+    "description": "Silah Sergileme Standı. Duvara monte edilebilir."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Silah Tezgâhı",
-    "description": "Silah ve cephane üretmek için bir İlkel Tezgâh. Çalışma alanı küçük olduğu için yüksek kaliteli silahlar üretilemez. Ellerini kullanabilen Pal'lar olmadan çalışmaz."
+    "description": "Silah ve cephane üretmek için bir çalışma tezgâhı. Çalışma alanı küçük olduğu için yüksek kaliteli silahlar üretilemez. Ellerini kullanabilen Pal'lar olmadan çalışmaz."
   },
   "WeaponFactory_Dirty_02": {
     "localized_name": "Silah Montaj Hattı",
@@ -1841,11 +2021,23 @@
   },
   "WeaponFactory_Dirty_04": {
     "localized_name": "Gelişmiş medeniyetin silah üretim tesisi",
-    "description": "Silah ve cephane üretmek için bir Montaj Hattı. Gelişmiş makinelerin takviyesiyle yüksek hızda küre üretimi mümkün hâle gelmiştir. Ellerini kullanabilen Pal'lar olmadan çalışmaz."
+    "description": "Silah ve mühimmat üretmek için kullanılan bir fabrika. Gelişmiş makineler sayesinde silahlar daha hızlı üretilebilir. Ellerini kullanabilen Pal'lar gerektirir."
+  },
+  "WellDecoration": {
+    "localized_name": "Kuyu",
+    "description": "Dekoratif Kuyu."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Yankı Tapınağı Maketi",
+    "description": "Dekoratif Yankı Tapınağı Maketi. Dokunulduğunda hiçbir şey olmaz."
   },
   "Wire_Fence": {
     "localized_name": "Tel örgülü çit",
     "description": "Dekoratif tel çit."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Ahşap Diyagonal Çit",
+    "description": "Temel ve çatının üzerine inşa edilerek düşmeyi önlemek için kullanılan çit. Ahşaptan yapıldığı için kırılgandır."
   },
   "Wood_Fence": {
     "localized_name": "Ahşap Çit",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Ahşap Barikat",
     "description": "Dekorasyon amaçlı Ahşap Barikat."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Ahşap Küçük Tekne",
+    "description": "Dekoratif Ahşap Sandal. Su üzerine de inşa edilebilir."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Ahşap Diyagonal Duvar",
@@ -1941,11 +2137,75 @@
   },
   "WorkSpeedIncrease1": {
     "localized_name": "Beta Dalga Jeneratörü",
-    "description": "Pal'lara enerji vermek için beta dalgaları üreten bir cihaz. Üsteki Pal'ların çalışma hızını artırır. Bu cihazdan birden fazla yerleştirmenin ek bir etkisi olmaz."
+    "description": "Pal'lara enerji vermek için beta dalgaları üreten bir aygıt. Üsteki Pal'ların çalışma hızını artırır. Bu aygıttan birden fazla yerleştirmenin ek bir etkisi olmaz."
+  },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Harabe Şehrin Büyük Sokak Lambası",
+    "description": "Işık kaynağı olarak kullanılabilen, Terk Edilmiş Şehir'e ait büyük sokak lambası. Yanması için elektrik gerekir."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Astralym Heykeli",
+    "description": "Dekoratif Astralym Heykeli."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Harabe Şehrin Tavan Lambası",
+    "description": "Işık kaynağı olarak kullanılabilen, Terk Edilmiş Şehir'e ait tavan lambası. Yanması için elektrik gerekir. Tavana monte edilebilir."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Harabe Şehrin Sokak Lambası",
+    "description": "Işık kaynağı olarak kullanılabilen, Terk Edilmiş Şehir'e ait sokak lambası. Yanması için elektrik gerekir."
   },
   "YakushimaBoss002_Relic": {
     "localized_name": "Ay Efendisi Heykeli",
-    "description": "[Terraria İş Birliği] Altın gibi parlayanAy Efendisiheykeli Umutsuz bir savaşı aşmış olan güçlülerin simgesi."
+    "description": "[Terraria İş Birliği] Altın gibi parlayan Ay Efendisi heykeli Umutsuz bir savaşı aşmış olan güçlülerin simgesi."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Kahraman Heykeli",
+    "description": "[Terraria İş Birliği] Kutsal Zırh kuşanmış kahramanın heykeli."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Dev Mantar",
+    "description": "[Terraria İş Birliği] Dekoratif Dev Mantar. Bu yapıdan malzeme elde edilemez."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "Kötücül Varlık",
+    "description": "[Terraria İş Birliği] Duvara asılabilen tablo."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "Kupkuru Kumullar",
+    "description": "[Terraria İş Birliği] Duvara asılabilen tablo."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "Çöl Kasabası",
+    "description": "[Terraria İş Birliği] Duvara asılabilen tablo."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "Yaşamın Kanıtı",
+    "description": "[Terraria İş Birliği] Duvara asılabilen tablo."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "İlk Canavar",
+    "description": "[Terraria İş Birliği] Duvara asılabilen tablo."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "Mutlu Yaşam Ağacı",
+    "description": "[Terraria İş Birliği] Duvara asılabilen tablo."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Ayçiçeği",
+    "description": "[Terraria İş Birliği] Dekoratif Ayçiçeği. Bu yapıdan malzeme elde edilemez."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Terraria Ağacı A Maketi",
+    "description": "[Terraria İş Birliği] Dekoratif Ağaç Maketi. Bu yapıdan malzeme elde edilemez."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Terraria Ağacı B Maketi",
+    "description": "[Terraria İş Birliği] Dekoratif Ağaç Maketi. Bu yapıdan malzeme elde edilemez."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Terraria Ağacı C Maketi",
+    "description": "[Terraria İş Birliği] Dekoratif Ağaç Maketi. Bu yapıdan malzeme elde edilemez."
   },
   "Zabuton": {
     "localized_name": "Japon Tarzı Yer Minderi",

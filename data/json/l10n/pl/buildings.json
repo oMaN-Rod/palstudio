@@ -21,7 +21,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "Generator materii starożytnej cywilizacji",
-    "description": "Generator starożytnej cywilizacji wykorzystujący moc Drzewa Świata do wytwarzania wszelkiego rodzaju drewna i rud. Pozwala wybrać dowolny surowiec, ale jego wydajność nie różni się od standardowych obiektów. Ze względu na złożoną konstrukcję można przypisać do niego tylko jednego Pala."
+    "description": "Generator starożytnej cywilizacji wykorzystujący moc Drzewa Świata do wytwarzania wszelkiego rodzaju drewna i rud. Ze względu na skomplikowaną konstrukcję można przypisać do niego tylko jednego Pala."
   },
   "AncientRelicRecycler": {
     "localized_name": "Recykler reliktów starożytnej cywilizacji",
@@ -39,6 +39,10 @@
     "localized_name": "Klinika starożytnej cywilizacji",
     "description": "Najwyższej klasy placówka medyczna, odtwarzająca zaawansowane technologie medyczne starożytności we współczesnych realiach. Zapewnia ochronę znacznie przewyższającą tę oferowaną przez zwykłą klinikę. Przydzielenie do niej doświadczonego Pala biegłego w produkcji leków pozwala utrzymać najwyższy poziom higieny nawet w bazie, w której Pale wykonują wyjątkowo ciężką pracę."
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Skośny płot w stylu starożytnej cywilizacji",
+    "description": "Ogrodzenie chroniące przed upadkiem z fundamentów lub dachów. Nawiązuje do stylu architektonicznego starożytnej cywilizacji."
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "Skośna ściana w stylu starożytnej cywilizacji",
     "description": "Ściana skośna, stawiana na trójkątnym fundamencie w celu powstrzymania intruzów. Nawiązuje do stylu architektonicznego starożytnej cywilizacji."
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Łóżko dla Pala w stylu starożytnej cywilizacji",
-    "description": "Najwyższej klasy łóżko dla Pali, składające się ze starożytnej kapsuły leczniczej wyścielonej miękką tkaniną. Zapewnia największą regenerację wartości SAN spośród wszystkich dostępnych łóżek i błyskawicznie niweluje zmęczenie. Rozmiarem dorównuje dużemu łóżku dla Pali, zapewniając komfortowy wypoczynek nawet największym osobnikom."
+    "description": "Najwyższej klasy łóżko dla Pali, składające się ze starożytnej kapsuły leczniczej wyścielonej miękką tkaniną. Zapewnia jeden z najwyższych poziomów regeneracji spośród wszystkich łóżek dla Pali, a dodatkowo odnawia wartość SAN. Rozmiarem dorównuje dużemu łóżku dla Pali, zapewniając komfortowy wypoczynek nawet dużym Palom."
   },
   "Ancient_Pillars": {
     "localized_name": "Filar w stylu starożytnej cywilizacji",
@@ -185,7 +189,11 @@
   },
   "Bench_Wood": {
     "localized_name": "Drewniana ławka",
-    "description": "Drewniany dekoracyjny stół."
+    "description": "Drewniana dekoracyjna ławka."
+  },
+  "BlackCentaurStatue": {
+    "localized_name": "Posąg Necromusa",
+    "description": "Dekoracyjny posąg Necromusa."
   },
   "BlastFurnace": {
     "localized_name": "Prymitywny piec hutniczy",
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "Olbrzymi piec hutniczy",
     "description": "Umożliwia przetwarzanie: Heksolit. Wraz ze wzrostem rozmiaru, kilka Pali może współpracować przy wytapianiu. Do rozpalenia ognia potrzebny jest Pal typu ognistego."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "Schemat",
+    "description": "Dekoracyjny schemat."
   },
   "Bonsai": {
     "localized_name": "Bonsai",
@@ -247,6 +259,14 @@
     "localized_name": "Ozdobny świecznik",
     "description": "Okazały świecznik płonąca ogniem czczonym przez wyznawców Bractwa Wiecznego Płomienia. Źródło światła, które można ustawić na podłodze. Do jego zapalenia potrzebny jest Pal typu ognistego."
   },
+  "CannonDecoration": {
+    "localized_name": "Model armaty",
+    "description": "Dekoracyjny model armaty. Nie można z niej strzelać."
+  },
+  "CartDecoration": {
+    "localized_name": "Wóz",
+    "description": "Dekoracyjny wóz."
+  },
   "Cauldron": {
     "localized_name": "Kocioł czarownicy",
     "description": "Umieść go w bazie, aby zwiększyć szybkość wytwarzania lekarstw. Umieszczenie więcej niż jednego nie zwiększa efektu."
@@ -273,7 +293,7 @@
   },
   "Chair02_Iron": {
     "localized_name": "Żelazne krzesło",
-    "description": "Drewniane dekoracyjne krzesło."
+    "description": "Żelazne dekoracyjne krzesło."
   },
   "Chair02_Stone": {
     "localized_name": "Zielone antyczne drewniane krzesło",
@@ -423,6 +443,10 @@
     "localized_name": "Klatka wystawowa",
     "description": "Klatka do obserwacji schwytanych Pali. Pale znajdujące się w środku nie mogą brać udziału w walce ani produkcji, ale nie odczuwają głodu."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Model Posągu Wielkiego Orła",
+    "description": "Dekoracyjna replika Posągu Wielkiego Orła. Nie umożliwia szybkiej podróży."
+  },
   "ElectricCooler": {
     "localized_name": "Elektryczna chłodziarka",
     "description": "Urządzenie wydmuchujące chłodne powietrze, obniżające temperaturę w bazie. Dzięki zasilaniu elektrycznemu potrafi naprawdę skutecznie schłodzić pomieszczenie. Do chłodzenia potrzebny jest Pal typu lodowego."
@@ -433,7 +457,7 @@
   },
   "ElectricGenerator_Large": {
     "localized_name": "Duży generator prądu",
-    "description": "Generator prądu zasilany przez Pale typu elektrycznego. Większy i bardziej wydajny w wytwarzaniu energii."
+    "description": "Obiekt służący do magazynowania energii elektrycznej wytworzonej przez Pale typu elektrycznego. Jest większy i zapewnia wydajniejsze magazynowanie energii."
   },
   "ElectricHatchingPalEgg": {
     "localized_name": "Elektryczny inkubator jaj",
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "Stacja ekspedycyjna Pali",
     "description": "Obiekt, dzięki któremu możesz wysyłać Pale na wyprawy, na przykład do lochów. W trakcie misji walczą, zbierają przedmioty i przynoszą zasoby z powrotem do baz."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Teleportacyjna stacja ekspedycyjna Pali",
+    "description": "Obiekt, dzięki któremu możesz wysyłać Pale na wyprawy, na przykład do lochów. Dzięki wykorzystaniu urządzenia teleportacyjnego starożytnej cywilizacji udało się zmniejszyć jego rozmiary i zwiększyć liczbę zdobywanych nagród."
   },
   "Factory_Hard_01": {
     "localized_name": "Warsztat wysokiej jakości",
@@ -671,9 +699,101 @@
     "localized_name": "Model żółtego drzewa C",
     "description": "Ozdobny model drzewa o żółtych liściach. Z tego obiektu nie można pozyskać materiałów."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Model zwykłego jaja",
+    "description": "Zwykłe jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Model mrocznego jaja",
+    "description": "Mroczne jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Model smoczego jaja",
+    "description": "Smocze jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Model kamiennego jaja",
+    "description": "Kamienne jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Model elektrycznego jaja",
+    "description": "Elektryczne jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Model ognistego jaja",
+    "description": "Ogniste jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Model lodowego jaja",
+    "description": "Lodowe jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Model roślinnego jaja",
+    "description": "Roślinne jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Model wilgotnego jaja",
+    "description": "Wilgotne jajo w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Model jaja Astralyma",
+    "description": "Jajo Astralyma w postaci dekoracyjnego modelu. Nie wykluje się z niego żaden Pal."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Model Pal-Sfery",
+    "description": "Pal Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Model Solsfery",
+    "description": "Solsfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Model Starożytnej Sfery",
+    "description": "Starożytna Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Model Egzotycznej Sfery",
+    "description": "Egzotyczna Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Model Giga Sfery",
+    "description": "Giga Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Model Legendarnej Sfery",
+    "description": "Legendarna Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Model Ultra Sfery",
+    "description": "Ultra Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Model Mega Sfery",
+    "description": "Mega Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Model Hiper Sfery",
+    "description": "Hiper Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Model Ostatecznej Sfery",
+    "description": "Ostateczna Sfera w postaci dekoracyjnego modelu. Nie można za jego pomocą łapać Pali."
+  },
+  "GangTent": {
+    "localized_name": "Namiot Syndykatu",
+    "description": "Dekoracyjny namiot Syndykatu."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Worek na śmieci",
     "description": "Dekoracyjny worek na śmieci."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Zbiornik z gazem",
+    "description": "Dekoracyjny zbiornik z gazem. Nie eksploduje po trafieniu."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Szklany skośny płot",
+    "description": "Ogrodzenie chroniące przed upadkiem z fundamentów lub dachów. Wykonane ze szkła przemysłowego, jest bardzo wytrzymałe."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Szklana skośna ściana",
@@ -759,6 +879,10 @@
     "localized_name": "Bramka piłkarska",
     "description": "Dekoracyjna bramka piłkarska. Wkopanie do niej Pala takiego jak SheepBall nie da ci żadnych punktów."
   },
+  "GoldBars": {
+    "localized_name": "Atrapa sztabek złota",
+    "description": "Dekoracyjne sztabki złota. To atrapy, więc nie mają żadnej wartości pieniężnej."
+  },
   "GuardianDogStatue": {
     "localized_name": "Posąg Yakumo",
     "description": "Dekoracyjny Posąg Yakumo"
@@ -780,7 +904,7 @@
     "description": "Urządzenie wydmuchujące ciepłe powietrze, podnoszące temperaturę w bazie. Nie zapewnia dużego ciepła, ale pomaga przetrwać umiarkowanie zimne warunki. Do rozpalenia ognia potrzebny jest Pal typu ognistego."
   },
   "HugeKitchen": {
-    "localized_name": "Duży piec kamienny",
+    "localized_name": "Duża kuchnia",
     "description": "Niezbędny do przygotowywania jedzenia. Dzięki większym rozmiarom kilka Pali może współpracować przy gotowaniu. Do rozpalenia ognia potrzebny jest Pal typu ognistego."
   },
   "Hunter_Banner": {
@@ -802,6 +926,14 @@
   "IceHorseStatue": {
     "localized_name": "Posąg Frostalliona",
     "description": "Ozdobny posąg Frostalliona."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Posąg Frostalliona Noct",
+    "description": "Dekoracyjny posąg Frostalliona Noct."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Metalowy skośny płot",
+    "description": "Ogrodzenie chroniące przed upadkiem z fundamentów lub dachów. Wykonane z metalu, jest niezwykle wytrzymałe."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Metalowa skośna ściana",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "Poziomy bluszcz ścienny",
     "description": "Dekoracyjny bluszcz poziomy. Można go umieścić na ścianie."
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Skośny plot w stylu japońskim",
+    "description": "Ogrodzenie chroniące przed upadkiem z fundamentów lub dachów. Umożliwia tworzenie gustownej architektury w stylu japońskim."
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Skośna ściana w stylu japońskim",
@@ -971,6 +1107,10 @@
     "localized_name": "Ściana w stylu japońskim",
     "description": "Ściany stawiane na fundamentach w celu powstrzymania intruzów. Umożliwiają tworzenie gustownej architektury w stylu japońskim."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Japoński parasol",
+    "description": "Dekoracyjny japoński parasol. Doskonale pasuje do budowli w japońskim stylu."
+  },
   "JetDragonStatue": {
     "localized_name": "Posąg Jetragona",
     "description": "Ozdobny posąg Jetragona."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "Zwój ścienny",
     "description": "Dekoracyjny zwój ścienny. Doskonale pasuje do budowli w japońskim stylu."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Posąg Panthalusa",
+    "description": "Dekoracyjny posąg Panthalusa."
   },
   "Koro": {
     "localized_name": "Kadzielnica",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Automat z colą",
     "description": "Dekoracyjny automat z colą. Nie można w nim kupować przedmiotów."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Kopalnia koralu",
+    "description": "Obiekt do pozyskiwania surowca Ruda koralowa. Jego wydobycie jest trudne i wymaga dużej siły. Powierz to zadanie Palowi specjalizującemu się w wydobyciu."
   },
   "ManualElectricGenerator": {
     "localized_name": "Generator napędzany siłą ludzką",
@@ -1175,6 +1323,10 @@
     "localized_name": "Palenisko",
     "description": "Umieść je w bazie, aby zwiększyć szybkość rozpalania ognia. Umieszczenie więcej niż jednego nie zwiększa efektu."
   },
+  "OpenTent": {
+    "localized_name": "Namiot",
+    "description": "Dekoracyjny namiot."
+  },
   "OperatingTable": {
     "localized_name": "Stół operacyjny dla Pali",
     "description": "Placówka, w której przeprowadza się operację na Palach, aby zmienić ich płeć lub umiejętności pasywne."
@@ -1247,6 +1399,10 @@
     "localized_name": "Flaga drużyny SOWP",
     "description": "Dekoracyjna flaga drużyny SOWP."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Posąg Neptiliusa",
+    "description": "Dekoracyjny posąg Neptiliusa."
+  },
   "QuartzPit": {
     "localized_name": "Kopalnia czystego kwarcu",
     "description": "Obiekt, z pomocą którego pozyskuje się Czysty kwarc. Wydobycie surowca Czysty kwarc to ciężka praca wymagająca wytrzymałości fizycznej. Zleć to zadanie Palom wyspecjalizowanym w górnictwie."
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "Biurko w stylu laboratoryjnym",
     "description": "Dekoracyjne biurko w stylu laboratoryjnym."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "Minimalistyczny skośny płot",
+    "description": "Ogrodzenie chroniące przed upadkiem z fundamentów lub dachów. Umożliwia tworzenie minimalistycznych, nowoczesnych konstrukcji."
   },
   "SF_DiagonalWall": {
     "localized_name": "Minimalistyczna skośna ściana",
@@ -1358,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "Minimalistyczna ściana",
     "description": "Ściany stawiane na fundamentach w celu powstrzymania intruzów. Umożliwiają tworzenie minimalistycznych, nowoczesnych konstrukcji."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Posąg Paladiusa",
+    "description": "Dekoracyjny posąg Paladiusa."
   },
   "SanityDecrease1": {
     "localized_name": "Generator fal alfa",
@@ -1547,6 +1711,10 @@
     "localized_name": "Kamieniołom",
     "description": "Obiekt, z pomocą którego pozyskuje się Kamień. Wydobycie surowca Kamień to wymagające zajęcie, które wymaga dużej wytrzymałości fizycznej. Zleć to zadanie Palom wyspecjalizowanym w górnictwie."
   },
+  "Stone_DiagonalFence": {
+    "localized_name": "Kamienny skośny płot",
+    "description": "Ogrodzenie chroniące przed upadkiem z fundamentów lub dachów. Wykonane z kamienia, są dość wytrzymałe."
+  },
   "Stone_DiagonalWall": {
     "localized_name": "Kamienna skośna ściana",
     "description": "Ściana skośna, stawiana na trójkątnym fundamencie w celu powstrzymania intruzów. Wykonana z kamienia, jest dość wytrzymała."
@@ -1723,6 +1891,10 @@
     "localized_name": "Pochodnia na stojaku",
     "description": "Źródło światła, które oświetla bazę nawet nocą. Do rozpalenia ognia potrzebny jest Pal typu ognistego."
   },
+  "ToriiDecoration": {
+    "localized_name": "Brama torii",
+    "description": "Dekoracyjna brama torii. Doskonale pasuje do budowli w japońskim stylu."
+  },
   "Toro": {
     "localized_name": "Kamienna latarnia",
     "description": "Dekoracyjna latarnia kamienna. Doskonale pasuje do budowli w japońskim stylu."
@@ -1827,6 +1999,14 @@
     "localized_name": "Ozdobna pochodnia ścienna",
     "description": "Okazała pochodnia płonąca ogniem czczonym przez wyznawców Bractwa Wiecznego Płomienia. Źródło światła, które można zamontować na ścianie. Do jej zapalenia potrzebny jest Pal typu ognistego."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Uchwyt na broń (poziomy)",
+    "description": "Uchwyt do eksponowania broni. Można go ustawić na podłodze lub stole."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Uchwyt na broń (ścienny)",
+    "description": "Uchwyt do eksponowania broni. Można go zamontować na ścianie."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Stół do wytwarzania broni",
     "description": "Prymitywny stół warsztatowy do wytwarzania broni i amunicji. Niewielka przestrzeń robocza uniemożliwia produkcję broni wysokiej jakości. Produkcja wymaga Pali potrafiących pracować rękami."
@@ -1843,9 +2023,21 @@
     "localized_name": "Zbrojownia zaawansowanej cywilizacji",
     "description": "Linia produkcyjna do wytwarzania broni i amunicji. Dzięki zastosowaniu zaawansowanej technologii możliwe jest bardzo szybkie ich wykonanie. Produkcja wymaga Pali potrafiących pracować rękami."
   },
+  "WellDecoration": {
+    "localized_name": "Studnia",
+    "description": "Dekoracyjna studnia."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Model ołtarzyka rezonansu",
+    "description": "Dekoracyjny model ołtarzyka rezonansu. Dotknięcie go nie wywołuje żadnego efektu."
+  },
   "Wire_Fence": {
     "localized_name": "Ogrodzenie z drutem",
     "description": "Dekoracyjne ogrodzenie z drutu."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Drewniany skośny płot",
+    "description": "Ogrodzenie chroniące przed upadkiem z fundamentów lub dachów. Wykonane z drewna, łatwo się niszczy."
   },
   "Wood_Fence": {
     "localized_name": "Drewniany płot",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Drewniana barykada",
     "description": "Dekoracyjna drewniana barykada."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Mała drewniana łódź",
+    "description": "Mała dekoracyjna łódź drewniana. Można ją postawić również na wodzie."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Drewniana skośna ściana",
@@ -1943,9 +2139,73 @@
     "localized_name": "Generator fal beta",
     "description": "Urządzenie emitujące fale beta, które pobudzają Pale. Zwiększa szybkość pracy Pali w bazie. Umieszczenie więcej niż jednego nie zwiększa efektu."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Duża latarnia zrujnowanego miasta",
+    "description": "Duża latarnia uliczna ze zrujnowanego miasta zapewniająca oświetlenie. Do działania wymaga energii elektrycznej."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Posąg Astralyma",
+    "description": "Dekoracyjny posąg Astralyma."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Lampa sufitowa zrujnowanego miasta",
+    "description": "Lampa sufitowa ze zrujnowanego miasta zapewniająca oświetlenie. Do działania wymaga energii elektrycznej. Można ją zamontować na suficie."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Latarnia zrujnowanego miasta",
+    "description": "Latarnia uliczna ze zrujnowanego miasta zapewniająca oświetlenie. Do działania wymaga energii elektrycznej."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Posąg Księżycowego Władcy",
     "description": "[Tides of Terraria] Złoty posąg przedstawiający Księżycowy Władca. Dowód siły po odniesieniu zwycięstwa w beznadziejnej walce."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Posąg bohatera",
+    "description": "[Tides of Terraria] Posąg bohatera odzianego w świętą zbroję."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Gigantyczny grzyb",
+    "description": "[Tides of Terraria] Dekoracyjny gigantyczny grzyb. Z tego obiektu nie można pozyskiwać materiałów."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "„Złowroga istota”",
+    "description": "[Tides of Terraria] Obraz, który można powiesić na ścianie."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "„Wyschnięte wydmy”",
+    "description": "[Tides of Terraria] Obraz, który można powiesić na ścianie."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "„Miasto na pustyni”",
+    "description": "[Tides of Terraria] Obraz, który można powiesić na ścianie."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "„Świadectwo życia”",
+    "description": "[Tides of Terraria] Obraz, który można powiesić na ścianie."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "„Pierwszy potwór”",
+    "description": "[Tides of Terraria] Obraz, który można powiesić na ścianie."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "„Drzewo szczęśliwego życia”",
+    "description": "[Tides of Terraria] Obraz, który można powiesić na ścianie."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Słonecznik",
+    "description": "[Tides of Terraria] Dekoracyjny słonecznik. Z tego obiektu nie można pozyskać materiałów."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Model drzewa z Terrarii A",
+    "description": "[Tides of Terraria] Dekoracyjny model drzewa. Z tego obiektu nie można pozyskiwać materiałów."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Model drzewa z Terrarii B",
+    "description": "[Tides of Terraria] Dekoracyjny model drzewa. Z tego obiektu nie można pozyskiwać materiałów."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Model drzewa z Terrarii C",
+    "description": "[Tides of Terraria] Dekoracyjny model drzewa. Z tego obiektu nie można pozyskiwać materiałów."
   },
   "Zabuton": {
     "localized_name": "Japońska poduszka do siedzenia",

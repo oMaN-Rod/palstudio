@@ -1,4 +1,27 @@
 {
+  "DroppedCharacter": {
+    "parts": [
+      {
+        "mesh": "SK_Weapon_PalSphere_001_1e0546",
+        "loc": [
+          0.0,
+          0.0,
+          55.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
   "BlastFurnace": {
     "parts": [
       {
@@ -155,6 +178,88 @@
           1,
           1,
           1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock_PV": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0001": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          40.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          40.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          40.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.4,
+          0.4,
+          0.4
         ]
       }
     ],
@@ -473,6 +578,596 @@
           1.75,
           1.75,
           1.75
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0007": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "rot": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "rot": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "rot": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0008": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          1.4814814
+        ],
+        "rot": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -6.6666613
+        ],
+        "rot": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          62.22222
+        ],
+        "rot": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0000001,
+          1.0000001
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0009": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8000001,
+          0.8000001
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0000001,
+          1.0000001
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0010": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_Cliff_40ac28",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_Cliff_40ac28",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8000001,
+          0.8000001
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_Cliff_40ac28",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0000001,
+          1.0000001
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0011": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_CliffBent_1d200c",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_CliffBent_1d200c",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8000001,
+          0.8000001
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_CliffBent_1d200c",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0000001,
+          1.0000001
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0012": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_var1_adb022",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_var1_adb022",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8000001,
+          0.8000001
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_Rock_MineableRocks_GroundRevealRock_var1_adb022",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0000001,
+          1.0000001
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0013": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.45,
+          0.45000005,
+          0.45000005
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.4,
+          0.40000007,
+          0.40000007
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.50000006,
+          0.50000006
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0014": {
+    "parts": [
+      {
+        "mesh": "S_Nordic_Beach_Boulder_vb1mcicfa_lod3_Var1_459a14",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      {
+        "mesh": "S_Nordic_Beach_Boulder_vb1mcicfa_lod3_Var1_459a14",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.5,
+          1.5000001,
+          1.5000001
+        ]
+      },
+      {
+        "mesh": "S_Nordic_Beach_Boulder_vb1mcicfa_lod3_Var1_459a14",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          3.0,
+          3.0000002,
+          3.0000002
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0015": {
+    "parts": [
+      {
+        "mesh": "S_Nordic_Beach_Rock_Formation_uktkfdg_lod3_Var1_0757dc",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          3.0,
+          2.9999998,
+          2.9999998
+        ]
+      },
+      {
+        "mesh": "S_Nordic_Beach_Rock_Formation_uktkfdg_lod3_Var1_0757dc",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.0,
+          2.0000002,
+          2.0000002
+        ]
+      },
+      {
+        "mesh": "S_Nordic_Beach_Rock_Formation_uktkfdg_lod3_Var1_0757dc",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          4.0,
+          4.000001,
+          4.000001
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DamagableRock0016": {
+    "parts": [
+      {
+        "mesh": "S_Nordic_Beach_Rock_Formation_vehkdeodb_lod3_Var1_860dae",
+        "loc": [
+          -1.0773276e-14,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      },
+      {
+        "mesh": "S_Nordic_Beach_Rock_Formation_vehkdeodb_lod3_Var1_860dae",
+        "loc": [
+          -1.2582528e-14,
+          0.0,
+          -20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          1.2000002,
+          1.2000002
+        ]
+      },
+      {
+        "mesh": "S_Nordic_Beach_Rock_Formation_vehkdeodb_lod3_Var1_860dae",
+        "loc": [
+          2.7138785e-15,
+          0.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.0,
+          2.0000002,
+          2.0000002
         ]
       }
     ],
@@ -900,6 +1595,52 @@
     ],
     "material": "None"
   },
+  "FastTravelPoint": {
+    "parts": [
+      {
+        "mesh": "SM_FastTravelStatue_61071e",
+        "loc": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "HighTechKitchen": {
+    "parts": [
+      {
+        "mesh": "SM_CookinPot_8e9615",
+        "loc": [
+          0.0,
+          0.0,
+          69.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    ],
+    "material": "None"
+  },
   "ItemChest": {
     "parts": [
       {
@@ -1174,6 +1915,24 @@
   "PalBoxV2": {
     "parts": [
       {
+        "mesh": "PalSphereLight_2a0045",
+        "loc": [
+          17.704468,
+          3.8448468e-07,
+          97.536316
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.5,
+          2.5,
+          2.5
+        ]
+      },
+      {
         "mesh": "SM_PalBox_a094c8",
         "loc": [
           0,
@@ -1196,6 +1955,78 @@
   },
   "DisplayCharacter": {
     "parts": [
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          0.0,
+          400.0,
+          352.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          9.0,
+          0.06,
+          7.0
+        ]
+      },
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          -450.0,
+          1e-06,
+          352.0
+        ],
+        "rot": [
+          0.0,
+          89.999985,
+          0.0
+        ],
+        "scale": [
+          8.0,
+          0.06,
+          7.0
+        ]
+      },
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          0.0,
+          -400.0,
+          352.0
+        ],
+        "rot": [
+          0.0,
+          -179.99997,
+          0.0
+        ],
+        "scale": [
+          9.0,
+          0.06,
+          7.0
+        ]
+      },
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          450.0,
+          0.0,
+          352.0
+        ],
+        "rot": [
+          0.0,
+          -89.999985,
+          0.0
+        ],
+        "scale": [
+          8.0,
+          0.06,
+          7.0
+        ]
+      },
       {
         "mesh": "SM_PalBox_Pillar_3f83ef",
         "loc": [
@@ -1271,10 +2102,171 @@
     ],
     "material": "Stone"
   },
+  "PickupItem_Flint": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_stone_nakano_test_03_666012",
+        "loc": [
+          0.0,
+          0.313933,
+          -10.009865
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "PickupItem_Log": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_tree_Pine_Ground_Twig_01_RealBiomes_4c9a8e",
+        "loc": [
+          0.0,
+          0.313933,
+          -0.009865
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      }
+    ],
+    "material": "None"
+  },
   "PickupItem_RedBerry": {
     "parts": [
       {
         "mesh": "SM_BerryBushB_0e6987",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "PickupItem_Stone": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_stone_nakano_test_03_666012",
+        "loc": [
+          0.0,
+          0.313933,
+          -10.009865
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "PickupItem_Potato": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_props_FarmCrops_potato_03_981795",
+        "loc": [
+          0.0,
+          0.313933,
+          -0.009865
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "PickupItem_NightStone": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_stone_nakano_test_03_666012",
+        "loc": [
+          1.3455073e-07,
+          0.313933,
+          -50.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "PickupItem_YakushimaMushroom_02": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b02_Mushroom_LargeA_Gradation_Orange_19c4ca",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "PickupItem_YakushimaMushroom_03": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_flower_Mushroom_Cluster_01_NordicConiferBiome_cacb25",
         "loc": [
           0,
           0,
@@ -1339,6 +2331,29 @@
       }
     ],
     "material": "Wood"
+  },
+  "ShippingItemBox": {
+    "parts": [
+      {
+        "mesh": "SM_market_tent_02_9ee9b0",
+        "loc": [
+          60.0,
+          15.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.4
+        ]
+      }
+    ],
+    "material": "None"
   },
   "SphereFactory_Black_02": {
     "parts": [
@@ -1463,6 +2478,173 @@
     ],
     "material": "Stone"
   },
+  "Stonehouse1": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_grass_Lodenfel_Brick_Column_06_34bc68",
+        "loc": [
+          24.0,
+          693.0,
+          -115.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7125,
+          0.7125,
+          0.7125
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_grass_Lodenfel_Brick_Column_06_34bc68",
+        "loc": [
+          1354.0,
+          -17.0,
+          -115.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7125,
+          0.7125,
+          0.7125
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_grass_Lodenfel_Brick_Column_06_34bc68",
+        "loc": [
+          1354.0,
+          693.0,
+          -115.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7125,
+          0.7125,
+          0.7125
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00_grass_Lodenfel_Brick_Column_06_34bc68",
+        "loc": [
+          24.0,
+          -17.0,
+          -115.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7125,
+          0.7125,
+          0.7125
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00grass_Lodenfel_Floor_01_0bffd0",
+        "loc": [
+          1051.6666,
+          337.0,
+          40.0
+        ],
+        "rot": [
+          -0.0,
+          -180.0,
+          0.0
+        ],
+        "scale": [
+          1.8125,
+          2.0575,
+          1.2175
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00grass_Lodenfel_Floor_01_0bffd0",
+        "loc": [
+          326.66666,
+          336.99997,
+          40.0
+        ],
+        "rot": [
+          -0.0,
+          -180.0,
+          0.0
+        ],
+        "scale": [
+          1.8125,
+          2.0575,
+          1.2175
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00grass_Lodenfel_Roof_12m_03_5d1520",
+        "loc": [
+          690.0,
+          338.0,
+          738.0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.625,
+          0.84375,
+          1.0
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00grass_Lodenfel_Roof_12m_03_5d1520",
+        "loc": [
+          687.0,
+          338.0,
+          738.0
+        ],
+        "rot": [
+          0.0,
+          -270.0,
+          0.0
+        ],
+        "scale": [
+          0.625,
+          0.84375,
+          1.0
+        ]
+      },
+      {
+        "mesh": "SM_pal_b00grass_Lodenfel_Stair_01_67644b",
+        "loc": [
+          650.0,
+          -80.000015,
+          -120.0
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          0.46875,
+          0.46875,
+          0.53125
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "StonePit": {
     "parts": [
       {
@@ -1557,6 +2739,224 @@
       }
     ],
     "material": "Stone"
+  },
+  "Strawhouse1": {
+    "parts": [
+      {
+        "mesh": "SM_FloorPlanks_01_81a38c",
+        "loc": [
+          2.068554e-06,
+          85.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_FloorPlanks_01_81a38c",
+        "loc": [
+          410.0,
+          85.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_FloorPlanks_01_81a38c",
+        "loc": [
+          410.0,
+          450.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_FloorPlanks_01_81a38c",
+        "loc": [
+          2.068554e-06,
+          450.0,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_RoofPart_03_31bc46",
+        "loc": [
+          375.0,
+          -405.0,
+          0.0
+        ],
+        "rot": [
+          -0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_RoofPart_03_31bc46",
+        "loc": [
+          -375.00003,
+          414.99997,
+          0.0
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          -0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_RoofPart_06_SideCap_64a2e0",
+        "loc": [
+          415.0,
+          410.0,
+          -30.0
+        ],
+        "rot": [
+          0.0,
+          0.0,
+          -5.0
+        ],
+        "scale": [
+          0.945,
+          0.945,
+          0.8425
+        ]
+      },
+      {
+        "mesh": "SM_Stairs_01_9d8ff9",
+        "loc": [
+          -124.15345,
+          -463.86243,
+          -43.59788
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          -0.0
+        ],
+        "scale": [
+          1.0582011,
+          1.0582011,
+          0.5894511
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "WeaponFactory_Clean_01": {
+    "parts": [
+      {
+        "mesh": "rifle_M4A1_c520f0",
+        "loc": [
+          9.252698,
+          32.47466,
+          100.0
+        ],
+        "rot": [
+          90.0,
+          354.64417,
+          14.644175
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "WeaponFactory_Clean_02": {
+    "parts": [
+      {
+        "mesh": "rifle_M4A1_c520f0",
+        "loc": [
+          9.252698,
+          32.47466,
+          100.0
+        ],
+        "rot": [
+          90.0,
+          354.64417,
+          14.644175
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "WeaponFactory_Clean_03": {
+    "parts": [
+      {
+        "mesh": "rifle_M4A1_c520f0",
+        "loc": [
+          9.252698,
+          32.47466,
+          100.0
+        ],
+        "rot": [
+          90.0,
+          354.64417,
+          14.644175
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
   },
   "WeaponFactory_Dirty_02": {
     "parts": [
@@ -4518,6 +5918,29 @@
     ],
     "material": "Stone"
   },
+  "Trap_LegHold": {
+    "parts": [
+      {
+        "mesh": "SK_PalTrap_0276bc",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.3
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "Trap_Noose": {
     "parts": [
       {
@@ -4577,6 +6000,29 @@
     ],
     "material": "Wood"
   },
+  "Trap_MovingPanel": {
+    "parts": [
+      {
+        "mesh": "SM_WalkPoint_8ecc3d",
+        "loc": [
+          0.0,
+          1.2689681e-07,
+          0.57590336
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.6,
+          0.1
+        ]
+      }
+    ],
+    "material": "None"
+  },
   "BreedFarm": {
     "parts": [
       {
@@ -4584,7 +6030,7 @@
         "loc": [
           -138.87328,
           2.428053e-07,
-          6.0
+          0.0
         ],
         "rot": [
           0,
@@ -5152,7 +6598,7 @@
         "loc": [
           -142.33548,
           1.0345966e-06,
-          6.0
+          0.0
         ],
         "rot": [
           0,
@@ -10686,6 +12132,111 @@
     ],
     "material": "Glass"
   },
+  "MeteorDrop_pickup": {
+    "parts": [
+      {
+        "mesh": "SM_MeteorFragment_64993d",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "SupplyDrop": {
+    "parts": [
+      {
+        "mesh": "SM_SupplyDebris_28a959",
+        "loc": [
+          -18.201653,
+          -5.8506674e-07,
+          -12.4743
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.4,
+          1.4000001,
+          1.4000001
+        ]
+      },
+      {
+        "mesh": "SM_MeteorFell_4a793b",
+        "loc": [
+          -0.64329547,
+          18.571943,
+          16.69698
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7221235,
+          0.7414513,
+          0.39847368
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "MeteorDrop_Damagable": {
+    "parts": [
+      {
+        "mesh": "SM_MeteorFell_4a793b",
+        "loc": [
+          -13.698439,
+          -3.04003,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "mesh": "SM_Meteor_4b2676",
+        "loc": [
+          2.7538732e-08,
+          23.619654,
+          -20.0
+        ],
+        "rot": [
+          0.0,
+          0.0,
+          -14.777678
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "ElectricGenerator_Large": {
     "parts": [
       {
@@ -10708,6 +12259,29 @@
       }
     ],
     "material": "Stone"
+  },
+  "TreasureBox_RequiredLongHold": {
+    "parts": [
+      {
+        "mesh": "SM_Junkyard_429962",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
   },
   "OilPump": {
     "parts": [
@@ -11145,6 +12719,24 @@
   "SkinChange": {
     "parts": [
       {
+        "mesh": "SM_PinkCat_Skin001_Statue_Static_a461f2",
+        "loc": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          -0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
         "mesh": "SM_JewelBase_496ae3",
         "loc": [
           0,
@@ -11380,9 +12972,9 @@
       {
         "mesh": "Architecture_JapaneseStyle_RoofC_a99663",
         "loc": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          5.0
         ],
         "rot": [
           0,
@@ -12189,6 +13781,24 @@
   "DamagableRock0018": {
     "parts": [
       {
+        "mesh": "SM_GangFlag_9da531",
+        "loc": [
+          1.0067036,
+          1.5704846e-07,
+          -44.74319
+        ],
+        "rot": [
+          -5.1524984e-13,
+          4.1035033e-16,
+          -1.359753e-14
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
         "mesh": "SM_StonePit_SM_StonePit_RockA_843ae3",
         "loc": [
           21.04822,
@@ -12204,6 +13814,29 @@
           1.2,
           1.2,
           1.2
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Headstone": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_Megascans_Japanese_Gravestone_ucnocfmfa_lod3_7583fa",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          3.0,
+          3.0000002,
+          3.0000002
         ]
       }
     ],
@@ -12879,6 +14512,121 @@
     ],
     "material": "Stone"
   },
+  "LilyQueenStatue": {
+    "parts": [
+      {
+        "mesh": "SM_LilyQueenStatue_c2b959",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          -0.0
+        ],
+        "scale": [
+          1.3,
+          1.3,
+          1.3
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "ConservationGroupBannerA": {
+    "parts": [
+      {
+        "mesh": "SM_ConservationGroupBannerA_1e2e15",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -6.9717265e-07,
+          0.0
+        ],
+        "scale": [
+          1.1,
+          1.1,
+          1.1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "ConservationGroupBannerB": {
+    "parts": [
+      {
+        "mesh": "SM_ConservationGroupBannerB_1818f5",
+        "loc": [
+          -70.0,
+          -1.1903341e-12,
+          -27.166658
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Banyan_Big": {
+    "parts": [
+      {
+        "mesh": "Banyan_Hero_Forest_Big_001_922232",
+        "loc": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.3,
+          1.3,
+          1.0
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "Hunter_GangFlag": {
+    "parts": [
+      {
+        "mesh": "SM_GangFlag_9da531",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
   "PalCage": {
     "parts": [
       {
@@ -12901,6 +14649,75 @@
       }
     ],
     "material": "Stone"
+  },
+  "WallTorch02": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_building_Lordenfel_Torch_Wallmounted_04_951ccb",
+        "loc": [
+          -5.0,
+          9.734371e-07,
+          0.0
+        ],
+        "rot": [
+          0.0,
+          270.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "CandleStand": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_building_Lordenfel_Candelabra_02_e1a7f4",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "FireStand": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_building_Lordenfel_Brazier_02_53b7bc",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
   },
   "Wood_Fence": {
     "parts": [
@@ -13040,6 +14857,52 @@
     ],
     "material": "Stone"
   },
+  "DestroyableWall_Rock01": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_Breakwall_Soil001_23c439",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DestroyableWall_Rock02": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_Breakwall_Metal001_f11726",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "PickupItem_AffectionFruit": {
     "parts": [
       {
@@ -13150,8 +15013,90 @@
     ],
     "material": "Stone"
   },
+  "TreasureBox_FishingJunk_RequiredLongHold": {
+    "parts": [
+      {
+        "mesh": "SM_SalvageSpot_575a73",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "TreasureBox_FishingJunk_RequiredLongHold2": {
+    "parts": [
+      {
+        "mesh": "SM_SalvageSpot_575a73",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
   "FishingPond1": {
     "parts": [
+      {
+        "mesh": "SK_FishingFloat003_8bc52f",
+        "loc": [
+          -175.70508,
+          2.220446e-14,
+          95.669876
+        ],
+        "rot": [
+          2.5444438e-14,
+          -90.0,
+          30.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SK_FishingRod001_v01_a8cf56",
+        "loc": [
+          80.0,
+          0.0,
+          98.0
+        ],
+        "rot": [
+          30.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
       {
         "mesh": "SM_FishingPond_Rodpillow_c6591a",
         "loc": [
@@ -13193,6 +15138,42 @@
   },
   "FishingPond2": {
     "parts": [
+      {
+        "mesh": "SK_FishingFloat004_f2b405",
+        "loc": [
+          -246.2259,
+          0.0,
+          42.854347
+        ],
+        "rot": [
+          2.5444438e-14,
+          -90.0,
+          30.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SK_FishingRod001_v01_a8cf56",
+        "loc": [
+          -43.967014,
+          -4.4369183,
+          213.9
+        ],
+        "rot": [
+          30.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
       {
         "mesh": "SM_FishingPond_Rodpillow_c6591a",
         "loc": [
@@ -13300,6 +15281,466 @@
       }
     ],
     "material": "Stone"
+  },
+  "DamagableTree_Yakushima001": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_tree_001_c3111c",
+        "loc": [
+          0.0,
+          0.0,
+          -30.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "DamagableTree_Yakushima002": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_tree_002_22f484",
+        "loc": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "DamagableTree_Yakushima003": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_tree_003_f1a135",
+        "loc": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Shrine_Lantern": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_ShrineLantern01_ff7918",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "GuardianDogStatue": {
+    "parts": [
+      {
+        "mesh": "SM_GuardianDogStatue_e28dcd",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          -0.0
+        ],
+        "scale": [
+          1.3,
+          1.3,
+          1.3
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Yakushima_Crystal": {
+    "parts": [
+      {
+        "mesh": "SM_LifeCrystal_2fd9e8",
+        "loc": [
+          -2.842171e-14,
+          2.217881e-07,
+          28.033577
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Yakushima_Pot": {
+    "parts": [
+      {
+        "mesh": "SM_pot_46047b",
+        "loc": [
+          5.968559e-13,
+          -1.877201e-07,
+          0.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Hunter_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Hunter_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -1.1368684e-13,
+          -8.0139785e-08,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Believer_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Believer_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "FireCult_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "FireCult_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Police_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Police_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Scientist_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Scientist_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Ninja_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Ninja_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Yakushima_HealHeart": {
+    "parts": [
+      {
+        "mesh": "SM_Heart_f58c41",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
   },
   "YakushimaBoss002_Relic": {
     "parts": [
@@ -14180,9 +16621,9 @@
       {
         "mesh": "Architecture_JapaneseStyle_TriangleStairsCorner_30461e",
         "loc": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          5.0
         ],
         "rot": [
           0,
@@ -14272,9 +16713,9 @@
       {
         "mesh": "Architecture_JapaneseStyle_SlopeRoofCorner_8abe41",
         "loc": [
-          0,
-          0,
-          0
+          5.0,
+          5.0,
+          5.0
         ],
         "rot": [
           0,
@@ -14295,9 +16736,9 @@
       {
         "mesh": "Architecture_JapaneseStyle_PyramidRoof_bf991b",
         "loc": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          5.0
         ],
         "rot": [
           0,
@@ -14499,6 +16940,24 @@
   },
   "PalBox_RaidBossArea": {
     "parts": [
+      {
+        "mesh": "PalSphereLight_2a0045",
+        "loc": [
+          17.704468,
+          3.8448468e-07,
+          97.536316
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2.5,
+          2.5,
+          2.5
+        ]
+      },
       {
         "mesh": "SM_PalBox_a094c8",
         "loc": [
@@ -14781,9 +17240,9 @@
       {
         "mesh": "Architecture_JapaneseStyle_SlopeRoofCornerReverse_1aa8fe",
         "loc": [
-          0,
-          0,
-          0
+          5.0,
+          5.0,
+          5.0
         ],
         "rot": [
           0,
@@ -14845,6 +17304,29 @@
     ],
     "material": "Ancient"
   },
+  "DamagableBone0001": {
+    "parts": [
+      {
+        "mesh": "SM_WhaleBone_06_d238cb",
+        "loc": [
+          0.0,
+          0.0,
+          30.0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "DamagableRock0022": {
     "parts": [
       {
@@ -14867,6 +17349,29 @@
       }
     ],
     "material": "Stone"
+  },
+  "DamagableWood0001": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b09_Hickory_Pignut_Undergrowth_11db8d",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      }
+    ],
+    "material": "Wood"
   },
   "AncientWorkBench": {
     "parts": [
@@ -14960,6 +17465,29 @@
     ],
     "material": "Ancient"
   },
+  "LockGimmickDestructionTarget_Test": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_317dd8",
+        "loc": [
+          0.0,
+          0.0,
+          40.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "AncientMultiProduct": {
     "parts": [
       {
@@ -15031,6 +17559,42 @@
   },
   "MultiElectricHatchingPalEggWithBreed": {
     "parts": [
+      {
+        "mesh": "PalSphereLight_2a0045",
+        "loc": [
+          154.9319,
+          -49.54109,
+          72.622246
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          3.0,
+          3.0,
+          3.0
+        ]
+      },
+      {
+        "mesh": "PalSphereLight_2a0045",
+        "loc": [
+          154.9319,
+          49.5365,
+          72.622246
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          3.0,
+          3.0,
+          3.0
+        ]
+      },
       {
         "mesh": "SM_PalMatingStationAncient_b3db49",
         "loc": [
@@ -15170,6 +17734,696 @@
     ],
     "material": "Stone"
   },
+  "FurnitureTree01_Green": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Field_3_001_d19ae7",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Green": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Field_3_002_b73080",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree03_Green": {
+    "parts": [
+      {
+        "mesh": "Spruce_Norway_Desktop_3_Forest_001_06f5d1",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree01_Red": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Field_3_001_Red_cef325",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Red": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Field_3_002_Red_5667e0",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree03_Red": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Forest_001_Red_4af5b1",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree01_Yellow": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Field_3_001_Yellow_ac63d7",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Yellow": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Field_3_002_Yellow_f42d6f",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree03_Yellow": {
+    "parts": [
+      {
+        "mesh": "Oak_White_Desktop_Forest_001_Yellow_b990ca",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree01_Cherry": {
+    "parts": [
+      {
+        "mesh": "pal_b00_tree_cherry_M_A_144ce3",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Cherry": {
+    "parts": [
+      {
+        "mesh": "pal_b00_tree_cherry_M_B_b3366a",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree03_Cherry": {
+    "parts": [
+      {
+        "mesh": "pal_b00_tree_cherry_M_C_0c2ae4",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree01_Tropical": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_coco_palm_medium_dc4e26",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Tropical": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_tree_RainforestBananaTreeM_01_416c8a",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree03_Tropical": {
+    "parts": [
+      {
+        "mesh": "Banyan_Hero_Forest_A_685246",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree01_Snow": {
+    "parts": [
+      {
+        "mesh": "Spruce_Norway_Desktop_3_Forest_001_e51a64",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Snow": {
+    "parts": [
+      {
+        "mesh": "Spruce_Norway_Desktop_2_Forest_001_e34dd2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree03_Snow": {
+    "parts": [
+      {
+        "mesh": "Spruce_Norway_Desktop_1_Forest_c60afa",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree01_Desert": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_palm_tree_a_d96425",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Desert": {
+    "parts": [
+      {
+        "mesh": "Palm_Yucca_Desktop_001_67014f",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree01_Bamboo": {
+    "parts": [
+      {
+        "mesh": "Bamboo_4_Hero_GiantTimber_1504d2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree02_Bamboo": {
+    "parts": [
+      {
+        "mesh": "Bamboo_2_Hero_BlueFountain_001_b1df3b",
+        "loc": [
+          -8.810724,
+          -16.17635,
+          3.8764134e-07
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureTree03_Bamboo": {
+    "parts": [
+      {
+        "mesh": "SM_Plant_Bush_Bamboo_01_f32f5b",
+        "loc": [
+          -3.280241,
+          -0.86362374,
+          -2.842171e-14
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureBush01_Green": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_bush_RainforestForestBush_01_B_b9b406",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureBush01_Yellow": {
+    "parts": [
+      {
+        "mesh": "pal_b05_tree_Bush-01_6b1e4d",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureBush01_Flower": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b06_bush_hibiscus_01_137de6",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureBush02_Flower": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b06_bush_hibiscus_02_4813a0",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureBush01_Tropical": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_bush_RainforestMonstera_01_dd9c2e",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureBush01_Snow": {
+    "parts": [
+      {
+        "mesh": "pal_b05_tree_Bush-01_2_f66ac4",
+        "loc": [
+          25.4665,
+          -14.888304,
+          3.565458e-08
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "FurnitureStone01": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_rock_MineableRocks_Furniture_ace7fd",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "TableCircular_Wood_None": {
     "parts": [
       {
@@ -15215,6 +18469,88 @@
       }
     ],
     "material": "Wood"
+  },
+  "JetDragonStatue": {
+    "parts": [
+      {
+        "mesh": "SM_JetDragonStatue_f413b8",
+        "loc": [
+          -17.550785,
+          0.0,
+          40.809227
+        ],
+        "rot": [
+          -0.0,
+          -1.2722219e-14,
+          0.0
+        ],
+        "scale": [
+          0.175,
+          0.175,
+          0.175
+        ]
+      },
+      {
+        "mesh": "SM_StatueBase_4cf900",
+        "loc": [
+          -1.1510938e-14,
+          -54.324566,
+          0.0
+        ],
+        "rot": [
+          -0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "IceHorseStatue": {
+    "parts": [
+      {
+        "mesh": "SM_IcePegasusStatue_d815fb",
+        "loc": [
+          0.0,
+          -26.510185,
+          54.59779
+        ],
+        "rot": [
+          -0.0,
+          -1.2722219e-14,
+          0.0
+        ],
+        "scale": [
+          0.175,
+          0.175,
+          0.175
+        ]
+      },
+      {
+        "mesh": "SM_StatueBase_4cf900",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
   },
   "ArcadeVideoGame": {
     "parts": [
@@ -15671,6 +19007,98 @@
     ],
     "material": "Ancient"
   },
+  "DarkIsland_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "DarkIsland_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "SkyIsland_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "SkyIsland_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
   "BaseCampWorkHard02": {
     "parts": [
       {
@@ -15895,6 +19323,1565 @@
       }
     ],
     "material": "None"
+  },
+  "ManganesePit": {
+    "parts": [
+      {
+        "mesh": "SK_FishingFloat003_8bc52f",
+        "loc": [
+          -175.70508,
+          2.220446e-14,
+          95.669876
+        ],
+        "rot": [
+          2.5444438e-14,
+          -90.0,
+          30.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SK_FishingRod001_v01_a8cf56",
+        "loc": [
+          80.0,
+          0.0,
+          98.0
+        ],
+        "rot": [
+          30.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_FishingPond_Rodpillow_c6591a",
+        "loc": [
+          62.030426,
+          -7.3779936e-13,
+          84.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_FishingPond_24a477",
+        "loc": [
+          -20.214886,
+          -6.82121e-13,
+          0.0
+        ],
+        "rot": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "scale": [
+          1.12,
+          1.12,
+          1.12
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Wood_DiagonalFence": {
+    "parts": [
+      {
+        "mesh": "SM_DiagonalFence_Wood_a66679",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Stone_DiagonalFence": {
+    "parts": [
+      {
+        "mesh": "SM_DiagonalFence_Stone_42ed6c",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Iron_DiagonalFence": {
+    "parts": [
+      {
+        "mesh": "SM_DiagonalFence_Iron_a9091e",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Metal"
+  },
+  "Glass_DiagonalFence": {
+    "parts": [
+      {
+        "mesh": "SM_DiagonalFence_Glass_475d3e",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Glass"
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "parts": [
+      {
+        "mesh": "Architecture_JapaneseStyle_DiagonalFence_1cb917",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "SF_DiagonalFence": {
+    "parts": [
+      {
+        "mesh": "SM_DiagonalFence_SF_a85506",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "Ancient_DiagonalFence": {
+    "parts": [
+      {
+        "mesh": "SM_DiagonalFence_Ancient_42c89c",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Ancient"
+  },
+  "ManganesePit_2": {
+    "parts": [
+      {
+        "mesh": "SM_StonePitCoralum_56203c",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_Manganese_c4d007",
+        "loc": [
+          8.403413e-08,
+          48.18752,
+          4.3880076
+        ],
+        "rot": [
+          0.0,
+          -14.457974,
+          0.0
+        ],
+        "scale": [
+          1.15,
+          1.15,
+          1.15
+        ]
+      },
+      {
+        "mesh": "SM_Manganese_c4d007",
+        "loc": [
+          -173.8034,
+          -69.73718,
+          4.3880076
+        ],
+        "rot": [
+          0.0,
+          -57.15684,
+          0.0
+        ],
+        "scale": [
+          1.15,
+          1.15,
+          1.15
+        ]
+      },
+      {
+        "mesh": "SM_Manganese_c4d007",
+        "loc": [
+          186.7247,
+          -61.737274,
+          4.3880076
+        ],
+        "rot": [
+          0.0,
+          26.949436,
+          0.0
+        ],
+        "scale": [
+          1.15,
+          1.15,
+          1.15
+        ]
+      },
+      {
+        "mesh": "SM_Manganese_c4d007",
+        "loc": [
+          -261.02383,
+          172.40437,
+          26.210981
+        ],
+        "rot": [
+          -5.3034854e-10,
+          -14.457974,
+          -20.0
+        ],
+        "scale": [
+          0.14144233,
+          0.14144234,
+          0.14144234
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "ExpeditionAncient": {
+    "parts": [
+      {
+        "mesh": "SK_PalExpeditionFacilitiesAncient_ca3e86",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Ancient"
+  },
+  "WeaponDisplay_Floor": {
+    "parts": [
+      {
+        "mesh": "SM_WeaponDisplay_b14f47",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.3
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "WeaponDisplay_Wall": {
+    "parts": [
+      {
+        "mesh": "SM_WeaponDisplay_b14f47",
+        "loc": [
+          1.0,
+          1.110223e-16,
+          -4.440892e-16
+        ],
+        "rot": [
+          -90.0,
+          -9.254975e-15,
+          6.971722e-07
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.3
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "WoodenBoat01": {
+    "parts": [
+      {
+        "mesh": "pal_b00_building_VillageBoat02_Furniture_236f95",
+        "loc": [
+          0.0,
+          0.0,
+          65.65
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "WhaleShrineReplica": {
+    "parts": [
+      {
+        "mesh": "SM_boss_KingWhale_Stone_646ba4",
+        "loc": [
+          71.13088,
+          -15.164287,
+          67.18673
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "GangTent": {
+    "parts": [
+      {
+        "mesh": "SM_GangTent02_2cef0c",
+        "loc": [
+          -7.886406,
+          -7.336212,
+          10.133563
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "BlueprintDecoration": {
+    "parts": [
+      {
+        "mesh": "SM_Blueprint_2bc5c7",
+        "loc": [
+          -0.613132,
+          0.058018,
+          0.331485
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaKnightStatue": {
+    "parts": [
+      {
+        "mesh": "SM_KnightStatue_a623b6",
+        "loc": [
+          -0.31316,
+          -0.044535,
+          0.33725
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          5.0,
+          5.0,
+          5.0
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "EagleStatueReplica": {
+    "parts": [
+      {
+        "mesh": "SM_FastTravelStatue_61071e",
+        "loc": [
+          -6e-06,
+          0.0,
+          8.201801
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "ToriiDecoration": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_Torii01_dc8cd9",
+        "loc": [
+          0.0,
+          -4.6847024,
+          10.0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.4036973,
+          1.4036973,
+          1.4036973
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaTree01": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_tree_001_c3111c",
+        "loc": [
+          -0.332176,
+          14.825073,
+          -13.878979
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.62,
+          0.62,
+          0.62
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaTree02": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_tree_002_22f484",
+        "loc": [
+          -8.109154,
+          -2.137177,
+          -10.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.855,
+          0.855,
+          0.855
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaTree03": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_tree_003_f1a135",
+        "loc": [
+          -8.109154,
+          22.711464,
+          1.45708
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6375,
+          0.6375,
+          0.6375
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaMushroom": {
+    "parts": [
+      {
+        "mesh": "SM_mushroom_tree_02_2ddbd9",
+        "loc": [
+          2.297905,
+          -22.724533,
+          6.07088
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_WorldTree": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_worldtree_bc8db3",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Water": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_SpecialMutation": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Mutation": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Leaf": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Ice": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Fire": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Electricity": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Earth": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Dragon": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg_Dark": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "Furniture_PalEgg": {
+    "parts": [
+      {
+        "mesh": "SM_EggHarvestingSpot_257fd7",
+        "loc": [
+          -1.907828,
+          0.022297,
+          -2.822233
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "mesh": "SM_PalEgg_21af5e",
+        "loc": [
+          -1.907828,
+          0.022297,
+          4.177767
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaPainting_Heart": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_Wall_Painting1_684807",
+        "loc": [
+          -2.680705,
+          0.108826,
+          0.03812
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaPainting_Cthulhu": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_Wall_Painting1_684807",
+        "loc": [
+          -2.910086,
+          0.117491454,
+          0.04115537
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0796267,
+          1.0796267,
+          1.0796267
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_Wall_Painting1_684807",
+        "loc": [
+          -2.680705,
+          0.108826,
+          0.03812
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaPainting_DesertVillage": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_Wall_Painting1_684807",
+        "loc": [
+          -4.180208,
+          0.16547357,
+          0.057962734
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.5205334,
+          1.5205334,
+          1.5205334
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaPainting_Slime": {
+    "parts": [
+      {
+        "mesh": "SM_Yakushima_Wall_Painting3_1b8a41",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "YakushimaSunflower": {
+    "parts": [
+      {
+        "mesh": "SM_Sunflower_1_yakushima_35b2fc",
+        "loc": [
+          -4.981074,
+          -7.921174,
+          2.856137
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "WorldTreeCurvedLamp": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b08_AreaM_Lump_01_d719b5",
+        "loc": [
+          77.0,
+          0.0,
+          0.2
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "scale": [
+          0.5,
+          -0.5,
+          0.5
+        ]
+      }
+    ],
+    "material": "Wood"
+  },
+  "KingWhaleStatue": {
+    "parts": [
+      {
+        "mesh": "SM_KingWhaleStatue_02ac7c",
+        "loc": [
+          -9.547918e-15,
+          -1.9999994,
+          42.0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_StatueBase_4cf900",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "IceHorse_DarkStatue": {
+    "parts": [
+      {
+        "mesh": "SM_IceHorse_DarkStatue_6e5c51",
+        "loc": [
+          0.0,
+          -26.5,
+          53.0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_StatueBase_4cf900",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "SaintCentaurStatue": {
+    "parts": [
+      {
+        "mesh": "SM_SaintCentaurStatue_d11aa8",
+        "loc": [
+          23.0,
+          -26.500002,
+          42.0
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_StatueBase_4cf900",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "BlackCentaurStatue": {
+    "parts": [
+      {
+        "mesh": "SM_BlackCentaurStatue_827a19",
+        "loc": [
+          62.0,
+          -26.500002,
+          43.0
+        ],
+        "rot": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_StatueBase_4cf900",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "PoseidonOrcaStatue": {
+    "parts": [
+      {
+        "mesh": "SM_PoseidonOrcaStatue_e2a143",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    ],
+    "material": "Stone"
+  },
+  "WorldTreeDragonStatue": {
+    "parts": [
+      {
+        "mesh": "SM_WorldTreeDragonStatue_f3ff8b",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      }
+    ],
+    "material": "Stone"
   },
   "EnemyCamp_Wooden_foundation": {
     "parts": [
@@ -16393,7 +21380,7 @@
         "mesh": "SM_Door_Stone_a1e758",
         "loc": [
           0.0,
-          -56.81083,
+          -60.0,
           6.782611
         ],
         "rot": [
@@ -20794,6 +25781,24 @@
           1,
           1
         ]
+      },
+      {
+        "mesh": "SM_Step_c1ec16",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
       }
     ],
     "material": "None"
@@ -20824,6 +25829,24 @@
           -10.0,
           0.0,
           0.0
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mesh": "SM_Step_c1ec16",
+        "loc": [
+          0,
+          0,
+          0
         ],
         "rot": [
           0.0,
@@ -20876,6 +25899,24 @@
           1,
           1
         ]
+      },
+      {
+        "mesh": "SM_Step_c1ec16",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
       }
     ],
     "material": "None"
@@ -20902,6 +25943,29 @@
       }
     ],
     "material": "None"
+  },
+  "EnemyCamp_Headstone": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_Megascans_Japanese_Gravestone_ucnocfmfa_lod3_7583fa",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          3.0,
+          3.0000002,
+          3.0000002
+        ]
+      }
+    ],
+    "material": "Stone"
   },
   "EnemyCamp_Fountain": {
     "parts": [
@@ -24249,6 +29313,121 @@
     ],
     "material": "None"
   },
+  "EnemyCamp_LilyQueenStatue": {
+    "parts": [
+      {
+        "mesh": "SM_LilyQueenStatue_c2b959",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          -0.0
+        ],
+        "scale": [
+          1.3,
+          1.3,
+          1.3
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_ConservationGroupBannerA": {
+    "parts": [
+      {
+        "mesh": "SM_ConservationGroupBannerA_1e2e15",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -6.9717265e-07,
+          0.0
+        ],
+        "scale": [
+          1.1,
+          1.1,
+          1.1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_ConservationGroupBannerB": {
+    "parts": [
+      {
+        "mesh": "SM_ConservationGroupBannerB_1818f5",
+        "loc": [
+          -70.0,
+          -1.1903341e-12,
+          -27.166658
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Banyan_Big": {
+    "parts": [
+      {
+        "mesh": "Banyan_Hero_Forest_Big_001_922232",
+        "loc": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.3,
+          1.3,
+          1.0
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Hunter_GangFlag": {
+    "parts": [
+      {
+        "mesh": "SM_GangFlag_9da531",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
   "EnemyCamp_PalCage": {
     "parts": [
       {
@@ -24483,6 +29662,75 @@
     "parts": [
       {
         "mesh": "SM_TransmissionTower_5675aa",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_WallTorch02": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_building_Lordenfel_Torch_Wallmounted_04_951ccb",
+        "loc": [
+          -5.0,
+          9.734371e-07,
+          0.0
+        ],
+        "rot": [
+          0.0,
+          270.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_FireStand": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_building_Lordenfel_Brazier_02_53b7bc",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_CandleStand": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_building_Lordenfel_Candelabra_02_e1a7f4",
         "loc": [
           0,
           0,
@@ -25191,6 +30439,24 @@
   "EnemyCamp_SkinChange": {
     "parts": [
       {
+        "mesh": "SM_PinkCat_Skin001_Statue_Static_a461f2",
+        "loc": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          -0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
         "mesh": "SM_JewelBase_496ae3",
         "loc": [
           0,
@@ -25259,6 +30525,78 @@
   },
   "EnemyCamp_DisplayCharacter": {
     "parts": [
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          0.0,
+          400.0,
+          352.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          9.0,
+          0.06,
+          7.0
+        ]
+      },
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          -450.0,
+          1e-06,
+          352.0
+        ],
+        "rot": [
+          0.0,
+          89.999985,
+          0.0
+        ],
+        "scale": [
+          8.0,
+          0.06,
+          7.0
+        ]
+      },
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          0.0,
+          -400.0,
+          352.0
+        ],
+        "rot": [
+          0.0,
+          -179.99997,
+          0.0
+        ],
+        "scale": [
+          9.0,
+          0.06,
+          7.0
+        ]
+      },
+      {
+        "mesh": "Cube_LowHeight_ae104c",
+        "loc": [
+          450.0,
+          0.0,
+          352.0
+        ],
+        "rot": [
+          0.0,
+          -89.999985,
+          0.0
+        ],
+        "scale": [
+          8.0,
+          0.06,
+          7.0
+        ]
+      },
       {
         "mesh": "SM_PalBox_Pillar_3f83ef",
         "loc": [
@@ -25911,6 +31249,24 @@
   "EnemyCamp_FarmBlockV2_Berries": {
     "parts": [
       {
+        "mesh": "SM_pal_b00_flower_Raspberry_PN_WildBerries_08_61293d",
+        "loc": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
         "mesh": "SM_FarmGround_b19b95",
         "loc": [
           0,
@@ -26044,6 +31400,24 @@
   "EnemyCamp_FarmBlockV2_Potato": {
     "parts": [
       {
+        "mesh": "SM_pal_b00_props_FarmCrops_potato_03_981795",
+        "loc": [
+          0.0,
+          0.0,
+          10.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
         "mesh": "SM_FarmGround_b19b95",
         "loc": [
           0,
@@ -26082,6 +31456,328 @@
           1.0,
           1.0000001,
           1.0000001
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Shrine_Lantern": {
+    "parts": [
+      {
+        "mesh": "SM_pal_b00_ShrineLantern01_ff7918",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_GuardianDogStatue": {
+    "parts": [
+      {
+        "mesh": "SM_GuardianDogStatue_e28dcd",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0.0,
+          -90.0,
+          -0.0
+        ],
+        "scale": [
+          1.3,
+          1.3,
+          1.3
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Hunter_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Hunter_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -1.1368684e-13,
+          -8.0139785e-08,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Believer_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Believer_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_FireCult_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_FireCult_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Police_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Police_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Scientist_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Scientist_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Ninja_Flag": {
+    "parts": [
+      {
+        "mesh": "SK_GroupFlag_00_0d1df2",
+        "loc": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "material": "None"
+  },
+  "EnemyCamp_Ninja_Banner": {
+    "parts": [
+      {
+        "mesh": "SM_GroupBanner_00_3e8460",
+        "loc": [
+          -0.0,
+          -0.0,
+          100.0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
         ]
       }
     ],

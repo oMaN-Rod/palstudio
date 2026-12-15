@@ -45,14 +45,19 @@ const TECHNOLOGIES: Record<string, ReturnType<typeof technology>> = {
 	Tech_lone: technology('Tech_lone', 10, false)
 };
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/technologies.svelte', () => ({
 	technologiesData: {
 		technologies: TECHNOLOGIES,
 		getByKey: (key: string) => TECHNOLOGIES[key]
-	},
-	buildingsData: { getByKey: () => undefined },
+	}
+}));
+vi.mock('$lib/data/buildings.svelte', () => ({
+	buildingsData: { getByKey: () => undefined }
+}));
+vi.mock('$lib/data/items.svelte', () => ({
 	itemsData: { getByKey: () => undefined }
 }));
+
 
 vi.mock('$utils', async (importOriginal) => {
 	const actual = await importOriginal<Record<string, unknown>>();

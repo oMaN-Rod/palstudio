@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Desfile de burbujas",
-    "description": "Técnica exclusiva de Panthalus. Genera una gran cantidad de burbujas de ataque alrededor del enemigo."
+    "description": "Técnica exclusiva de Panthalus. Genera una gran cantidad de burbujas que rodean al enemigo. Las burbujas convergen hacia el centro y explotan."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Desfile de burbujas +",
+    "description": "Técnica exclusiva y mejorada de Panthalus. Genera una gran cantidad de burbujas que rodean al enemigo. Las burbujas convergen hacia el centro y causan una enorme explosión."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Viento cruzado",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Prensa de piedra",
-    "description": "Técnica exclusiva de Tetroise . Salta como si flotara en el aire y aplasta al enemigo con todo su peso."
+    "description": "Técnica exclusiva de Tetroise. Salta como si flotara en el aire y aplasta al enemigo con todo su peso."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Presión sagrada",
@@ -674,6 +678,10 @@
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
     "localized_name": "Baile veneno",
     "description": "Técnica exclusiva de Dandilord. Se deslice por el suelo al tiempo que emite una niebla corrosiva que permanece flotando en el aire durante cierto tiempo."
+  },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Lanza protectora",
+    "description": "Ataca al enemigo con su lanza. Se trata de una técnica que Lily ha desarrollado personalmente con el solo objetivo de defender a los Pals."
   },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Dentellada salvaje",
@@ -843,25 +851,49 @@
     "localized_name": "Filo marino",
     "description": "Técnica exclusiva de Panthalus. Lanza afiladas cuchillas de agua contra el enemigo."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Filo marino +",
+    "description": "Técnica exclusiva y mejorada de Panthalus. Lanza tres cuchillas de agua consecutivas contra el enemigo."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Tornado de agua",
-    "description": "Técnica exclusiva de Panthalus. Se eleva hacia el cielo y genera varios remolinos gigantescos que persiguen lentamente al enemigo."
+    "description": "Técnica exclusiva de Panthalus. Genera varios tornados gigantescos que persiguen lentamente al enemigo."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Tornado de agua +",
+    "description": "Técnica exclusiva y mejorada de Panthalus. Genera varios tornados gigantescos que persiguen lentamente al enemigo."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
-    "localized_name": "Brecha terrestre",
-    "description": "Técnica exclusiva de Panthalus. Se sumerge en el agua y, casi al instante, emerge con fuerza. El impulso de su emersión genera olas expansivas."
+    "localized_name": "Salto descomunal",
+    "description": "Técnica exclusiva de Panthalus. Se sumerge en el agua y, casi al instante, emerge con fuerza. El impulso de su inmersión genera olas expansivas."
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Salto descomunal +",
+    "description": "Técnica exclusiva y mejorada de Panthalus. Se sumerge en el agua y, casi al instante, emerge con fuerza. El impulso de su inmersión genera olas expansivas."
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Lluvia de burbujas",
     "description": "Técnica exclusiva de Panthalus. Lanza una gran cantidad de burbujas que persiguen al objetivo y que permanecen en el lugar del impacto. A continuación, las burbujas estallan al entrar en contacto con algo o tras unos segundos, infligiendo daño."
   },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Lluvia de burbujas +",
+    "description": "Técnica exclusiva y mejorada de Panthalus. Lanza una gran cantidad de burbujas que persiguen al objetivo y que permanecen en el lugar del impacto. A continuación, las burbujas estallan al entrar en contacto con algo o tras unos segundos, infligiendo daño."
+  },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Maelstrom",
     "description": "Técnica exclusiva de Panthalus. Genera un remolino alrededor del enemigo, atrapándolo. Mentras, él se dirige hacia el centro y explota lanzando al aire una enorme columna de agua."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Maelstrom +",
+    "description": "Técnica exclusiva y mejorada de Panthalus. Genera un remolino alrededor del enemigo, atrapándolo. Mientras, él se dirige hacia el centro y explota lanzando al aire una enorme columna de agua."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Carga marea",
     "description": "Técnica exclusiva de Panthalus. Embiste al enemigo, generando una enorme ola."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Carga marea +",
+    "description": "Técnica exclusiva y mejorada de Panthalus. Embiste al enemigo, generando una ola colosal."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Racha gélida",
@@ -1039,6 +1071,10 @@
     "localized_name": "Placaje salpicadura",
     "description": "Técnica exclusiva de Broncherry Aqua. Se pone de perfil y arremete con un placaje que lanza al enemigo por los aires envuelto de una fuente de agua."
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Danza de flor lunar",
+    "description": "Ataca al enemigo con su espada. Su estilo de lucha es semejante al de una danza, grácil como flores de cerezo mecidas en el viento."
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Dentellada salvaje (tierra)",
     "description": "Se lanza a toda velocidad hacia el rival y le muerde con sus fauces."
@@ -1091,6 +1127,10 @@
     "localized_name": "Aguijón lacerante",
     "description": "Técnica exclusiva de Beegarde. Embiste al enemigo a toda velocidad y, para rematarlo, le clava la lanza."
   },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Puño cian dragontino",
+    "description": "Ataca al enemigo con sus puños. El dinamismo y la potencia de sus golpes pueden hacer añicos las rocas."
+  },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Gatillo fácil",
     "description": "Técnica exclusiva de la clase Finsider. Se saca dos pistolas de agua de la boca y dispara seis balas de agua, a izquierda y derecha. Por último, combina las dos armas para disparar un tiro fulminante."
@@ -1101,7 +1141,7 @@
   },
   "EPalWazaID::Unique_TentacleTurtle_HydroSpin": {
     "localized_name": "Fuerza centrífuga",
-    "description": "Técnica exclusiva de la claseTurtacle. La propulsión lo impulsa hacia el enemigo mientras gira a toda velocidad."
+    "description": "Técnica exclusiva de la clase Turtacle. La propulsión lo impulsa hacia el enemigo mientras gira a toda velocidad."
   },
   "EPalWazaID::Unique_ThunderBird_Ice_SnowStrom": {
     "localized_name": "Zambullida glacial",
@@ -1155,6 +1195,10 @@
     "localized_name": "Sierpe marina",
     "description": "Técnica exclusiva de Jormuntide. Lanzando un grito de guerra, carga contra el enemigo haciendo girar su cuerpo cubierto de agua."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Impacto rompehielo",
+    "description": "Ataca al enemigo con su mazo. Asesta golpes contundentes al enemigo, aplastándolo sin piedad."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Estallido escarcha",
     "description": "Técnica exclusiva de Reptyro Cryst. Golpea el suelo con las patas delanteras para levantar una nevisca hacia la posición del enemigo y desencadena una precipitación de bolas de nieve."
@@ -1177,7 +1221,7 @@
   },
   "EPalWazaID::Unique_VolcanoDragon_VolcanicLaser": {
     "localized_name": "Láser magma",
-    "description": "Técnica exclusiva de Moldron. Los rayos de energía calorífica que exhala calcinan la tierra."
+    "description": "Técnica exclusiva de Moldron. Los rayos de energía calorífica que exhala calcinan la tierra. Forma charcos de magma en la superficie caldeada que dañan al que los toca."
   },
   "EPalWazaID::Unique_WeaselDragon_FlyingTackle": {
     "localized_name": "Ataque cohete",
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "Rajasuelos",
     "description": "Técnica exclusiva de Knocklem. Toma impulso y lanza el anillo que hay sobre su lomo. El anillo vuela describiendo una trayectoria circular."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Eclipse",
+    "description": "Técnica exclusiva de Astralym. Solo puede activarse mientras el Pal esté potenciado por su técnica de compañero. Su anillo giratorio despide rayos de alta potencia constantemente, mientras gira 360°, destruyéndolo todo a su paso. Puedes modificar el ángulo en que se disparan los rayos moviendo la cámara hacia arriba y hacia abajo."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Haz cortante",
+    "description": "Técnica exclusiva de Astralym. Solo puede activarse mientras el Pal esté potenciado por su técnica de compañero. Lanza un aro giratorio a toda velocidad que despedaza al enemigo. Este lanzamiento se repite tres veces."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Hiperhaz",
+    "description": "Técnica exclusiva de Astralym. Se inclina hacia delante, acumula energía y la dispara en forma de un potente cañonazo."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Ducha cascada",
+    "description": "Técnica exclusiva de Astralym. Dispara varios orbes de luz hacia el cielo que caen sobre el enemigo. Al potenciarse con una técnica de compañero, aumenta el número de orbes de luz disparados."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Desintegrador terrestre",
+    "description": "Técnica exclusiva de Astralym. Dispara varios orbes de luz que persiguen al enemigo. Al potenciarse con una técnica de compañero, aumenta el número de orbes de luz disparados."
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Embestida ocular",

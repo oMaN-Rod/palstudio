@@ -25,11 +25,11 @@
   },
   "EPalWazaID::BlastCanon": {
     "localized_name": "Canon Explosif",
-    "description": "Tire un projectile d’énergie imprégné du pouvoir draconique sur l’ennemi. À l’impact, le projectile se fragmente et provoque une série d’explosions sur une large zone frontale."
+    "description": "Tire un projectile d'énergie imprégné du pouvoir draconique sur l'ennemi. À l'impact, le projectile se fragmente et provoque une série d'explosions sur une large zone frontale."
   },
   "EPalWazaID::BlizzardLance": {
     "localized_name": "Iceberg",
-    "description": "Fait apparaître une lame de glace tranchante sous les pieds de l’ennemi."
+    "description": "Fait apparaître une lame de glace tranchante sous les pieds de l'ennemi."
   },
   "EPalWazaID::BubbleShot": {
     "localized_name": "Tir Bulleux",
@@ -41,7 +41,7 @@
   },
   "EPalWazaID::ChargeCanon": {
     "localized_name": "Canon Chargé",
-    "description": "Tire une boule d’énergie chargée du pouvoir draconique sur l’ennemi. À l’impact, elle déclenche une puissante explosion de zone."
+    "description": "Tire une boule d'énergie chargée du pouvoir draconique sur l'ennemi. À l'impact, elle déclenche une puissante explosion de zone."
   },
   "EPalWazaID::Commet": {
     "localized_name": "Comète",
@@ -53,11 +53,15 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Marche d'Écume",
-    "description": "Compétence exclusive à Panthalus. Fait apparaître une multitude de bulles autour de l'ennemi avant de l'encercler pour l'attaquer."
+    "description": "Compétence exclusive à Panthalus. Fait apparaître une multitude de bulles qui encerclent l'ennemi. Elles convergent vers le centre, puis explosent."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Marche d'Écume Ultra",
+    "description": "Compétence exclusive à la forme Ultra de Panthalus. Fait apparaître une multitude de bulles qui encerclent l'ennemi. Elles convergent vers le centre, puis provoquent une puissante explosion."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Vent Croisé",
-    "description": "Déploie deux lames de vent devant l’ennemi et les croise pour frapper l'ennemi."
+    "description": "Déploie deux lames de vent devant l'ennemi et les croise pour frapper l'ennemi."
   },
   "EPalWazaID::DarkArrow": {
     "localized_name": "Flèche Noire",
@@ -101,7 +105,7 @@
   },
   "EPalWazaID::DragonBreath": {
     "localized_name": "Souffle Draconique",
-    "description": "Expulse un air chargé du pouvoir des dragons droit devant pour infliger des dégâts en continu."
+    "description": "Expulse un souffle chargé du pouvoir des dragons droit devant lui pour infliger des dégâts en continu."
   },
   "EPalWazaID::DragonCanon": {
     "localized_name": "Canon Draconique",
@@ -113,7 +117,7 @@
   },
   "EPalWazaID::DragonWave": {
     "localized_name": "Déchaînement Draconique",
-    "description": "Libère rapidement le pouvoir des dragons pour toucher toute la zone autour de lui."
+    "description": "Libère rapidement le pouvoir des dragons pour infliger des dégâts autour de lui."
   },
   "EPalWazaID::ElecWave": {
     "localized_name": "Onde Électrique",
@@ -121,7 +125,7 @@
   },
   "EPalWazaID::Eruption": {
     "localized_name": "Pluie Volcanique",
-    "description": "Tire d’innombrables bombes volcaniques vers le ciel. Après un moment, elles retombent en pluie autour du lanceur."
+    "description": "Tire d'innombrables bombes volcaniques vers le ciel. Après un moment, elles retombent en pluie autour du lanceur."
   },
   "EPalWazaID::FireBall": {
     "localized_name": "Boule Enflammée",
@@ -129,7 +133,7 @@
   },
   "EPalWazaID::FireBlast": {
     "localized_name": "Tir Enflammé",
-    "description": "Tire un projectile enflammé qui file droit sur l’ennemi."
+    "description": "Tire un projectile enflammé qui file droit sur l'ennemi."
   },
   "EPalWazaID::FireSeed": {
     "localized_name": "Flammes Scindées",
@@ -137,7 +141,7 @@
   },
   "EPalWazaID::FlameFunnel": {
     "localized_name": "Concentration de Flammes",
-    "description": "Génère plusieurs sphères d’énergie ardente, qui relâchent d’innombrables boules de feu dirigées vers l’ennemi."
+    "description": "Génère plusieurs sphères d'énergie ardente, qui relâchent d'innombrables boules de feu dirigées vers l'ennemi."
   },
   "EPalWazaID::FlameWall": {
     "localized_name": "Mur de Flammes",
@@ -149,7 +153,7 @@
   },
   "EPalWazaID::FlareArrow": {
     "localized_name": "Trait de Feu",
-    "description": "Tire trois traits de feu successifs qui traquent l’ennemi."
+    "description": "Tire trois traits de feu successifs qui traquent l'ennemi."
   },
   "EPalWazaID::FlareTornado": {
     "localized_name": "Tempête Ardente",
@@ -161,11 +165,11 @@
   },
   "EPalWazaID::GhostFlame": {
     "localized_name": "Flamme Spirituelle",
-    "description": "Lance trois malédictions qui poursuivent inlassablement l'ennemi."
+    "description": "Lance trois projectiles maudits qui poursuivent inlassablement l'ennemi."
   },
   "EPalWazaID::GrassTornado": {
     "localized_name": "Tornade Verte",
-    "description": "Génère des tornades des deux côtés pour assaillir l'ennemi."
+    "description": "Génère deux tornades, une de chaque côté, pour assaillir l'ennemi."
   },
   "EPalWazaID::GravityShot": {
     "localized_name": "Tir Obscur",
@@ -193,7 +197,7 @@
   },
   "EPalWazaID::IceAge": {
     "localized_name": "Ère Glaciaire",
-    "description": "Plante des stalagmites aux pieds de l'ennemi sur une zone étendue."
+    "description": "Fait surgir des pics de glace sur une large zone sous les pieds de l'ennemi."
   },
   "EPalWazaID::IceBlade": {
     "localized_name": "Coupe-Glace",
@@ -201,7 +205,7 @@
   },
   "EPalWazaID::IceMissile": {
     "localized_name": "Missile de Glace",
-    "description": "Génère des lances de glace dans les airs et les fait s’abattre sur les ennemis."
+    "description": "Génère des lances de glace dans les airs et les fait s'abattre sur les ennemis."
   },
   "EPalWazaID::IceWall": {
     "localized_name": "Mur de Glace",
@@ -213,7 +217,7 @@
   },
   "EPalWazaID::IciclePierce": {
     "localized_name": "Grêle Tranchante",
-    "description": "Crée des stalactites dans le ciel pour les faire s'abattre sur l'ennemi."
+    "description": "Génère plusieurs lances de glace dans les airs et les projette sur l'ennemi."
   },
   "EPalWazaID::IcicleThrow": {
     "localized_name": "Morsure du Blizzard",
@@ -225,7 +229,7 @@
   },
   "EPalWazaID::LightningStrike": {
     "localized_name": "Coup de Foudre",
-    "description": "Fait s'abattre la foudre en faisant office de paratonnerre pour provoquer une explosion électrique."
+    "description": "Fait s'abattre la foudre en faisant office de paratonnerre pour provoquer une explosion électrique sur place."
   },
   "EPalWazaID::LineGeyser": {
     "localized_name": "Geyser",
@@ -245,15 +249,15 @@
   },
   "EPalWazaID::PoisonFog": {
     "localized_name": "Nuage Toxique",
-    "description": "Génère un brouillard toxique droit devant qui empoisonne l'adversaire."
+    "description": "Génère un brouillard empoisonné droit devant lui, qui empoisonne l'adversaire."
   },
   "EPalWazaID::PoisonShot": {
     "localized_name": "Tir Empoisonné",
-    "description": "Tire une flaque saturée de poison sur l'ennemi."
+    "description": "Projette de la boue toxique sur l'ennemi."
   },
   "EPalWazaID::PowerBall": {
     "localized_name": "Boule d'Énergie",
-    "description": "Accumule une immense quantité d’énergie pour créer et lancer une gigantesque boule destructrice."
+    "description": "Accumule une immense quantité d'énergie pour créer et lancer une gigantesque boule destructrice."
   },
   "EPalWazaID::PowerShot": {
     "localized_name": "Tir Puissant",
@@ -277,7 +281,7 @@
   },
   "EPalWazaID::RadiantBarrage": {
     "localized_name": "Salve Lumineuse",
-    "description": "Concentre une sphère de lumière qui poursuit lentement sa cible, à l’approche de l’ennemi, la sphère se scinde en une pluie de projectiles lumineux."
+    "description": "Concentre une sphère de lumière qui poursuit lentement sa cible, à l'approche de l'ennemi, la sphère se scinde en une pluie de projectiles lumineux."
   },
   "EPalWazaID::RaidCutter": {
     "localized_name": "Tranche-Rafale",
@@ -297,7 +301,7 @@
   },
   "EPalWazaID::RipTide": {
     "localized_name": "Vague Scélérate",
-    "description": "Fait surgir des vagues autour de l’ennemi, qui convergent ensuite vers le centre. À l’impact, une explosion d’eau jaillit en une puissante colonne."
+    "description": "Fait surgir des vagues autour de l'ennemi, qui convergent ensuite vers le centre. À l'impact, une explosion d'eau jaillit en une puissante colonne."
   },
   "EPalWazaID::RockBeat": {
     "localized_name": "Impact Rocheux",
@@ -313,7 +317,7 @@
   },
   "EPalWazaID::RootLance": {
     "localized_name": "Lierre Circulaire",
-    "description": "Fait jaillir de nombreuses racines acérées sous l’ennemi et tout autour de lui."
+    "description": "Fait jaillir de nombreuses racines acérées sous l'ennemi et tout autour de lui."
   },
   "EPalWazaID::SandTornado": {
     "localized_name": "Tornade de Sable",
@@ -321,11 +325,11 @@
   },
   "EPalWazaID::SandTwister": {
     "localized_name": "Tourbillon de Sable",
-    "description": "Génère plusieurs tourbillons de sable qui tournent en dessinant des cercles."
+    "description": "Génère plusieurs tourbillons de sable qui tournent continuellement en cercle."
   },
   "EPalWazaID::SeaGush": {
     "localized_name": "Éruption Aquatique",
-    "description": "Génère d'énormes colonnes d'eau aux endroits où se trouvent les ennemis, ainsi qu'autour d'eux, créant une explosion d'eau dévastatrice."
+    "description": "Fait jaillir de nombreuses colonnes d'eau à l'endroit où se trouve l'ennemi et tout autour de lui."
   },
   "EPalWazaID::SeedMachinegun": {
     "localized_name": "Mitraille-Graines",
@@ -341,11 +345,11 @@
   },
   "EPalWazaID::SelfDestruct_Bee": {
     "localized_name": "Sacrifice Ultime",
-    "description": "Joue le tout pour le tout en s'autodétruisant. Une technique d'honneur basée sur le sacrifice."
+    "description": "Joue le tout pour le tout en s'autodétruisant, mais tombe au combat avec honneur."
   },
   "EPalWazaID::SelfExplosion": {
     "localized_name": "Autodestruction Ultime",
-    "description": "Crée une énorme explosion au prix de sa propre vie. Il peut ensuite aller rejoindre les étoiles dans le ciel."
+    "description": "Crée une énorme explosion au prix de sa propre vie. Ceux qui se sacrifient pour leur devoir rejoignent les étoiles dans le ciel nocturne."
   },
   "EPalWazaID::ShadowBall": {
     "localized_name": "Balle Cauchemar",
@@ -393,7 +397,7 @@
   },
   "EPalWazaID::ThunderFunnel": {
     "localized_name": "Orbes de Plasma",
-    "description": "Génère deux sphères d’énergie électrique qui projettent d’innombrables orbes de foudre sur l’ennemi."
+    "description": "Génère deux sphères d'énergie électrique qui projettent d'innombrables orbes de foudre sur l'ennemi."
   },
   "EPalWazaID::ThunderRain": {
     "localized_name": "Pluie Foudroyante",
@@ -401,7 +405,7 @@
   },
   "EPalWazaID::ThunderSpear": {
     "localized_name": "Lance Foudroyante",
-    "description": "Un Javelot de foudre qui vole en ligne droite est lancé à grande vitesse vers l'ennemi."
+    "description": "Lance à grande vitesse un javelot de foudre qui file droit sur l'ennemi."
   },
   "EPalWazaID::ThunderStorm": {
     "localized_name": "Tempête Éclair",
@@ -461,7 +465,7 @@
   },
   "EPalWazaID::Unique_Baphomet_Dark_DarkKite": {
     "localized_name": "Griffe Cauchemardesque",
-    "description": "Compétence exclusive à Incineram Noct. S’élance vers l’ennemi en le frappant d’un coup de griffe ténébreuse avec la patte gauche, puis enchaîne avec une griffe rapide vers le bas de la patte droite."
+    "description": "Compétence exclusive à Incineram Noct. S'élance vers l'ennemi en le frappant d'un coup de griffe ténébreuse avec la patte gauche, puis enchaîne avec une griffe rapide vers le bas de la patte droite."
   },
   "EPalWazaID::Unique_Baphomet_SwallowKite": {
     "localized_name": "Griffe Infernale",
@@ -520,8 +524,8 @@
     "description": "Compétence exclusive à Shaolong. S'enveloppe d'eau avant de charger droit devant lui."
   },
   "EPalWazaID::Unique_BlueThunderHorse_FlashDash": {
-    "localized_name": "Charge Flash",
-    "description": "Compétence exclusive à Azurmane. Se déplace à la vitesse de l'éclair pour engloutir tout ce qui orbite autour de lui."
+    "localized_name": "Transfert éclair",
+    "description": "Compétence exclusive à Azurmane. Se déplace à la vitesse de l'éclair pour engloutir tout ce qui se trouve sur sa trajectoire."
   },
   "EPalWazaID::Unique_BlueThunderHorse_Tossin": {
     "localized_name": "Charge Flash",
@@ -533,7 +537,7 @@
   },
   "EPalWazaID::Unique_CaptainPenguin_Black_BodySlide_Electric": {
     "localized_name": "Glissade Foudroyante",
-    "description": "Compétence exclusive à Penking Lux. Il se couche sur le ventre et émet de l’électricité à travers tout son corps, glissant sur le sol et percutant l'ennemi avec une décharge électrique."
+    "description": "Compétence exclusive à Penking Lux. Il se couche sur le ventre et émet de l'électricité à travers tout son corps, glissant sur le sol et percutant l'ennemi avec une décharge électrique."
   },
   "EPalWazaID::Unique_CaptainPenguin_BodySlide": {
     "localized_name": "Capitaine Glissade",
@@ -549,11 +553,11 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Presse Cubique",
-    "description": "Compétence exclusive à Tetroise . S'élève dans les airs pour écraser l'ennemi sous son poids."
+    "description": "Compétence exclusive à Tetroise. S'élève dans les airs pour écraser l'ennemi sous son poids."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Écrasement Sacré",
-    "description": "Compétence exclusive à Tetroise Primo. S'élève dans les airs pour écraser l'ennemi. Diffuse de la lumière à l'atterrissage pour attaquer une nouvelle fois l'ennemi avec une colonne lumineuse."
+    "description": "Compétence exclusive à Tetroise Primo. S'élève dans les airs pour écraser l'ennemi. À l'atterrissage, de la lumière se propage autour de lui pour former des colonnes lumineuses qui frappent les ennemis alentour."
   },
   "EPalWazaID::Unique_CuteMole_DiggingAttack": {
     "localized_name": "Fouission",
@@ -569,7 +573,7 @@
   },
   "EPalWazaID::Unique_DarkMechaDragon_BeamSlash": {
     "localized_name": "Taillade Rayonnante",
-    "description": "Compétence exclusive à Xenolord. Matérialise une puissante épée avec sa main droite et effectue deux taillades en se déplaçant à toute vitesse."
+    "description": "Compétence exclusive à Xenolord. Matérialise une puissante épée à rayon avec sa main droite et effectue deux taillades en se déplaçant à toute vitesse."
   },
   "EPalWazaID::Unique_DarkMechaDragon_ConvergentBeam": {
     "localized_name": "Rayon Astral",
@@ -577,11 +581,11 @@
   },
   "EPalWazaID::Unique_DarkMechaDragon_FunnelLaser": {
     "localized_name": "Laser Oméga",
-    "description": "Compétence exclusive à Xenolord. Invoque depuis un espace extradimensionnel une lumière destructrice qu’il projette frénétiquement dans toutes les directions, anéantissant tout ce qui croise son regard."
+    "description": "Compétence exclusive à Xenolord. Invoque depuis un espace extradimensionnel une lumière destructrice qu'il projette frénétiquement dans toutes les directions, anéantissant tout ce qui croise son regard."
   },
   "EPalWazaID::Unique_DarkMechaDragon_SetFunnel": {
     "localized_name": "Ailes Traqueuses",
-    "description": "Compétence exclusive à Xenolord. Génère quatre ailes satellites dotées d’un système d’attaque automatique. Lors de la prochaine attaque, elles traquent l’ennemi et frappent automatiquement."
+    "description": "Compétence exclusive à Xenolord. Génère quatre ailes satellites dotées d'un système d'attaque automatique. Lors de la prochaine attaque, elles traquent l'ennemi et frappent automatiquement."
   },
   "EPalWazaID::Unique_DarkMechaDragon_WarpComet": {
     "localized_name": "Météore Cosmique",
@@ -593,7 +597,7 @@
   },
   "EPalWazaID::Unique_Deer_Ground_DirtyHorn": {
     "localized_name": "Corne Boueuse",
-    "description": "Compétence exclusive à Eikthyrdeer Terra. Charge l'ennemi en projetant de la boue avec ses bois. Peut être dirigé lorsqu’il est chevauché."
+    "description": "Compétence exclusive à Eikthyrdeer Terra. Charge l'ennemi en projetant de la boue avec ses bois. Peut être dirigé lorsqu'il est chevauché."
   },
   "EPalWazaID::Unique_Deer_PushupHorn": {
     "localized_name": "Corne Ascendante",
@@ -601,15 +605,15 @@
   },
   "EPalWazaID::Unique_DomeArmorDragon_ExplosiveMissile": {
     "localized_name": "Missile Kaboum",
-    "description": "Compétence exclusive à Aegidron. Attaque en tirant une salve de missiles à fragmentation depuis ses ailes."
+    "description": "Compétence exclusive à Aegidron. Attaque en tirant une salve de missiles explosifs depuis ses ailes."
   },
   "EPalWazaID::Unique_DrillGame_ShellAttack": {
     "localized_name": "Coquille Rotative",
-    "description": "Compétence exclusive à Digtoise. Tournoie sur lui-même à grande vitesse afin de se déplacer et d'infliger des dégâts en continu à l'ennemi en lui assénant des taillades."
+    "description": "Compétence exclusive à Digtoise. Tournoie sur lui-même à grande vitesse afin de se déplacer et de perforer l'ennemi avec sa foreuse, lui infligeant des dégâts continus."
   },
   "EPalWazaID::Unique_Eagle_GlidingNail": {
     "localized_name": "Griffe Planante",
-    "description": "Compétence exclusive à Galeclaw. Envoie ses serres en avant pour fendre l'air vigoureusement."
+    "description": "Compétence exclusive à Galeclaw. Tend ses serres vers l'avant et effectue une charge en planant à toute vitesse."
   },
   "EPalWazaID::Unique_ElecPanda_ElecScratch": {
     "localized_name": "Griffe Éclair",
@@ -629,7 +633,7 @@
   },
   "EPalWazaID::Unique_ElecSnail_ShellCharge": {
     "localized_name": "Électrocarapace",
-    "description": "Compétence exclusive à Snock. Se replie dans sa carapace pour réduire les dégâts et recharger son énergie électrique. Une fois la recharge terminée, l'énergie est libérée pour infliger des dégâts aux ennemis environnants. Après l'attaque, la puissance des compétences de type foudre de ce Pal augmente temporairement."
+    "description": "Compétence exclusive à Snock. Se replie dans sa carapace pour réduire les dégâts et recharger son énergie électrique. Une fois la recharge terminée, l'énergie est libérée pour infliger des dégâts aux ennemis environnants. Après la décharge, la puissance des compétences de type foudre de ce Pal augmente temporairement."
   },
   "EPalWazaID::Unique_FairyDragon_FairyTornado": {
     "localized_name": "Ouragan Mystique",
@@ -641,23 +645,23 @@
   },
   "EPalWazaID::Unique_FengyunDeeper_CloudTempest": {
     "localized_name": "Tempête Nuageuse",
-    "description": "Compétence exclusive à Fenglope. Manipule l’atmosphère et charge vers l’avant, enveloppé d’une puissante pression du vent."
+    "description": "Compétence exclusive à Fenglope. Manipule l'atmosphère et charge vers l'avant, enveloppé d'une puissante pression du vent."
   },
   "EPalWazaID::Unique_FengyunDeeper_Electric_ThunderTempest": {
     "localized_name": "Tempête Orageuse",
-    "description": "Compétence exclusive à Fenglope Lux. Manipule l’atmosphère et charge vers l’avant, enveloppé de nuages orageux."
+    "description": "Compétence exclusive à Fenglope Lux. Manipule l'atmosphère et charge vers l'avant, enveloppé de nuages orageux."
   },
   "EPalWazaID::Unique_FireKirin_Dark_DarkTossin": {
     "localized_name": "Charge-Ombre",
-    "description": "Compétence exclusive à Pyrin Noct. S'enveloppe de feu obscur avant de charger vers l'avant. Des flammes restent en suspension après son passage."
+    "description": "Compétence exclusive à Pyrin Noct. S'enveloppe de flammes ténébreuses avant de charger vers l'avant. Des flammes continuent de brûler dans son sillage."
   },
   "EPalWazaID::Unique_FireKirin_Tackle": {
     "localized_name": "Charge-Flammes",
-    "description": "Compétence exclusive à Pyrin. S'enveloppe de feu avant de charger vers l'avant. Des flammes restent en suspension après son passage."
+    "description": "Compétence exclusive à Pyrin. S'enveloppe de feu avant de charger vers l'avant. Des flammes continuent de brûler dans son sillage."
   },
   "EPalWazaID::Unique_FlameBuffalo_FlameHorn": {
     "localized_name": "Corne Brûlante",
-    "description": "Compétence exclusive à Arsox. Se concentre sur l'ennemi et le charge à pleine puissance en levant ses cornes vers le ciel."
+    "description": "Compétence exclusive à Arsox. Vise l'ennemi avant de charger à toute vitesse en levant sa corne."
   },
   "EPalWazaID::Unique_FlowerDinosaur_Electric_ThunderWhip": {
     "localized_name": "Fracas Éclair",
@@ -675,21 +679,25 @@
     "localized_name": "Balade Toxique",
     "description": "Compétence exclusive à Dandilord. Glisse sur le sol jusqu'à l'ennemi tout en diffusant une brume corrosive. La brume générée persiste un certain temps."
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Lance Protectrice",
+    "description": "Attaque l'ennemi avec une lance. Une technique de lance perfectionnée par Lily pour protéger les Pals."
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Croc Sauvage",
-    "description": "Compétence réservée à Direhowl. Se jette sur l'ennemi et l'attaque en le mordant."
+    "description": "Bondit rapidement sur l'ennemi pour lui infliger une morsure."
   },
   "EPalWazaID::Unique_Garm_BiteV2": {
     "localized_name": "Double Croc",
-    "description": "Attaque l'ennemi au moyen de morsures consécutives."
+    "description": "Se rue sur l'ennemi pour lui asséner une série de morsures rapides."
   },
   "EPalWazaID::Unique_GhostAnglerfish_Fire_SweepBait_Fire": {
     "localized_name": "Fouet-Lanterne Ardente",
-    "description": "Compétence exclusive à Ghangler Ignis. Balaye violemment l’avant avec sa lanterne frontale enflammée."
+    "description": "Compétence exclusive à Ghangler Ignis. Balaye violemment l'avant avec sa lanterne frontale enflammée."
   },
   "EPalWazaID::Unique_GhostAnglerfish_SweepBait": {
     "localized_name": "Fouet-Lanterne",
-    "description": "Compétence exclusive à Ghangler. Balaye violemment l’avant avec sa longue lanterne frontale."
+    "description": "Compétence exclusive à Ghangler. Balaye violemment l'avant avec sa longue lanterne frontale."
   },
   "EPalWazaID::Unique_GhostBeast_Tossin": {
     "localized_name": "Ruée Spirituelle",
@@ -697,7 +705,7 @@
   },
   "EPalWazaID::Unique_GhostDragon_PhosphorousBeam": {
     "localized_name": "Phosphorayon",
-    "description": "Compétence exclusive à Eidrolon. Souffle un faisceau de chaleur intense pendant un certain temps, lequel se termine par une énorme explosion."
+    "description": "Compétence exclusive à Eidrolon. Souffle un faisceau de chaleur intense pendant un certain temps, puis provoque une énorme explosion à l'endroit où il projetait son rayon."
   },
   "EPalWazaID::Unique_GhostDragon_TailSlash": {
     "localized_name": "Queue Tranchante",
@@ -793,7 +801,7 @@
   },
   "EPalWazaID::Unique_Horus_PerfectStorm": {
     "localized_name": "Vague Brûlante",
-    "description": "Compétence exclusive à Faleris. Génère plusieurs tornades brûlantes, puis s'enveloppe de flammes pour charger. Les tornades se rassemblent au centre pour en former une géante."
+    "description": "Compétence exclusive à Faleris. Génère plusieurs tornades brûlantes, puis charge en planant. Les tornades se rassemblent au centre pour n'en former qu'une seule, gigantesque."
   },
   "EPalWazaID::Unique_Horus_Water_AquaStorm": {
     "localized_name": "Ailes Aqueuses",
@@ -801,7 +809,7 @@
   },
   "EPalWazaID::Unique_IceCrocodile_SpitAttack": {
     "localized_name": "Crachat Glacé",
-    "description": "Compétence exclusive à Munchill. Attaque en crachant trois grenades qui ont été refroidies sans être digérées à l'intérieur de son corps. Et s'il pouvait cracher quelque chose d'encore plus dangereux ?"
+    "description": "Compétence exclusive à Munchill. Attaque en crachant trois grenades qui ont été refroidies sans être digérées à l'intérieur de son corps. Il lui arrive parfois de cracher quelque chose d'encore plus dangereux... ?"
   },
   "EPalWazaID::Unique_IceDeer_IceHorn": {
     "localized_name": "Ruée Glacée",
@@ -809,7 +817,7 @@
   },
   "EPalWazaID::Unique_IceHorse_Dark_DarkBladeAttack": {
     "localized_name": "Ailes Noires",
-    "description": "Compétence exclusive à Frostallion Noct. Accumule l'énergie ténébreuse dans ses ailes et s'élance pour trancher l'ennemi. L'énergie ténébreuse se change ensuite en un projectile autoguidé."
+    "description": "Compétence exclusive à Frostallion Noct. Accumule l'énergie ténébreuse dans ses ailes et s'élance pour trancher l'ennemi. L'énergie ténébreuse se change ensuite en plusieurs projectiles autoguidés."
   },
   "EPalWazaID::Unique_IceHorse_IceBladeAttack": {
     "localized_name": "Ailes Cristallines",
@@ -843,25 +851,49 @@
     "localized_name": "Lames Marines",
     "description": "Compétence exclusive à Panthalus. Attaque en projetant des lames d'eau acérées."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Lames Marines Ultra",
+    "description": "Compétence exclusive à la forme Ultra de Panthalus. Attaque en projetant trois lames d'eau acérées d'affilée."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Hurle-Cyclone",
-    "description": "Compétence exclusive à Panthalus. S'élance vers le ciel pour générer plusieurs cyclones géants qui poursuivent lentement les ennemis."
+    "description": "Compétence exclusive à Panthalus. Génère plusieurs cyclones géants. Ils poursuivent lentement les ennemis."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Hurle-Cyclone Ultra",
+    "description": "Compétence exclusive à la forme Ultra de Panthalus. Génère plusieurs cyclones géants. Ils poursuivent lentement les ennemis."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "Surgissement Colossal",
-    "description": "Compétence exclusive à Panthalus. Plonge dans l'eau avant d'en ressortir brusquement. L'énergie libérée à la sortie crée des ondulations touchant la zone alentour."
+    "description": "Compétence exclusive à Panthalus. Plonge dans l'eau avant d'en ressortir brusquement. En replongeant, il crée des ondulations qui se propagent alentour."
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Surgissement Colossal Ultra",
+    "description": "Compétence exclusive à la forme Ultra de Panthalus. Plonge dans l'eau avant d'en ressortir brusquement. En replongeant, il crée des ondulations qui se propagent alentour."
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Pluie de Bulles",
     "description": "Compétence exclusive à Panthalus. Tire une multitude de bulles qui poursuivent leur cible. Une fois arrivées à destination, elles restent en suspension avant d'éclater au contact ou après quelques secondes, infligeant des dégâts."
   },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Pluie de Bulles Ultra",
+    "description": "Compétence exclusive à la forme Ultra de Panthalus. Tire une multitude de bulles qui poursuivent leur cible. Une fois arrivées, elles restent en suspension. Elles éclatent au contact ou après quelques secondes, infligeant des dégâts."
+  },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Maelström",
     "description": "Compétence exclusive à Panthalus. Crée un tourbillon autour de l'ennemi. Celui-ci se resserre sur la cible en l'attirant vers son centre, puis finit par exploser en une colonne d'eau."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Maelström Ultra",
+    "description": "Compétence exclusive à la forme Ultra de Panthalus. Crée un tourbillon autour de l'ennemi. Celui-ci se resserre en attirant la cible vers son centre, puis finit par exploser en une colonne d'eau."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Déferlante Abyssale",
     "description": "Compétence exclusive à Panthalus. Percute l'ennemi de tout son poids, provoquant une vague à l'impact."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Déferlante Abyssale Ultra",
+    "description": "Compétence exclusive à la forme Ultra de Panthalus. Percute l'ennemi de tout son poids, provoquant une énorme vague."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Ouraglace",
@@ -877,11 +909,11 @@
   },
   "EPalWazaID::Unique_LeafMomonga_SomerSault": {
     "localized_name": "Volte-Feuille",
-    "description": "Compétence exclusive à Herbil. Après une brève préparation, il charge l’ennemi à grande vitesse pour infliger des dégâts, puis effectue un salto arrière pour revenir à sa position initiale."
+    "description": "Compétence exclusive à Herbil. Après s'être brièvement préparé, il percute l'ennemi à grande vitesse tout en effectuant un salto."
   },
   "EPalWazaID::Unique_LegendDeer_RadiantPurge_Otomo": {
     "localized_name": "Lumière Salvatrice",
-    "description": "Compétence exclusive à Hartalis. S’élève dans les airs, concentre une énergie divine et la libère vers le sol. L’orbe de lumière qui s’abat purifie tout sur son passage."
+    "description": "Compétence exclusive à Hartalis. S'élève dans les airs, concentre une immense énergie et la libère vers le sol. L'orbe de lumière qui s'abat purifie tout sur son passage."
   },
   "EPalWazaID::Unique_LegendDeer_RadiantWingRush": {
     "localized_name": "Ailes Célestes",
@@ -925,7 +957,7 @@
   },
   "EPalWazaID::Unique_Mothman_GiantSpore": {
     "localized_name": "Mégaspore",
-    "description": "Compétence exclusive à Silvance. Lance de gigantesques spores qui poursuivent l'ennemi. L'explosion à l'impact se propage sur une zone étendue."
+    "description": "Compétence exclusive à Silvance. Lance une gigantesque spore qui poursuit l'ennemi. L'explosion à l'impact se propage sur une zone étendue."
   },
   "EPalWazaID::Unique_Mothman_SporeScatter": {
     "localized_name": "Spores Explosives",
@@ -941,11 +973,11 @@
   },
   "EPalWazaID::Unique_NaughtyCat_CatPress": {
     "localized_name": "Presse Féline",
-    "description": "Compétence exclusive à Grintale. Se jette sur l'ennemi avec un sourire effronté avant de l'écraser de tout son poids."
+    "description": "Compétence exclusive à Grintale. Saute dans les airs avec un sourire effronté avant d'écraser l'ennemi de tout son poids."
   },
   "EPalWazaID::Unique_NightBlueHorse_DeathStep": {
     "localized_name": "Piétinement Mortel",
-    "description": "Compétence exclusive à Starryon. Déroute l’ennemi avec ses pas ondoyants, puis projette une lame d’énergie depuis sa corne acérée."
+    "description": "Compétence exclusive à Starryon. Déroute l'ennemi avec ses pas ondoyants, puis exécute une attaque tranchante avec sa corne acérée"
   },
   "EPalWazaID::Unique_NightBlueHorse_Neutral_AirStep": {
     "localized_name": "Pas Royal",
@@ -961,7 +993,7 @@
   },
   "EPalWazaID::Unique_NightLady_FlameNightmare": {
     "localized_name": "Valse Enflammée",
-    "description": "Compétence exclusive à Bellanoir Libero. Effectue une danse gracieuse en générant des anneaux de feu ondulants autour d’elle, puis libère des flammes fantomatiques qui traquent ses ennemis."
+    "description": "Compétence exclusive à Bellanoir Libero. Effectue une danse gracieuse en générant des anneaux de feu qui s'étendent autour d'elle, puis libère des flammes fantomatiques qui traquent ses ennemis."
   },
   "EPalWazaID::Unique_NightLady_WarpBeam": {
     "localized_name": "Floraison Cauchemardesque",
@@ -969,7 +1001,7 @@
   },
   "EPalWazaID::Unique_NightLady_WarpBeam_Straight": {
     "localized_name": "Rayons Cauchemardesques",
-    "description": "Compétence exclusive à Bellanoir. Disparaît et réapparaît avec des rayons lumineux."
+    "description": "Compétence exclusive à Bellanoir. Disparaît soudainement, puis réapparaît en tirant une multitude de rayons lumineux."
   },
   "EPalWazaID::Unique_OctopursGirl_InkJet": {
     "localized_name": "Fumée de Jais",
@@ -985,11 +1017,11 @@
   },
   "EPalWazaID::Unique_Plesiosaur_LongBreath": {
     "localized_name": "Souffle Persistant",
-    "description": "Compétence exclusive à Braloha. Il dresse son long cou et projette un souffle verdâtre au-dessus de l’ennemi, puis continue de souffler tout autour de lui, enveloppant la zone d’une haleine végétale persistante."
+    "description": "Compétence exclusive à Braloha. Depuis la base de son long cou jusqu'à l'extrémité de son museau, diffuse progressivement un souffle de type Plante."
   },
   "EPalWazaID::Unique_PoseidonOrca_TorrentLaser": {
     "localized_name": "Laser Torrentiel",
-    "description": "Compétence exclusive à Neptilius. S’élève légèrement dans les airs tout en concentrant de l’eau au niveau de sa gueule. Puis projette à trois reprises un jet d’eau à haute pression, balayant horizontalement et verticalement. À chaque point d’impact, une fissure s’ouvre, laissant jaillir de puissantes colonnes d’eau."
+    "description": "Compétence exclusive à Neptilius. S'élève légèrement dans les airs tout en concentrant de l'eau au niveau de sa gueule. Puis projette à trois reprises un jet d'eau à haute pression, balayant horizontalement et verticalement. À chaque point d'impact, une fissure s'ouvre, laissant jaillir de puissantes colonnes d'eau."
   },
   "EPalWazaID::Unique_PurpleSpider_SpiderRaid": {
     "localized_name": "Charge Arachnéenne",
@@ -997,11 +1029,11 @@
   },
   "EPalWazaID::Unique_QueenBee_SpinLance": {
     "localized_name": "Bâton Tournoyant",
-    "description": "Compétence exclusive à Elizabee. Accumule de la force dans son bâton pour la relâcher sur l'ennemi en tournoyant."
+    "description": "Compétence exclusive à Elizabee. Accumule de la force dans son bâton pour la libérer en tournoyant."
   },
   "EPalWazaID::Unique_RedArmorBird_TriplePeck": {
     "localized_name": "Ruée Aviaire",
-    "description": "Compétence exclusive à Ragnahawk. Bat des ailes vers l'avant en donnant des coups de bec enflammés devant, à droite et à gauche, créant ainsi de petites explosions."
+    "description": "Compétence exclusive à Ragnahawk. Bat des ailes vers l'avant en donnant des coups de bec enflammés devant, à droite et à gauche, créant ainsi une petite explosion."
   },
   "EPalWazaID::Unique_RedFlowerBird_JumpKick": {
     "localized_name": "Piétinement Floral",
@@ -1009,7 +1041,7 @@
   },
   "EPalWazaID::Unique_RobinHood_BowSnipe": {
     "localized_name": "Tir Précis",
-    "description": "Compétence exclusive à Robinquill. Tend son arc pour viser l’ennemi, puis décoche une puissante flèche."
+    "description": "Compétence exclusive à Robinquill. Tend son arc pour viser l'ennemi, puis décoche une puissante flèche."
   },
   "EPalWazaID::Unique_RockBeast_Ice_IceHorn": {
     "localized_name": "Carnage Glacé",
@@ -1029,15 +1061,19 @@
   },
   "EPalWazaID::Unique_SaintCentaur_OneSpearRushes": {
     "localized_name": "Lance Sacrée",
-    "description": "Compétence exclusive à Paladius. Se drape d’énergie sacrée et charge vers l’avant, la lance de la main gauche projetée devant lui. Le bouclier de la main droite bloque toutes les attaques pendant la charge."
+    "description": "Compétence exclusive à Paladius. Se drape d'énergie sacrée et charge vers l'avant, la lance de la main gauche projetée devant lui. Le bouclier de la main droite bloque toutes les attaques pendant la charge."
   },
   "EPalWazaID::Unique_SakuraSaurus_SideTackle": {
     "localized_name": "Fracas Corporel",
-    "description": "Compétence exclusive à Broncherry. Fait pivoter son corps à quatre-vingt-dix degrés avant de charger l'ennemi pour l'envoyer valser."
+    "description": "Compétence exclusive à Broncherry. Se tourne de côté avant de charger l'ennemi pour l'envoyer valser."
   },
   "EPalWazaID::Unique_SakuraSaurus_Water_SplashTackle": {
     "localized_name": "Plaquage Trempé",
-    "description": "Compétence exclusive à Broncherry Aqua. Tourne sur le côté et charge l’ennemi, le propulsant dans les airs dans un déluge d’eau."
+    "description": "Compétence exclusive à Broncherry Aqua. Tourne sur le côté et charge l'ennemi, le propulsant dans les airs dans un déluge d'eau."
+  },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Danse des Fleurs lunaires",
+    "description": "Attaque l'ennemi avec un katana. Ses coups de lame évoquent une danse, tels des pétales de cerisier valsant au vent."
   },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Croc Sauvage (Terra)",
@@ -1073,11 +1109,11 @@
   },
   "EPalWazaID::Unique_SifuDog_Counter": {
     "localized_name": "Posture Résolue",
-    "description": "Compétence exclusive à Dogen. Adopte une posture d’aïki, annulant toute attaque reçue, puis se téléporte sur l’ennemi pour lui asséner un puissant coup de paume."
+    "description": "Compétence exclusive à Dogen. Adopte une posture d'aïki qui annule toute attaque reçue, puis s'approche instantanément de l'ennemi pour lui asséner un puissant coup de paume."
   },
   "EPalWazaID::Unique_SnakeGirl_SnakeShot": {
     "localized_name": "Dispersion Toxique",
-    "description": "Compétence exclusive à Venusa. Les serpents sur sa tête crachent des projectiles de venin suivant une trajectoire parabolique. La mare toxique qui se forme à l'impact empoisonne les ennemis qui la touchent."
+    "description": "Compétence exclusive à Venusa. Les serpents sur sa tête crachent des projectiles de venin suivant une trajectoire parabolique. La mare toxique qui se forme à l'impact empoisonne ceux qui la touchent."
   },
   "EPalWazaID::Unique_SnowTigerBeastman_SnowImpact": {
     "localized_name": "Impact Glacial",
@@ -1091,6 +1127,10 @@
     "localized_name": "Lance Aiguille",
     "description": "Compétence exclusive à Beegarde. Se rue à toute vitesse sur l'ennemi et donne un coup de lance précis à la fin."
   },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Poing du Dragon Azur",
+    "description": "Attaque l'ennemi à coups de poing. Ses frappes, d'une fluidité remarquable, peuvent briser la roche."
+  },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Fou de la Gâchette",
     "description": "Compétence exclusive à Finsider. Sort deux pistolets à eau de sa bouche pour tirer six projectiles en alternant gauche et droite. Termine en combinant ses deux armes pour effectuer un tir puissant."
@@ -1101,7 +1141,7 @@
   },
   "EPalWazaID::Unique_TentacleTurtle_HydroSpin": {
     "localized_name": "Hydro-Tourbillon",
-    "description": "Compétence exclusive de Turtacle. Utilise la poussée d’un jet d’eau pour foncer à toute vitesse vers l’ennemi en tournoyant violemment."
+    "description": "Compétence exclusive de Turtacle. Utilise la poussée d'un jet d'eau pour foncer à toute vitesse vers l'ennemi en tournoyant violemment."
   },
   "EPalWazaID::Unique_ThunderBird_Ice_SnowStrom": {
     "localized_name": "Plongeon Glacial",
@@ -1109,7 +1149,7 @@
   },
   "EPalWazaID::Unique_ThunderBird_ThunderStorm": {
     "localized_name": "Plongeon Éclair",
-    "description": "Compétence exclusive à Beakon. Fait s'abattre la foudre sur la position de l'ennemi avant de le charger en faisant tomber des éclairs à gauche et à droite."
+    "description": "Compétence exclusive à Beakon. Fait s'abattre la foudre sur la position de l'ennemi avant de charger en planant et en faisant tomber des éclairs à gauche et à droite."
   },
   "EPalWazaID::Unique_ThunderDog_Bite": {
     "localized_name": "Croc Sauvage (Fulgura)",
@@ -1145,7 +1185,7 @@
   },
   "EPalWazaID::Unique_TropicalOstrich_DashKick": {
     "localized_name": "Coup de Pied Fulgurant",
-    "description": "Compétence exclusive à Palumba. Charge en sprintant pour asséner un violent coup de pied sauté à l’ennemi."
+    "description": "Compétence exclusive à Palumba. Charge en sprintant pour asséner un violent coup de pied sauté à l'ennemi."
   },
   "EPalWazaID::Unique_Umihebi_Fire_FireWindingTackle": {
     "localized_name": "Serpent de Feu",
@@ -1154,6 +1194,10 @@
   "EPalWazaID::Unique_Umihebi_WindingTackle": {
     "localized_name": "Serpent Marin",
     "description": "Compétence exclusive à Jormuntide. Rugit avant de charger l'ennemi en remuant son corps aqueux."
+  },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Marteau Brise-Glace",
+    "description": "Attaque l'ennemi avec un marteau de guerre. D'un coup puissant, il écrase ses adversaires sans pitié."
   },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Explosion Givrée",
@@ -1205,7 +1249,7 @@
   },
   "EPalWazaID::Unique_WhiteTiger_Ground_IronScratch": {
     "localized_name": "Griffe Rocailleuse",
-    "description": "Compétence exclusive à Cryolinx Terra. Frappe d’abord avec ses griffes, puis enchaîne avec un second coup, avant de porter un puissant balayage avec tout son corps. À chaque attaque, trois rochers sont projetés en éventail devant lui."
+    "description": "Compétence exclusive à Cryolinx Terra. Frappe d'abord avec ses griffes, puis enchaîne avec un second coup, avant de porter un puissant balayage avec tout son corps. À chaque attaque, trois rochers sont projetés en éventail devant lui."
   },
   "EPalWazaID::Unique_WhiteTiger_IceScratch": {
     "localized_name": "Griffe Blizzard",
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "Coupe-Sol",
     "description": "Compétence exclusive à Knocklem. Prend un grand élan pour lancer l'anneau situé sur son dos. Ce dernier se déplace selon une trajectoire circulaire."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Éclipse",
+    "description": "Compétence exclusive à Astralym. Utilisable uniquement lorsque la compétence de partenaire est activée. Projette un rayon dévastateur depuis l'anneau en rotation. L'anneau pivote à 360° tout en maintenant le rayon, anéantissant absolument tout. L'angle du rayon peut être modifié en déplaçant la caméra verticalement."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Arc Pulsar",
+    "description": "Compétence exclusive à Astralym. Utilisable uniquement lorsque la compétence de partenaire est activée. Lance un anneau tournoyant à grande vitesse qui lacère l'ennemi. Répète l'attaque trois fois."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Hyper Blazar",
+    "description": "Compétence exclusive à Astralym. Se penche en avant pour concentrer son énergie, puis libère un tir d'énergie surpuissant."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Déluge Sidéral",
+    "description": "Compétence exclusive à Astralym. Tire plusieurs projectiles lumineux dans les airs, qui s'abattent sur l'ennemi. Lorsque la compétence de partenaire est activée, le nombre de projectiles augmente."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Ravage-Monde",
+    "description": "Compétence exclusive à Astralym. Tire vers l'avant plusieurs projectiles lumineux qui traquent l'ennemi. Lorsque la compétence de partenaire est activée, le nombre de projectiles augmente."
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Charge Oculaire",
@@ -1249,7 +1313,7 @@
   },
   "EPalWazaID::Unique_YakushimaMonster002_SwordCharge": {
     "localized_name": "Charge de l'Épée",
-    "description": "Compétence exclusive à Épée envoûtée. Vise l'ennemi avant de se ruer dans sa direction."
+    "description": "Compétence exclusive à Épée envoûtée. Vise l'ennemi avant de se ruer dans sa direction pour lui porter un coup d'estoc."
   },
   "EPalWazaID::Unique_YakushimaMonster003_BatCharge": {
     "localized_name": "Assaut Vampire",
@@ -1261,7 +1325,7 @@
   },
   "EPalWazaID::Unique_Yakushima_MouthTossin": {
     "localized_name": "Charge Fulgurante",
-    "description": "Compétence exclusive à Œil de Cthulhu. Charge l'ennemi comme une fusée à plusieurs reprises."
+    "description": "Compétence exclusive à Œil de Cthulhu. Charge l'ennemi à toute vitesse à plusieurs reprises."
   },
   "EPalWazaID::Unique_Yakushima_SummonServant": {
     "localized_name": "Invocation de Serviteurs",
@@ -1269,11 +1333,11 @@
   },
   "EPalWazaID::Unique_Yeti_Grass_GrassBall": {
     "localized_name": "Roulade Herbeuse",
-    "description": "Compétence exclusive à Wumpo Botan. Fait rouler une boule d'herbe explosive en avançant, qu'il lance lorsqu'elle atteint sa taille maximale."
+    "description": "Compétence exclusive à Wumpo Botan. Fait rouler une boule d'herbe en avançant, puis la lance lorsqu'elle atteint sa taille maximale pour la faire exploser."
   },
   "EPalWazaID::Unique_Yeti_SnowBall": {
     "localized_name": "Boule de Neige",
-    "description": "Compétence exclusive à Wumpo. Fait rouler une boule de neige explosive en avançant, qu'il lance lorsqu'elle atteint sa taille maximale."
+    "description": "Compétence exclusive à Wumpo. Fait rouler une boule de neige en avançant, puis la lance lorsqu'elle atteint sa taille maximale pour la faire exploser."
   },
   "EPalWazaID::WallSplash": {
     "localized_name": "Éclabousse-Mur",
@@ -1285,7 +1349,7 @@
   },
   "EPalWazaID::WaterGun": {
     "localized_name": "Tir Aquatique",
-    "description": "Tire un projectile d'eau qui file droit sur l’ennemi."
+    "description": "Tire un projectile d'eau qui file droit sur l'ennemi."
   },
   "EPalWazaID::Weapon_Use": {
     "localized_name": "Utiliser l'arme",
@@ -1297,7 +1361,7 @@
   },
   "EPalWazaID::WindCutter": {
     "localized_name": "Coupe-Rafale",
-    "description": "Tire une lame de vent supersonique qui file droit sur l’ennemi."
+    "description": "Tire une lame de vent supersonique qui file droit sur l'ennemi."
   },
   "EPalWazaID::WindEdge": {
     "localized_name": "Tranche Venteuse",

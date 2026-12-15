@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Blasenmarsch",
-    "description": "Einzigartige Fähigkeit von Panthalus. Erzeugt zahlreiche Blasen um den Gegner, die ihn einkreisen und angreifen."
+    "description": "Einzigartige Fähigkeit von Panthalus. Erzeugt zahlreiche Blasen, die den Gegner einkreisen. Die Blasen ziehen sich zur Mitte zusammen und explodieren dann."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Mega-Blasenmarsch",
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Erzeugt zahlreiche Blasen, die den Gegner einkreisen. Die Blasen ziehen sich zur Mitte zusammen und lösen dann eine gewaltige Explosion aus."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Kreuzwind",
@@ -161,7 +165,7 @@
   },
   "EPalWazaID::GhostFlame": {
     "localized_name": "Seelenflammen",
-    "description": "Erzeugt drei Rachegeister, der dem Gegner hartnäckig nachsetzen."
+    "description": "Erzeugt drei Rachegeister, die dem Gegner hartnäckig nachsetzen."
   },
   "EPalWazaID::GrassTornado": {
     "localized_name": "Grastornado",
@@ -273,7 +277,7 @@
   },
   "EPalWazaID::Psychokinesis": {
     "localized_name": "Psychogravitation",
-    "description": "Manipuliert die Schwerkraft, um Gegner zu packen und sie aus großer Höhe gegen den Boden zu schmettern."
+    "description": "Nutzt die Schwerkraft, um Gegner zu packen und sie aus großer Höhe gegen den Boden zu schmettern."
   },
   "EPalWazaID::RadiantBarrage": {
     "localized_name": "Glanzhagel",
@@ -369,7 +373,7 @@
   },
   "EPalWazaID::StarMine": {
     "localized_name": "Sternenmine",
-    "description": "Lässt um den Gegner herum Sterne enstehen, die bei Berührung oder nach einiger Zeit explodieren."
+    "description": "Lässt um den Gegner herum Sterne entstehen, die bei Berührung oder nach einiger Zeit explodieren."
   },
   "EPalWazaID::StoneShotgun": {
     "localized_name": "Steinsalve",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Steinpresse",
-    "description": "Einzigartige Fähigkeit von Tetroise . Springt beinahe schwerelos in die Luft und begräbt Gegner unter seinem massigen Körper."
+    "description": "Einzigartige Fähigkeit von Tetroise. Springt beinahe schwerelos in die Luft und begräbt Gegner unter seinem massigen Körper."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Marmorpresse",
@@ -675,6 +679,10 @@
     "localized_name": "Toxintour",
     "description": "Einzigartige Fähigkeit von Dandilord. Stürmt in einer gleitenden Bewegung nach vorn und versprüht seinen Fäulnisnebel, der vorübergehend bestehen bleibt."
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Schützender Speer",
+    "description": "Greift Gegner mit ihrem Speer an. Diese Speertechnik wurde von Lily eigens entwickelt, um Pals zu beschützen."
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Alphazahn",
     "description": "Greift den Gegner an, indem es sich schnell auf ihn stürzt und zubeißt."
@@ -753,7 +761,7 @@
   },
   "EPalWazaID::Unique_GrassPanda_Electric_ElectricPunch": {
     "localized_name": "Elektro-Punch",
-    "description": "Einzigartige Fähigkeit von Mossanda Lux. Holt aus, indem er seinen Arm umherwirbelt undMossanda Luxversetzt dem Gegner vor ihm eine elektrisch geladene Rechte."
+    "description": "Einzigartige Fähigkeit von Mossanda Lux. Holt aus, indem er seinen Arm umherwirbelt und versetzt dem Gegner vor ihm eine elektrisch geladene Rechte."
   },
   "EPalWazaID::Unique_GrassPanda_MusclePunch": {
     "localized_name": "Mucki-Punch",
@@ -843,25 +851,49 @@
     "localized_name": "Aquaklinge",
     "description": "Einzigartige Fähigkeit von Panthalus. Schleudert rasiermesserscharfe Wasserklingen auf den Gegner."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Mega-Aquaklinge",
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Schleudert dreimal hintereinander rasiermesserscharfe Wasserklingen auf den Gegner."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Aquatornado",
     "description": "Einzigartige Fähigkeit von Panthalus. Steigt hoch empor und beschwört mehrere gewaltige Tornados, die den Gegner langsam verfolgen."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Mega-Aquatornado",
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Steigt hoch empor und beschwört mehrere gewaltige Tornados, die den Gegner langsam verfolgen."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "Titanensprung",
     "description": "Einzigartige Fähigkeit von Panthalus. Taucht unter Wasser und bricht kurz darauf hervor. Die Wucht des Sprungs erzeugt Wellen, die sich ausbreiten."
   },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Mega-Titanensprung",
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Taucht unter Wasser und bricht kurz darauf hervor. Die Wucht des Sprungs erzeugt Wellen, die sich ausbreiten."
+  },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Blasenregen",
     "description": "Einzigartige Fähigkeit von Panthalus. Feuert zahlreiche zielsuchende Blasen ab, die auch nach dem Aufprall an Ort und Stelle verbleiben. Die Blasen explodieren bei Berührung oder nach kurzer Zeit von selbst und verursachen Schaden."
   },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Mega-Blasenregen",
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Feuert zahlreiche zielsuchende Blasen ab, die auch nach dem Aufprall an Ort und Stelle verbleiben. Die Blasen explodieren bei Berührung oder nach kurzer Zeit von selbst und verursachen Schaden."
+  },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Mahlstrom",
-    "description": "Einzigartige Fähigkeit von Panthalus. Erzeugt einen Wasserstrudel um den Gegner. Der Strudel saugt das Ziel ein und verengt sich, bevor er als gewaltige Wassersäule explodiert."
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Erzeugt einen Wasserstrudel um den Gegner. Der Strudel saugt das Ziel ein und verengt sich, bevor er als gewaltige Wassersäule explodiert."
+  },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Mega-Mahlstrom",
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Erzeugt einen Wasserstrudel um den Gegner. Der Strudel saugt das Ziel ein und verengt sich, bevor er als gewaltige Wassersäule explodiert."
   },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
-    "localized_name": "Tsunamitackling",
+    "localized_name": "Gezeitenansturm",
     "description": "Einzigartige Fähigkeit von Panthalus. Rammt den Gegner mit seinem Körper und löst dabei eine gewaltige Welle aus."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Mega-Tsunamitackling",
+    "description": "Einzigartige Fähigkeit des verstärkten Panthalus. Rammt den Gegner mit seinem Körper und löst dabei eine gewaltige Welle aus."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Eissturm",
@@ -1004,7 +1036,7 @@
     "description": "Einzigartige Fähigkeit von Ragnahawk. Fliegt vorwärts, stößt mit dem Schnabel nach vorne und zu den Seiten und erzeugt dadurch kleine Explosionen."
   },
   "EPalWazaID::Unique_RedFlowerBird_JumpKick": {
-    "localized_name": "Blütenstempel",
+    "localized_name": "Blumenstampfer",
     "description": "Einzigartige Fähigkeit von Tropicaw. Schwingt sich sanft in die Luft und rammt seine scharfen Klauen mit voller Wucht in den Boden."
   },
   "EPalWazaID::Unique_RobinHood_BowSnipe": {
@@ -1038,6 +1070,10 @@
   "EPalWazaID::Unique_SakuraSaurus_Water_SplashTackle": {
     "localized_name": "Gischttackling",
     "description": "Einzigartige Fähigkeit von Broncherry Aqua. Dreht seinen Körper seitwärts und fegt den Gegner mit einem Gischt aufwirbelnden Bodycheck weg."
+  },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Mondblütentanz",
+    "description": "Greift Gegner mit einem Katana an. Sayas anmutiger Schwerttanz erinnert an Kirschblüten, die im Wind wirbeln."
   },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Alphazahn (Erde)",
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "Stachellanze",
     "description": "Einzigartige Fähigkeit von Beegarde. Stürmt mit hohem Tempo auf den Gegner zu und versetzt ihm zum Abschluss einen Speerstoß."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Azurdrachenfaust",
+    "description": "Greift Gegner mit ihren Fäusten an. Mit fließenden Bewegungen entfesselt Auri Schläge, die stark genug sind, selbst Felsen zu zerschmettern."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Trigger Happy",
@@ -1155,6 +1195,10 @@
     "localized_name": "Wellenschlängler",
     "description": "Einzigartige Fähigkeit von Jormuntide. Braust auf und stürmt, seinen in Wasser gehüllten Torso windend, auf den Gegner zu."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Frosthammer",
+    "description": "Greift Gegner mit einem Kriegshammer an. Mit einem majestätischen Schlag streckt Björn seine Gegner erbarmungslos nieder."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Kryoeruption",
     "description": "Einzigartige Fähigkeit von Reptyro Cryst. Stampft mit seinen Vorderläufen auf den Boden und verursacht an der Stelle, an der sich der Gegner befindet, eine Schneeeruption, in deren Umkreis Schneebälle herabregnen."
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "Erdschneider",
     "description": "Einzigartige Fähigkeit der Knocklem-Spezies. Schleudert den Ring auf seinem Rücken, der eine kreisförmige Flugbahn beschreibt."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Eklipse",
+    "description": "Einzigartige Fähigkeit von Astralym. Kann nur während der Verstärkung durch die Partnerfähigkeit eingesetzt werden. Feuert einen anhaltenden Lichtstrahl von ungeheurer Zerstörungskraft aus einem rotierenden Ring ab. Der Ring schwenkt um 360° und zieht mit dem Lichtstrahl eine Schneise der Vernichtung. Der Winkel des Lichtstrahls lässt sich durch vertikale Kamerabewegung ändern."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Ringpulsar",
+    "description": "Einzigartige Fähigkeit von Astralym. Kann nur während der Verstärkung durch die Partnerfähigkeit eingesetzt werden. Schleudert einen rasend schnell rotierenden Ring, der Gegner zerschneidet. Wiederholt diesen Angriff dreimal."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Hyperkanone",
+    "description": "Einzigartige Fähigkeit von Astralym. Nimmt eine nach vorne gebeugte Haltung ein, sammelt Kraft und feuert einen verheerenden Energieschuss ab."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Kaskadenhagel",
+    "description": "Einzigartige Fähigkeit von Astralym. Feuert mehrere Lichtgeschosse in den Himmel, die auf den Gegner herabregnen. Bei Verstärkung durch die Partnerfähigkeit erhöht sich die Anzahl der abgefeuerten Lichtgeschosse."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Erdglanzsalve",
+    "description": "Einzigartige Fähigkeit von Astralym. Feuert mehrere Lichtgeschosse nach vorne, die den Gegner verfolgen. Bei Verstärkung durch die Partnerfähigkeit erhöht sich die Anzahl der abgefeuerten Lichtgeschosse."
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Augapfel-Ansturm",

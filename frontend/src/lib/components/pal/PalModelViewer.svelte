@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
 	import * as THREE from 'three';
-	import Icon from '$lib/components/ui/icons/Icon.svelte';
+	import { skinsFor } from './skinPreview';
 	import type { Snippet } from 'svelte';
 	import {
 		onPalMeshLoaded,
@@ -34,7 +34,16 @@
 	let camera: THREE.PerspectiveCamera | null = null;
 	let radius = 1;
 
-	const modelUrl = $derived(palModelUrl(characterKey));
+	const skins = $derived(skinsFor(characterKey));
+	// A preview is local to this viewer and never writes to the save.
+	let selected = $state('');
+	const preview = $derived(skins.find((skin) => skin.id === selected));
+	const modelKey = $derived(preview?.id ?? characterKey);
+	const modelUrl = $derived(palModelUrl(modelKey));
+	$effect(() => {
+		void characterKey;
+		selected = '';
+	});
 
 	function place() {
 		if (!camera) return;
@@ -110,13 +119,13 @@
 		status = 'loading';
 
 		const attempt = () => {
-			const loaded = requestPalMesh(characterKey);
+			const loaded = requestPalMesh(modelKey);
 			if (loaded) {
 				source = loaded;
 				status = 'ready';
 				return true;
 			}
-			if (palMeshFailed(characterKey)) {
+			if (palMeshFailed(modelKey)) {
 				status = 'unavailable';
 				return true;
 			}
@@ -150,10 +159,14 @@
 	});
 </script>
 
-{#if status === 'unavailable'}
-	{@render fallback?.()}
-{:else}
-	<div class="relative size-full">
+<div class="relative size-full">
+	{#if status === 'unavailable'}
+		{#if preview?.image}
+			<img class="size-full object-contain pb-10" src={preview.image} alt={preview.id} />
+		{:else}
+			{@render fallback?.()}
+		{/if}
+	{:else}
 		<canvas
 			{@attach mount}
 			class="size-full cursor-grab touch-none active:cursor-grabbing"
@@ -171,5 +184,32 @@
 				<Spinner size="size-8" />
 			</div>
 		{/if}
-	</div>
-{/if}
+	{/if}
+	{#if skins.length}
+		<div
+			class="absolute bottom-1 left-1/2 flex max-w-full -translate-x-1/2 gap-1 rounded-lg bg-black/60 p-1"
+			role="group"
+			aria-label={m.appearance()}
+		>
+			<button
+				type="button"
+				class="size-8 rounded-md text-white aria-pressed:bg-white/25"
+				aria-pressed={!preview}
+				aria-label={m.pal_3d_model()}
+				onclick={() => (selected = '')}>3D</button
+			>
+			{#each skins as skin (skin.id)}
+				<button
+					type="button"
+					class="size-8 rounded-md aria-pressed:ring-2 aria-pressed:ring-white"
+					aria-label={skin.id}
+					title={skin.id}
+					aria-pressed={selected === skin.id}
+					onclick={() => (selected = skin.id)}
+				>
+					<img class="size-full object-contain" src={skin.image} alt="" />
+				</button>
+			{/each}
+		</div>
+	{/if}
+</div>

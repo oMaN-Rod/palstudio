@@ -57,6 +57,8 @@ fn self_pairs_come_from_the_table() {
             "KingWhale" | "WorldTreeDragon" => "DomeArmorDragon",
             // Flower-crowned Gumoss ties Gumoss on rank and loses on table order.
             "PlantSlime_Flower" => "PlantSlime",
+            // Golden Chikipi shares ChickenPal’s tribe and rank in 1.1.
+            "ChickenPal_Gold" => "ChickenPal",
             other => other,
         };
         assert_eq!(rows[0].child, expected, "{tribe} + {tribe}");

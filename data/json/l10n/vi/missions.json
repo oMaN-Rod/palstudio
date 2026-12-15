@@ -25,7 +25,7 @@
   },
   "Main_Capture30Pal": {
     "localized_name": "Bắt 30 Pal bất kỳ",
-    "description": "Thiết bị này có chức năng thu thập thông tin Pal, được gọi là Từ Điển Pal. Có thể lưu trữ dữ liệu của tối đa 12 Pal mỗi loài. Bắt được nhiều Pal sẽ giúp bạn nhận thêm nhiều điểm kinh nghiệm. Đầu tiên, hãy bắt 30 Pal. Một đội hình đa dạng về năng lực sẽ giúp ích rất nhiều cho bạn khi đối mặt với những kẻ địch mạnh."
+    "description": "Thiết bị này có chức năng thu thập thông tin Pal, được gọi là Từ Điển Pal, có thể lưu trữ dữ liệu của tối đa 12 cá thể Pal cho mỗi loài. Bắt được nhiều Pal sẽ giúp bạn nhận thêm nhiều điểm kinh nghiệm. Trước tiên, hãy thử bắt 30 Pal. Một đội hình đa dạng về năng lực sẽ giúp ích rất nhiều cho bạn khi đối mặt với những kẻ địch mạnh."
   },
   "Main_CaptureDeerGround": {
     "localized_name": "Khu Cấm Săn Bắt",
@@ -37,15 +37,15 @@
   },
   "Main_CaptureSheepBall": {
     "localized_name": "Pal Yếu Nhất",
-    "description": "Tận dụng SheepBall: SheepBall có sức chiến đấu thấp và rất dễ bắt nhưng lại vô cùng khéo léo, có thể hỗ trợ nhiều công việc thủ công vốn dĩ là của con người. Đây chắc chắn sẽ là người bạn đồng hành đáng tin cậy để bắt đầu mở rộng căn cứ. Ngoài ra, bạn còn có thể thu được những nguyên liệu thiết yếu cho sinh hoạt như Lông Cừu và Thịt Cừu Lamball , v.v... Trước mắt, việc bắt giữ vài cá thể Pal này sẽ giúp quá trình phát triển căn cứ trở nên thuận lợi hơn."
+    "description": "Tận dụng SheepBall: SheepBall có sức chiến đấu thấp và rất dễ bắt nhưng lại vô cùng khéo léo, có thể hỗ trợ nhiều công việc thủ công vốn dĩ là do con người đảm nhiệm. Đây chắc chắn sẽ là cộng sự đáng tin cậy để bắt đầu mở rộng căn cứ. Bạn cũng có thể thu được những vật liệu thiết yếu cho sinh hoạt như Lông Cừu và Thịt Cừu Lamball. Trước mắt, việc bắt giữ vài cá thể Pal này sẽ giúp quá trình mở rộng căn cứ trở nên thuận lợi hơn."
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "Pal Yếu Nhất",
-    "description": "Đảo Palpagos là thế giới của kẻ mạnh, nơi |cá lớn nuốt cá bé|. SheepBall là loài Pal nằm dưới đáy chuỗi thức ăn và rất dễ bắt. Tuy nhiên, với sự khéo léo, chúng có thể hỗ trợ bạn thực hiện nhiều công việc khác nhau. Đầu tiên, hãy thử bắt 5 con SheepBall. Chúng sẽ là những cộng sự đáng tin cậy cho bước khởi đầu để mở rộng căn cứ. Bạn cũng có thể thu được những vật liệu thiết yếu để sinh tồn từ Lamball , như Lông Cừu hoặc Thịt Cừu Lamball . Để tồn tại trong thế giới khắc nghiệt này, bạn phải tận dụng mọi thứ có thể."
+    "description": "Đảo Palpagos là thế giới “cá lớn nuốt cá bé”. SheepBall là loài Pal nằm dưới đáy chuỗi thức ăn và rất dễ bắt. Tuy nhiên, với sự khéo léo, chúng có thể hỗ trợ bạn thực hiện nhiều công việc khác nhau. Trước tiên, hãy thử bắt 5 con SheepBall. Chúng sẽ là những cộng sự đáng tin cậy cho bước khởi đầu để mở rộng căn cứ. Bạn cũng có thể thu được những vật liệu thiết yếu cho sinh hoạt từ SheepBall, như Lông Cừu hoặc Thịt Cừu Lamball. Để tồn tại trong thế giới khắc nghiệt này, bạn phải tận dụng mọi thứ có thể."
   },
   "Main_CatchPal": {
     "localized_name": "Bắt giữ Pal",
-    "description": "Chế tạo Quả Cầu Pal và Thu phục Pal: Như bạn đã thấy, hòn đảo này là nơi sinh sống của vô số sinh vật bí ẩn. Những sinh vật được gọi là “Pal” này có những đặc điểm sinh thái phong phú cùng trí thông minh cao. Chúng sẽ vô cùng hữu ích cho các hoạt động nghiên cứu của chúng ta. Bạn có thể bắt Pal bằng một công cụ gọi là “Quả Cầu Pal”. Cơ chế của công cụ này cũng rất bí ẩn… nhưng một khi đã bị bắt, các Pal sẽ trở nên ngoan ngoãn và nghe lời con người. Hãy mở màn hình Kỹ Thuật trong Menu để xem cách chế tạo Quả Cầu Pal sau đó hãy thu thập Mảnh Paldium làm nguyên liệu. Loại khoáng thạch kỳ lạ phát ra ánh sáng xanh này thường được tìm thấy ở khu vực gần nguồn nước. Sau đó, hãy sử dụng Bàn Gia Công Nguyên Thủy để chế tạo Quả Cầu Pal , như vậy là bạn đã hoàn tất việc chuẩn bị để bắt Pal. Khi bắt Pal, hãy cố gắng làm suy yếu thể lực của chúng để giảm sức kháng cự và tăng tỷ lệ bắt thành công. Hãy nhớ rằng phần lớn các Pal sẽ phản kháng, vì vậy hãy bắt đầu với những Pal nhỏ và yếu cho đến khi bạn đã trang bị bản thân đầy đủ."
+    "description": "Chế tạo Quả Cầu Pal và Thu phục Pal: Như bạn đã thấy, hòn đảo này là nơi sinh sống của vô số sinh vật bí ẩn. Những sinh vật được gọi là “Pal” này có những đặc điểm sinh thái phong phú cùng trí thông minh cao. Chúng sẽ vô cùng hữu ích cho các hoạt động nghiên cứu của chúng ta. Bạn có thể bắt Pal bằng một công cụ gọi là “Quả Cầu Pal”. Cơ chế của công cụ này cũng rất bí ẩn… nhưng một khi đã bị bắt, các Pal sẽ trở nên ngoan ngoãn và nghe lời con người. Hãy mở màn hình Kỹ Thuật trong Menu để xem cách chế tạo Quả Cầu Pal sau đó hãy thu thập Mảnh Paldium làm nguyên liệu. Loại khoáng thạch kỳ lạ phát ra ánh sáng xanh này thường được tìm thấy ở khu vực gần nguồn nước. Sau đó, hãy sử dụng Bàn Gia Công Nguyên Thủy để chế tạo Quả Cầu Pal, như vậy là bạn đã hoàn tất việc chuẩn bị để bắt Pal. Khi bắt Pal, hãy cố gắng làm suy yếu thể lực của chúng để giảm sức kháng cự và tăng tỷ lệ bắt thành công. Hãy nhớ rằng phần lớn các Pal sẽ phản kháng, vì vậy hãy bắt đầu với những Pal nhỏ và yếu cho đến khi bạn đã trang bị bản thân đầy đủ."
   },
   "Main_CollectCrystal": {
     "localized_name": "Paldium",
@@ -157,7 +157,7 @@
   },
   "Main_PrepareEquipment": {
     "localized_name": "Chuẩn bị thiết bị",
-    "description": "Chế tạo trang bị: Trước hết, dùng lông cừu thu được từ Lamball để chế biến thành Vải tại Bàn Gia Công, sau đó chế tạo Trang Phục Vải . Tiếp theo, ứng dụng khả năng tự phục hồi của Paldium để phát triển Khiên Thường. Cuối cùng là Dù Lượn Thường để thăm dò những địa hình có độ dốc lớn. Khi đã chuẩn bị đầy đủ những trang bị này, quá trình khảo sát sẽ trở nên hiệu quả hơn."
+    "description": "Chế tạo trang bị: Trước hết, dùng lông cừu thu được từ SheepBall để chế biến thành Vải tại Bàn Gia Công, sau đó chế tạo Trang Phục Vải. Tiếp theo, ứng dụng khả năng tự phục hồi của Paldium để phát triển Khiên Thường. Cuối cùng là Dù Lượn Thường để thăm dò những địa hình có độ dốc lớn. Khi đã chuẩn bị đầy đủ những trang bị này, quá trình khảo sát sẽ trở nên hiệu quả hơn."
   },
   "Main_RayneSyndicate": {
     "localized_name": "Tổ Chức Săn Trộm Rayne",
@@ -221,7 +221,7 @@
   },
   "Main_WorkerPal": {
     "localized_name": "Cho Pal Làm Việc",
-    "description": "Pal sẽ làm việc cùng bạn và giúp xây dựng Căn cứ. Truy cập Palbox, chọn 1 Pal đã bắt được từ menu Quản lý để đưa ra Căn cứ."
+    "description": "Pal sẽ làm việc cùng bạn và giúp xây dựng căn cứ. Vào Palbox, chọn 1 Pal đã bắt được từ menu Quản lý để đưa ra căn cứ."
   },
   "Main_WorldTreeAbyss": {
     "localized_name": "Tai Ương Bị Giam Cầm",
@@ -231,9 +231,45 @@
     "localized_name": "Ngày Đi Câu Lý Tưởng",
     "description": "Tình hình đi câu thế nào rồi? {PalName} chắc ở vùng nước quanh đây thôi. Nếu có được thịt của {PalName} thì nhất định hãy chia cho tôi nhé!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "Ngàn năm chờ đợi, mùa xuân tìm đến",
+    "description": "Bạn được một cư dân Miền Ánh Dương nhờ giúp đỡ Auri."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "Kẻ thống trị trong ngục tù",
+    "description": "Bạn được một cư dân sa mạc nhờ thuyết phục Marcus, kẻ đang bị giam giữ."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Linh hồn rực cháy trở lại",
+    "description": "Một tín đồ thuộc nhóm Đồng Minh Ngọn Lửa Vĩnh Cửu đã nhờ bạn giúp khôi phục ngọn lửa tinh thần cho Axel."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Ngươi, chớ tự lừa dối chính mình",
+    "description": "Bạn được một người dân làng trúc nhờ tìm kiếm Lily."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Say trong tự do",
+    "description": "Bạn được Saya nhờ thu thập một thứ."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Đối tượng cần quan sát",
+    "description": "Bạn được một thành viên của Đơn Vị Nghiên Cứu Gen yêu cầu đến gặp Victor."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Vị vua đích thực",
+    "description": "Bạn được một người dân Feybreak nhờ tìm Bjorn."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "Ngày tàn của một hành tinh",
+    "description": "Bạn gặp lại Zenara trên bãi biển ở Đảo Gió Thổi."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Yêu Cầu Của Thợ Săn Pal Kỳ Cựu",
     "description": "Đôi mắt của bạn không hề tầm thường... Đó là ánh mắt sắc bén của một thợ săn lão luyện. Tôi nhận thấy thực lực của bạn nên có một việc muốn nhờ bạn."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Sinh mệnh mới",
+    "description": "Có vẻ Zenara muốn nhờ bạn đi thu thập nguyên liệu."
   },
   "Sub_Breeder01": {
     "localized_name": "Bước Đầu Phối Giống",
@@ -249,7 +285,7 @@
   },
   "Sub_Breeder04": {
     "localized_name": "Kế Hoạch Nhân Giống Splatterina",
-    "description": "Bạn đã thu thập đủ Splatterina cho tôi chưa? Có 10 con là đủ để nhân giống rồi. Trông cậy vào bạn đấy!"
+    "description": "Bạn đã thu thập đủ Splatterina cho tôi chưa? 10 con là đủ để nhân giống rồi. Trông cậy vào bạn đấy!"
   },
   "Sub_DeliveryQuartz": {
     "localized_name": "Thu thập Thạch Anh Tinh Khiết",
@@ -389,7 +425,7 @@
   },
   "Sub_Ranger04": {
     "localized_name": "Thu Thập Mật Hoa",
-    "description": "Bạn có tìm thấy con Beegarde hay Elizabee không? Chỉ cần 3 con là đủ rồi!"
+    "description": "Bạn có tìm thấy Beegarde hay Elizabee không? Chỉ cần 3 con là đủ rồi!"
   },
   "Sub_RookieExpeditionTeam01": {
     "localized_name": "Đội Điều Tra Tập Sự",
@@ -409,7 +445,7 @@
   },
   "Sub_Scholar01": {
     "localized_name": "Chứng Minh Huyền Thoại!",
-    "description": "Nào, hãy đi tìm Pal Huyền Thoại! Theo những gì ta biết, tại đỉnh núi thiêng phủ tuyết trắng phương Bắc, sa mạc khô cằn phía Đông và vùng đất tận cùng gọi là Miền Ánh Dương, mỗi nơi đều có ít nhất một Pal Huyền Thoại đang ẩn mình. Nếu leo lên mỏm đá lớn đằng đó, ngươi sẽ có thể nhìn thấy rất xa. Lão chờ tin tốt của ngươi!"
+    "description": "Nào, hãy đi tìm Pal Huyền Thoại đi! Theo những gì ta biết, tại đỉnh Núi Tỏa Hồn Ánh Bạc phương Bắc, Cồn Cát Khát Khô phía Đông và vùng đất tận cùng gọi là Miền Ánh Dương, mỗi nơi đều có ít nhất 1 Pal Huyền Thoại đang ẩn mình. Nếu leo lên mỏm đá lớn đằng đó, ngươi sẽ có thể nhìn thấy rất xa. Lão chờ tin tốt của ngươi!"
   },
   "Sub_Scholar02": {
     "localized_name": "Công Tắc Động Lực",
@@ -422,6 +458,10 @@
   "Sub_Scholar04": {
     "localized_name": "Dò Tìm Kim Loại",
     "description": "Sao rồi? Đã thu thập được Chromite chưa? Nếu có máy dò kim loại, có thể bạn sẽ tìm được Chromite nằm sâu dưới lòng đất ở đâu đó trên hòn đảo này."
+  },
+  "Sub_SkinChange": {
+    "localized_name": "Diện trang phục cho cả Pal",
+    "description": "Bạn được một Nhà Huấn Luyện Pal sành điệu giới thiệu về “Thiết Bị Trưng Diện Pal”."
   },
   "Sub_StrongOldMan01": {
     "localized_name": "Nhà Thám Hiểm Bị Giam Cầm",
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "Quá Khứ",
-    "description": "Harold đứng dưới gốc Cây Thế Giới, dường ông ta như có điều gì đó muốn tiết lộ với bạn. Phải chăng ông ta muốn đối mặt với quá khứ và thú nhận điều gì đó? Hay ông ta muốn để lại câu chuyện của mình trong ký ức của người khác? Từ vẻ mặt kiên quyết của ông ta, thật khó để biết được."
+    "description": "Harold dường như có điều gì đó muốn tiết lộ với bạn. Phải chăng ông ta muốn đối mặt với quá khứ và thú nhận điều gì đó? Hay ông ta muốn để lại câu chuyện của mình trong ký ức của người khác? Từ vẻ mặt kiên quyết của ông ta, thật khó để biết được."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "Hồi Kết Của Kỵ Sĩ",
     "description": "Bạn sẽ chứng kiến số phận của người đàn ông này."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "Kẻ mạnh ăn kẻ yếu",
+    "description": "Sau khi nghe bạn nói về Cây Thế Giới và Tai Ương, có vẻ Marcus đang muốn có thêm sức mạnh."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "Một tầm cao mới",
+    "description": "Sau khi nghe bạn nói về Cây Thế Giới và Tai Ương, có vẻ Axel đang muốn có thêm sức mạnh."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Nếu là cậu",
+    "description": "Sau khi nghe bạn nói về Cây Thế Giới và Tai Ương, có vẻ Zoe đang muốn có thêm sức mạnh."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Để giữ lời hứa",
+    "description": "Sau khi nghe bạn nói về Cây Thế Giới và Tai Ương, có vẻ Lily đang muốn có thêm sức mạnh."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Phá vỡ sự vĩnh hằng",
+    "description": "Sau khi nghe bạn nói về Cây Thế Giới và Tai Ương, có vẻ Saya đang muốn có thêm sức mạnh."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Thí nghiệm nâng cao năng lực",
+    "description": "Có vẻ Victor đang muốn có thêm sức mạnh để chuẩn bị tốt nhất cho Tai Ương sắp tới."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Để mở ra bình minh",
+    "description": "Auri đã hạ quyết tâm, và có vẻ cô đang muốn có thêm sức mạnh."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Nào, cùng nhau ra quân!",
+    "description": "Có vẻ Bjorn đang muốn có thêm sức mạnh để đánh bại Tai Ương."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Yêu cầu từ Marcus",
+    "description": "Có vẻ Marcus có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Yêu cầu từ Axel",
+    "description": "Có vẻ Axel đang mong muốn một trận tái đấu với bạn."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Yêu cầu từ Saya",
+    "description": "Có vẻ Saya có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Yêu cầu từ Victor",
+    "description": "Có vẻ Victor có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Yêu cầu từ Auri",
+    "description": "Có vẻ Auri có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Yêu cầu từ Bjorn",
+    "description": "Có vẻ Bjorn có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Yêu cầu từ Marcus",
+    "description": "Có vẻ Marcus có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Yêu cầu từ Axel",
+    "description": "Có vẻ Axel đang mong muốn một trận tái đấu với bạn."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Yêu cầu từ Lily",
+    "description": "Có vẻ Lily có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Yêu cầu từ Lily",
+    "description": "Có vẻ Lily có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Yêu cầu từ Saya",
+    "description": "Có vẻ Saya có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Yêu cầu từ Victor",
+    "description": "Có vẻ Victor có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Yêu cầu từ Auri",
+    "description": "Có vẻ Auri có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Yêu cầu từ Bjorn",
+    "description": "Có vẻ Bjorn có việc muốn nhờ bạn giúp đỡ."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Từ phía bên kia Mặt Trăng",
+    "description": "Bạn đã nhận thêm nhiệm vụ điều tra từ Nhà Huấn Luyện Pal mà bạn gặp ở “Làng Chài Tận Cùng”. Hãy chế tạo Dấu Ấn Thiên Thể dựa trên bản thiết kế rồi dâng nó lên Bàn Thờ Triệu Hồi đã xây tại căn cứ."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Vượt qua chiều không gian",
+    "description": "Bạn đã nhận nhiệm vụ điều tra một hòn đảo nhỏ bỗng nhiên xuất hiện gần “Làng Chài Tận Cùng” từ một Nhà Huấn Luyện Pal dẫn theo một sinh vật kỳ lạ."
   },
   "Sub_Zoe01": {
     "localized_name": "Đừng Có Mà Tự Mãn Chỉ Vì Thắng",

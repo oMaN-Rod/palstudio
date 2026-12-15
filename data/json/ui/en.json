@@ -803,6 +803,8 @@
   "map_hint_tap_marker": "Tap a marker to see its details.",
   "map_hint_tap_toggle_point": "Tap a fast travel point or relic to toggle it.",
   "map_hint_touch_rotate": "In 3D, drag with two fingers to rotate and tilt the camera.",
+  "map_game_scale": "Use in-game model sizes (1×)",
+  "map_show_markers": "Show 3D map markers",
   "map_labels": "Labels",
   "map_meta_description": "Explore the Palpagos Islands in full 3D. Find fast travel points, Lifmunk Effigies, dungeons, alpha Pals and your own bases.",
   "map_meta_title": "Palworld Interactive Map - Bases, Bosses and Fast Travel",
@@ -1169,7 +1171,7 @@
   "resize_sheet": "Resize sheet",
   "restore_hp": "Restore HP",
   "rewards": "Rewards",
-  "right_click_edit_base": "Right-click on a base to edit its name or radius.",
+  "right_click_edit_base": "Right-click a base, player or empty ground for actions: move a base to another guild, export, clone, place or import a blueprint there.",
   "save": [
     {
       "declarations": [

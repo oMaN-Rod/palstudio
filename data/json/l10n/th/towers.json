@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "หอคอยขบวนการพรานเถื่อน เรน"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "???"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "หอคอยกลุ่มบุปผาจันทรา"
   },
@@ -22,5 +25,17 @@
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "หอคอยสวรรค์ล่ม"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "???"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "ต้นกำเนิดหมอกกัดกร่อน"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "ต้นกำเนิดสปอร์เรืองเเสง"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "ห้องทดลองต้องห้าม"
   }
 }

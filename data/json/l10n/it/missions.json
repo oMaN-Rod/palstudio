@@ -37,7 +37,7 @@
   },
   "Main_CaptureSheepBall": {
     "localized_name": "Il Pal più debole",
-    "description": "Attività di SheepBall: SheepBall è debole in battaglia e semplice da catturare. Gli esemplari sono piuttosto abili e possono aiutare gli umani nei lavori manuali. Sono compagni più che adeguati per far crescere la tua base agli inizi. Inoltre, da essi si ricavano risorse essenziali come Lana e Carne di Lamball. Inizia catturando più esemplari di questo Pal e l'espansione della base procederà senza intoppi."
+    "description": "Come sfruttare SheepBall: SheepBall è debole in battaglia e semplice da catturare. Gli esemplari sono piuttosto abili e possono aiutare gli umani nei lavori manuali. Sono compagni più che adeguati per far crescere la tua base agli inizi. Inoltre, da essi si ricavano risorse essenziali come Lana e Carne di Lamball. Inizia catturando più esemplari di questo Pal e l'espansione della base procederà senza intoppi."
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "Il Pal più debole",
@@ -231,9 +231,45 @@
     "localized_name": "Una gran giornata di pesca",
     "description": "Come va con la pesca? {PalName} dovrebbe abboccare in questa zona. Fammi sapere se riesci a prenderne uno!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "Una primavera dopo mille anni",
+    "description": "Un'abitante della capitale del firmamento ti ha chiesto di aiutare Auri."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "Un dominatore dietro le sbarre",
+    "description": "Un abitante del deserto ti ha chiesto di convincere Marcus in cella a collaborare."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Un'anima che si riaccende",
+    "description": "Un membro della Congrega del fuoco perenne ti ha chiesto di rinfocolare la fiamma dell'anima di Axel."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Non ingannare te stesso",
+    "description": "Un abitante della valle di bambù ti ha chiesto di cercare Lily."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Ebbra di libertà",
+    "description": "Saya ti ha chiesto di recuperare qualcosa per lei."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Osservato speciale",
+    "description": "Un membro della Squadra per la ricerca genetica ti ha chiesto di andare da Victor."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Il vero re",
+    "description": "Un membro del popolo della rovina ti ha chiesto di cercare Bjorn."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "La fine di un mondo",
+    "description": "Incontri nuovamente Zenara sulla zona costiera dell'Isola della brezza."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Richiesta del cacciatore di Pal veterano",
     "description": "I tuoi occhi non sono quelli di una persona qualunque... Brillano come quelli di un vero cacciatore. Sono colpito. Avrei una richiesta da farti. Sono certo che sarai all'altezza."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Rinascita",
+    "description": "Zenara ti ha chiesto di procurarle delle risorse."
   },
   "Sub_Breeder01": {
     "localized_name": "Primi passi di un allevatore",
@@ -249,7 +285,7 @@
   },
   "Sub_Breeder04": {
     "localized_name": "Il piano per la proliferazione di Splatterina",
-    "description": "Beh, hai già trovato qualche Splatterina? 10 andranno bene per iniziare. Conto su di te!"
+    "description": "Beh, hai già trovato qualche Splatterina? Con 10 esemplari posso farli riprodurre. Conto su di te!"
   },
   "Sub_DeliveryQuartz": {
     "localized_name": "Trova il Quarzo puro",
@@ -389,7 +425,7 @@
   },
   "Sub_Ranger04": {
     "localized_name": "Nettare tra i fiori",
-    "description": "Hai trovato dei Beegarde o degli Elizabee? Me ne bastano tre!"
+    "description": "Hai trovato dei Beegarde o degli Elizabee? Me ne bastano tre esemplari!"
   },
   "Sub_RookieExpeditionTeam01": {
     "localized_name": "Corpo di spedizione novizio",
@@ -409,7 +445,7 @@
   },
   "Sub_Scholar01": {
     "localized_name": "Sveliamo le leggende!",
-    "description": "Avanti, aiutami a trovare un Pal delle leggende! Il monte dello spirito argenteo a nord, le dune della siccità a est... Sembra che si trovi almeno un Pal delle leggende in ognuno di questi luoghi, come anche ai confini di quella che chiamano |capitale del firmamento|. Se ti inerpichi sulle grandi zone rocciose, potrai guardarti intorno senza ostacoli. Conto su di te!"
+    "description": "Avanti, aiutami a trovare un Pal delle leggende! Il monte dello spirito argenteo a nord, le dune della siccità a est... Sembra che si trovi almeno un Pal delle leggende in ognuno di questi luoghi, e nella terra più remota, quella che chiamano |capitale del firmamento|. Se ti inerpichi sulle grandi zone rocciose, potrai guardarti intorno senza ostacoli. Conto su di te!"
   },
   "Sub_Scholar02": {
     "localized_name": "In cerca di motivazione",
@@ -422,6 +458,10 @@
   "Sub_Scholar04": {
     "localized_name": "Alla ricerca di minerali",
     "description": "Allora? Hai trovato le cromiti che ti ho chiesto? Un metal detector sarebbe sicuramente utile per trovare quelle sepolte in giro per l'isola."
+  },
+  "Sub_SkinChange": {
+    "localized_name": "Indumenti anche per i Pal",
+    "description": "L'Addestra-Pal alla moda ti ha parlato del camerino per Pal."
   },
   "Sub_StrongOldMan01": {
     "localized_name": "L'avventuriero prigioniero",
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "Il passato",
-    "description": "Harold attende ai piedi dell'albero del mondo, e sembra avere qualcosa da confessarti. Che voglia sgravarsi di un peccato passato? O forse vuole che resti traccia della sua storia nei ricordi di qualcun altro? Sul suo profilo riesci a leggere solo una ferrea determinazione."
+    "description": "Harold sembra avere qualcosa da confessarti. Che voglia togliersi il peso di un peccato passato? O forse vuole che resti traccia della sua storia nei ricordi di qualcun altro? Dal suo profilo riesci a intuire solo una ferrea determinazione."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "L'ultima battaglia del cavaliere",
     "description": "Fai da testimone della loro fine."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "La legge del più forte",
+    "description": "Marcus, dopo aver saputo dell'albero del mondo e della Calamità da te, vuole diventare più forte."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "Verso nuove vette",
+    "description": "Axel, dopo aver saputo dell'albero del mondo e della Calamità da te, vuole diventare più forte."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Se sono con te...",
+    "description": "Zoe, dopo aver saputo dell'albero del mondo e della Calamità da te, vuole diventare più forte."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Per mantenere una promessa",
+    "description": "Lily, dopo aver saputo dell'albero del mondo e della Calamità da te, vuole diventare più forte."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Infrangere l'eternità",
+    "description": "Saya, dopo aver saputo dell'albero del mondo e della Calamità da te, vuole diventare più forte."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Esperimento di potenziamento",
+    "description": "Victor vuole diventare più forte per essere pronto all'arrivo della Calamità."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Per far sorgere il sole",
+    "description": "Auri, più determinata che mai, desidera altro potere."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Orsù, marciamo insieme",
+    "description": "Bjorn vuole diventare più forte per poter annientare la Calamità."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Una richiesta da Marcus",
+    "description": "Marcus ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Una richiesta da Axel",
+    "description": "Axel desidera sfidarti un'altra volta."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Una richiesta da Saya",
+    "description": "Saya ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Una richiesta da Victor",
+    "description": "Victor ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Una richiesta da Auri",
+    "description": "Auri ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Una richiesta da Bjorn",
+    "description": "Bjorn ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Una richiesta da Marcus",
+    "description": "Marcus ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Una richiesta da Axel",
+    "description": "Axel desidera sfidarti un'altra volta."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Una richiesta da Lily",
+    "description": "Lily ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Una richiesta da Lily",
+    "description": "Lily ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Una richiesta da Saya",
+    "description": "Saya ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Una richiesta da Victor",
+    "description": "Victor ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Una richiesta da Auri",
+    "description": "Auri ha un favore da chiederti."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Una richiesta da Bjorn",
+    "description": "Bjorn ha un favore da chiederti."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Dal lato oscuro della Luna",
+    "description": "L'Addestra-Pal che hai incontrato al Villaggio di pescatori di frontiera ti ha affidato un'ulteriore indagine. Crea il cimelio Sigillo celestiale a partire dal progetto e offrilo sull'Altare di evocazione costruito alla tua base."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "L'altra dimensione",
+    "description": "Un Addestra-Pal accompagnato da una strana creatura ti chiede di indagare su un isolotto apparso all'improvviso nei paraggi del Villaggio di pescatori di frontiera."
   },
   "Sub_Zoe01": {
     "localized_name": "Non montarti la testa solo perché hai vinto",

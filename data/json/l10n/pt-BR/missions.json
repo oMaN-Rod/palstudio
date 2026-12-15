@@ -25,7 +25,7 @@
   },
   "Main_Capture30Pal": {
     "localized_name": "Capture 30 Pals de sua preferência.",
-    "description": "Este terminal possui uma função para coletar informações sobre Pals chamada Palpédia. Ela possibilita armazenar dados de até 12 Pals de cada espécie. Capturando vários Pals, você poderá ganhar experiência adicional. Comece capturando 30 no total. Reúna companheiros com muitas habilidades diferentes e eles certamente serão de grande ajuda quando você se deparar com algum inimigo poderoso."
+    "description": "Este terminal possui uma função para coletar informações sobre Pals chamada Palpédia. Ela possibilita armazenar dados de até 12 Pals de cada espécie. Capturando vários Pals, você poderá ganhar experiência adicional. Comece capturando 30 no total. Ter companheiros com diversas habilidades diferentes certamente será de grande ajuda quando você se deparar com algum inimigo poderoso."
   },
   "Main_CaptureDeerGround": {
     "localized_name": "Zona de caça proibida",
@@ -221,7 +221,7 @@
   },
   "Main_WorkerPal": {
     "localized_name": "Mandando os Pals ao trabalho",
-    "description": "Os Pals também podem trabalhar ao seu lado e ajudar a sustentar a base. Acesse [Caixa de Pal] e escolha um Pal capturado a partir do menu de administração para soltá-lo na base."
+    "description": "Os Pals também podem trabalhar ao seu lado e ajudar a sustentar a base. Acesse a Caixa de Pal e escolha um Pal capturado a partir do menu de administração para soltá-lo na base."
   },
   "Main_WorldTreeAbyss": {
     "localized_name": "Calamidade aprisionada",
@@ -231,9 +231,45 @@
     "localized_name": "Dia perfeito para pescar",
     "description": "Como vai a pesca? Eu sei que tem {PalName} por essas margens aqui. Se conseguir carne de {PalName}, por favor, divida comigo!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "A primavera após mil outonos",
+    "description": "O Povo do Esplendor Celeste pediu a você para ajudar Auri."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "O regente aprisionado",
+    "description": "O povo do deserto pediu a você para forçar o prisioneiro Marcus a cooperar."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Uma alma reacesa",
+    "description": "Os Amigos da Chama Eterna pediram a você para despertar mais uma vez a chama na alma de Axel."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Não deverás enganar a ti mesmo",
+    "description": "O povo dos bambuzais pediu a você para procurar por Lily."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Embriaguez desimpedida",
+    "description": "Saya pediu para que você coletasse algo."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Observação necessária",
+    "description": "Um membro da Unidade de Pesquisas Genéticas pediu a você para ir até Victor."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Um rei de verdade",
+    "description": "O Povo Decaído pediu a você para procurar por Björn."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "O fim do planeta",
+    "description": "Você se reencontrou com Zenara na praia da Ilha do Vento Alçante."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Pedido do caçador veterano de Pals",
     "description": "Julgando pelos seus olhos, você não é qualquer um… Esse seu olhar de caçador perspicaz é impressionante. Eu posso imaginar sua força, e por isso mesmo quero lhe fazer um pedido."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Uma nova vida",
+    "description": "Zenara parece querer que você colete alguns materiais."
   },
   "Sub_Breeder01": {
     "localized_name": "Primeiros passos para o acasalamento",
@@ -249,7 +285,7 @@
   },
   "Sub_Breeder04": {
     "localized_name": "Projeto de reprodução de Splatterinas",
-    "description": "Já conseguiu minhas Splatterinas? Dez já são suficientes pra reprodução. Por favor!"
+    "description": "Já conseguiu minhas Splatterinas? Dez já são o suficiente pra reprodução. Por favor!"
   },
   "Sub_DeliveryQuartz": {
     "localized_name": "Coleta de Quartzo Puro",
@@ -409,7 +445,7 @@
   },
   "Sub_Scholar01": {
     "localized_name": "Comprove a lenda!",
-    "description": "Vamos, você precisa encontrar os Pals lendários! Até agora eu já descobri que existe ao menos um Pal lendário em cada um dos seguintes lugares: na Montanha Sagrada da Prata Alva ao norte, nas Dunas da Garganta Seca ao leste e numa terra remota chamada Terra do Esplendor Celeste. Se você subir naquele rochedo pontiagudo, deve poder enxergar até bem longe. Eu sei que você consegue!"
+    "description": "Vamos, você precisa encontrar os Pals lendários! Até agora eu já descobri que existe ao menos um Pal lendário em cada um dos seguintes lugares: na Montanha Sagrada da Prata Alva ao norte, nas Dunas da Garganta Seca ao leste e numa terra remota chamada Terra do Esplendor Celeste. Se você subir naquele rochedo pontiagudo, deve poder enxergar bem longe. Eu sei que você consegue!"
   },
   "Sub_Scholar02": {
     "localized_name": "Motivação, ativar",
@@ -422,6 +458,10 @@
   "Sub_Scholar04": {
     "localized_name": "Detecção de metais",
     "description": "Como vai? Já conseguiu juntar as cromitas? Se tiver um detector de metais, talvez consiga encontrar as cromitas enterradas em algum lugar desta ilha."
+  },
+  "Sub_SkinChange": {
+    "localized_name": "A roupa faz o Pal",
+    "description": "Você aprendeu sobre o |Dispositivo de Enfeite de Pal| da domadora elegante."
   },
   "Sub_StrongOldMan01": {
     "localized_name": "Aventureiro Aprisionado",
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "O passado",
-    "description": "Parado ao pé da Árvore Mundial, Harold parece ter algo para revelar a você. Será que ele deseja confrontar o passado e confessar seus pecados? Ou apenas contar sua história para que alguém a recorde? Não foi possível deduzir a resposta pelo seu perfil determinado."
+    "description": "Harold parece ter algo para revelar a você. Será que ele deseja confrontar o passado e confessar seus pecados? Ou apenas contar sua história para que alguém se lembre dela? Não foi possível depreender uma resposta do rosto cheio de determinação dele."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "O desfecho do cavaleiro",
     "description": "Testemunhe o desfecho da história dos dois."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "A lei do mais forte",
+    "description": "Depois de ouvir você falar sobre a Árvore Mundial e a Calamidade, Marcus decidiu buscar um poder ainda maior."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "A novas alturas",
+    "description": "Depois de ouvir você falar sobre a Árvore Mundial e a Calamidade, Axel decidiu buscar um poder ainda maior."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Se for ao seu lado",
+    "description": "Depois de ouvir você falar sobre a Árvore Mundial e a Calamidade, Zoe decidiu buscar um poder ainda maior."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Para cumprir uma promessa",
+    "description": "Depois de ouvir você falar sobre a Árvore Mundial e a Calamidade, Lily decidiu buscar um poder ainda maior."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Subjuguemos a eternidade",
+    "description": "Depois de ouvir você falar sobre a Árvore Mundial e a Calamidade, Saya decidiu buscar um poder ainda maior."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Experiência de aumento de capacidades",
+    "description": "Para se preparar da melhor forma possível contra a Calamidade, Victor parece estar buscando um poder ainda maior."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Para trazer a aurora",
+    "description": "De resolução agora firme, Auri parece estar buscando um poder ainda maior."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Avante, juntos",
+    "description": "A fim de derrotar a Calamidade, Björn parece estar buscando um poder ainda maior."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "O pedido de Marcus",
+    "description": "Marcus parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "O pedido de Axel",
+    "description": "Axel parece querer um novo duelo contra você."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "O pedido de Saya",
+    "description": "Saya parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "O pedido de Victor",
+    "description": "Victor parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "O pedido de Auri",
+    "description": "Auri parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "O pedido de Björn",
+    "description": "Björn parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "O pedido de Marcus",
+    "description": "Marcus parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "O pedido de Axel",
+    "description": "Axel parece querer um novo duelo contra você."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "O pedido de Lily",
+    "description": "Lily parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "O pedido de Lily",
+    "description": "Lily parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "O pedido de Saya",
+    "description": "Saya parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "O pedido de Victor",
+    "description": "Victor parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "O pedido de Auri",
+    "description": "Auri parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "O pedido de Björn",
+    "description": "Björn parece querer sua ajuda com alguma coisa."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Da outra face da lua",
+    "description": "Você recebeu um pedido do domador de Pals que encontrou na Vila de Pescadores no Ermo para continuar a investigação. Crie um Símbolo Celestial com base no esquema encontrado e ofereça a um Altar de Invocação construído na base."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Ultrapassando dimensões",
+    "description": "Você recebeu um pedido de um domador de Pals acompanhado por uma criatura estranha para investigar uma pequena ilha que surgiu de repente perto da Vila de Pescadores no Ermo."
   },
   "Sub_Zoe01": {
     "localized_name": "Não fique se achando só porque venceu",

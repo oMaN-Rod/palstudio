@@ -126,7 +126,35 @@ function restoreDroppedPals(palInfo) {
 	return restored;
 }
 
+// The game also lists unreleased species and individual raid boss limbs.
+// Keep established save IDs and admit new standalone Pals from the roster.
+const metaPath = join(dataDir, 'breeding_meta.json');
+const meta = load(metaPath);
+const canonical = new Map(Object.keys(meta.gender_prob).map(id => [id.toLowerCase(), id]));
+for (const [id, pal] of Object.entries(gamePals)) {
+	if (isStandalonePal(id, pal) && !canonical.has(id.toLowerCase())) canonical.set(id.toLowerCase(), id);
+}
+const normalize = id => canonical.get(id.toLowerCase());
+breeding.pal_info = Object.fromEntries(Object.entries(breeding.pal_info)
+	.filter(([id]) => normalize(id)).map(([id, info]) => [normalize(id), info]));
+breeding.unique_combos = breeding.unique_combos
+	.map(row => ({ ...row, parent_a: normalize(row.parent_a), parent_b: normalize(row.parent_b), child: normalize(row.child) }))
+	.filter(row => row.parent_a && row.parent_b && row.child);
+breeding.child_to_parents_unique = {};
+for (const { child, ...pair } of breeding.unique_combos) {
+	(breeding.child_to_parents_unique[child] ??= []).push(pair);
+}
 const restored = restoreDroppedPals(breeding.pal_info);
+const byId = new Map(Object.entries(gamePals).map(([id, pal]) => [id.toLowerCase(), pal]));
+for (const [id, info] of Object.entries(breeding.pal_info)) {
+	const pal = byId.get(id.toLowerCase());
+	if (pal && pal.male_probability >= 0 && pal.male_probability <= 100) {
+		const male = pal.male_probability;
+		meta.gender_prob[id] = { male: male / 100, female: (100 - male) / 100 };
+		meta.breedable_genders[id] = male === 0 ? 'FEMALE' : male === 100 ? 'MALE' : 'BOTH';
+	}
+	meta.display_names[id] = info.name;
+}
 
 const tribes = Object.keys(breeding.pal_info);
 const rankOf = (t) => {
@@ -481,6 +509,7 @@ if (failures.length) {
 }
 
 breeding.child_to_parents_formula = childToParentsFormula;
+writeFileSync(metaPath, JSON.stringify(meta));
 writeFileSync(breedingPath, JSON.stringify(breeding));
 writeFileSync(
 	distancePath,

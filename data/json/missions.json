@@ -3,6 +3,14 @@
     "quest_type": "EPalQuestType::Hidden",
     "disabled": true
   },
+  "Hidden_TowerBossBase_SakurajimaBoss_Caramel": {
+    "quest_type": "EPalQuestType::Hidden",
+    "disabled": true
+  },
+  "Hidden_TowerBossBase_SakurajimaBoss_Sweet": {
+    "quest_type": "EPalQuestType::Hidden",
+    "disabled": true
+  },
   "Hidden_WhaleWhistlePickUpTrigger": {
     "quest_type": "EPalQuestType::Hidden",
     "disabled": true
@@ -62,9 +70,9 @@
   "Main_CaptureDeerGround": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -456797.8,
-      "y": 197837.9,
-      "z": -800.0
+      "x": -444000,
+      "y": 183140,
+      "z": -1410
     },
     "rewards": {
       "exp": 1500,
@@ -193,7 +201,7 @@
     "location": {
       "x": -285331.3,
       "y": 210162.69,
-      "z": 1000.0
+      "z": 1000
     },
     "rewards": {
       "exp": 1000,
@@ -219,9 +227,9 @@
   "Main_DefeatGrassBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -321360.0,
-      "y": 208989.0,
-      "z": 150.0
+      "x": -321360,
+      "y": 208989,
+      "z": 150
     },
     "rewards": {
       "exp": 1200
@@ -264,8 +272,8 @@
   "Main_DefeatSnowyMountainBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": 81363.0,
-      "y": 90183.0,
+      "x": 81363,
+      "y": 90183,
       "z": 64048.504
     },
     "rewards": {
@@ -276,7 +284,7 @@
     "quest_type": "EPalQuestType::Main",
     "location": {
       "x": -889805.2,
-      "y": -435828.0,
+      "y": -435828,
       "z": 19038.922
     },
     "rewards": {
@@ -299,7 +307,7 @@
     "location": {
       "x": -316071.7,
       "y": 237782.42,
-      "z": 2600.0
+      "z": 2600
     },
     "rewards": {
       "exp": 500,
@@ -322,9 +330,9 @@
   "Main_DefeatWorldTreeDragon": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": 495610.0,
+      "x": 495610,
       "y": -756851.44,
-      "z": 42600.0
+      "z": 42600
     },
     "rewards": {
       "exp": 143736
@@ -427,8 +435,8 @@
   "Main_TalkGrassBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -320250.0,
-      "y": 209420.0,
+      "x": -320250,
+      "y": 209420,
       "z": 86.539345
     },
     "rewards": {
@@ -438,8 +446,8 @@
   "Main_TalkSkyBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -780340.0,
-      "y": -37160.0,
+      "x": -780340,
+      "y": -37160,
       "z": 61820.41
     },
     "rewards": {
@@ -449,8 +457,8 @@
   "Main_TalkSkyBossAgain": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -780340.0,
-      "y": -37160.0,
+      "x": -780340,
+      "y": -37160,
       "z": 61820.41
     },
     "rewards": {
@@ -460,8 +468,8 @@
   "Main_TalkWorldTreeNPC": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": 504140.0,
-      "y": -546170.0,
+      "x": 504140,
+      "y": -546170,
       "z": 33212.77
     },
     "rewards": {
@@ -482,9 +490,9 @@
   "Main_UnlockFastTravel": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -358785.0,
-      "y": 267940.0,
-      "z": 8500.0
+      "x": -358785,
+      "y": 267940,
+      "z": 8500
     },
     "rewards": {
       "exp": 6
@@ -529,9 +537,9 @@
   "Sub_Angler01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -331671.0,
-      "y": 335454.0,
-      "z": -1903.0
+      "x": -331671,
+      "y": 335454,
+      "z": -1903
     },
     "rewards": {
       "exp": 940,
@@ -543,15 +551,63 @@
       ]
     }
   },
+  "Sub_BossCapture_Auri": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 102669
+    }
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 10647
+    }
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 5172
+    }
+  },
+  "Sub_BossCapture_Lily": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 2130
+    }
+  },
+  "Sub_BossCapture_Saya": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 28899
+    }
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 21294
+    }
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 39546
+    }
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "quest_type": "EPalQuestType::Sub"
+  },
   "Sub_BossDefeatReward": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
     "quest_type": "EPalQuestType::Sub"
   },
   "Sub_Breeder01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -340952.0,
-      "y": 107575.0,
-      "z": -1115.0
+      "x": -340952,
+      "y": 107575,
+      "z": -1115
     },
     "rewards": {
       "exp": 1925,
@@ -570,9 +626,9 @@
   "Sub_Breeder02": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -14110.0,
-      "y": -135560.0,
-      "z": 4790.0
+      "x": -14110,
+      "y": -135560,
+      "z": 4790
     },
     "rewards": {
       "exp": 25350,
@@ -587,9 +643,9 @@
   "Sub_Breeder03": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -48296.0,
-      "y": 288135.0,
-      "z": 673.0
+      "x": -48296,
+      "y": 288135,
+      "z": 673
     },
     "rewards": {
       "exp": 12170,
@@ -610,7 +666,7 @@
     "location": {
       "x": -697180.75,
       "y": -322452.22,
-      "z": 15741.0
+      "z": 15741
     },
     "rewards": {
       "exp": 35490,
@@ -689,9 +745,9 @@
   "Sub_Farmer01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -346423.0,
-      "y": 197007.0,
-      "z": 1029.0
+      "x": -346423,
+      "y": 197007,
+      "z": 1029
     },
     "rewards": {
       "exp": 240,
@@ -714,9 +770,9 @@
   "Sub_Farmer02": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -329082.0,
-      "y": 163717.0,
-      "z": -1311.0
+      "x": -329082,
+      "y": 163717,
+      "z": -1311
     },
     "rewards": {
       "exp": 330,
@@ -735,9 +791,9 @@
   "Sub_Farmer03": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -337585.0,
-      "y": 230200.0,
-      "z": -1656.0
+      "x": -337585,
+      "y": 230200,
+      "z": -1656
     },
     "rewards": {
       "exp": 280,
@@ -756,9 +812,9 @@
   "Sub_Farmer04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -291046.0,
-      "y": 203720.0,
-      "z": -993.0
+      "x": -291046,
+      "y": 203720,
+      "z": -993
     },
     "rewards": {
       "exp": 530,
@@ -788,7 +844,7 @@
     "location": {
       "x": -229596.77,
       "y": 167702.84,
-      "z": -1751.0
+      "z": -1751
     },
     "rewards": {
       "exp": 1031,
@@ -854,9 +910,9 @@
   "Sub_Nomad01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": 89040.0,
+      "x": 89040,
       "y": 94145.67,
-      "z": 67399.0
+      "z": 67399
     },
     "rewards": {
       "exp": 17745,
@@ -875,9 +931,9 @@
   "Sub_Nomad02": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -511240.0,
-      "y": -221020.0,
-      "z": 176.0
+      "x": -511240,
+      "y": -221020,
+      "z": 176
     },
     "rewards": {
       "exp": 25350,
@@ -917,9 +973,9 @@
   "Sub_Nomad04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -20307.0,
-      "y": -131533.0,
-      "z": 5981.0
+      "x": -20307,
+      "y": -131533,
+      "z": 5981
     },
     "rewards": {
       "exp": 25350,
@@ -971,9 +1027,9 @@
   "Sub_Ranger01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": 29076.0,
-      "y": 406040.0,
-      "z": 15773.0
+      "x": 29076,
+      "y": 406040,
+      "z": 15773
     },
     "rewards": {
       "exp": 17745,
@@ -994,7 +1050,7 @@
     "location": {
       "x": -350489.75,
       "y": -6617.2056,
-      "z": 1747.0
+      "z": 1747
     },
     "rewards": {
       "exp": 12170,
@@ -1034,9 +1090,9 @@
   "Sub_Ranger04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -181690.0,
-      "y": 237584.0,
-      "z": -1597.0
+      "x": -181690,
+      "y": 237584,
+      "z": -1597
     },
     "rewards": {
       "exp": 3550,
@@ -1095,7 +1151,7 @@
     "location": {
       "x": -272761.97,
       "y": 185543.62,
-      "z": 480.0
+      "z": 480
     },
     "rewards": {
       "exp": 25350,
@@ -1112,7 +1168,7 @@
     "location": {
       "x": -83350.34,
       "y": 137191.16,
-      "z": 8023.0
+      "z": 8023
     },
     "rewards": {
       "exp": 12170,
@@ -1129,7 +1185,7 @@
     "location": {
       "x": -272547.06,
       "y": 264756.25,
-      "z": -1464.0
+      "z": -1464
     },
     "rewards": {
       "exp": 940,
@@ -1152,9 +1208,9 @@
   "Sub_Scholar04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -606867.0,
+      "x": -606867,
       "y": -482761.84,
-      "z": 6967.0
+      "z": 6967
     },
     "rewards": {
       "exp": 25350,
@@ -1162,6 +1218,18 @@
         {
           "id": "WorkSuitability_AddTicket_Mining",
           "count": 1
+        }
+      ]
+    }
+  },
+  "Sub_SkinChange": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 940,
+      "items": [
+        {
+          "id": "Money",
+          "count": 10000
         }
       ]
     }
@@ -1231,6 +1299,136 @@
         },
         {
           "id": "Rankup_Arbitrary",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_YakushimaBoss002": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 35490,
+      "items": [
+        {
+          "id": "Money",
+          "count": 100000
+        },
+        {
+          "id": "AffectionFruit_01",
+          "count": 1
+        },
+        {
+          "id": "Blueprint_YakushimaBlade003_3",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "Sub_YakushimaDungeon": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 17745,
+      "items": [
+        {
+          "id": "Money",
+          "count": 30000
+        },
+        {
+          "id": "AffectionFruit_02",
+          "count": 1
+        },
+        {
+          "id": "Blueprint_YakushimaBlade002_3",
           "count": 1
         }
       ]

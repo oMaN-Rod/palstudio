@@ -750,3 +750,43 @@ fn apply_dto_round_trips_through_reader_across_the_whole_corpus() {
         assert_eq!(reread.hp, reread.max_hp);
     }
 }
+
+#[test]
+fn side_by_side_leader_and_partner_keep_their_skills_after_serialization() {
+    let data = game_data();
+    for (species, skill) in [
+        ("ForestBoss", "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo"),
+        ("GYM_LilyQueen_otomo", "EPalWazaID::Unique_LilyQueen_LilyHealing"),
+    ] {
+        assert!(data.get("pals").unwrap().get(species).is_some());
+        assert!(data.get("active_skills").unwrap().get(skill).is_some());
+        assert!(data.get("passive_skills").unwrap().get(species).is_some());
+
+        let mut session = common::load_fixture_session("world1");
+        pal::ensure_pal_property_schemas(&mut session.level);
+        let entries = world::character_map_mut(&mut session.level).unwrap();
+        let entry = entries.iter_mut().find(|e| !world::entry_is_player(e)).unwrap();
+        let mut dto = pal::pal_dto_from_entry(entry, &data).unwrap();
+        dto.character_id = species.to_owned();
+        dto.is_lucky = Some(false);
+        dto.learned_skills = vec![skill.to_owned()];
+        dto.active_skills = dto.learned_skills.clone();
+        dto.passive_skills = vec![species.to_owned()];
+        let param = world::entry_save_parameter_mut(entry).unwrap();
+        pal::apply_pal_dto(param, &dto, false, &data);
+
+        let bytes = session.level_sav_bytes().unwrap();
+        let save = ps_core::savio::read_sav_bytes(&bytes).unwrap();
+        let saved = world::character_map(&save)
+            .unwrap()
+            .iter()
+            .find(|e| world::entry_instance_id(e) == Some(dto.instance_id))
+            .unwrap();
+        let result = pal::pal_dto_from_entry(saved, &data).unwrap();
+        assert_eq!(result.character_id, species);
+        assert_eq!(result.character_key, species.to_lowercase());
+        assert_eq!(result.active_skills, dto.active_skills);
+        assert_eq!(result.learned_skills, dto.learned_skills);
+        assert_eq!(result.passive_skills, dto.passive_skills);
+    }
+}

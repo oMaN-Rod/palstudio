@@ -32,15 +32,22 @@ vi.mock('$components/modals', () => ({
 vi.mock('$components/player', () => ({ PlayerStats: vi.fn(), PlayerHealthBadge: vi.fn() }));
 vi.mock('$components/presets', () => ({ PlayerPresets: vi.fn(), StoragePresets: vi.fn() }));
 
-vi.mock('$lib/data', () => ({
-	itemsData: { items: {}, getByKey: () => undefined },
-	palsData: { getByKey: () => undefined },
-	buildingsData: { getByKey: () => undefined },
+vi.mock('$lib/data/items.svelte', () => ({
+	itemsData: { items: {}, getByKey: () => undefined }
+}));
+vi.mock('$lib/data/pals.svelte', () => ({
+	palsData: { getByKey: () => undefined }
+}));
+vi.mock('$lib/data/buildings.svelte', () => ({
+	buildingsData: { getByKey: () => undefined }
+}));
+vi.mock('$lib/data/exp.svelte', () => ({
 	expData: {
 		expData: { 11: { TotalEXP: 1000, NextEXP: 400 } },
 		getExpDataByLevel: vi.fn()
 	}
 }));
+
 
 vi.mock('$utils', async (importOriginal) => {
 	const actual = await importOriginal<Record<string, unknown>>();

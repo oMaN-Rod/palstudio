@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "Turm des Rayne-Syndikats"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "???"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "Turm der Gesellschaft des Blumenmondes"
   },
@@ -22,5 +25,17 @@
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "Turm der Feybreak"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "???"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "Keimstätte des Fäulnisnebels"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "Keimstätte der Leuchtsporen"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "Verbotenes Forschungslabor"
   }
 }

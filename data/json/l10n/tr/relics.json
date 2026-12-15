@@ -4,43 +4,43 @@
     "description": "Kullanılan kürelerin yakalama gücü artırılır."
   },
   "hunger_reduction": {
-    "localized_name": "Tokluk süresi / Tok tutma özelliği",
+    "localized_name": "Tokluk Süresi",
     "description": "Oyuncunun karnı daha geç acıkır."
   },
   "swim_speed": {
-    "localized_name": "Yüzme Gücü / Yüzme Yeteneği",
-    "description": "Oyuncunun yüzme hızı artar ve stamina tüketimi azalır."
+    "localized_name": "Yüzme Yeteneği",
+    "description": "Oyuncunun yüzme hızı artar ve dayanıklılık tüketimi azalır."
   },
   "food_decay_reduction": {
-    "localized_name": "Yiyecek Saklama / Gıda Koruma",
+    "localized_name": "Yiyecek Saklama",
     "description": "Envanterdeki yiyeceklerin bozulması/çürümesi zorlaşır."
   },
   "jump_power": {
-    "localized_name": "Zıplama Gücü / Sıçrama Yeteneği",
+    "localized_name": "Zıplama Gücü",
     "description": "Oyuncunun zıplama gücü artar"
   },
   "glider_speed": {
-    "localized_name": "Süzülme Gücü / Planör Yeteneği",
-    "description": "Planör kullanırken hız artar ve stamina tüketimi azalır."
+    "localized_name": "Süzülme Gücü",
+    "description": "Planör kullanırken hız artar ve dayanıklılık tüketimi azalır."
   },
   "climb_speed": {
-    "localized_name": "Tırmanma / Kayalık Tırmanışı",
-    "description": "Tırmanma hızı artar ve stamina tüketimi azalır."
+    "localized_name": "Tırmanma",
+    "description": "Tırmanma hızı artar ve dayanıklılık tüketimi azalır."
   },
   "status_ailment_resist": {
-    "localized_name": "Durum Etkisi Direnci / Statü Bozukluğu Direnci",
+    "localized_name": "Statü Bozukluğu Direnci",
     "description": "Oyuncunun durum etkilerine yakalanması zorlaşır."
   },
   "stamina_reduction": {
-    "localized_name": "Dayanıklılık / Kondisyon - Stamina",
-    "description": "Oyuncu ve binek Pal'ı koşarken harcanan stamina miktarı azalır.)"
+    "localized_name": "Dayanıklılık",
+    "description": "Oyuncu ve binek Pal'ı koşarken harcanan dayanıklılık miktarı azalır."
   },
   "sphere_homing": {
-    "localized_name": "Küre Takibi / Sphere Takibi",
+    "localized_name": "Küre Takibi",
     "description": "Küre fırlatıldığında hedefi takip eder."
   },
   "exp_bonus": {
-    "localized_name": "Kazanılan EXP / Tecrübe Puanı",
+    "localized_name": "Kazanılan EXP",
     "description": "Kazanılan tecrübe puanı artar. (Bazı bonus tecrübe puanları hariç)"
   },
   "rainbow_passive_rate": {

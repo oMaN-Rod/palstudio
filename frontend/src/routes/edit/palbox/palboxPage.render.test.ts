@@ -42,16 +42,21 @@ vi.mock('$components/modals', () => ({
 	CloneToUpsModal: {}
 }));
 
-vi.mock('$lib/data', () => ({
+vi.mock('$lib/data/pals.svelte', () => ({
 	palsData: {
 		getByKey: (key: string) =>
 			key && key !== 'None'
 				? { localized_name: key, is_pal: true, pal_deck_index: 1, max_full_stomach: 150 }
 				: undefined
-	},
-	elementsData: { elements: {}, getByKey: () => undefined },
+	}
+}));
+vi.mock('$lib/data/elements.svelte', () => ({
+	elementsData: { elements: {}, getByKey: () => undefined }
+}));
+vi.mock('$lib/data/presets.svelte', () => ({
 	presetsData: { presetProfiles: {} }
 }));
+
 
 vi.mock('$utils', async (importOriginal) => {
 	const actual = await importOriginal<Record<string, unknown>>();

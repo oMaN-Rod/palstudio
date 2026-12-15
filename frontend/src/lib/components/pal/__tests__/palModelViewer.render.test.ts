@@ -96,6 +96,20 @@ describe('PalModelViewer', () => {
 		expect(meshLibrary.requested).toEqual(['testpal', 'otherpal']);
 	});
 
+	it('previews a skin and clears it when switching Pals', async () => {
+		const { rerender } = render(PalModelViewer, { props: { characterKey: 'Anubis' } });
+		await tick();
+		const button = document.querySelector<HTMLButtonElement>('[aria-label="Anubis_Skin001"]');
+		expect(button?.querySelector('img')?.getAttribute('src')).toBeTruthy();
+		button!.click();
+		await tick();
+		expect(meshLibrary.requested.at(-1)).toBe('Anubis_Skin001');
+		await rerender({ characterKey: 'Other' });
+		await tick();
+		expect(meshLibrary.requested.at(-1)).toBe('Other');
+		expect(document.body.contains(button)).toBe(false);
+	});
+
 	it('shows the fallback for a pal with no model', async () => {
 		render(PalModelViewer, { props: { characterKey: 'missing' } });
 		await tick();

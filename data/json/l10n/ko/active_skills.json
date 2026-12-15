@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "버블 마치",
-    "description": "그랜웰 전용 스킬. 적 주변에 거품을 대량 생성해 포위 공격을 수행한다."
+    "description": "그랜웰 전용 스킬. 적 주변을 포위하듯 거품을 대량 생성한다. 거품은 중간 지점으로 모여든 후 폭발을 일으킨다."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "하이 버블 마치",
+    "description": "강화형 그랜웰 전용 스킬. 적 주변을 포위하듯 거품을 대량 생성한다. 거품은 중간 지점으로 모여든 후 대폭발을 일으킨다."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "크로스 윈드",
@@ -240,7 +244,7 @@
     "description": "표적을 적에게 고정한 뒤 초고속 번개 레이저를 발사한다."
   },
   "EPalWazaID::MudShot": {
-    "localized_name": "모래 돌풍",
+    "localized_name": "머드 슛",
     "description": "끈적거리는 진흙을 적을 향해 발사한다."
   },
   "EPalWazaID::PoisonFog": {
@@ -675,6 +679,10 @@
     "localized_name": "포이즌 프롬나드",
     "description": "녹사주 전용 스킬. 부식 안개를 분사하며 지면에 미끄러지듯 돌진한다. 분사된 부식 안개는 일정 시간 동안 제자리에 잔류한다."
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "애호 창술",
+    "description": "창으로 적을 공격한다. 팰을 보호하기 위해 릴리가 독자적으로 단련한 창술."
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "와일드 팽",
     "description": "다크울프 전용 스킬. 적을 향해 날쌔게 달려들어 물고 늘어진다."
@@ -843,25 +851,49 @@
     "localized_name": "마린 블레이드",
     "description": "그랜웰 전용 스킬. 날카로운 물의 칼날을 날려 공격한다."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "하이 마린 블레이드",
+    "description": "강화형 그랜웰 전용 스킬. 날카로운 물의 칼날을 3발 연속으로 날려 공격한다."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "아쿠아 토네이도",
-    "description": "그랜웰 전용 스킬. 하늘을 향해 비상해 거대한 회오리를 여러 개 일으킨다. 회오리는 느린 속도로 적을 추적한다."
+    "description": "그랜웰 전용 스킬. 거대한 회오리를 여러 개 일으킨다. 회오리는 느린 속도로 적을 추적한다."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "하이 아쿠아 토네이도",
+    "description": "강화형 그랜웰 전용 스킬. 하늘을 향해 비상해 거대한 회오리를 여러 개 일으킨다. 회오리는 느린 속도로 적을 추적한다."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "그랜드 브리치",
     "description": "그랜웰 전용 스킬. 물속으로 파고들어 잠시 후 크게 뛰어오른다. 뛰어오르는 기세로 주변에 파문이 일어나 퍼져나간다."
   },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "하이 그랜드 브리치",
+    "description": "강화형 그랜웰 전용 스킬. 물속으로 파고들어 잠시 후 크게 뛰어오른다. 뛰어오르는 기세로 주변에 파문이 일어나 퍼져나간다."
+  },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "버블 레인",
     "description": "그랜웰 전용 스킬. 적을 추적하는 거품을 대량으로 발사한다. 거품은 착탄 후에도 잠시 그 지점에 머문다. 거품은 닿거나 몇 초 경과 후 터져 피해를 준다."
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "하이 버블 레인",
+    "description": "강화형 그랜웰 전용 스킬. 적을 추적하는 거품을 대량으로 발사한다. 거품은 착탄 후에도 잠시 그 지점에 머문다. 거품은 닿거나 몇 초 경과 후 터져 피해를 준다."
   },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "멜스트롬",
     "description": "그랜웰 전용 스킬. 적 주위에 소용돌이를 만든다. 소용돌이는 적을 끌어들이며 중간 지점으로 수축한 후 마지막에 폭발하여 물기둥을 일으킨다."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "하이 멜스트롬",
+    "description": "강화형 그랜웰 전용 스킬. 적 주위에 소용돌이를 만든다. 소용돌이는 적을 끌어들이며 중간 지점으로 수축한 후 마지막에 폭발하여 물기둥을 일으킨다."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "타이달 차지",
     "description": "그랜웰 전용 스킬. 온몸으로 적에게 부딪혀 파도를 일으킨다."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "하이 타이달 차지",
+    "description": "강화형 그랜웰 전용 스킬. 온몸으로 적에게 부딪혀 큰 파도를 일으킨다."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "질풍 빙격",
@@ -1039,6 +1071,10 @@
     "localized_name": "스플래시 태클",
     "description": "스프라돈 전용 스킬. 몸을 옆으로 돌려 자세를 잡고 전방으로 태클해 물보라를 일으키며 적을 날려 버린다."
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "달꽃의 춤",
+    "description": "검으로 적을 공격한다. 춤사위와 같은 검술이 마치 바람에 날리는 벚꽃을 방불케 한다."
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "와일드 팽(땅)",
     "description": "적을 향해 날쌔게 달려들어 물고 늘어진다."
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "바늘 창",
     "description": "비나이트 전용 스킬. 적을 향해 고속 돌진한 다음 마지막에 창으로 찔러 마무리한다."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "창룡권",
+    "description": "주먹으로 적을 공격한다. 유려한 움직임 속에 내지르는 타격으로 바위조차 깨부순다."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "트리거 해피",
@@ -1155,6 +1195,10 @@
     "localized_name": "바다뱀",
     "description": "레비드라 전용 스킬. 포효한 후 물을 휘감은 몸을 꿈틀거리며 적을 향해 돌진한다."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "빙쇄추",
+    "description": "큰 망치로 적을 공격한다. 호쾌하게 휘두르며 적대자를 가차 없이 찌부러뜨린다."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "서리 폭발",
     "description": "프로스카노 전용 스킬. 앞발을 치켜든 뒤 지면을 내리치면서 적이 있는 지점에 눈을 뿜어낸다. 분출 시 주위에 눈덩이가 떨어진다."
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "대지의 칼날",
     "description": "테라나이트 전용 스킬. 등에 있는 고리를 있는 힘껏 휘둘러 던진다. 고리는 마치 원을 그리는 궤도로 날아간다."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "이클립스",
+    "description": "제로버스 전용 스킬. 파트너 스킬로 강화된 상태에서만 발동할 수 있다. 회전하는 고리에서 초고위력 광선을 발사한다. 고리는 광선을 발사하며 360도 선회해 주변의 모든 것을 파괴한다. 카메라 상하 조작으로 발사 각도를 변경할 수 있다."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "아크 펄서",
+    "description": "제로버스 전용 스킬. 파트너 스킬로 강화된 상태에서만 발동할 수 있다. 고속 회전하는 고리를 날려 적을 베어 버린다. 총 3회 반복한다."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "하이퍼 블레이저",
+    "description": "제로버스 전용 스킬. 앞으로 몸을 숙인 자세로 힘을 모은 후 고출력 에너지포를 발사한다."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "캐스케이드 샤워",
+    "description": "제로버스 전용 스킬. 빛의 탄환 여러 발을 상공에 발사해 적에게 흩뿌린다. 파트너 스킬로 강화된 상태일 경우 발사하는 빛의 탄환 수가 증가한다."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "어스 글레이저",
+    "description": "제로버스 전용 스킬. 적을 추적하는 빛의 탄환 여러 발을 전방에 발사한다. 파트너 스킬로 강화된 상태일 경우 발사하는 빛의 탄환 수가 증가한다."
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "돌진하는 눈",

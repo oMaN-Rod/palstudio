@@ -4,7 +4,7 @@
     "effects": [
       {
         "type": "AirDash",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -28,7 +28,7 @@
     "effects": [
       {
         "type": "AirDash",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -52,7 +52,7 @@
     "effects": [
       {
         "type": "AirDash",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       }
     ],
@@ -76,7 +76,7 @@
     "effects": [
       {
         "type": "AirDash",
-        "value": 4.0,
+        "value": 4,
         "target": "ToSelf"
       }
     ],
@@ -100,17 +100,17 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       },
       {
         "type": "ElementResist_Fire",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       },
       {
         "type": "ElementBoost_Electricity",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -134,7 +134,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       }
     ],
@@ -158,7 +158,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       }
     ],
@@ -182,7 +182,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 4.0,
+        "value": 4,
         "target": "ToOtomo"
       }
     ],
@@ -206,7 +206,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -230,7 +230,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 6.0,
+        "value": 6,
         "target": "ToSelf"
       }
     ],
@@ -254,7 +254,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 8.0,
+        "value": 8,
         "target": "ToOtomo"
       }
     ],
@@ -278,7 +278,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -302,7 +302,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 9.0,
+        "value": 9,
         "target": "ToSelf"
       }
     ],
@@ -326,7 +326,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -350,7 +350,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -374,7 +374,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 12.0,
+        "value": 12,
         "target": "ToSelf"
       }
     ],
@@ -398,7 +398,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 16.0,
+        "value": 16,
         "target": "ToOtomo"
       }
     ],
@@ -422,7 +422,7 @@
     "effects": [
       {
         "type": "AutoHPRegeneRate",
-        "value": 5.0,
+        "value": 5,
         "target": "ToTrainer"
       }
     ],
@@ -446,7 +446,7 @@
     "effects": [
       {
         "type": "AvoidDurationUp_EquipSkill",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -470,7 +470,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -494,7 +494,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -518,7 +518,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -542,7 +542,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -566,7 +566,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -590,7 +590,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -614,7 +614,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -638,7 +638,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -662,7 +662,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -686,7 +686,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -710,7 +710,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -734,7 +734,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -758,7 +758,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -782,7 +782,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -806,7 +806,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -830,7 +830,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -854,7 +854,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -878,7 +878,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -902,7 +902,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -926,7 +926,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -950,7 +950,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -974,7 +974,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -998,7 +998,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1022,7 +1022,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1046,7 +1046,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1070,7 +1070,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1094,7 +1094,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1118,7 +1118,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1142,7 +1142,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1166,7 +1166,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1190,7 +1190,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1214,7 +1214,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1238,7 +1238,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1262,7 +1262,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1286,7 +1286,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1310,7 +1310,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1334,7 +1334,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1358,7 +1358,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1382,7 +1382,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1406,7 +1406,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1430,7 +1430,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1454,7 +1454,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1478,7 +1478,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1502,7 +1502,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1526,7 +1526,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -1550,7 +1550,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1574,7 +1574,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -1598,7 +1598,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -1622,7 +1622,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -1646,7 +1646,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1670,7 +1670,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1694,7 +1694,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1718,7 +1718,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -1742,7 +1742,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1766,7 +1766,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -1790,7 +1790,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1814,7 +1814,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1838,7 +1838,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -1862,7 +1862,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1886,7 +1886,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1910,7 +1910,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1934,7 +1934,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -1958,7 +1958,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -1982,7 +1982,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2006,7 +2006,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2030,7 +2030,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2054,7 +2054,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2078,7 +2078,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2102,7 +2102,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2126,7 +2126,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2150,7 +2150,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -2174,7 +2174,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2198,7 +2198,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2222,7 +2222,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2246,7 +2246,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2270,7 +2270,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2294,7 +2294,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2318,7 +2318,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -2342,7 +2342,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2366,7 +2366,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2390,7 +2390,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2414,7 +2414,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2438,7 +2438,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2462,7 +2462,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -2486,7 +2486,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2510,7 +2510,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2534,7 +2534,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2558,7 +2558,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2582,7 +2582,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2606,7 +2606,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2630,7 +2630,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2654,7 +2654,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2678,7 +2678,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -2702,7 +2702,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2726,7 +2726,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2750,7 +2750,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2774,7 +2774,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2798,7 +2798,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -2822,7 +2822,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2846,7 +2846,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -2870,7 +2870,7 @@
     "effects": [
       {
         "type": "CaptureLevel",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -2894,7 +2894,7 @@
     "effects": [
       {
         "type": "CaptureLevel",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -2918,7 +2918,7 @@
     "effects": [
       {
         "type": "CaptureLevel",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       }
     ],
@@ -2942,7 +2942,7 @@
     "effects": [
       {
         "type": "CaptureLevel",
-        "value": 4.0,
+        "value": 4,
         "target": "ToSelf"
       }
     ],
@@ -2966,7 +2966,7 @@
     "effects": [
       {
         "type": "CaptureLevel",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       }
     ],
@@ -2990,7 +2990,7 @@
     "effects": [
       {
         "type": "CaptureLevel",
-        "value": 6.0,
+        "value": 6,
         "target": "ToSelf"
       }
     ],
@@ -3014,7 +3014,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3038,7 +3038,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3062,7 +3062,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3086,7 +3086,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3110,7 +3110,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3134,7 +3134,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3158,7 +3158,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3182,7 +3182,7 @@
     "effects": [
       {
         "type": "CollectItem",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3206,7 +3206,7 @@
     "effects": [
       {
         "type": "ActiveSkillCoolTime_Decrease",
-        "value": -15.0,
+        "value": -15,
         "target": "ToSelf"
       }
     ],
@@ -3230,12 +3230,12 @@
     "effects": [
       {
         "type": "ActiveSkillCoolTime_Decrease",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "ShotAttack",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -3259,7 +3259,7 @@
     "effects": [
       {
         "type": "ActiveSkillCoolTime_Decrease",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -3283,12 +3283,12 @@
     "effects": [
       {
         "type": "ActiveSkillCoolTime_Decrease",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       },
       {
         "type": "ShotAttack",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3312,7 +3312,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -3336,7 +3336,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": -30.0,
+        "value": -30,
         "target": "ToSelf"
       }
     ],
@@ -3360,7 +3360,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -3384,7 +3384,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -3408,7 +3408,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 75.0,
+        "value": 75,
         "target": "ToSelf"
       }
     ],
@@ -3432,7 +3432,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 5.0,
+        "value": 5,
         "target": "ToOtomo"
       }
     ],
@@ -3456,7 +3456,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 10.0,
+        "value": 10,
         "target": "ToOtomo"
       }
     ],
@@ -3480,7 +3480,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 15.0,
+        "value": 15,
         "target": "ToOtomo"
       }
     ],
@@ -3504,7 +3504,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -3528,7 +3528,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -3552,7 +3552,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": -20.0,
+        "value": -20,
         "target": "ToSelf"
       }
     ],
@@ -3576,7 +3576,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -3600,12 +3600,12 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "LeanBackInvalid_ForPassiveSkill",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3629,12 +3629,12 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "KnockbackInvalid_ForPassiveSkill",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3658,17 +3658,17 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "LeanBackInvalid_ForPassiveSkill",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       },
       {
         "type": "KnockbackInvalid_ForPassiveSkill",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -3692,22 +3692,22 @@
     "effects": [
       {
         "type": "Defuser_ExplosiveSpore",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       },
       {
         "type": "Defuser_ExplosiveSpore",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       },
       {
         "type": "ExplosionResist",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       },
       {
         "type": "ExplosionResist",
-        "value": 100.0,
+        "value": 100,
         "target": "ToOtomo"
       }
     ],
@@ -3726,12 +3726,65 @@
     "add_accessory": false,
     "disabled": false
   },
+  "DesertBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "ShopSellPrice_Money_Increase",
+        "value": 25,
+        "target": "ToSelf"
+      },
+      {
+        "type": "ShopBuyPrice_Money_Increase",
+        "value": -25,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "ElectricBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "Dance_StackBuff",
+        "value": 3,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "ElementBoost_Aqua_1_PAL": {
     "rank": 1,
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -3755,7 +3808,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -3779,7 +3832,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -3803,7 +3856,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -3827,7 +3880,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -3851,7 +3904,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -3875,7 +3928,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -3899,7 +3952,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -3923,7 +3976,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -3947,7 +4000,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -3971,7 +4024,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -3995,7 +4048,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -4019,7 +4072,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -4043,7 +4096,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -4067,7 +4120,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -4091,7 +4144,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -4115,7 +4168,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -4139,7 +4192,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -4163,7 +4216,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -4187,7 +4240,7 @@
     "effects": [
       {
         "type": "ElementBoost_Dragon",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -4211,7 +4264,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -4235,7 +4288,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -4259,7 +4312,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -4283,7 +4336,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -4307,7 +4360,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -4331,7 +4384,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -4355,7 +4408,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -4379,7 +4432,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -4403,7 +4456,7 @@
     "effects": [
       {
         "type": "ElementBoost_Earth",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -4427,7 +4480,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -4451,7 +4504,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -4475,7 +4528,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -4499,7 +4552,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -4523,7 +4576,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -4547,7 +4600,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -4571,7 +4624,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -4595,7 +4648,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -4619,7 +4672,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -4643,7 +4696,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -4667,7 +4720,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -4691,7 +4744,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -4715,7 +4768,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -4739,7 +4792,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -4763,7 +4816,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -4787,7 +4840,7 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -4811,7 +4864,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -4835,7 +4888,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -4859,7 +4912,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -4883,7 +4936,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -4907,7 +4960,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -4931,7 +4984,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -4955,7 +5008,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -4979,7 +5032,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -5003,7 +5056,7 @@
     "effects": [
       {
         "type": "ElementBoost_Ice",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -5027,7 +5080,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -5051,7 +5104,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -5075,7 +5128,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -5099,7 +5152,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -5123,7 +5176,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -5147,7 +5200,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -5171,7 +5224,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -5195,7 +5248,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -5219,7 +5272,7 @@
     "effects": [
       {
         "type": "ElementBoost_Leaf",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -5243,7 +5296,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -5267,7 +5320,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -5291,7 +5344,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -5315,7 +5368,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -5339,7 +5392,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -5363,7 +5416,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -5387,7 +5440,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -5411,7 +5464,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -5435,7 +5488,7 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -5459,7 +5512,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -5483,7 +5536,7 @@
     "effects": [
       {
         "type": "ElementBoost_Electricity",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -5507,7 +5560,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 1.0,
+        "value": 1,
         "target": "ToOtomo"
       }
     ],
@@ -5531,7 +5584,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 6.0,
+        "value": 6,
         "target": "ToOtomo"
       }
     ],
@@ -5555,7 +5608,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 2.0,
+        "value": 2,
         "target": "ToOtomo"
       }
     ],
@@ -5579,7 +5632,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 12.0,
+        "value": 12,
         "target": "ToOtomo"
       }
     ],
@@ -5603,7 +5656,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 3.0,
+        "value": 3,
         "target": "ToOtomo"
       }
     ],
@@ -5627,7 +5680,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 18.0,
+        "value": 18,
         "target": "ToOtomo"
       }
     ],
@@ -5651,7 +5704,7 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 20.0,
+        "value": 20,
         "target": "ToOtomo"
       }
     ],
@@ -5675,7 +5728,7 @@
     "effects": [
       {
         "type": "ElementResist_Water",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -5699,7 +5752,7 @@
     "effects": [
       {
         "type": "ElementResist_Water",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -5723,7 +5776,7 @@
     "effects": [
       {
         "type": "ElementResist_Water",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -5747,7 +5800,7 @@
     "effects": [
       {
         "type": "ElementResist_Water",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -5771,7 +5824,7 @@
     "effects": [
       {
         "type": "ElementResist_Water",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -5795,7 +5848,7 @@
     "effects": [
       {
         "type": "ElementResist_Dark",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -5819,7 +5872,7 @@
     "effects": [
       {
         "type": "ElementResist_Dark",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -5843,7 +5896,7 @@
     "effects": [
       {
         "type": "ElementResist_Dark",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -5867,7 +5920,7 @@
     "effects": [
       {
         "type": "ElementResist_Dark",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -5891,7 +5944,7 @@
     "effects": [
       {
         "type": "ElementResist_Dark",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -5915,7 +5968,7 @@
     "effects": [
       {
         "type": "ElementResist_Dragon",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -5939,7 +5992,7 @@
     "effects": [
       {
         "type": "ElementResist_Dragon",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -5963,7 +6016,7 @@
     "effects": [
       {
         "type": "ElementResist_Dragon",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -5987,7 +6040,7 @@
     "effects": [
       {
         "type": "ElementResist_Dragon",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -6011,7 +6064,7 @@
     "effects": [
       {
         "type": "ElementResist_Dragon",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -6035,7 +6088,7 @@
     "effects": [
       {
         "type": "ElementResist_Earth",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -6059,7 +6112,7 @@
     "effects": [
       {
         "type": "ElementResist_Earth",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6083,7 +6136,7 @@
     "effects": [
       {
         "type": "ElementResist_Earth",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -6107,7 +6160,7 @@
     "effects": [
       {
         "type": "ElementResist_Earth",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -6131,7 +6184,7 @@
     "effects": [
       {
         "type": "ElementResist_Earth",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -6155,7 +6208,7 @@
     "effects": [
       {
         "type": "ElementResist_Fire",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -6179,7 +6232,7 @@
     "effects": [
       {
         "type": "ElementResist_Fire",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6203,7 +6256,7 @@
     "effects": [
       {
         "type": "ElementResist_Fire",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -6227,7 +6280,7 @@
     "effects": [
       {
         "type": "ElementResist_Fire",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -6251,7 +6304,7 @@
     "effects": [
       {
         "type": "ElementResist_Fire",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -6275,7 +6328,7 @@
     "effects": [
       {
         "type": "ElementResist_Ice",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -6299,7 +6352,7 @@
     "effects": [
       {
         "type": "ElementResist_Ice",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6323,7 +6376,7 @@
     "effects": [
       {
         "type": "ElementResist_Ice",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -6347,7 +6400,7 @@
     "effects": [
       {
         "type": "ElementResist_Ice",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -6371,7 +6424,7 @@
     "effects": [
       {
         "type": "ElementResist_Ice",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -6395,7 +6448,7 @@
     "effects": [
       {
         "type": "ElementResist_Leaf",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -6419,7 +6472,7 @@
     "effects": [
       {
         "type": "ElementResist_Leaf",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6443,7 +6496,7 @@
     "effects": [
       {
         "type": "ElementResist_Leaf",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -6467,7 +6520,7 @@
     "effects": [
       {
         "type": "ElementResist_Leaf",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -6491,7 +6544,7 @@
     "effects": [
       {
         "type": "ElementResist_Leaf",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -6515,7 +6568,7 @@
     "effects": [
       {
         "type": "ElementResist_Normal",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -6539,7 +6592,7 @@
     "effects": [
       {
         "type": "ElementResist_Normal",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6563,7 +6616,7 @@
     "effects": [
       {
         "type": "ElementResist_Normal",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -6587,7 +6640,7 @@
     "effects": [
       {
         "type": "ElementResist_Normal",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -6611,7 +6664,7 @@
     "effects": [
       {
         "type": "ElementResist_Normal",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -6635,7 +6688,7 @@
     "effects": [
       {
         "type": "ElementResist_Electricity",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -6659,7 +6712,7 @@
     "effects": [
       {
         "type": "ElementResist_Electricity",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6683,7 +6736,7 @@
     "effects": [
       {
         "type": "ElementResist_Electricity",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -6707,7 +6760,7 @@
     "effects": [
       {
         "type": "ElementResist_Electricity",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -6731,7 +6784,7 @@
     "effects": [
       {
         "type": "ElementResist_Electricity",
-        "value": 35.0,
+        "value": 35,
         "target": "ToSelf"
       }
     ],
@@ -6755,12 +6808,41 @@
     "effects": [
       {
         "type": "ElementBoost_Fire",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "ElementBoost_Electricity",
-        "value": 30.0,
+        "value": 30,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "ForestBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "DamageRateToPal",
+        "value": -999,
+        "target": "ToSelf"
+      },
+      {
+        "type": "DamageRateToHuman",
+        "value": 150,
         "target": "ToSelf"
       }
     ],
@@ -6784,7 +6866,7 @@
     "effects": [
       {
         "type": "FriendshipPoint_Increase",
-        "value": 50.0,
+        "value": 50,
         "target": "ToOtomo"
       }
     ],
@@ -6808,7 +6890,7 @@
     "effects": [
       {
         "type": "FullStomatch_Decrease",
-        "value": -1.0,
+        "value": -1,
         "target": "ToOtomo"
       }
     ],
@@ -6827,17 +6909,181 @@
     "add_accessory": true,
     "disabled": false
   },
+  "GYM_BlackGriffon_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "Sanity_DecreaseInvalid",
+        "value": 0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "ResistAdditionalEffect_All",
+        "value": 100,
+        "target": "ToSelf"
+      },
+      {
+        "type": "ElementResist_All",
+        "value": 15,
+        "target": "ToSelf"
+      },
+      {
+        "type": "MoveSpeed",
+        "value": 20,
+        "target": "ToSelf"
+      },
+      {
+        "type": "PalSP_Increase",
+        "value": 50,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_ElecPanda_Otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "PartnerSkillExecuting_AttackDefenseUp",
+        "value": 50,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_Horus_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "GainItemDrop_BountyProof",
+        "value": 100,
+        "target": "ToSelfAndTrainer"
+      },
+      {
+        "type": "GainItemDrop_BountyProof",
+        "value": 100,
+        "target": "ToActiveOtomo"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_LilyQueen_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "HealTarget_AttackUp",
+        "value": 50,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_MoonQueen_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "MoveSpeed",
+        "value": 15,
+        "target": "ToTrainer"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "GYM_NAME_Desert": {
     "rank": 3,
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6861,12 +7107,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6890,12 +7136,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6919,12 +7165,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6948,12 +7194,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -6977,12 +7223,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -7006,12 +7252,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -7030,12 +7276,75 @@
     "add_accessory": false,
     "disabled": false
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "Dance_StackBuff",
+        "value": 1,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GrassBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "GainItemDrop",
+        "value": 30,
+        "target": "ToSelfAndTrainer"
+      },
+      {
+        "type": "DefeatEnemy_DropMoney",
+        "value": 10,
+        "target": "ToSelfAndTrainer"
+      },
+      {
+        "type": "GainItemDrop",
+        "value": 30,
+        "target": "ToActiveOtomo"
+      },
+      {
+        "type": "DefeatEnemy_DropMoney",
+        "value": 10,
+        "target": "ToActiveOtomo"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "HP_ACC_up1": {
     "rank": 1,
     "effects": [
       {
         "type": "MaxHP",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -7059,7 +7368,7 @@
     "effects": [
       {
         "type": "MaxHP",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -7083,7 +7392,7 @@
     "effects": [
       {
         "type": "MaxHP",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -7107,7 +7416,7 @@
     "effects": [
       {
         "type": "MaxHP",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -7131,12 +7440,12 @@
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "ElementBoost_Dragon",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -7160,12 +7469,12 @@
     "effects": [
       {
         "type": "InvalidToxicGas",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       },
       {
         "type": "InvalidToxicGas",
-        "value": 0.0,
+        "value": 0,
         "target": "ToOtomo"
       }
     ],
@@ -7189,7 +7498,7 @@
     "effects": [
       {
         "type": "JumpCount_Increase",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -7213,7 +7522,7 @@
     "effects": [
       {
         "type": "JumpCount_Increase",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -7237,7 +7546,7 @@
     "effects": [
       {
         "type": "JumpCount_Increase",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       }
     ],
@@ -7261,7 +7570,7 @@
     "effects": [
       {
         "type": "JumpPower_Increase",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -7285,17 +7594,17 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MoveSpeed",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -7319,7 +7628,7 @@
     "effects": [
       {
         "type": "MaxInventoryWeight",
-        "value": 50.0,
+        "value": 50,
         "target": "ToTrainer"
       }
     ],
@@ -7343,7 +7652,7 @@
     "effects": [
       {
         "type": "MaxInventoryWeight",
-        "value": 150.0,
+        "value": 150,
         "target": "ToTrainer"
       }
     ],
@@ -7367,7 +7676,7 @@
     "effects": [
       {
         "type": "MaxInventoryWeight",
-        "value": 200.0,
+        "value": 200,
         "target": "ToTrainer"
       }
     ],
@@ -7391,7 +7700,7 @@
     "effects": [
       {
         "type": "MaxInventoryWeight",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -7415,7 +7724,7 @@
     "effects": [
       {
         "type": "MaxInventoryWeight",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       }
     ],
@@ -7439,7 +7748,7 @@
     "effects": [
       {
         "type": "MaxInventoryWeight",
-        "value": 200.0,
+        "value": 200,
         "target": "ToSelf"
       }
     ],
@@ -7463,7 +7772,7 @@
     "effects": [
       {
         "type": "MaxInventoryWeight",
-        "value": 300.0,
+        "value": 300,
         "target": "ToSelf"
       }
     ],
@@ -7487,17 +7796,17 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       },
       {
         "type": "ElementBoost_Ice",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       }
     ],
@@ -7521,7 +7830,7 @@
     "effects": [
       {
         "type": "MoveSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -7545,7 +7854,7 @@
     "effects": [
       {
         "type": "MoveSpeed",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -7569,7 +7878,7 @@
     "effects": [
       {
         "type": "MoveSpeed",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -7589,16 +7898,16 @@
     "disabled": false
   },
   "MutationPal_Babysitter": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "PalEggHatchingSpeed",
-        "value": 30.0,
+        "value": 30,
         "target": "ToBuildObject"
       },
       {
         "type": "BreedSpeed_InBaseCamp",
-        "value": 30.0,
+        "value": 30,
         "target": "ToBuildObject"
       }
     ],
@@ -7618,11 +7927,11 @@
     "disabled": false
   },
   "MutationPal_ExplosionResist": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "ExplosionResist",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       }
     ],
@@ -7642,21 +7951,21 @@
     "disabled": false
   },
   "MutationPal_Immortal": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "LifeSteal",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       },
       {
         "type": "AutoHPRegeneRate",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       },
       {
         "type": "ShotAttack",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -7676,26 +7985,26 @@
     "disabled": false
   },
   "MutationPal_Mutant": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "AutoHPRegeneRate",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelfAndTrainer"
       },
       {
         "type": "ResistAdditionalEffect_Burn",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       },
       {
         "type": "ResistAdditionalEffect_Poison",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -7703,8 +8012,8 @@
     "invoke_worker": false,
     "invoke_riding": false,
     "invoke_reserve": false,
-    "invoke_in_party": true,
-    "invoke_always": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
     "invoke_in_base": false,
     "add_pal": false,
     "add_rare_pal": false,
@@ -7719,7 +8028,7 @@
     "effects": [
       {
         "type": "NightOwl",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -7743,7 +8052,7 @@
     "effects": [
       {
         "type": "Nocturnal",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -7767,7 +8076,7 @@
     "effects": [
       {
         "type": "NonKilling",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       }
     ],
@@ -7791,12 +8100,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "CraftSpeed",
-        "value": -50.0,
+        "value": -50,
         "target": "ToSelf"
       }
     ],
@@ -7820,17 +8129,17 @@
     "effects": [
       {
         "type": "ElementBoost_Water",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "ElementBoost_Ice",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -7854,7 +8163,7 @@
     "effects": [
       {
         "type": "LifeSteal",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -7878,7 +8187,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -7902,7 +8211,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": -20.0,
+        "value": -20,
         "target": "ToSelf"
       }
     ],
@@ -7926,7 +8235,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -7950,7 +8259,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -7974,12 +8283,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       }
     ],
@@ -8003,12 +8312,12 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "ShotAttack",
-        "value": -30.0,
+        "value": -30,
         "target": "ToSelf"
       }
     ],
@@ -8032,7 +8341,7 @@
     "effects": [
       {
         "type": "FullStomatch_Decrease",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -8056,7 +8365,7 @@
     "effects": [
       {
         "type": "FullStomatch_Decrease",
-        "value": -15.0,
+        "value": -15,
         "target": "ToSelf"
       }
     ],
@@ -8080,7 +8389,7 @@
     "effects": [
       {
         "type": "FullStomatch_Decrease",
-        "value": -20.0,
+        "value": -20,
         "target": "ToSelf"
       }
     ],
@@ -8104,7 +8413,7 @@
     "effects": [
       {
         "type": "FullStomatch_Decrease",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -8128,7 +8437,7 @@
     "effects": [
       {
         "type": "FullStomatch_Decrease",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -8152,7 +8461,7 @@
     "effects": [
       {
         "type": "Sanity_Decrease",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -8176,7 +8485,7 @@
     "effects": [
       {
         "type": "Sanity_Decrease",
-        "value": -15.0,
+        "value": -15,
         "target": "ToSelf"
       }
     ],
@@ -8200,7 +8509,7 @@
     "effects": [
       {
         "type": "Sanity_Decrease",
-        "value": -20.0,
+        "value": -20,
         "target": "ToSelf"
       }
     ],
@@ -8224,7 +8533,7 @@
     "effects": [
       {
         "type": "Sanity_Decrease",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -8248,7 +8557,7 @@
     "effects": [
       {
         "type": "Sanity_Decrease",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -8272,12 +8581,12 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -8301,12 +8610,12 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -8330,12 +8639,12 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       },
       {
         "type": "ShotAttack",
-        "value": -15.0,
+        "value": -15,
         "target": "ToSelf"
       }
     ],
@@ -8359,12 +8668,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -8388,12 +8697,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       },
       {
         "type": "CraftSpeed",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       }
     ],
@@ -8417,12 +8726,12 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": -15.0,
+        "value": -15,
         "target": "ToSelf"
       }
     ],
@@ -8446,7 +8755,7 @@
     "effects": [
       {
         "type": "PalExp_Increase",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -8470,7 +8779,7 @@
     "effects": [
       {
         "type": "PalExp_Increase",
-        "value": 40.0,
+        "value": 40,
         "target": "ToSelf"
       }
     ],
@@ -8494,7 +8803,7 @@
     "effects": [
       {
         "type": "PalExp_Increase",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -8518,7 +8827,7 @@
     "effects": [
       {
         "type": "PlayerSP_DecreaseRate",
-        "value": -5.0,
+        "value": -5,
         "target": "ToTrainer"
       }
     ],
@@ -8542,17 +8851,17 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": 15.0,
-        "target": "None"
+        "value": 15,
+        "target": "ToSelf"
       },
       {
         "type": "CraftSpeed",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -8576,7 +8885,7 @@
     "effects": [
       {
         "type": "ReloadSpeedUp",
-        "value": 4.0,
+        "value": 4,
         "target": "ToTrainer"
       }
     ],
@@ -8600,7 +8909,7 @@
     "effects": [
       {
         "type": "RideJumpCount_Increase",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -8620,11 +8929,11 @@
     "disabled": false
   },
   "RideJumpCount_Increase2": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "RideJumpCount_Increase",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -8643,17 +8952,41 @@
     "add_accessory": false,
     "disabled": false
   },
+  "SakurajimaBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "MoveSpeed",
+        "value": 15,
+        "target": "ToTrainer"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "SalePrice_Down_1": {
     "rank": -1,
     "effects": [
       {
         "type": "ShopSellPrice_Money_Increase",
-        "value": -10.0,
+        "value": -10,
         "target": "ToSelf"
       },
       {
         "type": "ShopBuyPrice_Money_Increase",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -8677,12 +9010,12 @@
     "effects": [
       {
         "type": "ShopSellPrice_Money_Increase",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       },
       {
         "type": "ShopBuyPrice_Money_Increase",
-        "value": -5.0,
+        "value": -5,
         "target": "ToSelf"
       }
     ],
@@ -8706,12 +9039,12 @@
     "effects": [
       {
         "type": "ShopSellPrice_Money_Increase",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       },
       {
         "type": "ShopBuyPrice_Money_Increase",
-        "value": -3.0,
+        "value": -3,
         "target": "ToSelf"
       }
     ],
@@ -8735,12 +9068,12 @@
     "effects": [
       {
         "type": "ElementBoost_Normal",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "ElementBoost_Leaf",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -8764,7 +9097,7 @@
     "effects": [
       {
         "type": "SelfDeathAddItemDrop",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -8788,7 +9121,7 @@
     "effects": [
       {
         "type": "SelfDeathAddItemDrop",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -8812,7 +9145,7 @@
     "effects": [
       {
         "type": "SelfDeathAddItemDrop",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       }
     ],
@@ -8831,12 +9164,104 @@
     "add_accessory": false,
     "disabled": false
   },
+  "SnowBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "LabResearchSpeed",
+        "value": 30,
+        "target": "ToBuildObject"
+      },
+      {
+        "type": "MutationRate",
+        "value": 2,
+        "target": "ToBuildObject"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": true,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "SnowTigerBeastman_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "LeanBackInvalid_ForPassiveSkill",
+        "value": 0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "KnockbackInvalid_ForPassiveSkill",
+        "value": 0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "SorajimaBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "ResistAdditionalEffect_All",
+        "value": 100,
+        "target": "ToSelf"
+      },
+      {
+        "type": "AutoHPRegeneRate",
+        "value": 500,
+        "target": "ToSelf"
+      },
+      {
+        "type": "DamageRateByHighHP",
+        "value": 50,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "SphereModule_Curve": {
     "rank": 1,
     "effects": [
       {
         "type": "CurveType",
-        "value": 7.0,
+        "value": 7,
         "target": "ToSelf"
       }
     ],
@@ -8860,7 +9285,7 @@
     "effects": [
       {
         "type": "CurveType",
-        "value": 8.0,
+        "value": 8,
         "target": "ToSelf"
       }
     ],
@@ -8884,7 +9309,7 @@
     "effects": [
       {
         "type": "CurveType",
-        "value": 16.0,
+        "value": 16,
         "target": "ToSelf"
       }
     ],
@@ -8908,7 +9333,7 @@
     "effects": [
       {
         "type": "CurveType",
-        "value": 19.0,
+        "value": 19,
         "target": "ToSelf"
       }
     ],
@@ -8932,7 +9357,7 @@
     "effects": [
       {
         "type": "CurveType",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -8956,7 +9381,7 @@
     "effects": [
       {
         "type": "CurveType",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -8980,7 +9405,7 @@
     "effects": [
       {
         "type": "PalSP_Increase",
-        "value": -25.0,
+        "value": -25,
         "target": "ToSelf"
       }
     ],
@@ -9004,7 +9429,7 @@
     "effects": [
       {
         "type": "PalSP_Increase",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -9028,7 +9453,7 @@
     "effects": [
       {
         "type": "PalSP_Increase",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -9052,7 +9477,7 @@
     "effects": [
       {
         "type": "PalSP_Increase",
-        "value": 75.0,
+        "value": 75,
         "target": "ToSelf"
       }
     ],
@@ -9076,7 +9501,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -9100,7 +9525,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 80.0,
+        "value": 100,
         "target": "ToSelf"
       }
     ],
@@ -9124,7 +9549,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 120.0,
+        "value": 120,
         "target": "ToSelf"
       }
     ],
@@ -9148,7 +9573,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 160.0,
+        "value": 160,
         "target": "ToSelf"
       }
     ],
@@ -9172,7 +9597,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 200.0,
+        "value": 200,
         "target": "ToSelf"
       }
     ],
@@ -9196,7 +9621,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 160.0,
+        "value": 160,
         "target": "ToSelf"
       }
     ],
@@ -9220,7 +9645,7 @@
     "effects": [
       {
         "type": "SwimSpeed",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -9244,7 +9669,7 @@
     "effects": [
       {
         "type": "SwimSpeed",
-        "value": 40.0,
+        "value": 40,
         "target": "ToSelf"
       }
     ],
@@ -9268,7 +9693,7 @@
     "effects": [
       {
         "type": "SwimSpeed",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -9292,7 +9717,7 @@
     "effects": [
       {
         "type": "TemperatureResist_Cold",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -9316,7 +9741,7 @@
     "effects": [
       {
         "type": "TemperatureResist_Cold",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -9340,7 +9765,7 @@
     "effects": [
       {
         "type": "TemperatureResist_Cold",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       }
     ],
@@ -9364,7 +9789,7 @@
     "effects": [
       {
         "type": "TemperatureResist_Heat",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -9388,12 +9813,12 @@
     "effects": [
       {
         "type": "TemperatureResist_Cold",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       },
       {
         "type": "TemperatureResist_Heat",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -9417,7 +9842,7 @@
     "effects": [
       {
         "type": "TemperatureResist_Heat",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -9441,12 +9866,12 @@
     "effects": [
       {
         "type": "TemperatureResist_Cold",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       },
       {
         "type": "TemperatureResist_Heat",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -9470,7 +9895,7 @@
     "effects": [
       {
         "type": "TemperatureResist_Heat",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       }
     ],
@@ -9494,12 +9919,12 @@
     "effects": [
       {
         "type": "TemperatureResist_Cold",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       },
       {
         "type": "TemperatureResist_Heat",
-        "value": 3.0,
+        "value": 3,
         "target": "ToSelf"
       }
     ],
@@ -9523,7 +9948,7 @@
     "effects": [
       {
         "type": "BreedSpeed",
-        "value": 100.0,
+        "value": 100,
         "target": "ToSelf"
       }
     ],
@@ -9547,7 +9972,7 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 10.0,
+        "value": 10,
         "target": "ToTrainer"
       }
     ],
@@ -9571,7 +9996,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 10.0,
+        "value": 10,
         "target": "ToTrainer"
       }
     ],
@@ -9595,7 +10020,7 @@
     "effects": [
       {
         "type": "Logging",
-        "value": 25.0,
+        "value": 25,
         "target": "ToTrainer"
       }
     ],
@@ -9619,7 +10044,7 @@
     "effects": [
       {
         "type": "Mining",
-        "value": 25.0,
+        "value": 25,
         "target": "ToTrainer"
       }
     ],
@@ -9643,7 +10068,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 25.0,
+        "value": 25,
         "target": "ToTrainer"
       }
     ],
@@ -9667,12 +10092,12 @@
     "effects": [
       {
         "type": "Nocturnal",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelf"
       },
       {
         "type": "LifeSteal",
-        "value": 5.0,
+        "value": 5,
         "target": "ToSelf"
       }
     ],
@@ -9691,17 +10116,46 @@
     "add_accessory": false,
     "disabled": false
   },
+  "VikingBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "LeanBackInvalid_ForPassiveSkill",
+        "value": 0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "KnockbackInvalid_ForPassiveSkill",
+        "value": 0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "Witch": {
     "rank": 4,
     "effects": [
       {
         "type": "ElementBoost_Dark",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       },
       {
         "type": "ElementBoost_Ice",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -9725,7 +10179,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       }
     ],
@@ -9749,7 +10203,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 80.0,
+        "value": 100,
         "target": "ToSelf"
       }
     ],
@@ -9773,7 +10227,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 120.0,
+        "value": 120,
         "target": "ToSelf"
       }
     ],
@@ -9797,7 +10251,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 160.0,
+        "value": 160,
         "target": "ToSelf"
       }
     ],
@@ -9821,7 +10275,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 200.0,
+        "value": 200,
         "target": "ToSelf"
       }
     ],
@@ -9845,7 +10299,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -9869,7 +10323,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -9893,7 +10347,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -9917,7 +10371,7 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],
@@ -9941,7 +10395,7 @@
     "effects": [
       {
         "type": "WorkSuitabilityAddRank_MonsterFarm",
-        "value": 1.0,
+        "value": 1,
         "target": "ToSelf"
       }
     ],
@@ -9965,7 +10419,7 @@
     "effects": [
       {
         "type": "WorkSuitabilityAddRank_MonsterFarm",
-        "value": 2.0,
+        "value": 2,
         "target": "ToSelf"
       }
     ],
@@ -9984,22 +10438,56 @@
     "add_accessory": false,
     "disabled": false
   },
+  "WorldTreeDragon": {
+    "rank": 5,
+    "effects": [
+      {
+        "type": "AutoHPRegeneRate",
+        "value": 1000,
+        "target": "ToSelf"
+      },
+      {
+        "type": "RideDamageInvalid_ForTrainer",
+        "value": 0,
+        "target": "ToTrainer"
+      },
+      {
+        "type": "WorldTreeDecayImmunity",
+        "value": 0,
+        "target": "ToSelfAndTrainer"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "WorldTree_ATK": {
     "rank": 5,
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": -30.0,
+        "value": -30,
         "target": "ToSelf"
       },
       {
         "type": "WorldTreeDecayImmunity",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelfAndTrainer"
       }
     ],
@@ -10023,22 +10511,22 @@
     "effects": [
       {
         "type": "ShotAttack",
-        "value": 40.0,
+        "value": 40,
         "target": "ToSelf"
       },
       {
         "type": "Defense",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       },
       {
         "type": "MaxHP",
-        "value": -50.0,
+        "value": -50,
         "target": "ToSelf"
       },
       {
         "type": "WorldTreeDecayImmunity",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelfAndTrainer"
       }
     ],
@@ -10062,17 +10550,17 @@
     "effects": [
       {
         "type": "CraftSpeed",
-        "value": 90.0,
+        "value": 90,
         "target": "ToSelf"
       },
       {
         "type": "Sanity_Decrease",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       },
       {
         "type": "WorldTreeDecayImmunity",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelfAndTrainer"
       }
     ],
@@ -10096,17 +10584,17 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       },
       {
         "type": "ShotAttack",
-        "value": -30.0,
+        "value": -30,
         "target": "ToSelf"
       },
       {
         "type": "WorldTreeDecayImmunity",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelfAndTrainer"
       }
     ],
@@ -10130,17 +10618,17 @@
     "effects": [
       {
         "type": "FullStomatch_Decrease",
-        "value": -50.0,
+        "value": -50,
         "target": "ToSelf"
       },
       {
         "type": "MaxHP",
-        "value": -20.0,
+        "value": -20,
         "target": "ToSelf"
       },
       {
         "type": "WorldTreeDecayImmunity",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelfAndTrainer"
       }
     ],
@@ -10164,17 +10652,17 @@
     "effects": [
       {
         "type": "MoveSpeed",
-        "value": 50.0,
+        "value": 50,
         "target": "ToSelf"
       },
       {
         "type": "FullStomatch_Decrease",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       },
       {
         "type": "WorldTreeDecayImmunity",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelfAndTrainer"
       }
     ],
@@ -10198,17 +10686,17 @@
     "effects": [
       {
         "type": "Sanity_Decrease",
-        "value": -50.0,
+        "value": -50,
         "target": "ToSelf"
       },
       {
         "type": "CraftSpeed",
-        "value": -20.0,
+        "value": -20,
         "target": "ToSelf"
       },
       {
         "type": "WorldTreeDecayImmunity",
-        "value": 0.0,
+        "value": 0,
         "target": "ToSelfAndTrainer"
       }
     ],
@@ -10232,7 +10720,7 @@
     "effects": [
       {
         "type": "DamageUpIfEquipped_YakushimaMagicWeapon",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -10256,7 +10744,7 @@
     "effects": [
       {
         "type": "DamageUpIfEquipped_YakushimaMeleeWeapon",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -10280,7 +10768,7 @@
     "effects": [
       {
         "type": "DamageUpIfEquipped_YakushimaRangedWeapon",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -10304,7 +10792,7 @@
     "effects": [
       {
         "type": "DamageUpIfEquipped_YakushimaSummonWeapon",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -10328,7 +10816,7 @@
     "effects": [
       {
         "type": "ForYakushimaDefenceRate",
-        "value": 30.0,
+        "value": 30,
         "target": "ToSelf"
       }
     ],
@@ -10352,7 +10840,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 10.0,
+        "value": 10,
         "target": "ToSelf"
       }
     ],
@@ -10376,7 +10864,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 15.0,
+        "value": 15,
         "target": "ToSelf"
       }
     ],
@@ -10400,7 +10888,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 20.0,
+        "value": 20,
         "target": "ToSelf"
       }
     ],
@@ -10424,7 +10912,7 @@
     "effects": [
       {
         "type": "Defense",
-        "value": 25.0,
+        "value": 25,
         "target": "ToSelf"
       }
     ],

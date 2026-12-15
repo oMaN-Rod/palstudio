@@ -1,6 +1,6 @@
 {
   "capture_power": {
-    "localized_name": "Taux de capture",
+    "localized_name": "Force de capture",
     "description": "Améliore le taux de capture des sphères."
   },
   "hunger_reduction": {
@@ -29,18 +29,18 @@
   },
   "status_ailment_resist": {
     "localized_name": "Résistance aux altérations d'état",
-    "description": "Réduit les risques d’altérations d’état."
+    "description": "Réduit les risques d'altérations d'état."
   },
   "stamina_reduction": {
     "localized_name": "Endurance",
-    "description": "Réduit la consommation d’endurance du Pals monté."
+    "description": "Réduit la consommation d'endurance du joueur et du Pal monté lorsqu'ils courent."
   },
   "sphere_homing": {
     "localized_name": "Précision des sphères",
     "description": "Augmente la précision des lancers de sphères."
   },
   "exp_bonus": {
-    "localized_name": "Gain d’EXP",
+    "localized_name": "Gain d'EXP",
     "description": "Augmente l'EXP obtenue (hors certains bonus d'EXP)"
   },
   "rainbow_passive_rate": {

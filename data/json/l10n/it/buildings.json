@@ -39,6 +39,10 @@
     "localized_name": "Ambulatorio dell'antica civiltà",
     "description": "Una struttura medica del massimo livello, che fa uso di antiche tecnologie riscoperte nella nostra epoca. Garantisce un'efficienza superiore a una normale struttura medica. Assegnandogli Pal esperti nell'uso dei medicinali, potrà garantire il massimo livello d'igiene anche in una base dalle condizioni di lavoro molto dure."
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Recinto diagonale dell'antica civiltà",
+    "description": "Un recinto edificato su fondamenta e tetti per evitare di cadere. Riproduce lo stile architettonico dell'antica civiltà."
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "Muro diagonale dell'antica civiltà",
     "description": "Un muro diagonale edificato su fondamenta triangolari per difendersi dagli invasori. Riproduce lo stile architettonico dell'antica civiltà."
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Letto per Pal dell'antica civiltà",
-    "description": "Un letto per Pal di qualità estrema, con una antica capsula capace di ripristinare le forze e lenzuola morbidissime. Non esiste letto migliore per recuperare punti SAN, e riprendersi da ogni fatica. Ha le dimensioni dei letti più grandi, e può accogliere Pal giganteschi."
+    "description": "Un letto per Pal di qualità estrema, con una antica capsula capace di ripristinare le forze e lenzuola morbidissime. Non esiste letto per Pal migliore di questo per curarsi, e permette anche di recuperare punti SAN. Ha le dimensioni dei letti più grandi, e può accogliere Pal giganteschi."
   },
   "Ancient_Pillars": {
     "localized_name": "Pilastro dell'antica civiltà",
@@ -187,6 +191,10 @@
     "localized_name": "Panca in legno",
     "description": "Panca in legno per l'arredo."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Statua di Necromus",
+    "description": "Statua di Necromus per l'arredo."
+  },
   "BlastFurnace": {
     "localized_name": "Fornace primitiva",
     "description": "Puoi creare un Lingotto di metallo. La qualità non è particolarmente buona ed è lento da produrre. È necessario che un Pal del fuoco accenda la fiamma."
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "Fornace gigante",
     "description": "Una struttura necessaria per raffinare e ottenere Exolite. È ancora più grande, e permette di far lavorare più Pal insieme. È necessario che un Pal del fuoco accenda la fiamma."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "Progetto",
+    "description": "Progetti per l'arredo."
   },
   "Bonsai": {
     "localized_name": "Bonsai",
@@ -246,6 +258,14 @@
   "CandleStand": {
     "localized_name": "Candelabro solenne",
     "description": "Un candelabro che ispira riverenza, su cui arde la fiamma venerata alla Congrega del fuoco perenne. Una sorgente di luce che può essere collocata sul pavimento. È necessario che un Pal del fuoco accenda la fiamma."
+  },
+  "CannonDecoration": {
+    "localized_name": "Cannone ornamentale",
+    "description": "Cannone ornamentale per l'arredo. Non è possibile usarlo per sparare."
+  },
+  "CartDecoration": {
+    "localized_name": "Vagone",
+    "description": "Vagone per l'arredo."
   },
   "Cauldron": {
     "localized_name": "Calderone da strega",
@@ -423,6 +443,10 @@
     "localized_name": "Gabbia di osservazione",
     "description": "Box di lusso per i Pal catturati. Il Pal al suo interno non può combattere o svolgere attività, ma non soffre nemmeno la fame."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Statua del grande volatile ornamentale",
+    "description": "Riproduzione per l'arredo della statua del grande volatile. Non permette di usare lo spostamento rapido."
+  },
   "ElectricCooler": {
     "localized_name": "Raffreddamento elettrico",
     "description": "Un dispositivo con cui rinfrescare la base. È necessaria l'elettricità, ma ora può rinfrescare meglio l'ambiente. È necessario che un Pal del ghiaccio lo faccia funzionare."
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "Base delle spedizioni Pal",
     "description": "Una struttura da cui inviare i Pal in spedizioni in dungeon e simili. I Pal in spedizione cercheranno risorse e combatteranno, riportando alla base il bottino."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Base delle spedizioni Pal (teletrasporto)",
+    "description": "Una struttura da cui inviare i Pal in spedizioni in dungeon e simili. È stata miniaturizzata grazie alla tecnologia warp dell'antica civiltà, e aumenta anche la quantità di ricompense ottenute."
   },
   "Factory_Hard_01": {
     "localized_name": "Banco da lavoro di qualità",
@@ -671,9 +699,101 @@
     "localized_name": "Albero con foglie gialle sintetico C",
     "description": "Albero con foglie gialle da arredo. Non è possibile ottenere risorse da questa struttura."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Uovo generico ornamentale",
+    "description": "Uovo generico da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Uovo oscuro ornamentale",
+    "description": "Uovo oscuro da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Uovo draconico ornamentale",
+    "description": "Uovo draconico da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Uovo robusto ornamentale",
+    "description": "Uovo robusto da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Uovo elettrizzante ornamentale",
+    "description": "Uovo elettrizzante da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Uovo ardente ornamentale",
+    "description": "Uovo ardente da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Uovo gelido ornamentale",
+    "description": "Uovo gelido da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Uovo verdeggiante ornamentale",
+    "description": "Uovo verdeggiante da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Uovo umido ornamentale",
+    "description": "Uovo umido da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Uovo di Astralym ornamentale",
+    "description": "Uovo di Astralym da arredo. Non è possibile far schiudere questa struttura per far nascere Pal."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Sfera Pal ornamentale",
+    "description": "Sfera Pal da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Sfera di Soralite ornamentale",
+    "description": "Sfera di Soralite da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Sfera antica ornamentale",
+    "description": "Sfera antica da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Sfera dell'infinito ornamentale",
+    "description": "Sfera dell'infinito da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Sfera giga ornamentale",
+    "description": "Sfera giga da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Sfera leggendaria ornamentale",
+    "description": "Sfera leggendaria da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Sfera ultra ornamentale",
+    "description": "Sfera ultra da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Sfera mega ornamentale",
+    "description": "Sfera mega da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Sfera tera ornamentale",
+    "description": "Sfera tera da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Sfera definitiva ornamentale",
+    "description": "Sfera definitiva da arredo. Non è possibile catturare Pal con questa struttura."
+  },
+  "GangTent": {
+    "localized_name": "Tenda dei bracconieri",
+    "description": "Tenda dei bracconieri per l'arredo."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Pattumiera",
     "description": "Pattumiera per l'arredo."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Serbatoio del gas",
+    "description": "Serbatoio del gas per l'arredo. Non esplode quando lo attacchi."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Recinto diagonale in vetro",
+    "description": "Un recinto da mettere su fondamenta e tetti per evitare le cadute. È in vetro incredibilmente resistente."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Muro diagonale in vetro",
@@ -759,6 +879,10 @@
     "localized_name": "Porta da calcio",
     "description": "Una porta da calcio per l'arredo. Non si fanno punti, neanche lanciandoci dentro SheepBall."
   },
+  "GoldBars": {
+    "localized_name": "Lingotti d'oro falsi",
+    "description": "Lingotti d'oro per l'arredo. Sono falsi, quindi non valgono nulla."
+  },
   "GuardianDogStatue": {
     "localized_name": "Statua di Yakumo",
     "description": "Statua di Yakumo per l'arredo."
@@ -802,6 +926,14 @@
   "IceHorseStatue": {
     "localized_name": "Statua di Frostallion",
     "description": "Statua di Frostallion da arredo."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Statua di Frostallion Noct",
+    "description": "Statua di Frostallion Noct per l'arredo."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Recinto diagonale in metallo",
+    "description": "Un recinto da mettere su fondamenta e tetti per evitare le cadute. È in metallo, quindi è molto resistente."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Muro diagonale in metallo",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "Edera a muro lunga",
     "description": "Edera lunga per l'arredo. Si può fissare a un muro."
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Recinto diagonale in stile giapponese",
+    "description": "Un recinto da mettere su fondamenta e tetti per evitare le cadute. È in un raffinato stile giapponese."
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Muro diagonale in stile giapponese",
@@ -971,6 +1107,10 @@
     "localized_name": "Muro in stile giapponese",
     "description": "Un muro edificato su delle fondamenta per difendersi dagli invasori. È in un raffinato stile giapponese."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Ombrello in stile giapponese",
+    "description": "Ombrello in stile giapponese per l'arredo. Adatto ad arredare edifici in stile giapponese."
+  },
   "JetDragonStatue": {
     "localized_name": "Statua di Jetragon",
     "description": "Statua di Jetragon da arredo."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "Pergamene ornamentali",
     "description": "Pergamene ornamentali per l'arredo. Adatte ad arredare edifici in stile giapponese."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Statua di Panthalus",
+    "description": "Statua di Panthalus per l'arredo."
   },
   "Koro": {
     "localized_name": "Incensiere",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Distributore automatico di bibite",
     "description": "Un distributore automatico di bibite per l'arredo. In realtà, non distribuisce proprio nulla."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Cava di corallite",
+    "description": "Una struttura dove produrre Corallite. Estrarre Corallite è un lavoro estremamente faticoso. Sono necessari Pal capaci di svolgere attività minerarie."
   },
   "ManualElectricGenerator": {
     "localized_name": "Generatore elettrico manuale",
@@ -1175,6 +1323,10 @@
     "localized_name": "Fiamma olimpica",
     "description": "Accelera la velocità di ogni attività relativa all'accensione del fuoco nella base. Anche mettendone due o più, il boost rimane uguale."
   },
+  "OpenTent": {
+    "localized_name": "Tenda",
+    "description": "Tenda per l'arredo."
+  },
   "OperatingTable": {
     "localized_name": "Tavolo operatorio per Pal",
     "description": "Una struttura dove operare i Pal per cambiarne il sesso o l'abilità passiva."
@@ -1247,6 +1399,10 @@
     "localized_name": "Vessillo della Milizia volontaria",
     "description": "Vessillo della Milizia volontaria per l'arredo."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Statua di Neptilius",
+    "description": "Statua di Neptilius per l'arredo."
+  },
   "QuartzPit": {
     "localized_name": "Cava di quarzo puro",
     "description": "Una struttura dove produrre Quarzo puro. Estrarre Quarzo puro è un lavoro estremamente faticoso. Sono necessari Pal capaci di svolgere attività minerarie."
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "Scrivania da laboratorio",
     "description": "Scrivania da laboratorio per l'arredo."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "Recinto diagonale lucido",
+    "description": "Un recinto da mettere su fondamenta e tetti per evitare le cadute. Lucido, dallo stile futuristico."
   },
   "SF_DiagonalWall": {
     "localized_name": "Muro diagonale lucido",
@@ -1358,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "Muro lucido",
     "description": "Un muro edificato su delle fondamenta per difendersi dagli invasori. Lucido, dallo stile futuristico."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Statua di Paladius",
+    "description": "Statua di Paladius per l'arredo."
   },
   "SanityDecrease1": {
     "localized_name": "Generatore di onde α",
@@ -1547,6 +1711,10 @@
     "localized_name": "Cava di pietra",
     "description": "Una struttura dove produrre Pietra. Estrarre Pietra è un lavoro estremamente faticoso. Sono necessari Pal capaci di svolgere attività minerarie."
   },
+  "Stone_DiagonalFence": {
+    "localized_name": "Recinto diagonale in pietra",
+    "description": "Un recinto da mettere su fondamenta e tetti per evitare le cadute. È in pietra, quindi è abbastanza resistente."
+  },
   "Stone_DiagonalWall": {
     "localized_name": "Muro diagonale in pietra",
     "description": "Un muro diagonale edificato su fondamenta triangolari per difendersi dagli invasori. È in pietra, quindi è abbastanza resistente."
@@ -1723,6 +1891,10 @@
     "localized_name": "Torcia fissa",
     "description": "Una fonte di luce per illuminare la base di notte. È necessario che un Pal del fuoco accenda la fiamma."
   },
+  "ToriiDecoration": {
+    "localized_name": "Torii",
+    "description": "Torii per l'arredo. Adatto ad arredare edifici in stile giapponese."
+  },
   "Toro": {
     "localized_name": "Lanterna di pietra",
     "description": "Lanterna di pietra per l'arredo. Adatta ad arredare edifici in stile giapponese."
@@ -1827,6 +1999,14 @@
     "localized_name": "Torcia a muro solenne",
     "description": "Una torcia che ispira riverenza, su cui arde la fiamma venerata alla Congrega del fuoco perenne. Una sorgente di luce che si può fissare a un muro. È necessario che un Pal del fuoco accenda la fiamma."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Espositore armi (orizzontale)",
+    "description": "Un piedistallo per esporre le armi. Può essere collocato sul pavimento o sul tavolo."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Espositore armi (a muro)",
+    "description": "Un piedistallo per esporre le armi. Si può fissare a un muro."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Banco da lavoro per armi",
     "description": "Un banco da lavoro dove realizzare armi e munizioni. Lo spazio di lavoro è molto piccolo e non è possibile produrre armi di qualità. Sono necessari Pal capaci di svolgere lavoro manuale."
@@ -1843,9 +2023,21 @@
     "localized_name": "Fabbrica di armi avanzata",
     "description": "Una fabbrica dove realizzare armi e proiettili. Usa tecnologie avanzate per velocizzare la produzione. Sono necessari Pal capaci di svolgere lavoro manuale."
   },
+  "WellDecoration": {
+    "localized_name": "Pozzo",
+    "description": "Pozzo per l'arredo."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Santuario dell'eco ornamentale",
+    "description": "Santuario dell'eco ornamentale per l'arredo. Anche se lo tocchi non succede nulla."
+  },
   "Wire_Fence": {
     "localized_name": "Recinto con filo spinato",
     "description": "Recinto con filo spinato per l'arredo."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Recinto diagonale in legno",
+    "description": "Un recinto edificato su delle fondamenta o su un tetto per scongiurare il rischio di cadute. È in legno, quindi è piuttosto fragile."
   },
   "Wood_Fence": {
     "localized_name": "Recinto in legno",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Transenna in legno",
     "description": "Transenna in legno per l'arredo."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Barchetta di legno",
+    "description": "Barchetta in legno per l'arredo. Galleggia anche sull'acqua."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Muro diagonale in legno",
@@ -1943,9 +2139,73 @@
     "localized_name": "Generatore di onde β",
     "description": "Un generatore di onde β, capaci di stimolare l'attività dei Pal. Accelera la velocità delle attività dei Pal della base. Equipaggiarne più di due non incrementa l'effetto."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Lampione grande della città perduta",
+    "description": "Un lampione grande della città perduta per illuminare. Per accenderlo è necessaria l'elettricità."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Statua di Astralym",
+    "description": "Statua di Astralym per l'arredo."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Lampada da soffitto della città perduta",
+    "description": "Una lampada da soffitto della città perduta per illuminare. Per accenderla è necessaria l'elettricità. Può essere fissata a un soffitto."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Lampione della città perduta",
+    "description": "Un lampione della città perduta per illuminare. Per accenderlo è necessaria l'elettricità."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Statua del Signore della Luna",
     "description": "Collaborazione con Terraria Statua di Signore della Luna in oro splendente. Una testimonianza della forza di chi ha superato una battaglia inconcepibile."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Statua del salvatore",
+    "description": "Collaborazione con Terraria Statua del salvatore, con indosso l'armatura sacra."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Fungo gigante",
+    "description": "Collaborazione con Terraria Fungo gigante da arredo. Non è possibile ottenere risorse da questa struttura."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "|Presenza maligna|",
+    "description": "Collaborazione con Terraria Un dipinto per decorare una parete."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "|Dune della siccità|",
+    "description": "Collaborazione con Terraria Un dipinto per decorare una parete."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "|Città del deserto|",
+    "description": "Collaborazione con Terraria Un dipinto per decorare una parete."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "|La prova della vita|",
+    "description": "Collaborazione con Terraria Un dipinto per decorare una parete."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "|Il primo incontro|",
+    "description": "Collaborazione con Terraria Un dipinto per decorare una parete."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "|Alberello felice|",
+    "description": "Collaborazione con Terraria Un dipinto per decorare una parete."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Girasole",
+    "description": "Collaborazione con Terraria Girasole da arredo. Non è possibile ottenere risorse da questa struttura."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Albero sintetico di Terraria A",
+    "description": "Collaborazione con Terraria Albero sintetico da arredo. Non è possibile ottenere risorse da questa struttura."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Albero sintetico di Terraria B",
+    "description": "Collaborazione con Terraria Albero sintetico da arredo. Non è possibile ottenere risorse da questa struttura."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Albero sintetico di Terraria C",
+    "description": "Collaborazione con Terraria Albero sintetico da arredo. Non è possibile ottenere risorse da questa struttura."
   },
   "Zabuton": {
     "localized_name": "Zabuton",

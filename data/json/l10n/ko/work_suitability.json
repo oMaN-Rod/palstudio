@@ -40,7 +40,7 @@
     "description": null
   },
   "Seeding": {
-    "localized_name": "파종",
+    "localized_name": "씨뿌리기",
     "description": null
   },
   "Transport": {
@@ -48,7 +48,7 @@
     "description": null
   },
   "Watering": {
-    "localized_name": "관개",
+    "localized_name": "물 주기",
     "description": null
   }
 }
