@@ -1,6 +1,6 @@
 ---
 name: palstudio-git-workflow
-description: Commit, push and integrate work in the PalStudio repo safely — remotes and branches (v1.5.x-opt working line, main, upstream v1.5.x, backup/*), merging main vs cherry-picking upstream into the restructured layout, directoryRenames, what must never be committed, pre-commit checks, and commit-message conventions.
+description: Commit, push and integrate work in the PalStudio repo safely — remotes and branches (v1.6.x working line, main, upstream v1.5.x, backup/*), merging main vs cherry-picking upstream into the restructured layout, directoryRenames, what must never be committed, pre-commit checks, and commit-message conventions.
 ---
 
 # Git workflow
@@ -26,8 +26,8 @@ description: Commit, push and integrate work in the PalStudio repo safely — re
 |---|---|
 | `origin` | `oMaN-Rod/palstudio` (renamed from `palworld-save-pal`; the old URL redirects, so a clone may still show it) |
 | `apple` | A contributor fork. **Read-only**: fetch from it, never push |
-| `v1.5.x-opt` | The working line: the restructured layout (`modules/`, `frontend/`, `cloudflare/`, `docker/`, `install/`) + networking + optimisation work. Tracks `origin/v1.5.x-opt` |
-| `main` | Upstream default branch. `v1.5.x-opt` branched from it at `2d244ae9` |
+| `v1.6.x` | The working line (renamed from `v1.5.x-opt` 2026-12-08): the restructured layout (`modules/`, `frontend/`, `cloudflare/`, `docker/`, `install/`) + networking + optimisation work. Tracks `origin/v1.6.x` |
+| `main` | Upstream default branch. `v1.6.x` (then `v1.5.x-opt`) branched from it at `2d244ae9` |
 | `v1.5.x` / `origin/v1.5.x` | Older line. Local `v1.5.x` was rebased and has diverged from `origin/v1.5.x` |
 | `backup/*`, `research/*` | Safety snapshots and investigation branches |
 
@@ -74,6 +74,6 @@ description: Commit, push and integrate work in the PalStudio repo safely — re
 
 ## Pushing
 
-`git push origin v1.5.x-opt` (tracking is set). Never force-push a shared
+`git push origin v1.6.x` (tracking is set). Never force-push a shared
 branch unless the user explicitly asks. If a push is rejected, fetch and
 integrate; never overwrite.

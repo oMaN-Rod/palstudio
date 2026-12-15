@@ -16,6 +16,11 @@ if (-not (Get-Command "cargo-tauri" -ErrorAction SilentlyContinue) -and
 }
 
 $version = (Select-String -Path "Cargo.toml" -Pattern '^version = "([^"]*)"').Matches[0].Groups[1].Value
+# Build number = commits reachable from HEAD (the binary's stamp, modules/ps-app/build.rs),
+# so builds of one version never overwrite each other in dist/.
+$build = ""
+if ((git rev-parse --is-shallow-repository 2>$null) -eq "false") { $build = (git rev-list --count HEAD 2>$null) }
+$label = if ($build) { "$version-b$build" } else { $version }
 Write-Host "Building PalStudio desktop v$version (windows)"
 
 Push-Location "modules/ps-desktop"
@@ -41,7 +46,7 @@ $dist = Join-Path $repoRoot "dist"
 New-Item -ItemType Directory -Force -Path $dist | Out-Null
 
 $msi = Get-ChildItem "target/release/bundle/msi/*.msi" | Select-Object -First 1
-Copy-Item $msi.FullName (Join-Path $dist "PalStudio-$version-windows.msi")
+Copy-Item $msi.FullName (Join-Path $dist "PalStudio-$label-windows.msi")
 
 $staging = Join-Path $dist "PalStudio"
 if (Test-Path $staging) { Remove-Item -Recurse -Force $staging }
@@ -51,10 +56,10 @@ Copy-Item $desktopExe (Join-Path $staging "bin/palstudio-desktop.exe")
 Copy-Item -Recurse "ui_build" (Join-Path $staging "ui_build")
 Copy-Item -Recurse "data" (Join-Path $staging "data")
 
-$zip = Join-Path $dist "PalStudio-$version-windows-standalone.zip"
+$zip = Join-Path $dist "PalStudio-$label-windows-standalone.zip"
 if (Test-Path $zip) { Remove-Item -Force $zip }
 Compress-Archive -Path $staging -DestinationPath $zip
 Remove-Item -Recurse -Force $staging
 
 Write-Host "Done. Artifacts in dist/:"
-Get-ChildItem $dist -Filter "PalStudio-$version-windows*" | ForEach-Object { Write-Host "  $($_.Name)" }
+Get-ChildItem $dist -Filter "PalStudio-$label-windows*" | ForEach-Object { Write-Host "  $($_.Name)" }

@@ -21,6 +21,7 @@
 	import { MessageType } from '$types';
 	import { c } from '$lib/utils/commonTranslations';
 	import * as m from '$i18n/messages';
+	import { formatAppVersion } from '$utils/appVersion';
 	import SaveSourcePicker from './SaveSourcePicker.svelte';
 	import CustomizeNavModal from './CustomizeNavModal.svelte';
 
@@ -81,7 +82,7 @@
 				<Icon icon={mode.icon} size={14} />
 				{mode.label}
 				{#if appState.version}
-					<span class="text-surface-500">· v{appState.version}</span>
+					<span class="text-surface-500">· {formatAppVersion(appState.version)}</span>
 				{/if}
 			</span>
 			<Button variant="outline" size="sm" onclick={customize}>

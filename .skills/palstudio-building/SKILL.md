@@ -43,7 +43,10 @@ The wasm builds need the wasm32 target and wasm-pack (`./dev.sh
 - `release`: thin LTO, `codegen-units = 1`.
 
 The version is single-sourced in `[workspace.package]`; bump it with
-`scripts/bump.ps1 <version>`, never per crate.
+`scripts/bump.sh <version>` (or `bump.ps1`), never per crate. Build numbers are
+not bumped: `modules/ps-app/build.rs` stamps the commit count + hash, and the
+local build scripts write `dist/PalStudio-<version>-b<build>-…` so builds of one
+version don't overwrite each other.
 
 ## Frontend build scripts (`frontend/package.json`)
 

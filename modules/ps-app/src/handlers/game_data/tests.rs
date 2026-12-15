@@ -573,7 +573,7 @@ async fn version_reports_cargo_package_version() {
     let mut test = TestContext::new(write_fixture_tree).await;
     let frame = run_handler!(test, handle_get_version);
     assert_eq!(frame["type"], "get_version");
-    assert_eq!(frame["data"], env!("CARGO_PKG_VERSION"));
+    assert_eq!(frame["data"], crate::build_info::FULL);
 }
 
 #[tokio::test]

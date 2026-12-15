@@ -1,6 +1,6 @@
 # Network policy stack
 
-**Describes `v1.5.x-opt`** (the networking work began on
+**Describes `v1.6.x`** (formerly `v1.5.x-opt`) (the networking work began on
 `v1.5.x-install-networking`). The `ps-network` crate does not exist on the
 older `v1.5.x` line, which still has the plain `ws.rs` + static SPA server.
 

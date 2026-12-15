@@ -66,3 +66,20 @@ function compareIdentifier(latest: string, current: string): number {
 	if (latest === current) return 0;
 	return latest < current ? -1 : 1;
 }
+
+/**
+ * `1.6.0+412.a1b2c3d` (what `get_version` sends) → `v1.6.0 (build 412 · a1b2c3d)`.
+ * The build metadata tells apart several builds of one release version; a version
+ * without it is shown as is.
+ */
+export function formatAppVersion(version: string): string {
+	const [release, metadata] = version.replace(/^v/, '').split('+', 2);
+	if (!metadata) return `v${release}`;
+	const [first, second] = metadata.split('.', 2);
+	// A commit-only stamp is `g<hash>` (as in `git describe`), never a bare number.
+	const isBuild = /^\d+$/.test(first);
+	const build = isBuild ? first : undefined;
+	const commit = (isBuild ? second : first)?.replace(/^g(?=[0-9a-f]+$)/, '');
+	const parts = [build && `build ${build}`, commit].filter(Boolean);
+	return `v${release} (${parts.join(' · ')})`;
+}

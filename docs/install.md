@@ -299,7 +299,8 @@ unit-tests the User-Agent routing (`bun run test`).
 
 The channels are produced by CI, in this order:
 
-1. `scripts/bump.ps1 <version>` → commit → tag `v<version>`.
+1. `scripts/bump.sh <version>` (or `bump.ps1`) → commit → tag `v<version>`.
+   The release notes get the build number and commit automatically.
 2. Run **Build and Release** (`release.yml`) from the tag — desktop
    installers (MSI, standalone zip with the `bin/` layout, universal dmg,
    AppImage, deb) plus `PalStudio-<tag>-checksums.txt` with its Ed25519

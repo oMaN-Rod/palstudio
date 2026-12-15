@@ -167,14 +167,25 @@ cargo test --workspace                 # incl. wire contract
 ./dev.sh --check                       # environment preflight report
 ```
 
-Version is single-sourced in `[workspace.package]` (bump with `scripts/bump.ps1`).
+Version is single-sourced in `[workspace.package]` (bump with `scripts/bump.sh`
+or `scripts/bump.ps1`). **Build numbers** tell apart builds of one version:
+`modules/ps-app/build.rs` stamps the commit count (`git rev-list --count HEAD`)
+and short hash into every binary (`ps_app::build_info`). `get_version` sends
+`1.6.0+412.a1b2c3d` (semver build metadata, ignored by the update check); the UI,
+window title and `palstudio --version` show `v1.6.0 (build 412 · a1b2c3d)`. Local
+build scripts name artifacts `PalStudio-1.6.0-b412-…`; release tags and CI asset
+names stay `vX.Y.Z[-pre]` (install scripts and the launcher match them), with the
+build in the release notes. CI checks out full history for the count; a shallow
+clone or no `.git` (Docker) gives no number unless `PS_BUILD_NUMBER` /
+`PS_BUILD_COMMIT` are set. Pre-releases: `v1.6.0-beta.1` → `-rc.1` → `v1.6.0`.
 
 ## Branch model (read before committing)
 
 Remotes: `origin` = oMaN-Rod/palworld-save-pal, `apple` = appleforever11's
 fork. Active lines:
 
-- `v1.5.x-opt` — the working line (formerly `v1.5.x-install-networking`):
+- `v1.6.x` — the working line (renamed from `v1.5.x-opt` on 2026-12-08 for the
+  1.6 version bump; before that `v1.5.x-install-networking`):
   everything on local `v1.5.x` (UI/phone layout, blueprint import, breeding
   data) **plus** the networking work (HTTPS hosting, network policy/allowlist
   stack, Tailscale/Funnel, hardened WS, install tooling
@@ -188,7 +199,7 @@ fork. Active lines:
 - `backup/*` — safety snapshots (pre-rebase tip, uncommitted work); never
   delete without checking they are contained elsewhere.
 
-`v1.5.x-opt` keeps the crates in `modules/` (since 2026-12-06; `crates/` from
+`v1.6.x` keeps the crates in `modules/` (since 2026-12-06; `crates/` from
 2026-12-05), `ps-amity` in `modules/ps-amity/`, and the UI in `frontend/`, while
 upstream still has them at the root. Cherry-picks follow
 the move: edits land on the moved files, and with

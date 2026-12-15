@@ -52,6 +52,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: palstudio
+          # Full history: the build number stamped into the binaries is the commit
+          # count (modules/ps-app/build.rs), which a shallow clone can't give.
+          fetch-depth: 0
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
@@ -186,6 +189,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: palstudio
+          # Full history: the build number stamped into the binaries is the commit
+          # count (modules/ps-app/build.rs), which a shallow clone can't give.
+          fetch-depth: 0
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
@@ -243,6 +249,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: palstudio
+          # Full history: the build number stamped into the binaries is the commit
+          # count (modules/ps-app/build.rs), which a shallow clone can't give.
+          fetch-depth: 0
 
       - name: Install Linux system dependencies
         run: |
@@ -311,6 +320,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: palstudio
+          # Full history: the build number stamped into the binaries is the commit
+          # count (modules/ps-app/build.rs), which a shallow clone can't give.
+          fetch-depth: 0
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
@@ -355,6 +367,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: palstudio
+          # Full history: the build number stamped into the binaries is the commit
+          # count (modules/ps-app/build.rs), which a shallow clone can't give.
+          fetch-depth: 0
 
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
@@ -559,6 +574,21 @@ jobs:
     needs: [build-windows, build-macos, build-linux, desktop-checksums, server-checksums]
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout palstudio (for the build stamp)
+        uses: actions/checkout@v4
+        with:
+          path: palstudio
+          fetch-depth: 0
+
+      # Same numbers the binaries carry (modules/ps-app/build.rs). Tags and asset
+      # names stay plain `vX.Y.Z[-pre]`: install scripts and nexus-upload match on them.
+      - name: Read the build stamp
+        id: stamp
+        working-directory: palstudio
+        run: |
+          echo "number=$(git rev-list --count HEAD)" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse --short=7 HEAD)" >> "$GITHUB_OUTPUT"
+
       - name: Download all artifacts
         uses: actions/download-artifact@v4
         with:
@@ -571,6 +601,10 @@ jobs:
           name: ${{ github.event.inputs.release_name }}
           draft: ${{ github.event.inputs.draft }}
           prerelease: ${{ github.event.inputs.prerelease }}
+          body: |
+            **Build ${{ steps.stamp.outputs.number }}** · commit `${{ steps.stamp.outputs.commit }}` (`${{ github.ref_name }}`)
+
+            The About page shows the same build number and commit.
           files: |
             artifacts/windows/*
             artifacts/macos/*

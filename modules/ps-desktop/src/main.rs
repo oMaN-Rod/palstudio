@@ -6,6 +6,8 @@ use std::sync::Mutex;
 
 use tauri::{Manager, RunEvent, WebviewUrl, WebviewWindowBuilder};
 
+#[cfg(any(target_os = "linux", test))]
+mod linux_gfx;
 mod nxm;
 
 const SERVER_PORT: u16 = 5174;
@@ -172,17 +174,6 @@ async fn open_pip(app: tauri::AppHandle) -> Result<(), String> {
     Ok(())
 }
 
-/// WebKitGTK's DMABUF renderer leaves the WebView blank-white on many virtual
-/// GPUs and driver combos; default it off on Linux unless the user already set
-/// `WEBKIT_DISABLE_DMABUF_RENDERER` themselves.
-#[cfg(any(target_os = "linux", test))]
-fn dmabuf_disable_value(current: Option<std::ffi::OsString>) -> Option<&'static str> {
-    match current {
-        Some(_) => None,
-        None => Some("1"),
-    }
-}
-
 fn embedded_services<R: tauri::Runtime>(
     app: &tauri::AppHandle<R>,
 ) -> Option<std::sync::Arc<ps_server::services::ServerServices>> {
@@ -199,9 +190,14 @@ fn main() {
     // Must run before any WebKitGTK init, which reads this env var when it
     // spawns the web process.
     #[cfg(target_os = "linux")]
-    if let Some(value) = dmabuf_disable_value(std::env::var_os("WEBKIT_DISABLE_DMABUF_RENDERER")) {
-        std::env::set_var("WEBKIT_DISABLE_DMABUF_RENDERER", value);
-    }
+    let gfx_vars = {
+        let probe = linux_gfx::GfxProbe::detect();
+        let vars = linux_gfx::plan(probe);
+        for (name, value) in &vars {
+            std::env::set_var(name, value);
+        }
+        (probe, vars)
+    };
 
     tracing_subscriber::fmt()
         .with_env_filter(
@@ -209,6 +205,8 @@ fn main() {
                 .unwrap_or_else(|_| tracing_subscriber::EnvFilter::new("info")),
         )
         .init();
+    #[cfg(target_os = "linux")]
+    tracing::info!(probe = ?gfx_vars.0, set = ?gfx_vars.1, "WebKitGTK graphics defaults");
 
     tauri::Builder::default()
         // Single instance: a second launch fires this callback in the FIRST
@@ -273,7 +271,7 @@ fn main() {
 
             let builder =
                 WebviewWindowBuilder::new(&app_handle, "main", WebviewUrl::External(webview_url))
-                    .title(format!("PalStudio v{}", env!("CARGO_PKG_VERSION")))
+                    .title(format!("PalStudio {}", ps_server::build_info::DISPLAY))
                     .inner_size(1366.0, 768.0)
                     .min_inner_size(1366.0, 768.0)
                     .maximized(true)
@@ -321,7 +319,7 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::{
-        adopt_legacy_dir, choose_webview_url, dmabuf_disable_value, pip_path, LEGACY_IDENTIFIER,
+        adopt_legacy_dir, choose_webview_url, pip_path, LEGACY_IDENTIFIER,
     };
 
     fn url(s: &str) -> tauri::Url {
@@ -353,18 +351,6 @@ mod tests {
         adopt_legacy_dir(&current);
 
         assert!(legacy.is_dir());
-    }
-
-    #[test]
-    fn defaults_dmabuf_renderer_off_when_user_left_it_unset() {
-        assert_eq!(dmabuf_disable_value(None), Some("1"));
-    }
-
-    #[test]
-    fn respects_an_explicit_user_dmabuf_choice() {
-        // User forcing it on (0) or off (1) must win — never clobbered.
-        assert_eq!(dmabuf_disable_value(Some("0".into())), None);
-        assert_eq!(dmabuf_disable_value(Some("1".into())), None);
     }
 
     #[test]

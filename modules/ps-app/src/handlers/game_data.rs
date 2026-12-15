@@ -459,8 +459,9 @@ pub async fn handle_get_ui_common(ctx: &mut HandlerCtx<'_>) -> Result<(), Handle
 }
 
 pub async fn handle_get_version(ctx: &mut HandlerCtx<'_>) -> Result<(), HandlerError> {
-    let version = ctx.app.game_data.version().to_string();
-    ctx.emitter.emit(MessageType::GetVersion, &version);
+    // `1.6.0+412.a1b2c3d`: the build metadata tells iterations apart, and version
+    // comparison (the update check) ignores it.
+    ctx.emitter.emit(MessageType::GetVersion, &crate::build_info::FULL);
     Ok(())
 }
 

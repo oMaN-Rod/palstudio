@@ -11,7 +11,7 @@ use bootstrap::{default_data_home, AssetPaths};
 /// interactive terminal asks once (choice remembered), otherwise the webapp
 /// runs — which is also what background services install.
 #[derive(Parser, Debug)]
-#[command(name = "palstudio", version)]
+#[command(name = "palstudio", version = ps_server::build_info::DISPLAY)]
 struct Cli {
     #[command(subcommand)]
     command: Option<Mode>,
@@ -366,8 +366,8 @@ async fn run_server(
     loop {
         let handle = ps_server::start_server(config.clone()).await?;
         tracing::info!(
-            "PalStudio v{} listening on http://{} — ui {}, data {}, db {}",
-            env!("CARGO_PKG_VERSION"),
+            "PalStudio {} listening on http://{} — ui {}, data {}, db {}",
+            ps_server::build_info::DISPLAY,
             handle.addr,
             assets.ui_dir.display(),
             assets.data_dir.display(),

@@ -19,7 +19,14 @@ if ! cargo tauri --version >/dev/null 2>&1; then
 fi
 
 version="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)"
-echo "Building PalStudio AppImage v$version"
+# Build number = commits reachable from HEAD (same as the stamp in the binary,
+# modules/ps-app/build.rs), so builds of one version never overwrite each other in dist/.
+build=""
+if [ "$(git rev-parse --is-shallow-repository 2>/dev/null)" = "false" ]; then
+  build="$(git rev-list --count HEAD 2>/dev/null || true)"
+fi
+label="$version${build:+-b$build}"
+echo "Building PalStudio AppImage v$version${build:+ (build $build)}"
 
 (cd frontend && bun install)
 
@@ -40,5 +47,5 @@ appimage="${appimages[0]}"
 bash scripts/appimage-strip-graphics.sh "$appimage"
 
 mkdir -p dist
-cp "$appimage" "dist/PalStudio-$version-linux.AppImage"
-echo "Done: dist/PalStudio-$version-linux.AppImage"
+cp "$appimage" "dist/PalStudio-$label-linux.AppImage"
+echo "Done: dist/PalStudio-$label-linux.AppImage"

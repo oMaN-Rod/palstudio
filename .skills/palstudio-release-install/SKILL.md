@@ -7,7 +7,8 @@ description: Cut a PalStudio release and work on how users install it — releas
 
 ## Release checklist (maintainers; full text in `docs/install.md`)
 
-1. `scripts/bump.ps1 <version>` (sets `[workspace.package]` version) →
+1. `scripts/bump.sh <version>` / `bump.ps1` (sets `[workspace.package]`;
+   for a pre-release use the tag's string, e.g. `1.6.0-beta.1`) →
    commit → tag `v<version>`.
 2. Run **Build and Release** (`release.yml`, manual, `version` input) from the
    tag. It makes a draft release.

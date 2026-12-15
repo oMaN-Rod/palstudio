@@ -1,9 +1,10 @@
 # PalStudio architecture overview
 
-Describes `v1.5.x-opt` (which carries both the former `v1.5.x` and
+Describes `v1.6.x` (formerly `v1.5.x-opt`, which carries both the former `v1.5.x` and
 `v1.5.x-install-networking` lines).
 Workspace version single-source: `[workspace.package]` in the root
-`Cargo.toml` (1.5.0; bump via `scripts/bump.ps1`).
+`Cargo.toml` (1.6.0; bump via `scripts/bump.sh` / `bump.ps1`). Build numbers
+are stamped from git by `modules/ps-app/build.rs` (see AGENTS.md).
 
 ## 1. Crates
 

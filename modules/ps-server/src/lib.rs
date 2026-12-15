@@ -31,7 +31,7 @@ pub mod system_native;
 pub mod ws;
 
 pub use ps_app::{
-    blueprint_registry, desktop_dialogs, dispatcher, emitter, envelope, handler_error, handlers,
+    blueprint_registry, build_info, desktop_dialogs, dispatcher, emitter, envelope, handler_error, handlers,
     messages, network_policy, AppConfig, AppState, SessionStore, SharedSession,
 };
 

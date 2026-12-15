@@ -1,7 +1,8 @@
 # Single source of truth: the [workspace.package] version in Cargo.toml. Every
 # crate inherits it (version.workspace = true), the get_version wire reply is
 # CARGO_PKG_VERSION, and the Tauri bundle version derives from Cargo (no version
-# in tauri.conf.json), so this one line drives the whole project.
+# in tauri.conf.json), so this one line drives the whole project. Build numbers
+# are not set here: modules/ps-app/build.rs stamps them from git. Twin: bump.sh.
 param(
     [string]$Version,
     [switch]$Help

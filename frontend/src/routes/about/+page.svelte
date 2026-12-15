@@ -13,6 +13,7 @@
 	import { PUBLIC_DESKTOP_MODE } from '$env/static/public';
 	import { staticIcons } from '$types/icons';
 	import * as m from '$i18n/messages';
+	import { formatAppVersion } from '$utils/appVersion';
 	import { fade } from 'svelte/transition';
 
 	const appState = getAppState();
@@ -249,7 +250,7 @@
 			<Card>
 				<div class="flex space-x-2 justify-center">
 					<img src={staticIcons.psWhite} alt="PalStudio" class="mb-2" />
-					<span class="font-bold">{appState.version ? `v${appState.version}` : ''}</span>
+					<span class="font-bold">{appState.version ? formatAppVersion(appState.version) : ''}</span>
 				</div>
 				<hr class="border-surface-500" />
 				<div class="mt-2 flex flex-col space-y-2">

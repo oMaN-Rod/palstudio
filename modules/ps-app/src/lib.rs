@@ -1,5 +1,6 @@
 pub mod blocking;
 pub mod blueprint_registry;
+pub mod build_info;
 pub mod desktop_dialogs;
 pub mod dispatcher;
 pub mod emitter;

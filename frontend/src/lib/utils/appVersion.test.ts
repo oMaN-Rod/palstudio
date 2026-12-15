@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { isNewerVersion } from './appVersion';
+import { formatAppVersion, isNewerVersion } from './appVersion';
 
 describe('isNewerVersion', () => {
 	it('compares release versions field by field', () => {
@@ -45,5 +45,27 @@ describe('isNewerVersion', () => {
 	it('treats missing trailing fields as zero', () => {
 		expect(isNewerVersion('1.5', '1.5.0')).toBe(false);
 		expect(isNewerVersion('1.5.1', '1.5')).toBe(true);
+	});
+});
+
+describe('formatAppVersion', () => {
+	it('shows the build number and commit from the build metadata', () => {
+		expect(formatAppVersion('1.6.0+412.a1b2c3d')).toBe('v1.6.0 (build 412 · a1b2c3d)');
+		expect(formatAppVersion('1.6.0-beta.1+412.a1b2c3d')).toBe(
+			'v1.6.0-beta.1 (build 412 · a1b2c3d)'
+		);
+	});
+
+	it('copes with a partial or missing build stamp', () => {
+		expect(formatAppVersion('1.6.0+412')).toBe('v1.6.0 (build 412)');
+		expect(formatAppVersion('1.6.0+ga1b2c3d')).toBe('v1.6.0 (a1b2c3d)');
+		expect(formatAppVersion('1.6.0+g1234567')).toBe('v1.6.0 (1234567)');
+		expect(formatAppVersion('1.6.0')).toBe('v1.6.0');
+		expect(formatAppVersion('v1.6.0')).toBe('v1.6.0');
+	});
+
+	it('still compares only the release version for updates', () => {
+		expect(isNewerVersion('1.6.0', '1.6.0+412.a1b2c3d')).toBe(false);
+		expect(isNewerVersion('1.6.1', '1.6.0+412.a1b2c3d')).toBe(true);
 	});
 });
