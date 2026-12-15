@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { MercatorCoordinate } from 'maplibre-gl';
 import { MAP_SIZE } from './utils';
 import {
+	areaCenter,
 	MAP_MAX_BOUNDS,
 	MERCATOR_LAT_LIMIT,
 	lngLatToPixel,
@@ -148,4 +149,8 @@ describe('pixelToMercator', () => {
 	it('puts the map centre at the mercator centre', () => {
 		expect(pixelToMercator(MAP_SIZE / 2, MAP_SIZE / 2)).toEqual([0.5, 0.5]);
 	});
+});
+
+it('centres World Tree inside its own extent', () => {
+	expect(lngLatToPixel(...areaCenter('Tree'))).toEqual([MAP_SIZE / 2, MAP_SIZE / 2]);
 });

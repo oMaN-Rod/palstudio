@@ -20,6 +20,15 @@ pub struct DeleteBaseData {
 }
 
 #[derive(Debug, Deserialize)]
+pub struct MoveBaseToGuildData {
+    pub base_id: uuid::Uuid,
+    pub target_guild_id: uuid::Uuid,
+    /// The member who becomes builder/owner; omitted, the target guild's admin.
+    #[serde(default)]
+    pub owner_player_uid: Option<uuid::Uuid>,
+}
+
+#[derive(Debug, Deserialize)]
 pub struct UpdateLabResearchData {
     pub guild_id: uuid::Uuid,
     pub research_updates: Vec<ps_core::dto::guild::GuildLabResearchInfo>,
@@ -104,6 +113,42 @@ pub async fn handle_delete_base(
         MessageType::DeleteBase,
         &json!({ "base_id": data.base_id }),
     );
+    Ok(())
+}
+
+/// A refused move (unknown base, same guild, owner not a member, guild at its base
+/// limit) answers under its own type with `{error}` so the request waiter resolves
+/// and the map can show why; nothing is written in that case.
+pub async fn handle_move_base_to_guild(
+    data: MoveBaseToGuildData,
+    ctx: &mut HandlerCtx<'_>,
+) -> Result<(), HandlerError> {
+    let Ok(session) = ctx.session.save_mut() else {
+        ctx.emitter
+            .emit(MessageType::MoveBaseToGuild, &json!({ "error": "No save file loaded" }));
+        return Ok(());
+    };
+    match ps_core::domain::guild::move_base_to_guild(
+        session,
+        data.base_id,
+        data.target_guild_id,
+        data.owner_player_uid,
+    ) {
+        Ok(outcome) => ctx.emitter.emit(
+            MessageType::MoveBaseToGuild,
+            &json!({
+                "base_id": data.base_id,
+                "source_guild_id": outcome.source_guild_id,
+                "target_guild_id": outcome.target_guild_id,
+                "owner_player_uid": outcome.owner_player_uid,
+                "structures_moved": outcome.structures_moved,
+                "pals_moved": outcome.pals_moved,
+            }),
+        ),
+        Err(error) => ctx
+            .emitter
+            .emit(MessageType::MoveBaseToGuild, &json!({ "error": error.to_string() })),
+    }
     Ok(())
 }
 

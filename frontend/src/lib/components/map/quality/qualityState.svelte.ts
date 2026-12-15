@@ -19,6 +19,7 @@ export type MapQualitySettings = {
 	// Hold the canvas at native resolution so icons and labels stay crisp, so
 	// image quality only changes anti-aliasing.
 	sharpIcons: boolean;
+	gameScale: boolean;
 	// Share of the normal resolution drawn while the camera moves (1 = off).
 	motionScale: MotionScale;
 	// Haze over the far distance (terrain and scenery), hiding the draw-distance edge.
@@ -34,6 +35,7 @@ const DEFAULTS: MapQualitySettings = {
 	tier: DEFAULT_QUALITY_TIER,
 	image: DEFAULT_IMAGE_QUALITY,
 	sharpIcons: false,
+	gameScale: false,
 	motionScale: 1,
 	fog: true,
 	distanceBlur: true,
@@ -46,6 +48,7 @@ const stored = persistedState<MapQualitySettings>('map.quality', DEFAULTS, {
 	// field or name a tier that no longer exists; fill and repair it on read.
 	beforeRead: (value) => {
 		const merged = { ...DEFAULTS, ...(value ?? {}) };
+		merged.gameScale = merged.gameScale === true;
 		if (!isQualityTier(merged.tier)) merged.tier = DEFAULT_QUALITY_TIER;
 		if (!isImageQuality(merged.image)) merged.image = DEFAULT_IMAGE_QUALITY;
 		// Dropped setting from an earlier build.

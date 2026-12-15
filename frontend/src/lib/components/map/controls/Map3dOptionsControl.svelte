@@ -19,6 +19,7 @@
 		structureColors
 	} from '../style/mapColors.svelte';
 	import { Button, Slider } from '$components/ui';
+	import { mapQuality } from '../quality/qualityState.svelte';
 	import QualitySection from '../quality/QualitySection.svelte';
 	import type { QualityTier } from '../quality/mapQuality';
 	import type { ValueChangeDetails as AccordionValueChangeDetails } from '@zag-js/accordion';
@@ -360,6 +361,9 @@
 					{@render toggleRow(m.textured_structures(), textured, ontoggletextured)}
 				{/if}
 				{#if show3d}
+					{@render toggleRow(m.map_game_scale(), mapQuality.settings.gameScale, () =>
+						mapQuality.set('gameScale', !mapQuality.settings.gameScale)
+					)}
 					{@render toggleRow(m.pal_auto_follow(), palAutoFollow, ontogglepalautofollow)}
 				{/if}
 				<Accordion
@@ -470,7 +474,7 @@
 						{/snippet}
 						{#snippet panel()}
 							<div class="grid grid-cols-[auto_1fr_auto] items-center gap-1.5">
-								{#if show3d}
+								{#if show3d && !mapQuality.settings.gameScale}
 									{@render sizeRow(
 										m.pal_size(),
 										Math.round(palScaleToSlider(palSize) * 100),

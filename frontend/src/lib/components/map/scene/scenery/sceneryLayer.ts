@@ -3,24 +3,31 @@
 //
 // This layer owns no map subscription: update() re-derives the viewport-culled
 // bucket set each call, so the caller must re-invoke it on camera move.
-import * as THREE from 'three';
 import { MercatorCoordinate, type CustomLayerInterface, type Map as MLMap } from 'maplibre-gl';
+import * as THREE from 'three';
+import { lngLatToPixel } from '../../geo/mercator';
+import { cmPerPx, MAIN_MAP_SEA_LEVEL_CM, MAP_SIZE, pixelToWorld, type MapArea } from '../../geo/utils';
+import { DEFAULT_LAYER_QUALITY, type LayerQuality } from '../../quality/mapQuality';
+import { measureView, type ViewScale } from '../../quality/viewScale';
+import { evictMesh, onMeshLoaded, requestMesh } from '../mesh/meshLibrary';
+import { getSharedRenderer } from '../structures/structureLayer';
 import type { SceneryBucketData, SceneryRun, SceneryStream } from './sceneryFormat';
-import { MESH_FLIP, getSharedRenderer } from '../structures/structureLayer';
-import { ueQuatToThree } from '../../geo/coords3d';
-import { requestMesh, onMeshLoaded } from '../mesh/meshLibrary';
-import { worldToPixel, pixelToWorld, type MapArea } from '../../geo/utils';
-import { pixelToLngLat, lngLatToPixel } from '../../geo/mercator';
-import { mosaicTexture, type TintMosaic } from './sceneryTint';
+import { createLodCache, splitDetail, splitMatrices, uploadInstances } from './sceneryLod';
 import {
 	createSceneryMaterial,
 	setSceneryMaterialFog,
 	setSceneryMaterialMap,
 	setSceneryMaterialOpacity
 } from './sceneryMaterial';
-import { DEFAULT_LAYER_QUALITY, type LayerQuality } from '../../quality/mapQuality';
-import { FRUSTUM_MARGIN, measureView, onScreen, type ViewScale } from '../../quality/viewScale';
-import { evictMesh } from '../mesh/meshLibrary';
+import {
+	BAKED_STRIDE,
+	bakeInstances,
+	composeInstanceMatrices,
+	type SceneryLod
+} from './sceneryMatrices';
+import { sunreachWater } from './sunreachWater';
+import { mosaicTexture, type TintMosaic } from './sceneryTint';
+export * from './sceneryMatrices';
 
 const MODEL_DIR = '/models/scenery';
 
@@ -37,72 +44,6 @@ export function selectBuckets(buckets: SceneryBucketData[], view: ViewBounds): n
 		out.push(i);
 	}
 	return out;
-}
-
-// The definition of the per-instance transform. rebuild() uses the faster
-// bakeInstances/composeInstanceMatrices split instead, which the tests pin
-// against this instance by instance -- keep the two in step.
-export function sceneryInstanceMatrix(
-	worldX: number,
-	worldY: number,
-	worldZ: number,
-	quat: [number, number, number, number],
-	scale: [number, number, number],
-	area: MapArea,
-	cmToMerc: number
-): THREE.Matrix4 {
-	const [px, py] = worldToPixel(worldX, worldY, area);
-	const [lng, lat] = pixelToLngLat(px, py);
-	// The vertical axis bypasses fromLngLat's altitude argument, which divides by this
-	// point's own latitude; cmToMerc is already the camera-centre-derived factor
-	// MapLibre's terrain uses, so applying it directly keeps scenery in that same
-	// vertical space instead of drifting away from the camera centre.
-	const anchor = MercatorCoordinate.fromLngLat([lng, lat]);
-	const anchorZ = worldZ * cmToMerc;
-	const rotation = MESH_FLIP.clone().multiply(
-		new THREE.Matrix4().makeRotationFromQuaternion(ueQuatToThree(quat[0], quat[1], quat[2], quat[3]))
-	);
-	// A dimensionless Scale3D multiplier applied on top of meshLibrary's
-	// cm-per-unit geometry, in ghostLayer's (x, z, y) axis order.
-	const scaleM = new THREE.Matrix4().makeScale(
-		cmToMerc * scale[0],
-		cmToMerc * scale[2],
-		cmToMerc * scale[1]
-	);
-	return new THREE.Matrix4()
-		.makeTranslation(anchor.x, anchor.y, anchorZ)
-		.multiply(rotation)
-		.multiply(scaleM);
-}
-
-// Below this on-screen diameter (CSS pixels) an instance is culled outright --
-// a hard cut, not a fade, since a fade needs per-instance opacity.
-export const SCENERY_MIN_PIXELS = 10;
-
-const scaleColumn = new THREE.Vector3();
-
-// On-screen diameter in CSS pixels of a sphere of `geometryRadius` under `matrix`.
-// Takes the max of the three column lengths, not the average, so a tall thin
-// spire isn't culled for being narrow. Reading scale off the columns keeps
-// rotation and translation out of the estimate.
-export function projectedPixelDiameter(
-	matrix: THREE.Matrix4,
-	geometryRadius: number,
-	pixelsPerMercatorUnit: number
-): number {
-	scaleColumn.setFromMatrixColumn(matrix, 0);
-	let maxScale = scaleColumn.length();
-	scaleColumn.setFromMatrixColumn(matrix, 1);
-	maxScale = Math.max(maxScale, scaleColumn.length());
-	scaleColumn.setFromMatrixColumn(matrix, 2);
-	maxScale = Math.max(maxScale, scaleColumn.length());
-	return 2 * geometryRadius * maxScale * pixelsPerMercatorUnit;
-}
-
-// The screen-size cull rule. composeInstanceMatrices applies it in an
-// equivalent pre-multiplied form.
-export function meetsScreenSizeThreshold(diameterPx: number): boolean {
-	return diameterPx >= SCENERY_MIN_PIXELS;
 }
 
 // One entry per distinct mesh index, so rebuild() allocates one InstancedMesh
@@ -125,146 +66,6 @@ export function mergeRunsByMesh(
 		}
 	}
 	return out;
-}
-
-// Everything in sceneryInstanceMatrix except cmToMerc depends only on the stream
-// and the area, so it is computed once and reused for the life of the stream.
-// Floats per instance:
-//   0..1   mercator anchor x/y
-//   2      world z, centimetres
-//   3..11  rotation * base scale as a 3x3, column-major, at cmToMerc = 1
-//   12     the longest of those three column lengths, for the screen-size cull
-const BAKED_STRIDE = 13;
-
-const bakeRotation = new THREE.Matrix4();
-
-export function bakeInstances(runs: SceneryRun[], area: MapArea): Float32Array {
-	let total = 0;
-	for (const run of runs) total += run.count;
-	const baked = new Float32Array(total * BAKED_STRIDE);
-
-	let o = 0;
-	for (const run of runs) {
-		for (let i = 0; i < run.count; i++) {
-			const [px, py] = worldToPixel(run.positions[i * 3], run.positions[i * 3 + 1], area);
-			const [lng, lat] = pixelToLngLat(px, py);
-			const anchor = MercatorCoordinate.fromLngLat([lng, lat]);
-
-			bakeRotation.makeRotationFromQuaternion(
-				ueQuatToThree(run.quats[i * 4], run.quats[i * 4 + 1], run.quats[i * 4 + 2], run.quats[i * 4 + 3])
-			);
-			bakeRotation.premultiply(MESH_FLIP);
-			const r = bakeRotation.elements;
-
-			// three.js-space scale diagonal, in sceneryInstanceMatrix's (x, z, y) order.
-			const scaleX = run.scales[i * 3];
-			const scaleY = run.scales[i * 3 + 2];
-			const scaleZ = run.scales[i * 3 + 1];
-
-			baked[o] = anchor.x;
-			baked[o + 1] = anchor.y;
-			baked[o + 2] = run.positions[i * 3 + 2];
-			baked[o + 3] = r[0] * scaleX;
-			baked[o + 4] = r[1] * scaleX;
-			baked[o + 5] = r[2] * scaleX;
-			baked[o + 6] = r[4] * scaleY;
-			baked[o + 7] = r[5] * scaleY;
-			baked[o + 8] = r[6] * scaleY;
-			baked[o + 9] = r[8] * scaleZ;
-			baked[o + 10] = r[9] * scaleZ;
-			baked[o + 11] = r[10] * scaleZ;
-			baked[o + 12] = Math.max(
-				Math.hypot(baked[o + 3], baked[o + 4], baked[o + 5]),
-				Math.hypot(baked[o + 6], baked[o + 7], baked[o + 8]),
-				Math.hypot(baked[o + 9], baked[o + 10], baked[o + 11])
-			);
-			o += BAKED_STRIDE;
-		}
-	}
-	return baked;
-}
-
-// Applies the frame's cmToMerc to baked instances and appends those passing the
-// screen-size cull to `target` at instance `offset`, returning how many were
-// written. Culls by the same rule as meetsScreenSizeThreshold: scaling the 3x3
-// by cmToMerc scales each column length by it, so the longest baked column times
-// cmToMerc is the matrix's largest column length.
-// With `lod` the rule becomes distance-aware: instances past `maxDistance` (mercator
-// units from the view centre) are dropped, and the size threshold grows with
-// distance (see lodMinPixels), so a tilted view sheds far-off pebbles first while
-// cliffs and landmarks stay. Without it the flat SCENERY_MIN_PIXELS rule applies.
-export type SceneryLod = {
-	centerX: number;
-	centerY: number;
-	halfWidth: number;
-	maxDistance: number;
-	minPixels: number;
-	falloff: number;
-	// Off-screen culling: MapLibre's mercator-to-clip matrix from the last painted
-	// frame. Instances outside it (plus a margin) are skipped, except big ones
-	// whose bodies can reach on screen from an off-screen anchor.
-	clip?: ArrayLike<number> | null;
-};
-
-export function composeInstanceMatrices(
-	baked: Float32Array,
-	geometryRadius: number,
-	cmToMerc: number,
-	pixelsPerMercatorUnit: number,
-	target: Float32Array,
-	offset: number,
-	lod: SceneryLod | null = null
-): number {
-	// Scale needed per CSS pixel of on-screen diameter; times a pixel threshold it
-	// is the minimum longest-column length an instance must have.
-	const scalePerPixel = 1 / (2 * geometryRadius * Math.abs(cmToMerc) * pixelsPerMercatorUnit);
-	const minScale = (lod ? lod.minPixels : SCENERY_MIN_PIXELS) * scalePerPixel;
-	const maxDistanceSq = lod ? lod.maxDistance * lod.maxDistance : Infinity;
-	const falloffPerUnit = lod && lod.halfWidth > 0 ? lod.falloff / lod.halfWidth : 0;
-	// Times an instance's longest column, its bounding radius in mercator units.
-	const radiusMerc = geometryRadius * Math.abs(cmToMerc);
-	let written = 0;
-
-	for (let o = 0; o < baked.length; o += BAKED_STRIDE) {
-		if (baked[o + 12] < minScale) continue;
-		if (lod) {
-			const dx = baked[o] - lod.centerX;
-			const dy = baked[o + 1] - lod.centerY;
-			const distanceSq = dx * dx + dy * dy;
-			if (distanceSq > maxDistanceSq) continue;
-			if (falloffPerUnit > 0) {
-				const beyond = Math.sqrt(distanceSq) - lod.halfWidth;
-				if (beyond > 0 && baked[o + 12] < minScale * (1 + falloffPerUnit * beyond)) continue;
-			}
-			if (
-				lod.clip &&
-				baked[o + 12] * radiusMerc < lod.halfWidth * 0.25 &&
-				!onScreen(lod.clip, baked[o], baked[o + 1], cmToMerc * baked[o + 2], FRUSTUM_MARGIN)
-			) {
-				continue;
-			}
-		}
-
-		let t = (offset + written) * 16;
-		target[t] = cmToMerc * baked[o + 3];
-		target[t + 1] = cmToMerc * baked[o + 4];
-		target[t + 2] = cmToMerc * baked[o + 5];
-		target[t + 3] = 0;
-		target[t + 4] = cmToMerc * baked[o + 6];
-		target[t + 5] = cmToMerc * baked[o + 7];
-		target[t + 6] = cmToMerc * baked[o + 8];
-		target[t + 7] = 0;
-		target[t + 8] = cmToMerc * baked[o + 9];
-		target[t + 9] = cmToMerc * baked[o + 10];
-		target[t + 10] = cmToMerc * baked[o + 11];
-		target[t + 11] = 0;
-		target[t + 12] = baked[o];
-		target[t + 13] = baked[o + 1];
-		target[t + 14] = cmToMerc * baked[o + 2];
-		target[t + 15] = 1;
-		written++;
-	}
-	return written;
 }
 
 // cmToMerc follows the camera's centre latitude, so most frames of a pan shift it
@@ -307,8 +108,11 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 	let tint: TintMosaic | null = null;
 	let tintTexture: THREE.Texture | null = null;
 	let disposed = false;
-	let rebuildQueued = false;
+	let queuedFrame: number | null = null;
 
+	const lodCache = createLodCache(queueRebuild);
+	const detailFlags = new WeakMap<THREE.InstancedMesh, Uint8Array>();
+	const coarse = new Map<number, THREE.InstancedMesh>();
 	const meshObjects = new Map<number, THREE.InstancedMesh>();
 	// Camera-independent per-bucket caches, valid for the life of the stream:
 	// runs grouped by mesh, and baked instance data keyed `${bucket}:${mesh}`.
@@ -332,7 +136,10 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 	let dirty = true;
 
 	const material = createSceneryMaterial();
-	material.uniforms.uBase.value = new THREE.Color(SCENERY_BASE_COLOR);
+	const water = sunreachWater(material);
+	water.visible = false;
+	scene.add(water);
+	material.uniforms.uBase.value = new THREE.Color(SCENERY_BASE_COLOR).convertLinearToSRGB();
 
 	function releaseMesh(inst: THREE.InstancedMesh) {
 		scene.remove(inst);
@@ -345,6 +152,8 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 	function clearGroups() {
 		for (const inst of meshObjects.values()) releaseMesh(inst);
 		meshObjects.clear();
+		for (const inst of coarse.values()) releaseMesh(inst);
+		coarse.clear();
 		lastBucketIndices = [];
 		lastCmToMerc = Number.NaN;
 		lastPixelsPerMercatorUnit = Number.NaN;
@@ -410,17 +219,19 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 	function meshFor(
 		meshIndex: number,
 		geometry: THREE.BufferGeometry,
-		capacity: number
+		capacity: number,
+		groups = meshObjects
 	): THREE.InstancedMesh {
-		const existing = meshObjects.get(meshIndex);
-		if (existing && existing.geometry === geometry && existing.instanceMatrix.count >= capacity) {
+		const existing = groups.get(meshIndex);
+		if (existing && existing.instanceMatrix.count >= capacity) {
 			return existing;
 		}
 		if (existing) releaseMesh(existing);
 		const inst = new THREE.InstancedMesh(geometry, material, Math.ceil(capacity * 1.25) + 1);
 		inst.frustumCulled = false;
+		inst.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
 		scene.add(inst);
-		meshObjects.set(meshIndex, inst);
+		groups.set(meshIndex, inst);
 		return inst;
 	}
 
@@ -439,9 +250,21 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 			verticalScale * merc.meterInMercatorCoordinateUnits(),
 			lastCmToMerc
 		);
+		// One repeat per 32 game metres. Use the fixed map extent to keep the
+		// pattern stationary during pans and skip texture work on low tiers.
+		material.uniforms.uRockFrequency.value =
+			quality.minPixels <= 14 ? (cmPerPx(area) * MAP_SIZE) / 3200 : 0;
 		// Read fresh rather than cached: worldSize changes with zoom.
-		const pixelsPerMercatorUnit = stabilizeScalar(map.transform.worldSize, lastPixelsPerMercatorUnit);
+		const pixelsPerMercatorUnit = stabilizeScalar(
+			map.transform.worldSize,
+			lastPixelsPerMercatorUnit
+		);
 
+		// Retain the atlas when the scene is too small for individual islands.
+		const fade = THREE.MathUtils.smoothstep(map.transform.worldSize, 1024, 3072);
+		water.visible = area === 'MainMap' && fade > 0;
+		water.position.z = MAIN_MAP_SEA_LEVEL_CM * cmToMerc;
+		water.material.uniforms.uFade.value = fade;
 		const viewScale = measureView(map, area);
 		// Fog follows the camera on every call, ahead of the early-out below.
 		if (viewScale && quality.fog) {
@@ -503,6 +326,11 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 		lastLodCenter = lod ? { x: lod.centerX, y: lod.centerY } : null;
 		lastOrientation = orientation;
 
+		// Use the current transform on a rebuild. The last painted camera may be
+		// several degrees behind a pan or a jump and can drop visible cliffs.
+		const clip = map.transform.getProjectionDataForCustomLayer?.(true).mainMatrix ?? lastClip;
+		if (lod) lod.clip = clip;
+
 		// Which visible buckets contribute to each mesh, so the draw-call count
 		// stays per distinct mesh rather than per (bucket x mesh) pair.
 		const bucketsByMesh = new Map<number, number[]>();
@@ -544,20 +372,52 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 					lod
 				);
 			}
-			inst.count = count;
-			inst.visible = count > 0;
-			inst.instanceMatrix.needsUpdate = true;
+			let small = 0;
+			inst.geometry = geometry;
+			if (count && quality.minPixels > 3 && (geometry.index?.count ?? 0) >= 1200) {
+				let flags = detailFlags.get(inst);
+				if (!flags) {
+					flags = new Uint8Array(inst.instanceMatrix.count);
+					detailFlags.set(inst, flags);
+				}
+				const n = splitDetail(
+					target,
+					count,
+					geometryRadius,
+					pixelsPerMercatorUnit,
+					quality.minPixels,
+					clip,
+					map.transform.cameraToCenterDistance,
+					flags
+				);
+				const reduced = n ? lodCache.request(geometry) : geometry;
+				if (reduced !== geometry) {
+					if (n === count) inst.geometry = reduced;
+					else {
+						const far = meshFor(meshIndex, reduced, n, coarse);
+						far.geometry = reduced;
+						splitMatrices(target, far.instanceMatrix.array as Float32Array, flags, count);
+						small = n;
+						uploadInstances(far, n);
+					}
+				}
+			}
+			if (!small && coarse.has(meshIndex)) uploadInstances(coarse.get(meshIndex)!, 0);
+			uploadInstances(inst, count - small);
 		}
 
 		for (const [meshIndex, inst] of meshObjects) {
 			if (bucketsByMesh.has(meshIndex)) continue;
 			releaseMesh(inst);
 			meshObjects.delete(meshIndex);
+			const far = coarse.get(meshIndex);
+			if (far) releaseMesh(far);
+			coarse.delete(meshIndex);
 		}
 
 		const now = performance.now();
 		for (const [meshIndex, inst] of meshObjects) {
-			if (inst.count > 0) meshLastUsed.set(meshIndex, now);
+			if (inst.count > 0 || !meshLastUsed.has(meshIndex)) meshLastUsed.set(meshIndex, now);
 		}
 		despawnUnused(now);
 
@@ -577,6 +437,9 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 				releaseMesh(held);
 				meshObjects.delete(meshIndex);
 			}
+			const far = coarse.get(meshIndex);
+			if (far) releaseMesh(far);
+			coarse.delete(meshIndex);
 			meshLastUsed.delete(meshIndex);
 			const name = stream.meshes[meshIndex];
 			if (name) evictMesh(name);
@@ -602,6 +465,7 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 				bucketRuns.clear();
 				bakedChunks.clear();
 				clearGroups();
+				lodCache.clear();
 				// Indices name meshes of the old stream; the new one numbers its own.
 				meshLastUsed.clear();
 			}
@@ -626,7 +490,7 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 			const previousTexture = tintTexture;
 			tintTexture = mosaic ? mosaicTexture(mosaic) : null;
 			setSceneryMaterialMap(material, tintTexture);
-			// A 2048x2048 RGBA texture is 16 MB of VRAM; without this, one leaks per
+			// A 4096x4096 RGBA texture is 64 MB of VRAM; without this, one leaks per
 			// area switch.
 			previousTexture?.dispose();
 			map?.triggerRepaint();
@@ -640,10 +504,11 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 		render(_gl, args) {
 			if (!renderer) return;
 			const firstClip = lastClip === null;
-			lastClip = Float32Array.from(args.defaultProjectionData.mainMatrix as ArrayLike<number>);
+			lastClip ??= new Float32Array(16);
+			lastClip.set(args.defaultProjectionData.mainMatrix);
 			// The first painted frame is the first chance to cull off-screen instances.
 			if (firstClip) queueRebuild();
-			camera.projectionMatrix = new THREE.Matrix4().fromArray(args.defaultProjectionData.mainMatrix);
+			camera.projectionMatrix.fromArray(args.defaultProjectionData.mainMatrix);
 			renderer.resetState();
 			renderer.render(scene, camera);
 		},
@@ -651,9 +516,13 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 		dispose() {
 			disposed = true;
 			unsubscribeMeshLoaded();
+			if (queuedFrame !== null) cancelAnimationFrame(queuedFrame);
 			clearGroups();
+			lodCache.clear();
 			bucketRuns.clear();
 			bakedChunks.clear();
+			water.geometry.dispose();
+			water.material.dispose();
 			material.dispose();
 			tintTexture?.dispose();
 			// Shared across layers: released here, never disposed.
@@ -666,14 +535,12 @@ export function createSceneryLayer(opts: { id: string }): SceneryLayer {
 		}
 	};
 
-	// requestMesh() can settle synchronously while rebuild() is still iterating
-	// buckets; the microtask keeps it from re-entering a running rebuild, and
-	// rebuildQueued coalesces a burst of settles into one.
+	// Fetch and worker responses arrive in separate tasks. Coalesce them across
+	// an entire frame so loading a biome does not cause hundreds of scene scans.
 	function queueRebuild() {
-		if (rebuildQueued || disposed) return;
-		rebuildQueued = true;
-		queueMicrotask(() => {
-			rebuildQueued = false;
+		if (queuedFrame !== null || disposed) return;
+		queuedFrame = requestAnimationFrame(() => {
+			queuedFrame = null;
 			dirty = true;
 			rebuild();
 		});

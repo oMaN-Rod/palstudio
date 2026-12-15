@@ -19,6 +19,9 @@ export const MAP_AREA_ORDER: MapArea[] = ['MainMap', 'Tree'];
 
 export const MAP_SIZE = 8192;
 
+// PL_MainWorld5 Plane2 at -2102.615 cm, rounded to the DEM's 2 cm step.
+export const MAIN_MAP_SEA_LEVEL_CM = -2102;
+
 export const DEFAULT_MAP_AREA: MapArea = 'MainMap';
 
 export const MAP_TILE_DIR: Record<MapArea, string> = { MainMap: 'mainmap', Tree: 'tree' };

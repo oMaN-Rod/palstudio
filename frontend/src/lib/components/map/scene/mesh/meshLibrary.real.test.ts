@@ -67,12 +67,12 @@ describe('meshLibrary (real gltfpack/meshopt scenery GLBs)', () => {
 		vi.resetModules();
 	});
 
-	const CUBE = 'Cube_8c062e';
+	const CLIFF = 'SM_pal_b00_cliff_customlarge_03_90c92a';
 
-	it.skipIf(!existsSync(samplePath(CUBE)))(
+	it(
 		'requestMesh decodes a real meshopt-compressed scenery mesh into non-empty geometry',
 		async () => {
-			const { geometry, failed } = await loadRealMesh(CUBE);
+			const { geometry, failed } = await loadRealMesh(CLIFF);
 			expect(failed).toBe(false);
 			expect(geometry).toBeInstanceOf(THREE.BufferGeometry);
 			expect(geometry!.attributes.position.count).toBeGreaterThan(0);

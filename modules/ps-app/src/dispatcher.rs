@@ -319,6 +319,9 @@ async fn route(
         MessageType::DeleteBase => {
             handlers::guilds::handle_delete_base(serde_json::from_value(data)?, ctx).await
         }
+        MessageType::MoveBaseToGuild => {
+            handlers::guilds::handle_move_base_to_guild(serde_json::from_value(data)?, ctx).await
+        }
         MessageType::UpdateSaveFile => {
             handlers::save_file::handle_update_save_file(serde_json::from_value(data)?, ctx).await
         }

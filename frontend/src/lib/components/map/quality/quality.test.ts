@@ -112,6 +112,7 @@ describe('distanceBlurBand', () => {
 	it('appears only once the camera tilts and grows with it', () => {
 		expect(distanceBlurBand('high', 0)).toBeNull();
 		expect(distanceBlurBand('high', 25)).toBeNull();
+		expect(distanceBlurBand('high', 25.1)!.blurPx).toBeLessThan(0.01);
 		const mid = distanceBlurBand('high', 50)!;
 		const steep = distanceBlurBand('high', 75)!;
 		expect(steep.coverage).toBeGreaterThan(mid.coverage);

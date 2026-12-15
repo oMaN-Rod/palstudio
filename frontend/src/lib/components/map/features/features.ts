@@ -1,3 +1,4 @@
+import { hasActorHeight } from '../geo/sunreach';
 import type { LiveActorJson } from '$lib/signal/session.svelte';
 import type {
 	Base,
@@ -85,6 +86,8 @@ export type StructureFC = { type: 'FeatureCollection'; features: StructureFeatur
 export type PlayerLike = { uid: string; nickname?: string; location?: WorldMapPoint | null };
 export type BaseEntry = { base: Base; guildName?: string };
 export type BossView = {
+	palKey?: string | null;
+	z?: number;
 	rowKey: string;
 	spawner_id: string;
 	character_id: string;
@@ -127,6 +130,7 @@ export function buildPlayerFC(players: PlayerLike[], area: MapArea): PointFC {
 		features.push(
 			point(features.length, loc.x, loc.y, area, {
 				key: player.uid,
+				...(hasActorHeight(area, loc) ? { z: loc.z } : {}),
 				type: 'player',
 				name: player.nickname ?? '',
 				icon: ICON_PLAYER
@@ -144,7 +148,9 @@ export function buildBaseFC(entries: BaseEntry[], area: MapArea): PointFC {
 		features.push(
 			point(features.length, loc.x, loc.y, area, {
 				key: base.id,
+				...(hasActorHeight(area, loc) ? { z: loc.z } : {}),
 				type: 'base',
+				...(hasActorHeight(area, loc) ? { radius: base.area_range || 3500 } : {}),
 				name: base.name ?? '',
 				guild: guildName ?? '',
 				icon: ICON_BASE
@@ -154,13 +160,14 @@ export function buildBaseFC(entries: BaseEntry[], area: MapArea): PointFC {
 	return { type: 'FeatureCollection', features };
 }
 
-export function buildBaseRadiusFC(entries: BaseEntry[], area: MapArea): PolygonFC {
+export function buildBaseRadiusFC(entries: BaseEntry[], area: MapArea, elevated = false): PolygonFC {
 	const features: PolygonFeature[] = [];
 	const cm = cmPerPx(area);
 	for (const { base } of entries) {
 		const loc = base.location;
 		if (!loc || !inArea(loc.x, loc.y, area)) continue;
 		const [cx, cy] = worldToPixel(loc.x, loc.y, area);
+		if (elevated && hasActorHeight(area, loc)) continue;
 		const radiusPx = (base.area_range || 3500) / cm;
 		features.push({
 			type: 'Feature',
@@ -180,9 +187,11 @@ export function buildFastTravelFC(points: MapUnlockPoint[], area: MapArea): Poin
 		features.push(
 			point(features.length, p.x, p.y, area, {
 				key: p.guid,
+				...(hasActorHeight(area, p) ? { z: p.z } : {}),
 				type: 'fast_travel',
 				name: p.localized_name ?? '',
 				watchtower,
+				...(hasActorHeight(area, p) && p.class ? { actorClass: p.class } : {}),
 				locked: p.unlocked === false,
 				icon: watchtower ? ICON_WATCHTOWER : ICON_FAST_TRAVEL
 			})
@@ -198,6 +207,7 @@ export function buildRelicFC(points: RelicPoint[], area: MapArea): PointFC {
 		features.push(
 			point(features.length, p.x, p.y, area, {
 				key: p.guid,
+				...(hasActorHeight(area, p) ? { z: p.z } : {}),
 				type: 'relic',
 				name: p.localized_name ?? '',
 				relicType: p.relic_type,
@@ -226,6 +236,7 @@ export function buildMapObjectFC(
 		features.push(
 			point(features.length, p.x, p.y, area, {
 				key: `${type}:${p.x}:${p.y}`,
+				...(hasActorHeight(area, p) ? { z: p.z } : {}),
 				type,
 				name: p.localized_name ?? '',
 				pal: p.pal ?? '',
@@ -247,7 +258,9 @@ export function buildBossFC(
 		features.push(
 			point(features.length, b.x, b.y, area, {
 				key: b.rowKey,
+				...(hasActorHeight(area, b) ? { z: b.z } : {}),
 				type: marker.type,
+				...(hasActorHeight(area, b) && b.palKey ? { pal: b.palKey } : {}),
 				name: b.localized_name ?? '',
 				level: b.level,
 				defeated: b.defeated,
@@ -280,6 +293,7 @@ export function buildLiveActorFC(actors: LiveActorJson[], area: MapArea): PointF
 		features.push(
 			point(features.length, actor.x, actor.y, area, {
 				key: actor.id,
+				...(hasActorHeight(area, actor) ? { z: actor.z } : {}),
 				type: featureType,
 				featureType,
 				name: actor.name ?? '',

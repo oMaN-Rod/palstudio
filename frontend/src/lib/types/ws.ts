@@ -60,6 +60,7 @@ export enum MessageType {
 	GET_MAP_LAYER = 'get_map_layer',
 	DELETE_GUILD = 'delete_guild',
 	DELETE_BASE = 'delete_base',
+	MOVE_BASE_TO_GUILD = 'move_base_to_guild',
 	DELETE_PLAYER = 'delete_player',
 	NUKE_PRESETS = 'nuke_presets',
 	EXPORT_PRESET = 'export_preset',

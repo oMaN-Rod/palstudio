@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { decodeSceneryStream } from './sceneryFormat';
 import { MAP_AREAS, type MapArea } from '../../geo/utils';
 
@@ -81,11 +82,10 @@ describe('decodeSceneryStream', () => {
 	});
 });
 
-// The parser's real per-area output, which this repo does not own -- skipped
-// cleanly when absent so CI and other machines are unaffected.
+const assets = resolve(__dirname, '../../../../../../static');
 const REAL_STREAM: Record<MapArea, string> = {
-	MainMap: 'O:/psp/palworld_parser/processed/scenery_instances_mainmap.bin',
-	Tree: 'O:/psp/palworld_parser/processed/scenery_instances_tree.bin'
+	MainMap: resolve(assets, 'maps/scenery_instances_mainmap.bin'),
+	Tree: resolve(assets, 'maps/scenery_instances_tree.bin')
 };
 
 function readReal(area: MapArea) {
@@ -96,7 +96,7 @@ function readReal(area: MapArea) {
 
 describe('decodeSceneryStream (real artifacts)', () => {
 	for (const area of ['MainMap', 'Tree'] as const) {
-		it.skipIf(!existsSync(REAL_STREAM[area]))(
+		it(
 			`decodes the ${area} stream and every instance falls inside ${area}'s own extent`,
 			() => {
 				const stream = readReal(area);
@@ -107,6 +107,7 @@ describe('decodeSceneryStream (real artifacts)', () => {
 				for (const mesh of stream.meshes) {
 					expect(typeof mesh).toBe('string');
 					expect(mesh.length).toBeGreaterThan(0);
+					expect(existsSync(resolve(assets, 'models/scenery', mesh + '.glb')), mesh).toBe(true);
 				}
 
 				// Guards World Tree content shipping inside MainMap's stream and vice
@@ -120,7 +121,7 @@ describe('decodeSceneryStream (real artifacts)', () => {
 					expect(bucket.maxY).toBeLessThanOrEqual(max.y);
 					for (const run of bucket.runs) totalInstances += run.count;
 				}
-				expect(totalInstances).toBeGreaterThan(0);
+				expect(totalInstances).toBe(area === 'MainMap' ? 51183 : 15297);
 			}
 		);
 	}

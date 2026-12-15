@@ -403,7 +403,7 @@ fn check_structure_overlap(
     }
 }
 
-fn world_option_int(session: &SaveSession, key: &str) -> Option<i64> {
+pub(crate) fn world_option_int(session: &SaveSession, key: &str) -> Option<i64> {
     let save = session.world_option.as_ref()?;
     world_option::read_settings(save).into_iter().find(|entry| entry.key == key)?.value.as_i64()
 }

@@ -73,6 +73,9 @@ export function configureTexturedMaterial(material: THREE.Material): void {
 	std.side = THREE.DoubleSide;
 	std.vertexColors = false;
 	if (std.map) {
+		// Keep oblique roofs and character details legible at steep map pitch.
+		// Three clamps this to the device limit, including the no-extension path.
+		std.map.anisotropy = Math.max(std.map.anisotropy, 4);
 		std.emissive = new THREE.Color(0xffffff);
 		std.emissiveMap = std.map;
 		std.emissiveIntensity = 0.25;

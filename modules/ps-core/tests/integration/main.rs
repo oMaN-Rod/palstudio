@@ -39,6 +39,8 @@ mod gamedata_keys;
 mod gps;
 #[path = "../guild_details.rs"]
 mod guild_details;
+#[path = "../guild_move_base.rs"]
+mod guild_move_base;
 #[path = "../guild_tail.rs"]
 mod guild_tail;
 #[path = "../gvas_boundary.rs"]
@@ -85,7 +87,7 @@ mod world_index;
 #[test]
 fn every_test_file_is_wired_in() {
     let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests");
-    let wired: &[&str] = &["blueprint_capture", "blueprint_format", "blueprint_identity", "blueprint_place", "blueprint_transform", "boss_defeat", "delete_ops", "effigies", "fixtures_v1", "gamedata_keys", "gps", "guild_details", "guild_tail", "gvas_boundary", "mods_manifest", "pal_crud", "pal_images", "pal_read", "pal_write", "player_details", "pst_import", "raw_path", "relic", "resave_bytes", "save_writeback", "schema_priming", "schema_tags", "status_names", "steam_id", "transfer", "uid_swap", "world_index"];
+    let wired: &[&str] = &["blueprint_capture", "blueprint_format", "blueprint_identity", "blueprint_place", "blueprint_transform", "boss_defeat", "delete_ops", "effigies", "fixtures_v1", "gamedata_keys", "gps", "guild_details", "guild_move_base", "guild_tail", "gvas_boundary", "mods_manifest", "pal_crud", "pal_images", "pal_read", "pal_write", "player_details", "pst_import", "raw_path", "relic", "resave_bytes", "save_writeback", "schema_priming", "schema_tags", "status_names", "steam_id", "transfer", "uid_swap", "world_index"];
     let separate: &[&str] = &[];
     let mut missing = Vec::new();
     for entry in std::fs::read_dir(&dir).unwrap() {

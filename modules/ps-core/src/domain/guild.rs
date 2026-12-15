@@ -13,12 +13,14 @@ use super::{guild_tail, pal, world};
 mod delete;
 mod details;
 mod membership;
+mod move_base;
 mod write;
 
 pub use delete::delete_base;
 pub use delete::delete_guild_and_players;
 pub(crate) use delete::should_delete_map_object;
 pub use details::get_guild_details;
+pub use move_base::{move_base_to_guild, MoveBaseOutcome};
 pub use membership::{count_guild_membership_changes, rebuild_guild_membership};
 pub(crate) use write::base_storage_container_ids;
 pub use write::{apply_guild_dto, guild_chest_id, update_guilds, update_lab_research};

@@ -1,4 +1,4 @@
-import { MAP_SIZE } from './utils';
+import { MAP_SIZE, mapToWorld, worldToPixel, type MapArea } from './utils';
 
 export const MERCATOR_LAT_LIMIT = 85.0511287798;
 
@@ -51,4 +51,11 @@ export const EARTH_CIRCUMFERENCE_M = 40075016.686;
 export function verticalScaleFactor(centerLat: number, cmPerPx: number): number {
 	const worldSpanCm = cmPerPx * MAP_SIZE;
 	return (Math.cos((centerLat * Math.PI) / 180) * EARTH_CIRCUMFERENCE_M) / worldSpanCm;
+}
+
+// The main world's displayed (0, 0) is outside the World Tree extent.
+export function areaCenter(area: MapArea): [number, number] {
+	if (area === 'Tree') return pixelToLngLat(MAP_SIZE / 2, MAP_SIZE / 2);
+	const world = mapToWorld(0, 0);
+	return pixelToLngLat(...worldToPixel(world.x, world.y, area));
 }

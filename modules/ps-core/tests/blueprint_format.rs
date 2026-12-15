@@ -155,16 +155,45 @@ fn a_newer_schema_version_is_refused() {
 
 #[test]
 fn a_manifest_promising_contents_it_lacks_is_refused() {
-    let mut blueprint = empty_blueprint();
-    blueprint.header.manifest.container_contents = true;
-    blueprint.header.structure_count = 1;
+    let mut blueprint = captured_fixture_blueprint();
+    assert!(
+        !blueprint.item_containers.is_empty(),
+        "setup: the fixture base has chests whose containers the structures reference"
+    );
+    blueprint.item_containers.clear();
+    blueprint.dynamic_items.clear();
 
     let result = blueprint.check_manifest_consistency();
 
     assert!(
         result.is_err(),
-        "a manifest advertising a layer absent from the payload must be refused"
+        "structures pointing at containers the payload lacks mean a truncated blueprint"
     );
+}
+
+#[test]
+fn a_full_manifest_on_a_base_without_containers_is_accepted() {
+    // A ship or decorative build has structures but no chests: "full" carries nothing.
+    let mut blueprint = empty_blueprint();
+    blueprint.header.manifest = CaptureOptions::full();
+    blueprint.header.structure_count = 1;
+
+    let result = blueprint.check_manifest_consistency();
+
+    assert!(result.is_ok(), "nothing references a container, so nothing is missing: {result:?}");
+}
+
+#[test]
+fn narrowing_drops_layers_the_payload_does_not_carry() {
+    let mut blueprint = empty_blueprint();
+    blueprint.header.manifest = CaptureOptions::full();
+
+    blueprint.narrow_manifest_to_payload();
+
+    let manifest = blueprint.header.manifest;
+    assert!(!manifest.container_contents, "no containers, no contents layer");
+    assert!(!manifest.worker_pals && !manifest.housed_pals, "no character containers, no pals");
+    assert!(manifest.production_config, "layers without a payload check are kept");
 }
 
 #[test]

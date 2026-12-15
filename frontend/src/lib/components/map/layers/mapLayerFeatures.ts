@@ -1,3 +1,4 @@
+import { hasActorHeight } from '../geo/sunreach';
 import {
 	ICON_ANCIENT_RUIN,
 	ICON_CAMP,
@@ -21,6 +22,7 @@ export type MapLayerFeatureProps = {
 	layer: MapLayerId;
 	name: string;
 	icon: string;
+	z?: number;
 };
 
 export type MapLayerFeature = {
@@ -117,6 +119,7 @@ export function buildMapLayerFC(
 			properties: {
 				key: `${id}:${point.key}`,
 				type: 'map_layer',
+				...(hasActorHeight(area, { x, y, z: point.entry?.z }) ? { z: point.entry!.z as number } : {}),
 				layer: id,
 				name: mapLayerDisplayName(point, selection.shape, id),
 				icon

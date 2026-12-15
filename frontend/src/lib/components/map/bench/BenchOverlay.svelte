@@ -2,7 +2,7 @@
 	import type { Map as MLMap } from 'maplibre-gl';
 	import type { WebGLRenderer } from 'three';
 	import {
-		BENCH_STOPS,
+		benchStops,
 		benchStopCenter,
 		benchResult,
 		medianRenderSample,
@@ -17,6 +17,7 @@
 
 	let { map, area }: { map: MLMap | undefined; area: MapArea } = $props();
 
+	const stops = $derived(benchStops(area));
 	const IDLE_TIMEOUT_MS = 5000;
 	const IDLE_SETTLE_MS = 300;
 	const SAMPLE_MS = 3000;
@@ -90,11 +91,18 @@
 				lastRenderer = initialRenderer;
 			}
 
-			let previous = performance.now();
-			const deadline = previous + ms;
+			// Sample completed map paints rather than animation callbacks. A callback
+			// can precede the map render and would record an empty draw count.
+			let previous: number | undefined;
+			const deadline = performance.now() + ms;
+			const finish = () => {
+				clearTimeout(timer);
+				instance.off('render', tick);
+				resolve({ frameMs, renderSamples, lastRenderer });
+			};
 			const tick = () => {
 				const now = performance.now();
-				frameMs.push(now - previous);
+				if (previous !== undefined) frameMs.push(now - previous);
 				previous = now;
 				const renderer = peekSharedRenderer();
 				if (renderer) {
@@ -109,11 +117,12 @@
 					renderer.info.reset();
 					lastRenderer = renderer;
 				}
-				instance.triggerRepaint();
-				if (now < deadline) requestAnimationFrame(tick);
-				else resolve({ frameMs, renderSamples, lastRenderer });
+				if (now < deadline) instance.triggerRepaint();
+				else finish();
 			};
-			requestAnimationFrame(tick);
+			const timer = setTimeout(finish, ms + 1500);
+			instance.on('render', tick);
+			instance.triggerRepaint();
 		});
 	}
 
@@ -122,9 +131,11 @@
 		if (!instance || running) return;
 		running = true;
 		results = [];
+		const startArea = area;
 		const autoResetOriginals = new Map<WebGLRenderer, boolean>();
 		try {
-			for (const stop of BENCH_STOPS) {
+			for (const stop of stops) {
+				if (area !== startArea || map !== instance) return;
 				flyToStop(instance, stop);
 				const outcome = await waitForIdle(instance, IDLE_TIMEOUT_MS);
 				await wait(IDLE_SETTLE_MS);
@@ -133,6 +144,7 @@
 					SAMPLE_MS,
 					autoResetOriginals
 				);
+				if (area !== startArea || map !== instance) return;
 				const info: RendererInfo | null =
 					lastRenderer && renderSamples.length > 0
 						? {
@@ -160,7 +172,7 @@
 		{running ? 'benchmarking…' : 'run bench'}
 	</button>
 	<div class="mt-1 flex gap-1">
-		{#each BENCH_STOPS as stop (stop.name)}
+		{#each stops as stop (stop.name)}
 			<button
 				class="btn btn-sm preset-tonal-primary"
 				onclick={() => map && flyToStop(map, stop)}

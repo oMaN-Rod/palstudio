@@ -1,3 +1,4 @@
+import { addDaylight } from '../daylight';
 // Split into a camera-independent bake and a per-frame compose, like sceneryLayer.
 // Instances are culled past the game's per-class cull distance, clamped to never
 // go nearer than the camera can see (see viewRadiusCm) -- those distances are
@@ -337,15 +338,7 @@ export function createMapObjectLayer(id: string): MapObjectLayer {
 
 	// Matches palLayer's lighting so a relic and a Pal in the same frame sit in
 	// the same tonal space.
-	scene.add(new THREE.AmbientLight(0xffffff, 2.2));
-	const hemi = new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.2);
-	hemi.position.set(0, 0, 1);
-	scene.add(hemi);
-	const sun = new THREE.DirectionalLight(0xffffff, 1.4);
-	// Up is +z in mercator, not three's default +y, so the key light leads with z
-	// to arrive overhead rather than side-on.
-	sun.position.set(0.3, -0.5, 1);
-	scene.add(sun);
+	addDaylight(scene);
 
 	function releaseMesh(inst: THREE.InstancedMesh) {
 		scene.remove(inst);

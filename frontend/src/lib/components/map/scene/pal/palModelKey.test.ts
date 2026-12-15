@@ -17,6 +17,18 @@ const INVENTORY = new Set([
 const has = (key: string) => INVENTORY.has(key);
 
 describe('resolvePalModelKey', () => {
+	it.each([
+		['GYM_ElecPanda_Otomo_Skin001', 'grassboss_skin001'],
+		['GYM_LilyQueen_Otomo_Skin002', 'lilyqueen_skin002'],
+		['LilyQueen_Dark_Skin002', 'lilyqueen_ice_skin002']
+	])('uses the blueprint mesh for %s', (id, expected) => {
+		expect(resolvePalModelKey(id, (key) => key === expected)).toBe(expected);
+	});
+
+	it('does not replace a missing skin with the ordinary model', () => {
+		expect(resolvePalModelKey('Anubis_Skin001', has)).toBeNull();
+	});
+
 	it('takes an exact model key as it stands', () => {
 		expect(resolvePalModelKey('anubis', has)).toBe('anubis');
 	});
@@ -42,7 +54,9 @@ describe('resolvePalModelKey', () => {
 		['predator_grimgirl', 'grimgirl'],
 		['raid_nightlady', 'nightlady'],
 		['summon_whitealiendragon', 'whitealiendragon'],
-		['gym_elecpanda', 'elecpanda']
+		['gym_elecpanda', 'elecpanda'],
+		['POLICE_Yeti', 'yeti'],
+		['Quest_Farmer03_Anubis', 'anubis']
 	])('strips the spawn-context prefix on %s', (id, expected) => {
 		expect(resolvePalModelKey(id, has)).toBe(expected);
 	});

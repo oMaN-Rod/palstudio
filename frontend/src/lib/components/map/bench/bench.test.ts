@@ -1,6 +1,8 @@
+import { mapOf } from '../geo/utils';
 import { describe, it, expect } from 'vitest';
 import {
 	BENCH_STOPS,
+	benchStops,
 	benchStopCenter,
 	summarizeFrames,
 	benchResult,
@@ -14,7 +16,7 @@ describe('BENCH_STOPS', () => {
 	});
 
 	it('covers a flat overview, the reference mountain framing, and a ground-level view', () => {
-		expect(BENCH_STOPS.map((s) => s.name)).toEqual(['overview', 'mountain', 'horizon', 'ground']);
+		expect(BENCH_STOPS.map((s) => s.name)).toEqual(['overview', 'mountain', 'horizon', 'sunreach', 'ground']);
 	});
 
 	it('holds the mountain stop at the reference camera', () => {
@@ -132,4 +134,17 @@ describe('benchResult', () => {
 		// a missing renderer must not blank out an otherwise valid fps reading.
 		expect(result.fps).toBe(100);
 	});
+});
+
+it('keeps every benchmark stop in the selected world', () => {
+	for (const area of ['MainMap', 'Tree'] as const) {
+		const stops = benchStops(area);
+		expect(stops).toHaveLength(area === 'Tree' ? 4 : 5);
+		for (const stop of stops) {
+			expect(mapOf(stop.worldX, stop.worldY)).toBe(area);
+			const [lng, lat] = benchStopCenter(stop, area);
+			expect(Math.abs(lng)).toBeLessThan(180);
+			expect(Math.abs(lat)).toBeLessThan(85.1);
+		}
+	}
 });

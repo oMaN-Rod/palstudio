@@ -14,8 +14,8 @@ describe('the baked manifest', () => {
 		expect(Object.keys(MANIFEST)).toHaveLength(14);
 	});
 
-	it('bakes 17 distinct meshes', () => {
-		expect(meshNames(MANIFEST)).toHaveLength(17);
+	it('bakes 16 distinct meshes', () => {
+		expect(meshNames(MANIFEST)).toHaveLength(16);
 	});
 
 	it('gives every relic a pedestal and a jewel', () => {
@@ -29,16 +29,13 @@ describe('the baked manifest', () => {
 		expect(manifestParts(MANIFEST, 'BP_LevelObject_TowerFastTravelPoint_C')).toHaveLength(1);
 	});
 
-	// The tower and crystal come from a ChildActorComponent the actor does not own
-	// directly; without them the statue renders alone in mid-air. Named
-	// individually so a bake that drops one fails here rather than at a glance.
-	it('gives the unlock map point its statue, tower and crystal', () => {
+	// The 1.1 tower includes the crystal in the rebuilt mesh.
+	it('gives the unlock map point its statue and rebuilt tower', () => {
 		expect(
 			manifestParts(MANIFEST, 'BP_LevelObject_UnlockMapPoint_C').map((part) => part.mesh)
 		).toEqual([
 			'SM_FastTravelStatueVariant_185d80',
-			'SM_pal_b07_PaldiumCrystal_02_3e214b',
-			'SM_pal_map_small_tower_01_2e73df'
+			'SM_pal_map_small_tower_remake_02_9010cd'
 		]);
 	});
 

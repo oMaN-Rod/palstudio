@@ -31,7 +31,6 @@
 		bossPalKey,
 		humanizeSpawnerId,
 		mapOf,
-		mapToWorld,
 		pixelToGameCoords,
 		pixelToWorld,
 		worldToPixel,
@@ -42,7 +41,7 @@
 		MAP_TILE_DIR,
 		type MapArea
 	} from './geo/utils';
-	import { lngLatToPixel, pixelToLngLat, verticalScaleFactor } from './geo/mercator';
+	import { areaCenter, lngLatToPixel, pixelToLngLat, verticalScaleFactor } from './geo/mercator';
 	import { worldFittingConstrain } from './geo/constrain';
 	import { haloRadiusPx, zoomScaledIconSize, zoomScaledRadius } from './style/expressions';
 	import { partitionSpawns } from './features/spawns';
@@ -143,17 +142,21 @@
 	} from './scene/objects/mapObjectItems';
 	import { buildPalPortalFC } from './scene/pal/palPortalFC';
 	import { PAL_SCALE_DEFAULT } from './scene/pal/palSize';
-	import { MAP_OBJECT_SCALE_DEFAULT } from './scene/objects/mapObjectSize';
+	import { MAP_OBJECT_SCALE_DEFAULT, MAP_OBJECT_WATCHTOWER_SCALE_DEFAULT } from './scene/objects/mapObjectSize';
 	import { decodeSceneryStream, type SceneryStream } from './scene/scenery/sceneryFormat';
 	import { loadTintMosaic, type TintMosaic } from './scene/scenery/sceneryTint';
 	import { composeWorld } from './scene/mesh/ghostTransform';
 	import type {
+		Base,
 		BaseStructure,
 		BlueprintStructureGeometry,
 		MapUnlockPoint,
 		PlacementAnchor,
+		Player,
 		RelicPoint
 	} from '$types';
+	import type { MapContextTarget } from './context/contextMenuModel';
+	import { setPixelRatioQuietly } from './quality/quietPixelRatio';
 	import * as m from '$i18n/messages';
 	import Icon from '$lib/components/ui/icons/Icon.svelte';
 	import Spinner from '$lib/components/ui/spinner/Spinner.svelte';
@@ -162,15 +165,16 @@
 	import {
 		IMAGE_PRESETS,
 		motionPixelRatio,
-		QUALITY_PRESETS,
-		distanceBlurBand,
 		layerQuality,
 		resolvePixelRatio,
 		type QualityTier
 	} from './quality/mapQuality';
 	import { createAutoQuality, createFrameRateMeter } from './quality/frameRate';
 	import { mapQuality } from './quality/qualityState.svelte';
-	import { SCENERY_FOG_COLOR } from './scene/scenery/sceneryMaterial';
+	import Atmosphere from './quality/Atmosphere.svelte';
+	import ToggleIconControl from './controls/ToggleIconControl.svelte';
+	import { groundPoints } from './geo/sunreach';
+	import { groundMarkers, mountElevatedMarkers } from './scene/elevatedMarkers';
 	import { qualityLabel } from './quality/qualityLabels';
 
 	let {
@@ -208,6 +212,7 @@
 		onEditBase,
 		onExportBase,
 		onDeleteBase,
+		onContextMenu,
 		onToggleFastTravel,
 		onToggleRelic,
 		onTogglePalAutoFollow,
@@ -221,13 +226,13 @@
 		placementGeometry,
 		placementAnchor,
 		onPlacementAnchorChange,
-		palSize = PAL_SCALE_DEFAULT,
+		palSize: requestedPalSize = PAL_SCALE_DEFAULT,
 		palAutoFollow = true,
-		palHeight = 0,
+		palHeight: requestedPalHeight = 0,
 		mapOpacity = 1,
-		fastTravelSize = MAP_OBJECT_SCALE_DEFAULT,
-		watchtowerSize = MAP_OBJECT_SCALE_DEFAULT,
-		relicSize = MAP_OBJECT_SCALE_DEFAULT
+		fastTravelSize: requestedFastTravelSize = MAP_OBJECT_SCALE_DEFAULT,
+		watchtowerSize: requestedWatchtowerSize = MAP_OBJECT_WATCHTOWER_SCALE_DEFAULT,
+		relicSize: requestedRelicSize = MAP_OBJECT_SCALE_DEFAULT
 	}: {
 		map?: maplibregl.Map;
 		area?: MapArea;
@@ -263,6 +268,7 @@
 		onEditBase?: (base: any) => void;
 		onExportBase?: (base: any) => void;
 		onDeleteBase?: (base: any) => void;
+		onContextMenu?: (target: MapContextTarget) => void;
 		onToggleFastTravel?: (point: MapUnlockPoint) => void;
 		onToggleRelic?: (point: RelicPoint) => void;
 		onTogglePalAutoFollow?: () => void;
@@ -417,11 +423,12 @@
 		predatorSpawnsInArea.map((p) => ({ x: p.x, y: p.y, z: p.z, pal: p.pal }))
 	);
 
+	let elevated = $state.raw<ReturnType<typeof mountElevatedMarkers>>(null);
 	const originFC = $derived(showOrigin && area === 'MainMap' ? buildOriginFC(area) : emptyFC());
 	const originLinesFC = $derived(buildOriginCrosshairFC(area));
 	const playerFC = $derived(buildPlayerFC(players as never, area));
 	const baseFC = $derived(buildBaseFC(bases, area));
-	const baseRadiusFC = $derived(buildBaseRadiusFC(bases, area));
+	const baseRadiusFC = $derived(buildBaseRadiusFC(bases, area, !!elevated));
 	const fastTravelFC = $derived(buildFastTravelFC(visibleFastTravelPoints, area));
 	const relicFC = $derived(buildRelicFC(relicPointList, area));
 	const dungeonFC = $derived(buildMapObjectFC(dungeonPoints, 'dungeon', area));
@@ -547,6 +554,14 @@
 		};
 	}
 
+	// Preserve the user's enlarged display sizes while inspecting the game scale.
+	const gameScale = $derived(mapQuality.settings.gameScale);
+	const palSize = $derived(gameScale ? 1 : requestedPalSize);
+	const fastTravelSize = $derived(gameScale ? 1 : requestedFastTravelSize);
+	const watchtowerSize = $derived(gameScale ? 1 : requestedWatchtowerSize);
+	const relicSize = $derived(gameScale ? 1 : requestedRelicSize);
+	const palHeight = $derived(gameScale ? 0 : requestedPalHeight);
+
 	const fastTravelRing = memoRingFC<MapUnlockPoint>(buildFastTravelRingFC);
 	const relicRing = memoRingFC<RelicPoint>(buildRelicRingFC);
 
@@ -554,10 +569,10 @@
 	const relicRingColor = portalRingColorExpression('relic');
 	const palPortalRingColor = portalRingColorExpression('palRing', PORTAL_HEX.palRing.boss);
 	const fastTravelRingFC = $derived(
-		fastTravelRing(show3d ? visibleFastTravelPoints : [], area, fastTravelSize, watchtowerSize)
+		fastTravelRing(show3d ? groundPoints(visibleFastTravelPoints, area, !!elevated) : [], area, fastTravelSize, watchtowerSize)
 	);
 	const relicRingFC = $derived(
-		relicRing(show3d && showRelics ? relicPointList : [], area, relicSize)
+		relicRing(show3d && showRelics ? groundPoints(relicPointList, area, !!elevated) : [], area, relicSize)
 	);
 
 	const mapObjectItems = $derived<MapObjectItem[]>(
@@ -617,6 +632,31 @@
 			fc: buildMapLayerFC(id, mapLayers.peek(id), area)
 		}))
 	);
+
+	let markersHidden = $state(false);
+	const hideSymbols = $derived(show3d && markersHidden);
+	$effect(() => {
+		if (!show3d || markersHidden || !map) return;
+		const overlay = mountElevatedMarkers(map, area);
+		elevated = overlay;
+		return () => { overlay?.dispose(); elevated = null; };
+	});
+	$effect(() => {
+		elevated?.update([
+			{ id: 'base', fc: baseFC, visible: showBases },
+			{ id: 'player', fc: playerFC, visible: showPlayers },
+			{ id: 'live', fc: liveActorFC, visible: showLiveActors },
+			{ id: 'fast-travel', fc: fastTravelFC, visible: showFastTravel || showWatchtower },
+			{ id: 'relic', fc: relicFC, visible: showRelics },
+			{ id: 'dungeon', fc: dungeonFC, visible: showDungeons },
+			{ id: 'boss', fc: bossFC, visible: showBosses },
+			{ id: 'bounty', fc: bountyFC, visible: showBounty },
+			{ id: 'alpha', fc: alphaFC, visible: showAlphaPals },
+			{ id: 'predator', fc: predatorFC, visible: showPredatorPals },
+			...mapLayerRenders
+		], showLabels, { watchtowerSize, fastTravelSize, palHeight, palSize, relicSize });
+	});
+	$effect(() => elevated?.hover(hovered));
 
 	const palIcons = $derived.by(() => {
 		const wanted = new Map<string, { url: string; border: string; background?: string }>();
@@ -706,12 +746,23 @@
 
 	// Reprojected on every map move so the popup stays pinned to its feature across pan/zoom.
 	let moveTick = $state(0);
+	const hoverPoint = $derived.by(() => {
+		void moveTick;
+		if (!hovered || !elevated || hovered.type === 'structure') return hovered?.point;
+		const point = elevated.project(hovered.type, hovered.key);
+		return point === undefined ? hovered.point : point;
+	});
 	const selectedPoint = $derived.by(() => {
 		void moveTick;
-		return selected ? projectLngLat(selected.lngLat) : null;
+		if (!selected) return null;
+		if (elevated && selected.type !== 'structure') {
+			const point = elevated.project(selected.type, selected.key);
+			if (point !== undefined) return point;
+		}
+		return projectLngLat(selected.lngLat);
 	});
 
-	function featureLngLat(feature: maplibregl.MapGeoJSONFeature): [number, number] | null {
+	function featureLngLat(feature: Pick<maplibregl.MapGeoJSONFeature, 'geometry'>): [number, number] | null {
 		const geometry = feature.geometry;
 		if (geometry.type === 'Point') return geometry.coordinates as [number, number];
 		if (geometry.type === 'Polygon') {
@@ -726,6 +777,7 @@
 	}
 
 	const INTERACTIVE_LAYERS = [
+		'bounty-icons',
 		'origin-icons',
 		'player-icons',
 		'base-icons',
@@ -743,6 +795,9 @@
 	function topFeatureAt(ev: maplibregl.MapMouseEvent, layerIds: string[]) {
 		const instance = map;
 		if (!instance) return null;
+		const hit = elevated?.pick(ev.point, layerIds);
+		if (hit) return { ...hit.feature, source: undefined, point: hit.point };
+		if (hideSymbols) layerIds = layerIds.filter((id) => id === 'structure-extrusions');
 		const usable = detailed ? layerIds.filter((id) => id !== 'structure-extrusions') : layerIds;
 		const layers = usable.filter((id) => instance.getLayer(id));
 		if (layers.length === 0) return null;
@@ -807,7 +862,11 @@
 		});
 	}
 
+	// Right-drag rotates/tilts in 3D; only a right-click that stayed put opens the menu.
+	let rightDownAt: { x: number; y: number } | null = null;
+
 	function handleMouseDown(ev: maplibregl.MapMouseEvent) {
+		if (ev.originalEvent.button === 2) rightDownAt = { x: ev.point.x, y: ev.point.y };
 		if (!placement) return;
 		const oe = ev.originalEvent;
 		if (oe.button !== 0) return;
@@ -861,14 +920,14 @@
 			pendingPoint = null;
 			const source = top.source;
 			const id = top.id as string | number;
-			if (hovered?.source !== source || hovered?.id !== id) {
+			if (hovered?.source !== source || hovered?.id !== id || hovered?.key !== top.properties.key || hovered?.type !== top.properties.type) {
 				const lngLat = featureLngLat(top);
 				hovered = {
 					type: top.properties.type as MapFeatureType,
 					key: String(top.properties.key),
 					source,
 					id,
-					point: lngLat ? projectLngLat(lngLat) : { x: ev.point.x, y: ev.point.y }
+					point: 'point' in top ? top.point : lngLat ? projectLngLat(lngLat) : { x: ev.point.x, y: ev.point.y }
 				};
 			}
 		} else if (detailed && structureLayer) {
@@ -921,8 +980,39 @@
 	}
 
 	function handleContextMenu(ev: maplibregl.MapMouseEvent) {
-		const top = topFeatureAt(ev, ['base-icons']);
-		if (top) onEditBase?.(lookup('base', String(top.properties.key))?.data);
+		if (!onContextMenu) {
+			const top = topFeatureAt(ev, ['base-icons']);
+			if (top) onEditBase?.(lookup('base', String(top.properties.key))?.data);
+			return;
+		}
+		ev.originalEvent?.preventDefault();
+		const down = rightDownAt;
+		rightDownAt = null;
+		if (down && Math.hypot(ev.point.x - down.x, ev.point.y - down.y) > 6) return;
+		const [px, py] = lngLatToPixel(ev.lngLat.lng, ev.lngLat.lat);
+		const { worldX, worldY } = pixelToWorld(px, py, area);
+		const point = { x: ev.point.x, y: ev.point.y };
+		const world = { x: worldX, y: worldY };
+		// While placing, the ghost owns the map: every right-click is about the ground.
+		const top = placement ? null : topFeatureAt(ev, ['base-icons', 'player-icons']);
+		const type = top ? String(top.properties.type) : '';
+		const hit = top ? lookup(type, String(top.properties.key)) : undefined;
+		if (type === 'base' && hit?.data) {
+			const base = hit.data as Base;
+			const guildId = Object.entries(appState.guilds ?? {}).find(
+				([, guild]) => guild.bases && base.id in guild.bases
+			)?.[0];
+			const at = base.location ? { x: base.location.x, y: base.location.y } : world;
+			onContextMenu({ kind: 'base', point, world: at, base, guildId, guildName: hit.guildName });
+			return;
+		}
+		if (type === 'player' && hit?.data) {
+			const player = hit.data as Player;
+			const at = player.location ? { x: player.location.x, y: player.location.y } : world;
+			onContextMenu({ kind: 'player', point, world: at, player });
+			return;
+		}
+		onContextMenu({ kind: 'ground', point, world });
 	}
 
 	onMount(() => {
@@ -931,13 +1021,16 @@
 				appState.selectPlayerLazy(player.uid);
 			}
 		}
+		return () => {
+			// Closing the map does not toggle 3D off. Tear down the worker,
+			// cached geometry listeners and per-layer GPU allocations here too.
+			sceneryLayer?.dispose();
+			structureLayer?.dispose();
+			mapObjectLayer?.dispose();
+			palLayer?.dispose();
+			ghostLayer?.dispose();
+		};
 	});
-
-	function areaCenter(target: MapArea): [number, number] {
-		const world = mapToWorld(0, 0);
-		const [px, py] = worldToPixel(world.x, world.y, target);
-		return pixelToLngLat(px, py);
-	}
 
 	let center = $state<[number, number]>(untrack(() => areaCenter(area)));
 	let zoom = $state(2);
@@ -946,6 +1039,8 @@
 
 	$effect(() => {
 		center = areaCenter(area);
+		hovered = null;
+		selected = null;
 	});
 
 	const verticalScale = $derived(verticalScaleFactor(center[1], cmPerPx(area)));
@@ -1096,7 +1191,10 @@
 	const predatorPalModels = $derived<PalPredator[]>(
 		showPredatorPals ? predatorPalBosses(predatorSpawnsInArea) : []
 	);
-	const palPortalFC = $derived(buildPalPortalFC(palBosses, predatorPalModels, area, palSize));
+	const palPortalFC = $derived(buildPalPortalFC(
+		groundPoints(palBosses, area, !!elevated),
+		groundPoints(predatorPalModels, area, !!elevated), area, palSize
+	));
 
 	$effect(() => {
 		if (!show3d) return;
@@ -1145,7 +1243,7 @@
 				sceneryLayer.setQuality(untrack(() => currentLayerQuality));
 				sceneryLayer.setTint(tintMosaicsByArea[area] ?? null);
 				sceneryLayer.setOpacity(mapOpacity);
-				sceneryLayer.update(streamToMount, area, verticalScale);
+				sceneryLayer.update(sceneryStream ?? streamToMount, area, verticalScale);
 				return true;
 			};
 			if (!add() && !pendingSceneryStyleHandler) {
@@ -1169,7 +1267,7 @@
 			sceneryLayer.dispose();
 			sceneryLayer = null;
 		}
-		if (!show3d && pendingSceneryStyleHandler) {
+		if ((!show3d || !sceneryStream) && pendingSceneryStyleHandler) {
 			instance.off('styledata', pendingSceneryStyleHandler);
 			pendingSceneryStyleHandler = null;
 		}
@@ -1628,7 +1726,8 @@
 		if (Math.abs(instance.getPixelRatio() - ratio) <= 1e-3) return;
 		resizingCanvas = true;
 		try {
-			instance.setPixelRatio(ratio);
+			// Not `instance.setPixelRatio`: its resize() stop()s an active drag.
+			setPixelRatioQuietly(instance, ratio);
 		} finally {
 			resizingCanvas = false;
 		}
@@ -1642,84 +1741,6 @@
 		sceneryLayer?.setQuality(quality);
 		palLayer?.setCulling(quality.palDrawDistance, quality.palMinPixels);
 		mapObjectLayer?.setDrawDistance(quality.drawDistance);
-	});
-
-	// Terrain fog, matched to the scenery shader's so both fade into one haze.
-	// Only with 3D on: a flat map has no distance to fog.
-	const FOG_COLOR = `#${SCENERY_FOG_COLOR.toString(16).padStart(6, '0')}`;
-	$effect(() => {
-		const instance = map;
-		if (!instance) return;
-		const fogOn = show3d && qualitySettings.fog;
-		const groundBlend = QUALITY_PRESETS[effectiveTier].terrainFog;
-		const apply = () => {
-			if (!instance.isStyleLoaded()) return false;
-			instance.setSky(
-				fogOn
-					? {
-							'sky-color': '#0f1b29',
-							'horizon-color': FOG_COLOR,
-							'fog-color': FOG_COLOR,
-							'fog-ground-blend': groundBlend,
-							'horizon-fog-blend': 0.6,
-							'sky-horizon-blend': 0.7,
-							'atmosphere-blend': 0
-						}
-					: // What MapLibre itself uses for "no sky": transparent, fog at the horizon.
-						{
-							'sky-color': 'transparent',
-							'horizon-color': 'transparent',
-							'fog-color': 'transparent',
-							'fog-ground-blend': 1,
-							'atmosphere-blend': 0
-						}
-			);
-			return true;
-		};
-		if (apply()) return;
-		const onStyle = () => {
-			if (apply()) instance.off('styledata', onStyle);
-		};
-		instance.on('styledata', onStyle);
-		return () => instance.off('styledata', onStyle);
-	});
-
-	// Far-distance blur: a tilt-shift band over the top of a tilted view, placed
-	// in MapLibre's canvas container right after the canvas so it softens the
-	// far terrain and models but never the controls, markers or popups above it.
-	const blurBand = $derived(
-		show3d && qualitySettings.distanceBlur ? distanceBlurBand(effectiveTier, pitch) : null
-	);
-	let blurElement: HTMLDivElement | null = null;
-	$effect(() => {
-		const instance = map;
-		if (!instance) return;
-		const el = document.createElement('div');
-		el.className = 'map-distance-blur';
-		el.setAttribute('aria-hidden', 'true');
-		const canvas = instance.getCanvas();
-		canvas.parentElement?.insertBefore(el, canvas.nextSibling);
-		blurElement = el;
-		return () => {
-			el.remove();
-			blurElement = null;
-		};
-	});
-	$effect(() => {
-		const band = blurBand;
-		const el = blurElement;
-		if (!el) return;
-		if (!band) {
-			el.style.display = 'none';
-			return;
-		}
-		const fadeEnd = Math.round(band.coverage * 100);
-		const mask = `linear-gradient(to bottom, #000 0%, #000 ${Math.round(fadeEnd * 0.35)}%, transparent ${fadeEnd}%)`;
-		el.style.display = 'block';
-		el.style.backdropFilter = `blur(${band.blurPx.toFixed(1)}px)`;
-		el.style.setProperty('-webkit-backdrop-filter', `blur(${band.blurPx.toFixed(1)}px)`);
-		el.style.maskImage = mask;
-		el.style.setProperty('-webkit-mask-image', mask);
 	});
 
 	// Frame rate, measured between MapLibre renders (an idle map renders nothing,
@@ -1754,7 +1775,7 @@
 	});
 </script>
 
-<div class="relative h-full w-full">
+<div class="relative h-full w-full" class:sky-backdrop={show3d}>
 	<MLMap
 		bind:map
 		class="h-full w-full"
@@ -1781,6 +1802,7 @@
 		onclick={handleClick}
 		oncontextmenu={handleContextMenu}
 	>
+		<Atmosphere {map} {show3d} {pitch} {effectiveTier} fog={qualitySettings.fog} blur={qualitySettings.distanceBlur} />
 		<Control.Navigation position="top-right" visualizePitch />
 		<Control.Fullscreen position="top-right" />
 		{#if !pip}
@@ -1790,6 +1812,11 @@
 				title={showStructureControls ? `3D ${m.structures()}` : '3D'}
 				onchange={onToggle3d}
 			/>
+			{#if show3d}
+				<ToggleIconControl active={!markersHidden} title={m.map_show_markers()} label="◎"
+					buttonClass="maplibregl-ctrl-markers"
+					onchange={() => { markersHidden = !markersHidden; hovered = null; selected = null; }} />
+			{/if}
 			<Map3dOptionsControl
 				position="top-right"
 				types={structureTypeList}
@@ -1840,6 +1867,13 @@
 				</Source.Raster>
 			{/each}
 
+			<Source.GeoJSON data={originLinesFC}>
+				<Layer.Line id="origin-crosshair"
+					visible={showOrigin && area === 'MainMap'}
+					paint={{ 'line-color': '#ffffff', 'line-width': 0.5, 'line-dasharray': [4, 8] }}
+				/>
+			</Source.GeoJSON>
+
 			<!-- Each area is baked against its own world extent, and both share one lng/lat
 			     tile namespace, so only one AREA's DEM may be mounted at a time. #key forces a
 			     full teardown/rebuild on area change rather than mutating a live source. -->
@@ -1886,16 +1920,23 @@
 							visible={mapOpacity < 1}
 							paint={{ 'hillshade-exaggeration': 0.5 }}
 						/>
+						{#if show3d}
+							<Layer.Hillshade
+								id="terrain-relief"
+								beforeId="origin-crosshair"
+								paint={{
+									'hillshade-illumination-anchor': 'map',
+									'hillshade-illumination-direction': 31,
+									'hillshade-exaggeration': 0.32,
+									'hillshade-shadow-color': 'rgba(23,42,69,0.28)',
+									'hillshade-highlight-color': 'rgba(255,239,201,0.16)',
+									'hillshade-accent-color': 'rgba(38,58,78,0.08)'
+								}}
+							/>
+						{/if}
 					</Source.RasterDEM>
 				{/key}
 			{/if}
-
-			<Source.GeoJSON data={originLinesFC}>
-				<Layer.Line
-					visible={showOrigin && area === 'MainMap'}
-					paint={{ 'line-color': '#ffffff', 'line-width': 0.5, 'line-dasharray': [4, 8] }}
-				/>
-			</Source.GeoJSON>
 
 			<Source.GeoJSON id="base-radius-src" data={baseRadiusFC}>
 				<Layer.Fill visible={showBases} paint={{ 'fill-color': '#0000ff', 'fill-opacity': 0.2 }} />
@@ -1908,7 +1949,7 @@
 			<Source.GeoJSON id="origin-src" data={originFC}>
 				<Layer.Symbol
 					id="origin-icons"
-					visible={showOrigin && area === 'MainMap'}
+					visible={!hideSymbols && (showOrigin && area === 'MainMap')}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -1940,7 +1981,7 @@
 			<!-- Draped 2D layers, not the three.js portal column: MapLibre's
 			     render-to-texture pass conforms these to terrain, unlike the rigid flat
 			     disc this replaces. -->
-			{#if show3d}
+			{#if show3d && !hideSymbols}
 				<Source.GeoJSON id="pal-portal-src" data={palPortalFC}>
 					<Layer.Fill
 						id="pal-portal-fill"
@@ -1962,10 +2003,10 @@
 				</Source.GeoJSON>
 			{/if}
 
-			<Source.GeoJSON id="base-src" data={baseFC}>
+			<Source.GeoJSON id="base-src" data={groundMarkers(baseFC, !!elevated)}>
 				<Layer.Symbol
 					id="base-icons"
-					visible={showBases}
+					visible={!hideSymbols && (showBases)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -1974,10 +2015,10 @@
 				/>
 			</Source.GeoJSON>
 
-			<Source.GeoJSON id="player-src" data={playerFC}>
+			<Source.GeoJSON id="player-src" data={groundMarkers(playerFC, !!elevated)}>
 				<Layer.Symbol
 					id="player-icons"
-					visible={showPlayers}
+					visible={!hideSymbols && (showPlayers)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -1989,10 +2030,10 @@
 			<!-- promoteId: live actors reshuffle every tick, so a stable id keyed off the
 			     actor id (not array position) is required for feature-state hover to track
 			     the right marker across frames. -->
-			<Source.GeoJSON id="live-src" data={liveActorFC} promoteId="key">
+			<Source.GeoJSON id="live-src" data={groundMarkers(liveActorFC, !!elevated)} promoteId="key">
 				<Layer.Symbol
 					id="live-direction"
-					visible={showLiveActors}
+					visible={!hideSymbols && (showLiveActors)}
 					filter={[
 						'any',
 						['==', ['get', 'featureType'], 'live_player'],
@@ -2015,7 +2056,7 @@
 				/>
 				<Layer.Symbol
 					id="live-icons"
-					visible={showLiveActors}
+					visible={!hideSymbols && (showLiveActors)}
 					layout={{
 						'icon-image': [
 							'coalesce',
@@ -2045,11 +2086,11 @@
 			<!-- Layers below label icons with a `step` expression on `text-field` rather than a
 			     layer-level `minzoom`, because MapLibre gates a symbol layer's icon and text
 			     together — a `minzoom` here would hide the icon along with the label. -->
-			<Source.GeoJSON id="fast-travel-src" data={fastTravelFC}>
+			<Source.GeoJSON id="fast-travel-src" data={groundMarkers(fastTravelFC, !!elevated)}>
 				<Layer.Circle
 					id="fast-travel-glow"
 					beforeId="origin-icons"
-					visible={showFastTravel || showWatchtower}
+					visible={!hideSymbols && (showFastTravel || showWatchtower)}
 					filter={['==', ['get', 'locked'], true]}
 					paint={{
 						'circle-color': HALO_COLOR,
@@ -2062,7 +2103,7 @@
 				<Layer.Circle
 					id="fast-travel-ring"
 					beforeId="origin-icons"
-					visible={showFastTravel || showWatchtower}
+					visible={!hideSymbols && (showFastTravel || showWatchtower)}
 					filter={['==', ['get', 'locked'], true]}
 					paint={{
 						'circle-color': HALO_COLOR,
@@ -2076,7 +2117,7 @@
 				/>
 				<Layer.Symbol
 					id="fast-travel-icons"
-					visible={showFastTravel || showWatchtower}
+					visible={!hideSymbols && (showFastTravel || showWatchtower)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -2108,11 +2149,11 @@
 				/>
 			</Source.GeoJSON>
 
-			<Source.GeoJSON id="relic-src" data={relicFC}>
+			<Source.GeoJSON id="relic-src" data={groundMarkers(relicFC, !!elevated)}>
 				<Layer.Circle
 					id="relic-glow"
 					beforeId="origin-icons"
-					visible={showRelics}
+					visible={!hideSymbols && (showRelics)}
 					filter={['==', ['get', 'collected'], false]}
 					paint={{
 						'circle-color': HALO_COLOR,
@@ -2125,7 +2166,7 @@
 				<Layer.Circle
 					id="relic-ring"
 					beforeId="origin-icons"
-					visible={showRelics}
+					visible={!hideSymbols && (showRelics)}
 					filter={['==', ['get', 'collected'], false]}
 					paint={{
 						'circle-color': HALO_COLOR,
@@ -2139,7 +2180,7 @@
 				/>
 				<Layer.Symbol
 					id="relic-icons"
-					visible={showRelics}
+					visible={!hideSymbols && (showRelics)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -2159,7 +2200,7 @@
 				/>
 			</Source.GeoJSON>
 
-			{#if show3d}
+			{#if show3d && !hideSymbols}
 				<Source.GeoJSON id="fast-travel-ring-src" data={fastTravelRingFC}>
 					<Layer.Fill
 						id="fast-travel-ring-fill"
@@ -2200,10 +2241,10 @@
 				</Source.GeoJSON>
 			{/if}
 
-			<Source.GeoJSON id="dungeon-src" data={dungeonFC}>
+			<Source.GeoJSON id="dungeon-src" data={groundMarkers(dungeonFC, !!elevated)}>
 				<Layer.Symbol
 					id="dungeon-icons"
-					visible={showDungeons}
+					visible={!hideSymbols && (showDungeons)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -2212,10 +2253,10 @@
 				/>
 			</Source.GeoJSON>
 
-			<Source.GeoJSON id="boss-src" data={bossFC}>
+			<Source.GeoJSON id="boss-src" data={groundMarkers(bossFC, !!elevated)}>
 				<Layer.Symbol
 					id="boss-icons"
-					visible={showBosses}
+					visible={!hideSymbols && (showBosses)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -2244,10 +2285,10 @@
 				/>
 			</Source.GeoJSON>
 
-			<Source.GeoJSON id="bounty-src" data={bountyFC}>
+			<Source.GeoJSON id="bounty-src" data={groundMarkers(bountyFC, !!elevated)}>
 				<Layer.Symbol
 					id="bounty-icons"
-					visible={showBounty}
+					visible={!hideSymbols && (showBounty)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -2276,10 +2317,10 @@
 				/>
 			</Source.GeoJSON>
 
-			<Source.GeoJSON id="alpha-src" data={alphaFC}>
+			<Source.GeoJSON id="alpha-src" data={groundMarkers(alphaFC, !!elevated)}>
 				<Layer.Symbol
 					id="alpha-icons"
-					visible={showAlphaPals}
+					visible={!hideSymbols && (showAlphaPals)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -2288,10 +2329,10 @@
 				/>
 			</Source.GeoJSON>
 
-			<Source.GeoJSON id="predator-src" data={predatorFC}>
+			<Source.GeoJSON id="predator-src" data={groundMarkers(predatorFC, !!elevated)}>
 				<Layer.Symbol
 					id="predator-icons"
-					visible={showPredatorPals}
+					visible={!hideSymbols && (showPredatorPals)}
 					layout={{
 						'icon-image': ['get', 'icon'],
 						'icon-allow-overlap': true,
@@ -2301,10 +2342,10 @@
 			</Source.GeoJSON>
 
 			{#each mapLayerRenders as render (render.id)}
-				<Source.GeoJSON id="{render.id}-src" data={render.fc}>
+				<Source.GeoJSON id="{render.id}-src" data={groundMarkers(render.fc, !!elevated)}>
 					<Layer.Symbol
 						id="{render.id}-icons"
-						visible={render.visible}
+						visible={!hideSymbols && (render.visible)}
 						minzoom={render.minZoom}
 						layout={{
 							'icon-image': ['get', 'icon'],
@@ -2363,9 +2404,9 @@
 		<BenchOverlay {map} {area} />
 	{/if}
 
-	{#if hovered?.point}
+	{#if hovered && hoverPoint}
 		{@const entry = lookup(hovered.type, hovered.key)}
-		<div class="map-anchored-card" style="left: {hovered.point.x}px; top: {hovered.point.y}px;">
+		<div class="map-anchored-card" style="left: {hoverPoint.x}px; top: {hoverPoint.y}px;">
 			<MapTooltip type={hovered.type} data={entry?.data} guildName={entry?.guildName} />
 		</div>
 	{/if}
@@ -2423,6 +2464,12 @@
 		background-color: #000;
 	}
 
+	/* The game world has finite edges. Beyond the final tile MapLibre clears
+	   to transparent between the sky and the ocean. */
+	.sky-backdrop :global(.maplibregl-canvas) {
+		background: linear-gradient(#456f97, #8fa3b4 20%, #8fa3b4 38%, #395d77 63%, #10233c);
+	}
+
 	.map-anchored-card {
 		position: absolute;
 		z-index: 1000;
@@ -2451,7 +2498,13 @@
 	   capping the width to the viewport keeps the whole card reachable; the
 	   vertical anchor still tracks the feature. */
 	@media (max-width: 767px) {
-		.map-anchored-card {
+		/* The game world has finite edges. Beyond the final tile MapLibre clears
+	   to transparent between the sky and the ocean. */
+	.sky-backdrop :global(.maplibregl-canvas) {
+		background: linear-gradient(#456f97, #8fa3b4 20%, #8fa3b4 38%, #395d77 63%, #10233c);
+	}
+
+	.map-anchored-card {
 			left: 8px !important;
 			max-width: calc(100% - 16px);
 			transform: translateY(-50%);
@@ -2562,6 +2615,14 @@
 		.follow-chip {
 			max-width: calc(100% - 16px);
 		}
+	}
+
+	:global(.maplibregl-ctrl-markers .maplibregl-ctrl-icon-text) {
+		font: bold 22px/29px sans-serif;
+		color: #777;
+	}
+	:global(.maplibregl-ctrl-markers.is-active .maplibregl-ctrl-icon-text) {
+		color: #047857;
 	}
 
 	:global(.map-distance-blur) {

@@ -1,3 +1,4 @@
+import { addDaylight } from '../daylight';
 // Technique: MapLibre's "add a 3D model using three.js" example (shared GL
 // context, MercatorCoordinate placement).
 import * as THREE from 'three';
@@ -230,10 +231,7 @@ export function createStructureLayer(opts: { id: string }): StructureLayer {
 		side: THREE.DoubleSide
 	});
 
-	scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-	const dir = new THREE.DirectionalLight(0xffffff, 0.9);
-	dir.position.set(0.5, 1, 0.3);
-	scene.add(dir);
+	addDaylight(scene, 0.55);
 
 	function clearGroups() {
 		for (const g of groups) {

@@ -109,21 +109,47 @@ impl BaseBlueprint {
         Ok(())
     }
 
+    /// Refuses a payload that is visibly truncated: a layer the manifest claims whose
+    /// data some other part of the blueprint points at, yet is missing. A claimed layer
+    /// with nothing to carry is fine -- a base with no chests (a decorative build, a
+    /// ship) captured or imported as "full" legitimately has no item containers.
     pub fn check_manifest_consistency(&self) -> Result<(), CoreError> {
         if self.header.structure_count == 0 {
             return Ok(());
         }
         let manifest = &self.header.manifest;
         if manifest.container_contents && self.item_containers.is_empty() {
-            return Err(CoreError::Parse(
-                "manifest claims container contents but none are present".to_string(),
-            ));
+            let referenced = self
+                .structures
+                .iter()
+                .any(|s| !capture::module_target_container_ids(&s.properties).0.is_empty());
+            if referenced || !self.dynamic_items.is_empty() {
+                return Err(CoreError::Parse(
+                    "manifest claims container contents but none are present".to_string(),
+                ));
+            }
         }
-        if manifest.worker_pals && self.character_containers.is_empty() {
+        if (manifest.worker_pals || manifest.housed_pals)
+            && self.character_containers.is_empty()
+            && !self.characters.is_empty()
+        {
             return Err(CoreError::Parse(
                 "manifest claims worker pals but no character container is present".to_string(),
             ));
         }
         Ok(())
+    }
+
+    /// Narrows the manifest to the layers the payload actually carries, so a blueprint
+    /// assembled from a foreign export never advertises state it does not hold.
+    pub fn narrow_manifest_to_payload(&mut self) {
+        let manifest = &mut self.header.manifest;
+        if self.item_containers.is_empty() && self.dynamic_items.is_empty() {
+            manifest.container_contents = false;
+        }
+        if self.character_containers.is_empty() {
+            manifest.worker_pals = false;
+            manifest.housed_pals = false;
+        }
     }
 }

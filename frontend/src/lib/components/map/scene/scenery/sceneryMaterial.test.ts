@@ -140,3 +140,20 @@ describe('scenery opacity', () => {
 		expect(m.uniforms.uOpacity.value).toBe(1);
 	});
 });
+
+it('filters rock relief at distance and releases the texture with the material', () => {
+	const mat = createSceneryMaterial();
+	const texture = mat.uniforms.uRock.value as THREE.DataTexture;
+	expect(texture.image.width).toBe(128);
+	expect(texture.wrapS).toBe(THREE.RepeatWrapping);
+	expect(texture.wrapT).toBe(THREE.RepeatWrapping);
+	expect(texture.minFilter).toBe(THREE.LinearMipmapLinearFilter);
+	expect(texture.generateMipmaps).toBe(true);
+	const values = Array.from(texture.image.data as Uint8Array);
+	const average = values.reduce((sum, x) => sum + x, 0) / values.length;
+	expect(Math.abs(average / 255 - 0.5)).toBeLessThan(0.001);
+	let released = false;
+	texture.addEventListener('dispose', () => { released = true; });
+	mat.dispose();
+	expect(released).toBe(true);
+});

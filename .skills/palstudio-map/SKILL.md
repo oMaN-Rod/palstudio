@@ -23,6 +23,7 @@ lines); add new logic in the subfolders, not there.
 | `controls/` | `Map3dOptionsControl.svelte` (3D options **popup**), `Toggle3dControl`, `ToggleIconControl`, `RelicFilterControl`, `SaveMapControls` |
 | `panels/` | Layer panel, options panel, placement panel, save-map panel, hints |
 | `popups/` | Hover cards and click popups per entity (pal, boss, base, player, relic, fast travel, live actor…) |
+| `context/` | Right-click menu: `contextMenuModel.ts` (pure: target → entries, tested), `MapContextMenu.svelte` (positioned menu + submenus), `MapContextMenuHost.svelte` (actions: move base to guild via `move_base_to_guild`, clone/export/delete base, place or import a blueprint at the clicked point, player edit/select/delete, copy coords/ids). `Map.svelte` only emits a `MapContextTarget` (`onContextMenu`). |
 | `state/` | `mapOptions.svelte.ts` (persisted options), `saveMapActions.ts` (unlock fast travel, collect relics: these **write the save**) |
 | `style/` | MapLibre style, expressions, icon ids, colors, opacity |
 | `pip/` | Picture-in-picture minimap (desktop window + in-page) |
@@ -54,7 +55,9 @@ lines); add new logic in the subfolders, not there.
   hand-edit them.
 - Save-derived content (bases, players, pals, unlocked fast travel, collected
   relics) comes from `appState` once a save is loaded. Live positions come
-  from the Amity bridge (`liveActors`).
+  from the live-map feed (`liveActors`, fed by `LiveFrame`s that
+  `ps-server/src/signal/*_source.rs` build from a `GameData.json` file or a
+  server REST API). That feed is not the Amity bridge.
 
 ## Quality model (two independent axes + extras)
 
@@ -94,6 +97,11 @@ Culling plumbing:
   `movestart`/`moveend`.** Motion-resolution code that listens to move events
   must ignore events it caused itself (`Map.svelte` uses a `resizingCanvas`
   flag next to `cameraMoving`), or it gets stuck at low resolution.
+- **…and `resize()` also calls `stop()`, which cancels an active drag** (a drag
+  isn't a camera animation, so `_moving` is false). Never call
+  `map.setPixelRatio()` while a gesture may be running: use
+  `quality/quietPixelRatio.ts` (`setPixelRatioQuietly`), or at 75 %/50 %
+  motion resolution every pan needs two drags.
 - **No frame generation / reprojection.** It was tried (1×–5×) and removed:
   it wobbled and cost more than it saved. Use culling, image quality and
   motion resolution instead.

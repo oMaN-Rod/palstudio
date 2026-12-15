@@ -7,13 +7,15 @@
 	import { pixelToLngLat } from '$components/map/geo/mercator';
 	import { isWatchtower } from '$components/map/features/fastTravel';
 	import { PAL_SCALE_DEFAULT } from '$components/map/scene/pal/palSize';
-	import { MAP_OBJECT_SCALE_DEFAULT } from '$components/map/scene/objects/mapObjectSize';
+	import { MAP_OBJECT_SCALE_DEFAULT, MAP_OBJECT_WATCHTOWER_SCALE_DEFAULT } from '$components/map/scene/objects/mapObjectSize';
 	import { clampMapOpacity } from '$components/map/style/mapOpacity';
 	import RelicFilterControl from '$components/map/controls/RelicFilterControl.svelte';
 	import MapOptionsPanel from '$components/map/panels/MapOptionsPanel.svelte';
 	import { BottomSheet } from '$components/ui/sheet';
 	import type { SheetSnap } from '$components/ui/sheet/sheetSnap';
 	import PlacementPanel from '$components/map/panels/PlacementPanel.svelte';
+	import MapContextMenuHost from '$components/map/context/MapContextMenuHost.svelte';
+	import type { MapContextTarget } from '$components/map/context/contextMenuModel';
 	import { mapOptionsState } from '$components/map/state/mapOptions.svelte';
 	import {
 		areaFastTravelGuids,
@@ -122,6 +124,7 @@ import { bosses } from '$lib/data/bosses.svelte';
 	}
 
 	let selectedPlayerUid = $state('');
+	let contextTarget = $state<MapContextTarget | null>(null);
 	let map: maplibregl.Map | undefined = $state(undefined);
 
 	let MapComponent = $state<typeof import('$components/map/Map.svelte').default | undefined>(
@@ -564,12 +567,29 @@ import { bosses } from '$lib/data/bosses.svelte';
 			label: (summary as GuildSummary).name
 		}))
 	);
-	const playerOptions = $derived(
-		Object.values(appState.players ?? {}).map((player) => ({
+	// Summaries, not `appState.players`: that map only holds lazily loaded players, so
+	// on a fresh save it is empty and the picker had nothing to offer. Members of the
+	// chosen guild come first; with none known, every player stays pickable.
+	const playerOptions = $derived.by(() => {
+		const all = Object.values(appState.playerSummaries ?? {});
+		const guildId = placementState.targetGuild;
+		const members = guildId ? all.filter((p) => p.guild_id === guildId) : [];
+		return (members.length > 0 ? members : all).map((player) => ({
 			value: player.uid,
-			label: player.nickname
-		}))
-	);
+			label: player.nickname || player.uid
+		}));
+	});
+
+	// The owner must belong to the target guild: picking a guild pre-selects its admin.
+	$effect(() => {
+		if (!placementState.active || !placementState.targetGuild) return;
+		if (playerOptions.some((o) => o.value === placementState.targetPlayer)) return;
+		const admin = appState.guildSummaries?.[placementState.targetGuild]?.admin_player_uid;
+		placementState.targetPlayer =
+			admin && playerOptions.some((o) => o.value === admin)
+				? admin
+				: (playerOptions[0]?.value ?? '');
+	});
 
 	$effect(() => {
 		let panToLoc: { x: number; y: number; radius: number } = { x: 0, y: 0, radius: 3500 };
@@ -578,10 +598,13 @@ import { bosses } from '$lib/data/bosses.svelte';
 				.requestGeometry(placementState.handle)
 				.then((res) => {
 					placementState.geometry = res.structures;
-					placementState.setAnchor(res.origin);
+					// "Place here" keeps the source's height and facing; only x/y move.
+					const at = placementState.requestedAt;
+					const anchor = at ? { ...res.origin, x: at.x, y: at.y } : res.origin;
+					placementState.setAnchor(anchor);
 					panToLoc = {
-						x: res.origin.x,
-						y: res.origin.y,
+						x: anchor.x,
+						y: anchor.y,
 						radius: placementState.header?.footprint_radius ?? 3500
 					};
 				})
@@ -807,7 +830,7 @@ import { bosses } from '$lib/data/bosses.svelte';
 				palHeight={mapOptions.palHeight ?? 0}
 				{mapOpacity}
 				fastTravelSize={mapOptions.fastTravelSize ?? MAP_OBJECT_SCALE_DEFAULT}
-				watchtowerSize={mapOptions.watchtowerSize ?? MAP_OBJECT_SCALE_DEFAULT}
+				watchtowerSize={mapOptions.watchtowerSize ?? MAP_OBJECT_WATCHTOWER_SCALE_DEFAULT}
 				relicSize={mapOptions.relicSize ?? MAP_OBJECT_SCALE_DEFAULT}
 				structureTypes={mapOptions.structureTypes ?? {}}
 				renderMode={mapOptions.structureRenderMode ?? 'detailed'}
@@ -822,6 +845,7 @@ import { bosses } from '$lib/data/bosses.svelte';
 				onEditBase={saveLoaded ? handleEditBase : undefined}
 				onExportBase={saveLoaded ? handleExportBlueprint : undefined}
 				onDeleteBase={saveLoaded ? handleDeleteBase : undefined}
+				onContextMenu={pipMode ? undefined : (target: MapContextTarget) => (contextTarget = target)}
 				onToggleFastTravel={saveLoaded ? handleToggleFastTravel : undefined}
 				onToggleRelic={saveLoaded ? handleToggleRelic : undefined}
 				onTogglePalAutoFollow={() => (mapOptions.palAutoFollow = !mapOptions.palAutoFollow)}
@@ -846,6 +870,19 @@ import { bosses } from '$lib/data/bosses.svelte';
 				icon="tabler:map"
 				iconSize={24}
 				loadingComplete={mapReady}
+			/>
+		{/if}
+
+		{#if !pipMode}
+			<MapContextMenuHost
+				target={contextTarget}
+				{saveLoaded}
+				onClose={() => (contextTarget = null)}
+				onFocus={(world) => panTo(world.x, world.y, 6)}
+				onEditBase={handleEditBase}
+				onExportBase={handleExportBlueprint}
+				onDeleteBase={handleDeleteBase}
+				onPlayerSelected={(player) => (selectedPlayerUid = player.uid)}
 			/>
 		{/if}
 

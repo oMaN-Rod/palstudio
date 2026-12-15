@@ -20,8 +20,10 @@ class Placement {
 	overrideWarnings = $state(false);
 	findings = $state<BlueprintFinding[]>([]);
 	hasBlocking = $state(false);
+	/** Where the map's "place here" asked the ghost to land; applied once geometry loads. */
+	requestedAt = $state<{ x: number; y: number } | null>(null);
 
-	enter(handle: string, header: BlueprintHeader): void {
+	enter(handle: string, header: BlueprintHeader, at?: { x: number; y: number }): void {
 		this.active = true;
 		this.handle = handle;
 		this.header = header;
@@ -32,6 +34,7 @@ class Placement {
 		this.overrideWarnings = false;
 		this.findings = [];
 		this.hasBlocking = false;
+		this.requestedAt = at ?? null;
 	}
 
 	setAnchor(anchor: PlacementAnchor): void {
@@ -67,6 +70,7 @@ class Placement {
 		this.geometry = [];
 		this.findings = [];
 		this.hasBlocking = false;
+		this.requestedAt = null;
 	}
 }
 

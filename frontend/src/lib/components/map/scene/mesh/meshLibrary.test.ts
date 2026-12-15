@@ -435,6 +435,7 @@ describe('configureTexturedMaterial', () => {
 		const material = new THREE.MeshStandardMaterial({ map });
 		configureTexturedMaterial(material);
 		expect(material.emissiveMap).toBe(map);
+		expect(map.anisotropy).toBe(4);
 		expect(material.emissiveIntensity).toBeCloseTo(0.25, 6);
 		expect(material.emissive.getHex()).toBe(0xffffff);
 	});

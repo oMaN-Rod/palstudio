@@ -39,8 +39,22 @@ export const BENCH_STOPS: BenchStop[] = [
 	{ name: 'overview', worldX: 0, worldY: 0, zoom: 1.5, pitch: 0, bearing: 0 },
 	{ name: 'mountain', worldX: -328310, worldY: 150504, zoom: 4, pitch: 72.5, bearing: 0 },
 	{ name: 'horizon', worldX: -328310, worldY: 150504, zoom: 3, pitch: 80, bearing: 0 },
+	{ name: 'sunreach', worldX: -790000, worldY: -36026, zoom: 4, pitch: 72, bearing: 0 },
 	{ name: 'ground', worldX: -328310, worldY: 150504, zoom: 9, pitch: 80, bearing: 0 }
 ];
+
+// Use actual World Tree coordinates. Projecting the mainland tour into this
+// smaller world puts every stop outside the extent and benchmarks the edge.
+const TREE_STOPS: BenchStop[] = [
+	{ name: 'island', worldX: 518250, worldY: -647298.5, zoom: 2, pitch: 0, bearing: 0 },
+	{ name: 'platforms', worldX: 564135, worldY: -574054.25, zoom: 3, pitch: 72, bearing: 0 },
+	{ name: 'watchtower', worldX: 564135, worldY: -574054.25, zoom: 5, pitch: 55, bearing: 0 },
+	{ name: 'snow', worldX: 621794.3, worldY: -757914.56, zoom: 4, pitch: 55, bearing: 20 }
+];
+
+export function benchStops(area: MapArea): BenchStop[] {
+	return area === 'Tree' ? TREE_STOPS : BENCH_STOPS;
+}
 
 export function benchStopCenter(stop: BenchStop, area: MapArea): [number, number] {
 	const [px, py] = worldToPixel(stop.worldX, stop.worldY, area);

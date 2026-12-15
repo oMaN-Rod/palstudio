@@ -1,3 +1,4 @@
+import { addDaylight } from '../daylight';
 // With at most ~90 spawns map-wide and every model distinct, this places one
 // Object3D per spawn rather than instancing -- there is nothing to instance.
 import * as THREE from 'three';
@@ -152,17 +153,7 @@ export function createPalLayer(opts: { id: string }): PalLayer {
 	};
 	let rebuildQueued = false;
 
-	scene.add(new THREE.AmbientLight(0xffffff, 2.2));
-	const hemi = new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.2);
-	// HemisphereLight has no direction property; three takes its sky/ground blend
-	// axis from position, which defaults to (0,1,0). Up is +z here, so the default
-	// would blend sideways across the map plane instead of over a Pal's top.
-	hemi.position.set(0, 0, 1);
-	scene.add(hemi);
-	const dir = new THREE.DirectionalLight(0xffffff, 1.4);
-	// Up is +z in mercator, so the key light leads with z to arrive overhead.
-	dir.position.set(0.3, -0.5, 1);
-	scene.add(dir);
+	addDaylight(scene);
 
 	function clearGroups() {
 		for (const g of groups) scene.remove(g);

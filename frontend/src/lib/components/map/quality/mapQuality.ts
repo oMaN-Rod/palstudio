@@ -241,5 +241,7 @@ export function distanceBlurBand(
 	const blurPx = QUALITY_PRESETS[tier].blurPx;
 	if (blurPx <= 0 || pitchDegrees <= 25) return null;
 	const t = Math.min(1, (pitchDegrees - 25) / 50);
-	return { coverage: 0.18 + 0.27 * t, blurPx: blurPx * (0.5 + 0.5 * t) };
+	// Smoothstep removes the visible half-strength jump at the pitch threshold.
+	const fade = t * t * (3 - 2 * t);
+	return { coverage: 0.18 + 0.27 * fade, blurPx: blurPx * fade };
 }

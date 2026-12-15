@@ -102,6 +102,7 @@ pub fn import(bytes: &[u8], name: &str) -> Result<PstImport, CoreError> {
 
     reconcile::reconcile(&mut blueprint, source_structure_count, &mut findings);
     scrub::scrub_blueprint(&mut blueprint);
+    blueprint.narrow_manifest_to_payload();
 
     Ok(PstImport { blueprint, findings })
 }

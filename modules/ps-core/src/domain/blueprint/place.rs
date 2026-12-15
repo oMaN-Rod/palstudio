@@ -399,7 +399,7 @@ fn work_raw_mut(value: &mut StructValue) -> Option<&mut PalWork> {
 }
 
 /// Points every slot of a `CharacterContainerSaveData` entry at the placing player; capture scrubbed them to nil.
-fn set_container_slot_owners(entry: &mut MapEntry, owner_player_uid: Uuid) {
+pub(crate) fn set_container_slot_owners(entry: &mut MapEntry, owner_player_uid: Uuid) {
     let Some(value_props) = props::struct_props_mut(&mut entry.value) else {
         return;
     };

@@ -17,6 +17,7 @@ see root `AGENTS.md`).
 | File | Contents |
 |---|---|
 | [overview.md](overview.md) | System map: crates, request flow, UI transports, plugins, signal/amity, build & CI. |
+| [map-rendering-2026-12-15.md](map-rendering-2026-12-15.md) | Sunreach icon projection, scenery detail selection, lighting and verification. |
 | [save-files.md](save-files.md) | The `.sav` pipeline: PlM/Oodle, uesave, sessions & caches, write path, wasm path, pitfalls. |
 | [networking.md](networking.md) | Network policy stack: listen modes, allowlists, HTTPS, Funnel, tiers, install tooling. |
 | [networking-audit-2026-11-05.md](networking-audit-2026-11-05.md) | Dated audit of the networking work (then on `v1.5.x-install-networking`): findings, severity, fix status. |
