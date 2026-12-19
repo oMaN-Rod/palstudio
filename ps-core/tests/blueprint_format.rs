@@ -141,6 +141,112 @@ fn the_header_round_trips_through_json() {
 }
 
 #[test]
+fn blueprint_round_trips_convert_item_tails() {
+    use ps_core::domain::blueprint::{transform, BlueprintStructure};
+    use ps_core::ue::games::palworld::{
+        PalMapConcreteModel, PalMapConcreteModelVariant, PalMapObjectConvertItemModel,
+    };
+    use ps_core::ue::FGuid;
+
+    let mut blueprint = empty_blueprint();
+    blueprint.header.structure_count = 2;
+    for extra_bytes in [vec![], (0..42).collect()] {
+        let model = PalMapConcreteModel {
+            instance_id: FGuid::nil(),
+            model_instance_id: FGuid::nil(),
+            concrete_model_type: "PalMapObjectConvertItemModel".to_string(),
+            model_data: PalMapConcreteModelVariant::ConvertItem(PalMapObjectConvertItemModel {
+                leading_bytes: [0; 4],
+                current_recipe_id: "None".to_string(),
+                requested_product_num: 0,
+                remain_product_num: 0,
+                work_speed_additional_rate: 1.0,
+                trailing_bytes: [0; 8],
+                extra_bytes,
+            }),
+        };
+        let mut concrete = Properties::default();
+        concrete.insert(
+            "RawData",
+            Property::Struct(StructValue::Game(PalStruct::MapConcreteModel(Box::new(
+                model,
+            )))),
+        );
+        let mut properties = Properties::default();
+        properties.insert(
+            "ConcreteModel",
+            Property::Struct(StructValue::Struct(concrete)),
+        );
+        blueprint.structures.push(BlueprintStructure {
+            map_object_id: "BlastFurnace".to_string(),
+            relative_transform: PalTransform {
+                rotation: transform::yaw_quat(0.0),
+                translation: Vector {
+                    x: Double(0.0),
+                    y: Double(0.0),
+                    z: Double(0.0),
+                },
+                scale: Vector {
+                    x: Double(1.0),
+                    y: Double(1.0),
+                    z: Double(1.0),
+                },
+            },
+            properties,
+        });
+    }
+
+    let binary = gvas::from_psbp_bytes(&gvas::to_psbp_bytes(&blueprint).unwrap()).unwrap();
+    let json = gvas::from_json(&gvas::to_json(&blueprint).unwrap()).unwrap();
+    for restored in [binary, json] {
+        assert_eq!(restored.structures.len(), blueprint.structures.len());
+        for (actual, expected) in restored.structures.iter().zip(&blueprint.structures) {
+            assert_eq!(
+                nested_raw_data(&actual.properties, "ConcreteModel"),
+                nested_raw_data(&expected.properties, "ConcreteModel"),
+            );
+        }
+    }
+}
+
+#[test]
+fn blueprint_round_trips_item_container_tails() {
+    use ps_core::ue::games::palworld::{PalItemContainer, PalItemContainerPermission};
+
+    let mut blueprint = empty_blueprint();
+    for len in [8, 13] {
+        let mut key = Properties::default();
+        key.insert(
+            "ID",
+            ps_core::props::guid_property(uuid::Uuid::from_u128(len)),
+        );
+        let mut value = Properties::default();
+        value.insert(
+            "RawData",
+            Property::Struct(StructValue::Game(PalStruct::ItemContainer(
+                PalItemContainer {
+                    permission: PalItemContainerPermission {
+                        type_a: vec![1],
+                        type_b: vec![2],
+                        item_static_ids: vec!["Wood".to_string()],
+                    },
+                    trailing_unparsed_data: Some((0..len as u8).collect()),
+                },
+            ))),
+        );
+        blueprint.item_containers.push(MapEntry {
+            key: Property::Struct(StructValue::Struct(key)),
+            value: Property::Struct(StructValue::Struct(value)),
+        });
+    }
+
+    let binary = gvas::from_psbp_bytes(&gvas::to_psbp_bytes(&blueprint).unwrap()).unwrap();
+    let json = gvas::from_json(&gvas::to_json(&blueprint).unwrap()).unwrap();
+    assert_eq!(binary.item_containers, blueprint.item_containers);
+    assert_eq!(json.item_containers, blueprint.item_containers);
+}
+
+#[test]
 fn a_newer_schema_version_is_refused() {
     let mut blueprint = empty_blueprint();
     blueprint.header.schema_version = SCHEMA_VERSION + 1;

@@ -32,7 +32,7 @@ ps-core = { path = "ps-core", default-features = false }
 ps-db = { path = "ps-db", default-features = false }
 ps-lua-sys = { path = "ps-lua-sys" }
 ps-plugin = { path = "ps-plugin" }
-uesave = { git = "https://github.com/oMaN-Rod/uesave-rs.git", rev = "75f9c2405725ec417448791b04939d819ad0d286", default-features = false }
+uesave = { git = "https://github.com/oMaN-Rod/uesave-rs.git", rev = "d8fc8a33c7022b1382122dbd6248241149dcf512", default-features = false }
 axum = { version = "0.8", features = ["ws", "multipart"] }
 tokio = { version = "1", features = ["full"] }
 tokio-util = "0.7"
