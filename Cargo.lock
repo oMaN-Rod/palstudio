@@ -7323,7 +7323,7 @@ dependencies = [
 [[package]]
 name = "uesave"
 version = "0.7.1"
-source = "git+https://github.com/oMaN-Rod/uesave-rs.git?rev=d8fc8a33c7022b1382122dbd6248241149dcf512#d8fc8a33c7022b1382122dbd6248241149dcf512"
+source = "git+https://github.com/oMaN-Rod/uesave-rs.git?rev=a2b6951d7af4a6e432428d68eaccb68c57de223a#a2b6951d7af4a6e432428d68eaccb68c57de223a"
 dependencies = [
  "bitflags 2.13.0",
  "byteorder",
