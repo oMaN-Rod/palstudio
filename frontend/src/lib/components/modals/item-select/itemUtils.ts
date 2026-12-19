@@ -1,9 +1,9 @@
 import { ASSET_DATA_PATH } from '$lib/constants';
 import { itemsData } from '$lib/data/items.svelte';
 import { palsData } from '$lib/data/pals.svelte';
-import { ItemTypeA, Rarity, type Item } from '$types';
+import { ItemTypeA, Rarity, type Item, type SelectOption } from '$types';
 import { staticIcons } from '$types/icons';
-import { assetLoader } from '$utils';
+import { assetLoader, exactCharacterId } from '$utils';
 
 export function getItemIcon(staticId: string): string | undefined {
 	if (!staticId) return;
@@ -60,6 +60,26 @@ export function getPalIcon(palId: string): string {
 	if (!palId) return staticIcons.unknownIcon;
 	const palData = palsData.getByKey(palId);
 	return assetLoader.loadMenuImage(palId, palData?.is_pal ?? true);
+}
+
+export function eggPalOptions(
+	characterIds: string[] | undefined,
+	currentId: string
+): SelectOption[] {
+	const option = (id: string, exact: string | null) => {
+		const species = id.replace(/^BOSS_/i, '');
+		const name = (palsData.getByKey(id) ?? palsData.getByKey(species))?.localized_name || species;
+		return { label: id !== species && !exact ? `${name} (Alpha)` : name, value: id };
+	};
+	if (!characterIds) {
+		return currentId ? [option(currentId, exactCharacterId(currentId))] : [];
+	}
+	return characterIds
+		.map((id) => {
+			const exact = exactCharacterId(id);
+			return option(exact ? `BOSS_${exact}` : id, exact);
+		})
+		.sort((a, b) => a.label.localeCompare(b.label));
 }
 
 export function isSelectableItem(item: Item): boolean {

@@ -23,7 +23,13 @@ import { palsData } from '$lib/data/pals.svelte';
 	import { focusModal } from '$utils/modalUtils';
 	import { onMount } from 'svelte';
 	import EggConfigSection from './EggConfigSection.svelte';
-	import { getItemIcon, getItemTier, getBackgroundColor, isSelectableItem } from './itemUtils';
+	import {
+		eggPalOptions,
+		getItemIcon,
+		getItemTier,
+		getBackgroundColor,
+		isSelectableItem
+	} from './itemUtils';
 
 	let {
 		title = '',
@@ -61,32 +67,12 @@ import { palsData } from '$lib/data/pals.svelte';
 			? eggConfig.character_id
 			: eggConfig.character_id.replace('BOSS_', '')
 	);
-	const palOptions: SelectOption[] = $derived.by(() => {
-		const item = itemsData.getByKey(itemId);
-		if (!item || !item.details.dynamic?.character_ids) {
-			if (!selectedPalKey) return [];
-			const palData = palsData.getByKey(selectedPalKey);
-			return [
-				{
-					label: palData?.localized_name || selectedPalKey,
-					value: selectedPalKey
-				}
-			];
-		}
-
-		return item.details.dynamic.character_ids
-			.map((charId) => {
-				const palInfo = palsData.getByKey(charId) ?? palsData.getByKey(charId.replace('BOSS_', ''));
-				const label = charId.includes('BOSS_')
-					? `${palInfo?.localized_name} (Alpha)`
-					: palInfo?.localized_name || charId.replace('BOSS_', '');
-				return {
-					label: label,
-					value: charId
-				};
-			})
-			.sort((a, b) => a.label.localeCompare(b.label));
-	});
+	const palOptions: SelectOption[] = $derived(
+		eggPalOptions(
+			itemsData.getByKey(itemId)?.details.dynamic?.character_ids,
+			eggConfig.character_id
+		)
+	);
 
 	const itemData = $derived(itemsData.getByKey(itemId));
 	const isEgg = $derived(itemData?.details.dynamic?.type === 'egg');
