@@ -31,6 +31,7 @@
 	import { LabResearchControls } from '$components/guilds';
 	import * as m from '$i18n/messages';
 	import { c, p } from '$lib/utils/commonTranslations';
+	import { copyItemToSlot } from '$utils/item-slots';
 
 	import GuildBasePager from './components/GuildBasePager.svelte';
 	import GuildHeader from './components/GuildHeader.svelte';
@@ -536,12 +537,7 @@
 
 	function pasteItem(slot: ItemContainerSlot) {
 		if (appState.clipboardItem) {
-			slot.static_id = appState.clipboardItem.static_id;
-			slot.count = appState.clipboardItem.count;
-			slot.dynamic_item = appState.clipboardItem.dynamic_item;
-			if (slot.dynamic_item) {
-				slot.dynamic_item.local_id = '00000000-0000-0000-0000-000000000000';
-			}
+			copyItemToSlot(appState.clipboardItem, slot);
 		} else {
 			clearItem(slot);
 		}

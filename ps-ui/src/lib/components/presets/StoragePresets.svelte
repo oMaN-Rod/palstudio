@@ -10,6 +10,7 @@
 	import { ItemSelectModal, NumberInputModal } from '$components/modals';
 	import * as m from '$i18n/messages';
 	import { c } from '$utils/commonTranslations';
+	import { copyItemToSlot } from '$utils/item-slots';
 
 	let { container, onUpdate }:{
 		container: ItemContainer & { slots: ItemContainerSlot[] };
@@ -55,18 +56,9 @@
 
 		const updatedSlots = container.slots.map((slot: ItemContainerSlot, idx: number) => {
 			if (idx < allPresetSlots.length) {
-				const presetSlot = allPresetSlots[idx];
-				let dynamic_item = undefined;
-				if (presetSlot.dynamic_item) {
-					dynamic_item = deepCopy(presetSlot.dynamic_item);
-					dynamic_item.local_id = '00000000-0000-0000-0000-000000000000';
-				}
-				return {
-					...slot,
-					static_id: presetSlot.static_id,
-					count: presetSlot.count,
-					dynamic_item
-				};
+				const targetSlot = { ...slot };
+				copyItemToSlot(allPresetSlots[idx], targetSlot);
+				return targetSlot;
 			}
 			return { ...slot, static_id: 'None', count: 0, dynamic_item: undefined };
 		});
@@ -97,15 +89,7 @@
 		for (const presetSlot of allPresetSlots) {
 			if (emptyIdx >= emptySlots.length) break;
 
-			const targetSlot = emptySlots[emptyIdx];
-			targetSlot.static_id = presetSlot.static_id;
-			targetSlot.count = presetSlot.count;
-			if (presetSlot.dynamic_item) {
-				targetSlot.dynamic_item = deepCopy(presetSlot.dynamic_item);
-				targetSlot.dynamic_item.local_id = '00000000-0000-0000-0000-000000000000';
-			} else {
-				targetSlot.dynamic_item = undefined;
-			}
+			copyItemToSlot(presetSlot, emptySlots[emptyIdx]);
 			emptyIdx++;
 		}
 

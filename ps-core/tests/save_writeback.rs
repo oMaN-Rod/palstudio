@@ -291,11 +291,8 @@ fn update_players_weapon_durability_round_trips() {
     assert_eq!(item_after.static_id.as_deref(), Some("SFBow_5"));
 }
 
-/// Removing a dynamic item leaves the slot's `local_id_in_created_world` dangling,
-/// deliberately, for save-file byte fidelity; `read_item_container` treats a dangling
-/// `local_id` as "slot gone", so the slot vanishes on the next read.
 #[test]
-fn update_players_removing_a_dynamic_item_leaves_the_slot_dangling_on_next_read() {
+fn update_players_replacing_a_dynamic_item_keeps_the_plain_slot_on_next_read() {
     let mut session = common::load_fixture_session("world1");
     let data = game_data();
     let player_id: Uuid = WORLD1_PLAYER_O.parse().unwrap();
@@ -310,7 +307,12 @@ fn update_players_removing_a_dynamic_item_leaves_the_slot_dangling_on_next_read(
         .as_mut()
         .expect("armor container loads");
     assert_eq!(armor_container.slots.len(), 6);
-    armor_container.slots[0].dynamic_item = None;
+    let slot = &mut armor_container.slots[0];
+    assert!(slot.dynamic_item.is_some());
+    let slot_index = slot.slot_index;
+    slot.static_id = Some("Wood".to_string());
+    slot.count = 5;
+    slot.dynamic_item = None;
     let mut modified = OrderedMap::new();
     modified.insert(player_id, dto);
     player::update_players(&mut session, &data, &modified, &null_progress()).unwrap();
@@ -319,13 +321,16 @@ fn update_players_removing_a_dynamic_item_leaves_the_slot_dangling_on_next_read(
         .unwrap()
         .unwrap();
     let armor_after = reread.player_equipment_armor_container.unwrap();
-    assert_eq!(
-        armor_after.slots.len(),
-        5,
-        "the slot whose dynamic item was removed must vanish on the next \
-         read (dangling local_id -> read_item_container drops it), not \
-         survive as a bare slot with dynamic_item: None"
-    );
+    assert_eq!(armor_after.slots.len(), 6);
+    let slot = armor_after
+        .slots
+        .iter()
+        .find(|slot| slot.slot_index == slot_index)
+        .unwrap();
+    assert_eq!(slot.static_id.as_deref(), Some("Wood"));
+    assert_eq!(slot.count, 5);
+    assert_eq!(slot.local_id, Some(Uuid::nil()));
+    assert!(slot.dynamic_item.is_none());
 }
 
 /// world1's player `8C2F1930` has no `RelicObtainForInstanceFlag` key at all, a
