@@ -9,23 +9,23 @@
   },
   "Main_BuildHatchingMachine": {
     "localized_name": "Pal Yumurtası",
-    "description": "Pal'ların yumurtadan çıktığı bilinmektedir. Yumurtalar adanın her yerinde bulunabilir, bu yüzden keşfederken çevreni dikkatlice gözlemlediğinden emin ol. Yumurtalardan Pal yetiştirerek çeşitli türlerle tanışabilirsin. Sonunda, kendi Pal'ını aradığın gün gelecektir. ÖncelikleKuluçka Makinesiteknolojisinin kilidini aç ve üssüne kur. Kuluçka Makinesi Yumurtayı yerleştirdikten sonra, yumurtanın çatlaması için bir süre beklemen gerekecektir."
+    "description": "Pal'ların yumurtadan çıktığı bilinmektedir. Yumurtalar adanın her yerinde bulunabilir, bu yüzden keşfederken çevreni dikkatlice gözlemlediğinden emin ol. Yumurtalardan Pal yetiştirerek çeşitli türlerle tanışabilirsin. Sonunda, kendi Pal'ını aradığın gün gelecektir. Öncelikle Kuluçka Makinesi teknolojisinin kilidini aç ve üssüne kur. Yumurtayı Kuluçka Makinesi içine yerleştirdikten sonra, yumurtanın çatlaması için bir süre beklemen gerekecektir."
   },
   "Main_BuildPalBox": {
     "localized_name": "Başlangıç Üssü",
-    "description": "<keyGuideIcon id=|OpenConstructionMenu| iconScale=|0.7|/>ile inşa menüsünü aç vePal Kutusuöğesini büyük bir arazi parçasına yerleştir. Bu senin ve Pal'ın ilk üssü olacak ve eğer onu seferinin başlangıç noktası olarak hazırlarsan, sonunda kuleye doğru yola çıktığında sana çok yardımcı olacaktır. Konumu dikkatlice seç."
+    "description": "<keyGuideIcon id=|OpenConstructionMenu| iconScale=|0.7|/> ile inşa menüsünü aç ve Pal Kutusu öğesini büyük bir arazi parçasına yerleştir. Bu senin ve Pal'ın ilk üssü olacak ve eğer onu seferinin başlangıç noktası olarak hazırlarsan, sonunda kuleye doğru yola çıktığında sana çok yardımcı olacaktır. Konumu dikkatlice seç."
   },
   "Main_BuildWorkBench_Old": {
     "localized_name": "Çalışmanın başlangıç noktası",
-    "description": "Malzemeler sadece kaynaklardır. Bir çalışma tezgahı inşa ederek, daha karmaşık şeyler yaratma gücüne sahip olacaksın. İnşa menüsünü aç,İlkel Tezgâhöğesini seç ve bir inşaat alanı seç. İlk tesisini kendi ellerinle inşa et."
+    "description": "Malzemeler sadece kaynaklardır. Bir çalışma tezgahı inşa ederek, daha karmaşık şeyler yaratma gücüne sahip olacaksın. İnşa menüsünü aç, İlkel Tezgâh öğesini seç ve bir inşaat alanı seç. İlk tesisini kendi ellerinle inşa et."
   },
   "Main_BuildWorkbench": {
     "localized_name": "Eşya Üretim Tezgahı Kurulumu",
     "description": "Odun Temini ve Çalışma Tezgâhının Kurulumu: Bu ada; odun, taş gibi çeşitli kaynaklar açısından oldukça zengindir. Sınırlı malzemeleri dikkatli kullanarak uzun vadeli bir araştırma yürütmek için bunu değerlendirmemek olmaz. Önce odunla başlayalım. Yerde bulduğun parçaları topla ya da yakınlardaki ağaçlara saldırarak odun elde et. Ardından yeterli alanı ve güvenliği sağlayabileceğin bir arazi bulduğunda, çalışma tezgâhını kurmak için bir yer belirle ve oraya yerleştir."
   },
   "Main_Capture30Pal": {
-    "localized_name": "Herhangi bir Pal'dan 30 tane yakala",
-    "description": "Bu cihaz Pal Ansiklopedisi adı verilen, Pal'lar hakkında bilgi toplayan bir işleve sahiptir ve, her Pal türü için 12 Pal'a kadar veri depolayabilir. Birçok Pal yakalayarak ek deneyim puanı kazanabilirsin. İlk olarak 30 Pal yakala. Çeşitli yeteneklere sahip yoldaşların varsa, güçlü bir düşmanla karşılaştığında sana kesinlikle yardımcı olacaklardır."
+    "localized_name": "İstediğin türden 30 Pal yakala.",
+    "description": "Bu terminalde, Pal'lar hakkında bilgi toplayan Pal Ansiklopedisi adlı bir işlev bulunur. Her Pal türü için en fazla 12 Pal'a ait veri depolanabilir. Çok sayıda Pal yakalayarak ek deneyim puanı kazanabilirsin. Öncelikle 30 Pal yakala. Farklı yeteneklere sahip yoldaşların olduğunda, güçlü düşmanlarla karşılaştığında mutlaka sana yardımcı olacaklardır."
   },
   "Main_CaptureDeerGround": {
     "localized_name": "Yaban Hayatını Koruma Alanı",
@@ -33,23 +33,23 @@
   },
   "Main_CapturePal": {
     "localized_name": "İlk Pal",
-    "description": "Pal Küresi'i Pal'lara fırlatarak onları yakalayabilirsin. İlk Pal'ı yakala ve hayatına dokun. Pal'ları zayıflatmak başarı oranını artıracaktır."
+    "description": "Pal Küresi'ni Pal'lara fırlatarak onları yakalayabilirsin. İlk Pal'ı yakala ve hayatına dokun. Pal'ları zayıflatmak başarı oranını artıracaktır."
   },
   "Main_CaptureSheepBall": {
     "localized_name": "En Zayıf Pal",
-    "description": "SheepBallKullanımı: SheepBallsavaş gücü düşüktür ve kolayca yakalanabilirler ancak elleri beceriklidir; normalde insanların yapması gereken çeşitli el işlerinde yardımcı olurlar. Üssü büyütmek için ilk yoldaşlar olarak oldukça güvenilir olacaklardır. AyrıcaYünveyaLamball Etigibi yaşam için gerekli malzemeleri de onlardan elde edebilirsiniz. Öncelikle bu Paldan birkaç tane yakalamak, üssün genişlemesini daha sorunsuz hale getirecektir."
+    "description": "SheepBall kullanımı: SheepBall savaşta pek güçlü değildir ve kolayca yakalanabilir. Ancak ellerini ustalıkla kullanır ve normalde insanların yapması gereken çeşitli el işlerinde onlara yardımcı olur. Üssünü büyütürken ilk yoldaşların olarak onlara güvenebilirsin. Ayrıca Yün ve Lamball Eti gibi günlük yaşamda ihtiyaç duyacağın malzemeleri de elde edebilirsin. Öncelikle bu Pal'dan birkaç tane yakalarsan üssünü genişletmen çok daha kolay olacaktır."
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "En Zayıf Pal",
-    "description": "Palpagos Adası, en güçlü olanın hayatta kaldığı bir dünyadır. SheepBall, besin zincirinin en altında bulunan Pal’lardır ve çok kolay bir şekilde yakalanabilirler. Ancak, senin için çeşitli görevleri yerine getirmek için el becerilerini kullanacaklardır. İlk olarak 5 taneSheepBallyakalamayı dene. Üssünü genişletmek için ilk yoldaşların olarak yeterince güvenilir olmalılar. Ayrıca,YünveLamball Etigibi yaşam için gerekli malzemeleriSheepBall'den elde edebilirsin. Bu zorlu dünyada hayatta kalmak için, elinden gelen her şeyi kullanman önemlidir."
+    "description": "Palpagos Adası, güçlü olanın zayıf olanı avladığı bir dünyadır. SheepBall, besin zincirinin en alt basamağında yer alan bir Pal'dır ve kolayca yakalanabilir. Ancak hünerli elleri sayesinde senin yerine pek çok işi yapabilirler. Öncelikle 5 adet SheepBall yakalamayı dene. Üssünü büyütürken ilk yoldaşların olarak onlara güvenebilirsin. Ayrıca SheepBall yakalayarak Yün ve Lamball Eti gibi günlük yaşamda ihtiyaç duyacağın malzemeleri de elde edebilirsin. Bu zorlu dünyada hayatta kalabilmek için kullanılabilecek her şeyden yararlanmayı bilmek önemlidir."
   },
   "Main_CatchPal": {
-    "localized_name": "Pal'ın Lütfu",
-    "description": "Pal KüresiÜretimi ve Pal Yakalama: Muhtemelen fark etmişsindir ama bu adada çok sayıda bilinmeyen canlı yaşıyor. |Pal| olarak adlandırılan bu varlıkların, kendilerine özgü zengin ekolojik özelliklere ve yüksek zekaya sahip oldukları, araştırma faaliyetlerimizde bize büyük ölçüde yardımcı olabilecekleri anlaşıldı. Pallar, |Pal Küresi| adı verilen bir araç kullanılarak yakalanabilir. Hangi prensiple çalıştığı bilinmiyor ama... yakalanan Pallar, temel olarak insanlara itaatkar varlıklar haline gelir. Pal KüresiMenüden Teknoloji ekranını açıpüretim yöntemini kontrol ettikten sonra, materyal olarak gerekenPaldiyum Kırığıcevherini elde et. Bu mavi parlayan gizemli cevherler, genellikle su kenarlarında oluşuyor gibi görünüyor. ardından,İlkel TezgâhüzerindePal Küresiüretirsen, yakalama hazırlığın tamamlanmış olur. Yakalama esnasında, hedefin canını mümkün olduğunca azaltmak dirençlerini zayıflatır ve başarı oranını artırır. Ayrıca çoğu Pal karşı saldırıya geçeceği için, ekipmanların tam değilken düşük savaş gücüne sahip küçük Palları hedeflemelisin."
+    "localized_name": "Pal Yakalama",
+    "description": "Pal Küresi Üretimi ve Pal Yakalama: Muhtemelen fark etmişsindir ama bu adada çok sayıda bilinmeyen canlı yaşıyor. |Pal| olarak adlandırılan bu varlıkların, kendilerine özgü zengin ekolojik özelliklere ve yüksek zekaya sahip oldukları, araştırma faaliyetlerimizde bize büyük ölçüde yardımcı olabilecekleri anlaşıldı. Pal'lar, |Pal Küresi| adı verilen bir araç kullanılarak yakalanabilir. Hangi prensiple çalıştığı bilinmiyor ama... yakalanan Pal'lar, temel olarak insanlara itaatkar varlıklar haline gelir. Menüden Teknoloji ekranını açıp Pal Küresi üretim yöntemini kontrol ettikten sonra, malzeme olarak gereken Paldiyum Kırığı cevherini elde et. Bu mavi parlayan gizemli cevherler, genellikle su kenarlarında oluşuyor gibi görünüyor. Ardından, İlkel Tezgâh üzerinde Pal Küresi üretirsen, yakalama hazırlığın tamamlanmış olur. Yakalama esnasında, hedefin canını mümkün olduğunca azaltmak dirençlerini zayıflatır ve başarı oranını artırır. Ayrıca çoğu Pal karşı saldırıya geçeceği için, ekipmanların tam değilken düşük savaş gücüne sahip küçük Pal'ları hedeflemelisin."
   },
   "Main_CollectCrystal": {
     "localized_name": "Paldiyum",
-    "description": "Bu adada paldium adı verilen doğaüstü güçlere sahip bir cevher vardır. Uzaklarda görülebilen dev ağaçla yakın bir akrabalığı var gibi görünüyor, ancak detayları bilinmiyor. Bu gizemli cevherin çeşitli kullanımları vardır vePal Küresiiçin olmazsa olmaz bir malzemedir. Paldiumun suya yakın yerlerde bulunduğu bilinmektedir. Nehir kenarı gibi su kenarlarını keşfet ve parlayan mavi taş benzeri bir nesne bulursan, ona kazmayla vurmayı dene. AyrıcaTaşveOdun'iİlkel Tezgâhile birleştirerek bir kazma yapabilirsin."
+    "description": "Bu adada Paldiyum adı verilen doğaüstü güçlere sahip bir cevher vardır. Uzaklarda görülebilen dev ağaçla yakın bir akrabalığı var gibi görünüyor, ancak detayları bilinmiyor. Bu gizemli cevherin çeşitli kullanımları vardır ve Pal Küresi için olmazsa olmaz bir malzemedir. Paldiyumun suya yakın yerlerde bulunduğu bilinmektedir. Nehir kenarı gibi su kenarlarını keşfet ve parlayan mavi taş benzeri bir nesne bulursan, ona kazmayla vurmayı dene. Ayrıca Taş ve Odun'u İlkel Tezgâh ile birleştirerek bir kazma yapabilirsin."
   },
   "Main_CollectKeySpheres": {
     "localized_name": "Ana Küre Toplamak",
@@ -61,27 +61,27 @@
   },
   "Main_CraftPalGear": {
     "localized_name": "Pal Teçhizatı Üretimi",
-    "description": "Küçük yerleşkenin liderinden, Palpagos Adası'nın geçmişi hakkında bilgi edinmek istiyorsan Kaçakçı Grubu liderinin tek kızı olan |Zoe|yi ziyaret etmen önerildi. Ancak önce liderin dediği gibi,Foxparksyakalayıp |Pal Gear| (Pal Ekipmanı) yaparak kuleye gitme hazırlıklarını tamamlamalısın."
+    "description": "Küçük yerleşkenin liderinden, Palpagos Adası'nın geçmişi hakkında bilgi edinmek istiyorsan Kaçakçı Grubu liderinin tek kızı olan |Zoe|yi ziyaret etmen önerildi. Ancak önce liderin dediği gibi, Foxparks yakalayıp |Pal Gear| (Pal Ekipmanı) yaparak kuleye gitme hazırlıklarını tamamlamalısın."
   },
   "Main_CraftPalSphere": {
     "localized_name": "Tuzak",
-    "description": "Pal KüresiPal'ı yakalayabilen, tabiri caizse bir tuzaktır. veİlkel Tezgâhile malzemeleri birleştiripPal Küresi’i üret. Gereken malzemelerOdun,TaşvePaldiyum Kırığı'dır."
+    "description": "Pal Küresi Pal'ı yakalayabilen, tabiri caizse bir tuzaktır. ve İlkel Tezgâh ile malzemeleri birleştirip Pal Küresi'ni üret. Gereken malzemeler Odun, Taş ve Paldiyum Kırığı'dır."
   },
   "Main_CraftShield": {
     "localized_name": "Paldiyum Koruması",
-    "description": "Bir savaş çıktığında, saldırılardan sonsuza dek kaçınmak imkansızdır. Paldium'un gücünü kullanan bir savunma aracı edin. Yaygın Kalkanteknolojisinin kilidini aç veİlkel Tezgâhile üretim yap. Günlük olarak hazırlık yaparsan beklenmedik saldırılara karşılık verebilirsin."
+    "description": "Bir savaş çıktığında, saldırılardan sonsuza dek kaçınmak imkansızdır. Paldiyum'un gücünü kullanan bir savunma aracı edin. Yaygın Kalkan teknolojisinin kilidini aç ve İlkel Tezgâh ile üretim yap. Günlük olarak hazırlık yaparsan beklenmedik saldırılara karşılık verebilirsin."
   },
   "Main_CraftTools": {
     "localized_name": "Balta ve kazma üretimi.",
-    "description": "Balta ve Kazma Üretimi: OdunOdun veTaşTaş gibi temel malzemelere bundan sonra da büyük miktarlarda ihtiyaç duyulacak. Yerdekileri toplamanın yanı sıra, ağaçlara veya kayalara çıplak elle vurarak da bunları elde edebilirsin ama... Verimli bir şekilde toplamak için balta ve kazma gibi uygun araçlar hazırlaman gerekir. Öncelikle çalışma masasında tarifleri kontrol ederek OdunOdun veTaşTaş malzemelerini gerekli miktarda topla ve Taş KazmaTaş Balta ileTaş BaltaTaş Kazma üret."
+    "description": "Balta ve Kazma Üretimi: Odun Odun ve Taş Taş gibi temel malzemelere bundan sonra da büyük miktarlarda ihtiyaç duyulacak. Yerdekileri toplamanın yanı sıra, ağaçlara veya kayalara çıplak elle vurarak da bunları elde edebilirsin ama... Verimli bir şekilde toplamak için balta ve kazma gibi uygun araçlar hazırlaman gerekir. Öncelikle çalışma masasında tarifleri kontrol ederek Odun Odun ve Taş Taş malzemelerini gerekli miktarda topla ve Taş Kazma Taş Balta ile Taş Balta Taş Kazma üret."
   },
   "Main_Craft_PalGear": {
-    "localized_name": "Partner Yetenekleri",
+    "localized_name": "Partner Yeteneği",
     "description": "Tüm Pal'ların türlerine bağlı olarak farklı özelliklere sahip bir partner yeteneği vardır. Ayrıca ekipman olarak doğrudan kontrol edebileceğin veya ulaşım aracı olarak kullanmak için sırtlarına binebileceğin Pal'lar da vardır. İlk olarak, Pal Teçhizatı Tezgâhı teknolojisinin kilidini aç ve üssüne kur. Sonra, Foxparks'ın Koşum Takımı teknolojisinin kilidini aç ve Pal Teçhizatı Tezgâhı ile üret. Normal ekipman ve öğelerin aksine Pal teçhizatları, envanterinin yanındaki önemli şeylerde saklanır."
   },
   "Main_DefeatDesertBoss": {
     "localized_name": "Kum Havuzunun Hükümdarı",
-    "description": "Sen, Axel Travers'ı yendin veBir sonraki hedefin Özsavunma Güçleri'nin kulesi Bir sonraki hedefin Özsavunma Güçleri'nin kulesi. Bir sonraki hedefin Özsavunma Güçleri'nin kulesi."
+    "description": "Sen, Axel Travers'ı yendin ve |Tembellik Ana Küre|yi ele geçirdin. Bir sonraki hedefin PASG Kulesi."
   },
   "Main_DefeatDungeonBoss": {
     "localized_name": "Mühürlü Pal",
@@ -89,7 +89,7 @@
   },
   "Main_DefeatForestBoss": {
     "localized_name": "Sen, Pal'a zarar vermeyeceksin",
-    "description": "Sen, Zoe Rayne'i yendin ve |Kıskançlık Anahtar Küresi|ni ele geçirdin. Bir sonraki hedefin Pal Koruma Birliği'nin kulesi."
+    "description": "Sen, Zoe Rayne'i yendin ve |Kıskançlık Anahtar Küresi|ni ele geçirdin. Bir sonraki hedefin Hür Pal İttifakı Kulesi."
   },
   "Main_DefeatGrassBoss": {
     "localized_name": "Kız ve Kule",
@@ -97,11 +97,11 @@
   },
   "Main_DefeatKingWhale": {
     "localized_name": "Panthalus",
-    "description": "Dünya Ağacı'na girmek içinPanthalus'nın yardımını alman gerekiyor. Panthalus'yı bul ve gücünü kanıtla."
+    "description": "Dünya Ağacı'na girmek için Panthalus'un yardımını alman gerekiyor. Panthalus'u bul ve gücünü kanıtla."
   },
   "Main_DefeatSakurajimaBoss": {
     "localized_name": "Bu gece sake çok lezzetli",
-    "description": "Sen, Victor Ashford'u yendin ve |Oburluk Anahtar Küresi|ni ele geçirdin. Bir sonraki hedefin Ay Çiçeği Müritleri'nin kulesi."
+    "description": "Sen, Victor Ashford'u yendin ve |Oburluk Anahtar Küresi|ni ele geçirdin. Bir sonraki hedefin Ay Goncası Kulesi."
   },
   "Main_DefeatSkyIslandBoss": {
     "localized_name": "Bin yıl gibi gelen bir gün, bahar geldiğinde",
@@ -133,19 +133,19 @@
   },
   "Main_EatFood": {
     "localized_name": "Açlığını gider",
-    "description": "Gıda Tedariki: Uzun süreli faaliyetler yürütmek için istikrarlı bir gıda tedariki olmazsa olmazdır. Neyse ki, çeşitli yerlerde bulunanKırmızı Meyvelerşlenmeden yenebilir ve bazı Pallar da yiyecek olarak kullanılabilir. Kalbimiz sızlasa da... bu hayatta kalmak için kaçınılmaz bir fedakarlıktır."
+    "description": "Gıda Tedariki: Uzun süreli faaliyetler yürütmek için istikrarlı bir gıda tedariki olmazsa olmazdır. Neyse ki, çeşitli yerlerde bulunan Kırmızı Meyveler şlenmeden yenebilir ve bazı Pal'lar da yiyecek olarak kullanılabilir. Kalbimiz sızlasa da... bu hayatta kalmak için kaçınılmaz bir fedakarlıktır."
   },
   "Main_EquipClothArmor": {
     "localized_name": "Kendini koru",
-    "description": "Palpagos Adası'nın doğası serttir ve adada yaşayan herkes için adildir. Öncelikle soğuktan korunmak için giyecek bir şeyler hazırlamalısın. Kumaş Kıyafetteknolojisini aç veİlkel Tezgâhile üretim yap. Üretim için gerekenKumaşPal'ınYün'inden yapılabilir. Tüylü bir Pal ara."
+    "description": "Palpagos Adası'nın doğası serttir ve adada yaşayan herkes için adildir. Öncelikle soğuktan korunmak için giyecek bir şeyler hazırlamalısın. Kumaş Kıyafet teknolojisini aç ve İlkel Tezgâh ile üretim yap. Üretim için gereken Kumaş Pal'ın Yün'ünden yapılabilir. Tüylü bir Pal ara."
   },
   "Main_GainStatus": {
-    "localized_name": "Statü Güçlendi̇rme",
+    "localized_name": "İstatistik Güçlendirme",
     "description": "Deneyim kazanmak ve yeteneklerini geliştirmek zorlukların üstesinden gelmene yardımcı olacaktır. Seviye atladığında envanterini aç ve statülerinden birini güçlendirmeyi dene. Değişimden korkma ve o ilk adımı at."
   },
   "Main_Meal": {
     "localized_name": "Açlığını gider",
-    "description": "Yemek yemek hem savaşın hem de maceranın önemli bir parçasıdır. Neyse ki, bu ada lezzetli meyveler üreten bitkilere ev sahipliği yapıyor. Kırmızı Meyveleradlı meyveyi ara. Eğer bulabilirsen, envanterini aç ve açlığını gidermek içinKırmızı Meyveler'yi kullan."
+    "description": "Yemek yemek hem savaşın hem de maceranın önemli bir parçasıdır. Neyse ki, bu ada lezzetli meyveler üreten bitkilere ev sahipliği yapıyor. Kırmızı Meyveler adlı meyveyi ara. Eğer bulabilirsen, envanterini aç ve açlığını gidermek için Kırmızı Meyveler'i kullan."
   },
   "Main_OpenSurvivalGuide": {
     "localized_name": "Yazılı hayatta kalma bilgisi",
@@ -153,11 +153,11 @@
   },
   "Main_PickupWood": {
     "localized_name": "İlk malzeme koleksiyonu",
-    "description": "Doğadan elde edilen kaynaklar arasındaOdun, tüm tesis ve araçların temel malzemesidir. Odun’i toplamak için düşen ağaç dallarını topla veya yakındaki ağaçlara saldır."
+    "description": "Doğadan elde edilen kaynaklar arasında Odun, tüm tesis ve araçların temel malzemesidir. Odun'u toplamak için düşen ağaç dallarını topla veya yakındaki ağaçlara saldır."
   },
   "Main_PrepareEquipment": {
     "localized_name": "Ekipmanları hazırla",
-    "description": "Ekipman Üretimi: Biz ilk olarak, Lamball 'den elde ettiğimiz yünleri çalışma masasında Kumaş 'e dönüştürdük ve Kumaş Kıyafet ürettik. Sonrasında, Paldium'un sahip olduğu kendini onarma yeteneğini uygulayarakYaygın Kalkangeliştirdik. Son olarak, engebeli arazileri keşfetmek içinNormal Paraşüt. Buraya kadar hazırlıkları tamamladığınızda, araştırmalarınızı nispeten daha verimli bir şekilde ilerletebileceksiniz."
+    "description": "Ekipman Üretimi: İlk olarak, SheepBall türünden elde ettiğimiz yünleri çalışma masasında işleyip Kumaş hâline getirdik ve Kumaş Kıyafet ürettik. Sonrasında, Paldiyum'un sahip olduğu kendini onarma yeteneğinden yararlanarak Yaygın Kalkan geliştirdik. Son olarak, engebeli arazileri keşfetmek için Normal Paraşüt. Buraya kadar hazırlıkları tamamladığında, araştırmalarını nispeten daha verimli bir şekilde ilerletebileceksin."
   },
   "Main_RayneSyndicate": {
     "localized_name": "Rayne Örgütü",
@@ -165,7 +165,7 @@
   },
   "Main_ReachWorldTree": {
     "localized_name": "Dünya Ağacı'na",
-    "description": "SenPanthalus'ya gücünü gösterdin ve onun desteğini kazandın. Panthalus, Dünya Ağacı'na girmenin anahtarı olacak. Dünya Ağacı'na doğru ilerle ve içeri girmenin bir yolunu bulalım."
+    "description": "Sen Panthalus'a gücünü gösterdin ve onun desteğini kazandın. Panthalus, Dünya Ağacı'na girmenin anahtarı olacak. Dünya Ağacı'na doğru ilerle ve içeri girmenin bir yolunu bulalım."
   },
   "Main_ReturnSmallVillage": {
     "localized_name": "Ana Küre",
@@ -205,35 +205,71 @@
   },
   "Main_UnlockPalBox": {
     "localized_name": "Pal Kutusu",
-    "description": "Pal ile bir arada yaşamak için uygun yönetim şarttır. Eski kayıtlarda Pal'ları saklamak içinPal Kutusuadı verilen bir teknolojiyi tutmaktadır. Menüden Teknoloji ekranını aç ve tasarımını oku. Görünüşe görePal Kutusuaynı zamanda yaralı Pal'ları iyileştirme yeteneğine de sahip."
+    "description": "Pal ile bir arada yaşamak için uygun yönetim şarttır. Antik kayıtlarda Pal'ları saklamak için Pal Kutusu adı verilen bir teknolojinin varlığından bahsedilir. Menüden Teknoloji ekranını aç ve tasarımını incele. Görünüşe göre Pal Kutusu aynı zamanda yaralı Pal'ları iyileştirme yeteneğine de sahip."
   },
   "Main_UnlockPalSphere": {
     "localized_name": "Teknolojinin kilidini aç",
-    "description": "Pal ile bir arada yaşamak bu adanın anahtarıdır. Ve her şeyPal Küresiadlı tek bir küre ile başlar. Menüden teknoloji ekranını aç ve tasarımını çöz. Antik teknolojiyi tekrar elde etme zamanı geldi."
+    "description": "Pal ile bir arada yaşamak bu adanın anahtarıdır. Ve her şey Pal Küresi adlı tek bir küre ile başlar. Menüden teknoloji ekranını aç ve tasarımını çöz. Antik teknolojiyi tekrar elde etme zamanı geldi."
   },
   "Main_UseGlider": {
     "localized_name": "Güvenlik Önlemleri",
-    "description": "Bu adada birçok tehlike var. Bunlardan biri de uçurum. Yanlış adım attın ve sonunda muhtemelen sadece bir yaralanmayla kurtulamazsın. Normal Paraşütteknolojisinin kilidini aç veİlkel Tezgâhile üret. Bununla, yüksek uçurumlardan güvenli bir şekilde aşağı inebilirsin."
+    "description": "Bu adada birçok tehlike var. Bunlardan biri de uçurum. Yanlış adım attın ve sonunda muhtemelen sadece bir yaralanmayla kurtulamazsın. Normal Paraşüt teknolojisinin kilidini aç ve İlkel Tezgâh ile üret. Bununla, yüksek uçurumlardan güvenli bir şekilde aşağı inebilirsin."
   },
   "Main_WorkPal": {
     "localized_name": "Pal’ı çalıştır",
-    "description": "İş Gücü Olarak Pal Kullanımı: Yakalamayı başardığınız ve Pal Küresi içine yerleşen Pallar, Palbox adı verilen bir tesis kullanılarak verimli bir şekilde yönetilebilir ve çalıştırılabilir. Öncelikle Teknoloji ekranından Palbox'ın nasıl yapıldığını kontrol edin ve istediğiniz bir yere kurun. Palbox'ta, yanınızdaki Palları depolayabilir veya Palbox çevresine çağırabilirsiniz. Ayrıca, Palbox'tan çağrılan Pallar kutu merkezli belirli bir alan içinde hareket ederler, bu da aslında bizim üs alanımız olur. Kurulum yerini dikkatlice seçin. Palbox'tan çağrılan Pallar, kendi özelliklerine göre yapabilecekleri işleri bulup çalışırlar. Gelecekte çeşitli Pallar toplayarak, çok daha verimli bir üs yönetimi mümkün olacaktır."
+    "description": "İş Gücü Olarak Pal Kullanımı: Yakalamayı başardığın ve Pal Küresi içine yerleşen Pal'lar, Pal Kutusu adı verilen bir tesis kullanılarak verimli bir şekilde yönetilebilir ve çalıştırılabilir. Öncelikle Teknoloji ekranından Pal Kutusu'nun nasıl yapıldığını kontrol et ve istediğin bir yere kur. Pal Kutusu'nda, yanındaki Pal'ları depolayabilir veya Pal Kutusu çevresine çağırabilirsin. Ayrıca, Pal Kutusu'ndan çağrılan Pal'lar kutu merkezli belirli bir alan içinde hareket ederler, bu da aslında bizim üs alanımız olur. Kurulum yerini dikkatlice seç. Pal Kutusu'ndan çağrılan Pal'lar, kendi özelliklerine göre yapabilecekleri işleri bulup çalışırlar. Gelecekte çeşitli Pal'lar toplayarak, çok daha verimli bir üs yönetimi mümkün olacaktır."
   },
   "Main_WorkerPal": {
     "localized_name": "Pal’ı çalıştır",
-    "description": "Pal seninle birlikte çalışacak ve üssünü destekleyen bir arkadaş olacak. Pal Kutusu'ye erişerek yönetim menüsünden yakaladığın Pal’lardan birini seç ve onu üssüne gönder."
+    "description": "Pal'lar seninle birlikte çalışır ve üssünü destekleyen yoldaşların olur. Pal Kutusu'na eriş ve yönetim menüsünden yakaladığın Pal'lardan bir Pal seç ve üssüne yerleştir."
   },
   "Main_WorldTreeAbyss": {
-    "localized_name": "Dünya Ağacı'nın en derin noktasına ulaş",
+    "localized_name": "Mühürlenmiş Felaket",
     "description": "Dünya Ağacı'nın koruyucusundan, şu an Dünya Ağacı'nda neler olup bittiğini ve en derinlerde uyuyan Felaket'in gerçek kimliğini öğrendin. Son saat yaklaşıyor."
   },
   "Sub_Angler01": {
     "localized_name": "Balık tutmak için mükemmel bir gün",
     "description": "Balık avı nasıl gidiyor? {PalName} buralarda bir yerde olmalı. Eğer {PalName} yakalarsan, lütfen benimle de paylaş!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "Binlerce Sonbahar, Sonunda Gelen Bahar",
+    "description": "Gökgüneş Diyarı halkı senden Auri'yi kurtarmana yardım etmeni istedi."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "Hapishanenin Hâkimi",
+    "description": "Çöl Halkı senden, hapisteki Marcus'a söz dinletmeni istedi."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Yeniden Alevlenen Ruh",
+    "description": "Ölümsüz Ateş Kardeşliği'nden bir mürit senden, Axel'in ruhundaki alevi yeniden canlandırmanı istedi."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Kendini Kandırma",
+    "description": "Bambu Ormanı Halkı senden Lily'yi bulmanı istedi."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Özgürlüğün Sarhoşluğuyla",
+    "description": "Saya senden belirli bir şeyi toplamanı istedi."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Gözlem Altındaki Hedef",
+    "description": "Gen Araştırma Birliği'nden bir görevli senden Victor'ın yanına gitmeni istedi."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Gerçek Kral",
+    "description": "Feybreak Halkı senden Bjorn'u bulmanı istedi."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "Yıldızın Sonu",
+    "description": "Rüzgârın Estiği Ada'nın sahilinde Zenara ile yeniden karşılaştın."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Kıdemli Pal avcısının talebi",
     "description": "Senin gözlerin sıradan gözler değil... Bir avcınınki kadar keskin bir bakışın var, gerçekten çok farklı. Senin yeteneklerine sahip birine vermek istediğim bir görevim var."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Yeniden Doğuş",
+    "description": "Zenara senden malzemeleri toplayıp getirmeni istiyor."
   },
   "Sub_Breeder01": {
     "localized_name": "Uyumun İlk Adımı",
@@ -249,26 +285,26 @@
   },
   "Sub_Breeder04": {
     "localized_name": "Splatterina Üreme Taslağı",
-    "description": "Benim Splatterinalar toplandı mı? Üreme için 10 tane kafi. Sana güveniyorum!"
+    "description": "Splatterina'larımı topladın mı? 10 tanesi üreme için yeterli. Sana güveniyorum!"
   },
   "Sub_DeliveryQuartz": {
-    "localized_name": "Saf Kuvars'i topla.",
+    "localized_name": "Saf Kuvars'ı topla.",
     "description": "Saf Kuvars10 tane toplayıp, müşteriye teslim edelim."
   },
   "Sub_DeliveryRainbowCrystal": {
-    "localized_name": "Heksolit Kuvarsı'i topla.",
+    "localized_name": "Heksolit Kuvarsı'nı topla.",
     "description": "Heksolit Kuvarsı10 tane toplayıp, müşteriye teslim edelim."
   },
   "Sub_DeliverySkyIslandOre": {
-    "localized_name": "Güneş Taşı'i topla.",
-    "description": "Güneş Taşı10 tane toplayıp, müşteriye teslim edelim."
+    "localized_name": "Soralite'i topla.",
+    "description": "Soralite10 tane toplayıp, müşteriye teslim edelim."
   },
   "Sub_DeliverySulfur": {
-    "localized_name": "Kükürt'i topla.",
+    "localized_name": "Kükürt'ü topla.",
     "description": "Kükürt10 tane toplayıp, müşteriye teslim edelim."
   },
   "Sub_DeliveryWood_Fine": {
-    "localized_name": "Kalın kereste'i topla.",
+    "localized_name": "Kalın kereste'yi topla.",
     "description": "Kalın kereste10 tane toplayıp, müşteriye teslim edelim."
   },
   "Sub_Farmer01": {
@@ -293,7 +329,7 @@
   },
   "Sub_HowSurviveWorldTree": {
     "localized_name": "Dünya Ağacı'nda hayatta kalma sanatı",
-    "description": "Gizemli OdunvePal-kalsitden 1 er tane toplayıp müşteriye rapor verelim."
+    "description": "Gizemli Odun ve Pal-kalsit'ten 1 er tane toplayıp müşteriye rapor verelim."
   },
   "Sub_Kigurumi01": {
     "localized_name": "Sen de Depresso ol!",
@@ -305,11 +341,11 @@
   },
   "Sub_LoneWolf01": {
     "localized_name": "Kara yalnız kurt",
-    "description": "Yaralı ve yere yığılmış biriniKitsun Noctbuldun."
+    "description": "Yaralı ve yere yığılmış birini Kitsun Noct buldun."
   },
   "Sub_LoneWolf02": {
     "localized_name": "Geçmişin İzinde",
-    "description": "Kitsun NoctOnun sahibine giden ipucunu bul."
+    "description": "Kitsun Noct Onun sahibine giden ipucunu bul."
   },
   "Sub_LoneWolf03": {
     "localized_name": "Kınsız Kılıç",
@@ -389,7 +425,7 @@
   },
   "Sub_Ranger04": {
     "localized_name": "Çiçek Bahçesinde Bal Toplama",
-    "description": "Beegarde ya da Elizabee’yi bulabildin mi? 3 tane yeterli olur!"
+    "description": "Beegarde ya da Elizabee bulabildin mi? Üç Pal yeterli!"
   },
   "Sub_RookieExpeditionTeam01": {
     "localized_name": "Acemi Araştırma Ekibi.",
@@ -409,7 +445,7 @@
   },
   "Sub_Scholar01": {
     "localized_name": "Efsaneyi Kanıtla!",
-    "description": "Hadi, git de efsanevi Pal’ları bulup getir! Kuzeydeki Gümüş Zirvede, doğudaki Kurak Kumullar ve son olarak “Gökgüneş Diyarı” olarak bilinen en uç topraklarda, en az birer efsanevi Pal’ın bulunduğunu biliyoruz. Şuradaki büyük kaya oluşumuna çıkarsan uzakları daha iyi görebilirsin. Senden umutluyum!"
+    "description": "Haydi, şimdi git ve efsanevi Pal'ları bul! Kuzeydeki Astral Dağlar'da, doğudaki Kupkuru Kumullar'da ve Gökgüneş Diyarı adı verilen en uzak diyarda en az birer efsanevi Pal bulunduğunu biliyoruz. Oradaki büyük kayalıkların üzerine tırmanırsan uzakları rahatça görebilirsin. Senden umutluyum!"
   },
   "Sub_Scholar02": {
     "localized_name": "Motivasyon Düğmesi",
@@ -422,6 +458,10 @@
   "Sub_Scholar04": {
     "localized_name": "Metal Tespit Etme",
     "description": "Ne oldu? Krom Cevher toplandı mı? Eğer bir metal dedektörün olsaydı, bu adanın bir yerlerinde gömülü olan Krom Cevherini bulabilirdin belki."
+  },
+  "Sub_SkinChange": {
+    "localized_name": "Pal'lar da Giyinir",
+    "description": "Şık Pal Terbiyecisi'nden “Pal Kostüm Tesisi” hakkında bilgi aldın."
   },
   "Sub_StrongOldMan01": {
     "localized_name": "Esir alınmış maceracı",
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "Geçmiş",
-    "description": "Dünya Ağacı'nın eteklerinde duran Harold'un sana itiraf etmek istediği bir şeyler var gibi. Geçmişiyle yüzleşip tövbe mi etmek istiyor? Yoksa geride bıraktığı izleri birinin hafızasına mı kazımak istiyor? Kararlılık sızan o yüz hatlarından tam olarak ne düşündüğünü okumak mümkün değildi."
+    "description": "Harold'un sana açılmak istediği bir konu var gibi. Geçmişiyle yüzleşip günahlarını itiraf etmek mi istiyor? Yoksa ardında bıraktığı izleri birinin hafızasında yaşatmak mı istiyor? Kararlılığın yansıdığı yüz ifadesinden ne düşündüğünü anlamak mümkün değildi."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "Şövalyenin sonu",
     "description": "Onların sonuna şahitlik edeceksin."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "Güçlü Olan Hayatta Kalır",
+    "description": "Dünya Ağacı ve Felaket hakkında anlattıklarını dinleyen Marcus, daha da güçlenmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "Daha da Yükseklere",
+    "description": "Dünya Ağacı ve Felaket hakkında anlattıklarını dinleyen Axel, daha da güçlenmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Seninle olursam",
+    "description": "Dünya Ağacı ve Felaket hakkında senden bilgi alan Zoe, daha da güçlenmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Sözünü tutmak için",
+    "description": "Dünya Ağacı ve Felaket hakkında anlattıklarını dinleyen Lily, daha da güçlenmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Ebediyete Meydan Oku",
+    "description": "Dünya Ağacı ve Felaket hakkında anlattıklarını dinleyen Saya, daha da güçlenmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Yetenek Geliştirme Deneyi",
+    "description": "Felaket'e karşı hazırlıklarını eksiksiz hâle getirmek için Victor daha da güçlenmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Şafağı Doğurmak İçin",
+    "description": "Kararını veren Auri, daha da fazla güç elde etmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Haydi, Birlikte Sefere Çıkalım",
+    "description": "Bjorn, Felaket'i alt etmek için daha da güçlenmenin yollarını arıyor gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Marcus'un İsteği",
+    "description": "Marcus'un senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Axel'in İsteği",
+    "description": "Axel seninle yeniden dövüşmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Saya'nın İsteği",
+    "description": "Saya'nın senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Victor'un İsteği",
+    "description": "Victor'un senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Auri'nin İsteği",
+    "description": "Auri'nin senden yardım istediği bir şey var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Bjorn'un İsteği",
+    "description": "Bjorn'un senden yardım istediği bir şey var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Marcus'un İsteği",
+    "description": "Marcus'un senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Axel'in İsteği",
+    "description": "Axel seninle yeniden dövüşmek istiyor gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Lily'nin isteği",
+    "description": "Lily'nin senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Lily'nin isteği",
+    "description": "Lily'nin senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Saya'nın İsteği",
+    "description": "Saya'nın senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Victor'un İsteği",
+    "description": "Victor'un senden yardım istediği bir konu var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Auri'nin İsteği",
+    "description": "Auri'nin senden yardım istediği bir şey var gibi görünüyor."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Bjorn'un İsteği",
+    "description": "Bjorn'un senden yardım istediği bir şey var gibi görünüyor."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Ay'ın Karanlık Yüzünden",
+    "description": "Balıkçı Burnu'nda tanıştığın Pal Terbiyecisinden yeni bir araştırma görevi aldın. Şemayı kullanarak Kutsal Mühür üretip üssünde inşa ettiğin Çağırma Sunağı üzerine sun."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Boyutların Ötesine",
+    "description": "Yanında tuhaf bir yaratık bulunan bir Pal Terbiyecisi, Balıkçı Burnu yakınlarında aniden beliren küçük bir adayı araştırmanı istedi."
   },
   "Sub_Zoe01": {
     "localized_name": "Kazandın diye kendini bir şey sanma",

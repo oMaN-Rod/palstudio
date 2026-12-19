@@ -116,7 +116,7 @@
     "description": null
   },
   "Arena_Soldier": {
-    "localized_name": "Sağlam Paralı Asker",
+    "localized_name": "İri Yarı Paralı Asker",
     "description": null
   },
   "Arena_Viking": {
@@ -319,6 +319,10 @@
     "localized_name": "Hür Pal İttifakı Yargıcı",
     "description": null
   },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "Hür Pal İttifakı Yargıcı",
+    "description": null
+  },
   "Believer_Fat_Cane_Tower": {
     "localized_name": "Hür Pal İttifakı Yargıcı",
     "description": null
@@ -373,7 +377,7 @@
   },
   "BlackPuppy_Ice": {
     "localized_name": "Smokie Cryst",
-    "description": "Soluk mavi alev, dokunulduğunda sadece hafifçe soğuk hissettirir ancak temas eden nesneler yavaş yavaş donmaya başlar Bir şişe sütü şöyle bir tuttuğunda ise...Frozen Milk!"
+    "description": "Soluk mavi alev, dokunulduğunda sadece hafifçe soğuk hissettirir ancak temas eden nesneler yavaş yavaş donmaya başlar Bir şişe sütü şöyle bir tuttuğunda ise... Donmuş Süt!"
   },
   "Blacksmith01": {
     "localized_name": "Demirci Çırağı",
@@ -429,7 +433,7 @@
   },
   "CandleGhost": {
     "localized_name": "Sootseer",
-    "description": "Bir zamanlar dünyanın sonu yaklaştıkça alevin gücünü kaybedeceğine inanılıyordu. Kıyamet habercileri, alev zayıflamaya her başladığında kutlamalarına başlardı; fakat sonunda, her şeyinSootseer tarafından tezgâhlanan bir şaka olduğu ortaya çıktı. En azından şimdilik."
+    "description": "Bir zamanlar dünyanın sonu yaklaştıkça alevin gücünü kaybedeceğine inanılıyordu. Kıyamet habercileri, alev zayıflamaya her başladığında kutlamalarına başlardı; fakat sonunda, her şeyin Sootseer tarafından tezgâhlanan bir şaka olduğu ortaya çıktı. En azından şimdilik."
   },
   "CaptainPenguin": {
     "localized_name": "Penking",
@@ -437,7 +441,7 @@
   },
   "CaptainPenguin_Black": {
     "localized_name": "Penking Lux",
-    "description": "Su altında avlanabilmek için elektrik gücü kazanmış ve rengini değiştirmiştir. Sonuç olarak,Pengulletartık onu sevmiyordur. Fakat bir şekilde 'in artıkPengullet Luxdiye bir minyonu vardır."
+    "description": "Su altında avlanabilmek için elektrik gücü kazanmış ve rengini değiştirmiştir. Sonuç olarak, Pengullet artık onu sevmiyordur. Fakat bir şekilde 'in artık Pengullet Lux diye bir minyonu vardır."
   },
   "CaravanLeader01": {
     "localized_name": "Kervan Lideri",
@@ -478,6 +482,10 @@
   "ChickenPal": {
     "localized_name": "Chikipi",
     "description": "Son derece zayıf ve aşırı lezzetlidir. SheepBall ile birlikte en zayıf Pal'lardan biridir. Ne kadar avlanırlarsa avlansınlar tekrar ortaya çıkmaya devam ederler."
+  },
+  "ChickenPal_Gold": {
+    "localized_name": "Chikipi",
+    "description": null
   },
   "ClioneTwins": {
     "localized_name": "Amione",
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "Xenolord",
-    "description": "-Hedefe ulaşıldı. Öncelik: |Süpersonik Ejderha| varlığının yerini tespit et -Not: Fetih için son tarih <://Error_Code:126DC> sene aşıldı. -Güncelleme: Fetih emarelerine rastlanmadı. Yerlileşme onaylandı. Ortadan kaldırma protokolünü başlat. -Personele Not: Kritik verileri unutmaktan veya tüketmekten kaçın!"
+    "description": "-Hedefe ulaşıldı. Öncelik: |Süpersonik Ejderha| varlığının yerini tespit et -Not: Fetih için son tarih <://Error_Code:146DC> sene aşıldı. -Güncelleme: Fetih emarelerine rastlanmadı. Yerlileşme onaylandı. Ortadan kaldırma protokolünü başlat. -Personele Not: Kritik verileri unutmaktan veya tüketmekten kaçın!"
   },
   "DarkScorpion": {
     "localized_name": "Menasting",
@@ -562,6 +570,10 @@
   "Deer_Ground": {
     "localized_name": "Eikthyrdeer Terra",
     "description": "En sert boynuzlara sahip olan Pal, sürünün lideri olur. Boynuzlarını kaybederse liderlik konumunu da kaybeder. Veda eden bakışlar altında sürüyü terk eder ve sessizce toprağa döner."
+  },
+  "DesertBoss": {
+    "localized_name": "Marcus",
+    "description": null
   },
   "Doctor": {
     "localized_name": "Ada Sakini",
@@ -608,8 +620,12 @@
     "description": "Banyonun içine Snock atıp elektrik banyosunun tadını çıkarmak, geleneksel bir sağlık yöntemi Yani son derece tehlikeli bir aktivite."
   },
   "ElecSnail_Ground": {
-    "localized_name": "Snock Lux",
-    "description": "Banyonun içine ısıtılmış Snock Lux atıp aşırı sıcak banyodan zevk almak, çok uzun zaman önce moda olmuştu ama son zamanlardaki yeniden canlanma modasıyla artık popüler bir trend hâline geldi."
+    "localized_name": "Snock Terra",
+    "description": "Banyonun içine ısıtılmış Snock Terra atıp aşırı sıcak banyodan zevk almak, çok uzun zaman önce moda olmuştu ama son zamanlardaki yeniden canlanma modasıyla artık popüler bir trend hâline geldi."
+  },
+  "ElectricBoss": {
+    "localized_name": "Axel",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "Ada Sakini",
@@ -941,7 +957,7 @@
   },
   "FlowerPrince": {
     "localized_name": "Dandilord",
-    "description": "Kadim zamanlardan beri ağaçların üzerinde durur ve bir şeyi korumayı sürdürür. Şimdi neyi, neden koruduğunun farkında değildir.DandilordÇünkü bunu bilen ağaçtır. Sadece yönlendirdiği sis, gerçeği görmesine izin verir."
+    "description": "Kadim zamanlardan beri ağaçların üzerinde durur ve bir şeyi korumayı sürdürür. Şimdi neyi, neden koruduğunun farkında değildir. Dandilord Çünkü bunu bilen ağaçtır. Sadece yönlendirdiği sis, gerçeği görmesine izin verir."
   },
   "FlowerRabbit": {
     "localized_name": "Flopie",
@@ -957,7 +973,15 @@
   },
   "FlyingManta_Thunder": {
     "localized_name": "Celaray Lux",
-    "description": "Fazla gösterişli desenleri onların bir eş bulmalarına yardımcı olur. Celaray Luxtarafından meydana gelen elektrik çarpması kazalarının uzun bir geçmişi vardır ve bugün adada, sarı ve siyah çizgili desen tehlikeli bir renk olarak kabul edilir."
+    "description": "Fazla gösterişli desenleri onların bir eş bulmalarına yardımcı olur. Celaray Lux tarafından meydana gelen elektrik çarpması kazalarının uzun bir geçmişi vardır ve bugün adada, sarı ve siyah çizgili desen tehlikeli bir renk olarak kabul edilir."
+  },
+  "ForestBoss": {
+    "localized_name": "Lily",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "Lily",
+    "description": null
   },
   "FoxExorcist": {
     "localized_name": "Flaracle",
@@ -983,6 +1007,10 @@
     "localized_name": "Victor & Shadowbeak",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Victor & Shadowbeak",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "Auri & Shaolong",
     "description": "Hayatını birlikte tamamlaması gereken partnerle karşılaşıldığında gövdenin ortasına yakın süzülen halkayı çıkarıp karşılıklı olarak değiş tokuş ederler."
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "Auri & Shaolong",
     "description": "Hayatını birlikte tamamlaması gereken partnerle karşılaşıldığında gövdenin ortasına yakın süzülen halkayı çıkarıp karşılıklı olarak değiş tokuş ederler."
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Auri & Shaolong",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "Zoe & Grizzbolt",
@@ -1011,6 +1043,14 @@
     "localized_name": "Marcus & Faleris",
     "description": "Avını bulduğunda alevlerden bir kasırgaya sebep olarak tüm bölgeyi yakıp kül eder. Faleris nefesi, hoş kokusuyla bilinir."
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "Lily & Lyleen",
     "description": "Sevgi dolu, uysal bir Pal. Ebeveynlerini kaybeden küçük Pal'lara göz kulak olur. Yaramazlık yapan Pal'ları terbiye etmek için tüm gücüyle SolarBeam yeteneğini kullanır."
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "Lily & Lyleen",
     "description": "Sevgi dolu, uysal bir Pal. Ebeveynlerini kaybeden küçük Pal'lara göz kulak olur. Yaramazlık yapan Pal'ları terbiye etmek için tüm gücüyle SolarBeam yeteneğini kullanır."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Lily & Lyleen",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "Saya & Selyne",
@@ -1031,6 +1075,10 @@
     "localized_name": "Selyne",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Saya & Selyne",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "Bjorn & Bastigor",
     "description": "Yuvarlak bir şey gördüğü anda onu yumruklamak için kontrol edemediği bir dürtüye kapılır. SnowTigerBeastMan için hayatta kalmaktan sonraki en büyük mücadele bir kardan adam yapmaktır."
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "Bjorn & Bastigor",
     "description": "Yuvarlak bir şey gördüğü anda onu yumruklamak için kontrol edemediği bir dürtüye kapılır. SnowTigerBeastMan için hayatta kalmaktan sonraki en büyük mücadele bir kardan adam yapmaktır."
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "Bjorn & Bastigor",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "Axel & Orserk",
@@ -1047,11 +1099,19 @@
     "localized_name": "Axel & Orserk",
     "description": "Düşmanlarının yaralarına elektrik dalgaları göndererek onları içten dışa doğru kızartır. Orserk türünden bireyler arasındaki dövüşler göz açıp kapayıncaya kadar sona erer."
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Axel & Orserk",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "Zenara & Astralym",
     "description": "Çok eski zamanlarda Palpagos’a düşmüş gizemli bir Pal’ın son hâli. Felaket olarak yıkım getirmiş, uzun süre mühürlü kalmış, ancak bir Pal eğitmeni tarafından yenilmiştir."
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "Zenara & Astralym",
+    "description": "Çok eski zamanlarda Palpagos’a düşmüş gizemli bir Pal’ın son hâli. Felaket olarak yıkım getirmiş, uzun süre mühürlü kalmış, ancak bir Pal eğitmeni tarafından yenilmiştir."
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "Zenara & Astralym",
     "description": "Çok eski zamanlarda Palpagos’a düşmüş gizemli bir Pal’ın son hâli. Felaket olarak yıkım getirmiş, uzun süre mühürlü kalmış, ancak bir Pal eğitmeni tarafından yenilmiştir."
   },
@@ -1065,11 +1125,11 @@
   },
   "GhostAnglerfish": {
     "localized_name": "Ghangler",
-    "description": "Parlak bir yapay yemle karanlıklar aydınlanır. Bu ışığa kapılıp gelen şaşkın Pal’lar, GhostAnglerFishtarafından fark edildiklerinde artık kaçamazlar. Evlerine sağ salim dönene kadar, nereye giderlerse gitsinler yönlendirilirler."
+    "description": "Parlak bir yapay yemle karanlıklar aydınlanır. Bu ışığa kapılıp gelen şaşkın Pal'lar, GhostAnglerFish tarafından fark edildiklerinde artık kaçamazlar. Evlerine sağ salim dönene kadar, nereye giderlerse gitsinler yönlendirilirler."
   },
   "GhostAnglerfish_Fire": {
     "localized_name": "Ghangler Ignis",
-    "description": "Yanan yapay yemler aynı zamanda avı pişirmek için de kullanılır. Lezzetli kokunun cazibesine kapılan Pal’lar, Ghangler Ignistarafından bulunduktan sonra artık kaçamazlar. Karınları doyuncaya kadar beslenirler."
+    "description": "Yanan yapay yemler aynı zamanda avı pişirmek için de kullanılır. Lezzetli kokunun cazibesine kapılan Pal'lar, Ghangler Ignis tarafından bulunduktan sonra artık kaçamazlar. Karınları doyuncaya kadar beslenirler."
   },
   "GhostBeast": {
     "localized_name": "Maraith",
@@ -1485,7 +1545,7 @@
   },
   "IceSeal": {
     "localized_name": "Polapup",
-    "description": "Karda en hızlı kayan kişi en güçlü olandır. Bazen, bir kişi çok hızlı zıpladığında, aniden gökyüzünden düşer. Bu, boss savaşı döneminde daha sık olur. Bazen güneşli,Polapup."
+    "description": "Karda en hızlı kayan kişi en güçlü olandır. Bazen, bir kişi çok hızlı zıpladığında, aniden gökyüzünden düşer. Bu, boss savaşı döneminde daha sık olur. Bazen güneşli, Polapup."
   },
   "IceSeal_Ground": {
     "localized_name": "Polapup Terra",
@@ -1501,11 +1561,11 @@
   },
   "JellyfishFairy": {
     "localized_name": "Jelliette",
-    "description": "Pal,Jellroy'e çok benziyor. Arkadaşlarıyla çok takılıyor ve planları çakıştığında yakın arkadaşındanJellroyonun yerine gitmesini istiyor. Ona bir randevuyla teşekkür ediyor."
+    "description": "Pal, Jellroy'e çok benziyor. Arkadaşlarıyla çok takılıyor ve planları çakıştığında yakın arkadaşından Jellroy onun yerine gitmesini istiyor. Ona bir randevuyla teşekkür ediyor."
   },
   "JellyfishGhost": {
     "localized_name": "Jellroy",
-    "description": "Pal,Jelliette'e çok benziyor. Bazen programı uymadığındaJelliette'in yerine geçiyor. Oyunculukta o kadar iyi ki kimse onu fark etmiyor."
+    "description": "Pal, Jelliette'ye çok benziyor. Bazen programı uymadığında Jelliette'nin yerine geçiyor. Oyunculukta o kadar iyi ki kimse onu fark etmiyor."
   },
   "JetDragon": {
     "localized_name": "Jetragon",
@@ -1593,7 +1653,7 @@
   },
   "LazyCatfish_Gold": {
     "localized_name": "Dumud Gild",
-    "description": "Vücut yüzeyi inanılmaz bir yansıtıcılığa sahiptir. Dahası, tüm refleks hızları Dumud'den daha yavaştır!"
+    "description": "Vücut yüzeyi inanılmaz bir yansıtıcılığa sahiptir. Dahası, tüm refleks hızları Dumud'dan daha yavaştır!"
   },
   "LazyDragon": {
     "localized_name": "Relaxaurus",
@@ -1609,7 +1669,7 @@
   },
   "LeafMomonga": {
     "localized_name": "Herbil",
-    "description": "Kırılan bir şeye vurunca onun tamir edebileceğine e inanırlar. Kullanılan kuvvet miktarHerbilinsanlar için o kadar mükemmeldir ki sadece bir yumrukla durmuş bir kalp tekrar atmaya başlayabilir."
+    "description": "Kırılan bir şeye vurunca onun tamir edebileceğine e inanırlar. Kullanılan kuvvet miktar Herbil insanlar için o kadar mükemmeldir ki sadece bir yumrukla durmuş bir kalp tekrar atmaya başlayabilir."
   },
   "LeafPrincess": {
     "localized_name": "Lullu",
@@ -1692,6 +1752,10 @@
     "description": null
   },
   "Male_DarkTrader01_04": {
+    "localized_name": "Karaborsacı",
+    "description": null
+  },
+  "Male_DarkTrader01_Quest": {
     "localized_name": "Karaborsacı",
     "description": null
   },
@@ -1784,7 +1848,7 @@
     "description": null
   },
   "Male_Soldier01_EnemyGroup": {
-    "localized_name": "Sağlam Paralı Asker",
+    "localized_name": "İri Yarı Paralı Asker",
     "description": null
   },
   "Male_Soldier02": {
@@ -1792,7 +1856,7 @@
     "description": null
   },
   "Male_Soldier02_EnemyGroup": {
-    "localized_name": "Sağlam Paralı Asker",
+    "localized_name": "İri Yarı Paralı Asker",
     "description": null
   },
   "Male_Soldier02_Invader": {
@@ -1993,7 +2057,7 @@
   },
   "Mothman": {
     "localized_name": "Silvance",
-    "description": "Kadim zamanlardan beri ağaçların üzerinde durur ve bir şeyi korumayı sürdürür. Şimdi neyi, neden koruduğunuSilvancebilmez. Çünkü bunu ona ağaçlar öğretir. Yönettiği sporlar, düşmanı mutlaka tanır."
+    "description": "Kadim zamanlardan beri ağaçların üzerinde durur ve bir şeyi korumayı sürdürür. Şimdi neyi, neden koruduğunu Silvance bilmez. Çünkü bunu ona ağaçlar öğretir. Yönettiği sporlar, düşmanı mutlaka tanır."
   },
   "MummyPal": {
     "localized_name": "Gildra",
@@ -2045,7 +2109,7 @@
   },
   "NegativeOctopus_Neutral": {
     "localized_name": "Killamari Primo",
-    "description": "Düşmanlarının boynunu ısırırlar ve bütün kanını emerler. Killamari Primoİkisi birbirini ısırdığında, amansızca birbirlerinin kanını emmeye çalışırlar ve biri çürüyene kadar da bırakmazlar."
+    "description": "Düşmanlarının boynunu ısırırlar ve bütün kanını emerler. Killamari Primo İkisi birbirini ısırdığında, amansızca birbirlerinin kanını emmeye çalışırlar ve biri çürüyene kadar da bırakmazlar."
   },
   "NightBlueHorse": {
     "localized_name": "Starryon",
@@ -2141,7 +2205,7 @@
   },
   "PREDATOR_CandleGhost": {
     "localized_name": "Sootseer",
-    "description": "Bir zamanlar dünyanın sonu yaklaştıkça alevin gücünü kaybedeceğine inanılıyordu. Kıyamet habercileri, alev zayıflamaya her başladığında kutlamalarına başlardı; fakat sonunda, her şeyinSootseer tarafından tezgâhlanan bir şaka olduğu ortaya çıktı. En azından şimdilik."
+    "description": "Bir zamanlar dünyanın sonu yaklaştıkça alevin gücünü kaybedeceğine inanılıyordu. Kıyamet habercileri, alev zayıflamaya her başladığında kutlamalarına başlardı; fakat sonunda, her şeyin Sootseer tarafından tezgâhlanan bir şaka olduğu ortaya çıktı. En azından şimdilik."
   },
   "PREDATOR_DarkScorpion": {
     "localized_name": "Menasting",
@@ -2211,6 +2275,14 @@
     "localized_name": "Faleris Aqua",
     "description": "Avını bulduğunda tüm bölgeye şiddetli bir sağanak yağdırır. Çoğu zaman av da kaosa kurban gittiğinden, bu sürecin gerçekten av sayılıp sayılmayacağı tartışma konusudur."
   },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "Faleris Aqua",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "Blazamut",
+    "description": null
+  },
   "PREDATOR_LazyDragon": {
     "localized_name": "Relaxaurus",
     "description": "Bezgin görüntüsünün aksine son derece vahşidir. Gördüğü her şeyi av olarak algılar ve avını yemeden katiyen durmaz."
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "Blazehowl Noct",
     "description": "Çiğ eti tercih etse de kendini hep eti bozulmuş yerken bulur. Bunun sebebi silah olarak kullandığı karanlık pençeleridir. Avının lanetlendiğini bir türlü fark edemez."
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "Blazehowl Noct",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "Solenne",
@@ -2235,9 +2311,17 @@
     "localized_name": "Omascul",
     "description": "Taktığı maskenin, yüzü olmadığı söylenir. Tam önünde görünür ama asla orada değildir. Gölgelerin derinliklerinden, gece gündüz izler. Bakışlarını kaçırırsın, sana daha da yaklaşır."
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "Omascul",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "Starryon",
     "description": "Uzun, muhteşem yelesinden büyük gurur duyar. Tüylerinde bir kırık görürse o kadar utanır ki düzgün şekilde koşmaya bile odaklanamaz. Statik elektrik tüylerinin kabarmasına neden olduğu için Azurmane türünden ne pahasına olursa olsun kaçınır."
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "Starryon",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "Leafan",
@@ -2301,7 +2385,7 @@
   },
   "PREDATOR_VolcanoDragon": {
     "localized_name": "Moldron",
-    "description": "Sağlıklı bir Pal’in sırtındaki lav sorunsuz ve akıcı bir şekilde dolaşır. Kötü yaşam alışkanlıkları lav akışını yavaşlatır, zamanla dengesiz hale getirir. Durum kritik seviyeye ulaşırsa, lav tıkanır ve ve Pal aniden dev bir patlamayla ortalığı cehenneme çevirir."
+    "description": "Sağlıklı bir Pal'ın sırtındaki lav sorunsuz ve akıcı bir şekilde dolaşır. Kötü yaşam alışkanlıkları lav akışını yavaşlatır, zamanla dengesiz hale getirir. Durum kritik seviyeye ulaşırsa, lav tıkanır ve ve Pal aniden dev bir patlamayla ortalığı cehenneme çevirir."
   },
   "PREDATOR_Werewolf_Ice": {
     "localized_name": "Loupmoon Cryst",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "Cryolinx Terra",
     "description": "Büyük elleriyle pek çok şeyi kolaylıkla taşıyabilir. Ancak kısa bacakları hızını kestiğinden, işleri gecenin çökmesiyle yarım kalır."
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "Cryolinx Terra",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "Wumpo",
@@ -2377,14 +2465,14 @@
   },
   "Plesiosaur": {
     "localized_name": "Braloha",
-    "description": "Nefesine karışan polen benzeri madde her bitkiyi tozlaştırabilen mucizevi bir maddedir. Üzerinde bitkiler büyüyen Pal'i düşünürsek, kendisi biraz garip bir rakip."
+    "description": "Nefesine karışan polen benzeri madde her bitkiyi tozlaştırabilen mucizevi bir maddedir. Üzerinde bitkiler büyüyen Pal'ı düşünürsek, kendisi biraz garip bir rakip."
   },
   "Police_BowGun": {
     "localized_name": "PASG Piyadesi",
     "description": null
   },
   "Police_Chief": {
-    "localized_name": "Motivasyonsuz şef",
+    "localized_name": "Hevessiz Karakol Şefi",
     "description": null
   },
   "Police_Handgun": {
@@ -2392,15 +2480,15 @@
     "description": null
   },
   "Police_Invader_CrossBow": {
-    "localized_name": "Öz Savunma Grubu: İsyan Bastırıcı Riot",
+    "localized_name": "PASG İsyan Bastırıcı",
     "description": null
   },
   "Police_Invader_FlameThrower": {
-    "localized_name": "Öz Savunma Grubu: Temizlikçi",
+    "localized_name": "PASG Temizlikçisi",
     "description": null
   },
   "Police_Invader_GrenadeLauncher": {
-    "localized_name": "Öz Savunma Grubu: Kıdemli",
+    "localized_name": "PASG Kıdemlisi",
     "description": null
   },
   "Police_Invader_Handgun": {
@@ -2408,23 +2496,27 @@
     "description": null
   },
   "Police_Invader_Katana": {
-    "localized_name": "Öz Savunma Grubu: Kılıç Ustası",
+    "localized_name": "PASG Kılıç Ustası",
     "description": null
   },
   "Police_Invader_LaserRifle": {
-    "localized_name": "Öz Savunma Grubu: Yüksek Teknisyen",
+    "localized_name": "PASG Yüksek Teknisyeni",
     "description": null
   },
   "Police_Invader_MissileLauncher": {
-    "localized_name": "Öz Savunma Grubu: Önleyici",
+    "localized_name": "PASG Önleyicisi",
     "description": null
   },
   "Police_Invader_Rifle": {
     "localized_name": "PASG Piyadesi",
     "description": null
   },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
+    "localized_name": "PASG Piyadesi",
+    "description": null
+  },
   "Police_Invader_RocketLauncher": {
-    "localized_name": "Öz Savunma Grubu: Roketçi",
+    "localized_name": "PASG Roketçisi",
     "description": null
   },
   "Police_Invader_Shotgun": {
@@ -2740,11 +2832,11 @@
     "description": "Kayalık yerlerde yaşayıp avlanan, insanlara çok benzeyen bir Pal. Harabelerde ne zaman Robinquill Terra kemikleri bulunsa insan kemikleri de çok yakınında bulunur."
   },
   "RockBeast": {
-    "localized_name": "Kuprok",
+    "localized_name": "Pierdon",
     "description": "Daha sert kayalara vücudunu çarparak, kendini en sevdiği formda tutar. Üzerinde göçük olan bireylere dokunmamak en iyisidir. İnsanlara benzetilecek olursa, muhtemelen kahkülünü biraz fazla kestirmiştir."
   },
   "RockBeast_Ice": {
-    "localized_name": "Kuprok Cryst",
+    "localized_name": "Pierdon Cryst",
     "description": "Yönünü değiştirerek güneşlenir ve buzları en sevdiği şekle sokacak şekilde eritir. Dengesi pek iyi olmayan bireyleri ise fazla kurcalamamak gerekir. İnsanlara benzetilecek olursa, muhtemelen favorilerini fazla zorlamışlardır."
   },
   "Ronin": {
@@ -2783,6 +2875,10 @@
     "localized_name": "Broncherry Aqua",
     "description": "Kokusu çiftleşmenin öncesinde ve sonrasında büyük ölçüde değişir. Bir partner bulmadan önce keyif verici bir aroma salgılar. Bu aromaya |Masumiyet Parfümü| denir."
   },
+  "SakurajimaBoss": {
+    "localized_name": "Saya",
+    "description": null
+  },
   "SalesPerson": {
     "localized_name": "Gezgin Tüccar",
     "description": null
@@ -2809,7 +2905,7 @@
   },
   "SamuraiDog": {
     "localized_name": "Pupperai",
-    "description": "Pupperainın bölge kavgaları, göz göze gelmekle başlar ve ani bir saldırıya dönüşür. Evcilleştirdiğin Pal’lere ‘bekle’ öğretmek tehlikeli olabilir ‘tamam’ dedikten sonra içgüdüsel hareketleri durduramazsın."
+    "description": "Pupperai'nın bölge kavgaları, göz göze gelmekle başlar ve ani bir saldırıya dönüşür. Evcilleştirdiğin Pal'lara ‘bekle’ öğretmek tehlikeli olabilir ‘tamam’ dedikten sonra içgüdüsel hareketleri durduramazsın."
   },
   "Scientist_FlameThrower": {
     "localized_name": "PAL Genetik Araştırma Birimi İnfazcısı",
@@ -2844,7 +2940,7 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "Hücum Helikopteri",
+    "localized_name": "Gönüllü Muhafızlar Helikopteri",
     "description": null
   },
   "Sekhmet": {
@@ -2875,6 +2971,10 @@
     "localized_name": "Dogen",
     "description": "Mükemmel diğerkâmlığa ulaşabilmek için dinlenmeksizin meditasyon yapar. Dünyevi arzularıyla yüzleşince yemek yer ve düşünür. Bugün çok yemek yedi."
   },
+  "SkinChangeGuide": {
+    "localized_name": "Şık Pal Terbiyecisi",
+    "description": null
+  },
   "SkyDragon": {
     "localized_name": "Quivern",
     "description": "Bir Quivern ile sarılarak uyumanın ilahi bir deneyim olduğu söylenir; fakat uykusunda dönüp duranlar tarafından ezilerek cennete gönderilenlerin sayısı da az değildir."
@@ -2893,15 +2993,19 @@
   },
   "SmallYeti": {
     "localized_name": "Snugloo",
-    "description": "Snugloonın gözüne bakmak olayların görünmeyen özünü araştırmak anlamına gelen bir ifadedir. Bu arada Snugloonın gözü olup olmadığını araştıran araştırmacı nedense yoktur."
+    "description": "Snugloo'nun gözüne bakmak olayların görünmeyen özünü araştırmak anlamına gelen bir ifadedir. Bu arada Snugloo'nun gözü olup olmadığını araştıran araştırmacı nedense yoktur."
   },
   "SnakeGirl": {
     "localized_name": "Venusa",
     "description": "Anlamadığın bir şey olduğunda, başındaki yılanlarla birlikte toplantı başlatır. Ama sonuçta hepsi kendisi olduğu için hiçbir şeyi bilmediğini fark eder."
   },
+  "SnowBoss": {
+    "localized_name": "Victor",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "Frostplume",
-    "description": "Zamana karşı hassastırlar ve her sabah mutlaka aynı saatte uyanırlar. Parpagos adasında günün 24 parçaya bölünmesinin sebebinin kanatlarını açmışFrostplume’ye önden bakınca 24 kapalı alan görülmesi olduğu söylenir."
+    "description": "Zamana karşı hassastırlar ve her sabah mutlaka aynı saatte uyanırlar. Parpagos adasında günün 24 parçaya bölünmesinin sebebinin kanatlarını açmış Frostplume'ye önden bakınca 24 kapalı alan görülmesi olduğu söylenir."
   },
   "SnowTigerBeastman": {
     "localized_name": "Bastigor",
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "Beegarde",
     "description": "Elizabee için sadakat yemini etmiş bir hizmetçi. Kraliçenin zarar görmesine sebep olan herkes kovandan derhâl kovulur. Kraliçesini korumak için canını bile feda eder."
+  },
+  "SorajimaBoss": {
+    "localized_name": "Auri",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "Ada Sakini",
@@ -2983,9 +3091,13 @@
     "localized_name": "Orserk",
     "description": "Düşmanlarının yaralarına elektrik dalgaları göndererek onları içten dışa doğru kızartır. Orserk türünden bireyler arasındaki dövüşler göz açıp kapayıncaya kadar sona erer."
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "Orserk",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "Dynamoff",
-    "description": "Yiyecek kıt olan yüksek yerlerde yaşarken bazen düşmanın beynini bile yer. Daha düzenli beslenmeyi arayan bir grup alçak bölgelere inmiş ve Beakon'e doğru ayrıldığı düşünülüyor."
+    "description": "Yiyecek kıt olan yüksek yerlerde yaşarken bazen düşmanın beynini bile yer. Daha düzenli beslenmeyi arayan bir grup alçak bölgelere inmiş ve Beakon'a doğru ayrıldığı düşünülüyor."
   },
   "TropicalOstrich": {
     "localized_name": "Palumba",
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "Feybreak Halkı",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "Bjorn",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "Bjorn",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3069,7 +3189,7 @@
   },
   "VolcanoDragon": {
     "localized_name": "Moldron",
-    "description": "Sağlıklı bir Pal’in sırtındaki lav sorunsuz ve akıcı bir şekilde dolaşır. Kötü yaşam alışkanlıkları lav akışını yavaşlatır, zamanla dengesiz hale getirir. Durum kritik seviyeye ulaşırsa, lav tıkanır ve ve Pal aniden dev bir patlamayla ortalığı cehenneme çevirir."
+    "description": "Sağlıklı bir Pal'ın sırtındaki lav sorunsuz ve akıcı bir şekilde dolaşır. Kötü yaşam alışkanlıkları lav akışını yavaşlatır, zamanla dengesiz hale getirir. Durum kritik seviyeye ulaşırsa, lav tıkanır ve ve Pal aniden dev bir patlamayla ortalığı cehenneme çevirir."
   },
   "VolcanoDragon_Ice": {
     "localized_name": "Moldron Cryst",
@@ -3113,7 +3233,7 @@
   },
   "WhiteMoth_Neutral": {
     "localized_name": "Sibelyx Primo",
-    "description": "Boşluğa bakmayı sever ve çoğu zaman hareketsiz durur. Sık sık küçük Pal’lerin toplanma noktası hâline gelir."
+    "description": "Boşluğa bakmayı sever ve çoğu zaman hareketsiz durur. Sık sık küçük Pal'ların toplanma noktası hâline gelir."
   },
   "WhiteShieldDragon": {
     "localized_name": "Silvegis",
@@ -3167,6 +3287,10 @@
     "localized_name": "Astralym",
     "description": "Çok eski zamanlarda Palpagos’a düşmüş gizemli bir Pal’ın son hâli. Felaket olarak yıkım getirmiş, uzun süre mühürlü kalmış, ancak bir Pal eğitmeni tarafından yenilmiştir."
   },
+  "BOSS_WorldTreeDragon_otomo": {
+    "localized_name": "Astralym",
+    "description": "Çok eski zamanlarda Palpagos’a düşmüş gizemli bir Pal’ın son hâli. Felaket olarak yıkım getirmiş, uzun süre mühürlü kalmış, ancak bir Pal eğitmeni tarafından yenilmiştir."
+  },
   "YakushimaBoss001": {
     "localized_name": "Cthulhu’nun Gözü",
     "description": "[Terraria İş Birliği] Başka bir dünyadan gelen canavar. Burada evcilleştirilebiliyor gibi görünüyor."
@@ -3184,7 +3308,7 @@
     "description": "[Terraria İş Birliği] Başka bir dünyadan gelen canavar. Burada evcilleştirilebiliyor gibi görünüyor."
   },
   "YakushimaMonster001_Pink": {
-    "localized_name": "Kırmızı Slime",
+    "localized_name": "Parıldayan Slime",
     "description": "[Terraria İş Birliği] Başka bir dünyadan gelen canavar. Burada evcilleştirilebiliyor gibi görünüyor."
   },
   "YakushimaMonster001_Purple": {

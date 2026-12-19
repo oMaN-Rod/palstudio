@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Biancheria ad alta resistenza",
-    "description": "Biancheria resistente ma leggera, realizzata a partire da fibre speciali. Annulla i danni delle esplosioni."
+    "description": "Biancheria realizzata con Fibra ad alta resistenza. È dotata di un meccanismo che neutralizza l'impatto delle esplosioni vicine e annulla i danni da esplosione a chi la indossa e al Pal che combatte al suo fianco."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "Stivali del salto doppio",
@@ -36,8 +36,8 @@
     "description": "Anello per i pacifisti. Chi lo porta non può far scendere sotto 1 la salute del bersaglio."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Occhiali del talento",
-    "description": "Occhiali per svelare i talenti segreti di un Pal. Misura il potenziale di PV, Attacco e Difesa su una scala di 100 punti."
+    "localized_name": "Occhiali del potenziale",
+    "description": "Occhiali per svelare il potenziale nascosto di un Pal. Misura il potenziale di PV, Attacco e Difesa su una scala di 100 punti."
   },
   "AdditionalInventory_001": {
     "localized_name": "Contenitore extra piccolo",
@@ -97,7 +97,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "Generatore di materia dell'antica civiltà",
-    "description": "Un generatore dell'antica civiltà, che permette di creare ogni genere di legname o minerali grazie al potere dell'albero del mondo. Permette di scegliere le risorse desiderata, ma l'efficienza non è diversa dai macchinari odierni. Essendo un macchinario molto complesso, è possibile assegnarvi un solo Pal."
+    "description": "Un generatore dell'antica civiltà, che permette di creare ogni genere di legname o minerali grazie al potere dell'albero del mondo. Essendo un macchinario molto complesso, è possibile assegnarvi un solo Pal."
   },
   "AncientRelicRecycler": {
     "localized_name": "Convertitore di cimeli dell'antica civiltà",
@@ -117,7 +117,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Letto per Pal dell'antica civiltà",
-    "description": "Un letto per Pal di qualità estrema, con una antica capsula capace di ripristinare le forze e lenzuola morbidissime. Non esiste letto migliore per recuperare punti SAN, e riprendersi da ogni fatica. Ha le dimensioni dei letti più grandi, e può accogliere Pal giganteschi."
+    "description": "Un letto per Pal di qualità estrema, con una antica capsula capace di ripristinare le forze e lenzuola morbidissime. Non esiste letto per Pal migliore di questo per curarsi, e permette anche di recuperare punti SAN. Ha le dimensioni dei letti più grandi, e può accogliere Pal giganteschi."
   },
   "Ancient_Spa": {
     "localized_name": "Terme dell'antica civiltà",
@@ -448,8 +448,12 @@
     "description": "Un dispositivo che immagazzina l'energia degli esseri viventi sotto forma di elettricità. È l'ideale per macchinari che hanno bisogno di un'elevata densità energetica. Per farlo, hai bisogno di: Fabbrica per la produzione in serie II."
   },
   "Bio_Coolant": {
-    "localized_name": "Refrigerante biologico",
+    "localized_name": "Refrigerante criogenico",
     "description": "Un refrigerante dall'elevata efficienza realizzato grazie a componenti speciali ottenuti dai Pal. Permette di regolare la temperatura delle strutture dalla produzione più elevata. Per farlo, hai bisogno di: Fabbrica per la produzione in serie."
+  },
+  "BlackCentaurStatue": {
+    "localized_name": "Statua di Necromus",
+    "description": "Statua di Necromus per l'arredo."
   },
   "BlastFurnace4": {
     "localized_name": "Fornace gigante",
@@ -469,7 +473,7 @@
   },
   "Cake02": {
     "localized_name": "Torta di funghi",
-    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Migliora leggermente il talento dei Pal nascituri."
+    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Rende leggermente più facile lo sviluppo del potenziale dei Pal nascituri."
   },
   "Cake03": {
     "localized_name": "Torta di verdure",
@@ -477,7 +481,7 @@
   },
   "Cake04": {
     "localized_name": "Torta di verdure gourmet",
-    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Rende più probabile il verificarsi di mutazioni e lo sviluppo di talenti dei Pal nascituri."
+    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Rende più probabile il verificarsi di mutazioni e lo sviluppo del potenziale dei Pal nascituri."
   },
   "Cake05": {
     "localized_name": "Torta speciale",
@@ -517,7 +521,7 @@
   },
   "CompositeDesk": {
     "localized_name": "Tavolo da disegno",
-    "description": "Una struttura dove combinare più progetti per ottenere progetti di qualità maggiore."
+    "description": "Una struttura dove è possibile combinare più progetti per ottenere progetti di qualità maggiore. Permette anche di creare progetti per l'arredo."
   },
   "Computer": {
     "localized_name": "Computer",
@@ -589,7 +593,11 @@
   },
   "DroneLauncher": {
     "localized_name": "Lancia-droni",
-    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a otto insieme, esercitando una pressione costante sul nemico."
+    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a nove insieme, esercitando una pressione costante sul nemico."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Statua del grande volatile ornamentale",
+    "description": "Riproduzione per l'arredo della statua del grande volatile. Non permette di usare lo spostamento rapido."
   },
   "ElecBaton": {
     "localized_name": "Bastone stordente",
@@ -639,6 +647,10 @@
     "localized_name": "Base delle spedizioni Pal",
     "description": "Una struttura da cui inviare i Pal in spedizioni in dungeon e simili. I Pal in spedizione cercheranno risorse e combatteranno, riportando alla base il bottino."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Base delle spedizioni Pal (teletrasporto)",
+    "description": "Una struttura da cui inviare i Pal in spedizioni in dungeon e simili. È stata miniaturizzata grazie alla tecnologia warp dell'antica civiltà, e aumenta anche la quantità di ricompense ottenute."
+  },
   "Factory_Hard_04": {
     "localized_name": "Fabbrica per le attività avanzata",
     "description": "Una fabbrica dove realizzare oggetti e protezioni. Usa tecnologie avanzate per velocizzare la produzione. Sono necessari Pal capaci di svolgere lavoro manuale."
@@ -657,11 +669,11 @@
   },
   "FishingBait_2": {
     "localized_name": "Esca di qualità",
-    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e fa abboccare i Pal più facilmente."
+    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e fa abboccare i Pal più facilmente, aumentando leggermente la quantità di oggetti che puoi ottenere pescando."
   },
   "FishingBait_3": {
     "localized_name": "Esca di prima scelta",
-    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e rende un po' più grande la barretta del minigioco."
+    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e rende un po' più grande la barretta del minigioco, aumentando leggermente la quantità di oggetti che puoi ottenere pescando."
   },
   "FishingBait_3_A": {
     "localized_name": "Esca seducente",
@@ -875,6 +887,18 @@
     "localized_name": "Set di arredo giapponese",
     "description": "Un set di arredo per la casa in stile giapponese. Dai un tocco orientale alla tua base."
   },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "Set di uova ornamentali",
+    "description": "Un set ornamentale basato sulle uova di Pal."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "Set per l'arredo di Terraria",
+    "description": "Collaborazione con Terraria Un set di arredo per la casa. Permette di realizzare piante sintetiche, dipinti e statue."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "Set illuminazione della città perduta",
+    "description": "Un set da illuminazione della città perduta. Per accenderlo è necessaria l'elettricità."
+  },
   "FurnitureTree_Bamboo": {
     "localized_name": "Set di bambù sintetico",
     "description": "Un set di bambù da arredo. Disponi le piante come preferisci e trasforma la tua base in una foresta di bambù. Non è possibile ottenere risorse da questa struttura."
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "Box per Pal globale",
     "description": "Struttura dove puoi preservare il profilo genetico di un Pal e ripristinare un Pal a partire dal profilo salvato. È possibile trasferire i profili genetici salvati in un altro mondo."
+  },
+  "GoldBars": {
+    "localized_name": "Lingotti d'oro falsi",
+    "description": "Lingotti d'oro per l'arredo. Sono falsi, quindi non valgono nulla."
   },
   "GrapplingGun": {
     "localized_name": "Pistola con rampino",
@@ -991,6 +1019,10 @@
     "localized_name": "Statua di Frostallion",
     "description": "Statua di Frostallion da arredo."
   },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Statua di Frostallion Noct",
+    "description": "Statua di Frostallion Noct per l'arredo."
+  },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "Generatore elettrico",
     "description": "Accumula l'elettricità generata dai Pal del fulmine nella base e la usa per alimentare le strutture."
@@ -1051,6 +1083,10 @@
     "localized_name": "Katana",
     "description": "Katana per il combattimento ravvicinato. La sua lama affilata taglia in due qualunque cosa."
   },
+  "KingWhaleStatue": {
+    "localized_name": "Statua di Panthalus",
+    "description": "Statua di Panthalus per l'arredo."
+  },
   "Lab": {
     "localized_name": "Laboratorio sulle attività dei Pal",
     "description": "Una struttura dove condurre ricerche relative alle abilità dei Pal. Facendo lavorare i Pal in questa struttura, potrai portare avanti le ricerche e ottenere vari effetti."
@@ -1096,8 +1132,8 @@
     "description": "Proiettili per armi come il Lanciarazzi. Per farli, hai bisogno di: Fabbrica per la produzione in serie di armi II."
   },
   "Launcher_Meteor": {
-    "localized_name": "Lancia-meteore",
-    "description": "Un'arma incredibile ottenuta dalla lavorazione dei meteoriti. Sparando causa un'esplosione analoga all'impatto di un meteorite. Per farla, hai bisogno di: Fabbrica per la produzione in serie di armi."
+    "localized_name": "Set lancia-meteore",
+    "description": "Set con Lancia-meteore e Meteorite da lancio. Sparando causa un'esplosione analoga all'impatto di un meteorite. Per farlo, hai bisogno di: Fabbrica per la produzione in serie di armi."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "Fucile d'assalto vetusto",
@@ -1118,6 +1154,10 @@
   "ManganeseIngot": {
     "localized_name": "Lingotto di corallite",
     "description": "Una lega di Corallite, proveniente dai fondali oceanici. Resistente a elevate scariche d'energia, è perfetta per realizzare armi. Per farla, hai bisogno di: Fornace gigante."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Cava di corallite",
+    "description": "Una struttura dove produrre Corallite. Estrarre Corallite è un lavoro estremamente faticoso. Sono necessari Pal capaci di svolgere attività minerarie."
   },
   "ManualElectricGenerator": {
     "localized_name": "Generatore elettrico manuale",
@@ -1253,15 +1293,15 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "Sfera di Soralite",
-    "description": "Uno strumento con cui è possibile catturare i Pal. È una sfera di alta qualità dell'antica civiltà, la soluzione per una pacifica coesistenza coi Pal."
+    "description": "Uno strumento con cui è possibile catturare i Pal. È una sfera di alta qualità dell'antica civiltà, la soluzione per una pacifica coesistenza coi Pal. Per farla, hai bisogno di: Banco da lavoro dell'antica civiltà. È anche possibile costruire una riproduzione della sfera."
   },
   "PalSphere_Ancient_2": {
     "localized_name": "Sfera antica",
-    "description": "Uno strumento con cui è possibile catturare i Pal. La sfera perfetta: frutto delle ricerche dell'antica civiltà, creata grazie al potere dell'albero del mondo."
+    "description": "Uno strumento con cui è possibile catturare i Pal. La sfera perfetta: frutto delle ricerche dell'antica civiltà, creata grazie al potere dell'albero del mondo. Per farla, hai bisogno di: Banco da lavoro dell'antica civiltà. È anche possibile costruire una riproduzione della sfera."
   },
   "PalSphere_Exotic": {
     "localized_name": "Sfera dell'infinito",
-    "description": "Una sfera con cui è possibile catturare i Pal. Le sue prestazioni superano ogni aspettativa, e può catturare anche Pal anomali."
+    "description": "Una sfera con cui è possibile catturare i Pal. Le sue prestazioni superano ogni aspettativa, e può catturare anche Pal anomali. Per farla, hai bisogno di: Fabbrica per la produzione di sfere avanzata. È anche possibile costruire una riproduzione della sfera."
   },
   "Plastic": {
     "localized_name": "Ferro-plastica",
@@ -1274,6 +1314,10 @@
   "Polymer": {
     "localized_name": "Polimero",
     "description": "Polimero realizzato a partire dall'olio. Si usa per produrre pistole. Per farlo, hai bisogno di: Fabbrica per la produzione in serie."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Statua di Neptilius",
+    "description": "Statua di Neptilius per l'arredo."
   },
   "Potion_Extreme": {
     "localized_name": "Pozione curativa suprema",
@@ -1479,6 +1523,10 @@
     "localized_name": "Set da edificazione futuristico",
     "description": "Set per realizzare una base in stile futuristico. Include fondamenta, mura, tetto, scale e tutto il necessario per metter su casa."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Statua di Paladius",
+    "description": "Statua di Paladius per l'arredo."
+  },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "Magnete da pesca potente",
     "description": "Un potente magnete adatto alle operazioni di recupero più impegnative. Permette di recuperare oggetti e materiali dal fondo del mare."
@@ -1601,7 +1649,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Sella di Tetroise",
-    "description": "Questo oggetto permette di cavalcare Tetroise ."
+    "description": "Questo oggetto permette di cavalcare Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Sella di Tetroise Primo",
@@ -2137,31 +2185,31 @@
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "Sfera Pal",
-    "description": "Si lancia ai Pal per catturarli. Prodotta in massa, funziona solo sui Pal di basso livello."
+    "description": "Puoi realizzare una sfera da lanciare ai Pal per catturarli. Prodotta in massa, funziona solo sui Pal di basso livello. È anche possibile costruire una riproduzione della sfera."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "Sfera mega",
-    "description": "Una sfera con cui è possibile catturare i Pal. Versione migliorata che può catturare più categorie di Pal. Per farla, hai bisogno di: Banco da lavoro per sfere."
+    "description": "Una sfera con cui è possibile catturare i Pal. Versione migliorata che può catturare più categorie di Pal. Per farla, hai bisogno di: Banco da lavoro per sfere. È anche possibile costruire una riproduzione della sfera."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "Sfera giga",
-    "description": "Una sfera con cui è possibile catturare i Pal. Con questa, si possono catturare Pal abbastanza forti. Per farla, hai bisogno di: Banco da lavoro per sfere."
+    "description": "Una sfera con cui è possibile catturare i Pal. Con questa, si possono catturare Pal abbastanza forti. Per farla, hai bisogno di: Banco da lavoro per sfere. È anche possibile costruire una riproduzione della sfera."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "Sfera tera",
-    "description": "Una sfera con cui è possibile catturare i Pal. Adatta a Pal molto forti. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere."
+    "description": "Una sfera con cui è possibile catturare i Pal. Adatta a Pal molto forti. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere. È anche possibile costruire una riproduzione della sfera."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "Sfera ultra",
-    "description": "Una sfera con cui è possibile catturare i Pal. Ha caratteristiche uniche e ben pochi Pal possono sfuggirle. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere II."
+    "description": "Una sfera con cui è possibile catturare i Pal. Ha caratteristiche uniche e ben pochi Pal possono sfuggirle. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere II. È anche possibile costruire una riproduzione della sfera."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "Sfera leggendaria",
-    "description": "Una sfera con cui è possibile catturare i Pal. La sua capacità di cattura è notevole, quasi nessun Pal è in grado di sfuggirle. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere II."
+    "description": "Una sfera con cui è possibile catturare i Pal. La sua capacità di cattura è notevole, quasi nessun Pal è in grado di sfuggirle. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere II. È anche possibile costruire una riproduzione della sfera."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "Sfera definitiva",
-    "description": "Una sfera con cui è possibile catturare i Pal. Grazie alle sue eccellenti prestazioni, può catturare praticamente ogni tipo di Pal. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere II."
+    "description": "Una sfera con cui è possibile catturare i Pal. Grazie alle sue eccellenti prestazioni, può catturare praticamente ogni tipo di Pal. Per farla, hai bisogno di: Fabbrica per la produzione in serie di sfere II. È anche possibile costruire una riproduzione della sfera."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "Banco da lavoro per sfere",
@@ -2303,9 +2351,17 @@
     "localized_name": "Kit di edificazione sull'acqua",
     "description": "Strumenti con cui edificare sull'acqua. Diventa possibile costruire le fondamenta sulla superficie dell'acqua."
   },
+  "WeaponDisplay": {
+    "localized_name": "Set espositore per armi",
+    "description": "Un piedistallo per esporre le armi. È possibile costruire una versione orizzontale da mettere sul pavimento o sul tavolo, o una versione a muro da fissare alle pareti."
+  },
   "WeaponFactory_Dirty_04": {
     "localized_name": "Fabbrica di armi avanzata",
     "description": "Una fabbrica dove realizzare armi e proiettili. Usa tecnologie avanzate per velocizzare la produzione. Sono necessari Pal capaci di svolgere lavoro manuale."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Santuario dell'eco ornamentale",
+    "description": "Santuario dell'eco ornamentale per l'arredo. Anche se lo tocchi non succede nulla."
   },
   "WidePenetrateShotgun": {
     "localized_name": "Fucile a raggi penetranti",
@@ -2342,6 +2398,10 @@
   "Workbench": {
     "localized_name": "Banco da lavoro primitivo",
     "description": "Banco da lavoro primitivo dove realizzare oggetti semplici. Possono farne uso i Pal competenti nell'attività |Lavoro manuale|."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Statua di Astralym",
+    "description": "Statua di Astralym per l'arredo."
   },
   "WorldTreeIngot": {
     "localized_name": "Lingotto di Paloxite",

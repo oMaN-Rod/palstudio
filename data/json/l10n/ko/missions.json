@@ -37,7 +37,7 @@
   },
   "Main_CaptureSheepBall": {
     "localized_name": "최약체 팰",
-    "description": "SheepBall 활용: SheepBall은 쉽게 포획 가능한 약체 팰이지만 손재주가 좋아 원래는 인간이 해야 하는 다양한 수작업을 도와준다. 거점을 성장시킨다는 목표에 앞서 첫 동료로 삼기 좋은, 믿음직스러운 존재가 되어 줄 것이다. 또한 이 팰에게서 양털과 도로롱의 양고기 같은 생활에 필요한 소재를 얻을 수도 있다. 첫 거점을 세우고 이 팰을 여러 마리 포획해 두면, 거점 확충이 수월해질 것이다."
+    "description": "SheepBall 활용: SheepBall은 전투력이 약해 쉽게 포획 가능하지만 손재주가 좋아 원래는 인간이 해야 하는 다양한 수작업을 도와준다. 거점을 성장시킨다는 목표에 앞서 첫 동료로 삼기 좋은, 믿음직스러운 존재가 되어 줄 것이다. 또한 이 팰에게서 양털과 도로롱의 양고기 같은 생활에 필요한 소재를 얻을 수도 있다. 첫 거점을 세우고 이 팰을 여러 마리 포획해 두면, 거점 확충이 수월해질 것이다."
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "최약체 팰",
@@ -231,9 +231,45 @@
     "localized_name": "최고로 낚시하기 좋은 날",
     "description": "낚시는 잘 돼가고 있어? {PalName}은(는) 이 주변 물가에 있을 거야. {PalName}의 살을 얻게 된다면 꼭 나눠 줘!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "만고천추의 세월에 봄이 왔도다",
+    "description": "당신은 천양향 주민에게서, 아우리를 도와달라는 부탁을 받았다."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "수감된 지배자",
+    "description": "당신은 사막 주민에게서 수감된 마커스의 태도를 고분고분하게 만들어 달라는 부탁을 받았다."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "다시 타오르는 영혼",
+    "description": "당신은 영원한 불꽃의 동지 신자에게서 액슬의 영혼에 불꽃을 되찾아 달라는 부탁을 받았다."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "그대, 스스로를 속이지 말지어다",
+    "description": "당신은 대나무숲 주민에게서, 릴리를 찾아달라는 부탁을 받았다."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "자유에 취해",
+    "description": "당신은 사야에게서 어떤 물건을 수집해 달라는 부탁을 받았다."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "관찰 필요 대상",
+    "description": "당신은 유전자 연구 부대 대원에게서 빅터를 찾아가 달라는 부탁을 받았다."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "진정한 왕",
+    "description": "당신은 천락의 민족에게서, 비에른을 찾아달라는 부탁을 받았다."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "별의 종말",
+    "description": "당신은 바람 부는 섬의 해변에서, 제날라와 재회했다."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "베테랑 팰 사냥꾼의 의뢰",
     "description": "그대의 눈에서… 비범한 기운이 감돌고 있소. 사냥꾼과 같은 그 눈빛, 실로 날카롭기 그지없구려. 그대의 실력을 보고 한 가지 부탁을 드리고자 하오."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "신생",
+    "description": "제날라는 당신에게 소재 수집을 부탁하고 싶은 모양이다."
   },
   "Sub_Breeder01": {
     "localized_name": "배합의 첫걸음",
@@ -423,6 +459,10 @@
     "localized_name": "금속 탐지",
     "description": "어떤가? 크로마이트를 모아왔나? 금속 탐지기가 있으면 이 섬 어딘가에 묻힌 크로마이트를 찾을 수 있을지도 모를 걸세."
   },
+  "Sub_SkinChange": {
+    "localized_name": "팰에게도 의상을",
+    "description": "당신은 멋쟁이 팰 조련사에게서 |팰 치장용 장치|에 관한 설명을 들었다."
+  },
   "Sub_StrongOldMan01": {
     "localized_name": "붙잡힌 모험가",
     "description": "당신은 감옥에 갇혀 있던 섬 주민으로 보이는 인물을 구조했으나 이를 눈치챈 밀렵단 단원이 몰려오고 말았다. 우선은 적을 격퇴해 안전을 확보하자."
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "과거",
-    "description": "세계수 기슭에서 기다리던 해럴드는, 당신에게 밝히고 싶은 비밀이 있는 모양이다. 과거와 마주하고, 참회하고 싶은 것인가. 아니면 그 족적을, 누군가의 기억에 남기고 싶은 것인가. 결의가 담긴 그의 옆얼굴을 보아도, 진의를 알 수는 없었다."
+    "description": "해럴드는, 당신에게 밝히고 싶은 비밀이 있는 모양이다. 과거와 마주하고, 참회하고 싶은 것인가. 아니면 그 족적을, 누군가의 기억에 남기고 싶은 것인가. 결의가 담긴 그의 옆얼굴을 보아도, 진의를 알 수는 없었다."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "기사의 최후",
     "description": "당신은, 그들의 결말을 지켜본다."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "약육강식",
+    "description": "당신에게서 세계수와 재앙에 관한 이야기를 들은 마커스는, 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "더욱 높은 경지로",
+    "description": "당신에게서 세계수와 재앙에 관한 이야기를 들은 액슬은, 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "너와 함께라면",
+    "description": "당신에게서 세계수와 재앙에 관한 이야기를 들은 조이는, 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "약속을 지키기 위해",
+    "description": "당신에게서 세계수와 재앙에 관한 이야기를 들은 릴리는, 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "영원을 깨부수리라",
+    "description": "당신에게서 세계수와 재앙에 관한 이야기를 들은 사야는, 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "능력 향상 실험",
+    "description": "재앙과 맞설 대비책에 만전을 기하기 위해 빅터는 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "여명을 밝히기 위해",
+    "description": "결의를 다진 아우리는 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "자, 함께 가자꾸나",
+    "description": "비에른은 재앙을 타도하고자 더욱 강한 힘을 원하는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "마커스의 의뢰",
+    "description": "마커스에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "액슬의 의뢰",
+    "description": "액슬은 당신과 다시 한번 싸우고 싶어 하는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "사야의 의뢰",
+    "description": "사야에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "빅터의 의뢰",
+    "description": "빅터에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "아우리의 의뢰",
+    "description": "아우리에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "비에른의 의뢰",
+    "description": "비에른에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "마커스의 의뢰",
+    "description": "마커스에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "액슬의 의뢰",
+    "description": "액슬은 당신과 다시 한번 싸우고 싶어 하는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "릴리의 의뢰",
+    "description": "릴리에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "릴리의 의뢰",
+    "description": "릴리에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "사야의 의뢰",
+    "description": "사야에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "빅터의 의뢰",
+    "description": "빅터에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "아우리의 의뢰",
+    "description": "아우리에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "비에른의 의뢰",
+    "description": "비에른에게 당신의 도움을 필요로 하는 일이 있는 모양이다."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "달의 뒷면으로부터",
+    "description": "당신은 |끝자락 어촌|에서 만난 팰 조련사로부터 추가 조사 의뢰를 받았다. 설계도를 바탕으로 천상의 인장을(를) 제작하고 거점에 건축한 소환의 제단에 바쳐 보자."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "차원을 넘어서",
+    "description": "당신은 기묘한 생물을 데리고 다니는 팰 조련사로부터 |끝자락 어촌| 근처에 갑자기 나타났다는 작은 섬의 조사 의뢰를 받았다."
   },
   "Sub_Zoe01": {
     "localized_name": "이겼다고 해서 잘난 척하진 마",

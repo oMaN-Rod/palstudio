@@ -319,6 +319,10 @@
     "localized_name": "Free Pal Alliance Judicator",
     "description": null
   },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "Free Pal Alliance Judicator",
+    "description": null
+  },
   "Believer_Fat_Cane_Tower": {
     "localized_name": "Free Pal Alliance Judicator",
     "description": null
@@ -479,6 +483,10 @@
     "localized_name": "Chikipi",
     "description": "Extremely weak and far too delicious. It is one of the weakest Pals alongside SheepBall. No matter how many are hunted, they just keep appearing."
   },
+  "ChickenPal_Gold": {
+    "localized_name": "Chikipi",
+    "description": null
+  },
   "ClioneTwins": {
     "localized_name": "Amione",
     "description": "If one disappears, another simply shows up to take its place, and life goes on like nothing happened. For Amione, companionship is everything."
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "Xenolord",
-    "description": "-Destination reached. Priority: Locate entity |Supersonic Dragon| -Note: Conquest deadline exceeded by <://Error_Code:126DC> years. -Update: No conquest traces found. Naturalization confirmed. Commence elimination protocol. -Staff Memo: Refrain from forgetting or consuming critical data!"
+    "description": "-Destination reached. Priority: Locate entity |Supersonic Dragon| -Note: Conquest deadline exceeded by <://Error_Code:146DC> years. -Update: No conquest traces found. Naturalization confirmed. Commence elimination protocol. -Staff Memo: Refrain from forgetting or consuming critical data!"
   },
   "DarkScorpion": {
     "localized_name": "Menasting",
@@ -562,6 +570,10 @@
   "Deer_Ground": {
     "localized_name": "Eikthyrdeer Terra",
     "description": "The individual with the hardest horns becomes the leader. Once the horns are lost, so too is its leadership status. It leaves the herd amidst farewell glances and quietly returns to the earth."
+  },
+  "DesertBoss": {
+    "localized_name": "Marcus",
+    "description": null
   },
   "Doctor": {
     "localized_name": "Islander",
@@ -605,11 +617,15 @@
   },
   "ElecSnail": {
     "localized_name": "Snock",
-    "description": "Tossing an Snock into the bath for a shock spa is considered a traditional health practice. That is to say, the results may be rather shocking."
+    "description": "Tossing a Snock into the bath for a shock spa is considered a traditional health practice. That is to say, the results may be rather shocking."
   },
   "ElecSnail_Ground": {
-    "localized_name": "Snock Lux",
-    "description": "Tossing a heated Snock Lux into the bath for a scorching spa was once a fad of the distant past. Owing to a recent revival, it is now quite literally a hot trend."
+    "localized_name": "Snock Terra",
+    "description": "Tossing a heated Snock Terra into the bath for a scorching spa was once a fad of the distant past. Owing to a recent revival, it is now quite literally a hot trend."
+  },
+  "ElectricBoss": {
+    "localized_name": "Axel",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "Islander",
@@ -917,7 +933,7 @@
   },
   "FlameBambi": {
     "localized_name": "Rooby",
-    "description": "Wild Rooby surprisingly never get sick. Eating one piece of charcoal a day, made by burning a branch, is the secret to its eternal health."
+    "description": "Wild Rooby surprisingly never gets sick. Eating one piece of charcoal a day, made by burning a branch, is the secret to its eternal health."
   },
   "FlameBuffalo": {
     "localized_name": "Arsox",
@@ -959,6 +975,14 @@
     "localized_name": "Celaray Lux",
     "description": "Its flashy patterns help it attract a partner. But after a long history of electrocution incidents involving Celaray Lux, yellow-and-black stripes are now seen across the island as a sign of danger."
   },
+  "ForestBoss": {
+    "localized_name": "Lily",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "Lily",
+    "description": null
+  },
   "FoxExorcist": {
     "localized_name": "Flaracle",
     "description": "It focuses its mind and reads the future through flames. Should it glimpse an inconvenient destiny, it relentlessly rerolls the prophecy until it gets a favorable result. That is why the future of Flaracle is always exceptionally bright!"
@@ -983,6 +1007,10 @@
     "localized_name": "Victor & Shadowbeak",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Victor & Shadowbeak",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "Auri & Shaolong",
     "description": "Its ring is reserved for a special occasion: upon meeting its destined companion, the rings are traded, a symbol of their eternal partnership."
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "Auri & Shaolong",
     "description": "Its ring is reserved for a special occasion: upon meeting its destined companion, the rings are traded, a symbol of their eternal partnership."
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Auri & Shaolong",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "Zoe & Grizzbolt",
@@ -1011,6 +1043,14 @@
     "localized_name": "Marcus & Faleris",
     "description": "When it finds its prey it unleashes a whirlwind of flames, burning the entire area to ash. Faleris breath is known for its pleasing scent."
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "Lily & Lyleen",
     "description": "A docile Pal full of love. It watches over small Pals who have lost their parents. It uses a full-power SolarBeam to discipline naughty Pals."
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "Lily & Lyleen",
     "description": "A docile Pal full of love. It watches over small Pals who have lost their parents. It uses a full-power SolarBeam to discipline naughty Pals."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Lily & Lyleen",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "Saya & Selyne",
@@ -1031,6 +1075,10 @@
     "localized_name": "Selyne",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Saya & Selyne",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "Bjorn & Bastigor",
     "description": "The sight of anything round gives it an uncontrollable urge to punch it. For SnowTigerBeastMan the toughest challenge, after simply living, is making a snowman."
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "Bjorn & Bastigor",
     "description": "The sight of anything round gives it an uncontrollable urge to punch it. For SnowTigerBeastMan the toughest challenge, after simply living, is making a snowman."
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "Bjorn & Bastigor",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "Axel & Orserk",
@@ -1047,11 +1099,19 @@
     "localized_name": "Axel & Orserk",
     "description": "It sends electricity into its foes' wounds, roasting them from the inside out. Fights between Orserk end in the blink of an eye."
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Axel & Orserk",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "Zenara & Astralym",
     "description": "A shadow of its former self, this mysterious Pal descended upon the Palpagos long ago. Bringing ruin and calamity, it was sealed away for millennia until it was ultimately defeated by a certain Pal Tamer"
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "Zenara & Astralym",
+    "description": "A shadow of its former self, this mysterious Pal descended upon the Palpagos long ago. Bringing ruin and calamity, it was sealed away for millennia until it was ultimately defeated by a certain Pal Tamer"
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "Zenara & Astralym",
     "description": "A shadow of its former self, this mysterious Pal descended upon the Palpagos long ago. Bringing ruin and calamity, it was sealed away for millennia until it was ultimately defeated by a certain Pal Tamer"
   },
@@ -1695,6 +1755,10 @@
     "localized_name": "Black Marketeer",
     "description": null
   },
+  "Male_DarkTrader01_Quest": {
+    "localized_name": "Black Marketeer",
+    "description": null
+  },
   "Male_DarkTrader02": {
     "localized_name": "Medal Merchant",
     "description": null
@@ -2211,6 +2275,14 @@
     "localized_name": "Faleris Aqua",
     "description": "When it finds its prey, it unleashes a mighty torrent, sweeping the entire area. More often than not, the prey gets swept away in the chaos, leaving one to wonder whether this truly counts as hunting."
   },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "Faleris Aqua",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "Blazamut",
+    "description": null
+  },
   "PREDATOR_LazyDragon": {
     "localized_name": "Relaxaurus",
     "description": "Contrary to its blasé appearance, it's quite ferocious. It perceives everything in its sight as prey and will stop at nothing to devour it."
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "Blazehowl Noct",
     "description": "While it prefers raw meat, it always ends up eating tainted meat. This is due to its dark claws, which it uses as its weapon—it simply doesn't realize its prey gets cursed."
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "Blazehowl Noct",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "Solenne",
@@ -2235,9 +2311,17 @@
     "localized_name": "Omascul",
     "description": "The mask it wears is not its face, they say. It seems in front, but it's not there, no way. From shadows deep, it watches night and day. Glance away, and closer it will stray."
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "Omascul",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "Starryon",
     "description": "It takes great pride in its flowing, gorgeous mane. If it finds a split end, it becomes so mortified it can't focus on running properly. Because static electricity makes its hair frizzy, it avoids Azurmane at all costs."
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "Starryon",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "Leafan",
@@ -2315,6 +2399,10 @@
     "localized_name": "Cryolinx Terra",
     "description": "It can easily carry many items with its large hands. However, its short legs slow its pace, often leaving it overtaken by nightfall."
   },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "Cryolinx Terra",
+    "description": null
+  },
   "PREDATOR_Yeti": {
     "localized_name": "Wumpo",
     "description": "Researchers once tried to shave off its hair to reveal its true form. In the end, only hair was left, as if that was all there was to begin with."
@@ -2377,7 +2465,7 @@
   },
   "Plesiosaur": {
     "localized_name": "Braloha",
-    "description": "Its breath carries a miraculous, pollen-like substance that pollinates any plant it touches. For plant-based Pals, being near it can be a bit… complicated."
+    "description": "Its breath carries a miraculous, pollen-like substance that pollinates any plant it touches. For plant-based Pals, being near it can be a bit... complicated."
   },
   "Police_BowGun": {
     "localized_name": "PIDF Rifleman",
@@ -2420,6 +2508,10 @@
     "description": null
   },
   "Police_Invader_Rifle": {
+    "localized_name": "PIDF Rifleman",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
     "localized_name": "PIDF Rifleman",
     "description": null
   },
@@ -2783,6 +2875,10 @@
     "localized_name": "Broncherry Aqua",
     "description": "Its scent drastically changes before and after pairing. It exudes a pleasing aroma before finding a partner, which is called the |Perfume of Purity.|"
   },
+  "SakurajimaBoss": {
+    "localized_name": "Saya",
+    "description": null
+  },
   "SalesPerson": {
     "localized_name": "Wandering Merchant",
     "description": null
@@ -2844,7 +2940,7 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "Attack Chopper",
+    "localized_name": "PIDF Drone",
     "description": null
   },
   "Sekhmet": {
@@ -2875,6 +2971,10 @@
     "localized_name": "Dogen",
     "description": "Striving for a state of selflessness, it meditates endlessly. After confronting its worldly desires, it eats a meal and reflects. It ate too much today."
   },
+  "SkinChangeGuide": {
+    "localized_name": "Stylish Pal Tamer",
+    "description": null
+  },
   "SkyDragon": {
     "localized_name": "Quivern",
     "description": "Sleeping while cuddling a Quivern is said to be a heavenly experience, but there are some who have been crushed and sent to heaven by ones that toss and turn in their sleep."
@@ -2899,6 +2999,10 @@
     "localized_name": "Venusa",
     "description": "Whenever it's confused, it resorts to consulting with the snakes on its head. However, since they're all ultimately the same being, it comes to understand that nothing is understood."
   },
+  "SnowBoss": {
+    "localized_name": "Victor",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "Frostplume",
     "description": "So precise is its sense of time that it awakens at the exact same hour every morning. According to Palpagos lore, a day was divided into 24 parts because when Frostplume spreads its tail feathers wide, it reveals a pattern with 24 distinct spaces."
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "Beegarde",
     "description": "A servant that pledges loyalty to Elizabee. Any that cause harm to the queen are immediately expelled from the hive. It will gladly give its life to protect its queen."
+  },
+  "SorajimaBoss": {
+    "localized_name": "Auri",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "Islander",
@@ -2983,6 +3091,10 @@
     "localized_name": "Orserk",
     "description": "It sends electricity into its foes' wounds, roasting them from the inside out. Fights between Orserk end in the blink of an eye."
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "Orserk",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "Dynamoff",
     "description": "With so little to eat at high altitudes, it will occasionally even feast on its enemies' brains. It is thought that groups seeking a more dependable food source descended to lower skies, ultimately diverging into Beakon."
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "Feybreak Warrior",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "Bjorn",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "Bjorn",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3085,7 +3205,7 @@
   },
   "WeaselDragon_Fire": {
     "localized_name": "Chillet Ignis",
-    "description": "It can curl up its body and roll around so fast that sparks fly. Sparks also fly when it feels excited. If you stroke it too much, this pal will get fired up, literally!"
+    "description": "It can curl up its body and roll around so fast that sparks fly. Sparks also fly when it feels excited. If you stroke it too much, this Pal will get fired up, literally!"
   },
   "Werewolf": {
     "localized_name": "Loupmoon",
@@ -3164,6 +3284,10 @@
     "description": "Compared to SheepBall, it has finer wool and a temperament more suited for domestication. However, it has historically always been kept as a pet. Cuteness is considered a virtue."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "A shadow of its former self, this mysterious Pal descended upon the Palpagos long ago. Bringing ruin and calamity, it was sealed away for millennia until it was ultimately defeated by a certain Pal Tamer"
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "A shadow of its former self, this mysterious Pal descended upon the Palpagos long ago. Bringing ruin and calamity, it was sealed away for millennia until it was ultimately defeated by a certain Pal Tamer"
   },

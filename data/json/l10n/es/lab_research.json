@@ -1,74 +1,74 @@
 {
   "Cool1": {
-    "localized_name": "Almacenamiento en frío, nv. 1",
+    "localized_name": "Almacenamiento en frío 1",
     "description": null
   },
   "Cool1_2": {
-    "localized_name": "Enfriamiento, nv. 1",
+    "localized_name": "Estudio de enfriamiento 1",
     "description": null
   },
   "Cool1_3": {
-    "localized_name": "Enfriamiento, nv. 2",
+    "localized_name": "Estudio de enfriamiento 2",
     "description": null
   },
   "Cool1_4": {
-    "localized_name": "Enfriamiento, nv. 3",
+    "localized_name": "Estudio de enfriamiento 3",
     "description": null
   },
   "Cool1_5": {
-    "localized_name": "Enfriamiento, nv. 4",
+    "localized_name": "Estudio de enfriamiento 4",
     "description": null
   },
   "Cool1_6": {
-    "localized_name": "Enfriamiento, nv. 5",
+    "localized_name": "Estudio de enfriamiento 5",
     "description": null
   },
   "Cool2": {
-    "localized_name": "Aceleración de eclosión, nv. 1",
+    "localized_name": "Aceleración de eclosión 1",
     "description": null
   },
   "Cool2_2": {
-    "localized_name": "Aceleración de eclosión, nv. 2",
+    "localized_name": "Aceleración de eclosión 2",
     "description": null
   },
   "Cool2_3": {
-    "localized_name": "Aceleración de eclosión, nv. 3",
+    "localized_name": "Aceleración de eclosión 3",
     "description": null
   },
   "Cool2_4": {
-    "localized_name": "Aceleración de eclosión, nv. 4",
+    "localized_name": "Aceleración de eclosión 4",
     "description": null
   },
   "Cool3": {
-    "localized_name": "Consejos para el estudio de enfriamiento, nv. 1",
+    "localized_name": "Consejos para el estudio de enfriamiento 1",
     "description": null
   },
   "Cool3_2": {
-    "localized_name": "Consejos para el estudio de enfriamiento, nv. 2",
+    "localized_name": "Consejos para el estudio de enfriamiento 2",
     "description": null
   },
   "Cool3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "Cool3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "Cool3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "Cool4": {
-    "localized_name": "Almacenamiento en frío, nv. 2",
+    "localized_name": "Almacenamiento en frío 2",
     "description": null
   },
   "Cool4_2": {
-    "localized_name": "Almacenamiento en frío, nv. 3",
+    "localized_name": "Almacenamiento en frío 3",
     "description": null
   },
   "Cool4_3": {
-    "localized_name": "Almacenamiento en frío, nv. 4",
+    "localized_name": "Almacenamiento en frío 4",
     "description": null
   },
   "Cool5": {
@@ -76,71 +76,71 @@
     "description": null
   },
   "Deforest1": {
-    "localized_name": "Tala, nv. 1",
+    "localized_name": "Estudio de tala 1",
     "description": null
   },
   "Deforest1_2": {
-    "localized_name": "Tala, nv. 2",
+    "localized_name": "Estudio de tala 2",
     "description": null
   },
   "Deforest1_3": {
-    "localized_name": "Tala, nv. 3",
+    "localized_name": "Estudio de tala 3",
     "description": null
   },
   "Deforest1_4": {
-    "localized_name": "Tala, nv. 4",
+    "localized_name": "Estudio de tala 4",
     "description": null
   },
   "Deforest1_5": {
-    "localized_name": "Tala, nv. 5",
+    "localized_name": "Estudio de tala 5",
     "description": null
   },
   "Deforest1_6": {
-    "localized_name": "Tala, nv. 6",
+    "localized_name": "Estudio de tala 6",
     "description": null
   },
   "Deforest2": {
-    "localized_name": "Expedición corta, nv. 1",
+    "localized_name": "Reducción del tiempo de expedición 1",
     "description": null
   },
   "Deforest2_2": {
-    "localized_name": "Secretos de expedición, nv. 1",
+    "localized_name": "Secretos de expedición 1",
     "description": null
   },
   "Deforest2_3": {
-    "localized_name": "Expedición corta, nv. 2",
+    "localized_name": "Reducción del tiempo de expedición 2",
     "description": null
   },
   "Deforest2_4": {
-    "localized_name": "Secretos de expedición, nv. 2",
+    "localized_name": "Secretos de expedición 2",
     "description": null
   },
   "Deforest2_5": {
-    "localized_name": "Expedición corta, nv. 3",
+    "localized_name": "Reducción del tiempo de expedición 3",
     "description": null
   },
   "Deforest2_6": {
-    "localized_name": "Secretos de expedición, nv. 3",
+    "localized_name": "Secretos de expedición 3",
     "description": null
   },
   "Deforest3": {
-    "localized_name": "Estudio de tala, nv. 1",
+    "localized_name": "Consejos de tala 1",
     "description": null
   },
   "Deforest3_2": {
-    "localized_name": "Estudio de tala, nv. 2",
+    "localized_name": "Consejos de tala 2",
     "description": null
   },
   "Deforest3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "Deforest3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "Deforest3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "Deforest4": {
@@ -148,79 +148,79 @@
     "description": null
   },
   "EmitFlame1": {
-    "localized_name": "Encender fuego, nv. 1",
+    "localized_name": "Estudio para encender fuegos 1",
     "description": null
   },
   "EmitFlame1_2": {
-    "localized_name": "Encender fuego, nv. 2",
+    "localized_name": "Estudio para encender fuegos 2",
     "description": null
   },
   "EmitFlame1_3": {
-    "localized_name": "Encender fuego, nv. 3",
+    "localized_name": "Estudio para encender fuegos 3",
     "description": null
   },
   "EmitFlame1_4": {
-    "localized_name": "Encender fuego, nv. 4",
+    "localized_name": "Estudio para encender fuegos 4",
     "description": null
   },
   "EmitFlame1_5": {
-    "localized_name": "Encender fuego, nv. 5",
+    "localized_name": "Estudio para encender fuegos 5",
     "description": null
   },
   "EmitFlame1_6": {
-    "localized_name": "Encender fuego, nv. 6",
+    "localized_name": "Estudio para encender fuegos 6",
     "description": null
   },
   "EmitFlame2": {
-    "localized_name": "Aceleración de eclosión, nv. 1",
+    "localized_name": "Aceleración de eclosión 1",
     "description": null
   },
   "EmitFlame2_2": {
-    "localized_name": "Aceleración de eclosión, nv. 2",
+    "localized_name": "Aceleración de eclosión 2",
     "description": null
   },
   "EmitFlame2_3": {
-    "localized_name": "Aceleración de eclosión, nv. 3",
+    "localized_name": "Aceleración de eclosión 3",
     "description": null
   },
   "EmitFlame2_4": {
-    "localized_name": "Aceleración de eclosión, nv. 4",
+    "localized_name": "Aceleración de eclosión 4",
     "description": null
   },
   "EmitFlame3": {
-    "localized_name": "Estudio para encender fuegos, nv. 1",
+    "localized_name": "Consejos para encender fuegos 1",
     "description": null
   },
   "EmitFlame3_2": {
-    "localized_name": "Estudio para encender fuegos, nv. 2",
+    "localized_name": "Consejos para encender fuegos 2",
     "description": null
   },
   "EmitFlame3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "EmitFlame3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "EmitFlame3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "EmitFlame4": {
-    "localized_name": "Técnicas de cocina en masa, nv. 1",
+    "localized_name": "Técnicas de cocina en masa 1",
     "description": null
   },
   "EmitFlame4_2": {
-    "localized_name": "Ideas de refinación, nv. 1",
+    "localized_name": "Ideas de refinación 1",
     "description": null
   },
   "EmitFlame4_3": {
-    "localized_name": "Técnicas de cocina en masa, nv. 2",
+    "localized_name": "Técnicas de cocina en masa 2",
     "description": null
   },
   "EmitFlame4_4": {
-    "localized_name": "Ideas de refinación, nv. 2",
+    "localized_name": "Ideas de refinación 2",
     "description": null
   },
   "EmitFlame5": {
@@ -228,71 +228,71 @@
     "description": null
   },
   "GenerateEnergy1": {
-    "localized_name": "Producción eléctrica, nv. 1",
+    "localized_name": "Estudio de producción eléctrica 1",
     "description": null
   },
   "GenerateEnergy1_2": {
-    "localized_name": "Producción eléctrica, nv. 2",
+    "localized_name": "Estudio de producción eléctrica 2",
     "description": null
   },
   "GenerateEnergy1_3": {
-    "localized_name": "Producción eléctrica, nv. 3",
+    "localized_name": "Estudio de producción eléctrica 3",
     "description": null
   },
   "GenerateEnergy1_4": {
-    "localized_name": "Producción eléctrica, nv. 4",
+    "localized_name": "Estudio de producción eléctrica 4",
     "description": null
   },
   "GenerateEnergy1_5": {
-    "localized_name": "Producción eléctrica, nv. 5",
+    "localized_name": "Estudio de producción eléctrica 5",
     "description": null
   },
   "GenerateEnergy1_6": {
-    "localized_name": "Producción eléctrica, nv. 6",
+    "localized_name": "Estudio de producción eléctrica 6",
     "description": null
   },
   "GenerateEnergy2": {
-    "localized_name": "Ideas de almacenamiento eléctrico, nv. 1",
+    "localized_name": "Ideas de almacenamiento eléctrico 1",
     "description": null
   },
   "GenerateEnergy2_2": {
-    "localized_name": "Ideas de almacenamiento eléctrico, nv. 2",
+    "localized_name": "Ideas de almacenamiento eléctrico 2",
     "description": null
   },
   "GenerateEnergy2_3": {
-    "localized_name": "Ideas de almacenamiento eléctrico, nv. 3",
+    "localized_name": "Ideas de almacenamiento eléctrico 3",
     "description": null
   },
   "GenerateEnergy3": {
-    "localized_name": "Estudio de producción eléctrica, nv. 1",
+    "localized_name": "Consejos de producción eléctrica 1",
     "description": null
   },
   "GenerateEnergy3_2": {
-    "localized_name": "Estudio de producción eléctrica, nv. 2",
+    "localized_name": "Consejos de producción eléctrica 2",
     "description": null
   },
   "GenerateEnergy3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "GenerateEnergy3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "GenerateEnergy3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "GenerateEnergy4": {
-    "localized_name": "Secretos de ahorro energético, nv. 1",
+    "localized_name": "Secretos de ahorro energético 1",
     "description": null
   },
   "GenerateEnergy4_2": {
-    "localized_name": "Secretos de ahorro energético, nv. 2",
+    "localized_name": "Secretos de ahorro energético 2",
     "description": null
   },
   "GenerateEnergy4_3": {
-    "localized_name": "Secretos de ahorro energético, nv. 3",
+    "localized_name": "Secretos de ahorro energético 3",
     "description": null
   },
   "GenerateEnergy5": {
@@ -300,87 +300,87 @@
     "description": null
   },
   "Handcraft1": {
-    "localized_name": "Vel. de trabajo, nv. 1",
+    "localized_name": "Vel. de trabajo manual 1",
     "description": null
   },
   "Handcraft1_2": {
-    "localized_name": "Vel. de trabajo, nv. 2",
+    "localized_name": "Vel. de trabajo manual 2",
     "description": null
   },
   "Handcraft1_3": {
-    "localized_name": "Vel. de trabajo, nv. 3",
+    "localized_name": "Vel. de trabajo manual 3",
     "description": null
   },
   "Handcraft1_4": {
-    "localized_name": "Vel. de trabajo, nv. 4",
+    "localized_name": "Vel. de trabajo manual 4",
     "description": null
   },
   "Handcraft1_5": {
-    "localized_name": "Vel. de trabajo, nv. 5",
+    "localized_name": "Vel. de trabajo manual 5",
     "description": null
   },
   "Handcraft1_6": {
-    "localized_name": "Vel. de trabajo, nv. 6",
+    "localized_name": "Vel. de trabajo manual 6",
     "description": null
   },
   "Handcraft2": {
-    "localized_name": "Técnica de ahorro de elaboración de equipo defensivo, nv. 1",
+    "localized_name": "Técnica de ahorro de elaboración de equipo defensivo 1",
     "description": null
   },
   "Handcraft2_2": {
-    "localized_name": "Técnica de ahorro de elaboración de equipo Pal, nv. 1",
+    "localized_name": "Técnica de ahorro de elaboración de equipo Pal 1",
     "description": null
   },
   "Handcraft2_3": {
-    "localized_name": "Técnica de ahorro de elaboración de armas, nv. 1",
+    "localized_name": "Técnica de ahorro de elaboración de armas 1",
     "description": null
   },
   "Handcraft2_4": {
-    "localized_name": "Técnica de ahorro de elaboración de equipo defensivo, nv. 2",
+    "localized_name": "Técnica de ahorro de elaboración de equipo defensivo 2",
     "description": null
   },
   "Handcraft2_5": {
-    "localized_name": "Técnica de ahorro de elaboración de equipo Pal, nv. 2",
+    "localized_name": "Técnica de ahorro de elaboración de equipo Pal 2",
     "description": null
   },
   "Handcraft2_6": {
-    "localized_name": "Técnica de ahorro de elaboración de armas, nv. 2",
+    "localized_name": "Técnica de ahorro de elaboración de armas 2",
     "description": null
   },
   "Handcraft3": {
-    "localized_name": "Estudio de trabajos manuales, nv. 1",
+    "localized_name": "Estudio de trabajos manuales 1",
     "description": null
   },
   "Handcraft3_2": {
-    "localized_name": "Estudio de trabajos manuales, nv. 2",
+    "localized_name": "Estudio de trabajos manuales 2",
     "description": null
   },
   "Handcraft3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "Handcraft3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "Handcraft3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "Handcraft4": {
-    "localized_name": "Técnica de duplicado de esferas, nv. 1",
+    "localized_name": "Técnica de duplicado de esferas 1",
     "description": null
   },
   "Handcraft4_2": {
-    "localized_name": "Técnica de duplicado de munición, nv. 1",
+    "localized_name": "Técnica de duplicado de munición 1",
     "description": null
   },
   "Handcraft4_3": {
-    "localized_name": "Técnica de duplicado de esferas, nv. 2",
+    "localized_name": "Técnica de duplicado de esferas 2",
     "description": null
   },
   "Handcraft4_4": {
-    "localized_name": "Técnica de duplicado de munición, nv. 2",
+    "localized_name": "Técnica de duplicado de munición 2",
     "description": null
   },
   "Handcraft5": {
@@ -388,59 +388,59 @@
     "description": null
   },
   "Medicine1": {
-    "localized_name": "Elaboración de medicinas, nv. 1",
+    "localized_name": "Estudio de elaboración de medicinas 1",
     "description": null
   },
   "Medicine1_2": {
-    "localized_name": "Elaboración de medicinas, nv. 2",
+    "localized_name": "Estudio de elaboración de medicinas 2",
     "description": null
   },
   "Medicine1_3": {
-    "localized_name": "Elaboración de medicinas, nv. 3",
+    "localized_name": "Estudio de elaboración de medicinas 3",
     "description": null
   },
   "Medicine1_4": {
-    "localized_name": "Elaboración de medicinas, nv. 4",
+    "localized_name": "Estudio de elaboración de medicinas 4",
     "description": null
   },
   "Medicine1_5": {
-    "localized_name": "Elaboración de medicinas, nv. 5",
+    "localized_name": "Estudio de elaboración de medicinas 5",
     "description": null
   },
   "Medicine1_6": {
-    "localized_name": "Elaboración de medicinas, nv. 6",
+    "localized_name": "Estudio de elaboración de medicinas 6",
     "description": null
   },
   "Medicine2": {
-    "localized_name": "Consejos para el estudio de elaboración de medicinas, nv. 1",
+    "localized_name": "Consejos para el estudio de medicinas 1",
     "description": null
   },
   "Medicine2_2": {
-    "localized_name": "Consejos para el estudio de elaboración de medicinas, nv. 2",
+    "localized_name": "Consejos para el estudio de medicinas 2",
     "description": null
   },
   "Medicine2_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "Medicine2_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "Medicine2_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "Medicine3": {
-    "localized_name": "Técnica de ahorro de elaboración de medicinas, nv. 1",
+    "localized_name": "Técnica de ahorro de elaboración de medicinas 1",
     "description": null
   },
   "Medicine3_2": {
-    "localized_name": "Técnica de ahorro de elaboración de medicinas, nv. 2",
+    "localized_name": "Técnica de ahorro de elaboración de medicinas 2",
     "description": null
   },
   "Medicine3_3": {
-    "localized_name": "Técnica de ahorro de elaboración de medicinas, nv. 3",
+    "localized_name": "Técnica de ahorro de elaboración de medicinas 3",
     "description": null
   },
   "Medicine4": {
@@ -448,75 +448,75 @@
     "description": null
   },
   "Mining1": {
-    "localized_name": "Minería, nv. 1",
+    "localized_name": "Estudio de minería 1",
     "description": null
   },
   "Mining1_2": {
-    "localized_name": "Minería, nv. 2",
+    "localized_name": "Estudio de minería 2",
     "description": null
   },
   "Mining1_3": {
-    "localized_name": "Minería, nv. 3",
+    "localized_name": "Estudio de minería 3",
     "description": null
   },
   "Mining1_4": {
-    "localized_name": "Minería, nv. 4",
+    "localized_name": "Estudio de minería 4",
     "description": null
   },
   "Mining1_5": {
-    "localized_name": "Minería, nv. 5",
+    "localized_name": "Estudio de minería 5",
     "description": null
   },
   "Mining1_6": {
-    "localized_name": "Minería, nv. 6",
+    "localized_name": "Estudio de minería 6",
     "description": null
   },
   "Mining2": {
-    "localized_name": "Expedición corta, nv. 1",
+    "localized_name": "Reducción del tiempo de expedición 1",
     "description": null
   },
   "Mining2_2": {
-    "localized_name": "Secretos de expedición, nv. 1",
+    "localized_name": "Secretos de expedición 1",
     "description": null
   },
   "Mining2_3": {
-    "localized_name": "Expedición corta, nv. 2",
+    "localized_name": "Reducción del tiempo de expedición 2",
     "description": null
   },
   "Mining2_4": {
-    "localized_name": "Secretos de expedición, nv. 2",
+    "localized_name": "Secretos de expedición 2",
     "description": null
   },
   "Mining3": {
-    "localized_name": "Estudio de minería, nv. 1",
+    "localized_name": "Consejos de minería 1",
     "description": null
   },
   "Mining3_2": {
-    "localized_name": "Estudio de minería, nv. 2",
+    "localized_name": "Consejos de minería 2",
     "description": null
   },
   "Mining3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "Mining3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "Mining3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "Mining4": {
-    "localized_name": "Eficiencia de extracción petrolífera, nv. 1",
+    "localized_name": "Eficiencia de extracción petrolífera 1",
     "description": null
   },
   "Mining4_2": {
-    "localized_name": "Eficiencia de extracción petrolífera, nv. 2",
+    "localized_name": "Eficiencia de extracción petrolífera 2",
     "description": null
   },
   "Mining4_3": {
-    "localized_name": "Eficiencia de extracción petrolífera, nv. 3",
+    "localized_name": "Eficiencia de extracción petrolífera 3",
     "description": null
   },
   "Mining5": {
@@ -524,71 +524,71 @@
     "description": null
   },
   "Seeding1": {
-    "localized_name": "Siembra, nv. 1",
+    "localized_name": "Estudio de siembra 1",
     "description": null
   },
   "Seeding1_2": {
-    "localized_name": "Siembra, nv. 2",
+    "localized_name": "Estudio de siembra 2",
     "description": null
   },
   "Seeding1_3": {
-    "localized_name": "Siembra, nv. 3",
+    "localized_name": "Estudio de siembra 3",
     "description": null
   },
   "Seeding1_4": {
-    "localized_name": "Siembra, nv. 4",
+    "localized_name": "Estudio de siembra 4",
     "description": null
   },
   "Seeding1_5": {
-    "localized_name": "Siembra, nv. 5",
+    "localized_name": "Estudio de siembra 5",
     "description": null
   },
   "Seeding1_6": {
-    "localized_name": "Siembra, nv. 6",
+    "localized_name": "Estudio de siembra 6",
     "description": null
   },
   "Seeding2": {
-    "localized_name": "Conocimientos agrícolas, nv. 1",
+    "localized_name": "Conocimientos agrícolas 1",
     "description": null
   },
   "Seeding2_2": {
-    "localized_name": "Conocimientos de cosecha, nv. 1",
+    "localized_name": "Conocimientos de cosecha 1",
     "description": null
   },
   "Seeding2_3": {
-    "localized_name": "Conocimientos agrícolas, nv. 2",
+    "localized_name": "Conocimientos agrícolas 2",
     "description": null
   },
   "Seeding2_4": {
-    "localized_name": "Conocimientos agrícolas, nv. 3",
+    "localized_name": "Conocimientos agrícolas 3",
     "description": null
   },
   "Seeding2_5": {
-    "localized_name": "Conocimientos de cosecha, nv. 2",
+    "localized_name": "Conocimientos de cosecha 2",
     "description": null
   },
   "Seeding2_6": {
-    "localized_name": "Conocimientos de cosecha, nv. 3",
+    "localized_name": "Conocimientos de cosecha 3",
     "description": null
   },
   "Seeding3": {
-    "localized_name": "Estudio de siembra, nv. 1",
+    "localized_name": "Consejos de siembra 1",
     "description": null
   },
   "Seeding3_2": {
-    "localized_name": "Estudio de siembra, nv. 2",
+    "localized_name": "Consejos de siembra 2",
     "description": null
   },
   "Seeding3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "Seeding3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "Seeding3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "Seeding4": {
@@ -600,71 +600,71 @@
     "description": null
   },
   "Watering1": {
-    "localized_name": "Riego, nv. 1",
+    "localized_name": "Estudio de riego 1",
     "description": null
   },
   "Watering1_2": {
-    "localized_name": "Riego, nv. 2",
+    "localized_name": "Estudio de riego 2",
     "description": null
   },
   "Watering1_3": {
-    "localized_name": "Riego, nv. 3",
+    "localized_name": "Estudio de riego 3",
     "description": null
   },
   "Watering1_4": {
-    "localized_name": "Riego, nv. 4",
+    "localized_name": "Estudio de riego 4",
     "description": null
   },
   "Watering1_5": {
-    "localized_name": "Riego, nv. 5",
+    "localized_name": "Estudio de riego 5",
     "description": null
   },
   "Watering1_6": {
-    "localized_name": "Riego, nv. 6",
+    "localized_name": "Estudio de riego 6",
     "description": null
   },
   "Watering2": {
-    "localized_name": "Conocimientos agrícolas, nv. 1",
+    "localized_name": "Conocimientos agrícolas 1",
     "description": null
   },
   "Watering2_2": {
-    "localized_name": "Conocimientos de cosecha, nv. 1",
+    "localized_name": "Conocimientos de cosecha 1",
     "description": null
   },
   "Watering2_3": {
-    "localized_name": "Conocimientos agrícolas, nv. 2",
+    "localized_name": "Conocimientos agrícolas 2",
     "description": null
   },
   "Watering2_4": {
-    "localized_name": "Conocimientos de cosecha, nv. 2",
+    "localized_name": "Conocimientos de cosecha 2",
     "description": null
   },
   "Watering3": {
-    "localized_name": "Estudio de riego, nv. 1",
+    "localized_name": "Consejos de riego 1",
     "description": null
   },
   "Watering3_2": {
-    "localized_name": "Estudio de riego, nv. 2",
+    "localized_name": "Consejos de riego 2",
     "description": null
   },
   "Watering3_3": {
-    "localized_name": "Mejora de los Pals de la base, nv. 1",
+    "localized_name": "Mejora de los Pals de la base 1",
     "description": null
   },
   "Watering3_4": {
-    "localized_name": "Mejora de los Pals de la base, nv. 2",
+    "localized_name": "Mejora de los Pals de la base 2",
     "description": null
   },
   "Watering3_5": {
-    "localized_name": "Mejora de los Pals de la base, nv. 3",
+    "localized_name": "Mejora de los Pals de la base 3",
     "description": null
   },
   "Watering4": {
-    "localized_name": "Técnica rompepaldium, nv. 1",
+    "localized_name": "Técnica rompepaldium 1",
     "description": null
   },
   "Watering4_2": {
-    "localized_name": "Técnica rompepaldium, nv. 2",
+    "localized_name": "Técnica rompepaldium 2",
     "description": null
   },
   "Watering5": {

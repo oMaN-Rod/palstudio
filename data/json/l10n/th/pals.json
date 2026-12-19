@@ -212,7 +212,7 @@
     "description": null
   },
   "BOSS_Male_Soldier": {
-    "localized_name": "คนร้ายมีค่าหัว Crush",
+    "localized_name": "คนร้ายมีค่าหัว Crash",
     "description": null
   },
   "BOSS_Male_Soldier02": {
@@ -319,6 +319,10 @@
     "localized_name": "องค์กรผู้พิทักษ์พาล ผู้พิพากษา",
     "description": null
   },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "องค์กรผู้พิทักษ์พาล ผู้พิพากษา",
+    "description": null
+  },
   "Believer_Fat_Cane_Tower": {
     "localized_name": "องค์กรผู้พิทักษ์พาล ผู้พิพากษา",
     "description": null
@@ -373,7 +377,7 @@
   },
   "BlackPuppy_Ice": {
     "localized_name": "Smokie Cryst",
-    "description": "เปลวไฟสีฟ้าซีดนั้น แม้สัมผัสดูก็เย็นดี แต่หากแตะมันนานไป ก็จะถูกแช่แข็งอย่างช้า ๆ"
+    "description": "เปลวไฟสีฟ้าซีดนั้น แม้สัมผัสดูก็เย็นดี แต่หากแตะมันนานไป ก็จะถูกแช่แข็งอย่างช้า ๆ แค่เอาขวดนมมาอังไว้แวบเดียว ก็จะได้นมแช่แข็งแล้ว!"
   },
   "Blacksmith01": {
     "localized_name": "ช่างตีเหล็กฝึกหัด",
@@ -409,7 +413,7 @@
   },
   "Boar": {
     "localized_name": "Rushoar",
-    "description": "ชอบการต่อสู้มาก และมักจะประเมินความต่างของพลังให้ดีก่อนหาเรื่องใคร แม้จะเป็นพาลที่รูปร่างเล็ก แต่พลังพุ่งชนนั้นรุนแรงมาก แม้จะเป็นหินผาก้อนใหญ่ก็อาจชนกระเด็นได้"
+    "description": "ชอบการต่อสู้มาก และมักเข้าไปหาเรื่องก่อนที่จะทันประเมินฝีมือของอีกฝ่าย แม้จะเป็นพาลที่รูปร่างเล็ก แต่พลังพุ่งชนนั้นรุนแรงมาก แม้จะเป็นหินผาก้อนใหญ่ก็อาจชนกระเด็นได้"
   },
   "BountyTrader": {
     "localized_name": "ทหารยาม",
@@ -479,6 +483,10 @@
     "localized_name": "Chikipi",
     "description": "อ่อนแอมาก และอร่อยมาก พาลที่อ่อนแอสุด ๆ ใกล้เคียงกับSheepBall ไม่ว่าจะล่าไปมากแค่ไหน มันก็ยังโผล่มาเรื่อย ๆ"
   },
+  "ChickenPal_Gold": {
+    "localized_name": "Chikipi",
+    "description": null
+  },
   "ClioneTwins": {
     "localized_name": "Amione",
     "description": "หากฝ่ายหนึ่งหายไป ก็จะมีใครบางคนมาจากไหนไม่รู้เข้ามาแทนที่ แล้วทั้งคู่ก็เริ่มใช้ชีวิตร่วมกันอย่างสนิทสนม ราวกับไม่เคยมีอะไรเกิดขึ้น Amioneสำหรับพวกมันแล้ว สิ่งที่สำคัญที่สุดคือการอยู่ร่วมกันอย่างกลมเกลียว"
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "Xenolord",
-    "description": "- ถึงที่หมาย เป้าหมายอันดับหนึ่งค้นหามังกรดาวตก - หมายเหตุ กำหนดเสร็จสิ้นการปราบปราม< ://Error_Code:126DC >ปีก่อน - เพิ่มเติม ไม่มีร่องรอยการปราบปราม ยืนยันการปรับตัวให้เข้ากับท้องถิ่น เริ่มกำจัด - บันทึกพนักงาน ห้ามลืมหรือกินข้อมูลสำคัญ!"
+    "description": "- ถึงที่หมาย เป้าหมายอันดับหนึ่งค้นหามังกรดาวตก - หมายเหตุ กำหนดเสร็จสิ้นการปราบปราม< ://Error_Code:146DC >ปีก่อน - เพิ่มเติม ไม่มีร่องรอยการปราบปราม ยืนยันการปรับตัวให้เข้ากับท้องถิ่น เริ่มกำจัด - บันทึกพนักงาน ห้ามลืมหรือกินข้อมูลสำคัญ!"
   },
   "DarkScorpion": {
     "localized_name": "Menasting",
@@ -562,6 +570,10 @@
   "Deer_Ground": {
     "localized_name": "Eikthyrdeer Terra",
     "description": "ตัวที่มีเขาสวยที่สุดจะได้เป็นผู้นำ เมื่อสูญเสียเขาจะเท่ากับสูญเสียคุณสมบัติผู้นำไปด้วย มันจะไปจากฝูงโดยมีทุกตัวมองส่ง ก่อนจะกลับคืนสู่ผืนดินอย่างสงบ"
+  },
+  "DesertBoss": {
+    "localized_name": "Marcus",
+    "description": null
   },
   "Doctor": {
     "localized_name": "ชาวเกาะ",
@@ -608,8 +620,12 @@
     "description": "Snockการจับมันโยนลงไป ในอ่างอาบน้ำเพื่อแช่อ่างไฟฟ้าถือเป็นวิธีดูแลสุขภาพแบบดั้งเดิม กล่าวอีกนัยหนึ่ง นั่นคือกิจกรรมที่อันตรายเอามาก ๆ"
   },
   "ElecSnail_Ground": {
-    "localized_name": "Snock Lux",
-    "description": "Snock Luxการจับมันโยนลงไป ในอ่างอาบน้ำเพื่อแช่อ่างเดือดพล่านนั้น เคยเป็นกระแสนิยมในอดีตอันไกลโพ้น แต่ด้วยกระแสการฟื้นคืนความนิยมในปัจจุบัน ทำให้ตอนนี้มันกลายเป็นเทรนด์สุดฮอตไปแล้ว"
+    "localized_name": "Snock Terra",
+    "description": "Snock Terraการจับมันโยนลงไป ในอ่างอาบน้ำเพื่อแช่อ่างเดือดพล่านนั้น เคยเป็นกระแสนิยมในอดีตอันไกลโพ้น แต่ด้วยกระแสการฟื้นคืนความนิยมในปัจจุบัน ทำให้ตอนนี้มันกลายเป็นเทรนด์สุดฮอตไปแล้ว"
+  },
+  "ElectricBoss": {
+    "localized_name": "Axel",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "ชาวเกาะ",
@@ -701,7 +717,7 @@
   },
   "FairyDragon_Water": {
     "localized_name": "Elphidran Aqua",
-    "description": "นิสัยใสซื่อแบบเดียวกับหน้าตา อาจจะเพราะแบบนั้นเลยคิดว่าสิ่งที่ทุกคนทำไม่มีเจตนาร้าย แม้ตนจะโดนฆ่าก็ไม่คิดอะไร"
+    "description": "นิสัยใสซื่อแบบเดียวกับหน้าตา อาจจะเพราะแบบนั้น การกระทำใด ๆ ของมันจึงไม่มีเจตนาร้าย แม้จะฆ่าใครตายไปก็ไม่คิดอะไรเลย"
   },
   "FeatherOstrich": {
     "localized_name": "Dazemu",
@@ -959,6 +975,14 @@
     "localized_name": "Celaray Lux",
     "description": "ลายสุดเด่นมีประโยชน์เวลาหาคู่ ประวัติผู้ถูกไฟช็อตจากCelaray Luxมีมาแต่โบราณ ดังนั้นในปัจจุบันลายม้าลายสีเหลืองสลับดำ เลยกลายเป็นสีบอกอันตรายบนเกาะ"
   },
+  "ForestBoss": {
+    "localized_name": "Lily",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "Lily",
+    "description": null
+  },
   "FoxExorcist": {
     "localized_name": "Flaracle",
     "description": "มันรวบรวมสมาธิและมองเห็นอนาคตท่ามกลางเปลวไฟ หากเห็นอนาคตที่ไม่ถูกใจก็จะเริ่มใหม่ซ้ำแล้วซ้ำเล่า จนกว่าจะได้ผลลัพธ์ที่ดี เพราะเหตุนี้เองFlaracleอนาคตของมันจึงเปล่งประกายอยู่เสมอ!"
@@ -983,6 +1007,10 @@
     "localized_name": "Victor & Shadowbeak",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Victor & Shadowbeak",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "Auri & Shaolong",
     "description": "เมื่อได้พบกับคู่แท้ที่ควรจะใช้ชีวิตร่วมกัน มันจะ ถอดวงแหวนที่ลอยอยู่บริเวณกึ่งกลางลำตัวออกมา แล้วแลกเปลี่ยนกันซึ่ง ๆ หน้า"
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "Auri & Shaolong",
     "description": "เมื่อได้พบกับคู่แท้ที่ควรจะใช้ชีวิตร่วมกัน มันจะ ถอดวงแหวนที่ลอยอยู่บริเวณกึ่งกลางลำตัวออกมา แล้วแลกเปลี่ยนกันซึ่ง ๆ หน้า"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Auri & Shaolong",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "Zoe & Grizzbolt",
@@ -1011,6 +1043,14 @@
     "localized_name": "Marcus & Faleris",
     "description": "เมื่อเจอฝูงเหยื่อ จะใช้พายุหมุนร้อนระอุเผาบริเวณนั้นทั้งแถบ บริเวณที่อยู่ของFalerisจะมีกลิ่นหอมน่ากิน"
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "Lily & Lyleen",
     "description": "พาลผู้อ่อนโยนเปี่ยมด้วยเมตตา คอยดูแลเหล่าพาลเด็ก ๆ ที่สูญเสียพ่อแม่ วิธีอบรมคือยิงSolarBeamใส่เต็มพิกัด"
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "Lily & Lyleen",
     "description": "พาลผู้อ่อนโยนเปี่ยมด้วยเมตตา คอยดูแลเหล่าพาลเด็ก ๆ ที่สูญเสียพ่อแม่ วิธีอบรมคือยิงSolarBeamใส่เต็มพิกัด"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Lily & Lyleen",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "Saya & Selyne",
@@ -1031,6 +1075,10 @@
     "localized_name": "Selyne",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Saya & Selyne",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "Bjorn & Bastigor",
     "description": "เวลาเห็นอะไรกลม ๆ จะอยากต่อยจนทนไม่ไหว สำหรับSnowTigerBeastManแล้วสิ่งที่ลำบากรองจากการมีชีวิต คือการปั้นตุ๊กตาหิมะให้เสร็จ"
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "Bjorn & Bastigor",
     "description": "เวลาเห็นอะไรกลม ๆ จะอยากต่อยจนทนไม่ไหว สำหรับSnowTigerBeastManแล้วสิ่งที่ลำบากรองจากการมีชีวิต คือการปั้นตุ๊กตาหิมะให้เสร็จ"
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "Bjorn & Bastigor",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "Axel & Orserk",
@@ -1047,11 +1099,19 @@
     "localized_name": "Axel & Orserk",
     "description": "ส่งกระแสไฟฟ้าเข้าไปตามบาดแผล เผาร่างศัตรู เวลาOrserkทะเลาะกันเอง จะรู้ผลในพริบตา"
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Axel & Orserk",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "Zenara & Astralym",
     "description": "พาลลึกลับที่เคยบินมายังพาลพากอสในอดีตกาลอันไกลโพ้น กลายเป็นหายนะที่นำพาความพินาศมา จนถูกผนึกไว้เป็นเวลายาวนาน ท้ายที่สุดได้ถูกโค่นล้มลงโดยพาลเทเมอร์"
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "Zenara & Astralym",
+    "description": "พาลลึกลับที่เคยบินมายังพาลพากอสในอดีตกาลอันไกลโพ้น กลายเป็นหายนะที่นำพาความพินาศมา จนถูกผนึกไว้เป็นเวลายาวนาน ท้ายที่สุดได้ถูกโค่นล้มลงโดยพาลเทเมอร์"
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "Zenara & Astralym",
     "description": "พาลลึกลับที่เคยบินมายังพาลพากอสในอดีตกาลอันไกลโพ้น กลายเป็นหายนะที่นำพาความพินาศมา จนถูกผนึกไว้เป็นเวลายาวนาน ท้ายที่สุดได้ถูกโค่นล้มลงโดยพาลเทเมอร์"
   },
@@ -1081,7 +1141,7 @@
   },
   "GhostDragon": {
     "localized_name": "Eidrolon",
-    "description": "มีพาลตัวใหม่ปรากฏตัวขึ้น ณ พฤกษาโลก สุขุมและอ่อนโยน ชอบเอาใจใส่กับทุกสรรพสิ่งรอบตัว ตอนนี้ มันก็แค่อยากอยู่เงียบ ๆ เคียงข้างใครซักคน"
+    "description": "มีพาลใหม่ที่เพิ่งเริ่มมีผู้พบเห็นเมื่อไม่นานมานี้ มันมีนิสัยรักสงบ อ่อนโยน และใช้ชีวิตอยู่อย่างอิสระเสรี มันไม่ถูกผูกมัดด้วยสิ่งใดอีกต่อไปแล้ว"
   },
   "GhostDragon_Fire": {
     "localized_name": "Eidrolon Ignis",
@@ -1695,6 +1755,10 @@
     "localized_name": "พ่อค้าเถื่อน",
     "description": null
   },
+  "Male_DarkTrader01_Quest": {
+    "localized_name": "พ่อค้าเถื่อน",
+    "description": null
+  },
   "Male_DarkTrader02": {
     "localized_name": "พ่อค้าเมดัล",
     "description": null
@@ -2211,6 +2275,14 @@
     "localized_name": "Faleris Aqua",
     "description": "เมื่อเจอฝูงเหยื่อ จะใช้กระแสน้ำเชี่ยวพัดหลากทั้งบริเวณ ส่วนเหยื่อจะโดนซัดหายไปจนหาไม่เจอ เลยไม่รู้ว่าจะเรียกว่าล่าเหยื่อได้หรือไม่"
   },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "Faleris Aqua",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "Blazamut",
+    "description": null
+  },
   "PREDATOR_LazyDragon": {
     "localized_name": "Relaxaurus",
     "description": "ค่อนข้างดุร้าย ผิดกับหน้าตาเกียจคร้าน เห็นทุกอะไรเป็นอาหารไปหมด พยายามจะกินทุกอย่างที่ขวางหน้า"
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "Blazehowl Noct",
     "description": "ชอบเนื้อดิบมากกว่า แต่ก็กินเนื้อที่ปนเปื้อนเสมอ เพราะใช้เล็บอันธการเป็นอาวุธ เหยื่อเลยถูกสาป แต่มันไม่รู้ตัว"
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "Blazehowl Noct",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "Solenne",
@@ -2235,9 +2311,17 @@
     "localized_name": "Omascul",
     "description": "หน้ากากที่ใส่มิใช่หน้าแท้ คล้ายอยู่หน้าแน่แต่หาอยู่ไม่ คอยมองตลอดมิใกล้มิไกล หันหลังกลับไปปรากฏใกล้ตัว"
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "Omascul",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "Starryon",
     "description": "ภูมิใจในแผงคองามพลิ้วของตนยิ่งกว่าอะไร หากพบขนแตกปลายจะอายจนไม่มีสมาธิวิ่ง ไม่มีทางเข้าใกล้Azurmaneเด็ดขาด เพราะไฟฟ้าสถิตทำให้ขนเสียทรง"
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "Starryon",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "Leafan",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "Cryolinx Terra",
     "description": "ใช้อุ้งมือใหญ่แบกของมากมายได้อย่างง่ายดาย แต่เพราะขาสั้นเลยเดินช้า จนพระอาทิตย์จะตกระหว่างเดินทางอยู่บ่อย ๆ"
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "Cryolinx Terra",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "Wumpo",
@@ -2420,6 +2508,10 @@
     "description": null
   },
   "Police_Invader_Rifle": {
+    "localized_name": "สันติบาล พลปืน",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
     "localized_name": "สันติบาล พลปืน",
     "description": null
   },
@@ -2740,11 +2832,11 @@
     "description": "เป็นพาลที่มีคุณสมบัติใกล้เคียงกับมนุษย์มาก ใช้ชีวิตล่าสัตว์อยู่ตามลานหิน เวลาที่พบโครงกระดูกของRobinquill Terraตามโบราณสถาน ก็จะพบโครงกระดูกมนุษย์อยู่ด้วยกันเสมอ"
   },
   "RockBeast": {
-    "localized_name": "Kuprok",
+    "localized_name": "Pierdon",
     "description": "มันชนร่างกายเข้ากับหินที่แข็งกว่า เพื่อคงรูปร่างให้อยู่ในแบบที่ถูกใจ หากเห็นตัวไหนยุบอยู่ ก็อย่าไปรบกวนมันเลย ถ้าเทียบกับมนุษย์ ก็น่าจะเป็นอารมณ์เดียวกับการตัดหน้าม้าพลาดนั่นเอง"
   },
   "RockBeast_Ice": {
-    "localized_name": "Kuprok Cryst",
+    "localized_name": "Pierdon Cryst",
     "description": "มันจะเปลี่ยนทิศทางขณะอาบแดดเพื่อหลอมละลายน้ำแข็งไปเรื่อย ๆ ให้เป็นรูปทรงที่ชอบ ถ้าเห็นตัวไหนทรงตัวได้ไม่ดี ก็อย่าไปว่ามันเลย หากเทียบกับมนุษย์ ก็คงเหมือนคนที่เผลอตัดผมสั้นเกินไปนั่นแหละ"
   },
   "Ronin": {
@@ -2782,6 +2874,10 @@
   "SakuraSaurus_Water": {
     "localized_name": "Broncherry Aqua",
     "description": "กลิ่นกายตอนก่อนจับคู่ต่างกันกับตอนหลังจับคู่เป็นอย่างมาก ก่อนเจอคู่จะกลายเป็นกลิ่นหอม เรียกว่า |กลิ่นบริสุทธิ์|"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Saya",
+    "description": null
   },
   "SalesPerson": {
     "localized_name": "พ่อค้าเร่",
@@ -2844,7 +2940,7 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "เฮลิคอปเตอร์ติดอาวุธ",
+    "localized_name": "เฮลิคอปเตอร์ของสันติบาล",
     "description": null
   },
   "Sekhmet": {
@@ -2875,6 +2971,10 @@
     "localized_name": "Dogen",
     "description": "หมั่นทำสมาธิมุ่งสู่ขอบเขตไร้ลักษณ์ หลังเผชิญหน้ากับกิเลสจนรู้สึกปลอดโปร่ง ก็กินข้าวจนอิ่ม แล้วคิดว่า วันนี้ก็กินเยอะเกินไปอีกแล้ว"
   },
+  "SkinChangeGuide": {
+    "localized_name": "พาลเทมเมอร์ผู้มีสไตล์",
+    "description": null
+  },
   "SkyDragon": {
     "localized_name": "Quivern",
     "description": "ถ้านอนกอดQuivernเป็นหมอนข้าง จะรู้สึกสบายเหมือนได้ขึ้นสวรรค์ หากนอนกับตัวที่ท่านอนไม่เรียบร้อยจะโดนทับแบนจนได้ขึ้นสวรรค์จริง ๆ"
@@ -2899,6 +2999,10 @@
     "localized_name": "Venusa",
     "description": "เมื่อมีเรื่องที่ไม่เข้าใจ มันจะเริ่มประชุมร่วมกับบรรดางูบนศีรษะของตัวเอง ทว่าท้ายที่สุด เพราะทุกคนก็คือตัวมันเอง จึงได้ข้อสรุปเพียงว่า ยังไงก็ไม่เข้าใจอะไรอยู่ดี"
   },
+  "SnowBoss": {
+    "localized_name": "Victor",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "Frostplume",
     "description": "ไวกับเรื่องเวลามาก ทุกเช้าจะตื่นตามเวลาเดิม ที่เวลาใน 1 วันบนเกาะพาลพากอสแบ่งเป็น 24 ช่วง ว่ากันว่าเป็นเพราะเป็นเพราะเวลาFrostplumeสยายปีก เมื่อมองจากด้านหน้า จะเห็นเป็นช่องว่าง 24 ช่อง"
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "Beegarde",
     "description": "ทาสผู้สาบานว่าจะภักดีต่อElizabee ต้องกำจัดผู้เป็นภัยต่อราชินีให้จงได้ สุดท้ายแม้จะต้องระเบิดตัวเองก็จะขอปกป้องราชินี"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Auri",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "ชาวเกาะ",
@@ -2983,6 +3091,10 @@
     "localized_name": "Orserk",
     "description": "ส่งกระแสไฟฟ้าเข้าไปตามบาดแผล เผาร่างศัตรู เวลาOrserkทะเลาะกันเอง จะรู้ผลในพริบตา"
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "Orserk",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "Dynamoff",
     "description": "ในการดำรงชีวิตอยู่บนที่สูงซึ่งขาดแคลนอาหาร บางครั้งมันถึงขั้นกินแม้กระทั่งสมองของศัตรู เชื่อกันว่ากลุ่มที่แสวงหาแหล่งอาหารที่มั่นคงมากกว่านั้นได้ บินลงสู่ที่ต่ำBeakonและแตกสายวิวัฒนาการออกไปเป็นอีกสายหนึ่ง"
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "ชาวสวรรค์ล่ม",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "Bjorn",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "Bjorn",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3164,6 +3284,10 @@
     "description": "คุณภาพขนดีกว่าSheepBall นิสัยเหมาะเป็นสัตว์ปศุสัตว์มากกว่าSheepBall แต่ตามประวัติศาสตร์คนเลี้ยงมันเป็นพาลสัตว์เลี้ยงมาตลอด ความน่ารักคือที่สุด"
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "พาลลึกลับที่เคยบินมายังพาลพากอสในอดีตกาลอันไกลโพ้น กลายเป็นหายนะที่นำพาความพินาศมา จนถูกผนึกไว้เป็นเวลายาวนาน ท้ายที่สุดได้ถูกโค่นล้มลงโดยพาลเทเมอร์"
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "พาลลึกลับที่เคยบินมายังพาลพากอสในอดีตกาลอันไกลโพ้น กลายเป็นหายนะที่นำพาความพินาศมา จนถูกผนึกไว้เป็นเวลายาวนาน ท้ายที่สุดได้ถูกโค่นล้มลงโดยพาลเทเมอร์"
   },

@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Podkoszulek przeciwwybuchowy",
-    "description": "Lekki, a zarazem wytrzymały podkoszulek wykonany ze specjalnych włókien. Neutralizuje obrażenia od wybuchów."
+    "description": "Podkoszulek wykonany z materiału: Włókno przeciwwybuchowe. Ma mechanizm niwelujący siłę pobliskich wybuchów i neutralizuje obrażenia od wybuchów zadawane noszącemu oraz Palowi walczącemu u jego boku."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "Buty podwójnego skoku",
@@ -36,8 +36,8 @@
     "description": "Pierścień Pacyfisty. Ataki nosiciela nie zredukują HP przeciwnika poniżej 1."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Okulary umiejętności",
-    "description": "Okulary służące do wykrywania ukrytych zdolności Pali. Pokazują statystyki HP, Ataku i Obrony w skali 0 do 100."
+    "localized_name": "Okulary potencjału",
+    "description": "Okulary służące do wykrywania ukrytego potencjału Pali. Pokazują wartości potencjału dla HP, Ataku i Obrony w skali od 0 do 100."
   },
   "AdditionalInventory_001": {
     "localized_name": "Mała sakiewka",
@@ -97,7 +97,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "Generator materii starożytnej cywilizacji",
-    "description": "Generator starożytnej cywilizacji wykorzystujący moc Drzewa Świata do wytwarzania wszelkiego rodzaju drewna i rud. Pozwala wybrać dowolny surowiec, ale jego wydajność nie różni się od standardowych obiektów. Ze względu na złożoną konstrukcję można przypisać do niego tylko jednego Pala."
+    "description": "Generator starożytnej cywilizacji wykorzystujący moc Drzewa Świata do wytwarzania wszelkiego rodzaju drewna i rud. Ze względu na skomplikowaną konstrukcję można przypisać do niego tylko jednego Pala."
   },
   "AncientRelicRecycler": {
     "localized_name": "Recykler reliktów starożytnej cywilizacji",
@@ -117,7 +117,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Łóżko dla Pala w stylu starożytnej cywilizacji",
-    "description": "Najwyższej klasy łóżko dla Pali, składające się ze starożytnej kapsuły leczniczej wyścielonej miękką tkaniną. Zapewnia największą regenerację wartości SAN spośród wszystkich dostępnych łóżek i błyskawicznie niweluje zmęczenie. Rozmiarem dorównuje dużemu łóżku dla Pali, zapewniając komfortowy wypoczynek nawet największym osobnikom."
+    "description": "Najwyższej klasy łóżko dla Pali, składające się ze starożytnej kapsuły leczniczej wyścielonej miękką tkaniną. Zapewnia jeden z najwyższych poziomów regeneracji spośród wszystkich łóżek dla Pali, a dodatkowo odnawia wartość SAN. Rozmiarem dorównuje dużemu łóżku dla Pali, zapewniając komfortowy wypoczynek nawet dużym Palom."
   },
   "Ancient_Spa": {
     "localized_name": "Gorące źródło w stylu starożytnej cywilizacji",
@@ -269,7 +269,7 @@
   },
   "Battle_Defense_BowGun": {
     "localized_name": "Stacjonarna kusza",
-    "description": "Przydziel Pala z cechą Rzemiosło, aby obsługiwał wyrzutnię rakiet i chronił bazę."
+    "description": "Przydziel Pala z cechą Rzemiosło, aby obsługiwał kuszę i chronił bazę."
   },
   "Battle_Defense_MachineGun": {
     "localized_name": "Stacjonarny karabin maszynowy",
@@ -451,6 +451,10 @@
     "localized_name": "Kriogeniczne medium chłodzące",
     "description": "Wydajne medium chłodzące wykorzystujące specjalne składniki pochodzące od Pali. Jest używane do kontroli temperatury urządzeń o dużej mocy. Do wytworzenia potrzebna jest Linia produkcyjna."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Posąg Necromusa",
+    "description": "Dekoracyjny posąg Necromusa."
+  },
   "BlastFurnace4": {
     "localized_name": "Olbrzymi piec hutniczy",
     "description": "Umożliwia przetwarzanie: Heksolit. Wraz ze wzrostem rozmiaru, kilka Pali może współpracować przy wytapianiu. Do rozpalenia ognia potrzebny jest Pal typu ognistego."
@@ -469,19 +473,19 @@
   },
   "Cake02": {
     "localized_name": "Ciasto grzybowe",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, z którego wykluje się osobnik o nieco większym potencjale rozwoju swoich talentów."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, z którego wykluje się osobnik o nieco większych szansach na rozwój potencjału."
   },
   "Cake03": {
     "localized_name": "Ciasto warzywne",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie dwa jaja na raz."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie dwa jaja naraz."
   },
   "Cake04": {
     "localized_name": "Wykwintne ciasto warzywne",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, z którego wykluje się osobnik o większym potencjale rozwoju swoich talentów i bardziej podatny na mutacje."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo. Zwiększy się przy tym szansa na mutację, a wykluty Pal będzie miał większą szansę na rozwój potencjału."
   },
   "Cake05": {
     "localized_name": "Ciasto specjalne",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, a potomstwo będzie łatwiej dziedziczyć więcej umiejętności pasywnych od rodziców."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo. Zwiększy to szansę, że potomstwo odziedziczy po rodzicach więcej umiejętności pasywnych."
   },
   "CarbonFiber": {
     "localized_name": "Włókno węglowe",
@@ -497,7 +501,7 @@
   },
   "Cement": {
     "localized_name": "Cement",
-    "description": "Cement wykorzystywany do tworzenia różnych konstrukcji. Można go wyprodukować w Warsztat wysokiej jakości."
+    "description": "Cement to materiał wykorzystywany do budowy konstrukcji. Można go wytworzyć w obiekcie Warsztat wysokiej jakości."
   },
   "ChargeLaserRifle": {
     "localized_name": "Karabin energetyczny",
@@ -517,7 +521,7 @@
   },
   "CompositeDesk": {
     "localized_name": "Stół kreślarski",
-    "description": "Obiekt, który pozwala łączyć wiele schematów w bardziej zaawansowane."
+    "description": "Pozwala zbudować obiekt, w którym można łączyć wiele schematów, aby tworzyć bardziej zaawansowane. Pozwala również zbudować dekoracyjny schemat."
   },
   "Computer": {
     "localized_name": "Komputer",
@@ -589,7 +593,11 @@
   },
   "DroneLauncher": {
     "localized_name": "Wyrzutnia dronów",
-    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 8 jednostek naraz, zapewniając ciągłe tłumienie."
+    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 9 jednostek naraz, zapewniając ciągłe tłumienie."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Model Posągu Wielkiego Orła",
+    "description": "Dekoracyjna replika Posągu Wielkiego Orła. Nie umożliwia szybkiej podróży."
   },
   "ElecBaton": {
     "localized_name": "Pałka ogłuszająca",
@@ -609,7 +617,7 @@
   },
   "ElectricGenerator_Large": {
     "localized_name": "Duży generator prądu",
-    "description": "Generator prądu zasilany przez Pale typu elektrycznego. Większy i bardziej wydajny w wytwarzaniu energii."
+    "description": "Obiekt służący do magazynowania energii elektrycznej wytworzonej przez Pale typu elektrycznego. Jest większy i zapewnia wydajniejsze magazynowanie energii."
   },
   "ElectricHeater": {
     "localized_name": "Elektryczny grzejnik",
@@ -639,6 +647,10 @@
     "localized_name": "Stacja ekspedycyjna Pali",
     "description": "Obiekt, dzięki któremu możesz wysyłać Pale na wyprawy, na przykład do lochów. W trakcie misji walczą, zbierają przedmioty i przynoszą zasoby z powrotem do baz."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Teleportacyjna stacja ekspedycyjna Pali",
+    "description": "Obiekt, dzięki któremu możesz wysyłać Pale na wyprawy, na przykład do lochów. Dzięki wykorzystaniu urządzenia teleportacyjnego starożytnej cywilizacji udało się zmniejszyć jego rozmiary i zwiększyć liczbę zdobywanych nagród."
+  },
   "Factory_Hard_04": {
     "localized_name": "Warsztat zaawansowanej cywilizacji",
     "description": "Linia produkcyjna do wytwarzania przedmiotów i ekwipunku. Dzięki zastosowaniu zaawansowanej technologii możliwe jest bardzo szybkie ich wykonanie. Produkcja wymaga Pali potrafiących pracować rękami."
@@ -657,11 +669,11 @@
   },
   "FishingBait_2": {
     "localized_name": "Wysokiej jakości przynęta wędkarska",
-    "description": "Przynęta wędkarska służąca do zwabiania Pali. Ulepszona, dzięki czemu Pale chętniej ją łapią."
+    "description": "Przynęta wędkarska służąca do zwabiania Pali. Została ulepszona, dzięki czemu Pale częściej na nią biorą, a liczba przedmiotów zdobywanych podczas łowienia nieznacznie wzrasta."
   },
   "FishingBait_3": {
     "localized_name": "Luksusowa przynęta wędkarska",
-    "description": "Przynęta wędkarska służąca do zwabiania Pali. Dzięki ulepszeniu pasek w minigrze jest teraz nieco większy."
+    "description": "Przynęta wędkarska służąca do zwabiania Pali. Została ulepszona, dzięki czemu pasek w minigrze jest teraz nieco większy, a liczba przedmiotów zdobywanych podczas łowienia nieco wzrasta."
   },
   "FishingBait_3_A": {
     "localized_name": "Kusząca przynęta wędkarska",
@@ -736,7 +748,7 @@
     "description": "Roślinny granat przydatny do walki na średnim dystansie. Detonuje kilka sekund po wyrzuceniu, zadając wrogom obrażenia typu Roślinny."
   },
   "FragGrenade_Super": {
-    "localized_name": "Granat odłamkowy M67",
+    "localized_name": "Granat odłamkowy Mk2",
     "description": "Ulepszony granat odłamkowy. Eksploduje po kilka sekund po wyrzuceniu, zadając poważne obrażenia wrogom."
   },
   "FragGrenade_Water": {
@@ -805,7 +817,7 @@
   },
   "FurnitureSet_23": {
     "localized_name": "Zestaw zegarów",
-    "description": "Zestaw antycznych szafek do przechowywania przedmiotów. Umożliwia przechowywanie przedmiotów."
+    "description": "Zestaw dekoracyjnych mebli. Nie pokazuje aktualnej godziny."
   },
   "FurnitureSet_24": {
     "localized_name": "Zestaw antycznych biurek",
@@ -875,6 +887,18 @@
     "localized_name": "Zestaw mebli w stylu japońskim",
     "description": "Zestaw dekoracyjnych mebli w stylu japońskim. Przekształć swoją bazę w tradycyjną japońską oazę."
   },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "Zestaw modeli jaj",
+    "description": "Zestaw modeli jaj Pali."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "Zestaw dekoracji z Terrarii",
+    "description": "[Tides of Terraria] Zestaw dekoracyjnych mebli. Pozwala zbudować modele roślin, obrazy i posągi."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "Zestaw oświetlenia zrujnowanego miasta",
+    "description": "Zestaw oświetlenia zrujnowanego miasta. Do działania wymaga zasilania."
+  },
   "FurnitureTree_Bamboo": {
     "localized_name": "Zestaw modeli bambusów",
     "description": "Zestaw dekoracyjnych modeli bambusa. Ustaw je, by nadać bazie wygląd bambusowego lasu. Z tego obiektu nie można pozyskać materiałów."
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "Globalny Palbox",
     "description": "Obiekt służący do przechowywania danych genetycznych Pali i odtwarzania ich na podstawie tych informacji. Zgromadzone dane można także przenosić do innych światów."
+  },
+  "GoldBars": {
+    "localized_name": "Atrapa sztabek złota",
+    "description": "Dekoracyjne sztabki złota. To atrapy, więc nie mają żadnej wartości pieniężnej."
   },
   "GrapplingGun": {
     "localized_name": "Pistolet z hakiem",
@@ -976,7 +1004,7 @@
     "description": "Przenosi cię do najbliższej bazy. Nie można używać w lochach ani podobnych miejscach."
   },
   "HugeKitchen": {
-    "localized_name": "Duży piec kamienny",
+    "localized_name": "Duża kuchnia",
     "description": "Niezbędny do przygotowywania jedzenia. Dzięki większym rozmiarom kilka Pali może współpracować przy gotowaniu. Do rozpalenia ognia potrzebny jest Pal typu ognistego."
   },
   "HunterFlagSet": {
@@ -990,6 +1018,10 @@
   "IceHorseStatue": {
     "localized_name": "Posąg Frostalliona",
     "description": "Ozdobny posąg Frostalliona."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Posąg Frostalliona Noct",
+    "description": "Dekoracyjny posąg Frostalliona Noct."
   },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "Generator prądu",
@@ -1013,7 +1045,7 @@
   },
   "Infra_MachineParts": {
     "localized_name": "Gwóźdź",
-    "description": "Niezbędny do budowy różnych obiektów. Można go wykonać przy użyciu Prymitywny stół warsztatowy."
+    "description": "Element niezbędny do budowy wielu obiektów. Do wytworzenia potrzebny jest Prymitywny stół warsztatowy."
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "Słomiane łóżko dla Pala",
@@ -1050,6 +1082,10 @@
   "Katana": {
     "localized_name": "Katana",
     "description": "Katana przydatna do walki na bliskim dystansie. Przecina z precyzją żyletki, zadając czyste cięcie jednym ciosem."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Posąg Panthalusa",
+    "description": "Dekoracyjny posąg Panthalusa."
   },
   "Lab": {
     "localized_name": "Laboratorium pracy Pali",
@@ -1096,8 +1132,8 @@
     "description": "Amunicja do broni, takiej jak Wyrzutnia rakiet. Do wytworzenia potrzeba: Linia produkcyjna broni II."
   },
   "Launcher_Meteor": {
-    "localized_name": "Wyrzutnik meteorów",
-    "description": "Niesamowita broń wykonana z przetworzonego meteorytu. Przy trafieniu w cel wywołuje eksplozję przypominającą uderzenie aerolitu. Do wytworzenia potrzeba: Linia produkcyjna broni."
+    "localized_name": "Zestaw wyrzutni meteorów",
+    "description": "Zestaw: Wyrzutnik meteorów i Amunicja meteorytowa. Przy trafieniu w cel wywołuje eksplozję przypominającą uderzenie meteorytu. Do wytworzenia potrzeba: Linia produkcyjna broni."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "Prowizoryczny karabin szturmowy",
@@ -1118,6 +1154,10 @@
   "ManganeseIngot": {
     "localized_name": "Sztabka koralowa",
     "description": "Stop surowca Ruda koralowa, spoczywającego na dnie morza. Wykazuje wysoką odporność na działanie energii i służy jako materiał do wytwarzania broni oraz innych przedmiotów. Do wytworzenia potrzebny jest Olbrzymi piec hutniczy."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Kopalnia koralu",
+    "description": "Obiekt do pozyskiwania surowca Ruda koralowa. Jego wydobycie jest trudne i wymaga dużej siły. Powierz to zadanie Palowi specjalizującemu się w wydobyciu."
   },
   "ManualElectricGenerator": {
     "localized_name": "Generator napędzany siłą ludzką",
@@ -1253,19 +1293,19 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "Solsfera",
-    "description": "Przedmiot, który po rzuceniu pozwala schwytać Pala. To wysokiej klasy sfera, która w czasach starożytnej cywilizacji umocniła współistnienie z Palami."
+    "description": "Przedmiot, który po rzuceniu pozwala schwytać Pala. To wysokiej klasy sfera, która w czasach starożytnej cywilizacji umocniła współistnienie z Palami. Do wytworzenia potrzeba: Warsztat starożytnej cywilizacji. Pozwala również zbudować model Sfery."
   },
   "PalSphere_Ancient_2": {
     "localized_name": "Starożytna Sfera",
-    "description": "Przedmiot, który po rzuceniu pozwala schwytać Pala. To ostateczna sfera, stworzona jako zwieńczenie osiągnięć starożytnej cywilizacji dzięki wykorzystaniu mocy Drzewa Świata."
+    "description": "Przedmiot, który po rzuceniu pozwala schwytać Pala. To ostateczna sfera, stworzona jako zwieńczenie osiągnięć starożytnej cywilizacji dzięki wykorzystaniu mocy Drzewa Świata. Do wytworzenia potrzeba: Warsztat starożytnej cywilizacji. Pozwala również zbudować model Sfery."
   },
   "PalSphere_Exotic": {
     "localized_name": "Egzotyczna Sfera",
-    "description": "Przedmiot, który po wyrzuceniu chwyta Pale. Dzięki niezwykłej skuteczności potrafi schwytać także Pale wykraczające poza standardowe normy."
+    "description": "Przedmiot do łapania Pali – wystarczy nim rzucić. Cechuje się zdumiewającą skutecznością i pozwala schwytać nawet Pale o niespotykanej sile. Do wytworzenia potrzeba: Zaawansowana linia produkcyjna sfer. Pozwala również zbudować model Sfery."
   },
   "Plastic": {
     "localized_name": "Plastal",
-    "description": "Plastal otrzymywany przez przetwarzanie Ropa naftowa i metalu. Wytwarza się w Elektryczny piec hutniczy."
+    "description": "Ropa naftowa oraz metal to surowce, które przetwarza się w ten specjalny materiał. Do wytworzenia potrzebny jest Elektryczny piec hutniczy."
   },
   "PoliceFlagSet": {
     "localized_name": "Zestaw flag SOWP",
@@ -1274,6 +1314,10 @@
   "Polymer": {
     "localized_name": "Polimer",
     "description": "Polimer wykonany z rafinowanego oleju. Niezbędny do wytwarzania broni palnej i innych przedmiotów. Do wytworzenia potrzebna jest Linia produkcyjna."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Posąg Neptiliusa",
+    "description": "Dekoracyjny posąg Neptiliusa."
   },
   "Potion_Extreme": {
     "localized_name": "Zaawansowane leki uzdrawiające",
@@ -1479,6 +1523,10 @@
     "localized_name": "Zestaw konstrukcji w stylu futurystycznym",
     "description": "Zestaw do wybudowania bazy w stylu futurystycznym. Umożliwia budowę fundamentów, ścian, dachów, schodów i innych elementów potrzebnych do wzniesienia domu."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Posąg Paladiusa",
+    "description": "Dekoracyjny posąg Paladiusa."
+  },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "Silny magnes wędkarski",
     "description": "Potężny magnes wykorzystywany w zaawansowanym odzysku. Dzięki silnemu przyciąganiu umożliwia wydobycie porzuconych zasobów i materiałów z morskiego dna."
@@ -1601,7 +1649,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Siodło dla Tetroise'a",
-    "description": "Siodło umożliwiające bezpieczną jazdę na Palu Tetroise ."
+    "description": "Siodło umożliwiające bezpieczną jazdę na Palu Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Siodło dla Tetroise'a Primo",
@@ -1701,7 +1749,7 @@
   },
   "SkillUnlock_GrassGolem_Dark": {
     "localized_name": "Siodło dla Dualitha Noct",
-    "description": "Posiadanie tego przedmiotu sprawia, że Dualith Noct wystrzeliwuje potężny laser typu roślinnego podczas jazdy."
+    "description": "Posiadanie tego przedmiotu sprawia, że Dualith Noct wystrzeliwuje potężny laser typu mrocznego podczas jazdy."
   },
   "SkillUnlock_GrassMammoth": {
     "localized_name": "Siodło dla Mammoresta",
@@ -1825,7 +1873,7 @@
   },
   "SkillUnlock_LegendDeer": {
     "localized_name": "Siodło dla Hartalisa",
-    "description": "Gdy masz ten przedmiot przy sobie, możesz dosiąść Hartalisi stworzyć barierę chroniącą przed atakami."
+    "description": "Gdy masz ten przedmiot przy sobie, możesz dosiąść Hartalis i stworzyć barierę chroniącą przed atakami."
   },
   "SkillUnlock_LotusDragon": {
     "localized_name": "Siodło dla Ophydii",
@@ -2133,35 +2181,35 @@
   },
   "Special_PalRankUp": {
     "localized_name": "Kondensator Esencji Pali",
-    "description": "Umożliwia połączenie kilku Pali tego samego typu, by uzyskać wersję wyższej rangi."
+    "description": "Pozwala kondensować i łączyć kilka Pali tego samego typu, aby stworzyć jednego o wyższej randze."
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "Pal Sfera",
-    "description": "Przedmiot do łapania dzikich Pali — wystarczy nim rzucić. Ten podstawowy model działa tylko na Pale niskiego poziomu."
+    "description": "Pozwala wytworzyć przedmiot do łapania Pali – wystarczy nim rzucić. Ten produkowany masowo model działa tylko na Pale niskiego poziomu. Pozwala również zbudować model Sfery."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "Mega Sfera",
-    "description": "Narzędzie, które po rzuceniu pozwala schwytać Pale. Zwiększona efektywność pozwala na chwytanie szerszej gamy Pali. Do wytworzenia potrzeba: Stół warsztatowy do sfer."
+    "description": "Narzędzie, które po rzuceniu pozwala schwytać Pale. Zwiększona efektywność pozwala na chwytanie szerszej gamy Pali. Do wytworzenia potrzeba: Stół warsztatowy do sfer. Pozwala również zbudować model Sfery."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "Giga Sfera",
-    "description": "Przedmiot do łapania Pali — wystarczy nim rzucić. Pozwala łapać także silniejsze okazy. Do wytworzenia potrzeba: Stół warsztatowy do sfer."
+    "description": "Przedmiot do łapania Pali – wystarczy nim rzucić. Pozwala łapać także silniejsze okazy. Do wytworzenia potrzeba: Stół warsztatowy do sfer. Pozwala również zbudować model Sfery."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "Hiper Sfera",
-    "description": "Przedmiot do łapania Pali — wystarczy nim rzucić. Pozwala łapać nawet bardzo silne Pale. Do wytworzenia potrzeba: Linia produkcyjna sfer."
+    "description": "Przedmiot do łapania Pali – wystarczy nim rzucić. Pozwala łapać nawet bardzo silne Pale. Do wytworzenia potrzeba: Linia produkcyjna sfer. Pozwala również zbudować model Sfery."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "Ultra Sfera",
-    "description": "Przedmiot do łapania Pali — wystarczy nim rzucić. Cechuje się znakomitą skutecznością. Niewiele Pali zdoła się mu wymknąć. Do wytworzenia potrzeba: Linia produkcyjna sfer II."
+    "description": "Przedmiot do łapania Pali – wystarczy nim rzucić. Cechuje się znakomitą skutecznością. Niewiele Pali zdoła się mu wymknąć. Do wytworzenia potrzeba: Linia produkcyjna sfer II. Pozwala również zbudować model Sfery."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "Legendarna Sfera",
-    "description": "Przedmiot do łapania Pali — wystarczy nim rzucić. Tak skuteczny, że prawie żaden Pal nie zdoła się wymknąć. Do wytworzenia potrzeba: Linia produkcyjna sfer II."
+    "description": "Przedmiot do łapania Pali – wystarczy nim rzucić. Tak skuteczny, że prawie żaden Pal nie zdoła się wymknąć. Do wytworzenia potrzeba: Linia produkcyjna sfer II. Pozwala również zbudować model Sfery."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "Ostateczna Sfera",
-    "description": "Przedmiot do łapania Pali — wystarczy nim rzucić. Tak skuteczny, że pozwala schwytać niemal każdego Pala. Do wytworzenia potrzeba: Linia produkcyjna sfer II."
+    "description": "Przedmiot do łapania Pali – wystarczy nim rzucić. Tak skuteczny, że pozwala schwytać niemal każdego Pala. Do wytworzenia potrzeba: Linia produkcyjna sfer II. Pozwala również zbudować model Sfery."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "Stół warsztatowy do sfer",
@@ -2303,9 +2351,17 @@
     "localized_name": "Zestaw do budowania na wodzie",
     "description": "Zestaw do budowania na wodzie. Pozwala stawiać fundamenty na powierzchni wody."
   },
+  "WeaponDisplay": {
+    "localized_name": "Zestaw ekspozycyjny broni",
+    "description": "Uchwyt do eksponowania broni. Można zbudować wersję poziomą, którą ustawia się na podłodze lub stole, oraz wersję ścienną."
+  },
   "WeaponFactory_Dirty_04": {
     "localized_name": "Zbrojownia zaawansowanej cywilizacji",
     "description": "Linia produkcyjna do wytwarzania broni i amunicji. Dzięki zastosowaniu zaawansowanej technologii możliwe jest bardzo szybkie ich wykonanie. Produkcja wymaga Pali potrafiących pracować rękami."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Model ołtarzyka rezonansu",
+    "description": "Dekoracyjny model ołtarzyka rezonansu. Dotknięcie go nie wywołuje żadnego efektu."
   },
   "WidePenetrateShotgun": {
     "localized_name": "Rozszczepiacz wiązki",
@@ -2342,6 +2398,10 @@
   "Workbench": {
     "localized_name": "Prymitywny stół warsztatowy",
     "description": "Prymitywny stół warsztatowy do wytwarzania prostych przedmiotów. Pale z odpowiednią cechą Rzemiosło pomagają przyspieszyć produkcję."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Posąg Astralyma",
+    "description": "Dekoracyjny posąg Astralyma."
   },
   "WorldTreeIngot": {
     "localized_name": "Sztabka paloksytu",

@@ -20,7 +20,7 @@
     "description": null
   },
   "Ambassador01": {
-    "localized_name": "사막가의 천사",
+    "localized_name": "사막가의 대사",
     "description": null
   },
   "Anubis": {
@@ -319,6 +319,10 @@
     "localized_name": "팰 애호 단체 심판자",
     "description": null
   },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "팰 애호 단체 심판자",
+    "description": null
+  },
   "Believer_Fat_Cane_Tower": {
     "localized_name": "팰 애호 단체 심판자",
     "description": null
@@ -409,7 +413,7 @@
   },
   "Boar": {
     "localized_name": "돌진돼지",
-    "description": "굉장히 호전적으로 힘 차이를 계산한 뒤 상대에게 달려든다. 몸집이 작은 팰이지만, 무시무시한 돌진력은 큰 바위도 날릴 기세다."
+    "description": "굉장히 호전적으로, 힘 차이를 계산하기도 전에 상대에게 싸움을 건다. 몸집이 작은 팰이지만, 무시무시한 돌진력은 큰 바위도 날릴 기세다."
   },
   "BountyTrader": {
     "localized_name": "위병",
@@ -479,6 +483,10 @@
     "localized_name": "꼬꼬닭",
     "description": "너무나 약하고 또 너무나 맛있다. SheepBall와(과) 함께 최약체를 담당한다. 많이 잡았다 싶으면 또 어디선가 튀어나온다."
   },
+  "ChickenPal_Gold": {
+    "localized_name": "꼬꼬닭",
+    "description": null
+  },
   "ClioneTwins": {
     "localized_name": "리오리네",
     "description": "한 쪽이 사라지면 어디선가 사라진 쪽을 보충하는 누군가가 온다. 그리고 아무 일 없던 것처럼 사이좋게 지낸다. 리오리네에게 가장 중요한 것은 |사이좋게| 지내는 것이다."
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "제노드란",
-    "description": "- 목적지에 도착. |개체: 유성용|의 수색을 우선. - 비고: 제압 완료 기한 (<://Error_Code:126DC>년 전). - 추가 기록: 제압 흔적 없음. 귀화 확인, 제거 개시. - 업무 연락: 중요한 정보를 잊거나 먹으면 안 됩니다!"
+    "description": "- 목적지에 도착. |개체: 유성용|의 수색을 우선. - 비고: 제압 완료 기한 (<://Error_Code:146DC>년 전). - 추가 기록: 제압 흔적 없음. 귀화 확인, 제거 개시. - 업무 연락: 중요한 정보를 잊거나 먹으면 안 됩니다!"
   },
   "DarkScorpion": {
     "localized_name": "데스스팅",
@@ -562,6 +570,10 @@
   "Deer_Ground": {
     "localized_name": "산령사슴",
     "description": "뿔이 제일 단단한 개체가 우두머리가 된다. 그리고 뿔을 잃으면 그 자격도 잃게 된다. 모두의 배웅을 받으며 무리를 떠나, 조용히 흙으로 돌아간다."
+  },
+  "DesertBoss": {
+    "localized_name": "마커스",
+    "description": null
   },
   "Doctor": {
     "localized_name": "섬 주민",
@@ -610,6 +622,10 @@
   "ElecSnail_Ground": {
     "localized_name": "돌팽이",
     "description": "욕조 안에 뜨거운 돌팽이을(를) 집어넣고 고온 목욕을 즐기는 것이 먼 과거의 유행이었으나 리바이벌 붐으로 인해 요즘에도 핫한 트렌드가 되었다."
+  },
+  "ElectricBoss": {
+    "localized_name": "액슬",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "섬 주민",
@@ -959,6 +975,14 @@
     "localized_name": "일레카이트",
     "description": "무늬가 화려할수록 파트너의 이목을 끌 수 있다고 한다. 역사적으로 일레카이트에게 감전된 사례는 끊이지 않으며 현재에 이르러 섬 내에서 노랑과 검은 줄무늬는 위험한 색으로 인식되고 있다."
   },
+  "ForestBoss": {
+    "localized_name": "릴리",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "릴리",
+    "description": null
+  },
   "FoxExorcist": {
     "localized_name": "센코",
     "description": "정신을 집중하며 불꽃 속으로부터 미래를 들여다 본다. 원치 않는 미래가 보이면 원하는 미래가 나올 때까지 재시도한다. 그렇기에 센코에게는 항상 밝은 미래만이 있다!"
@@ -983,6 +1007,10 @@
     "localized_name": "빅터&제노그리프",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "빅터&제노그리프",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "아우리&샤오롱",
     "description": "반려로 삼을 상대와의 해후를 이루면 몸체 중앙 부근에 떠 있는 고리를 떼어 내 상대와 교환하는 습성이 있다."
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "아우리&샤오롱",
     "description": "반려로 삼을 상대와의 해후를 이루면 몸체 중앙 부근에 떠 있는 고리를 떼어 내 상대와 교환하는 습성이 있다."
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "아우리&샤오롱",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "조이&일렉판다",
@@ -1011,6 +1043,14 @@
     "localized_name": "마커스&호루스",
     "description": "먹잇감 무리를 발견하면 작열하는 회오리바람으로 주변 일대를 불바다로 만든다. 호루스의 서식지는 감미로운 향기가 난다."
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "마커스&호루스",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "마커스&호루스",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "릴리&릴린",
     "description": "자애심으로 가득한 온화한 팰. 부모를 잃은 어린 팰들을 돌봐주고 있다. 훈육 방법은 전력으로 쏘는 SolarBeam."
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "릴리&릴린",
     "description": "자애심으로 가득한 온화한 팰. 부모를 잃은 어린 팰들을 돌봐주고 있다. 훈육 방법은 전력으로 쏘는 SolarBeam."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "릴리&릴린",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "사야&셀레문",
@@ -1031,6 +1075,10 @@
     "localized_name": "셀레문",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "사야&셀레문",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "비에른&빙호우거",
     "description": "둥근 물체를 볼 때마다 주먹이 근질거린다. SnowTigerBeastMan에게 생존 다음으로 힘겨운 일은 눈사람을 온전하게 완성하는 것이다."
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "비에른&빙호우거",
     "description": "둥근 물체를 볼 때마다 주먹이 근질거린다. SnowTigerBeastMan에게 생존 다음으로 힘겨운 일은 눈사람을 온전하게 완성하는 것이다."
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "비에른&빙호우거",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "액슬&볼젝스",
@@ -1047,11 +1099,19 @@
     "localized_name": "액슬&볼젝스",
     "description": "상처로 전류를 흘려보내 상대의 몸을 불태운다. 볼젝스끼리 싸우면 순식간에 승부가 난다."
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "액슬&볼젝스",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "제날라&제로버스",
     "description": "아주 먼 옛날 팰파고스섬으로 날아온 정체불명의 팰이 도달한 말로. 재앙으로서 파멸을 일으켜 오랜 세월 동안 봉인되었으나 어떤 팰 조련사의 손에 타도당했다."
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "제날라&제로버스",
+    "description": "아주 먼 옛날 팰파고스섬으로 날아온 정체불명의 팰이 도달한 말로. 재앙으로서 파멸을 일으켜 오랜 세월 동안 봉인되었으나 어떤 팰 조련사의 손에 타도당했다."
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "제날라&제로버스",
     "description": "아주 먼 옛날 팰파고스섬으로 날아온 정체불명의 팰이 도달한 말로. 재앙으로서 파멸을 일으켜 오랜 세월 동안 봉인되었으나 어떤 팰 조련사의 손에 타도당했다."
   },
@@ -1695,6 +1755,10 @@
     "localized_name": "암시장 상인",
     "description": null
   },
+  "Male_DarkTrader01_Quest": {
+    "localized_name": "암시장 상인",
+    "description": null
+  },
   "Male_DarkTrader02": {
     "localized_name": "메달 상인",
     "description": null
@@ -2211,6 +2275,14 @@
     "localized_name": "이시스",
     "description": "무리 지어 다니는 사냥감을 발견하면 급류를 만들어 주변 일대를 모조리 휩쓸어 버린다. 정작 휩쓸린 사냥감을 못 찾는 경우가 허다하기에 이걸 사냥이라고 불러도 될지는 알 수 없다."
   },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "이시스",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "마그마카이저",
+    "description": null
+  },
   "PREDATOR_LazyDragon": {
     "localized_name": "헤로롱",
     "description": "어리바리한 겉모습과 달리 속은 사납다. 눈에 띄는 모든 걸 먹이로 인식하여 닥치는 대로 잡아먹으려고 든다."
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "만티녹턴",
     "description": "평범한 고기를 좋아하지만 항상 오염된 고기를 먹는다. 암흑의 발톱을 무기로 삼은 탓에 잡은 먹이가 저주받는다는 걸 깨닫지 못했기 때문이다."
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "만티녹턴",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "모노크로나",
@@ -2235,9 +2311,17 @@
     "localized_name": "홀로페이스",
     "description": "가면으로 보이는 부분은, 사실 얼굴이 아니라고 한다. 눈앞에 있는 듯해도, 사실 눈앞에 없다고 한다. 항상 어딘가에서, 지켜보고 있다고 한다. 그리고 뒤돌아보면, 바로 그곳에 있다고 한다."
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "홀로페이스",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "나이트롯",
     "description": "물 흐르는 듯이 아름다운 갈기를 자랑으로 여긴다. 갈라진 털끝이 보이면 부끄러워 달리기에 집중을 못 한다. 정전기가 일어나면 갈기가 마구잡이로 뜨기에 썬더호스 근처에는 얼씬도 하지 않으려 한다."
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "나이트롯",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "리팡",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "토랑이",
     "description": "커다란 손으로 많은 짐들을 거뜬히 들어 올릴 수 있다. 하지만 다리가 짧은 탓에 걸음걸이가 느려 채 옮기기도 전에 날이 저무는 경우가 비일비재하다."
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "토랑이",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "움포",
@@ -2420,6 +2508,10 @@
     "description": null
   },
   "Police_Invader_Rifle": {
+    "localized_name": "자경단 소총수",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
     "localized_name": "자경단 소총수",
     "description": null
   },
@@ -2781,7 +2873,11 @@
   },
   "SakuraSaurus_Water": {
     "localized_name": "스프라돈",
-    "description": "교미 전후로 체취가 크게 달라진다. 파트너를 발견한 뒤엔 좋은 향기가 나 '순결의 향기'라고 불린다."
+    "description": "교미 전후로 체취가 크게 달라진다. 파트너를 발견하기 전까지의 향기가 좋다 하여 '순결의 향기'라고 불린다."
+  },
+  "SakurajimaBoss": {
+    "localized_name": "사야",
+    "description": null
   },
   "SalesPerson": {
     "localized_name": "방랑 상인",
@@ -2844,7 +2940,7 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "무장 헬기",
+    "localized_name": "자경단 헬기",
     "description": null
   },
   "Sekhmet": {
@@ -2875,6 +2971,10 @@
     "localized_name": "시푸도그",
     "description": "무아지경에 빠지는 것을 목표로 명상을 거듭한다. 번뇌를 마주해 말끔히 씻어내면 배불리 먹은 뒤 이렇게 생각한다. 오늘도 과식해 버렸다고."
   },
+  "SkinChangeGuide": {
+    "localized_name": "멋쟁이 팰 조련사",
+    "description": null
+  },
   "SkyDragon": {
     "localized_name": "페스키",
     "description": "페스키을(를) 껴안고 자면 천국에 온 듯한 기분이나 잠버릇이 험한 개체와 자면 깔려 죽어서 천국으로 직행이다."
@@ -2899,6 +2999,10 @@
     "localized_name": "메두나",
     "description": "모르는 게 있으면 머리에 있는 뱀들과 함께 회의를 시작한다. 하지만 뱀들도 모두 자기 자신이기에 |모른다|라는 결론만이 나온다."
   },
+  "SnowBoss": {
+    "localized_name": "빅터",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "프리설라",
     "description": "시간에 민감해 매일 아침마다 무조건 정해진 시간에 깨어난다. 팰파고스섬에서 하루를 24개로 쪼개게 된 이유는 날개를 펼친 프리설라의 모습을 정면에서 바라보면 닫힌 공백이 딱 24개로 보이기 때문이라는 전설이 있다."
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "비나이트",
     "description": "퀸비나을(를) 충실히 따르는 하인. 여왕에게 해를 끼치는 자를 철저히 배제한다. 끝내 자폭을 해서라도 여왕을 지켜낸다."
+  },
+  "SorajimaBoss": {
+    "localized_name": "아우리",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "섬 주민",
@@ -2983,6 +3091,10 @@
     "localized_name": "볼젝스",
     "description": "상처로 전류를 흘려보내 상대의 몸을 불태운다. 볼젝스끼리 싸우면 순식간에 승부가 난다."
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "볼젝스",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "뇌운조",
     "description": "먹이가 부족한 고공에서 생활하기 때문인지 때로는 먹잇감의 뇌마저 파먹는다. 먹이 환경이 안정된 곳을 원하던 무리가 저공으로 내려와 라이버드이(가) 된 것이 아닌가라는 설도 있다."
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "천락의 민족",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "비에른",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "비에른",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3164,6 +3284,10 @@
     "description": "SheepBall보다 털의 품질이 좋고 SheepBall보다 가축으로 삼기 좋은 성격이다. 하지만 역사적으로는 항상 애완용 팰로 사육되어 왔다. 역시 귀여운 게 최고다."
   },
   "WorldTreeDragon": {
+    "localized_name": "제로버스",
+    "description": "아주 먼 옛날 팰파고스섬으로 날아온 정체불명의 팰이 도달한 말로. 재앙으로서 파멸을 일으켜 오랜 세월 동안 봉인되었으나 어떤 팰 조련사의 손에 타도당했다."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "제로버스",
     "description": "아주 먼 옛날 팰파고스섬으로 날아온 정체불명의 팰이 도달한 말로. 재앙으로서 파멸을 일으켜 오랜 세월 동안 봉인되었으나 어떤 팰 조련사의 손에 타도당했다."
   },

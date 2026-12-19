@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Komórki nie z tego świata",
-    "description": "Atak +10.0% Redukcja obrażeń od ognia 15.0% Redukcja obrażeń elektrycznych 15.0%"
+    "description": "Atak +10.0% Redukcja obrażeń od ognia 15.0% Redukcja obrażeń od elektryczności 15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "Wzmocnienie Ataku poziom 1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Regenerator zdrowia",
-    "description": "Naturalna regeneracja HP gracza: +5.0%"
+    "description": "Naturalna regeneracja zdrowia gracza +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Wydłużenie czasu niewrażliwości podczas uniku",
@@ -144,7 +144,7 @@
     "description": "1.0% wzrostu obrażeń od ataków ziemnych."
   },
   "BossDefeatReward_DomeArmorDragon": {
-    "localized_name": "Zwiększenie obrażeń ziemnych (duże)",
+    "localized_name": "Zwiększenie obrażeń smoczych (duże)",
     "description": "3.0% wzrostu obrażeń od ataków smoczych."
   },
   "BossDefeatReward_ElecLizard": {
@@ -601,7 +601,7 @@
   },
   "Deffence_up2_2": {
     "localized_name": "Waga ciężka",
-    "description": "Obrona+20.0% Niewrażliwość na odrzut"
+    "description": "Obrona +20.0% Niewrażliwość na odrzut"
   },
   "Deffence_up3": {
     "localized_name": "Diamentowe ciało",
@@ -610,6 +610,14 @@
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Zmniejszenie obrażeń od wybuchów",
     "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Ponad prawem",
+    "description": "Lepsze ceny transakcji +25.0% (efekt nie kumuluje się) Podczas wspólnej walki wszelkie działania przestępcze stają się legalne"
+  },
+  "ElectricBoss": {
+    "localized_name": "Płomienne serce",
+    "description": "Podczas podpalenia zdrowie szybko się regeneruje Za każdą sekundę tańca gracza atak i obrona Axela +3.0% Efekt może kumulować się maksymalnie 30 razy. Jeśli od ostatniego zwiększenia liczby kumulacji minie 10 sekund, liczba kumulacji zmniejsza się o 3 na sekundę."
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Hydromaniak",
@@ -1119,6 +1127,10 @@
     "localized_name": "Wieczny płomień",
     "description": "30.0% wzrostu obrażeń od ataków ognistych. 30.0% wzrostu obrażeń od ataków elektrycznych."
   },
+  "ForestBoss": {
+    "localized_name": "Bezkompromisowa ochrona",
+    "description": "Obrażenia zadawane Palom -999.0% Obrażenia zadawane ludziom +150.0%"
+  },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Zwiększenie przyrostu zaufania Pali w drużynie",
     "description": "Zaufanie +50.0%"
@@ -1126,6 +1138,30 @@
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
     "description": "Głód spada o <NumBlue_13>+10.0%</> wolniej."
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Biomodyfikacja",
+    "description": "Wartość SAN nie spada Gdy znajduje się w drużynie, koszt operacji -50% (efekt nie kumuluje się) Gdy przebywa w bazie, tempo produkcji jaj przez Pale przypisane do farmy hodowlanej +50.0% (efekt nie kumuluje się)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Nieskazitelna perfekcja",
+    "description": "Niewrażliwość na wszystkie negatywne statusy Redukcja obrażeń od wszystkich atrybutów 15.0% Prędkość poruszania się +20.0% Maksymalna wytrzymałość +50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "Dawaj!",
+    "description": "Podczas działania Umiejętności Partnera atak i obrona +50.0% Gdy znajduje się w drużynie, po pokonaniu przeciwnika istnieje 10% szans na upuszczenie złotych monet. (efekt nie kumuluje się)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Władca piaskownicy",
+    "description": "Gdy znajduje się w drużynie, liczba upuszczanych Żetonów udanego zlecenia +100.0% (efekt nie kumuluje się) Podczas wspólnej walki wszelkie działania przestępcze stają się legalne"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Troskliwe wsparcie",
+    "description": "Po aktywacji Umiejętności Partnera atak leczonego celu +50.0% przez 30 sekund"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Dziki rozkwit, upojny księżyc",
+    "description": "W nocy prędkość poruszania się gracza +15.0% (efekt nie kumuluje się) Obrażenia od ataków wręcz gracza +20.0% (efekt nie kumuluje się) Szybkość ataków wręcz gracza +20.0% (efekt nie kumuluje się)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "Funkcjonariusz SOWP",
@@ -1137,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Oficer Syndykatu Rayne",
-    "description": "Atak +20.0% Prędkość ruchu wzrasta o 10.0%"
+    "description": "Atak +20.0% Prędkość poruszania się +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Przywódca Księżycowych Kwiatów",
@@ -1154,6 +1190,14 @@
   "GYM_NAME_Volcano": {
     "localized_name": "Duchowy Przywódca Bractwa Wiecznego Płomienia",
     "description": "Atak +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Pierwotny rytm",
+    "description": "Obrażenia od podpalenia: Niewrażliwość Za każdą sekundę tańca gracza atak i obrona Axela i Orserka +1.0% Efekt może kumulować się maksymalnie 30 razy. Jeśli od ostatniego zwiększenia liczby kumulacji minie 10 sekund, liczba kumulacji zmniejsza się o 3 na sekundę."
+  },
+  "GrassBoss": {
+    "localized_name": "Oddawaj!",
+    "description": "Gdy znajduje się w drużynie, po pokonaniu przeciwnika liczba upuszczanych przedmiotów +30.0% (efekt nie kumuluje się) Gdy znajduje się w drużynie, po pokonaniu przeciwnika istnieje 10% szans na upuszczenie złotych monet (efekt nie kumuluje się)"
   },
   "HP_ACC_up1": {
     "localized_name": "Zwiększenie HP poziom 1",
@@ -1197,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Legenda",
-    "description": "Atak +20.0% Obrona +20.0% Prędkość ruchu wzrasta o 20.0%"
+    "description": "Atak +20.0% Obrona +20.0% Prędkość poruszania się +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Maksymalna nośność poziom 1",
@@ -1233,15 +1277,15 @@
   },
   "MoveSpeed_up_1": {
     "localized_name": "Zwinny",
-    "description": "10.0% wzrost prędkości ruchu."
+    "description": "Prędkość poruszania się +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Biegacz",
-    "description": "20.0% wzrost prędkości ruchu."
+    "description": "Prędkość poruszania się +20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Szybki",
-    "description": "30.0% wzrost prędkości ruchu."
+    "description": "Prędkość poruszania się +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Niania",
@@ -1253,11 +1297,11 @@
   },
   "MutationPal_Immortal": {
     "localized_name": "Nieśmiertelność",
-    "description": "Kradzież życia +5.0% Naturalna regeneracja HP Pala +100.0% Atak +15.0%"
+    "description": "Wchłania 5.0% zadanych obrażeń, odzyskując zdrowie. Naturalna regeneracja zdrowia Pala +100.0% Atak +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Osobliwa natura",
-    "description": "Naturalna regeneracja HP Pala i gracza +50.0% Obrona +25.0% Obrażenia od trucizny: <Status_Up>Niewrażliwość</> Obrażenia od podpalenia: <Status_Up>Niewrażliwość</>"
+    "description": "Naturalna regeneracja zdrowia Pala i gracza +50.0% Obrona +25.0% Obrażenia od trucizny: Niewrażliwość Obrażenia od podpalenia: Niewrażliwość"
   },
   "NightOwl": {
     "localized_name": "Nocny marek",
@@ -1281,7 +1325,7 @@
   },
   "OctaviaArmorVampire": {
     "localized_name": "Krwawy napęd",
-    "description": "Wchłania część zadanych obrażeń, aby odzyskać Zdrowie. Nie śpi w nocy i dalej pracuje."
+    "description": "Wchłania 1.0% zadanych obrażeń, aby odzyskać HP."
   },
   "PAL_ALLAttack_down1": {
     "localized_name": "Tchórz",
@@ -1308,8 +1352,8 @@
     "description": "Szybkość pracy +30.0% Atak -30.0%"
   },
   "PAL_FullStomach_Down_1": {
-    "localized_name": "Smakosz",
-    "description": "Głód spada o <NumBlue_13>+10.0%</> wolniej."
+    "localized_name": "Niejadek",
+    "description": "Głód spada o +10.0% wolniej."
   },
   "PAL_FullStomach_Down_2": {
     "localized_name": "Fanatyk diety",
@@ -1385,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Reduktor zmęczenia",
-    "description": "Zużycie wytrzymałości gracza: <NumBlue_13>5,0</>%"
+    "description": "Zmniejszenie zużycia wytrzymałości gracza +5,0%"
   },
   "Rare": {
     "localized_name": "Szczęściarz",
@@ -1393,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Mistrz przeładowania",
-    "description": "Prędkość przeładowania gracza: +4.0%"
+    "description": "Prędkość przeładowania gracza +4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Lekki skok",
@@ -1403,17 +1447,21 @@
     "localized_name": "Podniebny krok",
     "description": "Liczba skoków podczas jazdy +2"
   },
+  "SakurajimaBoss": {
+    "localized_name": "Ostrze księżycowego kwiatu",
+    "description": "W nocy prędkość poruszania się gracza +15.0% (efekt nie kumuluje się) Podczas wspólnej walki ataki wręcz gracza nie zużywają wytrzymałości i zawsze zadają obrażenia krytyczne"
+  },
   "SalePrice_Down_1": {
     "localized_name": "Tandetny",
     "description": "Obniża wartość przedmiotów przy sprzedaży o -10.0%"
   },
   "SalePrice_Up_1": {
     "localized_name": "Szlachetny",
-    "description": "Zwiększa wartość przedmiotów przy sprzedaży o +5.0%"
+    "description": "Lepsze ceny transakcji +5.0%"
   },
   "SalePrice_Up_2": {
     "localized_name": "Wspaniały rodowód",
-    "description": "Zwiększa wartość przedmiotów przy sprzedaży o +3.0%"
+    "description": "Lepsze ceny transakcji +3.0%"
   },
   "Salvation": {
     "localized_name": "Wybawca",
@@ -1421,15 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Ostatni podarek",
-    "description": "Liczba własnych upuszczanych przedmiotów +15.0%"
+    "description": "Liczba przedmiotów upuszczanych przez tego Pala +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Duch hojności",
-    "description": "Liczba własnych upuszczanych przedmiotów +50.0%"
+    "description": "Liczba przedmiotów upuszczanych przez tego Pala +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Królewska szczodrość",
-    "description": "Liczba własnych upuszczanych przedmiotów +100.0%"
+    "description": "Liczba przedmiotów upuszczanych przez tego Pala +100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "Modyfikacja genetyczna",
+    "description": "Wartość SAN nie spada Gdy przebywa w bazie, szybkość badań +30.0% (efekt nie kumuluje się) Gdy przebywa w bazie, szansa na mutację +2.0% (efekt nie kumuluje się)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Niezłomna wola",
+    "description": "Niewrażliwość na zachwianie Niewrażliwość na odrzut Po aktywacji Umiejętności Partnera atak i obrona Bjorna i Bastigora +30.0% przez 15 s (efekt nie kumuluje się)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Spokój czystej tafli",
+    "description": "Niewrażliwość na wszystkie negatywne statusy Szybkość naturalnej regeneracji +500.0% Im więcej zdrowia, tym większe zadawane obrażenia (maks. +50.0%)"
   },
   "SphereModule_Curve": {
     "localized_name": "Krzywa sfery +1",
@@ -1497,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Elastyczny pływak",
-    "description": "30.0% wzrost prędkości podczas przemieszczania się po wodzie"
+    "description": "Prędkość poruszania się po wodzie +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Mistrz pływania",
-    "description": "40.0% wzrost prędkości podczas przemieszczania się po wodzie"
+    "description": "Prędkość poruszania się po wodzie +40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Król fal",
-    "description": "50.0% wzrost prędkości podczas przemieszczania się po wodzie"
+    "description": "Prędkość poruszania się po wodzie +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Zimnoodporny poziom 1",
@@ -1569,7 +1629,11 @@
   },
   "Vampire": {
     "localized_name": "Wampiryczny",
-    "description": "Wchłania część zadanych obrażeń, aby odzyskać Zdrowie. Nie śpi w nocy i dalej pracuje."
+    "description": "Wchłania 5.0% zadanych obrażeń, aby odzyskać HP. W nocy nie śpi, lecz pracuje dalej."
+  },
+  "VikingBoss": {
+    "localized_name": "Niezłomny duch",
+    "description": "Niewrażliwość na zachwianie Niewrażliwość na odrzut Po otrzymaniu śmiertelnych obrażeń zachowuje 1 punkt zdrowia i zyskuje niewrażliwość na 10 s. W tym czasie atak +100.0% Po zakończeniu efektu przechodzi w stan krytyczny"
   },
   "Witch": {
     "localized_name": "Syrena otchłani",
@@ -1619,13 +1683,17 @@
     "localized_name": "Gospodarz zagrody",
     "description": "Rolnictwo: Przydatność do pracy+2"
   },
+  "WorldTreeDragon": {
+    "localized_name": "Homeostaza",
+    "description": "Naturalna regeneracja zdrowia Pala +1000.0% Podczas jazdy gracz nie otrzymuje obrażeń od ataków przeciwników (efekty natychmiastowej śmierci nadal działają) Drzewa i skały Drzewa Świata nie znikają nawet po zbliżeniu się do nich."
+  },
   "WorldTree_ATK": {
     "localized_name": "Obosieczny święty miecz",
-    "description": "Atak <NumBlue_13>+</>50.0% Obrona -30.0% Nie znika nawet po zbliżeniu się do drzew i skał Drzewa Świata."
+    "description": "Atak +50.0% Obrona -30.0% Nie znika nawet po zbliżeniu się do drzew i skał Drzewa Świata."
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Bóg zniszczenia",
-    "description": "Atak <NumBlue_13>+</>40.0% Obrona <NumBlue_13>+</>20.0% Maks. HP -50.0% Nie znika nawet zbliżeniu się do drzew i skał Drzewa Świata."
+    "description": "Atak +40.0% Obrona +20.0% Maksymalne zdrowie -50.0% Nie znika nawet po zbliżeniu się do drzew i skał Drzewa Świata."
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Diabelskie dłonie",
@@ -1633,11 +1701,11 @@
   },
   "WorldTree_DEF": {
     "localized_name": "Żywa tarcza sanktuarium",
-    "description": "Obrona <NumBlue_13>+</>50.0% Atak -30.0% Nie znika nawet po zbliżeniu się do drzew i skał Drzewa Świata."
+    "description": "Obrona +50.0% Atak -30.0% Nie znika nawet po zbliżeniu się do drzew i skał Drzewa Świata."
   },
   "WorldTree_FullStomach": {
     "localized_name": "Kolebka Boskiego Drzewa",
-    "description": "Odporność na głód +50% HP -20.0<NumRed_13>%</> Nie znika nawet po zbliżeniu się do drzew i skał Drzewa Świata."
+    "description": "Odporność na głód +50% Maksymalne zdrowie -20.0% Drzewa i skały Drzewa Świata nie znikają nawet po zbliżeniu się do nich."
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Skok wymiarowy",

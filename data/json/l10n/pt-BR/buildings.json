@@ -39,6 +39,10 @@
     "localized_name": "Clínica da Civilização Antiga",
     "description": "Instalações médicas de mais alto nível que reproduzem a tecnologia médica avançada da antiguidade. Possui capacidades de manutenção muito superiores às de clínicas comuns. Coloque um Pal com grande aptidão para manipulação de remédios aqui para manter o nível sanitário máximo mesmo em bases com trabalho forçado excessivo."
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Cerca Diagonal da Civilização Antiga",
+    "description": "Cerca erguida sobre a fundação ou telhado para proteger contra quedas. Reproduz o estilo arquitetônico da civilização antiga."
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "Parede Diagonal da Civilização Antiga",
     "description": "Parede diagonal erguida sobre uma fundação triangular para impedir a entrada de invasores. Reproduz o estilo arquitetônico da civilização antiga."
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Cama para Pals da Civilização Antiga",
-    "description": "A cama de mais alto nível para Pals, criada colocando um pano macio nas cápsulas de regeneração da antiguidade. Oferece uma taxa de recuperação de SAN maior que qualquer outra cama para Pals, eliminando rapidamente o cansaço. Tem o mesmo tamanho da Cama Grande para Pals, garantindo um repouso confortável até para Pals de maior porte."
+    "description": "A cama de mais alto nível para Pals, criada colocando-se um pano macio nas cápsulas de regeneração da antiguidade. Oferece a taxa de recuperação máxima dentre todas as camas para Pals, além de recuperar também a SAN. Tem o mesmo tamanho da Cama Grande para Pals, garantindo um repouso confortável até para Pals de maior porte."
   },
   "Ancient_Pillars": {
     "localized_name": "Pilar da Civilização Antiga",
@@ -187,6 +191,10 @@
     "localized_name": "Banco de Madeira",
     "description": "Banco de madeira para decoração."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Estátua de Necromus",
+    "description": "Estátua de Necromus para decoração."
+  },
   "BlastFurnace": {
     "localized_name": "Forno Primitivo",
     "description": "Permite refinar Lingote de Metal. É lento e de qualidade não muito alta. Precisa ser aceso por um Pal de fogo."
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "Forno Gigantesco",
     "description": "Permite refinar Exolita. Devido ao seu grande porte, torna possível que vários Pals cooperem na refinação. Precisa ser aceso por um Pal de fogo."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "Esquema",
+    "description": "Esquema para decoração."
   },
   "Bonsai": {
     "localized_name": "Bonsai",
@@ -246,6 +258,14 @@
   "CandleStand": {
     "localized_name": "Castiçal Solene",
     "description": "Castiçal imponente que arde com a chama venerada pelos Amigos da Chama Eterna. Fonte de luz que pode ser afixada no chão. Precisa ser acesa por um Pal de fogo."
+  },
+  "CannonDecoration": {
+    "localized_name": "Modelo de Canhão",
+    "description": "Modelo de canhão para decoração. Não serve para disparar balas."
+  },
+  "CartDecoration": {
+    "localized_name": "Charrete",
+    "description": "Charrete para decoração."
   },
   "Cauldron": {
     "localized_name": "Caldeirão de Bruxa",
@@ -297,7 +317,7 @@
   },
   "CoalPit": {
     "localized_name": "Garimpo de Carvão",
-    "description": "Recurso para produzir Carvão Mineral.Carvão MineralO trabalho de escavar é árduo e requer muita energia. Confie-o a um Pal com habilidade para o garimpo."
+    "description": "Recurso para produzir Carvão Mineral. O trabalho de escavar Carvão Mineral é árduo e requer muita energia. Confie-o a um Pal com habilidade para o garimpo."
   },
   "CompositeDesk": {
     "localized_name": "Mesa de Projetos",
@@ -423,6 +443,10 @@
     "localized_name": "Gaiola para Apreciação",
     "description": "Caixa para apreciar os Pals que você capturou. Os Pals em seu interior não podem ser usados para combate ou trabalho, mas também nunca ficam com fome."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Modelo de Estátua da Águia Gigante",
+    "description": "Estátua da Águia Gigante falsa para decoração. Não serve para viagem rápida."
+  },
   "ElectricCooler": {
     "localized_name": "Resfriador Elétrico",
     "description": "Dispositivo que sopra ar frio para diminuir a temperatura da base. Por usar eletricidade, permite diminuir ainda mais a temperatura. Precisa ser refrigerado por um Pal de gelo."
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "Escritório de Expedição de Pals",
     "description": "Instalações que permitem enviar Pals em expedições para dungeons e outros locais. Pals enviados realizam coleta e batalhas em diferentes regiões, trazendo recursos de volta para a base."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Escritório de Expedição de Pals por Transmissão",
+    "description": "Instalações que permitem enviar Pals em expedições para dungeons e outros locais. Graças ao uso de um dispositivo de teletransporte da civilização antiga, foi possível reduzir seu tamanho e aumentar a quantidade de prêmios obtidos."
   },
   "Factory_Hard_01": {
     "localized_name": "Bancada de Alta Qualidade",
@@ -671,9 +699,101 @@
     "localized_name": "Árvore Artificial de Folhas Amarelas C",
     "description": "Árvore artificial de folhas amarelas para decoração. Não é possível extrair materiais deste objeto."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Modelo de Ovo Comum",
+    "description": "Modelo de Ovo Comum para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Modelo de Ovo Negro",
+    "description": "Modelo de Ovo Negro para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Modelo de Ovo de Dragão",
+    "description": "Modelo de Ovo de Dragão para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Modelo de Ovo Rugoso",
+    "description": "Modelo de Ovo Rugoso para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Modelo de Ovo Eletrizado",
+    "description": "Modelo de Ovo Eletrizado para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Modelo de Ovo Ardente",
+    "description": "Modelo de Ovo Ardente para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Modelo de Ovo Congelante",
+    "description": "Modelo de Ovo Congelante para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Modelo de Ovo Verdejante",
+    "description": "Modelo de Ovo Verdejante para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Modelo de Ovo Úmido",
+    "description": "Modelo de Ovo Úmido para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Modelo de Ovo de Astralym",
+    "description": "Modelo de Ovo de Astralym para decoração. Não nascerá um Pal deste objeto."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Modelo de Esfera de Pal",
+    "description": "Modelo de Esfera de Pal para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Modelo de Esfera Soralítica",
+    "description": "Modelo de Esfera Soralítica para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Modelo de Esfera Antiga",
+    "description": "Modelo de Esfera Antiga para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Modelo de Esfera da Infinidade",
+    "description": "Modelo de Esfera da Infinidade para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Modelo de Esfera Giga",
+    "description": "Modelo de Esfera Giga para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Modelo de Esfera Lendária",
+    "description": "Modelo de Esfera Lendária para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Modelo de Esfera Ultra",
+    "description": "Modelo de Esfera Ultra para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Modelo de Esfera Mega",
+    "description": "Modelo de Esfera Mega para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Modelo de Esfera Tera",
+    "description": "Modelo de Esfera Tera para decoração. Este objeto não serve para capturar Pals."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Modelo de Esfera Suprema",
+    "description": "Modelo de Esfera Suprema para decoração. Este objeto não serve para capturar Pals."
+  },
+  "GangTent": {
+    "localized_name": "Barraca dos Caçadores Clandestinos",
+    "description": "Barraca dos Caçadores Clandestinos para decoração."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Saco de Lixo",
     "description": "Saco de lixo para decoração."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Tanque de Combustível",
+    "description": "Tanque de combustível para decoração. Não explode mesmo ao ser atacado."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Cerca Diagonal de Vidro",
+    "description": "Cerca erguida sobre a fundação ou telhado para evitar quedas. É bastante resistente, pois é feita de vidro reforçado."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Parede Diagonal de Vidro",
@@ -759,6 +879,10 @@
     "localized_name": "Rede de Futebol",
     "description": "Rede de futebol para decoração. O placar não aumenta mesmo que chute um SheepBall para dentro."
   },
+  "GoldBars": {
+    "localized_name": "Barras de Ouro Falsas",
+    "description": "Barras de ouro para decoração. São falsas e não possuem valor monetário."
+  },
   "GuardianDogStatue": {
     "localized_name": "Estátua de Yakumo",
     "description": "Estátua de Yakumo para decoração."
@@ -802,6 +926,14 @@
   "IceHorseStatue": {
     "localized_name": "Estátua de Frostallion",
     "description": "Estátua de Frostallion para decoração."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Estátua de Frostallion Noct",
+    "description": "Estátua de Frostallion Noct para decoração."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Cerca Diagonal de Metal",
+    "description": "Cerca erguida sobre a fundação ou telhado para evitar quedas. É bastante resistente, pois é feita de metal."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Parede Diagonal de Metal",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "Trepadeira Horizontal de Parede",
     "description": "Trepadeira horizontal para decoração. Pode ser colocada na parede."
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Cerca Diagonal Japonesa",
+    "description": "Cerca erguida sobre a fundação ou telhado para evitar quedas. Permite criar construções exuberantes em estilo japonês."
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Parede Diagonal Japonesa",
@@ -971,6 +1107,10 @@
     "localized_name": "Parede Japonesa",
     "description": "Muro erguido sobre a fundação para impedir a entrada de invasores. Permite criar construções exuberantes em estilo japonês."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Sombrinha Japonesa",
+    "description": "Sombrinha japonesa para decoração. Use isto para criar construções em estilo japonês."
+  },
   "JetDragonStatue": {
     "localized_name": "Estátua de Jetragon",
     "description": "Estátua de Jetragon para decoração."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "Pergaminho de parede",
     "description": "Pergaminho de parede para decoração. Use isto para criar construções em estilo japonês."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Estátua de Panthalus",
+    "description": "Estátua de Panthalus para decoração."
   },
   "Koro": {
     "localized_name": "Incensário",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Máquina Automática de Refrigerante",
     "description": "Máquina automática de refrigerante para decoração. Não é possível comprar nenhum item dela."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Garimpo de Marganês",
+    "description": "Recurso para produzir Minério de Marganês. O trabalho de escavar Minério de Marganês é árduo e requer muita energia. Confie-o a um Pal com habilidade para o garimpo."
   },
   "ManualElectricGenerator": {
     "localized_name": "Gerador Elétrico Manual",
@@ -1175,6 +1323,10 @@
     "localized_name": "Pira da Chama Sagrada",
     "description": "Quando isto é colocado na base, aumenta a velocidade de trabalho de geração de fogo. Não há efeito adicional por se colocar mais de um."
   },
+  "OpenTent": {
+    "localized_name": "Barraca",
+    "description": "Barraca para decoração."
+  },
   "OperatingTable": {
     "localized_name": "Mesa de Operação de Pals",
     "description": "Recurso que possibilita realizar cirurgias nos Pals para alterar seu sexo ou habilidades passivas."
@@ -1247,6 +1399,10 @@
     "localized_name": "Estandarte da Milícia Popular",
     "description": "Estandarte da Milícia Popular para decoração."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Estátua de Neptilius",
+    "description": "Estátua de Neptilius para decoração."
+  },
   "QuartzPit": {
     "localized_name": "Garimpo de Quartzo Puro",
     "description": "Recurso para produzir Quartzo Puro. O trabalho de escavar Quartzo Puro é árduo e requer muita energia. Confie-o a um Pal com habilidade para o garimpo."
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "Escrivaninha de Laboratório",
     "description": "Escrivaninha ao estilo de móveis de laboratório para decoração."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "Cerca Diagonal Despojada",
+    "description": "Cerca erguida sobre a fundação ou telhado para evitar quedas. Permite criar construções neofuturistas e despojadas."
   },
   "SF_DiagonalWall": {
     "localized_name": "Parede Diagonal Despojada",
@@ -1358,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "Parede Despojada",
     "description": "Muro erguido sobre a fundação para impedir a entrada de invasores. Permite criar construções neofuturistas e despojadas."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Estátua de Paladius",
+    "description": "Estátua de Paladius para decoração."
   },
   "SanityDecrease1": {
     "localized_name": "Emissor de Ondas Alfa",
@@ -1547,6 +1711,10 @@
     "localized_name": "Pedreira",
     "description": "Recurso para produzir Pedra. O trabalho de escavar Pedra é árduo e requer muita energia. Confie-o a um Pal com habilidade para o garimpo."
   },
+  "Stone_DiagonalFence": {
+    "localized_name": "Cerca Diagonal de Pedra",
+    "description": "Cerca erguida sobre a fundação ou telhado para evitar quedas. É um tanto resistente, pois é feita de pedra."
+  },
   "Stone_DiagonalWall": {
     "localized_name": "Parede Diagonal de Pedra",
     "description": "Parede diagonal erguida sobre uma fundação triangular para impedir a entrada de invasores. É um tanto resistente por ser feita de pedra."
@@ -1723,6 +1891,10 @@
     "localized_name": "Tocha Fixa",
     "description": "Fonte de luz que ilumina a base mesmo nas noites mais escuras. Precisa ser acesa por um Pal de fogo."
   },
+  "ToriiDecoration": {
+    "localized_name": "Portal Xintoísta",
+    "description": "Portal xintoísta para decoração. Use isto para criar construções em estilo japonês."
+  },
   "Toro": {
     "localized_name": "Lanterna de pedra",
     "description": "Lanterna de pedra para decoração. Use isto para criar construções em estilo japonês."
@@ -1827,6 +1999,14 @@
     "localized_name": "Tocha de Parede Solene",
     "description": "Tocha imponente que arde com a chama venerada pelos Amigos da Chama Eterna. Fonte de luz que pode ser afixada numa parede. Precisa ser acesa por um Pal de fogo."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Suporte de Expositor de Armas (superfícies planas)",
+    "description": "Suporte para exibir armas como decoração. Pode ser colocado em superfícies planas como numa mesa ou no chão."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Suporte de Expositor de Armas (de parede)",
+    "description": "Suporte para exibir armas como decoração. Pode ser colocado em paredes."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Fábrica de Armas",
     "description": "Bancada para produzir armas e munição. Como o local de trabalho é pequeno, não é possível fabricar armas avançadas. Requer Pals capazes de realizar trabalho manual."
@@ -1843,9 +2023,21 @@
     "localized_name": "Fábrica de Armas de Civilização Avançada",
     "description": "Fábrica para produzir armas e munição. Com a introdução de maquinário eficiente, garante uma produção de armas em alta velocidade. Requer Pals capazes de realizar trabalho manual."
   },
+  "WellDecoration": {
+    "localized_name": "Poço",
+    "description": "Poço para decoração."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Modelo de Santuário Ecoante",
+    "description": "Modelo de Santuário Ecoante para decoração. Nada acontece se você tocar nele."
+  },
   "Wire_Fence": {
     "localized_name": "Cerca de Arame",
     "description": "Cerca de arame para decoração."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Cerca Diagonal de Madeira",
+    "description": "Cerca erguida sobre a fundação ou telhado para proteger contra quedas. É frágil, pois é feita de madeira."
   },
   "Wood_Fence": {
     "localized_name": "Cerca de Madeira",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Barricada de Madeira",
     "description": "Barricada de madeira para decoração."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Barqueta de Madeira",
+    "description": "Barqueta de madeira para decoração. Também pode ser construída na água."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Parede Diagonal de Madeira",
@@ -1943,9 +2139,73 @@
     "localized_name": "Emissor de Ondas Beta",
     "description": "Dispositivo para emitir ondas beta e fazer com que os Pal se dediquem mais às suas atividades. Aumenta a velocidade de trabalho de Pals na base. Ter mais de um deste dispositivo não surte nenhum efeito adicional."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Grande Poste de Luz da Cidade Abandonada",
+    "description": "Grande poste de luz da Cidade Abandonada que serve como fonte de luz. Requer eletricidade para ser aceso."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Estátua de Astralym",
+    "description": "Estátua de Astralym para decoração."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Lâmpada de Teto da Cidade Abandonada",
+    "description": "Lâmpada de teto da Cidade Abandonada que serve como fonte de luz. Requer eletricidade para ser acesa. Pode ser colocada no teto."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Poste de Luz da Cidade Abandonada",
+    "description": "Poste de luz da Cidade Abandonada que serve como fonte de luz. Requer eletricidade para ser aceso."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Estátua do Senhor da Lua",
     "description": "[Colaboração com Terraria] Estátua do Senhor da Lua que brilha com a cor do ouro. Prova de alguém poderoso que superou uma batalha tenebrosa."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Estátua do Herói",
+    "description": "[Colaboração com Terraria] Estátua do herói trajando uma armadura sagrada."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Cogumelo Gigante",
+    "description": "[Colaboração com Terraria] Cogumelo gigante para decoração. Não é possível extrair materiais deste objeto."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "|Entidade Maligna|",
+    "description": "[Colaboração com Terraria] Pintura para decorar paredes."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "|Dunas da Garganta Seca|",
+    "description": "[Colaboração com Terraria] Pintura para decorar paredes."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "|Cidade no Deserto|",
+    "description": "[Colaboração com Terraria] Pintura para decorar paredes."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "|Prova da Vida|",
+    "description": "[Colaboração com Terraria] Pintura para decorar paredes."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "|Primeiro Monstro|",
+    "description": "[Colaboração com Terraria] Pintura para decorar paredes."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "|Árvore da Boa Vida|",
+    "description": "[Colaboração com Terraria] Pintura para decorar paredes."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Girassol",
+    "description": "[Colaboração com Terraria] Girassol para decoração. Não é possível extrair materiais deste objeto."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Árvore Artificial de Terraria A",
+    "description": "[Colaboração com Terraria] Árvore artificial para decoração. Não é possível extrair materiais deste objeto."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Árvore Artificial de Terraria B",
+    "description": "[Colaboração com Terraria] Árvore artificial para decoração. Não é possível extrair materiais deste objeto."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Árvore Artificial de Terraria C",
+    "description": "[Colaboração com Terraria] Árvore artificial para decoração. Não é possível extrair materiais deste objeto."
   },
   "Zabuton": {
     "localized_name": "Almofada",

@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Başka Dünyanın Hücreleri",
-    "description": "Saldırı +%10.0 Ateş hasarı azaltma %15.0 Şimşek hasarı azaltma %15.0"
+    "description": "Saldırı +10.0% Ateş elementi hasarı azaltma 15.0% Elektrik elementi hasarı azaltma 15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "Saldırı Artışı Sv. 1",
@@ -69,62 +69,62 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Şifa Koçu",
-    "description": "Oyuncunun Otomatik Can Yenilenme Miktarı +%5.0"
+    "description": "Oyuncunun doğal HP yenilenme miktarı +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Kaçınma Sırasındaki Yenilmezlik Süresinin Uzatılması",
     "description": "AvoidDurationUp_EquipSkill +20.0%"
   },
   "BossDefeatReward_AmaterasuWolf_Dark": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_Anubis": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Küçük)",
     "description": "Toprak saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_BadCatgirl": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_BerryGoat_Dark": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Orta)",
     "description": "Çimen saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_BlackMetalDragon": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Orta)",
     "description": "Ejderha saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_BlackPuppy": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_BlueDragon": {
-    "localized_name": "Su Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Su Hasarı Güçlendirme (Küçük)",
     "description": "Su saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_BlueThunderHorse": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Orta)",
     "description": "Şimşek saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_BlueberryFairy": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Orta)",
     "description": "Çimen saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_CactusDoll": {
-    "localized_name": "Bitki Hasarı Güçlendirme (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_CaptainPenguin": {
-    "localized_name": "Su Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Su Hasarı Güçlendirme (Küçük)",
     "description": "Su saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_CatMage": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_CatVampire": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_CubeTurtle": {
@@ -136,39 +136,39 @@
     "description": "Nötr saldırı hasarında %2.0 artış."
   },
   "BossDefeatReward_DarkScorpion": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_DarkScorpion_Ground": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Küçük)",
     "description": "Toprak saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_DomeArmorDragon": {
-    "localized_name": "Toprak Hasarı Güçlendirmesi (Büyük)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Büyük)",
     "description": "Ejderha saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_ElecLizard": {
-    "localized_name": "Yıldırım Hasarı Güçlendirme (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_ElecPanda": {
-    "localized_name": "Yıldırım Hasarı Güçlendirme (Orta)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Orta)",
     "description": "Şimşek saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_ElecSnail": {
-    "localized_name": "Yıldırım Hasarı Güçlendirme (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_FairyDragon": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Küçük)",
     "description": "Ejderha saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_FengyunDeeper": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Nötr Hasar Güçlendirme (Küçük)",
     "description": "Nötr saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_FengyunDeeper_Electric": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Orta)",
     "description": "Şimşek saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_FireKirin": {
@@ -180,11 +180,11 @@
     "description": "Ateş saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_FlowerDinosaur_Electric": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_FlowerDoll": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_FoxExorcist": {
@@ -196,19 +196,19 @@
     "description": "Ateş saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_GhostDragon": {
-    "localized_name": "Yıldırım Hasarı Güçlendirme (Orta)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Orta)",
     "description": "Ejderha saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_GhostRabbit": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_GoldenHorse": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Orta)",
     "description": "Toprak saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_GrassGolem": {
-    "localized_name": "Bitki Hasarı Güçlendirme (Orta)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Orta)",
     "description": "Çimen saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_GrassGolem_Dark": {
@@ -216,35 +216,35 @@
     "description": "Karanlık saldırı hasarında %2.0 artış."
   },
   "BossDefeatReward_GrassMammoth": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Orta)",
     "description": "Çimen saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_GrassPanda_Electric": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_GrassRabbitMan": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_GrimGirl": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_HawkBird": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Nötr Hasar Güçlendirme (Küçük)",
     "description": "Nötr saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_HerculesBeetle": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Küçük)",
     "description": "Toprak saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_HerculesBeetle_Ground": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Orta)",
     "description": "Toprak saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_Horus_Water": {
-    "localized_name": "Su Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Su Hasarı Güçlendirme (Orta)",
     "description": "Su saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_IceFox": {
@@ -252,23 +252,23 @@
     "description": "Buz saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_IceHorse": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Buz Hasarı Güçlendirme (Büyük)",
     "description": "Buz saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_IceHorse_Dark": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_IceNarwhal": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Buz Hasarı Güçlendirme (Büyük)",
     "description": "Buz saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_IceNarwhal_Fire": {
-    "localized_name": "Ateş Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Ateş Hasarı Güçlendirme (Büyük)",
     "description": "Ateş saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_JetDragon": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Büyük)",
     "description": "Ejderha saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_KabukiMan": {
@@ -276,39 +276,39 @@
     "description": "Ateş saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_KingAlpaca": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Nötr Hasar Güçlendirme (Küçük)",
     "description": "Nötr saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_KingAlpaca_Ice": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Buz Hasarı Güçlendirme (Orta)",
     "description": "Buz saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_KingBahamut": {
-    "localized_name": "Ateş Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Ateş Hasarı Güçlendirme (Büyük)",
     "description": "Ateş saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_Kirin": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_Kitsunebi_Ice": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Buz Hasarı Güçlendirme (Büyük)",
     "description": "Buz saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_LazyCatfish": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Küçük)",
     "description": "Toprak saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_LazyDragon_Electric": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Küçük)",
     "description": "Ejderha saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_LilyQueen": {
-    "localized_name": "Bitki Hasarı Güçlendirme (Büyük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Büyük)",
     "description": "Çimen saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_LilyQueen_Dark": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_LotusDragon": {
@@ -324,51 +324,51 @@
     "description": "Karanlık saldırı hasarında %2.0 artış."
   },
   "BossDefeatReward_MopKing": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Buz Hasarı Güçlendirme (Küçük)",
     "description": "Buz saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_MushroomLady": {
-    "localized_name": "Bitki Hasarı Güçlendirme (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_Mutant": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Nötr Hasar Güçlendirme (Küçük)",
     "description": "Nötr saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_MysteryMask": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_NaughtyCat": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Nötr Hasar Güçlendirme (Küçük)",
     "description": "Nötr saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_NightBlueHorse": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_PinkRabbit_Grass": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Orta)",
     "description": "Çimen saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_PlantSlime": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Küçük)",
     "description": "Toprak saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_PoseidonOrca": {
-    "localized_name": "Su hasarı büyük oranda arttırılır",
+    "localized_name": "Su Hasarı Güçlendirme (Büyük)",
     "description": "Su saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_PurpleSpider": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_QueenBee": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_RaijinDaughter_Water": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_RockBeast": {
@@ -380,51 +380,51 @@
     "description": "Buz saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_Ronin": {
-    "localized_name": "Ateş Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Ateş Hasarı Güçlendirme (Orta)",
     "description": "Ateş saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_SaintCentaur_1": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Geniş)",
+    "localized_name": "Nötr Hasar Güçlendirme (Büyük)",
     "description": "Nötr saldırı hasarında %3.0 artış."
   },
   "BossDefeatReward_SaintCentaur_2": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "BossDefeatReward_SakuraSaurus": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_SakuraSaurus_Water": {
-    "localized_name": "Su Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Su Hasarı Güçlendirme (Küçük)",
     "description": "Su saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_ScorpionMan_Electric": {
-    "localized_name": "Yıldırım Hasarı Güçlendirme (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_SkyDragon": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Küçük)",
     "description": "Ejderha saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_Suzaku": {
-    "localized_name": "Ateş Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Ateş Hasarı Güçlendirme (Büyük)",
     "description": "Ateş saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_ThunderBird": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_ThunderFluffyBird": {
-    "localized_name": "Yıldırım Hasarı Güçlendirme (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_Umihebi": {
-    "localized_name": "Su Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Su Hasarı Güçlendirme (Orta)",
     "description": "Su saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_VioletFairy": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Orta)",
     "description": "Çimen saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_VolcanicMonster": {
@@ -440,15 +440,15 @@
     "description": "Buz saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_WeaselDragon": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Buz Hasarı Güçlendirme (Küçük)",
     "description": "Buz saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_Werewolf_Ice": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Buz Hasarı Güçlendirme (Büyük)",
     "description": "Buz saldırısı hasarında %3.0 artış."
   },
   "BossDefeatReward_WhiteDeer": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Orta)",
+    "localized_name": "Nötr Hasar Güçlendirme (Orta)",
     "description": "Nötr saldırı hasarında %2.0 artış."
   },
   "BossDefeatReward_WhiteDeer_Dark": {
@@ -456,23 +456,23 @@
     "description": "Karanlık saldırı hasarında %2.0 artış."
   },
   "BossDefeatReward_WhiteMoth": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Buz Hasarı Güçlendirme (Küçük)",
     "description": "Buz saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_WhiteShieldDragon": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Orta)",
     "description": "Ejderha saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_WhiteTiger_Ground": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Orta)",
     "description": "Toprak saldırısı hasarında %2.0 artış."
   },
   "BossDefeatReward_WingGolem": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Küçük)",
     "description": "Toprak saldırısı hasarında %1.0 artış."
   },
   "BossDefeatReward_Yeti_Grass": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "CaptureLevel_Up_1": {
@@ -537,7 +537,7 @@
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "Dingin",
-    "description": "Aktif yetenek bekleme süresinde %30.0 azalma Saldırı +%10.0"
+    "description": "Aktif beceri bekleme süresi azalması 30.0% Saldırı +10.0%"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "Sabırsız",
@@ -560,7 +560,7 @@
     "description": "Çalışma Hızı +20.0%"
   },
   "CraftSpeed_up2": {
-    "localized_name": "Usta",
+    "localized_name": "Usta Ruhlu",
     "description": "Çalışma Hızı +50.0%"
   },
   "CraftSpeed_up3": {
@@ -597,19 +597,27 @@
   },
   "Deffence_up2": {
     "localized_name": "Kuvvetli Gövde",
-    "description": "Savunma +20.0% sersemlik etkisine karşı bağışıklık."
+    "description": "Savunma +20.0% Sersemleme etkisiz"
   },
   "Deffence_up2_2": {
-    "localized_name": "Sadık Köpek Kuromaru",
-    "description": "Savunma +20.0% ve savrulma (uçurulma) etkisine karşı bağışıklık."
+    "localized_name": "Ağır Sıklet",
+    "description": "Savunma +20.0% Savrulma etkisiz"
   },
   "Deffence_up3": {
     "localized_name": "Elmas Gövde",
-    "description": "Savunma +30.0% sersemlik etkisine karşı bağışıklık savrulma etkisine karşı bağışıklık."
+    "description": "Savunma +30.0% Sersemleme etkisiz Savrulma etkisiz"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Patlama Hasarının Azaltılması",
     "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Hukuk Dışı Bölge",
+    "description": "Alışveriş fiyatları +25.0% iyileşir. (Katlanmaz) Birlikte savaşırken her türlü suç eylemi yasal hâle gelir."
+  },
+  "ElectricBoss": {
+    "localized_name": "Alev Kalbi",
+    "description": "Yanarken, HP hızla yenilenir Oyuncu her 1 saniye dans ettiğinde Axel'in saldırı ve savunması +3.0% Bu etki en fazla 30 kez birikebilir Son birikim artışından 10 saniye sonra, her saniye 3 birikim azalır"
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Hidroman",
@@ -620,11 +628,11 @@
     "description": "Su saldırısı hasarında %30.0 artış."
   },
   "ElementBoost_Dark_1_BossDefeat": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Küçük)",
     "description": "Karanlık saldırı hasarında %1.0 artış."
   },
   "ElementBoost_Dark_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Karanlık Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Karanlık Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Karanlık saldırı hasarında %6.0 artış."
   },
   "ElementBoost_Dark_1_PAL": {
@@ -632,11 +640,11 @@
     "description": "Karanlık saldırı hasarında %10.0 artış."
   },
   "ElementBoost_Dark_2_BossDefeat": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Orta)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Orta)",
     "description": "Karanlık saldırı hasarında %2.0 artış."
   },
   "ElementBoost_Dark_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Karanlık Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Karanlık Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Karanlık saldırı hasarında %12.0 artış."
   },
   "ElementBoost_Dark_2_PAL": {
@@ -644,23 +652,23 @@
     "description": "Karanlık saldırı hasarında %30.0 artış."
   },
   "ElementBoost_Dark_3_BossDefeat": {
-    "localized_name": "Karanlık Hasar Geliştirmesi (Geniş)",
+    "localized_name": "Karanlık Hasarı Güçlendirme (Büyük)",
     "description": "Karanlık saldırı hasarında %3.0 artış."
   },
   "ElementBoost_Dark_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Karanlık Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Karanlık Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Karanlık saldırı hasarında %18.0 artış."
   },
   "ElementBoost_Dark_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Karanlık Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Karanlık Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Karanlık saldırı hasarında %20.0 artış."
   },
   "ElementBoost_Dragon_1_BossDefeat": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Küçük)",
     "description": "Ejderha saldırısı hasarında %1.0 artış."
   },
   "ElementBoost_Dragon_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Ejderha Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Ejderha Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Ejderha saldırısı hasarında %6.0 artış."
   },
   "ElementBoost_Dragon_1_PAL": {
@@ -668,11 +676,11 @@
     "description": "Ejderha saldırısı hasarında %10.0 artış."
   },
   "ElementBoost_Dragon_2_BossDefeat": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Orta)",
     "description": "Ejderha saldırısı hasarında %2.0 artış."
   },
   "ElementBoost_Dragon_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Ejderha Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Ejderha Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Ejderha saldırısı hasarında %12.0 artış."
   },
   "ElementBoost_Dragon_2_PAL": {
@@ -680,23 +688,23 @@
     "description": "Ejderha saldırısı hasarında %30.0 artış."
   },
   "ElementBoost_Dragon_3_BossDefeat": {
-    "localized_name": "Ejderha Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Ejderha Hasarı Güçlendirme (Büyük)",
     "description": "Ejderha saldırısı hasarında %3.0 artış."
   },
   "ElementBoost_Dragon_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Ejderha Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Ejderha Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Ejderha saldırısı hasarında %18.0 artış."
   },
   "ElementBoost_Dragon_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Ejderha Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Ejderha Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Ejderha saldırısı hasarında %20.0 artış."
   },
   "ElementBoost_Earth_1_BossDefeat": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Küçük)",
     "description": "Toprak saldırısı hasarında %1.0 artış."
   },
   "ElementBoost_Earth_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Toprak Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Toprak Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Toprak saldırısı hasarında %6.0 artış."
   },
   "ElementBoost_Earth_1_PAL": {
@@ -704,11 +712,11 @@
     "description": "Toprak saldırısı hasarında %10.0 artış."
   },
   "ElementBoost_Earth_2_BossDefeat": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Orta)",
     "description": "Toprak saldırısı hasarında %2.0 artış."
   },
   "ElementBoost_Earth_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Toprak Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Toprak Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Toprak saldırısı hasarında %12.0 artış."
   },
   "ElementBoost_Earth_2_PAL": {
@@ -716,51 +724,51 @@
     "description": "Toprak saldırısı hasarında %30.0 artış."
   },
   "ElementBoost_Earth_3_BossDefeat": {
-    "localized_name": "Toprak Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Toprak Hasarı Güçlendirme (Büyük)",
     "description": "Toprak saldırısı hasarında %3.0 artış."
   },
   "ElementBoost_Earth_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Toprak Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Toprak Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Toprak saldırısı hasarında %18.0 artış."
   },
   "ElementBoost_Earth_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Toprak Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Toprak Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Toprak saldırısı hasarında %20.0 artış."
   },
   "ElementBoost_Electricity_1_BossDefeat": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Küçük)",
     "description": "Şimşek saldırısı hasarında %1.0 artış."
   },
   "ElementBoost_Electricity_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Yıldırım Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Elektrik Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Şimşek saldırısı hasarında %6.0 artış."
   },
   "ElementBoost_Electricity_2_BossDefeat": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Orta)",
     "description": "Şimşek saldırısı hasarında %2.0 artış."
   },
   "ElementBoost_Electricity_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Yıldırım Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Elektrik Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Şimşek saldırısı hasarında %12.0 artış."
   },
   "ElementBoost_Electricity_3_BossDefeat": {
-    "localized_name": "Elektrik Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Elektrik Hasarı Güçlendirme (Büyük)",
     "description": "Şimşek saldırısı hasarında %3.0 artış."
   },
   "ElementBoost_Electricity_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Yıldırım Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Elektrik Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Şimşek saldırısı hasarında %18.0 artış."
   },
   "ElementBoost_Electricity_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Yıldırım Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Elektrik Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Şimşek saldırısı hasarında %20.0 artış."
   },
   "ElementBoost_Fire_1_BossDefeat": {
-    "localized_name": "Ateş Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Ateş Hasarı Güçlendirme (Küçük)",
     "description": "Ateş saldırısı hasarında %1.0 artış."
   },
   "ElementBoost_Fire_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Ateş Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Ateş Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Ateş saldırısı hasarında %6.0 artış."
   },
   "ElementBoost_Fire_1_PAL": {
@@ -768,11 +776,11 @@
     "description": "Ateş saldırısı hasarında %10.0 artış."
   },
   "ElementBoost_Fire_2_BossDefeat": {
-    "localized_name": "Ateş Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Ateş Hasarı Güçlendirme (Orta)",
     "description": "Ateş saldırısı hasarında %2.0 artış."
   },
   "ElementBoost_Fire_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Ateş Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Ateş Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Ateş saldırısı hasarında %12.0 artış."
   },
   "ElementBoost_Fire_2_PAL": {
@@ -780,23 +788,23 @@
     "description": "Ateş saldırısı hasarında %30.0 artış."
   },
   "ElementBoost_Fire_3_BossDefeat": {
-    "localized_name": "Ateş Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Ateş Hasarı Güçlendirme (Büyük)",
     "description": "Ateş saldırısı hasarında %3.0 artış."
   },
   "ElementBoost_Fire_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Ateş Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Ateş Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Ateş saldırısı hasarında %18.0 artış."
   },
   "ElementBoost_Fire_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Ateş Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Ateş Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Ateş saldırısı hasarında %20.0 artış."
   },
   "ElementBoost_Ice_1_BossDefeat": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Buz Hasarı Güçlendirme (Küçük)",
     "description": "Buz saldırısı hasarında %1.0 artış."
   },
   "ElementBoost_Ice_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Buz Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Buz Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Buz saldırısı hasarında %6.0 artış."
   },
   "ElementBoost_Ice_1_PAL": {
@@ -804,11 +812,11 @@
     "description": "Buz saldırısı hasarında %10.0 artış."
   },
   "ElementBoost_Ice_2_BossDefeat": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Buz Hasarı Güçlendirme (Orta)",
     "description": "Buz saldırısı hasarında %2.0 artış."
   },
   "ElementBoost_Ice_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Buz Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Buz Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Buz saldırısı hasarında %12.0 artış."
   },
   "ElementBoost_Ice_2_PAL": {
@@ -816,23 +824,23 @@
     "description": "Buz saldırısı hasarında %30.0 artış."
   },
   "ElementBoost_Ice_3_BossDefeat": {
-    "localized_name": "Buz Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Buz Hasarı Güçlendirme (Büyük)",
     "description": "Buz saldırısı hasarında %3.0 artış."
   },
   "ElementBoost_Ice_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Buz Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Buz Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Buz saldırısı hasarında %18.0 artış."
   },
   "ElementBoost_Ice_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Buz Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Buz Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Buz saldırısı hasarında %20.0 artış."
   },
   "ElementBoost_Leaf_1_BossDefeat": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Küçük)",
     "description": "Çimen saldırısı hasarında %1.0 artış."
   },
   "ElementBoost_Leaf_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Bitki Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Çimen Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Çimen saldırısı hasarında %6.0 artış."
   },
   "ElementBoost_Leaf_1_PAL": {
@@ -840,11 +848,11 @@
     "description": "Çimen saldırısı hasarında %10.0 artış."
   },
   "ElementBoost_Leaf_2_BossDefeat": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Orta)",
     "description": "Çimen saldırısı hasarında %2.0 artış."
   },
   "ElementBoost_Leaf_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Bitki Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Çimen Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Çimen saldırısı hasarında %12.0 artış."
   },
   "ElementBoost_Leaf_2_PAL": {
@@ -852,23 +860,23 @@
     "description": "Çimen saldırısı hasarında %30.0 artış."
   },
   "ElementBoost_Leaf_3_BossDefeat": {
-    "localized_name": "Çimen Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Çimen Hasarı Güçlendirme (Büyük)",
     "description": "Çimen saldırısı hasarında %3.0 artış."
   },
   "ElementBoost_Leaf_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Bitki Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Çimen Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Çimen saldırısı hasarında %18.0 artış."
   },
   "ElementBoost_Leaf_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Bitki Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Çimen Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Çimen saldırısı hasarında %20.0 artış."
   },
   "ElementBoost_Normal_1_BossDefeat": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Küçük)",
+    "localized_name": "Nötr Hasar Güçlendirme (Küçük)",
     "description": "Nötr saldırı hasarında %1.0 artış."
   },
   "ElementBoost_Normal_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Özellik Taşımayan Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Nötr Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Nötr saldırı hasarında %6.0 artış."
   },
   "ElementBoost_Normal_1_PAL": {
@@ -876,11 +884,11 @@
     "description": "Nötr saldırı hasarında %10.0 artış."
   },
   "ElementBoost_Normal_2_BossDefeat": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Orta)",
+    "localized_name": "Nötr Hasar Güçlendirme (Orta)",
     "description": "Nötr saldırı hasarında %2.0 artış."
   },
   "ElementBoost_Normal_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Özellik Taşımayan Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Nötr Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Nötr saldırı hasarında %12.0 artış."
   },
   "ElementBoost_Normal_2_PAL": {
@@ -888,15 +896,15 @@
     "description": "Nötr saldırı hasarında %30.0 artış."
   },
   "ElementBoost_Normal_3_BossDefeat": {
-    "localized_name": "Nötr Hasar Geliştirmesi (Geniş)",
+    "localized_name": "Nötr Hasar Güçlendirme (Büyük)",
     "description": "Nötr saldırı hasarında %3.0 artış."
   },
   "ElementBoost_Normal_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Özellik Taşımayan Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Nötr Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Nötr saldırı hasarında %18.0 artış."
   },
   "ElementBoost_Normal_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Nötr Hasar Güçlendirme Sv4",
+    "localized_name": "Pal'ın Nötr Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Nötr saldırı hasarında %20.0 artış."
   },
   "ElementBoost_Thunder_1_PAL": {
@@ -908,31 +916,31 @@
     "description": "Şimşek saldırısı hasarında %30.0 artış."
   },
   "ElementBoost_Water_1_BossDefeat": {
-    "localized_name": "Su Hasarı Geliştirmesi (Küçük)",
+    "localized_name": "Su Hasarı Güçlendirme (Küçük)",
     "description": "Su saldırısı hasarında %1.0 artış."
   },
   "ElementBoost_Water_1_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Su Özellikli Hasar Güçlendirmesi Sv.1",
+    "localized_name": "Pal'ın Su Elementi Hasarı Güçlendirmesi Sv. 1",
     "description": "Su saldırısı hasarında %6.0 artış."
   },
   "ElementBoost_Water_2_BossDefeat": {
-    "localized_name": "Su Hasarı Geliştirmesi (Orta)",
+    "localized_name": "Su Hasarı Güçlendirme (Orta)",
     "description": "Su saldırısı hasarında %2.0 artış."
   },
   "ElementBoost_Water_2_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Su Özellikli Hasar Güçlendirmesi Sv.2",
+    "localized_name": "Pal'ın Su Elementi Hasarı Güçlendirmesi Sv. 2",
     "description": "Su saldırısı hasarında %12.0 artış."
   },
   "ElementBoost_Water_3_BossDefeat": {
-    "localized_name": "Su Hasarı Geliştirmesi (Geniş)",
+    "localized_name": "Su Hasarı Güçlendirme (Büyük)",
     "description": "Su saldırısı hasarında %3.0 artış."
   },
   "ElementBoost_Water_3_Otomo_Only_Equip": {
-    "localized_name": "Pal’ın Su Özellikli Hasar Güçlendirmesi Sv.3",
+    "localized_name": "Pal'ın Su Elementi Hasarı Güçlendirmesi Sv. 3",
     "description": "Su saldırısı hasarında %18.0 artış."
   },
   "ElementBoost_Water_4_Otomo_Only_Equip": {
-    "localized_name": "Pal Su Hasarı Güçlendirme Sv4",
+    "localized_name": "Pal'ın Su Elementi Hasarı Güçlendirmesi Sv. 4",
     "description": "Su saldırısı hasarında %20.0 artış."
   },
   "ElementResist_Aqua_1": {
@@ -952,11 +960,11 @@
     "description": "Gelen Su hasarında %30.0 düşüş."
   },
   "ElementResist_Aqua_4": {
-    "localized_name": "Su Hasarı Azaltma Sv4",
+    "localized_name": "Su Hasarı Azaltma Sv. 4",
     "description": "Gelen Su hasarında %35.0 düşüş."
   },
   "ElementResist_Dark_1": {
-    "localized_name": "Karanlık Hasar Azaltma Sv. 1",
+    "localized_name": "Karanlık Hasarı Azaltma Sv. 1",
     "description": "Gelen Karanlık hasarda %15.0 düşüş."
   },
   "ElementResist_Dark_1_PAL": {
@@ -964,15 +972,15 @@
     "description": "Gelen Karanlık hasarda %10.0 düşüş."
   },
   "ElementResist_Dark_2": {
-    "localized_name": "Karanlık Hasar Azaltma Sv. 2",
+    "localized_name": "Karanlık Hasarı Azaltma Sv. 2",
     "description": "Gelen Karanlık hasarda %25.0 düşüş."
   },
   "ElementResist_Dark_3": {
-    "localized_name": "Karanlık Hasar Azaltma Sv. 3",
+    "localized_name": "Karanlık Hasarı Azaltma Sv. 3",
     "description": "Gelen Karanlık hasarda %30.0 düşüş."
   },
   "ElementResist_Dark_4": {
-    "localized_name": "Karanlık Hasarı Azaltma Sv4",
+    "localized_name": "Karanlık Hasarı Azaltma Sv. 4",
     "description": "Gelen Karanlık hasarda %35.0 düşüş."
   },
   "ElementResist_Dragon_1": {
@@ -992,7 +1000,7 @@
     "description": "Gelen Ejderha hasarında %30.0 düşüş."
   },
   "ElementResist_Dragon_4": {
-    "localized_name": "Ejderha Hasarı Azaltma Sv4",
+    "localized_name": "Ejderha Hasarı Azaltma Sv. 4",
     "description": "Gelen Ejderha hasarında %35.0 düşüş."
   },
   "ElementResist_Earth_1": {
@@ -1012,7 +1020,7 @@
     "description": "Gelen Toprak hasarında %30.0 düşüş."
   },
   "ElementResist_Earth_4": {
-    "localized_name": "Toprak Hasarı Azaltma Sv4",
+    "localized_name": "Toprak Hasarı Azaltma Sv. 4",
     "description": "Gelen Toprak hasarında %35.0 düşüş."
   },
   "ElementResist_Fire_1": {
@@ -1032,7 +1040,7 @@
     "description": "Gelen Ateş hasarında %30.0 düşüş."
   },
   "ElementResist_Fire_4": {
-    "localized_name": "Ateş Hasarı Azaltma Sv4",
+    "localized_name": "Ateş Hasarı Azaltma Sv. 4",
     "description": "Gelen Ateş hasarında %35.0 düşüş."
   },
   "ElementResist_Ice_1": {
@@ -1052,7 +1060,7 @@
     "description": "Gelen Buz hasarında %30.0 düşüş."
   },
   "ElementResist_Ice_4": {
-    "localized_name": "Buz Hasarı Azaltma Sv4",
+    "localized_name": "Buz Hasarı Azaltma Sv. 4",
     "description": "Gelen Buz hasarında %35.0 düşüş."
   },
   "ElementResist_Leaf_1": {
@@ -1072,7 +1080,7 @@
     "description": "Gelen Çimen hasarında %30.0 düşüş."
   },
   "ElementResist_Leaf_4": {
-    "localized_name": "Bitki Hasarı Azaltma Sv4",
+    "localized_name": "Çimen Hasarı Azaltma Sv. 4",
     "description": "Gelen Çimen hasarında %35.0 düşüş."
   },
   "ElementResist_Normal_1": {
@@ -1092,7 +1100,7 @@
     "description": "Gelen Nötr hasarda %30.0 düşüş."
   },
   "ElementResist_Normal_4": {
-    "localized_name": "Nötr Hasar Azaltma Sv4",
+    "localized_name": "Nötr Hasar Azaltma Sv. 4",
     "description": "Gelen Nötr hasarda %35.0 düşüş."
   },
   "ElementResist_Thunder_1": {
@@ -1112,20 +1120,48 @@
     "description": "Gelen Şimşek hasarında %30.0 düşüş."
   },
   "ElementResist_Thunder_4": {
-    "localized_name": "Yıldırım Hasarı Azaltma Sv4",
+    "localized_name": "Elektrik Hasarı Azaltma Sv. 4",
     "description": "Gelen Şimşek hasarında %35.0 düşüş."
   },
   "EternalFlame": {
     "localized_name": "Sonsuz Yangın",
     "description": "Ateş saldırısı hasarında %30.0 artış. Şimşek saldırısı hasarında %30.0 artış."
   },
+  "ForestBoss": {
+    "localized_name": "Koruma Görevinin İfası",
+    "description": "Pal'lara verilen hasar -999.0% İnsanlara verilen hasar +150.0%"
+  },
   "FriendshipPoint_Increase_EquipSkill": {
-    "localized_name": "Takımdaki Pal'lerin Güven Artış Oranında Artış",
+    "localized_name": "Takımdaki Pal'ların Güven Artış Oranında Artış",
     "description": "güven seviyesi +50.0%"
   },
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
     "description": "Açlık <NumBlue_13>+%10,0</> daha yavaş azalır."
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Biyolojik Dönüşüm",
+    "description": "AKL değeri azalmaz. Takımdayken ameliyat masrafları -50%. (Katlanmaz) Üsteyken, Üretim Çiftliği'ne atanan Pal'ların yumurta üretim hızı +50.0%. (Katlanmaz)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Kusursuz Doğallık",
+    "description": "Tüm durum etkileri etkisiz Tüm element hasarlarını azaltma 15.0% Hareket hızı artışı +20.0% Maksimum dayanıklılık +50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "Hadi, saldır!",
+    "description": "Partner Yeteneğiyle saldırırken saldırı ve savunma +50.0% Takımdayken, düşmanı yendiğinde 10% ihtimalle altın para düşürür (Katlanmaz)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Kumların Hâkimi",
+    "description": "Takımdayken, Başarılı Kelle Avı Nişanı düşme miktarı +100.0% (Katlanmaz) Birlikte savaşırken her türlü suç eylemi yasal hâle gelir."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Şefkatli Teşvik",
+    "description": "Partner yeteneği etkinleştirildiğinde, iyileştirilen hedefin saldırısı 30 saniyeliğine +50.0%"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Çılgın Çiçek, Zarif Ay",
+    "description": "Gece boyunca, oyuncunun hareket hızı artışı +15.0% (Katlanmaz) Oyuncunun yakın dövüş saldırı hasarı +20.0% (Katlanmaz) Oyuncunun yakın dövüş saldırı hızı +20.0% (Katlanmaz)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "PASG Memuru",
@@ -1137,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Rayne Örgütü Memuru",
-    "description": "Saldırı +%20.0 Hareket Hızı %10.0 artar"
+    "description": "Saldırı +20.0% Hareket hızı artışı +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Ay Goncalarının Lideri",
@@ -1154,6 +1190,14 @@
   "GYM_NAME_Volcano": {
     "localized_name": "Ölümsüz Ateş Kardeşliği Ruh Lideri",
     "description": "Saldırı +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Prime Beat",
+    "description": "Yanma durum etkisi hasarı etkisiz Oyuncu her 1 saniye dans ettiğinde Axel & Orserk'in saldırı ve savunması +1.0% Bu etki en fazla 30 kez birikebilir Son birikim artışından 10 saniye sonra, her saniye 3 birikim azalır"
+  },
+  "GrassBoss": {
+    "localized_name": "Bana ver!",
+    "description": "Takımdayken, düşmanları yendiğinde düşen eşya miktarı +30.0% (Katlanmaz) Takımdayken, düşmanları yendiğinde 10% ihtimalle altın para düşürür. (Katlanmaz)"
   },
   "HP_ACC_up1": {
     "localized_name": "Can Arttırma Sv1",
@@ -1197,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Efsane",
-    "description": "Saldırı +%20.0 Savunma +%20.0 Hareket Hızı %20.0 artar"
+    "description": "Saldırı +20.0% Savunma +20.0% Hareket hızı artışı +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Maks. Taşıma Kapasitesi Sv. 1",
@@ -1228,36 +1272,36 @@
     "description": "Taşıma Kapasitesi +300.0%"
   },
   "MiniNushi": {
-    "localized_name": "Büyük obje",
-    "description": "Su saldırı hasarı %5.0 artar. Buz saldırı hasarı %5.0 artar. Savunma+%5.0"
+    "localized_name": "Büyük Av",
+    "description": "Su elementi saldırı hasarı artışı 5.0% Buz elementi saldırı hasarı artışı 5.0% Savunma +5.0%"
   },
   "MoveSpeed_up_1": {
-    "localized_name": "Çabuk",
-    "description": "%10.0 hareket hızı artışı."
+    "localized_name": "Çevik",
+    "description": "Hareket hızı artışı +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Koşucu",
-    "description": "%20.0 hareket hızı artışı."
+    "description": "Hareket hızı artışı +20.0%"
   },
   "MoveSpeed_up_3": {
-    "localized_name": "Çevik",
-    "description": "%30.0 hareket hızı artışı."
+    "localized_name": "Şimşek Hızı",
+    "description": "Hareket hızı artışı +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Bebek Bakıcısı",
-    "description": "Üssünüzde bulunduğu sürece, çiftlikte atanan Pal'ın yumurta üretim hızı +30.0%, kuluçka hızı +30.0%."
+    "description": "Üsteyken, Üretim Çiftliği'ne atanan Pal'ların yumurta üretim hızı +30.0%, kuluçka hızı +30.0%"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Ağır Zırh",
-    "description": "Patlama hasarı<Status_Up>etkisiz</>"
+    "description": "Patlama hasarı etkisiz"
   },
   "MutationPal_Immortal": {
     "localized_name": "Ölümsüz",
-    "description": "Can çalma +5.0% Pal'ın doğal HP iyileşme miktarı +100.0% Saldırı +15.0%"
+    "description": "Verdiği hasarın 5.0% kadarını emerek HP yeniler. Pal'ın doğal HP yenilenme miktarı +100.0% Saldırı +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Özel Yetenekli Vücut",
-    "description": "Pal ve oyuncunun HP doğal iyileşme miktarı +50.0% Savunma +25.0% Zehir durumundaki hasar.<Status_Up>etkisiz</> Yanma durumundaki hasar.<Status_Up>etkisiz</>"
+    "description": "Pal ve oyuncunun HP doğal iyileşme miktarı +50.0% Savunma +25.0% Zehir durumundaki hasar etkisiz Yanma durumundaki hasar etkisiz"
   },
   "NightOwl": {
     "localized_name": "Gece Kuşu",
@@ -1277,11 +1321,11 @@
   },
   "Nushi": {
     "localized_name": "Efendi",
-    "description": "Su saldırı hasarı %20.0 artar. Buz saldırı hasarı %20.0 artar. Savunma+%20.0"
+    "description": "Su elementi saldırı hasarı artışı 20.0% Buz elementi saldırı hasarı artışı 20.0% Savunma +20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Kan Yakıtı",
-    "description": "Can geri kazanmak için verilen hasarın bir kısmını absorbe eder. Geceleri uyumaz ve çalışmaya devam eder."
+    "description": "Verdiği hasarın 1.0% kadarını emerek HP yeniler."
   },
   "PAL_ALLAttack_down1": {
     "localized_name": "Korkak",
@@ -1385,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Yorgunluk Önleyici",
-    "description": "Oyuncunun stamina tüketimi +<NumBlue_13>%5,0</>"
+    "description": "Oyuncunun dayanıklılık tüketimi azalır +5.0%"
   },
   "Rare": {
     "localized_name": "Şanslı",
@@ -1393,15 +1437,19 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Yeniden Doldurma Ustası",
-    "description": "Oyuncunun Yeniden Doldurma Hızı Artışı +%4.0"
+    "description": "Oyuncunun yeniden doldurma hızı artışı +4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Hafiflik",
-    "description": "Binek üzerindeyken zıplama sayısı+1"
+    "description": "Binek üzerindeyken zıplama sayısı +1"
   },
   "RideJumpCount_Increase2": {
     "localized_name": "Havada Yürüme",
-    "description": "Binek üzerindeyken zıplama sayısı+2"
+    "description": "Binek üzerindeyken zıplama sayısı +2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Ay Çiçeğinin Güzel Kılıcı",
+    "description": "Gece boyunca oyuncunun hareket hızı +15.0% (Katlanmaz) Birlikte savaşırken oyuncunun yakın dövüş saldırıları dayanıklılık tüketmez ve her zaman kritik vuruş yapar"
   },
   "SalePrice_Down_1": {
     "localized_name": "Kılıksız",
@@ -1409,11 +1457,11 @@
   },
   "SalePrice_Up_1": {
     "localized_name": "Soylu",
-    "description": "Satılan eşyaların değerini +%5.0 artırır"
+    "description": "Alışveriş fiyatları +5.0% iyileşir."
   },
   "SalePrice_Up_2": {
     "localized_name": "İyi Soy",
-    "description": "Satılan eşyaların değerini +%3.0 artırır"
+    "description": "Alışveriş fiyatları +3.0% iyileşir."
   },
   "Salvation": {
     "localized_name": "Kurtarıcı",
@@ -1421,15 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Paylaşma Nezaketi",
-    "description": "Kendi düşen eşya miktarı +15.0%."
+    "description": "Bu Pal'ın düşürdüğü eşya miktarı +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Hizmet ruhu",
-    "description": "Kendi düşen eşya miktarı +50.0%."
+    "description": "Bu Pal'ın düşürdüğü eşya miktarı +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Cömertlik",
-    "description": "Kendi düşen eşya miktarı +100.0%."
+    "description": "Bu Pal'ın düşürdüğü eşya miktarı +100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "Genetik Modifikasyon",
+    "description": "AKL değeri azalmaz. Üsteyken araştırma hızı +30.0%. (Katlanmaz) Üsteyken mutasyon ihtimali +2.0%. (Katlanmaz)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Geri Adım Atmama",
+    "description": "Sersemleme etkisiz Savrulma etkisiz Partner yeteneği etkinleştirildiğinde, Bjorn ve Bastigor'un saldırı ve savunması 15 saniyeliğine +30.0% (Katlanmaz)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Dingin Zihin",
+    "description": "Tüm durum etkileri etkisiz Doğal yenilenme hızı +500.0%. HP ne kadar yüksekse verilen hasar da o kadar artar (en fazla +50.0%)."
   },
   "SphereModule_Curve": {
     "localized_name": "Küre Eğimi +1",
@@ -1461,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Sonsuz Dayanıklılık",
-    "description": "Maks. dayanıklılık +%50.0 *Bu etki sadece binilebilir Pal'lar için geçerlidir."
+    "description": "Maksimum Dayanıklılık +50.0% *Yalnızca binilebilir Pal'larda geçerlidir."
   },
   "Stamina_Up_2": {
     "localized_name": "Sapasağlam",
-    "description": "Maks. dayanıklılık +%25.0 *Bu etki sadece binilebilir Pal'lar için geçerlidir."
+    "description": "Maksimum Dayanıklılık +25.0% *Yalnızca binilebilir Pal'larda geçerlidir."
   },
   "Stamina_Up_3": {
     "localized_name": "Ölümsüz Motor",
-    "description": "Maks. dayanıklılık +%75.0 *Bu etki sadece binilebilir Pal'lar için geçerlidir."
+    "description": "Maksimum Dayanıklılık +75.0% *Yalnızca binilebilir Pal'larda geçerlidir."
   },
   "StonDrop_Boost_1": {
     "localized_name": "Maden çıkarma miktarı artışı Lv1",
@@ -1497,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Esnek Yüzüş",
-    "description": "Su üzerindeki hareket hızı 30.0% artar."
+    "description": "Su üzerinde hareket hızı artışı +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Yüzmede Uzman",
-    "description": "Su üzerindeki hareket hızı 40.0% artar."
+    "description": "Su üzerinde hareket hızı artışı +40.0%"
   },
   "SwimSpeed_up_3": {
-    "localized_name": "Su Tanrısı",
-    "description": "Su üzerindeki hareket hızı 50.0% artar."
+    "localized_name": "Dalgaların Kralı",
+    "description": "Su üzerinde hareket hızı artışı +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Soğuğa Dayanıklı Sv. 1",
@@ -1569,7 +1629,11 @@
   },
   "Vampire": {
     "localized_name": "Vampirik",
-    "description": "Can geri kazanmak için verilen hasarın bir kısmını absorbe eder. Geceleri uyumaz ve çalışmaya devam eder."
+    "description": "Verdiği hasarın 5.0% kadarını emerek HP yeniler. Gece olduğunda bile uyumaz ve çalışmaya devam eder."
+  },
+  "VikingBoss": {
+    "localized_name": "Sarsılmaz Azim",
+    "description": "Sersemleme etkisiz. Savrulma etkisiz. Ölümcül hasar aldığında 1 HP ile hayatta kalır ve 10 saniye boyunca yenilmez olur. Bu süre boyunca saldırısı +100.0%. Etki sona erdiğinde ölümün eşiğine gelir."
   },
   "Witch": {
     "localized_name": "Boşluğun Sireni",
@@ -1613,39 +1677,43 @@
   },
   "WorkSuitabilityAddRank_MonsterFarm_1": {
     "localized_name": "Çiftlik Çocuğu",
-    "description": "Çiftçiliknınİş Uygunluğu+1"
+    "description": "Hayvancılık'nın İş Uygunluğu+1"
   },
   "WorkSuitabilityAddRank_MonsterFarm_2": {
     "localized_name": "Çiftlik Sahibi",
-    "description": "Çiftçiliknınİş Uygunluğu+2"
+    "description": "Hayvancılık'nın İş Uygunluğu+2"
+  },
+  "WorldTreeDragon": {
+    "localized_name": "Homeostazi",
+    "description": "Pal'ın doğal HP yenilenmesi + 1000.0% Binildiğinde, oyuncunun düşman saldırılarından aldığı hasar etkisiz hâle gelir (anında öldüren etkiler geçerlidir). Dünya Ağacı'na ait ağaçlar ve kayalar, yaklaşıldığında kaybolmaz."
   },
   "WorldTree_ATK": {
-    "localized_name": "Ağır Sıklet",
-    "description": "Saldırı <NumBlue_13>+</>50.0% Savunma -30.0% Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşsa bile yok olmaz."
+    "localized_name": "İki Ucu Keskin Kutsal Kılıç",
+    "description": "Saldırı +50.0% Savunma -30.0% Dünya Ağacı'nın ağaçlarına ve kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_ATK_DEF": {
-    "localized_name": "Boyut Sıçrayışı",
-    "description": "Saldırı <NumBlue_13>+</>40.0% Savunma <NumBlue_13>+</>20.0% Maksimum HP -50.0% Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşsa bile yok olmaz."
+    "localized_name": "Yıkım Tanrısı",
+    "description": "Saldırı +40.0% Savunma +20.0% Maksimum HP -50.0% Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_CraftSpeed": {
-    "localized_name": "Kutsal Alanın Et Duvarı",
-    "description": "İş Hızı <NumBlue_13>+</>90.0<NumBlue_13>%</> SAN değeri daha hızlı düşer <NumRed_13>%+15.0</> Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
+    "localized_name": "Şeytanın Eli",
+    "description": "İş Hızı +90.0% AKL değeri daha hızlı düşer %+15.0 Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_DEF": {
-    "localized_name": "İki Ucu Keskin Kutsal Kılıç",
-    "description": "Savunma <NumBlue_13>+</>50.0% Saldırı -30.0% Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşsa bile yok olmaz."
+    "localized_name": "Kutsal Alanın Et Duvarı",
+    "description": "Savunma +50.0% Saldırı -30.0% Dünya Ağacı'nın ağaçlarına ve kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_FullStomach": {
-    "localized_name": "Şeytanın Eli",
-    "description": "Tokluk değeri daha yavaş düşer <NumBlue_13>+%50.0</> HP -20.0<NumRed_13>%</> Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
+    "localized_name": "Tanrı Ağacının Fidanlığı",
+    "description": "Tokluk daha yavaş azalır +50,0% Maksimum HP -20.0% Dünya Ağacı'na ait ağaçlar ve kayalar, yaklaşıldığında kaybolmaz."
   },
   "WorldTree_MoveSpeed": {
-    "localized_name": "Ermiş",
-    "description": "Hareket hızı artışı: <NumBlue_13>+</>50.0<NumBlue_13>%</> Açlık seviyesinin daha hızlı düşmesi <NumRed_13>+%15</> Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşıldığında yok olmama"
+    "localized_name": "Boyut Sıçrayışı",
+    "description": "Hareket hızı artışı: +50.0% Açlık seviyesinin daha hızlı düşmesi +%15 Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşıldığında yok olmama"
   },
   "WorldTree_Sanity": {
-    "localized_name": "Kutsal Ağacın Fidan Yatağı",
-    "description": "SAN değeri daha yavaş düşer <NumBlue_13>+%50.0</> İş Hızı -20.0<NumRed_13>%</> Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
+    "localized_name": "Ermiş",
+    "description": "AKL değeri daha yavaş düşer +%50.0 İş Hızı -20.0% Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
   },
   "YakushimaDagameBoost_Magic_Equip": {
     "localized_name": "Kutsal Güç – Büyü",

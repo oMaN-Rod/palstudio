@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Marcha de Bolhas",
-    "description": "Habilidade exclusiva de Panthalus. Gera uma grande quantidade de bolhas ao redor do inimigo para um ataque em cerco."
+    "description": "Habilidade exclusiva de Panthalus. Gera uma grande quantidade de bolhas para cercar o inimigo. As bolhas avançam rumo ao centro e causam uma explosão ao se reunirem."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Alta Marcha de Bolhas",
+    "description": "Habilidade exclusiva de Panthalus fortalecido. Gera uma grande quantidade de bolhas para cercar o inimigo. As bolhas avançam rumo ao centro e causam uma grande explosão ao se reunirem."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Vento Cruzado",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Prensa de Pedra",
-    "description": "Habilidade exclusiva de Tetroise . Salta como se estivesse flutuando no ar e pulveriza o inimigo com seu peso esmagador."
+    "description": "Habilidade exclusiva de Tetroise. Salta como se estivesse flutuando no ar e pulveriza o inimigo com seu peso esmagador."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Prensa Sagrada",
@@ -674,6 +678,10 @@
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
     "localized_name": "Passeio Venenoso",
     "description": "Habilidade exclusiva de Dandilord. Libera uma névoa corrosiva enquanto avança como que deslizando pelo chão. A névoa corrosiva permanece no local por tempo limitado."
+  },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Arte da Lança Protetora",
+    "description": "Ataca o inimigo com uma lança. Lily aprimorou sozinha a arte da lança a fim de proteger os Pals."
   },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Presa Selvagem",
@@ -843,25 +851,49 @@
     "localized_name": "Lâmina Marinha",
     "description": "Habilidade exclusiva de Panthalus. Ataca fazendo saltar uma lâmina de água afiada."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Alta Lâmina Marinha",
+    "description": "Habilidade exclusiva de Panthalus fortalecido. Ataca fazendo saltar três lâminas consecutivas de água afiada."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Tornado de Água",
-    "description": "Habilidade exclusiva de Panthalus. Voa na direção dos céus e gera vários redemoinhos gigantescos. Os redemoinhos então perseguem os inimigos lentamente."
+    "description": "Habilidade exclusiva de Panthalus. Gera vários redemoinhos gigantescos. Os redemoinhos então perseguem os inimigos lentamente."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Alto Tornado de Água",
+    "description": "Habilidade exclusiva de Panthalus fortalecido. Gera vários redemoinhos gigantescos. Os redemoinhos então perseguem os inimigos lentamente."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "Salto Grandioso",
-    "description": "Habilidade exclusiva de Panthalus. Mergulha na água e, após um momento, dá um grande salto para fora. Seu salto é tão potente que causa ondas nos arredores."
+    "description": "Habilidade exclusiva de Panthalus. Mergulha na água e, após um momento, dá um grande salto para fora. Seu mergulho é tão potente que causa ondas nos arredores."
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Alto Salto Grandioso",
+    "description": "Habilidade exclusiva de Panthalus fortalecido. Mergulha na água e, após um momento, dá um grande salto para fora. Seu mergulho é tão potente que causa ondas nos arredores."
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Chuva de Bolhas",
     "description": "Habilidade exclusiva de Panthalus. Dispara uma grande quantidade de bolhas que perseguem o inimigo. As bolhas permanecem presas no alvo depois do impacto. Elas estouram e causam dano após alguns segundos ou ao serem tocadas."
   },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Alta Chuva de Bolhas",
+    "description": "Habilidade exclusiva de Panthalus fortalecido. Dispara uma grande quantidade de bolhas que perseguem o inimigo. As bolhas permanecem no local mesmo depois do impacto. Elas estouram e causam dano após alguns segundos ou ao serem tocadas."
+  },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Voragem",
     "description": "Habilidade exclusiva de Panthalus. Gera um turbilhão em volta do alvo. O turbilhão atrai o inimigo enquanto vai se contraindo, finalmente explodindo em uma coluna de água."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Alta Voragem",
+    "description": "Habilidade exclusiva de Panthalus fortalecido. Gera um turbilhão em volta do alvo. O turbilhão atrai o inimigo enquanto vai se contraindo, finalmente explodindo em uma coluna de água."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Investida de Tsunâmi",
     "description": "Habilidade exclusiva de Panthalus. Joga-se de corpo inteiro contra o inimigo, provocando uma onda."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Alta Investida de Tsunâmi",
+    "description": "Habilidade exclusiva de Panthalus fortalecido. Joga-se de corpo inteiro contra o inimigo, provocando uma grande onda."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Vendaval Gelado",
@@ -1039,6 +1071,10 @@
     "localized_name": "Empurrão Salpicador",
     "description": "Habilidade exclusiva de Broncherry Aqua. Ele se posiciona de lado e toma impulso para dar um encontrão adiante, lançando o inimigo longe enquanto esguicha água para o alto."
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Dança das Flores e da Lua",
+    "description": "Ataca o inimigo com uma katana. O manejo da lâmina faz lembrar uma dança, tal qual flores de cerejeira bailando ao vento."
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Presas Selvagens (Terra)",
     "description": "Ele salta rapidamente contra o inimigo, atacando com uma mordida."
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "Lança de Agulha",
     "description": "Habilidade exclusiva de Beegarde. Avança em grande velocidade contra o inimigo e termina por espetá-lo com uma lança, só por garantia."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Punho do Dragão Azul",
+    "description": "Ataca o inimigo com os punhos. Seus golpes desferidos com movimentos elegantes pulverizam até mesmo rochas."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Nervoso no Gatilho",
@@ -1155,6 +1195,10 @@
     "localized_name": "Serpente Oceânica",
     "description": "Habilidade exclusiva de Jormuntide. Soltando um berro, serpenteia o corpo envolvido pela água e avança na direção do inimigo."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Martelo Triturador de Gelo",
+    "description": "Ataca o inimigo com um grande martelo. Seu golpe vigoroso esmaga sem dó qualquer oponente."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Estouro de Geada",
     "description": "Habilidade exclusiva de Reptyro Cryst. Ele ergue as patas dianteiras e golpeia o solo, criando uma erupção de neve junto ao inimigo. Durante a erupção, também chovem bolas de neve nos arredores."
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "Cortador de Chão",
     "description": "Habilidade exclusiva de Knocklem. Ergue a roda em suas costas bem alto e então a arremessa, fazendo com que trace um círculo no ar."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Eclipse",
+    "description": "Habilidade exclusiva de Astralym. Só pode ser ativada durante o fortalecimento pela habilidade de companheiro. Lança feixes de luz de potência suprema a partir do anel giratório. O anel gira 360° enquanto dispara os feixes de luz, causando devastação por toda a área. É possível alterar o ângulo de irradiação movendo a câmera para cima e para baixo."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Pulsador em Arco",
+    "description": "Habilidade exclusiva de Astralym. Só pode ser ativada durante o fortalecimento pela habilidade de companheiro. Lança um anel que gira em alta velocidade para dilacerar os inimigos. Esta ação é repetida três vezes."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Fulminador Híper",
+    "description": "Habilidade exclusiva de Astralym. Curva-se para a frente e concentra sua força, disparando uma bala de energia com potência elevada."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Chuva em Cascata",
+    "description": "Habilidade exclusiva de Astralym. Dispara para o alto vários projéteis de luz que chovem sobre o inimigo. Durante o fortalecimento pela habilidade de companheiro, o número de projéteis de luz disparados aumenta."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Raspa-Terra",
+    "description": "Habilidade exclusiva de Astralym. Dispara para a frente vários projéteis de luz que perseguem o inimigo. Durante o fortalecimento pela habilidade de companheiro, o número de projéteis de luz disparados aumenta."
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Acometida Ocular",

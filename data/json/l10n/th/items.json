@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "เข็มขัดของ Warsect Terra",
-    "description": "อุปกรณ์เสริมที่ช่วยเพิ่มพลังป้องกันและ HP ได้อย่างมาก"
+    "description": "เครื่องประดับที่ช่วยเพิ่มพลังป้องกันและ HP สูงสุดได้ค่อนข้างมาก"
   },
   "Accessory_DarkResist_1": {
     "localized_name": "แหวนผนึกอันธการ",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "เสื้อในกันระเบิด",
-    "description": "ชุดชั้นในที่ทำจากเส้นใยพิเศษ มีน้ำหนักเบา แต่แข็งแกร่ง สามารถทำให้ความเสียหายจากการระเบิดเป็นโมฆะได้"
+    "description": "ชุดชั้นในที่ทำจากUniqueMaterial Mothman มีกลไกที่ช่วยหักล้างแรงกระแทกจากการระเบิดรอบตัว ทำให้ความเสียหายจากการระเบิดต่อผู้สวมใส่และพาลที่ต่อสู้ร่วมกันเป็นโมฆะ"
   },
   "Accessory_FireResist_1": {
     "localized_name": "แหวนผนึกอัคคี",
@@ -120,8 +120,8 @@
     "description": "เครื่องประดับที่ลดความเสียหายธาตุไฟ"
   },
   "Accessory_HCHP_1": {
-    "localized_name": "เครื่องรางของพ่อค้าพเนจร",
-    "description": "อุปกรณ์เสริมที่มีคุณลักษณะในการทนร้อน ทนหนาวมาก สามารถเพิ่มพลังชีวิตได้อย่างมาก"
+    "localized_name": "เครื่องรางของกองกำลังหน้า",
+    "description": "เครื่องประดับที่มีผลกันความร้อนและกันความหนาวสูงมาก เพิ่ม HP สูงสุดได้ค่อนข้างมากด้วย"
   },
   "Accessory_HCMW_1": {
     "localized_name": "เครื่องรางของพ่อค้าพเนจร",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "จี้พลังชีวิต",
-    "description": "เครื่องประดับที่เพิ่ม HP"
+    "description": "เครื่องประดับที่ช่วยเพิ่ม HP สูงสุด"
   },
   "Accessory_HP_2": {
     "localized_name": "จี้พลังชีวิต",
-    "description": "เครื่องประดับที่เพิ่ม HP"
+    "description": "เครื่องประดับที่ช่วยเพิ่ม HP สูงสุด"
   },
   "Accessory_HP_3": {
     "localized_name": "จี้พลังชีวิต",
-    "description": "เครื่องประดับที่เพิ่ม HP"
+    "description": "เครื่องประดับที่ช่วยเพิ่ม HP สูงสุด"
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "ชุดชั้นในกันร้อนกันหนาว",
@@ -284,7 +284,7 @@
     "description": "เครื่องประดับที่มีคุณสมบัติลดความเสียหายธาตุไฟ เพิ่มความเสียหายธาตุน้ำเเก่พาลที่ต่อสู้ด้วยกัน"
   },
   "Accessory_PPAT_1": {
-    "localized_name": "ผ้าคลุมของ Dogen",
+    "localized_name": "ตราสัญลักษณ์ของ Dogen",
     "description": "อุปกรณ์เสริมที่ช่วยเพิ่มโจมตีของผู้เล่น ซึ่งช่วยเพิ่มพลังโจมตีของพาลได้เหมือนกัน"
   },
   "Accessory_PPDF_1": {
@@ -316,7 +316,7 @@
     "description": "เครื่องประดับที่ลดความเสียหายธาตุสายฟ้า"
   },
   "Accessory_WKMC_1": {
-    "localized_name": "แถบเครื่องมือของเผ่านก",
+    "localized_name": "เข็มขัดเครื่องมือของชาวเกาะ",
     "description": "อุปกรณ์เสริมที่ช่วยเพิ่มปริมาณความจุสูงสุดของผู้เล่น ซึ่งช่วยเพิ่มความเร็วการทำงานได้มาก"
   },
   "Accessory_WorkSpeed_1": {
@@ -501,11 +501,11 @@
   },
   "Arrow": {
     "localized_name": "ลูกศร",
-    "description": "ลูกศรสำหรับยิงด้วยธนู สามารถสร้างได้ด้วย「โต๊ะทำงานดึกดำบรรพ์」"
+    "description": "ลูกศรสำหรับยิงด้วยธนู สามารถสร้างได้ด้วย|โต๊ะทำงานดึกดำบรรพ์|"
   },
   "Arrow_Fire": {
     "localized_name": "ลูกศรไฟ",
-    "description": "Arrow Fireไว้สำหรับยิงด้วยธนู สร้างความเสียหาย<img id=|ElemIcon Fire|/><uiCommon id=|COMMON ELEMENT NAME Fire| style=|Elem Fire|/>แก่ฝ่ายที่ถูกโดน สามารถสร้างได้ด้วย「โต๊ะทำงานดึกดำบรรพ์」"
+    "description": "Arrow Fireไว้สำหรับยิงด้วยธนู สร้างความเสียหาย<img id=|ElemIcon Fire|/><uiCommon id=|COMMON ELEMENT NAME Fire| style=|Elem Fire|/>แก่ฝ่ายที่ถูกโดน สามารถสร้างได้ด้วย|โต๊ะทำงานดึกดำบรรพ์|"
   },
   "Arrow_Poison": {
     "localized_name": "ลูกศรพิษ",
@@ -752,7 +752,7 @@
     "description": "เมื่อมีนครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory AT 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_AquaResist_1_2": {
-    "localized_name": "แบบแปลนแหวนผนึกกำลังไฟ",
+    "localized_name": "แบบแปลนแหวนผนึกวารี",
     "description": "เมื่อมีไว้ในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory AquaResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_Avoid_1": {
@@ -769,7 +769,7 @@
   },
   "Blueprint_Accessory_CoolResist_1_2": {
     "localized_name": "แบบเเปลนชุดชั้นในทนความหนาว",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory HeatResist 1 (Rare)」 และสามารถสร้างได้ด้วย |Factory Hard 01」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory CoolResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_DFHP_1": {
     "localized_name": "แบบแปลนของเข็มขัดของ Warsect Terra",
@@ -785,14 +785,14 @@
   },
   "Blueprint_Accessory_EarthResist_1_2": {
     "localized_name": "แบบแปลนแหวนผนึกธาตุดิน",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 、|Accessory EarthResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory EarthResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_FireResist_1_2": {
     "localized_name": "แบบแปลนแหวนผนึกกำลังไฟ",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory FireResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_HCHP_1": {
-    "localized_name": "แบบแปลนครื่องรางของพ่อค้าพเนจร",
+    "localized_name": "แบบแปลนครื่องรางของกองกำลังหน้า",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory HCHP 1 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Accessory_HCMW_1": {
@@ -816,7 +816,7 @@
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory HeatResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_IceResist_1_2": {
-    "localized_name": "แบบแปลนแหวนผนึกธาตุน้ำ",
+    "localized_name": "แบบแปลนแหวนผนึกธาตุน้ำแข็ง",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ|Accessory IceResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_JumpAir_1": {
@@ -840,7 +840,7 @@
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory NonkChecker 1 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Accessory_NormalResist_1_2": {
-    "localized_name": "แบบแปลนแหวนไร้ต้านทาน",
+    "localized_name": "แบบแปลนแหวนผนึกไร้ธาตุ",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory NormalResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_Otomo_Dargon_1": {
@@ -880,7 +880,7 @@
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory Otomo Water 1 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Accessory_PPAT_1": {
-    "localized_name": "แบบบแปลนของผ้าคลุมของ Dogen",
+    "localized_name": "แบบบแปลนของตราสัญลักษณ์ของ Dogen",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory PPAT 1 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Accessory_PPDF_1": {
@@ -896,11 +896,11 @@
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory SuperJumpAir 2 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Accessory_ThunderResist_1_2": {
-    "localized_name": "แบบแปลนแหวนผนึกแรงหิมะ",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ、|Accessory ThunderResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
+    "localized_name": "แบบแปลนแหวนผนึกอัสนี",
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory ThunderResist 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_WKMC_1": {
-    "localized_name": "แบบเเปลนแถบเครื่องมือของเผ่านก",
+    "localized_name": "แบบเเปลนเข็มขัดเครื่องมือของชาวเกาะ",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory WKMC 1 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Accessory_WorkSpeed_1_2": {
@@ -908,7 +908,7 @@
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory WorkSpeed 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Accessory_defense_1_2": {
-    "localized_name": "แบบเเปลนจี้เเห่งการโจมตี",
+    "localized_name": "แบบเเปลนจี้เเห่งการป้องกัน",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Accessory defense 1 (Rare)|และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_AncientArmorCold_2": {
@@ -1025,19 +1025,19 @@
   },
   "Blueprint_BeamLauncher_2": {
     "localized_name": "แบบแปลนตัวปล่อยแสง 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยลำแสง （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยลำแสง (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_BeamLauncher_3": {
     "localized_name": "แบบแปลนตัวปล่อยแสง 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยลำแสง （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยลำแสง (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_BeamLauncher_4": {
     "localized_name": "แบบแปลนตัวปล่อยแสง 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยลำแสง （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยลำแสง (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_BeamLauncher_5": {
     "localized_name": "แบบแปลนตัวปล่อยแสง 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยลำแสง （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยลำแสง (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_BeamSword_2": {
     "localized_name": "พิมพ์เขียวดาบลำแสง 1",
@@ -1277,35 +1277,35 @@
   },
   "Blueprint_DroneLauncher_2": {
     "localized_name": "แบบแปลนตัวปล่อยโดรน 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยโดรน （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยโดรน (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_DroneLauncher_3": {
     "localized_name": "แบบแปลนตัวปล่อยโดรน 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยโดรน （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยโดรน (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_DroneLauncher_4": {
     "localized_name": "แบบแปลนตัวปล่อยโดรน 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยโดรน （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยโดรน (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_DroneLauncher_5": {
     "localized_name": "แบบแปลนตัวปล่อยโดรน 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ตัวปล่อยโดรน （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ตัวปล่อยโดรน (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_ElectricArcAssaultRifle_2": {
     "localized_name": "แบบแปลนปืนไรเฟิลพลาสม่า 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนไรเฟิลพลาสม่า （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลพลาสม่า (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_ElectricArcAssaultRifle_3": {
     "localized_name": "แบบแปลนปืนไรเฟิลพลาสม่า 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนไรเฟิลพลาสม่า （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลพลาสม่า (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_ElectricArcAssaultRifle_4": {
     "localized_name": "แบบแปลนปืนไรเฟิลพลาสม่า 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนไรเฟิลพลาสม่า （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลพลาสม่า (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_ElectricArcAssaultRifle_5": {
     "localized_name": "แบบแปลนปืนไรเฟิลพลาสม่า 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนไรเฟิลพลาสม่า （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลพลาสม่า (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_EnergyRocketLauncher_2": {
     "localized_name": "แบบสร้างปืนใหญ่พลาสมา 1",
@@ -1348,11 +1348,11 @@
     "description": "ไอเทมนี้จะปลดล็อกวิธีสร้าง|FishingRod 01 2 (Common)| สร้างได้ที่ |Factory Hard 01|"
   },
   "Blueprint_FishingRod_02_2": {
-    "localized_name": "เเบบสร้างของคันเบ็ดตกปลาระดับกลาง（Croajiro）",
+    "localized_name": "เเบบสร้างของคันเบ็ดตกปลาระดับกลาง(Croajiro)",
     "description": "ไอเทมนี้จะปลดล็อกวิธีสร้าง|FishingRod 02 2 (Rare)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_FishingRod_03_2": {
-    "localized_name": "เเบบสร้างของคันเบ็ดตกปลาระดับสูง（Depresso）",
+    "localized_name": "เเบบสร้างของคันเบ็ดตกปลาระดับสูง(Depresso)",
     "description": "ไอเทมนี้จะปลดล็อกวิธีสร้าง|FishingRod 03 2 (Legendary)| สร้างได้ที่ |Factory Hard 03|"
   },
   "Blueprint_FlameThrower_2": {
@@ -1434,6 +1434,10 @@
   "Blueprint_FurHelmet_5": {
     "localized_name": "แบบสร้างขนนกติดผม 4",
     "description": "ไอเทมนี้จะปลดล็อกวิธีสร้าง |FurHelmet 5(Legendary)| สร้างได้ที่ |โต๊ะทำงานดึกดำบรรพ์|"
+  },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "แบบสร้างไข่จำลองของ Astralym",
+    "description": "หากพกติดตัวไว้ หรือเก็บไว้ที่ฐาน จะสร้าง |<MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>| ได้"
   },
   "Blueprint_GatlingGun_2": {
     "localized_name": "แบบสร้างปืนแก็ตลิง 1",
@@ -2256,7 +2260,7 @@
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Otomo ATEarth ElementBoost 1 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Otomo_ATElectricity_ElementBoost_1": {
-    "localized_name": "แบบแปลนไม้บาตองเเห่งจักรพรรดิหิมะ",
+    "localized_name": "แบบแปลนไม้บาตองเเห่งจักรพรรดิอัสนี",
     "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Otomo ATElectricity ElementBoost 1 (Epic)| และสามารถสร้างได้ด้วย |Factory Hard 02|"
   },
   "Blueprint_Otomo_ATFire_ElementBoost_1": {
@@ -2337,7 +2341,7 @@
   },
   "Blueprint_Otomo_ElementBoost_Electricity_1_2": {
     "localized_name": "แบบแปลนกหวีดสนับสนุนธาตุสายฟ้า",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 、|Otomo ElementBoost Electricity 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |Otomo ElementBoost Electricity 1 (Rare)| และสามารถสร้างได้ด้วย |Factory Hard 01|"
   },
   "Blueprint_Otomo_ElementBoost_Fire_1_2": {
     "localized_name": "แบบแปลนนกหวีดสนับสนุนธาตุไฟ",
@@ -2641,99 +2645,99 @@
   },
   "Blueprint_SkyAssaultRifle_2": {
     "localized_name": "แบบแปลนสร้างปืนไรเฟิลจู่โจม 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนไรเฟิลจู่โจม （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลจู่โจม (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyAssaultRifle_3": {
     "localized_name": "แบบแปลนสร้างปืนไรเฟิลจู่โจม 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「「ปืนไรเฟิลจู่โจม （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลจู่โจม (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyAssaultRifle_4": {
     "localized_name": "แบบแปลนสร้างปืนไรเฟิลจู่โจม 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนไรเฟิลจู่โจม （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลจู่โจม (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyAssaultRifle_5": {
     "localized_name": "แบบแปลนสร้างปืนไรเฟิลจู่โจม 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนไรเฟิลจู่โจม （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนไรเฟิลจู่โจม (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBeamSword_2": {
     "localized_name": "แบบแปลนดาบเลเซอร์ 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ดาบเลเซอร์ （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ดาบเลเซอร์ (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBeamSword_3": {
     "localized_name": "แบบแปลนดาบเลเซอร์ 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ดาบเลเซอร์ （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ดาบเลเซอร์ (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBeamSword_4": {
     "localized_name": "แบบแปลนดาบเลเซอร์ 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ดาบเลเซอร์ （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ดาบเลเซอร์ (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBeamSword_5": {
     "localized_name": "แบบแปลนดาบเลเซอร์ 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ดาบเลเซอร์ （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ดาบเลเซอร์ (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBow_2": {
     "localized_name": "แบบแปลนธนูกลไก 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ธนูกลไก （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ธนูกลไก (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBow_3": {
     "localized_name": "แบบแปลนธนูกลไก 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ธนูกลไก （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ธนูกลไก (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBow_4": {
     "localized_name": "แบบแปลนธนูกลไก 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ธนูกลไก （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ธนูกลไก (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyBow_5": {
     "localized_name": "แบบแปลนธนูกลไก 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ธนูกลไก （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ธนูกลไก (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyGrenadeLauncher_2": {
     "localized_name": "แบบเปลนเครื่องยิงระเบิดเชิงยุทธวิธี 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「เครื่องยิงระเบิดเชิงยุทธวิธี （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |เครื่องยิงระเบิดเชิงยุทธวิธี (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyGrenadeLauncher_3": {
     "localized_name": "แบบเปลนเครื่องยิงระเบิดเชิงยุทธวิธี 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「เครื่องยิงระเบิดเชิงยุทธวิธี （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |เครื่องยิงระเบิดเชิงยุทธวิธี (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyGrenadeLauncher_4": {
     "localized_name": "แบบเปลนเครื่องยิงระเบิดเชิงยุทธวิธี 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「เครื่องยิงระเบิดเชิงยุทธวิธี （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |เครื่องยิงระเบิดเชิงยุทธวิธี (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyGrenadeLauncher_5": {
     "localized_name": "แบบเปลนเครื่องยิงระเบิดเชิงยุทธวิธี 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「เครื่องยิงระเบิดเชิงยุทธวิธี （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |เครื่องยิงระเบิดเชิงยุทธวิธี (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyShotgun_2": {
     "localized_name": "แบบแปลนปืนลูกซองรุ่นต้นแบบ 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนลูกซองรุ่นต้นแบบ （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนลูกซองรุ่นต้นแบบ (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyShotgun_3": {
     "localized_name": "แบบแปลนปืนลูกซองรุ่นต้นแบบ 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนลูกซองรุ่นต้นแบบ （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนลูกซองรุ่นต้นแบบ (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyShotgun_4": {
     "localized_name": "แบบแปลนปืนลูกซองรุ่นต้นแบบ 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนลูกซองรุ่นต้นแบบ （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนลูกซองรุ่นต้นแบบ (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkyShotgun_5": {
     "localized_name": "แบบแปลนปืนลูกซองรุ่นต้นแบบ 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนลูกซองรุ่นต้นแบบ （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนลูกซองรุ่นต้นแบบ (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkySubmachineGun_2": {
     "localized_name": "แบบแปลนปืนกลมือ 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนกลมือ （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนกลมือ (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkySubmachineGun_3": {
     "localized_name": "แบบแปลนปืนกลมือ 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนกลมือ （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนกลมือ (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkySubmachineGun_4": {
     "localized_name": "แบบแปลนปืนกลมือ 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนกลมือ （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนกลมือ (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_SkySubmachineGun_5": {
     "localized_name": "แบบแปลนปืนกลมือ 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ปืนกลมือ （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ปืนกลมือ (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_Spear_ForestBoss2_5": {
     "localized_name": "แบบแปลนของ Lily ร่างเสริมพลัง 4",
@@ -2824,19 +2828,19 @@
     "description": "ไอเทมนี้จะปลดล็อกวิธีสร้าง |ปืนกลมือ(Legendary)| สร้างได้ที่ |WeaponFactory Dirty 02|"
   },
   "Blueprint_Sword_2": {
-    "localized_name": "พิมพ์เขียวดาบลำแสง 1",
+    "localized_name": "พิมพ์เขียวดาบ 1",
     "description": "เมื่อครอบครองไว้ จะปลดล็อกสูตร|ดาบ (Uncommon)| สามารถสร้างได้ที่ |WeaponFactory Dirty 01|"
   },
   "Blueprint_Sword_3": {
-    "localized_name": "พิมพ์เขียวดาบลำแสง 2",
+    "localized_name": "พิมพ์เขียวดาบ 2",
     "description": "เมื่อครอบครองไว้ จะปลดล็อกสูตร|ดาบ (Rare)| สามารถสร้างได้ที่ |WeaponFactory Dirty 01|"
   },
   "Blueprint_Sword_4": {
-    "localized_name": "พิมพ์เขียวดาบลำแสง 3",
+    "localized_name": "พิมพ์เขียวดาบ 3",
     "description": "เมื่อครอบครองไว้ จะปลดล็อกสูตร|ดาบ (Epic)| สามารถสร้างได้ที่ |WeaponFactory Dirty 01|"
   },
   "Blueprint_Sword_5": {
-    "localized_name": "พิมพ์เขียวดาบลำแสง 4",
+    "localized_name": "พิมพ์เขียวดาบ 4",
     "description": "เมื่อครอบครองไว้ จะปลดล็อกสูตร|ดาบ (Legendary)| สามารถสร้างได้ที่ |WeaponFactory Dirty 01|"
   },
   "Blueprint_WallTorch02": {
@@ -2861,23 +2865,23 @@
   },
   "Blueprint_WhaleWhistle": {
     "localized_name": "แบบแปลนอันเลือนราง",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「（ขลุ่ยเเห่งเสียงกังวาน）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานดึกดำบรรพ์」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |(ขลุ่ยเเห่งเสียงกังวาน)| และสามารถสร้างได้ด้วย |โต๊ะทำงานดึกดำบรรพ์|"
   },
   "Blueprint_WidePenetrateShotgun_2": {
     "localized_name": "แบบแปลนลำแสงกระจาย 1",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ลำแสงกระจายพยุหะ （Uncommon）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ลำแสงกระจายพยุหะ (Uncommon)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_WidePenetrateShotgun_3": {
     "localized_name": "แบบแปลนลำแสงกระจาย 2",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ลำแสงกระจายพยุหะ （Rare）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ลำแสงกระจายพยุหะ (Rare)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_WidePenetrateShotgun_4": {
     "localized_name": "แบบแปลนลำแสงกระจาย 3",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ลำแสงกระจายพยุหะ （Epic）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ลำแสงกระจายพยุหะ (Epic)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_WidePenetrateShotgun_5": {
     "localized_name": "แบบแปลนลำแสงกระจาย 4",
-    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ 「ลำแสงกระจายพยุหะ （Legendary）」 และสามารถสร้างได้ด้วย 「โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ」"
+    "description": "เมื่อมีในครอบครองเเล้ว จะปลดล็อกเมนูของ |ลำแสงกระจายพยุหะ (Legendary)| และสามารถสร้างได้ด้วย |โต๊ะทำงานฝีมือแห่งอารยธรรมโบราณ|"
   },
   "Blueprint_Wire_Fence": {
     "localized_name": "แบบสร้างรั้วลวดเหล็ก",
@@ -2889,43 +2893,43 @@
   },
   "Blueprint_YakushimaArmor001": {
     "localized_name": "เเบบสร้าง Hallowed Plate Mail",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(Hallowed Plate Mail)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(ชุดเกราะเหล็กศักดิ์สิทธิ์)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaArmor001_2": {
     "localized_name": "เเบบสร้าง Hallowed Plate Mail1",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Plate Mail (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ชุดเกราะเหล็กศักดิ์สิทธิ์ (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaArmor001_3": {
     "localized_name": "เเบบสร้าง Hallowed Plate Mail2",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Plate Mail (Rare)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ชุดเกราะเหล็กศักดิ์สิทธิ์ (Rare)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaArmor001_4": {
     "localized_name": "เเบบสร้าง Hallowed Plate Mail3",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Plate Mail (Epic)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ชุดเกราะเหล็กศักดิ์สิทธิ์ (Epic)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaArmor001_5": {
     "localized_name": "เเบบสร้าง Hallowed Plate Mail4",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Plate Mail (Legendary)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ชุดเกราะเหล็กศักดิ์สิทธิ์ (Legendary)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaBlade002": {
     "localized_name": "เเบบสร้าง Terra Blade",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(Terra Blade)| สร้างได้ที่ |WeaponFactory Dirty 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(ดาบปฐพี)| สร้างได้ที่ |WeaponFactory Dirty 02|"
   },
   "Blueprint_YakushimaBlade002_2": {
     "localized_name": "เเบบสร้าง Terra Blade1",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Terra Blade (Uncommon)| สร้างได้ที่ |WeaponFactory Dirty 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ดาบปฐพี (Uncommon)| สร้างได้ที่ |WeaponFactory Dirty 02|"
   },
   "Blueprint_YakushimaBlade002_3": {
     "localized_name": "เเบบสร้าง Terra Blade2",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Terra Blade (Rare)| สร้างได้ที่ |WeaponFactory Dirty 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ดาบปฐพี (Rare)| สร้างได้ที่ |WeaponFactory Dirty 02|"
   },
   "Blueprint_YakushimaBlade002_4": {
     "localized_name": "เเบบสร้าง Terra Blade3",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Terra Blade (Epic)| สร้างได้ที่ |WeaponFactory Dirty 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ดาบปฐพี (Epic)| สร้างได้ที่ |WeaponFactory Dirty 02|"
   },
   "Blueprint_YakushimaBlade002_5": {
     "localized_name": "เเบบสร้าง Terra Blade4",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Terra Blade (Legendary)| สร้างได้ที่ |WeaponFactory Dirty 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ดาบปฐพี (Legendary)| สร้างได้ที่ |WeaponFactory Dirty 02|"
   },
   "Blueprint_YakushimaBlade003": {
     "localized_name": "เเบบสร้าง Terraprisma",
@@ -2969,7 +2973,7 @@
   },
   "Blueprint_YakushimaBoss002_Relic": {
     "localized_name": "แบบแปลนของรูปปั้นมูนลอร์ด",
-    "description": "[คอลแลบ Terraria] หากพกติดตัวหรือเก็บไว้ที่ฐาน 「<MapObjectName id=|YakushimaBoss002 Relic|/> จะสามารถใช้ในการก่อสร้างได้"
+    "description": "[คอลแลบ Terraria] หากพกติดตัวหรือเก็บไว้ที่ฐาน |<MapObjectName id=|YakushimaBoss002 Relic|/>| จะสามารถใช้ในการก่อสร้างได้"
   },
   "Blueprint_YakushimaGun001": {
     "localized_name": "เเบบสร้าง Vortex Beater",
@@ -2993,83 +2997,83 @@
   },
   "Blueprint_YakushimaHeadEquip001": {
     "localized_name": "เเบบสร้าง Hallowed Mask",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(Hallowed Mask)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(หน้ากากศักดิ์สิทธิ์)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip001_2": {
     "localized_name": "เเบบสร้าง Hallowed Mask1",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Mask (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หน้ากากศักดิ์สิทธิ์ (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip001_3": {
     "localized_name": "เเบบสร้าง Hallowed Mask2",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Mask (Rare)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หน้ากากศักดิ์สิทธิ์ (Rare)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip001_4": {
     "localized_name": "เเบบสร้าง Hallowed Mask3",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Mask (Epic)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หน้ากากศักดิ์สิทธิ์ (Epic)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip001_5": {
     "localized_name": "เเบบสร้าง Hallowed Mask4",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Mask (Legendary)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หน้ากากศักดิ์สิทธิ์ (Legendary)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip002": {
     "localized_name": "เเบบสร้าง Hallowed Headgear",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(Hallowed Headgear)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(ที่คาดศีรษะศักดิ์สิทธิ์)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip002_2": {
     "localized_name": "เเบบสร้าง Hallowed Headgear1",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Headgear (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ที่คาดศีรษะศักดิ์สิทธิ์ (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip002_3": {
     "localized_name": "เเบบสร้าง Hallowed Headgear2",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Headgear (Rare)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ที่คาดศีรษะศักดิ์สิทธิ์ (Rare)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip002_4": {
     "localized_name": "เเบบสร้าง Hallowed Headgear3",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Headgear (Epic)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ที่คาดศีรษะศักดิ์สิทธิ์ (Epic)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip002_5": {
     "localized_name": "เเบบสร้าง Hallowed Headgear4",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Headgear (Legendary)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ที่คาดศีรษะศักดิ์สิทธิ์ (Legendary)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip003": {
     "localized_name": "เเบบสร้าง Hallowed Helmet",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(Hallowed Helmet)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(หมวกเกราะศักดิ์สิทธิ์)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip003_2": {
     "localized_name": "เเบบสร้าง Hallowed Helmet1",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Helmet (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หมวกเกราะศักดิ์สิทธิ์ (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip003_3": {
     "localized_name": "เเบบสร้าง Hallowed Helmet2",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Helmet (Rare)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หมวกเกราะศักดิ์สิทธิ์ (Rare)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip003_4": {
     "localized_name": "เเบบสร้าง Hallowed Helmet3",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Helmet (Epic)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หมวกเกราะศักดิ์สิทธิ์ (Epic)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip003_5": {
     "localized_name": "เเบบสร้าง Hallowed Helmet4",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Helmet (Legendary)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|หมวกเกราะศักดิ์สิทธิ์ (Legendary)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip004": {
     "localized_name": "เเบบสร้าง Hallowed Hood",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(Hallowed Hood)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|(ฮู้ดศักดิ์สิทธิ์)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip004_2": {
     "localized_name": "เเบบสร้าง Hallowed Hood1",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Hood (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ฮู้ดศักดิ์สิทธิ์ (Uncommon)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip004_3": {
     "localized_name": "เเบบสร้าง Hallowed Hood2",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Hood (Rare)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ฮู้ดศักดิ์สิทธิ์ (Rare)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip004_4": {
     "localized_name": "เเบบสร้าง Hallowed Hood3",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Hood (Epic)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ฮู้ดศักดิ์สิทธิ์ (Epic)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip004_5": {
     "localized_name": "เเบบสร้าง Hallowed Hood4",
-    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|Hallowed Hood (Legendary)| สร้างได้ที่ |Factory Hard 02|"
+    "description": "[คอลแลบ Terraria] ไอเทมนี้จะปลดล็อกวิธีสร้าง|ฮู้ดศักดิ์สิทธิ์ (Legendary)| สร้างได้ที่ |Factory Hard 02|"
   },
   "Blueprint_YakushimaLantern001": {
     "localized_name": "เเบบสร้าง Nightglow",
@@ -3408,12 +3412,12 @@
     "description": "หลักฐานการปราบ |Dazzi Noct ทายาทเมฆานิลกาฬ| แค่มีไอเทมนี้ สเตตัสของพาลในทีมจะเพิ่มขึ้นถาวร"
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "หลักฐานการปราบ Kuprok",
-    "description": "หลักฐานการปราบ Kuprok ขุมทรัพย์แร่เคลื่อนที่ แค่มีไอเทมนี้ สเตตัสของพาลในทีมจะเพิ่มขึ้นถาวร"
+    "localized_name": "หลักฐานการปราบ Pierdon",
+    "description": "หลักฐานการปราบ Pierdon ขุมทรัพย์แร่เคลื่อนที่ แค่มีไอเทมนี้ สเตตัสของพาลในทีมจะเพิ่มขึ้นถาวร"
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "หลักฐานการปราบ Kuprok Cryst",
-    "description": "หลักฐานการปราบ Kuprok Cryst ขุมพลังน้ำแข็งเคลื่อนที่ แค่มีไอเทมนี้ สเตตัสของพาลในทีมจะเพิ่มขึ้นถาวร"
+    "localized_name": "หลักฐานการปราบ Pierdon Cryst",
+    "description": "หลักฐานการปราบ Pierdon Cryst ขุมพลังน้ำแข็งเคลื่อนที่ แค่มีไอเทมนี้ สเตตัสของพาลในทีมจะเพิ่มขึ้นถาวร"
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "หลักฐานการปราบ Bushi",
@@ -3593,23 +3597,23 @@
   },
   "Cake": {
     "localized_name": "เค้ก",
-    "description": "อาหารที่กินเวลาเฉลิมฉลอง หากใส่ไว้ในกล่องสมบัติที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่"
+    "description": "อาหารที่กินเวลาเฉลิมฉลอง หากใส่ไว้ในหีบที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่"
   },
   "Cake02": {
     "localized_name": "เค้กเห็ด",
-    "description": "อาหารที่กินเวลาเฉลิมฉลองหากใส่ไว้ในกล่องสมบัติที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่ พาลที่เกิดมาจะได้ศักยภาพเพิ่มขึ้นเล็กน้อย"
+    "description": "หากนำไปใส่ไว้ในหีบที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่ ศักยภาพของพาลที่เกิดมาจะพัฒนาได้ง่ายขึ้นเล็กน้อย"
   },
   "Cake03": {
     "localized_name": "เค้กผัก",
-    "description": "เมื่อนำไปใส่ไว้ในกล่องสมบัติที่ฟาร์มขยายพันธุ์ พาลจะกินไอเท็มนี้เพื่อเพิ่มพลังและจะออกไข่ โดยสามารถออกได้ ครั้งละ 2 ฟอง"
+    "description": "หากนำไปใส่ไว้ในหีบที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่ โดยจะออกครั้งละ 2 ฟอง"
   },
   "Cake04": {
     "localized_name": "เค้กผักชั้นเลิศ",
-    "description": "เมื่อนำไปใส่ไว้ในกล่องสมบัติฟาร์มขยายพันธุ์ พัลจะกินไอเท็มนี้เพื่อเพิ่มพลังและจะออกไข่ ทำให้เกิดการกลายพันธุ์ได้ง่ายขึ้น และพัฒนาศักยภาพได้รวดเร็วยิ่งขึ้น"
+    "description": "หากนำไปใส่ไว้ในหีบที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่ ทำให้เกิดการกลายพันธุ์ได้ง่ายขึ้น และศักยภาพก็พัฒนาได้ง่ายขึ้นด้วย"
   },
   "Cake05": {
     "localized_name": "เค้กสุดพิเศษ",
-    "description": "อาหารที่กินเวลาเฉลิมฉลองหากใส่ไว้ในกล่องสมบัติที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่ พาลที่เกิดมาจะมีโอกาสสืบทอดสกิลติดตัวจากพ่อแม่ได้มากขึ้น"
+    "description": "หากนำไปใส่ไว้ในหีบที่ฟาร์มขยายพันธุ์ เมื่อพาลได้กินจะมีกำลังวังชา และวางไข่ พาลที่เกิดมาจะมีโอกาสสืบทอดสกิลติดตัวจากพ่อแม่ได้ง่ายขึ้น"
   },
   "CarbonFiber": {
     "localized_name": "เส้นใยคาร์บอน",
@@ -3633,7 +3637,7 @@
   },
   "Cement": {
     "localized_name": "ซีเมนต์",
-    "description": "ซีเมนต์ที่เป็นวัสดุสร้างสิ่งปลูกสร้าง ใช้สร้างFactory Hard 01ได้"
+    "description": "ซีเมนต์เป็นวัสดุสร้างสิ่งปลูกสร้าง สร้างได้ที่Factory Hard 01"
   },
   "Charcoal": {
     "localized_name": "ถ่านไม้",
@@ -3953,23 +3957,23 @@
   },
   "DroneLauncher": {
     "localized_name": "ตัวปล่อยโดรน",
-    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 8 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
+    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 9 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
   },
   "DroneLauncher_2": {
     "localized_name": "ตัวปล่อยโดรน",
-    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 8 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
+    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 9 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
   },
   "DroneLauncher_3": {
     "localized_name": "ตัวปล่อยโดรน",
-    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 8 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
+    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 9 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
   },
   "DroneLauncher_4": {
     "localized_name": "ตัวปล่อยโดรน",
-    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 8 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
+    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 9 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
   },
   "DroneLauncher_5": {
     "localized_name": "ตัวปล่อยโดรน",
-    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 8 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
+    "description": "เครื่องยิงโดรนจู่โจมอัตโนมัติ สามารถส่งโดรนออกมาได้สูงสุดถึง 9 เครื่อง โจมตีได้ต่อเนื่อง เพื่อกดดันศัตรู"
   },
   "Eaglestew": {
     "localized_name": "Galeclaw ตุ๋น",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "ไข่",
     "description": "เอาไปทอดก็อร่อย ใช้เป็นวัตถุดิบทำอาหารอื่นก็ได้ ได้จากChikipi"
+  },
+  "Egg_Gold": {
+    "localized_name": "ไข่ทอง",
+    "description": "ไข่หายากยิ่งที่ส่องประกายแสงทองคำ พ่อค้าจะรับซื้อในราคาสูง"
   },
   "ElecBaton": {
     "localized_name": "กระบองไฟฟ้า",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "เส้นใย",
-    "description": "เส้นใยที่ได้จากต้นไม้ เป็นวัสดุสร้างอาวุธ เช่น ธนู"
+    "description": "เส้นใยที่ได้จากต้นไม้ เป็นวัสดุสร้างของต่าง ๆ เช่น ธนู และยังได้จากการนำไม้ไปย่อยที่เครื่องป่น"
   },
   "FireOrgan": {
     "localized_name": "อวัยวะสร้างไฟ",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "เหยื่อตกปลาคุณภาพดี",
-    "description": "เหยื่อตกปลาที่ใช้ล่อพาลให้เข้ามาใกล้ มีการปรับปรุงให้พาลเข้ามากินเหยื่อได้ดีขึ้น"
+    "description": "เหยื่อตกปลาที่ใช้ล่อพาลให้เข้ามาใกล้ มีการปรับปรุงให้พาลเข้ามากินเหยื่อได้ดีขึ้น และช่วยเพิ่มปริมาณไอเทมที่ได้รับจากการตกปลาขึ้นเพียงเล็กน้อย"
   },
   "FishingBait_2_A": {
     "localized_name": "เหยื่อตกปลาโชคลาภ",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "เหยื่อตกปลาคุณภาพสูง",
-    "description": "เหยื่อตกปลาที่ใช้ล่อพาลให้เข้ามาใกล้ มีการปรับปรุงให้บาร์ในมินิเกมใหญ่ขึ้นเล็กน้อย"
+    "description": "เหยื่อตกปลาที่ใช้ล่อพาลให้เข้ามาใกล้ มีการปรับปรุงให้บาร์ในมินิเกมใหญ่ขึ้นเล็กน้อย และช่วยเพิ่มปริมาณไอเทมที่ได้รับจากการตกปลาขึ้นเล็กน้อย"
   },
   "FishingBait_3_A": {
     "localized_name": "เหยื่อตกปลาเสน่หหา",
@@ -4952,7 +4960,7 @@
     "description": null
   },
   "HeadEquip001_purple": {
-    "localized_name": "มงกุฎแม่มด (ขั้นสุดยอด)",
+    "localized_name": "มงกุฎแม่มด",
     "description": "สัมผัสได้ถึงพลังอัปมงคลของ Bellanoir Libero (ขั้นสุดยอด) มีเพียงไม่กี่คนที่ได้รับไอเทมนี้"
   },
   "HeadEquip023": {
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "หมวก Shroomer",
-    "description": "หมวกที่ทำเลียนแบบMushroomDragon Dark"
+    "description": "หมวกที่ทำเลียนแบบShroomer"
   },
   "HeadEquip059": {
     "localized_name": "เครื่องประดับศีรษะ Ghangler",
@@ -5197,7 +5205,7 @@
   },
   "IceOrgan": {
     "localized_name": "อวัยวะสร้างน้ำแข็ง",
-    "description": "วัสดุที่ได้จากพาลธาตุน้ำแข็ง เป็นวัสดุสร้างอาวุธ เช่นTrap MineFreeze"
+    "description": "วัสดุที่ได้จากพาลธาตุน้ำแข็ง เป็นวัสดุสร้างของต่าง ๆ เช่นTrap MineFreeze"
   },
   "InkBullet": {
     "localized_name": "หมึกปืนวาดภาพ",
@@ -5324,7 +5332,7 @@
     "description": "วัตถุโบราณจากอารยธรรมที่เคยรุ่งเรืองในดินแดนแห่งนี้เมื่อครั้งอดีตกาล แม้ในปัจจุบันจะยังไม่อาจไขปริศนาทั้งหมดให้กระจ่างชัดได้ แต่ผลการศึกษาเมื่อไม่นานมานี้บ่งชี้ว่ามันอาจเคยเป็นส่วนประกอบของเครื่องจักรขนาดยักษ์... |บาปหนาที่ริษยาในความรุ่งโรจน์ของมนุษย์ และนำมาซึ่งความพินาศสิ้นซาก|"
   },
   "KeySphere_02": {
-    "localized_name": "คีย์สเฟียร์",
+    "localized_name": "คีย์สเฟียร์แห่งความโอหัง",
     "description": "วัตถุโบราณจากอารยธรรมที่เคยรุ่งเรืองในดินแดนแห่งนี้เมื่อครั้งอดีตกาล แม้ในปัจจุบันจะยังไม่อาจไขปริศนาทั้งหมดให้กระจ่างชัดได้ แต่ผลการศึกษาเมื่อไม่นานมานี้บ่งชี้ว่ามันอาจเคยเป็นส่วนประกอบของเครื่องจักรขนาดยักษ์... |ความผิดบาป... ที่ทะเยอทะยานปรารถนาในการอยู่ร่วมกัน และนำมาซึ่งความพินาศสิ้นซาก|"
   },
   "KeySphere_03": {
@@ -5517,11 +5525,11 @@
   },
   "MachineParts": {
     "localized_name": "ตะปู",
-    "description": "ชิ้นส่วนจำเป็นในการสร้างอุปกรณ์หลายชนิด ใช้สร้างโต๊ะทำงานดึกดำบรรพ์ได้"
+    "description": "ชิ้นส่วนจำเป็นในการสร้างสิ่งปลูกสร้างหลายชนิด สร้างได้ที่โต๊ะทำงานดึกดำบรรพ์"
   },
   "MachineParts2": {
     "localized_name": "แผงวงจร",
-    "description": "แผงวงจรจำเป็นในการสร้างเครื่องจักรความแม่นยำสูง ใช้สร้างFactory Hard 02ได้"
+    "description": "แผงวงจรที่จำเป็นในการสร้างเครื่องจักรความแม่นยำสูง สร้างได้ที่Factory Hard 02"
   },
   "MachingunBullet": {
     "localized_name": "กระสุนปืนกล",
@@ -5932,7 +5940,7 @@
     "description": "เครื่องประดับที่ช่วยเพิ่มพลังโจมตีของพาลที่ร่วมต่อสู้ และเสริมความเสียหายธาตุดินของของพาลได้อย่างมาก"
   },
   "Otomo_ATElectricity_ElementBoost_1": {
-    "localized_name": "ไม้บาตองจักรพรรดิหิมะ",
+    "localized_name": "ไม้บาตองจักรพรรดิอัสนี",
     "description": "เครื่องประดับที่ช่วยเพิ่มพลังโจมตีของพาลที่ร่วมต่อสู้ และเสริมความเสียหายธาตุสายฟ้าของพาลได้อย่างมาก"
   },
   "Otomo_ATFire_ElementBoost_1": {
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "ไข่อันธการ",
-    "description": "PalEgg Dark 01 รู้สึกถึงแรงสั่นที่ไม่เป็นระเบียบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dark 01 รู้สึกถึงแรงสั่นที่ไม่เป็นระเบียบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dark_02": {
     "localized_name": "ไข่อันธการ",
-    "description": "PalEgg Dark 02 รู้สึกถึงแรงสั่นที่ไม่เป็นระเบียบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dark 02 รู้สึกถึงแรงสั่นที่ไม่เป็นระเบียบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dark_03": {
     "localized_name": "ไข่อันธการยักษ์",
-    "description": "PalEgg Dark 03 รู้สึกถึงชีพจรอันเลวทราม นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dark 03 รู้สึกถึงชีพจรอันชั่วร้าย นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dark_04": {
     "localized_name": "ไข่อันธการยักษ์",
-    "description": "PalEgg Dark 04 รู้สึกถึงชีพจรอันเลวทราม นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dark 04 รู้สึกถึงชีพจรอันชั่วร้าย นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dark_05": {
     "localized_name": "ไข่อันธการมหึมา",
-    "description": "PalEgg Dark 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณแห่งห้วงลึก ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dark 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณแห่งห้วงลึก ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dragon_01": {
     "localized_name": "ไข่มังกร",
-    "description": "PalEgg Dragon 01 รู้สึกถึงแรงสั่นที่ซุกซน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dragon 01 รู้สึกถึงแรงสั่นที่ซุกซน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dragon_02": {
     "localized_name": "ไข่มังกร",
-    "description": "PalEgg Dragon 02 รู้สึกถึงแรงสั่นที่ซุกซน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dragon 02 รู้สึกถึงแรงสั่นที่ซุกซน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dragon_03": {
     "localized_name": "ไข่มังกรยักษ์",
-    "description": "PalEgg Dragon 03 รู้สึกถึงชีพจรอันหลุดกรอบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dragon 03 รู้สึกถึงชีพจรที่เกินมาตรฐาน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dragon_04": {
     "localized_name": "ไข่มังกรยักษ์",
-    "description": "PalEgg Dragon 04 รู้สึกถึงชีพจรอันหลุดกรอบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dragon 04 รู้สึกถึงชีพจรที่เกินมาตรฐาน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Dragon_05": {
     "localized_name": "ไข่มังกรมหึมา",
-    "description": "PalEgg Dragon 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณอันเคร่งขรึม ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Dragon 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณที่น่าเกรงขาม ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Earth_01": {
     "localized_name": "ไข่ขรุขระ",
-    "description": "PalEgg Earth 01 รู้สึกถึงแรงสั่นที่เฉื่อยชา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Earth 01 รู้สึกถึงแรงสั่นที่ผ่อนคลาย นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Earth_02": {
     "localized_name": "ไข่ขรุขระ",
-    "description": "PalEgg Earth 02 รู้สึกถึงแรงสั่นที่เฉื่อยชา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Earth 02 รู้สึกถึงแรงสั่นที่ผ่อนคลาย นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Earth_03": {
     "localized_name": "ไข่ขรุขระยักษ์",
-    "description": "PalEgg Earth 03 รู้สึกถึงชีพจรอันหนักแน่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Earth 03 รู้สึกถึงชีพจรอันหนักแน่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Earth_04": {
     "localized_name": "ไข่ขรุขระยักษ์",
-    "description": "PalEgg Earth 04 รู้สึกถึงชีพจรอันหนักแน่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Earth 04 รู้สึกถึงชีพจรอันหนักแน่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Earth_05": {
     "localized_name": "ไข่ขรุขระมหึมา",
-    "description": "PalEgg Earth 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณของพสุธา ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Earth 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณแห่งพสุธา ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Electricity_01": {
     "localized_name": "ไข่สายฟ้า",
-    "description": "PalEgg Electricity 01 รู้สึกถึงแรงสั่นคล้ายจะกระดอน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Electricity 01 รู้สึกถึงแรงสั่นคล้ายจะกระดอน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Electricity_02": {
     "localized_name": "ไข่สายฟ้า",
-    "description": "PalEgg Electricity 02 รู้สึกถึงแรงสั่นคล้ายจะกระดอน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Electricity 02 รู้สึกถึงแรงสั่นคล้ายจะกระดอน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Electricity_03": {
     "localized_name": "ไข่สายฟ้ายักษ์",
-    "description": "PalEgg Electricity 03 รู้สึกถึงชีพจรพลังงานสูง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Electricity 03 รู้สึกถึงชีพจรพลังงานสูง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Electricity_04": {
     "localized_name": "ไข่สายฟ้ายักษ์",
-    "description": "PalEgg Electricity 04 รู้สึกถึงชีพจรพลังงานสูง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Electricity 04 รู้สึกถึงชีพจรพลังงานสูง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Electricity_05": {
     "localized_name": "ไข่สายฟ้ามหึมา",
-    "description": "PalEgg Electricity 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณอันกราดเกรี้ยว ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Electricity 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณอันกราดเกรี้ยว ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Fire_01": {
     "localized_name": "ไข่แผดเผา",
-    "description": "PalEgg Fire 01 รู้สึกถึงแรงสั่นที่ร้อนผ่าว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Fire 01 รู้สึกถึงแรงสั่นที่ร้อนผ่าว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Fire_02": {
     "localized_name": "ไข่แผดเผา",
-    "description": "PalEgg Fire 02 รู้สึกถึงแรงสั่นที่ร้อนผ่าว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Fire 02 รู้สึกถึงแรงสั่นที่ร้อนผ่าว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Fire_03": {
     "localized_name": "ไข่แผดเผายักษ์",
-    "description": "PalEgg Fire 03 รู้สึกถึงชีพจรอันร้อนแรง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Fire 03 รู้สึกถึงชีพจรอันร้อนแรง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Fire_04": {
     "localized_name": "ไข่แผดเผายักษ์",
-    "description": "PalEgg Fire 04 รู้สึกถึงชีพจรอันร้อนแรง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Fire 04 รู้สึกถึงชีพจรอันร้อนแรง นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Fire_05": {
     "localized_name": "ไข่แผดเผามหึมา",
-    "description": "PalEgg Fire 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณเร่าร้อน ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Fire 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณเร่าร้อน ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Ice_01": {
     "localized_name": "ไข่เยือกแข็ง",
-    "description": "PalEgg Ice 01 รู้สึกถึงแรงสั่นที่เย็นยะเยือก นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Ice 01 รู้สึกถึงแรงสั่นที่เย็นยะเยือก นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Ice_02": {
     "localized_name": "ไข่เยือกแข็ง",
-    "description": "PalEgg Ice 02 รู้สึกถึงแรงสั่นที่เย็นยะเยือก นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Ice 02 รู้สึกถึงแรงสั่นที่เย็นยะเยือก นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Ice_03": {
     "localized_name": "ไข่เยือกแข็งยักษ์",
-    "description": "PalEgg Ice 03 รู้สึกถึงชีพจรอันเย็นชา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Ice 03 รู้สึกถึงชีพจรอันเย็นชา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Ice_04": {
     "localized_name": "ไข่เยือกแข็งยักษ์",
-    "description": "PalEgg Ice 04 รู้สึกถึงชีพจรอันเย็นชา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Ice 04 รู้สึกถึงชีพจรอันเย็นชา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Ice_05": {
     "localized_name": "ไข่เยือกแข็งมหึมา",
-    "description": "PalEgg Ice 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณที่อุณหภูมิศูนย์สัมบูรณ์ ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Ice 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณที่อุณหภูมิศูนย์สัมบูรณ์ ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Leaf_01": {
     "localized_name": "ไข่เขียวขจี",
-    "description": "PalEgg Leaf 01 รู้สึกถึงแรงสั่นที่สดชื่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Leaf 01 รู้สึกถึงแรงสั่นที่สดชื่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Leaf_02": {
     "localized_name": "ไข่เขียวขจี",
-    "description": "PalEgg Leaf 02 รู้สึกถึงแรงสั่นที่สดชื่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Leaf 02 รู้สึกถึงแรงสั่นที่สดชื่น นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Leaf_03": {
     "localized_name": "ไข่เขียวขจียักษ์",
-    "description": "PalEgg Leaf 03 รู้สึกถึงชีพจรเปี่ยมพลังชีวิต นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Leaf 03 รู้สึกถึงชีพจรที่เปี่ยมพลังชีวิต นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Leaf_04": {
     "localized_name": "ไข่เขียวขจียักษ์",
-    "description": "PalEgg Leaf 04 รู้สึกถึงชีพจรเปี่ยมพลังชีวิต นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Leaf 04 รู้สึกถึงชีพจรที่เปี่ยมพลังชีวิต นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Leaf_05": {
     "localized_name": "ไข่เขียวขจีมหึมา",
-    "description": "PalEgg Leaf 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณเขียวชอุ่ม ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Leaf 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณเขียวชอุ่ม ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_MutationPal": {
     "localized_name": "en text",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "ไข่แปรสภาพกะทันหัน",
-    "description": "PalEgg MutationPal 01。 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางใน เครื่องฟักไข่เพื่อทำการฟัก"
+    "description": "PalEgg MutationPal 01 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "ไข่แปรสภาพกะทันหัน",
-    "description": "PalEgg MutationPal 02。 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางใน เครื่องฟักไข่เพื่อทำการฟัก"
+    "description": "PalEgg MutationPal 02 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "ไข่แปรสภาพกะทันหันขนาดยักษ์",
-    "description": "PalEgg MutationPal 03。 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางใน เครื่องฟักไข่เพื่อทำการฟัก"
+    "description": "PalEgg MutationPal 03 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "ไข่แปรสภาพกะทันหันขนาดยักษ์",
-    "description": "PalEgg MutationPal 04。 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางใน เครื่องฟักไข่เพื่อทำการฟัก"
+    "description": "PalEgg MutationPal 04 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "ไข่แปลงสภาพกะทันหันขนาดยักษ์",
-    "description": "PalEgg MutationPal 05。 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางใน เครื่องฟักไข่เพื่อทำการฟัก"
+    "description": "PalEgg MutationPal 05 ไข่ที่เกิดจากการกลายพันธุ์พิเศษ ซึ่งพบได้ยากยิ่ง นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Normal_01": {
     "localized_name": "ไข่ธรรมดา",
-    "description": "PalEgg Normal 01 รู้สึกถึงแรงสั่นอันอ่อนโยน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Normal 01 รู้สึกถึงแรงสั่นที่แผ่วเบา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Normal_02": {
     "localized_name": "ไข่ธรรมดา",
-    "description": "PalEgg Normal 02 รู้สึกถึงแรงสั่นอันอ่อนโยน นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Normal 02 รู้สึกถึงแรงสั่นที่แผ่วเบา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Normal_03": {
     "localized_name": "ไข่ธรรมดาขนาดยักษ์",
-    "description": "PalEgg Normal 03 รู้สึกถึงชีพจรอันสงบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Normal 03 รู้สึกถึงชีพจรอันสงบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Normal_04": {
     "localized_name": "ไข่ธรรมดาขนาดยักษ์",
-    "description": "PalEgg Normal 04 รู้สึกถึงชีพจรอันสงบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Normal 04 รู้สึกถึงชีพจรอันสงบ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Normal_05": {
     "localized_name": "ไข่ธรรมดาขนาดมหึมา",
-    "description": "PalEgg Normal 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณอันอารี ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Normal 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณแห่งเมตตาธรรม ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "ไข่แปรสภาพกะทันหันส่องประกาย",
+    "description": "PalEgg SpecialMutationPal 01 ไข่ที่ผ่านการเปลี่ยนแปลงที่พิเศษยิ่งกว่าการกลายพันธุ์ที่หาได้ยากยิ่ง ในส่วนลึกของแสงประกายเจิดจ้า มันซ่อนเร้นไว้ด้วยความเป็นไปได้ที่ยังไม่เป็นที่รู้จัก……"
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "ไข่แปรสภาพกะทันหันส่องประกาย",
+    "description": "PalEgg SpecialMutationPal 02 ไข่ที่ผ่านการเปลี่ยนแปลงที่พิเศษยิ่งกว่าการกลายพันธุ์ที่หาได้ยากยิ่ง ในส่วนลึกของแสงประกายเจิดจ้า มันซ่อนเร้นไว้ด้วยความเป็นไปได้ที่ยังไม่เป็นที่รู้จัก……"
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "ไข่แปรสภาพกะทันหันขนาดใหญ่ส่องประกาย",
+    "description": "PalEgg SpecialMutationPal 03 ไข่ที่ผ่านการเปลี่ยนแปลงที่พิเศษยิ่งกว่าการกลายพันธุ์ที่หาได้ยากยิ่ง ในส่วนลึกของแสงประกายเจิดจ้า มันซ่อนเร้นไว้ด้วยความเป็นไปได้ที่ยังไม่เป็นที่รู้จัก……"
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "ไข่แปรสภาพกะทันหันขนาดใหญ่ส่องประกาย",
+    "description": "PalEgg SpecialMutationPal 04 ไข่ที่ผ่านการเปลี่ยนแปลงที่พิเศษยิ่งกว่าการกลายพันธุ์ที่หาได้ยากยิ่ง ในส่วนลึกของแสงประกายเจิดจ้า มันซ่อนเร้นไว้ด้วยความเป็นไปได้ที่ยังไม่เป็นที่รู้จัก……"
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "ไข่แปรสภาพกะทันหันขนาดยักษ์ส่องประกาย",
+    "description": "PalEgg SpecialMutationPal 05 ไข่ที่ผ่านการเปลี่ยนแปลงที่พิเศษยิ่งกว่าการกลายพันธุ์ที่หาได้ยากยิ่ง ในส่วนลึกของแสงประกายเจิดจ้า มันซ่อนเร้นไว้ด้วยความเป็นไปได้ที่ยังไม่เป็นที่รู้จัก……"
   },
   "PalEgg_Water_01": {
     "localized_name": "ไข่ชุ่มชื้น",
-    "description": "PalEgg Water 01 รู้สึกถึงแรงสั่นที่ใสสะอาด นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Water 01 รู้สึกถึงแรงสั่นที่ใสสะอาด นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Water_02": {
     "localized_name": "ไข่ชุ่มชื้น",
-    "description": "PalEgg Water 02 รู้สึกถึงแรงสั่นที่ใสสะอาด นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Water 02 รู้สึกถึงแรงสั่นที่ใสสะอาด นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Water_03": {
     "localized_name": "ไข่ชุ่มชื้นยักษ์",
-    "description": "PalEgg Water 03 รู้สึกถึงชีพจรอันซื่อบริสุทธิ์ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Water 03 รู้สึกถึงชีพจรอันบริสุทธิ์ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Water_04": {
     "localized_name": "ไข่ชุ่มชื้นยักษ์",
-    "description": "PalEgg Water 04 รู้สึกถึงชีพจรอันซื่อบริสุทธิ์ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Water 04 รู้สึกถึงชีพจรอันบริสุทธิ์ นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_Water_05": {
     "localized_name": "ไข่ชุ่มชื้นมหึมา",
-    "description": "PalEgg Water 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณผ่องแผ้ว ไข่น่าจะใกล้ฟักแล้ว นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg Water 05 รู้สึกถึงแรงกระเพื่อมของดวงวิญญาณผ่องแผ้ว ราวกับสัตว์ประหลาดกำลังจะถือกำเนิดขึ้นมา นำไปวางไว้ที่เครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "ไข่ของ Astralym",
+    "description": "วัตถุรูปทรงไข่ที่ Zenara สร้างขึ้น โดยอิงจากตัวอย่างสิ่งมีชีวิตที่ Astralym ทิ้งไว้ ทายาทแห่งหายนะที่บัดนี้เปล่งประกายแสงอบอุ่น และกำลังเฝ้ารอเวลาที่จะได้กำเนิดใหม่"
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "ไข่มหันตภัย",
-    "description": "PalEgg WorldTree 01 ไข่ลึกลับที่สถิตพลังของพฤกษาโลกเอาไว้ภายในนำไปวางไว้ที่ เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg WorldTree 01 ไข่ลึกลับที่มีพลังงานของพฤกษาโลกสถิตอยู่ภายใน นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "ไข่มหันตภัย",
-    "description": "PalEgg WorldTree 02 ไข่ลึกลับที่สถิตพลังของพฤกษาโลกเอาไว้ภายในนำไปวางไว้ที่ เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg WorldTree 02 ไข่ลึกลับที่มีพลังงานของพฤกษาโลกสถิตอยู่ภายใน นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "ไข่ยักษ์มหันตภัย",
-    "description": "PalEgg WorldTree 03 ไข่ลึกลับที่สถิตพลังของพฤกษาโลกเอาไว้ภายในนำไปวางไว้ที่ เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg WorldTree 03 ไข่ลึกลับที่มีพลังงานของพฤกษาโลกสถิตอยู่ภายใน นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "ไข่ยักษ์มหันตภัย",
-    "description": "PalEgg WorldTree 04 ไข่ลึกลับที่สถิตพลังของพฤกษาโลกเอาไว้ภายในนำไปวางไว้ที่ เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg WorldTree 04 ไข่ลึกลับที่มีพลังงานของพฤกษาโลกสถิตอยู่ภายใน นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "ไข่มหันตภัยมหึมา",
-    "description": "PalEgg WorldTree 05 ไข่ลึกลับที่สถิตพลังของพฤกษาโลกเอาไว้ภายในนำไปวางไว้ที่ เครื่องฟักไข่เพื่อฟักไข่"
+    "description": "PalEgg WorldTree 05 ไข่ลึกลับที่มีพลังงานของพฤกษาโลกสถิตอยู่ภายใน นำไปวางในเครื่องฟักไข่เพื่อฟักไข่กันเถอะ"
   },
   "PalFluid": {
     "localized_name": "น้ำลื่นพาลน้ำ",
@@ -6557,275 +6589,275 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "ปลูกถ่าย: ฮีลลิ่งโค้ช",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ฝีมือขั้นสุด",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ร่างทอง",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: เพลิงนิรันดร์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ผู้บุกรุก",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ตำนาน",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
-    "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ยักษ์สาป",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: เร็วเทพ",
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: เบบี้ซิตเตอร์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: เกราะหนัก",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ร่างไร้มรณะ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: สรีระพิเศษ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ผู้พิทักษ์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ยักษ์สาป",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ยอดนักจำศีล",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ใจสงบนิ่งไม่หวั่นไหว",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: หายาก",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ข้ามนภา",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ผู้ช่วยให้รอด",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
-    "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: เพลิงนิรันดร์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: เครื่องจักรนิรันดร์",
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ราชาเเห่งคลื่น",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ผีดูดเลือด",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: แม่มด",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ดาบศักดิ์สิทธ์สองคม",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: เทพทำลายล้าง",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: มือปีศาจ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: กำแพงศักด์สิทธิ์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: สถานที่เพาะพันธุ์ต้นไม้ศักดิ์สิทธิ์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ก้าวข้ามมิติ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
     "localized_name": "อุปกรณ์ฝังร่างแบบใช้แล้วทิ้ง: ฤาษี",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "ปลูกถ่าย: นิ่งสงบสยบเคลื่อนไหว",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "ปลูกถ่าย: ใจร้อน",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "ปลูกถ่าย: จริงจัง",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "ปลูกถ่าย: ช่างฝีมือ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "ปลูกถ่าย: ยอดฝีมือ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "ปลูกถ่าย: หนังเหนียว",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "ปลูกถ่าย: ร่างบึกบึน",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "ปลูกถ่าย: กายเพชร",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "ปลูกถ่าย: คนใจบุญ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "ปลูกถ่าย: ว่องไว",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "ปลูกถ่าย: ถนัดวิ่ง",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "ปลูกถ่าย: เร็วเทพ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "ปลูกถ่าย: ผู้ไม่หลับไหล",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "ปลูกถ่าย: ออมมือ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "ปลูกถ่าย: หน่วยใช้กำลัง",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "ปลูกถ่าย: กล้าหาญ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "ปลูกถ่าย: ดุร้าย",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "ปลูกถ่าย: เทพมาร",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "ปลูกถ่าย: แรงงานทาส",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "ปลูกถ่าย: กินน้อย",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "ปลูกถ่าย: ไดเอ็ตมาสเตอร์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "ปลูกถ่าย: จอมอดอาหาร",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "ปลูกถ่าย: ความคิดแง่บวก",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "ปลูกถ่าย: บ้างาน",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "ปลูกถ่าย: ใจสงบนิ่งไม่หวั่นไหว",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "ปลูกถ่าย: ประเภทป้องกันความเหนื่อยล้า",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "ปลูกถ่าย: รีโหลดมาสเตอร์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "ปลูกถ่าย: ผู้สูงศักดิ์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "ปลูกถ่าย: สายเลือดอันสูงส่ง",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "ปลูกถ่าย: เรี่ยวแรงไม่หมดสิ้น",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
     "localized_name": "ปลูกถ่าย: เด็กสุขภาพดี",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "ปลูกถ่าย: เครื่องจักรนิรันดร์",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "ปลูกถ่าย: การว่ายน้ำอย่างพลิ้วไหว",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "ปลูกถ่าย: ว่ายน้ำอย่างชำนาญ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "ปลูกถ่าย: ผู้สั่งการบุก",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "ปลูกถ่าย: เสนาธิการประจำป้อม",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "ปลูกถ่าย: หัวหน้าคนตัดไม้",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "ปลูกถ่าย: หัวหน้าเหมือง",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "ปลูกถ่าย: ผู้ปลุกขวัญ",
-    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว ใช้งานที่โต๊ะผ่าตัดพาลเพื่อเลือกพาสซีฟสกิลที่เกี่ยวข้องได้"
+    "description": "ไอเทมปลูกถ่าย ใช้ฝังลงในตัวพาล เพื่อเปลี่ยนสกิลติดตัว เมื่อครอบครองไว้ จะเลือกสกิลติดตัวดังกล่าวได้ที่โต๊ะผ่าตัดพาล"
   },
   "PalRevive": {
     "localized_name": "ยาฟื้นคืนชีพ",
@@ -6840,7 +6872,7 @@
     "description": "อุปกรณ์สำหรับขว้างเพื่อจับพัล สเฟียร์ระดับสูงที่ถูกพัฒนาขึ้นในอารยธรรมโบราณ เพื่อทำให้การอยู่ร่วมกับพัลเป็นจริงอย่างมั่นคง"
   },
   "PalSphere_Ancient_2": {
-    "localized_name": "โซลสเฟียร์โบราณ",
+    "localized_name": "สเฟียร์โบราณ",
     "description": "อุปกรณ์สำหรับขว้างเพื่อจับพาล สเฟียร์ขั้นสุดยอดที่ถูกสร้างขึ้นในฐานะจุดสูงสุดของอารยธรรมโบราณ โดยหลอมรวมพลังของพฤกษาโลกเอาไว้ภายใน"
   },
   "PalSphere_Exotic": {
@@ -6877,15 +6909,15 @@
   },
   "PalSummon": {
     "localized_name": "แผ่นหิน Bellanoir",
-    "description": "แผ่นหินที่มีรูปวาดของBellanoir เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญพาลผู้แข็งแกร่งออกมา"
+    "description": "แผ่นหินที่มีรูปวาดของBellanoir เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญพาลที่แข็งแกร่งออกมา"
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "แผ่นหิน Xenolord",
-    "description": "แผ่นหินที่มีรูปวาดของXenolord เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญXenolord[Lv 65]ผู้แข็งแกร่งมากออกมา"
+    "description": "แผ่นหินที่มีรูปวาดของXenolord เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญXenolord[Lv 65]ที่แข็งแกร่งมากออกมา"
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "แผ่นหิน Xenolord (ขั้นสุดยอด)",
-    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของXenolord เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญXenolord[Lv ??]ผู้แข็งแกร่งจนชวนสิ้นหวังออกมา"
+    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของXenolord เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญXenolord[Lv80]ที่แข็งแกร่งจนชวนสิ้นหวังออกมา"
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "เศษแผ่นหิน Xenolord",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "แผ่นหิน Blazamut Ryu",
-    "description": "แผ่นหินที่มีรูปวาดของKingBahamut Dragon เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญKingBahamut Dragon[Lv 55]ผู้แข็งแกร่งมากออกมา"
+    "description": "แผ่นหินที่มีรูปวาดของKingBahamut Dragon เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญKingBahamut Dragon[Lv 55]ที่แข็งแกร่งมากออกมา"
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "แผ่นหิน Blazamut Ryu (ขั้นสุดยอด)",
-    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของKingBahamut Dragon เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญKingBahamut Dragon[Lv ??]ผู้แข็งแกร่งจนชวนสิ้นหวังออกมา"
+    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของKingBahamut Dragon เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญKingBahamut Dragon[Lv80]ที่แข็งแกร่งจนชวนสิ้นหวังออกมา"
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "เศษแผ่นหิน Blazamut Ryu",
@@ -6913,11 +6945,11 @@
   },
   "PalSummon_LegendDeer": {
     "localized_name": "แผ่นหินของ Hartalis",
-    "description": "แผ่นหินที่มีรูปวาดของHartalis แท่นอัญเชิญเมื่อถวายให้ จะอัญเชิญHartalis[Lv 70]ผู้แข็งแกร่งมากออกมา"
+    "description": "แผ่นหินที่มีรูปวาดของHartalis เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญHartalis[Lv 70]ที่แข็งแกร่งมากออกมา"
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "แผ่นหินของ Hartalis (ขั้นสุดยอด)",
-    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของHartalis แท่นอัญเชิญเมื่อถวายให้ จะอัญเชิญHartalis[Lv ??]ผู้มีพลังมหาศาลออกมาได้"
+    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของHartalis เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญHartalis[Lv80]ที่แข็งแกร่งจนชวนสิ้นหวังออกมา"
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "เศษหินของ Hartalis",
@@ -6929,15 +6961,15 @@
   },
   "PalSummon_NightLady": {
     "localized_name": "แผ่นหิน Bellanoir",
-    "description": "แผ่นหินที่มีรูปวาดของBellanoir เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญBellanoir[Lv 35]ผู้แข็งแกร่งออกมา"
+    "description": "แผ่นหินที่มีรูปวาดของBellanoir เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญBellanoir[Lv 35]ที่แข็งแกร่งออกมา"
   },
   "PalSummon_NightLady_Dark": {
     "localized_name": "แผ่นหิน Bellanoir Libero",
-    "description": "แผ่นหินที่มีรูปวาดของNightLady Dark เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญNightLady Dark[Lv 45]ผู้แข็งแกร่งมากออกมา"
+    "description": "แผ่นหินที่มีรูปวาดของNightLady Dark เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญNightLady Dark[Lv 45]ที่แข็งแกร่งมากออกมา"
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "แผ่นหิน Bellanoir Libero (ขั้นสุดยอด)",
-    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของNightLady Dark เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญNightLady Dark[Lv ??]ผู้แข็งแกร่งจนชวนสิ้นหวังออกมา"
+    "description": "แผ่นหินที่เปี่ยมไปด้วยพลังของNightLady Dark เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญNightLady Dark[Lv80]ที่แข็งแกร่งจนชวนสิ้นหวังออกมา"
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "เศษแผ่นหิน Bellanoir Libero",
@@ -6952,24 +6984,24 @@
     "description": "เศษแผ่นหินที่มีรูปวาดของBellanoir นำมาประกอบกันเป็นแผ่นหิน"
   },
   "PalSummon_YakushimaBoss002": {
-    "localized_name": "Celestial Sigil",
-    "description": "ตราประทับที่มีลวดลายลึกลับวาดไว้ เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญสิ่งที่มีพลังยิ่งใหญ่ออกมาได้"
+    "localized_name": "ตราประทับศักดิ์สิทธิ์",
+    "description": "[อีเวนต์คอลแลบ Terraria] ตราประทับที่มีลวดลายลึกลับวาดไว้ เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญสิ่งที่แข็งแกร่ง Lv 50 ออกมาได้"
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "ตราประทับศักดิ์สิทธิ์ [มาสเตอร์]",
-    "description": "[คอลแลบ Terraria] ตราประทับที่มีลวดลายลึกลับ แท่นอัญเชิญเมื่อถวายให้ จะสามารถอัญเชิญสิ่งมีชีวิตอันทรงพลังในระดับสิ้นหวังออกมาได้"
+    "description": "[อีเวนต์คอลแลบ Terraria] ตราประทับที่มีลวดลายลึกลับ เมื่อถวายให้แท่นอัญเชิญ จะอัญเชิญสิ่งมีชีวิตที่แข็งแกร่งจนชวนสิ้นหวัง Lv 80 ออกมาได้"
   },
   "PalUpgradeStone": {
     "localized_name": "โซลของพาลขนาดเล็ก",
-    "description": "ดวงวิญญาณที่เหลืออยู่ของพาลขนาดเล็ก เมื่อถวายให้รูปปั้นหินแห่งพลัง จะดึงศักยภาพที่แฝงอยู่ออกมา"
+    "description": "ดวงวิญญาณที่เหลืออยู่ของพาลขนาดเล็ก เมื่อถวายให้รูปปั้นหินแห่งพลังจะดึงศักยภาพที่แฝงอยู่ออกมา"
   },
   "PalUpgradeStone2": {
     "localized_name": "โซลของพาลขนาดกลาง",
-    "description": "ดวงวิญญาณที่เหลืออยู่ของพาล เมื่อถวายให้รูปปั้นหินแห่งพลัง จะดึงศักยภาพที่แฝงอยู่ออกมา"
+    "description": "ดวงวิญญาณที่เหลืออยู่ของพาล เมื่อถวายให้รูปปั้นหินแห่งพลังจะดึงศักยภาพที่แฝงอยู่ออกมา"
   },
   "PalUpgradeStone3": {
     "localized_name": "โซลของพาลขนาดใหญ่",
-    "description": "ดวงวิญญาณที่เหลืออยู่ของพาลขนาดใหญ่ เมื่อถวายให้รูปปั้นหินแห่งพลัง จะดึงศักยภาพที่แฝงอยู่ออกมา"
+    "description": "ดวงวิญญาณที่เหลืออยู่ของพาลขนาดใหญ่ เมื่อถวายให้รูปปั้นหินแห่งพลังจะดึงศักยภาพที่แฝงอยู่ออกมา"
   },
   "PalUpgradeStone4": {
     "localized_name": "โซลของพาลผู้เป็นเลิศ",
@@ -7013,7 +7045,7 @@
   },
   "Plastic": {
     "localized_name": "พลาสตีล",
-    "description": "วัสดุที่เป็นผลผลิตจากโลหะและน้ำมันดิบ ใช้ทำเตาไฟฟ้าได้"
+    "description": "วัสดุพิเศษที่เป็นผลผลิตจากโลหะและน้ำมันดิบ สร้างได้ที่เตาไฟฟ้า"
   },
   "PlasticArmor": {
     "localized_name": "ชุดเกราะพลาสตีล",
@@ -7119,9 +7151,45 @@
     "localized_name": "ตราแห่งผู้ชนะ",
     "description": "ตราแห่งเกียรติยศที่มีไว้สำหรับผู้ชนะเท่านั้น ผู้ครอบครองคือผู้ที่พิสูจน์ความเหนือชั้นในสนามรบ"
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "ชุดสวมบทบาท Marcus",
+    "description": "เซ็ตชุดสวมบทบาท Marcus"
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "ชุดสวมบทบาท Axel",
+    "description": "เซ็ตชุดสวมบทบาท Axel"
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "ชุดสวมบทบาท Lily",
+    "description": "เซ็ตชุดสวมบทบาท Lily"
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "ชุดสวมบทบาท Zoe",
+    "description": "เซ็ตชุดสวมบทบาท Zoe"
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "เกราะเเฟนซี Depresso",
     "description": "ลำตัวชุดแฟนซีที่จำลองแบบ Depresso"
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "ชุดสวมบทบาท Saya",
+    "description": "เซ็ตชุดสวมบทบาท Saya"
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "ชุดสวมบทบาท Victor",
+    "description": "เซ็ตชุดสวมบทบาท Victor"
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "ชุดสวมบทบาท Auri",
+    "description": "เซ็ตชุดสวมบทบาท Auri"
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "ชุดสวมบทบาท Bjorn",
+    "description": "เซ็ตชุดสวมบทบาท Bjorn"
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "ชุดสวมบทบาท Zenara",
+    "description": "เซ็ตชุดสวมบทบาท Zenara ผู้ที่ครอบครองไอเทมนี้มีอยู่น้อยยิ่ง"
   },
   "PoisonMushroom": {
     "localized_name": "เห็ดพิศวง",
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "หุ่นจำลอง Lifmunk",
-    "description": "รูปปั้นพาลปริศนาที่พบได้ทั่วเกาะพาลพากอส ด้วยการนำไปถวายให้รูปปั้นตัวหนึ่งจะเสริมพลังผู้เล่นได้"
+    "description": "รูปปั้นพาลปริศนาที่พบได้ทั่วเกาะพาลพากอส เมื่อนำไปถวายให้รูปปั้นตัวหนึ่งจะเสริมพลังผู้เล่นได้"
   },
   "Relic_01": {
     "localized_name": "รูปปั้น Lamball",
@@ -7325,7 +7393,7 @@
   },
   "SFArmor": {
     "localized_name": "ชุดเกราะเฮ็กโซไลต์",
-    "description": "หมวกเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
+    "description": "ชุดเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
   },
   "SFArmorCold": {
     "localized_name": "ชุดเกราะเฮ็กโซไลต์กันหนาว",
@@ -7389,19 +7457,19 @@
   },
   "SFArmor_2": {
     "localized_name": "ชุดเกราะเฮ็กโซไลต์",
-    "description": "หมวกเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
+    "description": "ชุดเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
   },
   "SFArmor_3": {
     "localized_name": "ชุดเกราะเฮ็กโซไลต์",
-    "description": "หมวกเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
+    "description": "ชุดเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
   },
   "SFArmor_4": {
     "localized_name": "ชุดเกราะเฮ็กโซไลต์",
-    "description": "หมวกเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
+    "description": "ชุดเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
   },
   "SFArmor_5": {
     "localized_name": "ชุดเกราะเฮ็กโซไลต์",
-    "description": "หมวกเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
+    "description": "ชุดเกราะที่ทำจากเฮ็กโซไลต์ พลังป้องกันและความทนทานสูงยิ่งนัก"
   },
   "SFArrow": {
     "localized_name": "ลูกศรเหนือระดับ",
@@ -7532,8 +7600,8 @@
     "description": "โล่มหัศจรรย์ที่เกิดจากเทคโนโลยีพาลเดียม หากไม่โดนโจมตีเป็นระยะเวลาหนึ่ง จะซ่อมแซมตนเอง สร้างไอเทมที่มีคุณภาพสูงได้สำเร็จ เป็นผลจากการทดลองหลายครั้ง"
   },
   "Shield_07": {
-    "localized_name": "โล่เครื่องยนต์",
-    "description": "โล่มหัศจรรย์ที่เกิดจากเทคโนโลยีพาลเดียม หากไม่โดนโจมตีเป็นระยะเวลาหนึ่ง จะซ่อมแซมตนเอง ถือกันว่าการแสดงเช่นนี้เป็นไปไม่ได้ที่จะเลียนแบบได้ในยุคปัจจุบัน"
+    "localized_name": "โล่โบราณ",
+    "description": "โล่ที่เกิดจากเทคโนโลยีโบราณที่หายสาบสูญไป หากไม่โดนโจมตีเป็นระยะเวลาหนึ่ง จะซ่อมแซมตนเอง ถือกันว่าประสิทธิภาพของมันนั้น เป็นไปไม่ได้ที่จะเลียนแบบได้ในยุคปัจจุบัน"
   },
   "Shield_SF": {
     "localized_name": "โล่เหนือระดับ",
@@ -7932,7 +8000,7 @@
     "description": "ใช้กับพาลเพื่อสอนสกิล WaterGun"
   },
   "SkillCard_WindBurst": {
-    "localized_name": "สกิลฟรุตธาตุหญ้า ：วายุสลาตัน",
+    "localized_name": "สกิลฟรุตธาตุหญ้า: วายุสลาตัน",
     "description": "เมื่อใช้งานกับพาล จะสามารถทำให้พาลเรียนรู้ WindBurstได้"
   },
   "SkillCard_WindCutter": {
@@ -8017,7 +8085,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "อานของ Tetroise",
-    "description": "เมื่อมีในครอบครองแล้ว จะสามารถขึ้นขี่บนTetroise ได้"
+    "description": "เมื่อมีในครอบครองแล้ว จะสามารถขึ้นขี่บนTetroiseได้"
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "อานของ Tetroise Primo",
@@ -8404,7 +8472,7 @@
     "description": "ไอเทมสำหรับขี่ SkyDragon Grass"
   },
   "SkillUnlock_SnowTigerBeastman": {
-    "localized_name": "อานของ Bastigor",
+    "localized_name": "ค้อนของ Bastigor",
     "description": "ไอเทมสำหรับขี่ Bastigor"
   },
   "SkillUnlock_SumoDog": {
@@ -8608,7 +8676,7 @@
     "description": "-"
   },
   "SkyIslandOre": {
-    "localized_name": "แสงโซลาร์",
+    "localized_name": "แร่โซลไลต์",
     "description": "หินแร่ที่พบได้เฉพาะในดินแดนแห่งแสงสุริยันเท่านั้น หินต้นกำเนิดที่มีความหนาแน่นสูง แฝงไปด้วยลวดลายและประกายแสงอันลึกลับ"
   },
   "SkyLightBullet": {
@@ -8641,7 +8709,7 @@
   },
   "SkySubmachineGun": {
     "localized_name": "ปืนกลมือ",
-    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ แรงยิงและพลังทะลุทะลวงสูง ทำให้ยิงระยะไกลได้แม่นยำขึ้น"
+    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ ตัวแม็กกาซีนและกระสุนปืนได้รับการปรับปรุงใหม่ ส่งผลให้มีพลังในการกดดันศัตรูที่ยอดเยี่ยมขึ้น"
   },
   "SkySubmachineGunBullet": {
     "localized_name": "ลูกกระสุนปืนกลมือสำหรับการต่อสู้",
@@ -8649,19 +8717,19 @@
   },
   "SkySubmachineGun_2": {
     "localized_name": "ปืนกลมือ",
-    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ แรงยิงและพลังทะลุทะลวงสูง ทำให้ยิงระยะไกลได้แม่นยำขึ้น"
+    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ ตัวแม็กกาซีนและกระสุนปืนได้รับการปรับปรุงใหม่ ส่งผลให้มีพลังในการกดดันศัตรูที่ยอดเยี่ยมขึ้น"
   },
   "SkySubmachineGun_3": {
     "localized_name": "ปืนกลมือ",
-    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ แรงยิงและพลังทะลุทะลวงสูง ทำให้ยิงระยะไกลได้แม่นยำขึ้น"
+    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ ตัวแม็กกาซีนและกระสุนปืนได้รับการปรับปรุงใหม่ ส่งผลให้มีพลังในการกดดันศัตรูที่ยอดเยี่ยมขึ้น"
   },
   "SkySubmachineGun_4": {
     "localized_name": "ปืนกลมือ",
-    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ แรงยิงและพลังทะลุทะลวงสูง ทำให้ยิงระยะไกลได้แม่นยำขึ้น"
+    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ ตัวแม็กกาซีนและกระสุนปืนได้รับการปรับปรุงใหม่ ส่งผลให้มีพลังในการกดดันศัตรูที่ยอดเยี่ยมขึ้น"
   },
   "SkySubmachineGun_5": {
     "localized_name": "ปืนกลมือ",
-    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ แรงยิงและพลังทะลุทะลวงสูง ทำให้ยิงระยะไกลได้แม่นยำขึ้น"
+    "description": "ปืนกลสำรองที่ทำจาก แท่งโลหะที่หลอมจากแร่โซลไลต์ ตัวแม็กกาซีนและกระสุนปืนได้รับการปรับปรุงใหม่ ส่งผลให้มีพลังในการกดดันศัตรูที่ยอดเยี่ยมขึ้น"
   },
   "SkyislandIngot": {
     "localized_name": "โลหะหลอมแท่ง Solite",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "ไม้",
-    "description": "ใช้เป็นวัสดุสร้างไอเทมหรือสิ่งปลูกสร้าง ส่วนมากได้จากการตัดไม้"
+    "description": "ใช้เป็นวัสดุสร้างไอเทมหรือสิ่งปลูกสร้าง ส่วนมากได้จากการตัดต้นไม้ ใช้เครื่องป่นเพื่อย่อยเป็นเส้นใย"
   },
   "Wood_Ancient": {
     "localized_name": "เปลือกไม้สมัยโบราณ",
@@ -9173,7 +9241,7 @@
   },
   "WorldTreeIngot": {
     "localized_name": "ก้อนโลหะพาลไซต์",
-    "description": "โลหะผสมขั้นสุดยอดหลอมแสงโซลาร์และพาลไซต์ รวมพลังเทคโนโลยีโบราณกับพลังของพฤกษาโลก เป็นวัสดุหายากมาก ใช้ทำอุปกรณ์และสิ่งก่อสร้างระดับสูง"
+    "description": "โลหะผสมขั้นสุดยอดหลอมแร่โซลไลต์และพาลไซต์ รวมพลังเทคโนโลยีโบราณกับพลังของพฤกษาโลก เป็นวัสดุหายากมาก ใช้ทำอุปกรณ์และสิ่งก่อสร้างระดับสูง"
   },
   "WorldTreeOre": {
     "localized_name": "พาลไซต์",
@@ -9204,23 +9272,23 @@
     "description": "อาหารที่ทำจากเส้นผัดกับเนื้อและผัก รสชาติเข้มข้น เข้ากับเนื้อชิ้นหนา ๆ เมื่อกินแล้วCOMMON_STATUS_RANGE_Attack +20% ไประยะหนึ่ง"
   },
   "YakushimaArmor001": {
-    "localized_name": "Hallowed Plate Mail",
+    "localized_name": "ชุดเกราะเหล็กศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] เกราะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ ช่วยลดความเสียหายที่ได้รับจากมอนสเตอร์ [คอลแลบ Terraria]"
   },
   "YakushimaArmor001_2": {
-    "localized_name": "Hallowed Plate Mail",
+    "localized_name": "ชุดเกราะเหล็กศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] เกราะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ ช่วยลดความเสียหายที่ได้รับจากมอนสเตอร์ [คอลแลบ Terraria]"
   },
   "YakushimaArmor001_3": {
-    "localized_name": "Hallowed Plate Mail",
+    "localized_name": "ชุดเกราะเหล็กศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] เกราะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ ช่วยลดความเสียหายที่ได้รับจากมอนสเตอร์ [คอลแลบ Terraria]"
   },
   "YakushimaArmor001_4": {
-    "localized_name": "Hallowed Plate Mail",
+    "localized_name": "ชุดเกราะเหล็กศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] เกราะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ ช่วยลดความเสียหายที่ได้รับจากมอนสเตอร์ [คอลแลบ Terraria]"
   },
   "YakushimaArmor001_5": {
-    "localized_name": "Hallowed Plate Mail",
+    "localized_name": "ชุดเกราะเหล็กศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] เกราะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ ช่วยลดความเสียหายที่ได้รับจากมอนสเตอร์ [คอลแลบ Terraria]"
   },
   "YakushimaBlade": {
@@ -9228,23 +9296,23 @@
     "description": "[คอลแลบ Terraria] ตำนานเล่าว่า ดาบเล่มนี้เป็นดาบที่Croajiroนำกลับมาจากดินแดนอันไกลโพ้น แต่ไม่รู้ว่านำกลับมาทำไม... เมื่อเหวี่ยงอาวุธ จะปล่อยลูกแมวเด้งดึ๋งออกไปโจมตีศัตรู"
   },
   "YakushimaBlade002": {
-    "localized_name": "Terra Blade",
+    "localized_name": "ดาบปฐพี",
     "description": "[คอลแลบ Terraria] ดาบประหลาดที่ปล่อยคลื่นกระแทกสีเขียวมรกตออกมาจากตัวดาบเมื่อฟาดฟัน แม้จะเป็นอาวุธประชิด แต่ก็สามารถโจมตีศัตรูที่อยู่ระยะไกลได้"
   },
   "YakushimaBlade002_2": {
-    "localized_name": "Terra Blade",
+    "localized_name": "ดาบปฐพี",
     "description": "[คอลแลบ Terraria] ดาบประหลาดที่ปล่อยคลื่นกระแทกสีเขียวมรกตออกมาจากตัวดาบเมื่อฟาดฟัน แม้จะเป็นอาวุธประชิด แต่ก็สามารถโจมตีศัตรูที่อยู่ระยะไกลได้"
   },
   "YakushimaBlade002_3": {
-    "localized_name": "Terra Blade",
+    "localized_name": "ดาบปฐพี",
     "description": "[คอลแลบ Terraria] ดาบประหลาดที่ปล่อยคลื่นกระแทกสีเขียวมรกตออกมาจากตัวดาบเมื่อฟาดฟัน แม้จะเป็นอาวุธประชิด แต่ก็สามารถโจมตีศัตรูที่อยู่ระยะไกลได้"
   },
   "YakushimaBlade002_4": {
-    "localized_name": "Terra Blade",
+    "localized_name": "ดาบปฐพี",
     "description": "[คอลแลบ Terraria] ดาบประหลาดที่ปล่อยคลื่นกระแทกสีเขียวมรกตออกมาจากตัวดาบเมื่อฟาดฟัน แม้จะเป็นอาวุธประชิด แต่ก็สามารถโจมตีศัตรูที่อยู่ระยะไกลได้"
   },
   "YakushimaBlade002_5": {
-    "localized_name": "Terra Blade",
+    "localized_name": "ดาบปฐพี",
     "description": "[คอลแลบ Terraria] ดาบประหลาดที่ปล่อยคลื่นกระแทกสีเขียวมรกตออกมาจากตัวดาบเมื่อฟาดฟัน แม้จะเป็นอาวุธประชิด แต่ก็สามารถโจมตีศัตรูที่อยู่ระยะไกลได้"
   },
   "YakushimaBlade003": {
@@ -9312,83 +9380,83 @@
     "description": "[คอลแลบ Terraria] ปืนขนาดใหญ่ที่ใช้พลังงานลึกลับ มีโอกาส 66% ที่จะไม่ใช้กระสุน และหลังจากช่วงเวลาหนึ่งจะยิงมิสไซล์ที่ติดตามศัตรูและระเบิด"
   },
   "YakushimaHeadEquip001": {
-    "localized_name": "Hallowed Mask",
-    "description": "[คอลแลบ Terraria] อุปกรณ์ป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,Terra Blade,Legendary Meowmere"
+    "localized_name": "หน้ากากศักดิ์สิทธิ์",
+    "description": "[อีเวนต์คอลแลบ Terraria] เครื่องป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,ดาบปฐพี,Legendary Meowmere"
   },
   "YakushimaHeadEquip001_2": {
-    "localized_name": "Hallowed Mask",
-    "description": "[คอลแลบ Terraria] อุปกรณ์ป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,Terra Blade,Legendary Meowmere"
+    "localized_name": "หน้ากากศักดิ์สิทธิ์",
+    "description": "[อีเวนต์คอลแลบ Terraria] เครื่องป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,ดาบปฐพี,Legendary Meowmere"
   },
   "YakushimaHeadEquip001_3": {
-    "localized_name": "Hallowed Mask",
-    "description": "[คอลแลบ Terraria] อุปกรณ์ป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,Terra Blade,Legendary Meowmere"
+    "localized_name": "หน้ากากศักดิ์สิทธิ์",
+    "description": "[อีเวนต์คอลแลบ Terraria] เครื่องป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,ดาบปฐพี,Legendary Meowmere"
   },
   "YakushimaHeadEquip001_4": {
-    "localized_name": "Hallowed Mask",
-    "description": "[คอลแลบ Terraria] อุปกรณ์ป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,Terra Blade,Legendary Meowmere"
+    "localized_name": "หน้ากากศักดิ์สิทธิ์",
+    "description": "[อีเวนต์คอลแลบ Terraria] เครื่องป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,ดาบปฐพี,Legendary Meowmere"
   },
   "YakushimaHeadEquip001_5": {
-    "localized_name": "Hallowed Mask",
-    "description": "[คอลแลบ Terraria] อุปกรณ์ป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,Terra Blade,Legendary Meowmere"
+    "localized_name": "หน้ากากศักดิ์สิทธิ์",
+    "description": "[อีเวนต์คอลแลบ Terraria] เครื่องป้องกันศีรษะที่ทำจากHallowed Bar ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของเหมียวแมร์,Excalibur,ดาบปฐพี,Legendary Meowmere"
   },
   "YakushimaHeadEquip002": {
-    "localized_name": "Hallowed Headgear",
+    "localized_name": "ที่คาดศีรษะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Nightglow"
   },
   "YakushimaHeadEquip002_2": {
-    "localized_name": "Hallowed Headgear",
+    "localized_name": "ที่คาดศีรษะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Nightglow"
   },
   "YakushimaHeadEquip002_3": {
-    "localized_name": "Hallowed Headgear",
+    "localized_name": "ที่คาดศีรษะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Nightglow"
   },
   "YakushimaHeadEquip002_4": {
-    "localized_name": "Hallowed Headgear",
+    "localized_name": "ที่คาดศีรษะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Nightglow"
   },
   "YakushimaHeadEquip002_5": {
-    "localized_name": "Hallowed Headgear",
+    "localized_name": "ที่คาดศีรษะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Nightglow"
   },
   "YakushimaHeadEquip003": {
-    "localized_name": "Hallowed Helmet",
+    "localized_name": "หมวกเกราะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Vortex Beater"
   },
   "YakushimaHeadEquip003_2": {
-    "localized_name": "Hallowed Helmet",
+    "localized_name": "หมวกเกราะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Vortex Beater"
   },
   "YakushimaHeadEquip003_3": {
-    "localized_name": "Hallowed Helmet",
+    "localized_name": "หมวกเกราะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Vortex Beater"
   },
   "YakushimaHeadEquip003_4": {
-    "localized_name": "Hallowed Helmet",
+    "localized_name": "หมวกเกราะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Vortex Beater"
   },
   "YakushimaHeadEquip003_5": {
-    "localized_name": "Hallowed Helmet",
+    "localized_name": "หมวกเกราะศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Vortex Beater"
   },
   "YakushimaHeadEquip004": {
-    "localized_name": "Hallowed Hood",
+    "localized_name": "ฮู้ดศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Terraprisma"
   },
   "YakushimaHeadEquip004_2": {
-    "localized_name": "Hallowed Hood",
+    "localized_name": "ฮู้ดศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Terraprisma"
   },
   "YakushimaHeadEquip004_3": {
-    "localized_name": "Hallowed Hood",
+    "localized_name": "ฮู้ดศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Terraprisma"
   },
   "YakushimaHeadEquip004_4": {
-    "localized_name": "Hallowed Hood",
+    "localized_name": "ฮู้ดศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Terraprisma"
   },
   "YakushimaHeadEquip004_5": {
-    "localized_name": "Hallowed Hood",
+    "localized_name": "ฮู้ดศักดิ์สิทธิ์",
     "description": "[คอลแลบ Terraria] Hallowed Barอุปกรณ์ป้องกันศีรษะที่ทำจาก ห่อหุ้มด้วยพลังศักดิ์สิทธิ์ เสริมความรุนแรงของการโจมตีของ Terraprisma"
   },
   "YakushimaHeadEquip005": {

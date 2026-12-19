@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "Warsect Terra's Belt",
-    "description": "An accessory that greatly raises Defense and Health."
+    "description": "An accessory that greatly raises Defense and Max Health."
   },
   "Accessory_DarkResist_1": {
     "localized_name": "Ring of Dark Resistance",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Explosion-Resistant Undershirt",
-    "description": "A lightweight yet durable undergarment made from special fibers. It nullifies damage from explosions."
+    "description": "An undershirt made from UniqueMaterial Mothman. Its built-in mechanism cancels out the impact of nearby explosions, nullifying explosion damage to both the wearer and the Pal fighting alongside you."
   },
   "Accessory_FireResist_1": {
     "localized_name": "Ring of Fire Resistance",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "Vanguard Charm",
-    "description": "An accessory that greatly raises Heat and Cold Resistance. It also significantly increases Health."
+    "description": "An accessory that greatly raises Heat and Cold Resistance. It also significantly increases Max Health."
   },
   "Accessory_HCMW_1": {
     "localized_name": "Wandering Merchant Charm",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "Life Pendant",
-    "description": "An accessory that raises Health."
+    "description": "An accessory that raises Max Health."
   },
   "Accessory_HP_2": {
     "localized_name": "Life Pendant",
-    "description": "An accessory that raises Health."
+    "description": "An accessory that raises Max Health."
   },
   "Accessory_HP_3": {
     "localized_name": "Life Pendant",
-    "description": "An accessory that raises Health."
+    "description": "An accessory that raises Max Health."
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "Multiclimate Undershirt",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "Pal Tamer's Glasses",
-    "description": "Eyewear for Pal Tamers. The wearer's attacks will not reduce the target's Health below 1. Reveals hidden Pal potentials."
+    "description": "Eyewear for Pal Tamers. The wearer's attacks will not reduce the target's Health below 1. Reveals Pals' hidden potential."
   },
   "Accessory_Nonkilling": {
     "localized_name": "Ring of Mercy",
@@ -301,7 +301,7 @@
   },
   "Accessory_TalentChecker": {
     "localized_name": "Ability Glasses",
-    "description": "Glasses used to discern hidden Pal potentials. Displays Health, Attack and Defense stats on a scale of 0 to 100."
+    "description": "Glasses used to discern Pals' hidden potential. Displays Health, Attack and Defense potential on a scale of 0 to 100."
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "Ring of Electric Resistance",
@@ -372,43 +372,43 @@
     "description": "Ancient armor forged from Soralite Ingot. Crafted with the essence of a lost civilization, it boasts overwhelming defensive power and is capable of withstanding cataclysmic threats."
   },
   "AncientArmorCold": {
-    "localized_name": "Cold-Resistant Ancient Armor",
+    "localized_name": "Cold Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its cold resistance has been further enhanced using ancient technology, allowing the wearer to maintain their strength even in extreme cold regions."
   },
   "AncientArmorCold_2": {
-    "localized_name": "Cold-Resistant Ancient Armor",
+    "localized_name": "Cold Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its cold resistance has been further enhanced using ancient technology, allowing the wearer to maintain their strength even in extreme cold regions."
   },
   "AncientArmorCold_3": {
-    "localized_name": "Cold-Resistant Ancient Armor",
+    "localized_name": "Cold Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its cold resistance has been further enhanced using ancient technology, allowing the wearer to maintain their strength even in extreme cold regions."
   },
   "AncientArmorCold_4": {
-    "localized_name": "Cold-Resistant Ancient Armor",
+    "localized_name": "Cold Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its cold resistance has been further enhanced using ancient technology, allowing the wearer to maintain their strength even in extreme cold regions."
   },
   "AncientArmorCold_5": {
-    "localized_name": "Cold-Resistant Ancient Armor",
+    "localized_name": "Cold Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its cold resistance has been further enhanced using ancient technology, allowing the wearer to maintain their strength even in extreme cold regions."
   },
   "AncientArmorHeat": {
-    "localized_name": "Heat-Resistant Ancient Armor",
+    "localized_name": "Heat Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its heat resistance has been further enhanced using ancient technology, allowing it to endure scorching environments"
   },
   "AncientArmorHeat_2": {
-    "localized_name": "Heat-Resistant Ancient Armor",
+    "localized_name": "Heat Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its heat resistance has been further enhanced using ancient technology, allowing it to endure scorching environments"
   },
   "AncientArmorHeat_3": {
-    "localized_name": "Heat-Resistant Ancient Armor",
+    "localized_name": "Heat Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its heat resistance has been further enhanced using ancient technology, allowing it to endure scorching environments"
   },
   "AncientArmorHeat_4": {
-    "localized_name": "Heat-Resistant Ancient Armor",
+    "localized_name": "Heat Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its heat resistance has been further enhanced using ancient technology, allowing it to endure scorching environments"
   },
   "AncientArmorHeat_5": {
-    "localized_name": "Heat-Resistant Ancient Armor",
+    "localized_name": "Heat Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its heat resistance has been further enhanced using ancient technology, allowing it to endure scorching environments"
   },
   "AncientArmorWeight": {
@@ -812,7 +812,7 @@
     "description": "When in inventory, unlocks recipe for Accessory HeatFire 1 (Epic). Can be crafted at Factory Hard 02."
   },
   "Blueprint_Accessory_HeatResist_1_2": {
-    "localized_name": "Heat-Resistant Undershirt Schematic",
+    "localized_name": "Heat Resistant Undershirt Schematic",
     "description": "When in inventory, unlocks recipe for Accessory HeatResist 1 (Rare). Can be crafted at Factory Hard 01."
   },
   "Blueprint_Accessory_IceResist_1_2": {
@@ -912,35 +912,35 @@
     "description": "When in inventory, unlocks recipe for Accessory defense 1 (Rare). Can be crafted at Factory Hard 01."
   },
   "Blueprint_AncientArmorCold_2": {
-    "localized_name": "Cold-Resistant Ancient Armor Schematic 1",
+    "localized_name": "Cold Resistant Ancient Armor Schematic 1",
     "description": "When in inventory, unlocks recipe for AncientArmorCold 2 (Uncommon). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorCold_3": {
-    "localized_name": "Cold-Resistant Ancient Armor Schematic 2",
+    "localized_name": "Cold Resistant Ancient Armor Schematic 2",
     "description": "When in inventory, unlocks recipe for AncientArmorCold 3 (Rare). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorCold_4": {
-    "localized_name": "Cold-Resistant Ancient Armor Schematic 3",
+    "localized_name": "Cold Resistant Ancient Armor Schematic 3",
     "description": "When in inventory, unlocks recipe for AncientArmorCold 4 (Epic). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorCold_5": {
-    "localized_name": "Cold-Resistant Ancient Armor Schematic 4",
+    "localized_name": "Cold Resistant Ancient Armor Schematic 4",
     "description": "When in inventory, unlocks recipe for AncientArmorCold 5 (Legendary). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorHeat_2": {
-    "localized_name": "Heat-Resistant Ancient Armor Schematic 1",
+    "localized_name": "Heat Resistant Ancient Armor Schematic 1",
     "description": "When in inventory, unlocks recipe for AncientArmorHeat 2 (Uncommon). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorHeat_3": {
-    "localized_name": "Heat-Resistant Ancient Armor Schematic 2",
+    "localized_name": "Heat Resistant Ancient Armor Schematic 2",
     "description": "When in inventory, unlocks recipe for AncientArmorHeat 3 (Rare). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorHeat_4": {
-    "localized_name": "Heat-Resistant Ancient Armor Schematic 3",
+    "localized_name": "Heat Resistant Ancient Armor Schematic 3",
     "description": "When in inventory, unlocks recipe for AncientArmorHeat 4 (Epic). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorHeat_5": {
-    "localized_name": "Heat-Resistant Ancient Armor Schematic 4",
+    "localized_name": "Heat Resistant Ancient Armor Schematic 4",
     "description": "When in inventory, unlocks recipe for AncientArmorHeat 5 (Legendary). Can be crafted at Ancient Workbench."
   },
   "Blueprint_AncientArmorWeight_2": {
@@ -1435,6 +1435,10 @@
     "localized_name": "Feathered Hair Band Schematic 4",
     "description": "When in inventory, unlocks recipe for FurHelmet 5 (Legendary). Can be crafted at Primitive Workbench."
   },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Astralym Egg Model Schematics",
+    "description": "When in inventory or stored in a base, allows you to build <MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>."
+  },
   "Blueprint_GatlingGun_2": {
     "localized_name": "Gatling Gun Schematic 1",
     "description": "When in inventory, unlocks recipe for Gatling Gun (Uncommon). Can be crafted at WeaponFactory Dirty 03."
@@ -1664,19 +1668,19 @@
     "description": "When possessed, the recipe for |Head008 5 (Legendary)| becomes available. It can be crafted at the |Primitive Workbench|."
   },
   "Blueprint_Head009_1": {
-    "localized_name": "Exploration Cap Schematic 1",
+    "localized_name": "Explorer Cap Schematic 1",
     "description": "When in inventory, unlocks recipe for Head009 2 (Common). Can be crafted at Primitive Workbench."
   },
   "Blueprint_Head009_2": {
-    "localized_name": "Exploration Cap Schematic 2",
+    "localized_name": "Explorer Cap Schematic 2",
     "description": "When in inventory, unlocks recipe for Head009 2 (Uncommon). Can be crafted at Primitive Workbench."
   },
   "Blueprint_Head009_3": {
-    "localized_name": "Exploration Cap Schematic 3",
+    "localized_name": "Explorer Cap Schematic 3",
     "description": "When in inventory, unlocks recipe for Head009 3 (Rare). Can be crafted at Primitive Workbench."
   },
   "Blueprint_Head009_4": {
-    "localized_name": "Exploration Cap Schematic 4",
+    "localized_name": "Explorer Cap Schematic 4",
     "description": "When in inventory, unlocks recipe for Head009 4 (Epic). Can be crafted at Primitive Workbench."
   },
   "Blueprint_Head009_5": {
@@ -3101,411 +3105,411 @@
   },
   "BossDefeatReward_AmaterasuWolf_Dark": {
     "localized_name": "Kitsun Noct Bounty Token",
-    "description": "Proof of defeating [Kitsun Noct, Guardian of the Dark Flame]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Kitsun Noct, Guardian of the Dark Flame]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Anubis": {
     "localized_name": "Anubis Bounty Token",
-    "description": "Proof of defeating [Anubis, Guardian of the Dark Sun]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Anubis, Guardian of the Dark Sun]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BadCatgirl": {
     "localized_name": "Nyafia Bounty Token",
-    "description": "Proof of defeating [Nyafia, Night Shade Hunter]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Nyafia, Night Shade Hunter]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BerryGoat_Dark": {
     "localized_name": "Caprity Noct Bounty Token",
-    "description": "Proof of defeating [Caprity Noct Tainted Farm]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Caprity Noct, Tainted Farm]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BlackMetalDragon": {
     "localized_name": "Astegon Bounty Token",
-    "description": "Proof of defeating [Astegon, Draconic Monarch of Steel]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Astegon, Draconic Monarch of Steel]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BlackPuppy": {
     "localized_name": "Smokie Bounty Token",
-    "description": "Proof of defeating [Smokie, Jet-Black Little Hero]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Smokie, Jet-Black Little Hero]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BlueDragon": {
     "localized_name": "Azurobe Bounty Token",
-    "description": "Proof of defeating [Azurobe, Lady of the Lake]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Azurobe, Lady of the Lake]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BlueThunderHorse": {
     "localized_name": "Azurmane Bounty Token",
-    "description": "Proof of defeating [Azurmane, Blue Lightning Steed]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Azurmane, Blue Lightning Steed]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BlueberryFairy": {
     "localized_name": "Prunelia Bounty Token",
-    "description": "Proof of defeating [Prunelia, Indigo Handmaiden]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Prunelia, Indigo Handmaiden]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_BossRush": {
     "localized_name": "Modified Pal's Contaminated Core",
-    "description": "Proof of defeating Highly Modified Pals. One of the keys used to remove the barrier of the sealed chamber located in the deepest part of the World Tree."
+    "description": "Proof of defeating Highly Modified Pals. One of the keys used to remove the barrier of the Sealed Sanctum located in the deepest part of the World Tree."
   },
   "BossDefeatReward_CactusDoll": {
     "localized_name": "Needoll Bounty Token",
-    "description": "Proof of defeating [Needoll, Prickly Welcome]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Needoll, Prickly Welcome]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_CaptainPenguin": {
     "localized_name": "Penking Bounty Token",
-    "description": "Proof of defeating Penking, Pioneer of the Frozen Sea]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Penking, Pioneer of the Frozen Sea]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_CatMage": {
     "localized_name": "Katress Bounty Token",
-    "description": "Proof of defeating [Katress, Phantasmal Feline]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Katress, Phantasmal Feline]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_CatVampire": {
     "localized_name": "Felbat Bounty Token",
-    "description": "Proof of defeating [Felbat, Gloom-shrouded Bloodsucker]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Felbat, Gloom-Shrouded Bloodsucker]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_CubeTurtle": {
     "localized_name": "Tetroise Bounty Token",
-    "description": "Proof of defeating [Tetroise, Sandsea Monolith]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Tetroise, Sandsea Monolith]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_CubeTurtle_Neutral": {
     "localized_name": "Tetroise Primo Bounty Token",
-    "description": "Proof of defeating [Tetroise Primo, Sandsea Wardenstone]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Tetroise Primo, Sandsea Wardenstone]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_DarkScorpion": {
     "localized_name": "Menasting Bounty Token",
-    "description": "Proof of defeating [Menasting, Unstoppable Stinger]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Menasting, Unstoppable Stinger]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_DarkScorpion_Ground": {
     "localized_name": "Menasting Terra Bounty Token",
-    "description": "Proof of defeating [Menasting Terra, Gold-Piercing Spear]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Menasting Terra, Gold-Piercing Spear]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_DomeArmorDragon": {
     "localized_name": "Aegidron Bounty Token",
-    "description": "Proof of defeating [Aegidron, Guardian of Luminous Trails]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Aegidron, Guardian of Luminous Trails]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_ElecLizard": {
     "localized_name": "Slowatt Bounty Token",
-    "description": "Proof of defeating [Slowatt, Shockingly Laid-Back]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Slowatt, Shockingly Laid-Back]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_ElecPanda": {
     "localized_name": "Grizzbolt Bounty Token",
-    "description": "Proof of defeating [Grizzbolt, Claws of Lightning]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Grizzbolt, Claws of Lightning]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_ElecSnail": {
     "localized_name": "Snock Bounty Token",
-    "description": "Proof of defeating [Snock, Sluggish Blue Bolt]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Snock, Sluggish Blue Bolt]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FairyDragon": {
     "localized_name": "Elphidran Bounty Token",
-    "description": "Proof of defeating [Elphidran, Gentle Sky Dragon]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Elphidran, Gentle Sky Dragon]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FengyunDeeper": {
     "localized_name": "Fenglope Bounty Token",
-    "description": "Proof of defeating [Fenglope, Drifting Cloud]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Fenglope, Drifting Cloud]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FengyunDeeper_Electric": {
     "localized_name": "Fenglope Lux Bounty Token",
-    "description": "Proof of defeating [Fenglope Lux, Drifting Thundercloud]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Fenglope Lux, Drifting Thundercloud]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FireKirin": {
     "localized_name": "Pyrin Bounty Token",
-    "description": "Proof of defeating [Pyrin, Steed of Flames]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Pyrin, Steed of Flames]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FlameBuffalo": {
     "localized_name": "Arsox Bounty Token",
-    "description": "Proof of defeating [Arsox, Blazing Brute]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Arsox, Blazing Brute]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FlowerDinosaur_Electric": {
     "localized_name": "Dinossom Lux Bounty Token",
-    "description": "Proof of defeating [Dinossom Lux, Guardian of Lightning]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Dinossom Lux, Guardian of Lightning]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FlowerDoll": {
     "localized_name": "Petallia Bounty Token",
-    "description": "Proof of defeating [Petallia, Lady of the Garden]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Petallia, Lady of the Flower Garden]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FlowerPrince": {
     "localized_name": "Dandilord's Petal",
-    "description": "Proof of defeating Dandilord. One of the keys used to remove the barrier of the sealed chamber located in the deepest part of the World Tree."
+    "description": "Proof of defeating Dandilord. One of the keys used to remove the barrier of the Sealed Sanctum located in the deepest part of the World Tree."
   },
   "BossDefeatReward_FoxExorcist": {
     "localized_name": "Flaracle Bounty Token",
-    "description": "Proof of defeating [Flaracle, Self-Serving Seer]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Flaracle, Self-Serving Seer]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_FoxMage": {
     "localized_name": "Wixen Bounty Token",
-    "description": "Proof of defeating [Wixen, Fire-Licked Furball]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Wixen, Fire-Licked Furball]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GhostDragon": {
     "localized_name": "Eidrolon Bounty Token",
-    "description": "Proof of defeating [Eidrolon, Wings of Freedom]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Eidrolon, Wings of Freedom]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GhostRabbit": {
     "localized_name": "Nitemary Bounty Token",
-    "description": "Proof of defeating [Nitemary, Soul of the Dark Rabbit]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Nitemary, Soul of the Dark Rabbit]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GoldenHorse": {
     "localized_name": "Gildane Bounty Token",
-    "description": "Proof of defeating [Gildane, Guardian Beast of Twilight]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Gildane, Guardian Beast of Twilight]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GrassGolem": {
     "localized_name": "Dualith Bounty Token",
-    "description": "Proof of defeating [Dualith, Twinhearted Azure Construct]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Dualith, Twinhearted Azure Construct]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GrassGolem_Dark": {
     "localized_name": "Dualith Noct Bounty Token",
-    "description": "Proof of defeating [Dualith Noct, Twinhearted Violet Construct]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Dualith Noct, Twinhearted Violet Construct]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GrassMammoth": {
     "localized_name": "Mammorest Bounty Token",
-    "description": "Proof of defeating [Mammorest, King of the Forest]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Mammorest, King of the Forest]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GrassPanda_Electric": {
     "localized_name": "Mossanda Lux Bounty Token",
-    "description": "Proof of defeating [Mossanda Lux, Inheritor of the Storm]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Mossanda Lux, Inheritor of the Storm]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GrassRabbitMan": {
     "localized_name": "Verdash Bounty Token",
-    "description": "Proof of defeating [Verdash, Gale of the Forest]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Verdash, Gale of the Forest]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_GrimGirl": {
     "localized_name": "Splatterina Bounty Token",
-    "description": "Proof of defeating [Splatterina, Crimson Butcher]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Splatterina, Crimson Butcher]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_HawkBird": {
     "localized_name": "Nitewing Bounty Token",
-    "description": "Proof of defeating [Nitewing, Wings of the Firmament]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Nitewing, Wings of the Firmament]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_HerculesBeetle": {
     "localized_name": "Warsect Bounty Token",
-    "description": "Proof of defeating [Warsect, Unyielding Colossus]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Warsect, Unyielding Colossus]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_HerculesBeetle_Ground": {
     "localized_name": "Warsect Terra Bounty Token",
-    "description": "Proof of defeating [Warsect Terra, Gold-Armored Warrior]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Warsect Terra, Gold-Armored Warrior]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Horus_Water": {
     "localized_name": "Faleris Aqua Bounty Token",
-    "description": "Proof of defeating [Faleris Aqua, Sentinel of the Tides]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Faleris Aqua, Sentinel of the Tides]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_IceFox": {
-    "localized_name": "Foxicle Bounty Token",
-    "description": "Proof of defeating [Foxicle, Frostbound Fox]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "localized_name": "Foxcicle Bounty Token",
+    "description": "Proof of defeating [Foxcicle, Frostbound Fox]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_IceHorse": {
     "localized_name": "Frostallion Bounty Token",
-    "description": "Proof of defeating [Frostallion, Legendary Steed of Ice]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Frostallion, Legendary Steed of Ice]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_IceHorse_Dark": {
     "localized_name": "Frostallion Noct Bounty Token",
-    "description": "Proof of defeating [Frostallion Noct, Legendary Steed of Darkness]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Frostallion Noct, Legendary Steed of Darkness]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_IceNarwhal": {
     "localized_name": "Whalaska Bounty Token",
-    "description": "Proof of defeating [Whalaska, Gentle Ice Lance]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Whalaska, Gentle Ice Lance]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_IceNarwhal_Fire": {
     "localized_name": "Whalaska Ignis Bounty Token",
-    "description": "Proof of defeating [Whalaska Ignis, Gentle Crimson Lance]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Whalaska Ignis, Gentle Crimson Lance]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_JetDragon": {
     "localized_name": "Jetragon Bounty Token",
-    "description": "Proof of defeating [Jetragon, Legendary Celestial Dragon]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Jetragon, Legendary Celestial Dragon]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_KabukiMan": {
     "localized_name": "Renjishi Bounty Token",
-    "description": "Proof of defeating [Renjishi, Scorching Ovation]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Renjishi, Scorching Ovation]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_KingAlpaca": {
     "localized_name": "Kingpaca Bounty Token",
-    "description": "Proof of defeating [Kingpaca, Supreme Fluff Commander]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Kingpaca, Supreme Fluff Commander]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_KingAlpaca_Ice": {
-    "localized_name": "Ice Kingpaca Bounty Token",
-    "description": "Proof of defeating [Kingpaca Cryst, Azure Fluff Commander]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "localized_name": "Kingpaca Cryst Bounty Token",
+    "description": "Proof of defeating [Kingpaca Cryst, Azure Fluff Commander]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_KingBahamut": {
     "localized_name": "Blazamut Bounty Token",
-    "description": "Proof of defeating [Blazamut, Cursed Tyrant]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Blazamut, Cursed Tyrant]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Kirin": {
     "localized_name": "Univolt Bounty Token",
-    "description": "Proof of defeating [Univolt, Swift Deity]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Univolt, Swift Deity]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Kitsunebi_Ice": {
     "localized_name": "Foxparks Cryst Bounty Token",
-    "description": "Proof of defeating [Foxparks Cryst, Icy Blossom Voyager]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Foxparks Cryst, Icy Blossom Voyager]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_LazyCatfish": {
     "localized_name": "Dumud Bounty Token",
-    "description": "Proof of defeating [Dumud, Perpetual Procrastinator]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Dumud, Perpetual Procrastinator]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_LazyDragon_Electric": {
-    "localized_name": "Relaxaurus Bounty Token",
-    "description": "Proof of defeating [Relaxaurus Lux, Gluttonous Thunder Dragon]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "localized_name": "Relaxaurus Lux Bounty Token",
+    "description": "Proof of defeating [Relaxaurus Lux, Gluttonous Thunder Dragon]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_LilyQueen": {
     "localized_name": "Lyleen Bounty Token",
-    "description": "Proof of defeating [Lyleen, Empress of Lilies]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Lyleen, Empress of Lilies]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_LilyQueen_Dark": {
     "localized_name": "Lyleen Noct Bounty Token",
-    "description": "Proof of defeating [Lyleen Noct, Empress of the Abyss]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Lyleen Noct, Empress of the Abyss]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_LotusDragon": {
     "localized_name": "Ophydia Bounty Token",
-    "description": "Proof of defeating [Ophydia, Pure Bloom Dragon]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Ophydia, Pure Bloom Dragon]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Manticore": {
     "localized_name": "Blazehowl Bounty Token",
-    "description": "Proof of defeating [Blazehowl, Crimson Goliath]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Blazehowl, Crimson Goliath]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_MoonChild": {
     "localized_name": "Wistella Bounty Token",
-    "description": "Proof of defeating [Wistella, Mantle of the Night Sky]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Wistella, Mantle of the Night Sky]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_MopKing": {
     "localized_name": "Sweepa Bounty Token",
-    "description": "Proof of defeating [Sweepa, Majesty of Fuzz]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Sweepa, King of the Floof]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Mothman": {
     "localized_name": "Silvance's Plume",
-    "description": "Proof of defeating Silvance. One of the keys used to remove the barrier of the sealed chamber located in the deepest part of the World Tree."
+    "description": "Proof of defeating Silvance. One of the keys used to remove the barrier of the Sealed Sanctum located in the deepest part of the World Tree."
   },
   "BossDefeatReward_MushroomLady": {
-    "localized_name": "Shroomly Bounty Token",
-    "description": "Proof of defeating [Shroomly, Cute as a Button]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "localized_name": "Mycora Bounty Token",
+    "description": "Proof of defeating [Mycora, Cute as a Button]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Mutant": {
     "localized_name": "Lunaris Bounty Token",
-    "description": "Proof of defeating [Lunaris, Extraterrestrial]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Lunaris, Extraterrestrial]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_MysteryMask": {
     "localized_name": "Omascul Bounty Token",
-    "description": "Proof of defeating [Omascul, Hundred-Faced Apostle]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Omascul, Hundred-Faced Apostle]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_NaughtyCat": {
     "localized_name": "Grintale Bounty Token",
-    "description": "Proof of defeating [Grintale, Marshmallow Body]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Grintale, Marshmallow Body]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_NightBlueHorse": {
     "localized_name": "Starryon Bounty Token",
-    "description": "Proof of defeating [Starryon, Midnight Blue Mane]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Starryon, Midnight Blue Mane]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_PinkRabbit_Grass": {
     "localized_name": "Ribbuny Botan Bounty Token",
-    "description": "Proof of defeating [Ribbuny Botan, Sparkling Smile]. Simply possessing it permanently increases the stats of the Pals in your team"
+    "description": "Proof of defeating [Ribbuny Botan, Sparkling Smile]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_PlantSlime": {
     "localized_name": "Gumoss Bounty Token",
-    "description": "Proof of defeating [Gumoss, Suddenly Transformed]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Gumoss, Suddenly Transformed]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_PoseidonOrca": {
     "localized_name": "Neptilius Bounty Token",
-    "description": "Proof of defeating [Neptilius, Legend of the Seas]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Neptilius, Legend of the Seas]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_PurpleSpider": {
-    "localized_name": "Tarantris Bounty Token",
-    "description": "Proof of defeating [Tarantriss, Tactician of the Thread Realm]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "localized_name": "Tarantriss Bounty Token",
+    "description": "Proof of defeating [Tarantriss, Tactician of the Thread Realm]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_QueenBee": {
     "localized_name": "Elizabee Bounty Token",
-    "description": "Proof of defeating [Elizabee, Empress of the Hive]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Elizabee, Empress of the Hive]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_RaijinDaughter_Water": {
     "localized_name": "Dazzi Noct Bounty Token",
-    "description": "Proof of defeating [Dazzi Noct, Born of the Thunderclouds]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Dazzi Noct, Born of the Thunderclouds]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Kuprok Bounty Token",
-    "description": "Proof of defeating [Kuprok, Shambling Vein]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "localized_name": "Pierdon Bounty Token",
+    "description": "Proof of defeating [Pierdon, Shambling Vein]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Kuprok Cryst Bounty Token",
-    "description": "Proof of defeating [Kuprok Cryst, Shuffling Glacier]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "localized_name": "Pierdon Cryst Bounty Token",
+    "description": "Proof of defeating [Pierdon Cryst, Shuffling Glacier]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "Bushi Bounty Token",
-    "description": "Proof of defeating [Bushi, Vagrant Warrior]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Bushi, Vagrant Warrior]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_SaintCentaur": {
     "localized_name": "Twin Knights Bounty Token",
-    "description": "Proof of defeating [Paladius, Holy Knight of Legend] or [Necromus, Dark Knight of Legend]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Paladius, Holy Knight of Legend] or [Necromus, Dark Knight of Legend]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_SakuraSaurus": {
     "localized_name": "Broncherry Bounty Token",
-    "description": "Proof of defeating [Broncherry, Winds of Spring]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Broncherry, Winds of Spring]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_SakuraSaurus_Water": {
     "localized_name": "Broncherry Aqua Bounty Token",
-    "description": "Proof of defeating [Broncherry Aqua, Waves of Summer]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Broncherry Aqua, Waves of Summer]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_ScorpionMan_Electric": {
     "localized_name": "Prixter Lux Bounty Token",
-    "description": "Proof of defeating [Prixter Lux, Thunderlad]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Prixter Lux, Thunderboy]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_SkyDragon": {
     "localized_name": "Quivern Bounty Token",
-    "description": "Proof of defeating [Quivern, Wings of White]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Quivern, Snow-White Soarer]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Suzaku": {
     "localized_name": "Suzaku Bounty Token",
-    "description": "Proof of defeating [Suzaku, Ruler of the Crimson Dawn]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Suzaku, Ruler of the Crimson Dawn]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_ThunderBird": {
     "localized_name": "Beakon Bounty Token",
-    "description": "Proof of defeating [Beakon, Wings of Thunderbolt]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Beakon, Wings of Thunderbolt]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_ThunderFluffyBird": {
     "localized_name": "Dynamoff Bounty Token",
-    "description": "Proof of defeating [Dynamoff, Buzzy Bundle]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Dynamoff, Buzzy Bundle]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Umihebi": {
     "localized_name": "Jormuntide Bounty Token",
-    "description": "Proof of defeating [Jormuntide, Emperor of the Sea]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Jormuntide, Emperor of the Sea]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_VioletFairy": {
     "localized_name": "Vaelet Bounty Token",
-    "description": "Proof of defeating [Vaelet, Voice of the Violets]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Vaelet, Voice of the Violets]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_VolcanicMonster": {
     "localized_name": "Reptyro Bounty Token",
-    "description": "Proof of defeating [Reptyro, Lava-Devouring Juggernaut]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Reptyro, Lava-Devouring Juggernaut]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_VolcanoDragon": {
     "localized_name": "Moldron Bounty Token",
-    "description": "Proof of defeating [Moldron, Scorched Wanderer]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Moldron, Scorched Wanderer]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_VolcanoDragon_Ice": {
     "localized_name": "Moldron Cryst Bounty Token",
-    "description": "Proof of defeating [Moldron Cryst, Frigid Voyager]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Moldron Cryst, Frigid Voyager]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_WeaselDragon": {
     "localized_name": "Chillet Bounty Token",
-    "description": "Proof of defeating [Chillet, Dancer on the Plains]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Chillet, Dancer on the Steppe]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Werewolf_Ice": {
     "localized_name": "Loupmoon Cryst Bounty Token",
-    "description": "Proof of defeating [Loupmoon Cryst, Enraptured by the Frozen Moonlight]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Loupmoon Cryst, Enraptured by the Frozen Moonlight]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_WhiteDeer": {
     "localized_name": "Celesdir Bounty Token",
-    "description": "Proof of defeating [Celesdir, Beast of Salvation]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Celesdir, Beast of Salvation]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_WhiteDeer_Dark": {
     "localized_name": "Celesdir Noct Bounty Token",
-    "description": "Proof of defeating [Celesdir Noct, Beast of Chaos]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Celesdir Noct, Beast of Chaos]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_WhiteMoth": {
     "localized_name": "Sibelyx Bounty Token",
-    "description": "Proof of defeating [Sibelyx, Pallid Lady]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Sibelyx, Pallid Lady]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_WhiteShieldDragon": {
     "localized_name": "Silvegis Bounty Token",
-    "description": "Proof of defeating [Silvegis, Guardian Dragon of Ironclad]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Silvegis, Guardian Dragon of Ironclad]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_WhiteTiger_Ground": {
     "localized_name": "Cryolinx Terra Bounty Token",
-    "description": "Proof of defeating [Cryolinx Terra, Predator of the Earth]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Cryolinx Terra, Predator of the Earth]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_WingGolem": {
     "localized_name": "Knocklem Bounty Token",
-    "description": "Proof of defeating [Knocklem, Suit of Armor]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Knocklem, Suit of Armor]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BossDefeatReward_Yeti_Grass": {
     "localized_name": "Wumpo Botan Bounty Token",
-    "description": "Proof of defeating [Wumpo Botan, Guardian of the Grassy Fields]. Simply possessing it permanently increases the stats of the Pals in your team."
+    "description": "Proof of defeating [Wumpo Botan, Guardian of the Grassy Fields]. Simply possessing it permanently increases the stats of your Party Pals."
   },
   "BountyProof_1": {
     "localized_name": "Successful Bounty Token",
@@ -3597,7 +3601,7 @@
   },
   "Cake02": {
     "localized_name": "Mushroom Cake",
-    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. The talents of the resulting Pals will grow slightly more easily."
+    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. The potential of the resulting Pals will grow slightly more easily."
   },
   "Cake03": {
     "localized_name": "Vegetable Cake",
@@ -3605,7 +3609,7 @@
   },
   "Cake04": {
     "localized_name": "Extravagant Vegetable Cake",
-    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. Mutations are more likely to occur, and talents will grow more easily."
+    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. Mutations are more likely to occur, and potential will grow more easily."
   },
   "Cake05": {
     "localized_name": "Special Cake",
@@ -3617,7 +3621,7 @@
   },
   "Carbonara": {
     "localized_name": "Carbonara",
-    "description": "A dish mixing pasta with Egg and Milk. Eating it makes it improves Defense by +20% for a period of time."
+    "description": "A dish mixing pasta with Egg and Milk. Eating it will increase Defense by +20% for a period of time."
   },
   "Carrot": {
     "localized_name": "Carrot",
@@ -3885,7 +3889,7 @@
   },
   "CrudeOil": {
     "localized_name": "Crude Oil",
-    "description": "A material that can be processed into various products. Obtained by installing a Crude Oil Extractor in an oil field."
+    "description": "Material that can be processed into various products. Obtained by installing a Crude Oil Extractor on an oil field."
   },
   "Curry": {
     "localized_name": "Mammorest Curry",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "Egg",
     "description": "Delicious when fried, but can also be used to cook various meals. Chikipi produce them."
+  },
+  "Egg_Gold": {
+    "localized_name": "Golden Egg",
+    "description": "A very rare egg with a golden gleam. Can be sold to a merchant for a high price."
   },
   "ElecBaton": {
     "localized_name": "Stun Baton",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "Fiber",
-    "description": "Fiber collected from trees. A material used when creating bows, etc."
+    "description": "Fiber collected from trees. A material used when creating bows, etc. Can also be obtained by breaking down Wood at a Crusher."
   },
   "FireOrgan": {
     "localized_name": "Flame Organ",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "High Quality Bait",
-    "description": "Bait that lures in Pals. Improved from FishingBait 1 to increase the chances of Pals biting the bait."
+    "description": "Bait that lures in Pals. Improved so that Pals bite the bait more easily, and the amount of items obtained from fishing now increases ever so slightly."
   },
   "FishingBait_2_A": {
     "localized_name": "Lucky Bait",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "Deluxe Bait",
-    "description": "Bait that lures in Pals. Improved to slightly enlarge the size of the bar in the fishing minigame."
+    "description": "Bait that lures in Pals. Improved so that the bar in the minigame is slightly larger, and the amount of items obtained from fishing now increases slightly."
   },
   "FishingBait_3_A": {
     "localized_name": "Alluring Bait",
@@ -4397,31 +4405,31 @@
   },
   "GYM_Head_Desert": {
     "localized_name": "Marcus Hat",
-    "description": "Dress up like Marcus using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Marcus."
   },
   "GYM_Head_Electric": {
     "localized_name": "Axel Hat",
-    "description": "Dress up like Axel using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Axel."
   },
   "GYM_Head_Forest": {
     "localized_name": "Lily Hat",
-    "description": "Dress up like Lily using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Lily."
   },
   "GYM_Head_Grass": {
     "localized_name": "Zoe Hat",
-    "description": "Dress up like Zoe using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Zoe."
   },
   "GYM_Head_Sakurajima": {
     "localized_name": "Saya Hat",
-    "description": "Dress up like Saya using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Saya."
   },
   "GYM_Head_Snow": {
     "localized_name": "Victor Hat",
-    "description": "Dress up like Victor using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Victor."
   },
   "GYM_Head_Viking": {
     "localized_name": "Bjorn Hat",
-    "description": "Dress up like Bjorn using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Bjorn."
   },
   "GasMask": {
     "localized_name": "Corrosive Mist Mask",
@@ -5097,11 +5105,11 @@
   },
   "HeadEquip048": {
     "localized_name": "Auri Hat",
-    "description": "Dress up like Auri using this special headpiece!"
+    "description": "A special headpiece that lets you dress up like Auri."
   },
   "HeadEquip049": {
     "localized_name": "Zenara Hat",
-    "description": "Dress up like Zenara using this special headpiece! A rarity only the most fortunate may obtain."
+    "description": "A special headpiece that lets you dress up like Zenara. A rarity only the most fortunate may obtain."
   },
   "HeadEquip050": {
     "localized_name": "Herbil Headband",
@@ -5517,11 +5525,11 @@
   },
   "MachineParts": {
     "localized_name": "Nail",
-    "description": "Necessary for building various facilities. Can be made with a Primitive Workbench."
+    "description": "Necessary for building various facilities. Can be crafted at Primitive Workbench."
   },
   "MachineParts2": {
     "localized_name": "Circuit Board",
-    "description": "Required to create precision equipment. Can be made with a Factory Hard 02."
+    "description": "Required to create precision equipment. Can be crafted at Factory Hard 02."
   },
   "MachingunBullet": {
     "localized_name": "Machine Gun Ammo",
@@ -5712,7 +5720,7 @@
     "description": "SheepBall meat. Red meat with a unique flavor. Delicious, but takes some getting used to."
   },
   "Meat_SwordCutlassFish": {
-    "localized_name": "Skutlass Sashimi",
+    "localized_name": "Skutlass Fillet",
     "description": "Raw slices of SwordCutlassFish. Characterized by its supple, plump flesh. Caution is required when preparing it due to its sword-like spine."
   },
   "Medicines": {
@@ -6237,7 +6245,7 @@
   },
   "PalCrystal_Ex": {
     "localized_name": "Ancient Civilization Parts",
-    "description": "Debris excavated from ancient ruins. Contains abundant information on lost technology. Extremely valuable, people from all walks of life are now seeking such crystals."
+    "description": "Debris excavated from Ancient Ruins. Contains abundant information on lost technology. Extremely valuable, people from all walks of life are now seeking such crystals."
   },
   "PalDarkParts": {
     "localized_name": "Dark Fragment",
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "Dark Egg",
-    "description": "A PalEgg Dark 01. Something chaotic stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dark 01. Something chaotic stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dark_02": {
     "localized_name": "Dark Egg",
-    "description": "A PalEgg Dark 02. Something chaotic stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dark 02. Something chaotic stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dark_03": {
     "localized_name": "Large Dark Egg",
-    "description": "A PalEgg Dark 03. A vicious wail howls within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dark 03. A vicious wail howls within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dark_04": {
     "localized_name": "Large Dark Egg",
-    "description": "A PalEgg Dark 04. A vicious wail howls within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dark 04. A vicious wail howls within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dark_05": {
     "localized_name": "Huge Dark Egg",
-    "description": "A PalEgg Dark 05. A shadowy spirit cries within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dark 05. A shadowy spirit cries within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dragon_01": {
     "localized_name": "Dragon Egg",
-    "description": "A PalEgg Dragon 01. Something mischievous stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dragon 01. Something mischievous stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dragon_02": {
     "localized_name": "Dragon Egg",
-    "description": "A PalEgg Dragon 02. Something mischievous stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dragon 02. Something mischievous stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dragon_03": {
     "localized_name": "Large Dragon Egg",
-    "description": "A PalEgg Dragon 03. A strange movement pulses within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dragon 03. A strange movement pulses within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dragon_04": {
     "localized_name": "Large Dragon Egg",
-    "description": "A PalEgg Dragon 04. A strange movement pulses within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dragon 04. A strange movement pulses within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Dragon_05": {
     "localized_name": "Huge Dragon Egg",
-    "description": "A PalEgg Dragon 05. A solemn spirit echoes within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Dragon 05. A solemn spirit echoes within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Earth_01": {
     "localized_name": "Rocky Egg",
-    "description": "A PalEgg Earth 01. Something calm stirs within. Place in a Egg Incubator to incubate it."
+    "description": "An PalEgg Earth 01. Something calm stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Earth_02": {
     "localized_name": "Rocky Egg",
-    "description": "A PalEgg Earth 02. Something calm stirs within. Place in a Egg Incubator to incubate it."
+    "description": "An PalEgg Earth 02. Something calm stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Earth_03": {
     "localized_name": "Large Rocky Egg",
-    "description": "A PalEgg Earth 03. A dignified rumble drums within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Earth 03. A dignified rumble drums within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Earth_04": {
     "localized_name": "Large Rocky Egg",
-    "description": "A PalEgg Earth 04. A dignified rumble drums within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Earth 04. A dignified rumble drums within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Earth_05": {
     "localized_name": "Huge Rocky Egg",
-    "description": "A PalEgg Earth 05. An earthly spirit resounds within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Earth 05. An earthly spirit resounds within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "Electric Egg",
-    "description": "An PalEgg Electricity 01. Something energetic moves within. Place in a Egg Incubator to incubate it."
+    "description": "An PalEgg Electricity 01. Something energetic moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Electricity_02": {
     "localized_name": "Electric Egg",
-    "description": "An PalEgg Electricity 02. Something energetic moves within. Place in a Egg Incubator to incubate it."
+    "description": "An PalEgg Electricity 02. Something energetic moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Electricity_03": {
     "localized_name": "Large Electric Egg",
-    "description": "A PalEgg Electricity 03. A pulsing energy stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Electricity 03. A pulsing energy stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Electricity_04": {
     "localized_name": "Large Electric Egg",
-    "description": "A PalEgg Electricity 04. A pulsing energy stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Electricity 04. A pulsing energy stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Electricity_05": {
     "localized_name": "Huge Electric Egg",
-    "description": "A PalEgg Electricity 05. A raging spirit grows within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Electricity 05. A raging spirit grows within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Fire_01": {
     "localized_name": "Scorching Egg",
-    "description": "A PalEgg Fire 01. Something hot moves within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Fire 01. Something hot moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Fire_02": {
     "localized_name": "Scorching Egg",
-    "description": "A PalEgg Fire 02. Something hot moves within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Fire 02. Something hot moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Fire_03": {
     "localized_name": "Large Scorching Egg",
-    "description": "A PalEgg Fire 03. Passion burns from within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Fire 03. Passion burns from within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Fire_04": {
     "localized_name": "Large Scorching Egg",
-    "description": "A PalEgg Fire 04. Passion burns from within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Fire 04. Passion burns from within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Fire_05": {
     "localized_name": "Huge Scorching Egg",
-    "description": "A PalEgg Fire 05. A blazing spirit burns within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Fire 05. A blazing spirit burns within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Ice_01": {
     "localized_name": "Frozen Egg",
-    "description": "A PalEgg Ice 01. Something cold stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Ice 01. Something cold stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Ice_02": {
     "localized_name": "Frozen Egg",
-    "description": "A PalEgg Ice 02. Something cold stirs within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Ice 02. Something cold stirs within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Ice_03": {
     "localized_name": "Large Frozen Egg",
-    "description": "A PalEgg Ice 03. An icy pulse pounds within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Ice 03. An icy pulse swirls within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Ice_04": {
     "localized_name": "Large Frozen Egg",
-    "description": "A PalEgg Ice 04. An icy pulse pounds within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Ice 04. An icy pulse swirls within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Ice_05": {
     "localized_name": "Huge Frozen Egg",
-    "description": "A PalEgg Ice 05. A frigid spirit stirs within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Ice 05. A frigid spirit stirs within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Leaf_01": {
     "localized_name": "Verdant Egg",
-    "description": "A PalEgg Leaf 01. Something lively moves within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Leaf 01. Something lively moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Leaf_02": {
     "localized_name": "Verdant Egg",
-    "description": "A PalEgg Leaf 02. Something lively moves within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Leaf 02. Something lively moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Leaf_03": {
     "localized_name": "Large Verdant Egg",
-    "description": "A PalEgg Leaf 03. A strong life force dwells within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Leaf 03. A strong life force dwells within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Leaf_04": {
     "localized_name": "Large Verdant Egg",
-    "description": "A PalEgg Leaf 04. A strong life force dwells within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Leaf 04. A strong life force dwells within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Leaf_05": {
     "localized_name": "Huge Verdant Egg",
-    "description": "A PalEgg Leaf 05. A verdant spirit grows within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Leaf 05. A verdant spirit grows within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_MutationPal": {
     "localized_name": "Huge Mutated Egg",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "Mutated Egg",
-    "description": "A PalEgg MutationPal 01. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in a Egg Incubator to incubate it."
+    "description": "A PalEgg MutationPal 01. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "Mutated Egg",
-    "description": "A PalEgg MutationPal 02. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in a Egg Incubator to incubate it."
+    "description": "A PalEgg MutationPal 02. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "Large Mutated Egg",
-    "description": "A PalEgg MutationPal 03. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in a Egg Incubator to incubate it."
+    "description": "A PalEgg MutationPal 03. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "Large Mutated Egg",
-    "description": "A PalEgg MutationPal 04. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in a Egg Incubator to incubate it."
+    "description": "A PalEgg MutationPal 04. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "Huge Mutated Egg",
-    "description": "A PalEgg MutationPal 05. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in a Egg Incubator to incubate it."
+    "description": "A PalEgg MutationPal 05. An egg that is extremely rarely obtained, having undergone a special mutation. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_Normal_01": {
     "localized_name": "Common Egg",
-    "description": "A PalEgg Normal 01. Something gentle moves within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Normal 01. Something gentle moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Normal_02": {
     "localized_name": "Common Egg",
-    "description": "A PalEgg Normal 02. Something gentle moves within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Normal 02. Something gentle moves within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Normal_03": {
     "localized_name": "Large Common Egg",
-    "description": "A PalEgg Normal 03. A calm rhythm beats within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Normal 03. A calm rhythm beats within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Normal_04": {
     "localized_name": "Large Common Egg",
-    "description": "A PalEgg Normal 04. A calm rhythm beats within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Normal 04. A calm rhythm beats within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Normal_05": {
     "localized_name": "Huge Common Egg",
-    "description": "A PalEgg Normal 05. A gentle spirit throbs within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Normal 05. A gentle spirit throbs within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "Radiant Mutated Egg",
+    "description": "PalEgg SpecialMutationPal 01. While eggs with mutations are already rare, this one is even more peculiar. Unknown possibilities lie hidden within its dazzling light."
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "Radiant Mutated Egg",
+    "description": "PalEgg SpecialMutationPal 02. While eggs with mutations are already rare, this one is even more peculiar. Unknown possibilities lie hidden within its dazzling light."
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "Large Radiant Mutated Egg",
+    "description": "PalEgg SpecialMutationPal 03. While eggs with mutations are already rare, this one is even more peculiar. Unknown possibilities lie hidden within its dazzling light."
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "Large Radiant Mutated Egg",
+    "description": "PalEgg SpecialMutationPal 04. While eggs with mutations are already rare, this one is even more peculiar. Unknown possibilities lie hidden within its dazzling light."
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "Huge Radiant Mutated Egg",
+    "description": "PalEgg SpecialMutationPal 05. While eggs with mutations are already rare, this one is even more peculiar. Unknown possibilities lie hidden within its dazzling light."
   },
   "PalEgg_Water_01": {
     "localized_name": "Damp Egg",
-    "description": "A PalEgg Water 01. Something swims within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Water 01. Something swims within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Water_02": {
     "localized_name": "Damp Egg",
-    "description": "A PalEgg Water 02. Something swims within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Water 02. Something swims within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Water_03": {
     "localized_name": "Large Damp Egg",
-    "description": "A PalEgg Water 03. Purity swirls within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Water 03. Purity swirls within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Water_04": {
     "localized_name": "Large Damp Egg",
-    "description": "A PalEgg Water 04. Purity swirls within. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Water 04. Purity swirls within. Place in an Egg Incubator to incubate it."
   },
   "PalEgg_Water_05": {
     "localized_name": "Huge Damp Egg",
-    "description": "A PalEgg Water 05. A tranquil spirit sways within—as if a monster is about to be born. Place in a Egg Incubator to incubate it."
+    "description": "A PalEgg Water 05. A tranquil spirit sways within—as if a monster is about to be born. Place in an Egg Incubator to incubate it."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "Astralym Egg",
+    "description": "An |egg| that Zenara produced using the biological sample that Astralym left her. Birthed by calamity, but now bathed in a gentle glow, this child awaits its rebirth."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "Ominous Egg",
-    "description": "An PalEgg WorldTree 01. A mysterious egg imbued with the energy of the World Tree. Place it in a Egg Incubator to incubate it."
+    "description": "An PalEgg WorldTree 01. A mysterious egg imbued with the energy of the World Tree. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "Ominous Egg",
-    "description": "An PalEgg WorldTree 02. A mysterious egg imbued with the energy of the World Tree. Place it in a Egg Incubator to incubate it."
+    "description": "An PalEgg WorldTree 02. A mysterious egg imbued with the energy of the World Tree. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "Large Ominous Egg",
-    "description": "An PalEgg WorldTree 03. A mysterious egg imbued with the energy of the World Tree. Place it in a Egg Incubator to incubate it."
+    "description": "An PalEgg WorldTree 03. A mysterious egg imbued with the energy of the World Tree. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "Large Ominous Egg",
-    "description": "An PalEgg WorldTree 04. A mysterious egg imbued with the energy of the World Tree. Place it in a Egg Incubator to incubate it."
+    "description": "An PalEgg WorldTree 04. A mysterious egg imbued with the energy of the World Tree. Place it in an Egg Incubator to incubate it."
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "Huge Ominous Egg",
-    "description": "An PalEgg WorldTree 05. A mysterious egg imbued with the energy of the World Tree. Place it in a Egg Incubator to incubate it."
+    "description": "An PalEgg WorldTree 05. A mysterious egg imbued with the energy of the World Tree. Place it in an Egg Incubator to incubate it."
   },
   "PalFluid": {
     "localized_name": "Aquatic Pal Fluids",
@@ -6557,275 +6589,275 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "Implant: Healing Coach",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "Disposable Implant: Remarkable Craftsmanship",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "Disposable Implant: Diamond Body",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "Disposable Implant: Eternal Flame",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "Disposable Implant: Invader",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "Disposable Implant: Legend",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
     "localized_name": "Disposable Implant: Swift",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "Disposable Implant: Babysitter",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "Disposable Implant: Heavily Armored",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "Disposable Implant: Immortality",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "Disposable Implant: Idiosyncratic",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "Disposable Implant: Lunker",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "Disposable Implant: Demon God",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "Disposable Implant: Mastery of Fasting",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "Disposable Implant: Heart of the Immovable King",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "Disposable Implant: Lucky",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
-    "localized_name": "Disposable Implant: Skymarcher",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "localized_name": "Disposable Implant: Sky Strider",
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "Disposable Implant: Savior",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
     "localized_name": "Disposable Implant: Eternal Engine",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "Disposable Implant: King of the Waves",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "Disposable Implant: Vampiric",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "Disposable Implant: Siren of the Void",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
-    "localized_name": "Disposable Implant: Double-Edged Holy Sword",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "localized_name": "Disposable Implant: Twin-Edged Holy Blade",
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "Disposable Implant: God of Destruction",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
-    "localized_name": "Disposable Implant: Demonic Grasp",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "localized_name": "Disposable Implant: Demon’s Hand",
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
-    "localized_name": "Disposable Implant: Sacred Flesh",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "localized_name": "Disposable Implant: Sanctified Meat Shield",
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "Disposable Implant: World Tree's Bounty",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "Disposable Implant: Dimensional Leap",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
-    "localized_name": "Disposable Implant: Hermit",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "localized_name": "Disposable Implant: Hermit Sage",
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "Implant: Serenity",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "Implant: Impatient",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "Implant: Serious",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "Implant: Artisan",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "Implant: Remarkable Craftsmanship",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "Implant: Hard Skin",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "Implant: Burly Body",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "Implant: Diamond Body",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "Implant: Philanthropist",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "Implant: Nimble",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "Implant: Runner",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "Implant: Swift",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "Implant: Insomnia",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "Implant: Mercy Hit",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "Implant: Musclehead",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "Implant: Brave",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "Implant: Ferocious",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "Implant: Demon God",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "Implant: Work Slave",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "Implant: Dainty Eater",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "Implant: Diet Lover",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "Implant: Mastery of Fasting",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "Implant: Positive Thinker",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "Implant: Workaholic",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "Implant: Heart of the Immovable King",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Implant: Wellness Watcher",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "Implant: Reload Master",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "Implant: Noble",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "Implant: Fine Furs",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "Implant: Infinite Stamina",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
     "localized_name": "Implant: Fit as a Fiddle",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "Implant: Eternal Engine",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "Implant: Sleek Stroke",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "Implant: Ace Swimmer",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "Implant: Vanguard",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "Implant: Stronghold Strategist",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "Implant: Logging Foreman",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "Implant: Mine Foreman",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "Implant: Motivational Leader",
-    "description": "An implant embedded into a Pal's body to change its passive skill. When stored in Key Items, it allows you to select the corresponding passive skill at a Pal Surgery Table."
+    "description": "An implant embedded into a Pal's body to change its passive skill. When in inventory, allows you to select the corresponding passive skill at a Pal Surgery Table."
   },
   "PalRevive": {
     "localized_name": "Revival Potion",
@@ -6876,7 +6908,7 @@
     "description": "An item that captures Pals when thrown. Almost no Pals can escape its flawless design."
   },
   "PalSummon": {
-    "localized_name": "Summoning Altar",
+    "localized_name": "Bellanoir's Slab",
     "description": "Slab depicting Bellanoir. Offer to a Summoning Altar to summon a powerful Pal."
   },
   "PalSummon_DarkMechaDragon": {
@@ -6885,7 +6917,7 @@
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "Xenolord (Ultra) Slab",
-    "description": "Slab depicting Xenolord. Offer to a Summoning Altar to summon an inconceivably powerful Lv ?? Xenolord."
+    "description": "Slab overflowing with Xenolord's energy. Offer to a Summoning Altar to summon an inconceivably powerful Lv 80 Xenolord."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "Xenolord Slab Fragment",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "Blazamut Ryu Slab",
-    "description": "Slab depicting KingBahamut Dragon. Offer to a Summoning Altar to summon a very powerful Lv 55 KingBahamut Dragon."
+    "description": "Slab depicting KingBahamut Dragon. Offer to a Summoning Altar to summon an exceptionally powerful Lv 55 KingBahamut Dragon."
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "Blazamut Ryu (Ultra) Slab",
-    "description": "Slab overflowing with energy of KingBahamut Dragon. Offer to a Summoning Altar to summon an inconceivably powerful (Lv ??) KingBahamut Dragon."
+    "description": "Slab overflowing with energy of KingBahamut Dragon. Offer to a Summoning Altar to summon an inconceivably powerful Lv 80 KingBahamut Dragon."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "Blazamut Ryu Slab Fragment",
@@ -6917,7 +6949,7 @@
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "Hartalis (Ultra) Slab",
-    "description": "Slab overflowing with Hartalis energy. Offer to a Summoning Altar to summon an inconceivably powerful Lv ?? Hartalis."
+    "description": "Slab overflowing with Hartalis energy. Offer to a Summoning Altar to summon an inconceivably powerful Lv 80 Hartalis."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "Hartalis Slab Fragment",
@@ -6937,7 +6969,7 @@
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "Bellanoir Libero (Ultra) Slab",
-    "description": "Slab overflowing with NightLady Dark's energy. Offer to a Summoning Altar to summon an inconceivably powerful (Lv ??) NightLady Dark."
+    "description": "Slab overflowing with NightLady Dark's energy. Offer to a Summoning Altar to summon an inconceivably powerful Lv 80 NightLady Dark."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "Bellanoir Libero's Slab Fragment",
@@ -6953,27 +6985,27 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "Celestial Sigil",
-    "description": "[Tides of Terraria] A seal inscribed with cryptic symbols. Offer to a Summoning Altar to summon a powerful entity."
+    "description": "[Tides of Terraria] A seal inscribed with cryptic symbols. Offer to a Summoning Altar to summon a powerful Lv 50 entity."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "Celestial Sigil [Master]",
-    "description": "[Tides of Terraria] A seal inscribed with cryptic symbols. Offer to an Summoning Altar to summon an inconceivably powerful entity."
+    "description": "[Tides of Terraria] A seal inscribed with cryptic symbols. Offer to an Summoning Altar to summon an inconceivably powerful Lv 80 entity."
   },
   "PalUpgradeStone": {
     "localized_name": "Small Pal Soul",
-    "description": "A spirit left behind by a small Pal. It can draw out hidden abilities if offered to a Statue of Power."
+    "description": "A spirit left behind by a small Pal. It can draw out hidden potential if offered to a Statue of Power."
   },
   "PalUpgradeStone2": {
     "localized_name": "Medium Pal Soul",
-    "description": "A spirit left behind by a Pal. It can draw out hidden abilities if offered to a Statue of Power."
+    "description": "A spirit left behind by a Pal. It can draw out hidden potential if offered to a Statue of Power."
   },
   "PalUpgradeStone3": {
     "localized_name": "Large Pal Soul",
-    "description": "A spirit left behind by a large Pal. It can draw out hidden abilities if offered to a Statue of Power."
+    "description": "A spirit left behind by a large Pal. It can draw out hidden potential if offered to a Statue of Power."
   },
   "PalUpgradeStone4": {
     "localized_name": "Giant Pal Soul",
-    "description": "The soul left behind by a highly trained Pal. It can draw out hidden abilities if offered to a Statue of Power."
+    "description": "The soul left behind by a highly trained Pal. It can draw out hidden potential if offered to a Statue of Power."
   },
   "Pal_crystal_L": {
     "localized_name": "Paldium Chunk",
@@ -7013,7 +7045,7 @@
   },
   "Plastic": {
     "localized_name": "Plasteel",
-    "description": "Plasteel created by processing Crude Oil and metal. Can be produced in a Electric Furnace."
+    "description": "Material created by processing Crude Oil and metal. Can be produced in an Electric Furnace."
   },
   "PlasticArmor": {
     "localized_name": "Plasteel Armor",
@@ -7119,9 +7151,45 @@
     "localized_name": "Champion's Emblem",
     "description": "An emblem of glory earned through victory. Bearing it signifies superiority on the battlefield."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "Marcus Outfit",
+    "description": "A complete outfit that lets you dress up like Marcus."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "Axel Outfit",
+    "description": "A complete outfit that lets you dress up like Axel."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "Lily Outfit",
+    "description": "A complete outfit that lets you dress up like Lily."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "Zoe Outfit",
+    "description": "A complete outfit that lets you dress up like Zoe."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "Depresso Armor",
     "description": "A costume bodypiece modeled after Depresso."
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "Saya Outfit",
+    "description": "A complete outfit that lets you dress up like Saya."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "Victor Outfit",
+    "description": "A complete outfit that lets you dress up like Victor."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "Auri Outfit",
+    "description": "A complete outfit that lets you dress up like Auri."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "Bjorn Outfit",
+    "description": "A complete outfit that lets you dress up like Bjorn."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "Zenara Outfit",
+    "description": "A complete outfit that lets you dress up like Zenara. A rarity only the most fortunate may obtain."
   },
   "PoisonMushroom": {
     "localized_name": "Mysterious Mushroom",
@@ -7612,7 +7680,7 @@
     "description": "Use on a Pal to teach ChargeCanon."
   },
   "SkillCard_Commet": {
-    "localized_name": "Dragon Skill Fruit: Comet",
+    "localized_name": "Dragon Skill Fruit: Comet Strike",
     "description": "Use on a Pal to teach Commet."
   },
   "SkillCard_CrossWind": {
@@ -7932,7 +8000,7 @@
     "description": "Use on a Pal to teach WaterGun."
   },
   "SkillCard_WindBurst": {
-    "localized_name": "Grass Skill Fruit: Wind Blast",
+    "localized_name": "Grass Skill Fruit: Wind Burst",
     "description": "Use on a Pal to teach WindBurst."
   },
   "SkillCard_WindCutter": {
@@ -8017,7 +8085,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Tetroise Saddle",
-    "description": "Saddle for safely riding Tetroise ."
+    "description": "Saddle for safely riding Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Tetroise Primo Saddle",
@@ -8045,7 +8113,7 @@
   },
   "SkillUnlock_DreamDemon": {
     "localized_name": "Daedream's Necklace",
-    "description": "Collar for Daedream. If Daedream is in your team, it will stay by your side and attack enemies in tandem."
+    "description": "Collar for Daedream. If Daedream is in your party, it will stay by your side and attack enemies in tandem."
   },
   "SkillUnlock_DrillGame": {
     "localized_name": "Digtoise's Headband",
@@ -8053,7 +8121,7 @@
   },
   "SkillUnlock_Eagle": {
     "localized_name": "Galeclaw's Gloves",
-    "description": "Gloves for modifying the performance of the equipped glider, if Galeclaw is in your team."
+    "description": "Gloves for modifying the performance of the equipped glider, if Galeclaw is in your party."
   },
   "SkillUnlock_ElecLion": {
     "localized_name": "Boltmane Saddle",
@@ -8105,15 +8173,15 @@
   },
   "SkillUnlock_FlowerRabbit": {
     "localized_name": "Flopie's Necklace",
-    "description": "Collar for Flopie. If Flopie is in your team, it will stay by your side and automatically gather nearby items."
+    "description": "Collar for Flopie. If Flopie is in your party, it will stay by your side and automatically gather nearby items."
   },
   "SkillUnlock_FlyingManta": {
     "localized_name": "Celaray's Gloves",
-    "description": "Gloves for modifying the performance of the equipped glider, if Celaray is in your team."
+    "description": "Gloves for modifying the performance of the equipped glider, if Celaray is in your party."
   },
   "SkillUnlock_FlyingManta_Thunder": {
     "localized_name": "Celaray Lux's Gloves",
-    "description": "Gloves for modifying the performance of the equipped glider, if FlyingManta Thunder is in your team."
+    "description": "Gloves for modifying the performance of the equipped glider, if FlyingManta Thunder is in your party."
   },
   "SkillUnlock_Garm": {
     "localized_name": "Direhowl's Saddled Harness",
@@ -8329,11 +8397,11 @@
   },
   "SkillUnlock_NegativeOctopus": {
     "localized_name": "Killamari's Gloves",
-    "description": "Gloves for modifying the performance of the equipped glider, if Killamari is in your team."
+    "description": "Gloves for modifying the performance of the equipped glider, if Killamari is in your party."
   },
   "SkillUnlock_NegativeOctopus_Neutral": {
     "localized_name": "Killamari Primo's Gloves",
-    "description": "Gloves for modifying the performance of the equipped glider, if NegativeOctopus Neutral is in your team."
+    "description": "Gloves for modifying the performance of the equipped glider, if NegativeOctopus Neutral is in your party."
   },
   "SkillUnlock_NightBlueHorse": {
     "localized_name": "Starryon Saddle",
@@ -8365,11 +8433,11 @@
   },
   "SkillUnlock_RaijinDaughter": {
     "localized_name": "Dazzi's Necklace",
-    "description": "Collar for Dazzi. If Dazzi is in your team, it will stay by your side and attack enemies in tandem."
+    "description": "Collar for Dazzi. If Dazzi is in your party, it will stay by your side and attack enemies in tandem."
   },
   "SkillUnlock_RaijinDaughter_Water": {
     "localized_name": "Dazzi Noct's Necklace",
-    "description": "Collar for RaijinDaughter Water. If RaijinDaughter Water is in your team, it will stay by your side and attack enemies in tandem."
+    "description": "Collar for RaijinDaughter Water. If RaijinDaughter Water is in your party, it will stay by your side and attack enemies in tandem."
   },
   "SkillUnlock_RedArmorBird": {
     "localized_name": "Ragnahawk Saddle",
@@ -8497,11 +8565,11 @@
   },
   "SkillUnlock_WindChimes": {
     "localized_name": "Hangyu's Gloves",
-    "description": "Gloves for modifying the performance of the equipped glider, if Hangyu is in your team."
+    "description": "Gloves for modifying the performance of the equipped glider, if Hangyu is in your party."
   },
   "SkillUnlock_WindChimes_Ice": {
     "localized_name": "Hangyu Cryst's Glove",
-    "description": "Gloves for modifying the performance of the equipped glider, if WindChimes Ice is in your team."
+    "description": "Gloves for modifying the performance of the equipped glider, if WindChimes Ice is in your party."
   },
   "SkillUnlock_Yeti": {
     "localized_name": "Wumpo Saddle",
@@ -8885,23 +8953,23 @@
   },
   "Sword": {
     "localized_name": "Sword",
-    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure. Requires WeaponFactory Dirty 01 to craft."
+    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure."
   },
   "Sword_2": {
     "localized_name": "Sword",
-    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure. Requires WeaponFactory Dirty 01 to craft."
+    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure."
   },
   "Sword_3": {
     "localized_name": "Sword",
-    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure. Requires WeaponFactory Dirty 01 to craft."
+    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure."
   },
   "Sword_4": {
     "localized_name": "Sword",
-    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure. Requires WeaponFactory Dirty 01 to craft."
+    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure."
   },
   "Sword_5": {
     "localized_name": "Sword",
-    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure. Requires WeaponFactory Dirty 01 to craft."
+    "description": "Sword for close-range combat. The blade is extremely sharp! Mightier than a pen, for sure."
   },
   "TechnologyBook_G1": {
     "localized_name": "Advanced Technical Manual",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "Wood",
-    "description": "Material for structures and items. Can be obtained by cutting trees."
+    "description": "Material for structures and items. Obtained by chopping down trees. Can be broken down at a Crusher to obtain Fiber."
   },
   "Wood_Ancient": {
     "localized_name": "Ancient Bark",

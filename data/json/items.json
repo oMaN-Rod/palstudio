@@ -1684,7 +1684,7 @@
     "group": "KeyItem",
     "type_a": "Essential",
     "type_b": "Essential_AdditionalInventory",
-    "rank": 1,
+    "rank": 2,
     "rarity": 0,
     "max_stack_count": 9999,
     "weight": 0.0,
@@ -5702,6 +5702,19 @@
     "price": 10000,
     "sort_id": 7503,
     "icon": "t_itemicon_material_blueprint",
+    "disabled": false
+  },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "group": "Common",
+    "type_a": "Blueprint",
+    "type_b": "Blueprint",
+    "rank": 1,
+    "rarity": 4,
+    "max_stack_count": 9999,
+    "weight": 0.0,
+    "price": 10000,
+    "sort_id": 9027,
+    "icon": "t_itemicon_blueprint_building",
     "disabled": false
   },
   "Blueprint_GatlingGun_2": {
@@ -13404,7 +13417,7 @@
     "weight": 1.0,
     "price": 2640,
     "sort_id": 5401,
-    "icon": "t_itemicon_material_cloth",
+    "icon": "t_itemicon_material_cloth2",
     "disabled": false
   },
   "ClothArmor": {
@@ -14819,6 +14832,19 @@
     "sort_id": 4095,
     "icon": "t_itemicon_food_egg",
     "corruption_factor": 0.16666667,
+    "disabled": false
+  },
+  "Egg_Gold": {
+    "group": "Common",
+    "type_a": "Material",
+    "type_b": "MaterialMonster",
+    "rank": 1,
+    "rarity": 4,
+    "max_stack_count": 999,
+    "weight": 0.5,
+    "price": 10000000,
+    "sort_id": 5809,
+    "icon": "t_itemicon_material_egg_gold",
     "disabled": false
   },
   "ElecBaton": {
@@ -23052,7 +23078,7 @@
     "type_b": "Money",
     "rank": 1,
     "rarity": 0,
-    "max_stack_count": 99999999,
+    "max_stack_count": 999999999,
     "weight": 0.0,
     "price": 1,
     "sort_id": 0,
@@ -23533,7 +23559,7 @@
       "durability": 400,
       "passive_skills": []
     },
-    "damage": 250,
+    "damage": 500,
     "disabled": false
   },
   "OctaviaRevolver_2": {
@@ -23552,7 +23578,7 @@
       "durability": 1200,
       "passive_skills": []
     },
-    "damage": 437,
+    "damage": 875,
     "disabled": false
   },
   "OctaviaRevolver_3": {
@@ -23571,7 +23597,7 @@
       "durability": 1600,
       "passive_skills": []
     },
-    "damage": 500,
+    "damage": 1000,
     "disabled": false
   },
   "OctaviaRevolver_4": {
@@ -23590,7 +23616,7 @@
       "durability": 2000,
       "passive_skills": []
     },
-    "damage": 562,
+    "damage": 1125,
     "disabled": false
   },
   "OctaviaRevolver_5": {
@@ -23609,7 +23635,7 @@
       "durability": 2400,
       "passive_skills": []
     },
-    "damage": 625,
+    "damage": 1875,
     "disabled": false
   },
   "OctaviaShotgun": {
@@ -23628,7 +23654,7 @@
       "durability": 150,
       "passive_skills": []
     },
-    "damage": 230,
+    "damage": 690,
     "disabled": false
   },
   "OctaviaShotgun_2": {
@@ -23647,7 +23673,7 @@
       "durability": 225,
       "passive_skills": []
     },
-    "damage": 402,
+    "damage": 1207,
     "disabled": false
   },
   "OctaviaShotgun_3": {
@@ -23666,7 +23692,7 @@
       "durability": 300,
       "passive_skills": []
     },
-    "damage": 460,
+    "damage": 1380,
     "disabled": false
   },
   "OctaviaShotgun_4": {
@@ -23685,7 +23711,7 @@
       "durability": 450,
       "passive_skills": []
     },
-    "damage": 517,
+    "damage": 1552,
     "disabled": false
   },
   "OctaviaShotgun_5": {
@@ -23704,7 +23730,7 @@
       "durability": 600,
       "passive_skills": []
     },
-    "damage": 575,
+    "damage": 1725,
     "disabled": false
   },
   "OctopusGirl_Takoyaki": {
@@ -26584,6 +26610,91 @@
     },
     "disabled": false
   },
+  "PalEgg_SpecialMutationPal_01": {
+    "group": "Common",
+    "type_a": "Material",
+    "type_b": "MaterialPalEgg",
+    "rank": 1,
+    "rarity": 0,
+    "max_stack_count": 1,
+    "weight": 10.0,
+    "price": 10,
+    "sort_id": 5756,
+    "icon": "t_itemicon_material_palegg_specialmutationpal",
+    "dynamic": {
+      "type": "egg",
+      "passive_skills": []
+    },
+    "disabled": false
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "group": "Common",
+    "type_a": "Material",
+    "type_b": "MaterialPalEgg",
+    "rank": 1,
+    "rarity": 1,
+    "max_stack_count": 1,
+    "weight": 10.0,
+    "price": 10,
+    "sort_id": 5757,
+    "icon": "t_itemicon_material_palegg_specialmutationpal",
+    "dynamic": {
+      "type": "egg",
+      "passive_skills": []
+    },
+    "disabled": false
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "group": "Common",
+    "type_a": "Material",
+    "type_b": "MaterialPalEgg",
+    "rank": 1,
+    "rarity": 2,
+    "max_stack_count": 1,
+    "weight": 25.0,
+    "price": 10,
+    "sort_id": 5758,
+    "icon": "t_itemicon_material_palegg_specialmutationpal",
+    "dynamic": {
+      "type": "egg",
+      "passive_skills": []
+    },
+    "disabled": false
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "group": "Common",
+    "type_a": "Material",
+    "type_b": "MaterialPalEgg",
+    "rank": 1,
+    "rarity": 3,
+    "max_stack_count": 1,
+    "weight": 25.0,
+    "price": 10,
+    "sort_id": 5759,
+    "icon": "t_itemicon_material_palegg_specialmutationpal",
+    "dynamic": {
+      "type": "egg",
+      "passive_skills": []
+    },
+    "disabled": false
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "group": "Common",
+    "type_a": "Material",
+    "type_b": "MaterialPalEgg",
+    "rank": 1,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 50.0,
+    "price": 10,
+    "sort_id": 5760,
+    "icon": "t_itemicon_material_palegg_specialmutationpal",
+    "dynamic": {
+      "type": "egg",
+      "passive_skills": []
+    },
+    "disabled": false
+  },
   "PalEgg_Water_01": {
     "group": "Common",
     "type_a": "Material",
@@ -26704,6 +26815,23 @@
         "PoseidonOrca",
         "Suzaku_Water"
       ]
+    },
+    "disabled": false
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "group": "Common",
+    "type_a": "Material",
+    "type_b": "MaterialPalEgg",
+    "rank": 1,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 50.0,
+    "price": 10,
+    "sort_id": 5761,
+    "icon": "t_itemicon_material_palegg_worldtreedragon_01",
+    "dynamic": {
+      "type": "egg",
+      "passive_skills": []
     },
     "disabled": false
   },
@@ -29158,6 +29286,94 @@
     "icon": "t_itemicon_material_playerdropitem",
     "disabled": false
   },
+  "Player_Outfit_DesertBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1158,
+    "icon": "t_itemicon_armor_player_outfit_desertboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1157,
+    "icon": "t_itemicon_armor_player_outfit_electricboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_ForestBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1156,
+    "icon": "t_itemicon_armor_player_outfit_forestboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_GrassBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1155,
+    "icon": "t_itemicon_armor_player_outfit_grassboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
   "Player_Outfit_Kigurumi001": {
     "group": "Body",
     "type_a": "Armor",
@@ -29169,6 +29385,116 @@
     "price": 74520,
     "sort_id": 1145,
     "icon": "t_itemicon_armor_kigurumi001_armor",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1160,
+    "icon": "t_itemicon_armor_player_outfit_sakurajimaboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_SnowBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1159,
+    "icon": "t_itemicon_armor_player_outfit_snowboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1162,
+    "icon": "t_itemicon_armor_player_outfit_sorajimaboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_VikingBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1161,
+    "icon": "t_itemicon_armor_player_outfit_vikingboss001",
+    "dynamic": {
+      "type": "armor",
+      "durability": 1800,
+      "passive_skills": [
+        "TemperatureResist_Cold1",
+        "TemperatureResist_Heat1"
+      ]
+    },
+    "defense": 50,
+    "disabled": false
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "group": "Body",
+    "type_a": "Armor",
+    "type_b": "ArmorBody",
+    "rank": 99,
+    "rarity": 4,
+    "max_stack_count": 1,
+    "weight": 30.0,
+    "price": 5000,
+    "sort_id": 1163,
+    "icon": "t_itemicon_armor_player_outfit_worldtreeboss001",
     "dynamic": {
       "type": "armor",
       "durability": 1800,
@@ -32442,7 +32768,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10200,
+    "sort_id": 10201,
     "icon": "t_itemicon_essential_skillunlock_shotgun",
     "disabled": false
   },
@@ -32507,7 +32833,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10195,
+    "sort_id": 10196,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -32520,7 +32846,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10179,
+    "sort_id": 10180,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -32650,7 +32976,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10198,
+    "sort_id": 10199,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -32663,7 +32989,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10199,
+    "sort_id": 10200,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -32793,7 +33119,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10182,
+    "sort_id": 10183,
     "icon": "t_itemicon_essential_skillunlock_minigun",
     "disabled": false
   },
@@ -32832,7 +33158,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10153,
+    "sort_id": 10154,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -32871,7 +33197,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10154,
+    "sort_id": 10155,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -32884,7 +33210,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10155,
+    "sort_id": 10156,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -32988,7 +33314,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10162,
+    "sort_id": 10163,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33001,7 +33327,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10163,
+    "sort_id": 10164,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33014,7 +33340,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10176,
+    "sort_id": 10177,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33053,7 +33379,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10203,
+    "sort_id": 10204,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33066,7 +33392,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10196,
+    "sort_id": 10197,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33079,7 +33405,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10197,
+    "sort_id": 10198,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33092,7 +33418,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10156,
+    "sort_id": 10157,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33105,7 +33431,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10157,
+    "sort_id": 10158,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33118,7 +33444,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10164,
+    "sort_id": 10165,
     "icon": "t_itemicon_essential_skillunlock_grenadelauncher",
     "disabled": false
   },
@@ -33131,7 +33457,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10165,
+    "sort_id": 10166,
     "icon": "t_itemicon_essential_skillunlock_grenadelauncher",
     "disabled": false
   },
@@ -33144,7 +33470,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10184,
+    "sort_id": 10185,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33248,7 +33574,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10166,
+    "sort_id": 10167,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33287,7 +33613,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10185,
+    "sort_id": 10186,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33300,7 +33626,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10186,
+    "sort_id": 10187,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33322,11 +33648,11 @@
     "type_a": "Essential",
     "type_b": "Essential_PalGear",
     "rank": 0,
-    "rarity": 3,
+    "rarity": 1,
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10204,
+    "sort_id": 10152,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33482,7 +33808,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10191,
+    "sort_id": 10192,
     "icon": "t_itemicon_essential_skillunlock_multimissile",
     "disabled": false
   },
@@ -33495,7 +33821,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10192,
+    "sort_id": 10193,
     "icon": "t_itemicon_essential_skillunlock_multimissile",
     "disabled": false
   },
@@ -33508,7 +33834,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10152,
+    "sort_id": 10153,
     "icon": "t_itemicon_essential_skillunlock_harness",
     "disabled": false
   },
@@ -33547,7 +33873,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10167,
+    "sort_id": 10168,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33560,7 +33886,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10168,
+    "sort_id": 10169,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33599,7 +33925,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10201,
+    "sort_id": 10202,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33625,7 +33951,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10180,
+    "sort_id": 10181,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33638,7 +33964,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10181,
+    "sort_id": 10182,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33742,7 +34068,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10173,
+    "sort_id": 10174,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33807,7 +34133,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10169,
+    "sort_id": 10170,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33833,7 +34159,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10170,
+    "sort_id": 10171,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33846,7 +34172,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10171,
+    "sort_id": 10172,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33885,7 +34211,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10177,
+    "sort_id": 10178,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33898,7 +34224,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10178,
+    "sort_id": 10179,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33924,7 +34250,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10202,
+    "sort_id": 10203,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33937,7 +34263,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10189,
+    "sort_id": 10190,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33950,7 +34276,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10190,
+    "sort_id": 10191,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33976,7 +34302,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10158,
+    "sort_id": 10159,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -33989,7 +34315,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10159,
+    "sort_id": 10160,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34002,7 +34328,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10160,
+    "sort_id": 10161,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34028,7 +34354,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10161,
+    "sort_id": 10162,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34041,7 +34367,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10172,
+    "sort_id": 10173,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34080,7 +34406,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10187,
+    "sort_id": 10188,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34093,7 +34419,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10188,
+    "sort_id": 10189,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34106,7 +34432,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10174,
+    "sort_id": 10175,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34119,7 +34445,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10175,
+    "sort_id": 10176,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34158,7 +34484,7 @@
     "max_stack_count": 9999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10183,
+    "sort_id": 10184,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34236,7 +34562,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10193,
+    "sort_id": 10194,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -34249,7 +34575,7 @@
     "max_stack_count": 999999,
     "weight": 0.0,
     "price": 0,
-    "sort_id": 10194,
+    "sort_id": 10195,
     "icon": "t_itemicon_essential_skillunlock_saddle",
     "disabled": false
   },
@@ -36457,7 +36783,7 @@
     "group": "KeyItem",
     "type_a": "Essential",
     "type_b": "Essential_UnlockPlayerFuture",
-    "rank": 1,
+    "rank": 2,
     "rarity": 4,
     "max_stack_count": 9999,
     "weight": 0.0,
@@ -36470,7 +36796,7 @@
     "group": "KeyItem",
     "type_a": "Essential",
     "type_b": "Essential_UnlockPlayerFuture",
-    "rank": 1,
+    "rank": 4,
     "rarity": 4,
     "max_stack_count": 9999,
     "weight": 0.0,
@@ -36496,7 +36822,7 @@
     "group": "KeyItem",
     "type_a": "Essential",
     "type_b": "Essential_UnlockPlayerFuture",
-    "rank": 1,
+    "rank": 2,
     "rarity": 2,
     "max_stack_count": 9999,
     "weight": 0.0,
@@ -36509,7 +36835,7 @@
     "group": "KeyItem",
     "type_a": "Essential",
     "type_b": "Essential_UnlockPlayerFuture",
-    "rank": 1,
+    "rank": 4,
     "rarity": 3,
     "max_stack_count": 9999,
     "weight": 0.0,
@@ -36535,7 +36861,7 @@
     "group": "KeyItem",
     "type_a": "Essential",
     "type_b": "Essential_UnlockPlayerFuture",
-    "rank": 4,
+    "rank": 2,
     "rarity": 3,
     "max_stack_count": 9999,
     "weight": 0.0,
@@ -36749,7 +37075,7 @@
     "icon": "t_itemicon_weapon_widepenetrateshotgun",
     "dynamic": {
       "type": "weapon",
-      "durability": 950,
+      "durability": 9500,
       "magazine_size": 30,
       "passive_skills": []
     },
@@ -36782,7 +37108,7 @@
     "icon": "t_itemicon_weapon_widepenetrateshotgun",
     "dynamic": {
       "type": "weapon",
-      "durability": 1425,
+      "durability": 14250,
       "magazine_size": 32,
       "passive_skills": []
     },
@@ -36802,7 +37128,7 @@
     "icon": "t_itemicon_weapon_widepenetrateshotgun",
     "dynamic": {
       "type": "weapon",
-      "durability": 1900,
+      "durability": 19000,
       "magazine_size": 34,
       "passive_skills": []
     },
@@ -36822,7 +37148,7 @@
     "icon": "t_itemicon_weapon_widepenetrateshotgun",
     "dynamic": {
       "type": "weapon",
-      "durability": 2850,
+      "durability": 28500,
       "magazine_size": 36,
       "passive_skills": []
     },
@@ -36842,7 +37168,7 @@
     "icon": "t_itemicon_weapon_widepenetrateshotgun",
     "dynamic": {
       "type": "weapon",
-      "durability": 3800,
+      "durability": 38000,
       "magazine_size": 38,
       "passive_skills": []
     },
@@ -37121,7 +37447,7 @@
     "rank": 1,
     "rarity": 2,
     "max_stack_count": 9999,
-    "weight": 1.0,
+    "weight": 0.1,
     "price": 5000,
     "sort_id": 5069,
     "icon": "t_itemicon_material_worldtreeholywater",

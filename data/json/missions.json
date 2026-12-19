@@ -3,6 +3,14 @@
     "quest_type": "EPalQuestType::Hidden",
     "disabled": true
   },
+  "Hidden_TowerBossBase_SakurajimaBoss_Caramel": {
+    "quest_type": "EPalQuestType::Hidden",
+    "disabled": true
+  },
+  "Hidden_TowerBossBase_SakurajimaBoss_Sweet": {
+    "quest_type": "EPalQuestType::Hidden",
+    "disabled": true
+  },
   "Hidden_WhaleWhistlePickUpTrigger": {
     "quest_type": "EPalQuestType::Hidden",
     "disabled": true
@@ -62,9 +70,9 @@
   "Main_CaptureDeerGround": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -456797.8,
-      "y": 197837.9,
-      "z": -800.0
+      "x": -444000.0,
+      "y": 183140.0,
+      "z": -1410.0
     },
     "rewards": {
       "exp": 1500,
@@ -543,8 +551,90 @@
       ]
     }
   },
+  "Sub_BossCapture_Auri": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 102669
+    }
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 10647
+    }
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 5172
+    }
+  },
+  "Sub_BossCapture_Lily": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 2130
+    }
+  },
+  "Sub_BossCapture_Saya": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 28899
+    }
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 21294
+    }
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 39546
+    }
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "items": [
+        {
+          "id": "Blueprint_Furniture_PalEgg_WorldTreeDragon",
+          "count": 1
+        }
+      ],
+      "eggs": [
+        {
+          "item_id": "PalEgg_WorldTreeDragon_01",
+          "pal": "BOSS_WorldTreeDragon_otomo",
+          "level": 1,
+          "rank": 1,
+          "talent_level": -1
+        }
+      ]
+    }
+  },
   "Sub_BossDefeatReward": {
     "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "items": [
+        {
+          "id": "Blueprint_Furniture_PalEgg_WorldTreeDragon",
+          "count": 1
+        }
+      ],
+      "eggs": [
+        {
+          "item_id": "PalEgg_WorldTreeDragon_01",
+          "pal": "BOSS_WorldTreeDragon_otomo",
+          "level": 1,
+          "rank": 1,
+          "talent_level": -1
+        }
+      ]
+    }
   },
   "Sub_Breeder01": {
     "quest_type": "EPalQuestType::Sub",
@@ -1166,6 +1256,18 @@
       ]
     }
   },
+  "Sub_SkinChange": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 940,
+      "items": [
+        {
+          "id": "Money",
+          "count": 10000
+        }
+      ]
+    }
+  },
   "Sub_StrongOldMan01": {
     "quest_type": "EPalQuestType::Sub",
     "rewards": {
@@ -1231,6 +1333,136 @@
         },
         {
           "id": "Rankup_Arbitrary",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 143736
+    }
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "quest_type": "EPalQuestType::Sub"
+  },
+  "Sub_YakushimaBoss002": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 35490,
+      "items": [
+        {
+          "id": "Money",
+          "count": 100000
+        },
+        {
+          "id": "AffectionFruit_01",
+          "count": 1
+        },
+        {
+          "id": "Blueprint_YakushimaBlade003_3",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "Sub_YakushimaDungeon": {
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "exp": 17745,
+      "items": [
+        {
+          "id": "Money",
+          "count": 30000
+        },
+        {
+          "id": "AffectionFruit_02",
+          "count": 1
+        },
+        {
+          "id": "Blueprint_YakushimaBlade002_3",
           "count": 1
         }
       ]

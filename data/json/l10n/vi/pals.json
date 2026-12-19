@@ -319,6 +319,10 @@
     "localized_name": "Thẩm Phán Tổ Chức Bảo vệ Pal",
     "description": null
   },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "Thẩm Phán Tổ Chức Bảo vệ Pal",
+    "description": null
+  },
   "Believer_Fat_Cane_Tower": {
     "localized_name": "Thẩm Phán Tổ Chức Bảo vệ Pal",
     "description": null
@@ -479,6 +483,10 @@
     "localized_name": "Chikipi",
     "description": "Thật yếu ớt, mà lại ngon khó cưỡng. So với SheepBall, đây là một trong những Pal yếu nhất. Săn bao nhiêu cũng không hết, chúng cứ mọc ra từ đâu ấy."
   },
+  "ChickenPal_Gold": {
+    "localized_name": "Chikipi",
+    "description": null
+  },
   "ClioneTwins": {
     "localized_name": "Amione",
     "description": "Chỉ cần một con biến mất, kẻ thay thế sẽ từ đâu đó tìm đến ngay lập tức. Rồi chúng lại chung sống hòa thuận như chưa từng có chuyện gì xảy ra. Với Amione, điều quan trọng nhất là phải hòa hợp với nhau."
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "Xenolord",
-    "description": "– Đã đến địa điểm mục tiêu. Ưu tiên hàng đầu: Tìm kiếm Rồng Sao Băng. – Ghi chú: Thời hạn hoàn thành chế ngự: < ://Error_Code:126DC > năm trước. – Bổ sung: Không có dấu vết chế ngự. Xác nhận đã hòa nhập. Bắt đầu loại bỏ. – Nhắc nhở nghiệp vụ: Tuyệt đối không được quên hoặc ăn thông tin quan trọng!"
+    "description": "– Đã đến địa điểm mục tiêu. Ưu tiên hàng đầu: Tìm kiếm Rồng Sao Băng. – Ghi chú: Thời hạn hoàn thành chế ngự: < ://Error_Code:146DC > năm trước. – Bổ sung: Không có dấu vết chế ngự. Xác nhận đã hòa nhập. Bắt đầu loại bỏ. – Nhắc nhở nghiệp vụ: Tuyệt đối không được quên hoặc ăn thông tin quan trọng!"
   },
   "DarkScorpion": {
     "localized_name": "Menasting",
@@ -562,6 +570,10 @@
   "Deer_Ground": {
     "localized_name": "Eikthyrdeer Terra",
     "description": "Con nào có cặp sừng cứng nhất sẽ trở thành thủ lĩnh. Nếu mất sừng, tư cách thủ lĩnh cũng mất đi. Pal sẽ rời đàn trong sự tiễn biệt của các thành viên, lặng lẽ về với đất mẹ."
+  },
+  "DesertBoss": {
+    "localized_name": "Marcus",
+    "description": null
   },
   "Doctor": {
     "localized_name": "Dân Đảo",
@@ -608,8 +620,12 @@
     "description": "Thả một chú Snock vào bồn tắm để tận hưởng cảm giác 'tắm điện' là một liệu pháp dưỡng sinh rất chi là cổ truyền. Nói một cách hoa mỹ, đây chính là cách ngắn nhất để... đoàn tụ với tổ tiên."
   },
   "ElecSnail_Ground": {
-    "localized_name": "Snock Lux",
-    "description": "Thả một chú Snock Lux đã được nung nóng vào bồn tắm để tận hưởng cảm giác 'tắm nước sôi sùng sục' là mốt từ thời xa xưa, nhưng nhờ cơn sốt Retro gần đây, liệu pháp này đã trở thành một Hot Trend cực kỳ... nóng bỏng."
+    "localized_name": "Snock Terra",
+    "description": "Thả một chú Snock Terra đã được nung nóng vào bồn tắm để tận hưởng cảm giác 'tắm nước sôi sùng sục' là mốt từ thời xa xưa, nhưng nhờ cơn sốt Retro gần đây, liệu pháp này đã trở thành một Hot Trend cực kỳ... nóng bỏng."
+  },
+  "ElectricBoss": {
+    "localized_name": "Axel",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "Dân Đảo",
@@ -941,7 +957,7 @@
   },
   "FlowerPrince": {
     "localized_name": "Dandilord",
-    "description": "Trú ngụ nơi cổ thụ từ thuở xa xưa, nó cứ đứng lặng lẽ bên Cây Thế Giới để bảo vệ một điều gì đó. Bảo vệ cái gì, tại sao phải bảo vệ,Dandilord nó cũng chẳng thấu. Bởi vì Cây Thế Giới biết rõ mọi chuyện. Và màn sương nó điều khiển sẽ cho nó nhìn thấy chân tướng."
+    "description": "Trú ngụ nơi cổ thụ từ thuở xa xưa, nó cứ đứng lặng lẽ bên Cây Thế Giới để bảo vệ một điều gì đó. Bảo vệ cái gì, tại sao phải bảo vệ, Dandilord nó cũng chẳng thấu. Bởi vì Cây Thế Giới biết rõ mọi chuyện. Và màn sương nó điều khiển sẽ cho nó nhìn thấy chân tướng."
   },
   "FlowerRabbit": {
     "localized_name": "Flopie",
@@ -958,6 +974,14 @@
   "FlyingManta_Thunder": {
     "localized_name": "Celaray Lux",
     "description": "Hoa văn bắt mắt trên cơ thể giúp chúng thu hút bạn tình. Từ xa xưa, Celaray Lux đã gây ra không ít vụ điện giật, giờ đây, trên hòn đảo này, chỉ cần thấy sọc vàng đen là mọi loài đều tự động tránh xa."
+  },
+  "ForestBoss": {
+    "localized_name": "Lily",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "Lily",
+    "description": null
   },
   "FoxExorcist": {
     "localized_name": "Flaracle",
@@ -983,6 +1007,10 @@
     "localized_name": "Victor & Shadowbeak",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Victor & Shadowbeak",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "Auri & Shaolong",
     "description": "Khi gặp được người bạn đời định mệnh, Pal này sẽ tháo chiếc vòng đang trôi lơ lửng ở giữa cơ thể mình ra để trao đổi với đối phương."
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "Auri & Shaolong",
     "description": "Khi gặp được người bạn đời định mệnh, Pal này sẽ tháo chiếc vòng đang trôi lơ lửng ở giữa cơ thể mình ra để trao đổi với đối phương."
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Auri & Shaolong",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "Zoe & Grizzbolt",
@@ -1011,6 +1043,14 @@
     "localized_name": "Marcus & Faleris",
     "description": "Khi tìm thấy một đàn con mồi loài Pal này sẽ dùng lốc xoáy thiêu đốt để đốt cháy toàn bộ khu vực xung quanh. Khu vực nơi Faleris sinh sống có mùi rất hấp dẫn."
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "Lily & Lyleen",
     "description": "Đây là một loài Pal hiền lành, đầy lòng nhân ái. Pal chăm sóc những Pal nhỏ đã mất cha mẹ. Cách Pal dạy dỗ là dùng SolarBeam với toàn bộ sức mạnh."
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "Lily & Lyleen",
     "description": "Đây là một loài Pal hiền lành, đầy lòng nhân ái. Pal chăm sóc những Pal nhỏ đã mất cha mẹ. Cách Pal dạy dỗ là dùng SolarBeam với toàn bộ sức mạnh."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Lily & Lyleen",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "Saya & Selyne",
@@ -1031,6 +1075,10 @@
     "localized_name": "Selyne",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Saya & Selyne",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "Bjorn & Bastigor",
     "description": "Cứ thấy cái gì tròn tròn, Pal lại muốn đấm cho một phát. Đối với SnowTigerBeastMan, điều khó khăn thứ hai sau đấu tranh sinh tồn chính là hoàn thành một người tuyết."
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "Bjorn & Bastigor",
     "description": "Cứ thấy cái gì tròn tròn, Pal lại muốn đấm cho một phát. Đối với SnowTigerBeastMan, điều khó khăn thứ hai sau đấu tranh sinh tồn chính là hoàn thành một người tuyết."
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "Bjorn & Bastigor",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "Axel & Orserk",
@@ -1047,11 +1099,19 @@
     "localized_name": "Axel & Orserk",
     "description": "Pal truyền điện từ vết thương vào cơ thể đối thủ, thiêu đốt cơ thể đối thủ. Trận chiến giữa các Orserk thường kết thúc trong nháy mắt."
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Axel & Orserk",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "Zenara & Astralym",
     "description": "Kết cục bi thảm của một Pal bí ẩn từng bay đến Palpagos từ rất lâu trước đây. Nó từng như một trận tai ương mang đến sự hủy diệt và rồi bị phong ấn trong một thời gian dài, nhưng cuối cùng đã bị khuất phục dưới tay một Nhà Huấn Luyện Pal nào đó."
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "Zenara & Astralym",
+    "description": "Kết cục bi thảm của một Pal bí ẩn từng bay đến Palpagos từ rất lâu trước đây. Nó từng như một trận tai ương mang đến sự hủy diệt và rồi bị phong ấn trong một thời gian dài, nhưng cuối cùng đã bị khuất phục dưới tay một Nhà Huấn Luyện Pal nào đó."
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "Zenara & Astralym",
     "description": "Kết cục bi thảm của một Pal bí ẩn từng bay đến Palpagos từ rất lâu trước đây. Nó từng như một trận tai ương mang đến sự hủy diệt và rồi bị phong ấn trong một thời gian dài, nhưng cuối cùng đã bị khuất phục dưới tay một Nhà Huấn Luyện Pal nào đó."
   },
@@ -1695,6 +1755,10 @@
     "localized_name": "Thương Nhân Chợ Đen",
     "description": null
   },
+  "Male_DarkTrader01_Quest": {
+    "localized_name": "Thương Nhân Chợ Đen",
+    "description": null
+  },
   "Male_DarkTrader02": {
     "localized_name": "Thương Nhân Huy Chương",
     "description": null
@@ -1993,7 +2057,7 @@
   },
   "Mothman": {
     "localized_name": "Silvance",
-    "description": "Trú ngụ nơi cổ thụ từ thuở xa xưa, nó cứ đứng lặng lẽ bên Cây Thế Giới để bảo vệ một điều gì đó. Bảo vệ cái gì, tại sao phải bảo vệ,Silvance nó cũng chẳng bận tâm. Bởi vì Cây Thế Giới sẽ mách bảo cho nó. Và những bào tử mà nó điều khiển chắc chắn sẽ biết đâu là kẻ thù."
+    "description": "Trú ngụ nơi cổ thụ từ thuở xa xưa, nó cứ đứng lặng lẽ bên Cây Thế Giới để bảo vệ một điều gì đó. Bảo vệ cái gì, tại sao phải bảo vệ, Silvance nó cũng chẳng bận tâm. Bởi vì Cây Thế Giới sẽ mách bảo cho nó. Và những bào tử mà nó điều khiển chắc chắn sẽ biết đâu là kẻ thù."
   },
   "MummyPal": {
     "localized_name": "Gildra",
@@ -2211,6 +2275,14 @@
     "localized_name": "Faleris Aqua",
     "description": "Khi tìm thấy đàn con mồi sinh vật này sẽ dùng một dòng nước cực mạnh để cuốn trôi toàn bộ khu vực xung quanh. Thường thì con mồi sẽ bị cuốn đi đâu đó mất tích nên gọi là săn mồi thì không biết có đúng hay không nữa."
   },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "Faleris Aqua",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "Blazamut",
+    "description": null
+  },
   "PREDATOR_LazyDragon": {
     "localized_name": "Relaxaurus",
     "description": "Trái ngược với vẻ ngoài ỉu xìu, Pal lại khá hung dữ. Mọi thứ đập vào mắt Pal đều được coi là thức ăn và cố gắng săn bắt bằng mọi giá."
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "Blazehowl Noct",
     "description": "Mặc dù thích thịt sạch, nhưng Pal luôn phải ăn thịt bị nhiễm độc. Chẳng qua là do Pal dùng móng vuốt hắc ám làm vũ khí nên chẳng hề hay biết con mồi đã bị dính lời nguyền."
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "Blazehowl Noct",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "Solenne",
@@ -2235,9 +2311,17 @@
     "localized_name": "Omascul",
     "description": "Phần giống như mặt nạ thực ra không phải là khuôn mặt thật. Cứ ngỡ Pal đang ở ngay đây, nhưng hóa ra lại không. Có vẻ như Pal luôn dõi theo chúng ta từ đâu đó. Nếu quay lại, hình như Pal đang ở đó."
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "Omascul",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "Starryon",
     "description": "Bộ bờm đẹp bồng bềnh như dòng suối là niềm kiêu hãnh lớn nhất của Pal. Chỉ cần thấy một sợi lông chẻ ngọn, Pal sẽ xấu hổ đến mức không thể tập trung chạy. Vì lông của Pal sẽ bị xù lên do tĩnh điện nên Pal tuyệt đối không muốn Azurmane đến gần mình."
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "Starryon",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "Leafan",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "Cryolinx Terra",
     "description": "Với bàn tay to lớn, Pal có thể dễ dàng mang theo nhiều thứ. Chỉ có điều chân hơi ngắn nên đi bộ chậm rì mới đi nửa đường là trời đã tối mịt."
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "Cryolinx Terra",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "Wumpo",
@@ -2420,6 +2508,10 @@
     "description": null
   },
   "Police_Invader_Rifle": {
+    "localized_name": "Xạ Thủ Đội Tự Vệ",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
     "localized_name": "Xạ Thủ Đội Tự Vệ",
     "description": null
   },
@@ -2740,11 +2832,11 @@
     "description": "Một loài Pal sống bằng nghề săn bắn ở khu vực bãi đá, có những đặc tính rất giống con người. Khi xương của Robinquill Terra được tìm thấy trong các phế tích, ở đó luôn có cả xương người."
   },
   "RockBeast": {
-    "localized_name": "Kuprok",
+    "localized_name": "Pierdon",
     "description": "Loài này thường tự đập mình vào những tảng đá cứng để duy trì hình dạng lý tưởng. Nếu thấy con nào bị móp méo, tốt nhất cứ mặc kệ chúng đi. Nếu ví với con người, thì có lẽ đó là lúc lỡ tay cắt tóc mái quá ngắn."
   },
   "RockBeast_Ice": {
-    "localized_name": "Kuprok Cryst",
+    "localized_name": "Pierdon Cryst",
     "description": "Nó vừa tắm nắng vừa xoay người để tạo hình cho lớp băng trên người. Nếu thấy con nào có hình dáng mất cân đối, tốt nhất cứ mặc kệ nó đi. Nếu ví với con người, thì có lẽ đó là lúc lỡ tay tỉa tóc mai quá ngắn thôi."
   },
   "Ronin": {
@@ -2782,6 +2874,10 @@
   "SakuraSaurus_Water": {
     "localized_name": "Broncherry Aqua",
     "description": "Mùi hương cơ thể của Pal thay đổi đáng kể trước và sau khi ghép đôi. Mùi hương trước khi tìm được bạn đời được cho là rất dễ chịu, được gọi là |Hương thuần khiết|."
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Saya",
+    "description": null
   },
   "SalesPerson": {
     "localized_name": "Thương Nhân Lang Thang",
@@ -2844,7 +2940,7 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "Trực Thăng Vũ Trang",
+    "localized_name": "Trực Thăng Đội Tự Vệ",
     "description": null
   },
   "Sekhmet": {
@@ -2875,6 +2971,10 @@
     "localized_name": "Dogen",
     "description": "Pal luôn cố gắng đạt tới cảnh giới vô ngã bằng cách chăm chỉ thiền định. Sau khi đối diện với mọi ham muốn trần tục và thấy lòng nhẹ nhõm Pal sẽ làm một bữa thật no rồi lại tự nhủ: Hôm nay lại ăn quá nhiều rồi."
   },
+  "SkinChangeGuide": {
+    "localized_name": "Nhà Huấn Luyện Pal Sành Điệu",
+    "description": null
+  },
   "SkyDragon": {
     "localized_name": "Quivern",
     "description": "Nếu có Quivern làm gối ôm ngủ thì sẽ êm ái như ở thiên đường nhưng nếu vớ phải con nào ngủ hay quẫy bạn sẽ bị Pal đè cho lên thiên đường luôn."
@@ -2899,6 +2999,10 @@
     "localized_name": "Venusa",
     "description": "Mỗi khi có điều gì không hiểu, nó lại cùng đám rắn trên đầu mở một cuộc họp bàn. Thế nhưng, vì rốt cuộc tất cả cũng chỉ là một mình nó, nên kết quả cuối cùng của cuộc họp là mình chẳng hiểu gì cả."
   },
+  "SnowBoss": {
+    "localized_name": "Victor",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "Frostplume",
     "description": "Loài Pal này cực kỳ nhạy thời gian, sáng nào cũng thức dậy vào đúng một khung giờ cố định. Tương truyền, lý do người dân đảo Palpagos chia 1 ngày thành 24 phần là vì khi nhìn trực diện vào Frostplume đang xòe cánh có thể nhìn thấy được 24 khoảng trống."
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "Beegarde",
     "description": "Loài Pal này là kẻ tôi tớ thề trung thành với Elizabee. Bất kỳ kẻ nào dám gây hại đến nữ hoàng đều sẽ bị nó tiêu diệt ngay lập tức. Pal sẽ bảo vệ nữ hoàng bằng mọi giá, dù phải tự hủy diệt chính mình."
+  },
+  "SorajimaBoss": {
+    "localized_name": "Auri",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "Dân Đảo",
@@ -2983,6 +3091,10 @@
     "localized_name": "Orserk",
     "description": "Pal truyền điện từ vết thương vào cơ thể đối thủ, thiêu đốt cơ thể đối thủ. Trận chiến giữa các Orserk thường kết thúc trong nháy mắt."
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "Orserk",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "Dynamoff",
     "description": "Để sinh tồn ở độ cao khắc nghiệt nơi thức ăn vô cùng khan hiếm, đôi khi chúng phải ăn cả não của kẻ địch. Người ta cho rằng một nhóm cá thể muốn tìm nguồn thức ăn ổn định hơn đã hạ xuống nơi thấp hơn và phân nhánh thành Beakon."
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "Cư Dân Feybreak",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "Bjorn",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "Bjorn",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3164,6 +3284,10 @@
     "description": "Chất lượng lông của Pal tốt hơn SheepBall. Tính cách cũng phù hợp để nuôi làm gia súc hơn SheepBall. Ấy vậy mà xưa nay, Pal luôn được cưng nựng như một loài thú cưng. Đúng là dễ thương là chân lý."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "Kết cục bi thảm của một Pal bí ẩn từng bay đến Palpagos từ rất lâu trước đây. Nó từng như một trận tai ương mang đến sự hủy diệt và rồi bị phong ấn trong một thời gian dài, nhưng cuối cùng đã bị khuất phục dưới tay một Nhà Huấn Luyện Pal nào đó."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "Kết cục bi thảm của một Pal bí ẩn từng bay đến Palpagos từ rất lâu trước đây. Nó từng như một trận tai ương mang đến sự hủy diệt và rồi bị phong ấn trong một thời gian dài, nhưng cuối cùng đã bị khuất phục dưới tay một Nhà Huấn Luyện Pal nào đó."
   },

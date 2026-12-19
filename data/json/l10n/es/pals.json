@@ -319,6 +319,10 @@
     "localized_name": "Juez de la Liga de defensa de los Pals",
     "description": null
   },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "Juez de la Liga de defensa de los Pals",
+    "description": null
+  },
   "Believer_Fat_Cane_Tower": {
     "localized_name": "Juez de la Liga de defensa de los Pals",
     "description": null
@@ -479,6 +483,10 @@
     "localized_name": "Chikipi",
     "description": "Un Pal debilucho que está riquísimo. Junto con los SheepBall, se cuentan entre los Pals más débiles. No dejarán de aparecer por más que los caces."
   },
+  "ChickenPal_Gold": {
+    "localized_name": "Chikipi",
+    "description": null
+  },
   "ClioneTwins": {
     "localized_name": "Amione",
     "description": "Si falta uno, aparecerá un sustituto de la nada y se harán amigos fácilmente, como si llevaran toda la vida juntos. Para los Amione, la amistad es lo más importante."
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "Xenolord",
-    "description": "- Llegada al destino. Individuo: Priorizar búsqueda del Dragón meteorito legendario. - Nota. Fecha culminación de la conquista. Hace <://Error_Code:126DC> años. - Apéndice. Sin rastros de supresión. Naturalización confirmada. Inicio de eliminación. - Comunicación operacional: ¡no olvidar ni comerse información importante!"
+    "description": "- Llegada al destino. Individuo: Priorizar búsqueda del Dragón meteorito legendario. - Nota. Fecha culminación de la conquista. Hace <://Error_Code:146DC> años. - Apéndice. Sin rastros de supresión. Naturalización confirmada. Inicio de eliminación. - Comunicación operacional: ¡no olvidar ni comerse información importante!"
   },
   "DarkScorpion": {
     "localized_name": "Menasting",
@@ -562,6 +570,10 @@
   "Deer_Ground": {
     "localized_name": "Eikthyrdeer Terra",
     "description": "El que tenga los cuernos más duros se convierte en líder, pero si los pierde, perderá también su título. Cuando eso ocurre, abandona la manada y retorna tranquilo a la tierra."
+  },
+  "DesertBoss": {
+    "localized_name": "Marcus",
+    "description": null
   },
   "Doctor": {
     "localized_name": "Isleño",
@@ -608,8 +620,12 @@
     "description": "Existe la tradición de echar Snock en la bañera, pues dicen que darse un baño eléctrico es bueno para la salud. Bueno, no sé; peligroso es seguro."
   },
   "ElecSnail_Ground": {
-    "localized_name": "Snock Lux",
-    "description": "Antaño existía la tradición de echar Snock Lux calientes en la bañera para disfrutar del agua hirviendo, y ahora esta costumbre ha vuelto a ponerse de moda."
+    "localized_name": "Snock Terra",
+    "description": "Antaño existía la tradición de echar Snock Terra calientes en la bañera para disfrutar del agua hirviendo, y ahora esta costumbre ha vuelto a ponerse de moda."
+  },
+  "ElectricBoss": {
+    "localized_name": "Axel",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "Isleño",
@@ -865,7 +881,7 @@
   },
   "FengyunDeeper_Electric": {
     "localized_name": "Fenglope Lux",
-    "description": "Hace siglosFenglope Luxcreían que si uno dibujaba a moriría alcanzado por un rayo. Con el paso del tiempo, las obras de arte a imagen de Fenglope Lux han ido perdiendo su connotación negativa, y ahora son talismanes que protegen de los rayos a sus portadores."
+    "description": "Hace siglos Fenglope Lux creían que si uno dibujaba a moriría alcanzado por un rayo. Con el paso del tiempo, las obras de arte a imagen de Fenglope Lux han ido perdiendo su connotación negativa, y ahora son talismanes que protegen de los rayos a sus portadores."
   },
   "FireCult_FlameThrower": {
     "localized_name": "Mártir de la Llama eterna",
@@ -941,7 +957,7 @@
   },
   "FlowerPrince": {
     "localized_name": "Dandilord",
-    "description": "Mora junto a los árboles desde tiempos inmemoriales, como si defendiera algo o a alguien, pero Silvance no sabe qué defiende ni por qué. Él solo confía en los árboles y en la niebla que revela la verdad."
+    "description": "Mora junto a los árboles desde tiempos inmemoriales, como si defendiera algo o a alguien, pero Dandilord no sabe qué defiende ni por qué. Él solo confía en los árboles y en la niebla que revela la verdad."
   },
   "FlowerRabbit": {
     "localized_name": "Flopie",
@@ -958,6 +974,14 @@
   "FlyingManta_Thunder": {
     "localized_name": "Celaray Lux",
     "description": "Sus llamativos colores les sirven para encontrar pareja. Muchos son los que han sufrido electrocuciones de un Celaray Lux, por lo que el patrón de rayas amarillas y negras se considera un color peligroso en la isla."
+  },
+  "ForestBoss": {
+    "localized_name": "Lily",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "Lily",
+    "description": null
   },
   "FoxExorcist": {
     "localized_name": "Flaracle",
@@ -983,6 +1007,10 @@
     "localized_name": "Victor & Shadowbeak",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Victor & Shadowbeak",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "Auri & Shaolong",
     "description": "Cuando encuentran al compañero al que estaban predestinados, se intercambian el anillo que los rodea."
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "Auri & Shaolong",
     "description": "Cuando encuentran al compañero al que estaban predestinados, se intercambian el anillo que los rodea."
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Auri & Shaolong",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "Zoe & Grizzbolt",
@@ -1011,6 +1043,14 @@
     "localized_name": "Marcus & Faleris",
     "description": "Cuando encuentra una manada de presas, consume la zona entera con un torbellino de fuego abrasador. El hogar de un Faleris huele de maravilla."
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "Lily & Lyleen",
     "description": "Un Pal muy tranquilón, con cariño para dar y tomar. Se ocupa de cuidar a otros Pals huerfanitos. La fuerza de un SolarBeam está en su disciplina."
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "Lily & Lyleen",
     "description": "Un Pal muy tranquilón, con cariño para dar y tomar. Se ocupa de cuidar a otros Pals huerfanitos. La fuerza de un SolarBeam está en su disciplina."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Lily & Lyleen",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "Saya & Selyne",
@@ -1031,6 +1075,10 @@
     "localized_name": "Selyne",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Saya & Selyne",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "Bjorn & Bastigor",
     "description": "Cuando ve un objeto redondo, le entran ganas de darle un puñetazo. Para un SnowTigerBeastMan, lo más difícil aparte de sobrevivir, es lograr completar un muñeco de nieve."
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "Bjorn & Bastigor",
     "description": "Cuando ve un objeto redondo, le entran ganas de darle un puñetazo. Para un SnowTigerBeastMan, lo más difícil aparte de sobrevivir, es lograr completar un muñeco de nieve."
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "Bjorn & Bastigor",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "Axel & Orserk",
@@ -1047,11 +1099,19 @@
     "localized_name": "Axel & Orserk",
     "description": "Lanza descargas eléctricas que penetran por las heridas del enemigo y lo fríen. Por eso las peleas entre dos Orserk no suelen durar mucho."
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Axel & Orserk",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "Zenara & Astralym",
     "description": "El destino final de un misterioso Pal que llegó a las islas Palápagos hace mucho tiempo. Tras arrasarlo todo, permaneció sellado durante mucho tiempo, pero fue derrotado por adiestradores Pal."
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "Zenara & Astralym",
+    "description": "El destino final de un misterioso Pal que llegó a las islas Palápagos hace mucho tiempo. Tras arrasarlo todo, permaneció sellado durante mucho tiempo, pero fue derrotado por adiestradores Pal."
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "Zenara & Astralym",
     "description": "El destino final de un misterioso Pal que llegó a las islas Palápagos hace mucho tiempo. Tras arrasarlo todo, permaneció sellado durante mucho tiempo, pero fue derrotado por adiestradores Pal."
   },
@@ -1177,7 +1237,7 @@
   },
   "HadesBird_Electric": {
     "localized_name": "Helzephyr Lux",
-    "description": "Puede invocar rayos del averno. Se cree que es una variante de Helzephyr, pero también existe la teoría de que podría tratarse de un Helzephyr Lux que se convirtió en Helzephyral ser alcanzado por un rayo."
+    "description": "Puede invocar rayos del averno. Se cree que es una variante de Helzephyr, pero también existe la teoría de que podría tratarse de un Helzephyr Lux que se convirtió en Helzephyr al ser alcanzado por un rayo."
   },
   "HadesBird_Oilrig": {
     "localized_name": "Helzephyr",
@@ -1593,7 +1653,7 @@
   },
   "LazyCatfish_Gold": {
     "localized_name": "Dumud Gild",
-    "description": "Su piel es sumamente reflectante. ¡Además, no hay velocidad de reflexión que supere a la de un Dumud!"
+    "description": "Su piel es sumamente reflectante. ¡Además, no hay velocidad de reflexión más lenta que la de un Dumud!"
   },
   "LazyDragon": {
     "localized_name": "Relaxaurus",
@@ -1692,6 +1752,10 @@
     "description": null
   },
   "Male_DarkTrader01_04": {
+    "localized_name": "Vendedor ilícito",
+    "description": null
+  },
+  "Male_DarkTrader01_Quest": {
     "localized_name": "Vendedor ilícito",
     "description": null
   },
@@ -2205,11 +2269,19 @@
   },
   "PREDATOR_HadesBird_Electric": {
     "localized_name": "Helzephyr Lux",
-    "description": "Puede invocar rayos del averno. Se cree que es una variante de Helzephyr, pero también existe la teoría de que podría tratarse de un Helzephyr Lux que se convirtió en Helzephyral ser alcanzado por un rayo."
+    "description": "Puede invocar rayos del averno. Se cree que es una variante de Helzephyr, pero también existe la teoría de que podría tratarse de un Helzephyr Lux que se convirtió en Helzephyr al ser alcanzado por un rayo."
   },
   "PREDATOR_Horus_Water": {
     "localized_name": "Faleris Aqua",
     "description": "Al hallar a sus presas emplea un poderoso chorro de agua con el que rocía toda la zona. Por desgracia para él, la mayoría de veces la presa acaba siendo arrastrada lejos de allí. Debería cambiar sus métodos de caza..."
+  },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "Faleris Aqua",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "Blazamut",
+    "description": null
   },
   "PREDATOR_LazyDragon": {
     "localized_name": "Relaxaurus",
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "Blazehowl Noct",
     "description": "Prefiere la carne normal, pero siempre acaba comiéndosela mancillada. Y eso es culpa de las garras imbuídas de oscuridad con las que caza y maldice a sus presas."
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "Blazehowl Noct",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "Solenne",
@@ -2235,9 +2311,17 @@
     "localized_name": "Omascul",
     "description": "La parte que parece una máscara en realidad no es su cara. Cuando crees que lo tienes delante, en realidad no está. Pero en cambio él siempre parece estar observándote a ti, desde algún lugar... Date la vuelta. Diría que está ahí."
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "Omascul",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "Starryon",
     "description": "Está muy orgulloso de su ondeante y bella melena. Le da tanta vergüenza que se le abran las puntas que, si eso ocurre, no podrá concentrarse en galopar. Prefiere que los Azurmane no se le acerquen, porque la electricidad estática malograría su magnífico peinado."
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "Starryon",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "Leafan",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "Cryolinx Terra",
     "description": "Sus patas delanteras le permiten transportar muchas cosas con facilidad. Sin embargo, las traseras son más cortas y por eso camina lentamente. A menudo se le hace de noche a mitad de camino."
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "Cryolinx Terra",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "Wumpo",
@@ -2420,6 +2508,10 @@
     "description": null
   },
   "Police_Invader_Rifle": {
+    "localized_name": "Fusilero de Los Vigilantes",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
     "localized_name": "Fusilero de Los Vigilantes",
     "description": null
   },
@@ -2783,6 +2875,10 @@
     "localized_name": "Broncherry Aqua",
     "description": "Su olor corporal cambia mucho antes y después del apareamiento. El que emana antes de encontrar a su compañero se considera bueno, y por eso se le llama «el aroma de la pureza»."
   },
+  "SakurajimaBoss": {
+    "localized_name": "Saya",
+    "description": null
+  },
   "SalesPerson": {
     "localized_name": "Vendedor ambulante",
     "description": null
@@ -2844,7 +2940,7 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "Helicóptero armado",
+    "localized_name": "Helicóptero de los Vigilantes",
     "description": null
   },
   "Sekhmet": {
@@ -2875,6 +2971,10 @@
     "localized_name": "Dogen",
     "description": "Medita sin descanso para ser más altruista. Tras enfrentarse a sus mundanales deseos y sentirse como nuevo se pega un festín y piensa... «Ya he vuelto a comer demasiado»."
   },
+  "SkinChangeGuide": {
+    "localized_name": "Adiestradora Pal fashion",
+    "description": null
+  },
   "SkyDragon": {
     "localized_name": "Quivern",
     "description": "Si usas un Quivern de almohada, dormirás como un bebé, pero vigila que no se mueva mucho o te dejará más planchado que un disco."
@@ -2899,6 +2999,10 @@
     "localized_name": "Venusa",
     "description": "Cuando hay algo que no comprende, las serpientes de su cabeza lo discuten entre ellas. Pero como las serpientes piensan como ella, el resultado es el mismo: nadie entiende nada."
   },
+  "SnowBoss": {
+    "localized_name": "Victor",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "Frostplume",
     "description": "Son muy sensibles al tiempo y se despiertan a una hora fija cada mañana. Se dice que en las Palápagos el día se divide en 24 segmentos porque cuando un Frostplume extiende las alas y visto de frente, cuenta con 24 espacios blancos."
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "Beegarde",
     "description": "Soldado que ha jurado lealtad a la Elizabee, y eliminará sin dudarlo a cualquiera que atente contra ella. Si hace falta, se inmolará para protegerla."
+  },
+  "SorajimaBoss": {
+    "localized_name": "Auri",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "Isleño",
@@ -2983,6 +3091,10 @@
     "localized_name": "Orserk",
     "description": "Lanza descargas eléctricas que penetran por las heridas del enemigo y lo fríen. Por eso las peleas entre dos Orserk no suelen durar mucho."
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "Orserk",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "Dynamoff",
     "description": "Como viven en las alturas y allí la caza escasea, de sus presas no dejan ni el cerebro. Se cree que una bandada que descendió en busca de una dieta más equilibrada, acabó convirtiéndose en Beakon."
@@ -2993,7 +3105,7 @@
   },
   "Umihebi": {
     "localized_name": "Jormuntide",
-    "description": "Cuenta la leyenda que a cierto anciano lo lanzaron a un remolino tras haber sido acusado injustamente, pero al poco resucitó en forma de Jormuntidey arrasó con todo."
+    "description": "Cuenta la leyenda que a cierto anciano lo lanzaron a un remolino tras haber sido acusado injustamente, pero al poco resucitó en forma de Jormuntide y arrasó con todo."
   },
   "Umihebi_Fire": {
     "localized_name": "Jormuntide Ignis",
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "Ciudadano de Tenraku",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "Björn",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "Björn",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3164,6 +3284,10 @@
     "description": "Comparado con SheepBall, tiene lana de mejor calidad y es más fácil de domesticar. Además, desde siempre ha sido un Pal muy querido como mascota. Es lo que tiene ser mono."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "El destino final de un misterioso Pal que llegó a las islas Palápagos hace mucho tiempo. Tras arrasarlo todo, permaneció sellado durante mucho tiempo, pero fue derrotado por adiestradores Pal."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "El destino final de un misterioso Pal que llegó a las islas Palápagos hace mucho tiempo. Tras arrasarlo todo, permaneció sellado durante mucho tiempo, pero fue derrotado por adiestradores Pal."
   },

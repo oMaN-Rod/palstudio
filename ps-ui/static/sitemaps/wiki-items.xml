@@ -1801,6 +1801,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/items/blueprint-furniture-pal-egg-world-tree-dragon</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/items/blueprint-gatling-gun-2</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -4986,6 +4991,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/items/egg-gold</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/items/elec-baton</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -8056,6 +8066,31 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/items/pal-egg-special-mutation-pal-01</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/pal-egg-special-mutation-pal-02</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/pal-egg-special-mutation-pal-03</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/pal-egg-special-mutation-pal-04</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/pal-egg-special-mutation-pal-05</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/items/pal-egg-water-01</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -8077,6 +8112,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/items/pal-egg-water-05</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/pal-egg-world-tree-dragon-01</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -8901,7 +8941,52 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-desert-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-electric-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-forest-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-grass-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/items/player-outfit-kigurumi001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-sakurajima-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-snow-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-sorajima-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-viking-boss001</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/items/player-outfit-world-tree-boss001</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>

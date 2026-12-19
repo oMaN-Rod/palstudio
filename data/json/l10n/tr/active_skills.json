@@ -37,7 +37,7 @@
   },
   "EPalWazaID::BubbleShower": {
     "localized_name": "Zehir Yağmuru",
-    "description": "Enerjiyi bedeninde odaklar ve tüm yönlere zehirli küreler dağıtır."
+    "description": "Enerjiyi gövdesinde odaklar ve tüm yönlere zehir küreleri dağıtır."
   },
   "EPalWazaID::ChargeCanon": {
     "localized_name": "Yük Topu",
@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Baloncuk Yürüyüşü",
-    "description": "Panthaluse özgü bir yetenektir. Düşmanın etrafında çok sayıda baloncuk oluşturur ve onu sararak saldırır."
+    "description": "Panthalus için özel bir yetenektir. Düşmanların çevresini saracak şekilde çok sayıda baloncuk oluşturur. Baloncuklar merkeze doğru toplanır ve ardından patlar."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Yüksek Baloncuk Yürüyüşü",
+    "description": "Güçlendirilmiş Panthalus için özel bir yetenektir. Düşmanların çevresini saracak şekilde çok sayıda baloncuk oluşturur. Baloncuklar merkeze doğru toplanır ve ardından büyük bir patlama meydana getirir."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Çift Yönlü Rüzgar",
@@ -373,7 +377,7 @@
   },
   "EPalWazaID::StoneShotgun": {
     "localized_name": "Taş Patlaması",
-    "description": "İleri doğru bir taş yağmuru gönderir."
+    "description": "Sayısız küçük taş parçasını ileri doğru fırlatır."
   },
   "EPalWazaID::ThreeCommet": {
     "localized_name": "Kayan Yıldız Yağmuru",
@@ -413,7 +417,7 @@
   },
   "EPalWazaID::Tremor": {
     "localized_name": "Kaya Kırılması",
-    "description": "Yeri titretip çevresine devasa bir taş kütlesi fırlatır."
+    "description": "Yeri titretir ve çevresine büyük kaya parçaları savurur."
   },
   "EPalWazaID::TriSpark": {
     "localized_name": "Üçlü Kıvılcım",
@@ -425,7 +429,7 @@
   },
   "EPalWazaID::Unique_AmaterasuWolf_Bite": {
     "localized_name": "Vahşi Diş (Ateş)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_AmaterasuWolf_BiteV2": {
     "localized_name": "Çifte Diş (Ateş)",
@@ -433,7 +437,7 @@
   },
   "EPalWazaID::Unique_AmaterasuWolf_Dark_Bite": {
     "localized_name": "Vahşi Diş (Karanlık)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_AmaterasuWolf_Dark_BiteV2": {
     "localized_name": "Çifte Diş (Karanlık)",
@@ -493,7 +497,7 @@
   },
   "EPalWazaID::Unique_BlackPuppy_Bite": {
     "localized_name": "Vahşi Diş (Karanlık)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_BlackPuppy_BiteV2": {
     "localized_name": "Çifte Diş (Karanlık)",
@@ -504,20 +508,20 @@
     "description": null
   },
   "EPalWazaID::Unique_BluePlatypus_Toboggan_Fire": {
-    "localized_name": "Ateş Saldırısı",
+    "localized_name": "Alev Hücumu",
     "description": null
   },
   "EPalWazaID::Unique_BlueSkyDragon_DrainStorm": {
     "localized_name": "Gök Değişimi Girdabı",
-    "description": "Shaolonge özgü bir yetenektir. Göğe kadar uzanan dev bir girdap çağırır. Girdap çevredeki düşmanları yutar ve hepsini bir anda etkisiz hale getirir."
+    "description": "Shaolong'a özgü bir yetenektir. Göğe kadar uzanan dev bir girdap çağırır. Girdap çevredeki düşmanları yutar ve hepsini bir anda etkisiz hale getirir."
   },
   "EPalWazaID::Unique_BlueSkyDragon_SweepBreath": {
     "localized_name": "Mavi Ejder Ateşi",
-    "description": "Shaolonge özgü bir yetenektir. Ejderha elementli alevi savurarak püskürtür, bulunduğu alanı yakıp kavurur."
+    "description": "Shaolong'a özgü bir yetenektir. Ejderha elementli alevi savurarak püskürtür, bulunduğu alanı yakıp kavurur."
   },
   "EPalWazaID::Unique_BlueSkyDragon_Tossin": {
     "localized_name": "Su Ejderi Hücumu",
-    "description": "Shaolonge özgü bir yetenektir. Tüm vücudunu suyla kaplayarak düz bir şekilde hücum eder."
+    "description": "Shaolong'a özgü bir yetenektir. Tüm vücudunu suyla kaplayarak düz bir şekilde hücum eder."
   },
   "EPalWazaID::Unique_BlueThunderHorse_FlashDash": {
     "localized_name": "Şimşek Anı",
@@ -525,7 +529,7 @@
   },
   "EPalWazaID::Unique_BlueThunderHorse_Tossin": {
     "localized_name": "Flaş Hücumu",
-    "description": "Azurmanee özgü bir yetenek. Yıldırımla kaplanarak düşmana doğru yüksek hızla hücum eder."
+    "description": "Azurmane'e özgü bir yetenek. Yıldırımla kaplanarak düşmana doğru yüksek hızla hücum eder."
   },
   "EPalWazaID::Unique_Boar_Tackle": {
     "localized_name": "Gözü Kara Hücum",
@@ -533,7 +537,7 @@
   },
   "EPalWazaID::Unique_CaptainPenguin_Black_BodySlide_Electric": {
     "localized_name": "Yıldırım kayması",
-    "description": "Penking LuxTürüne ait özel yetenek. Karnını yere koyarak, vücudundan elektrik yayarak kayarak düşmana çarpar."
+    "description": "Penking Lux Türüne ait özel yetenek. Karnını yere koyarak, vücudundan elektrik yayarak kayarak düşmana çarpar."
   },
   "EPalWazaID::Unique_CaptainPenguin_BodySlide": {
     "localized_name": "İmparator Kayağı",
@@ -545,19 +549,19 @@
   },
   "EPalWazaID::Unique_ClownRabbit_TrickShow": {
     "localized_name": "Hile Gösterisi",
-    "description": "Dupine özgü bir yetenek. 2 adet illüzyon yaratıp düşmanı şaşırtır, ardından asıl beden silindir şapkadan bir ateş kuşu fırlatarak saldırır."
+    "description": "Dupin'e özgü bir yetenek. 2 adet illüzyon yaratıp düşmanı şaşırtır, ardından asıl beden silindir şapkadan bir ateş kuşu fırlatarak saldırır."
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Taş Ezmesi",
-    "description": "Tetroise e özgü bir yetenek. Havada süzülür gibi sıçrar, ezici ağırlığıyla düşmanı ezer."
+    "description": "Tetroise'e özgü bir yetenek. Havada süzülür gibi sıçrar, ezici ağırlığıyla düşmanı ezer."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Kutsal Baskı",
-    "description": "Tetroise Primoe özgü bir yetenek. Havada süzülür gibi sıçrayarak düşmanı ezer. Ardından ışık yayılır ve ışık sütunlarıyla ek saldırı yapar."
+    "description": "Tetroise Primo'ya özgü bir yetenek. Havada süzülür gibi sıçrayarak düşmanı ezer. Ardından ışık yayılır ve ışık sütunlarıyla ek saldırı yapar."
   },
   "EPalWazaID::Unique_CuteMole_DiggingAttack": {
-    "localized_name": "Mogurifuto",
-    "description": "Fuddlere özgü bir yetenek. Yerin altına dalar ve düşmanın ayaklarının altından hızla fırlar."
+    "localized_name": "Yer Altı Fırlayışı",
+    "description": "Fuddler'e özgü bir yetenek. Yerin altına dalar ve düşmanın ayaklarının altından hızla fırlar."
   },
   "EPalWazaID::Unique_DarkAlien_JumpScractch": {
     "localized_name": "Kötücül Kesiş",
@@ -601,7 +605,7 @@
   },
   "EPalWazaID::Unique_DomeArmorDragon_ExplosiveMissile": {
     "localized_name": "Patlayıcı Füze",
-    "description": "Aegidrone özgü bir yetenek. Kanatlarından sayısız patlayıcı füze fırlatarak saldırır."
+    "description": "Aegidron'a özgü bir yetenek. Kanatlarından sayısız patlayıcı füze fırlatarak saldırır."
   },
   "EPalWazaID::Unique_DrillGame_ShellAttack": {
     "localized_name": "Kabuk Dönüşü",
@@ -621,7 +625,7 @@
   },
   "EPalWazaID::Unique_ElecPomeranian_Bite": {
     "localized_name": "Vahşi Diş (Yıldırım)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_ElecPomeranian_BiteV2": {
     "localized_name": "Çifte Diş (Yıldırım)",
@@ -629,7 +633,7 @@
   },
   "EPalWazaID::Unique_ElecSnail_ShellCharge": {
     "localized_name": "Kabuk Hücumu",
-    "description": "SnockTürüne özel yetenek. Kabuğuna çekilerek aldığı hasarı azaltır ve elektrik enerjisi depolar. Şarj tamamlandığında elektrik boşaltarak çevredeki düşmanlara hasar verir. Boşaltma sonrası belirli bir süre boyunca bu Pal'ın kullandığı Elektrik elementli becerilerin saldırı gücü artar."
+    "description": "Snock Türüne özel yetenek. Kabuğuna çekilerek aldığı hasarı azaltır ve elektrik enerjisi depolar. Şarj tamamlandığında elektrik boşaltarak çevredeki düşmanlara hasar verir. Boşaltma sonrası belirli bir süre boyunca bu Pal'ın kullandığı Elektrik elementli becerilerin saldırı gücü artar."
   },
   "EPalWazaID::Unique_FairyDragon_FairyTornado": {
     "localized_name": "Mistik Kasırga",
@@ -669,27 +673,31 @@
   },
   "EPalWazaID::Unique_FlowerPrince_PoisonGasDance": {
     "localized_name": "Zehir Dansı",
-    "description": "Dandilorde özgü bir yetenek. Dans ederek korozif sis püskürtür. Püskürtülen bu korozif sis, belirli bir süre boyunca bulunduğu alanda kalır."
+    "description": "Dandilord'a özgü bir yetenek. Dans ederek korozif sis püskürtür. Püskürtülen bu korozif sis, belirli bir süre boyunca bulunduğu alanda kalır."
   },
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
     "localized_name": "Zehir Yürüyüşü",
-    "description": "Dandilorde özgü bir yetenek. Korozif sis püskürterek, yer üzerinde kayar gibi hücum eder. Püskürtülen bu korozif sis, belirli bir süre boyunca bulunduğu alanda kalır."
+    "description": "Dandilord'a özgü bir yetenek. Korozif sis püskürterek, yer üzerinde kayar gibi hücum eder. Püskürtülen bu korozif sis, belirli bir süre boyunca bulunduğu alanda kalır."
+  },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Koruyucu Mızrak Tekniği",
+    "description": "Mızrağıyla düşmanlara saldırır. Pal'ları korumak için Lily'nin kendine özgü şekilde geliştirdiği mızrak tekniğidir."
   },
   "EPalWazaID::Unique_Garm_Bite": {
-    "localized_name": "Haşin Diş",
-    "description": "Direhowl özel yeteneği. Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "localized_name": "Vahşi Diş",
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_Garm_BiteV2": {
     "localized_name": "Çifte Diş",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızla art arda ısırma saldırıları yapar."
   },
   "EPalWazaID::Unique_GhostAnglerfish_Fire_SweepBait_Fire": {
     "localized_name": "Alevli fenerle yapılan kötü ruhları uzaklaştırma ritüeli",
-    "description": "Ghangler IgnisTürüne ait özel yetenek. Başındaki alevle sarılmış fenerle önündekini büyük bir hamleyle savurur."
+    "description": "Ghangler Ignis Türüne ait özel yetenek. Başındaki alevle sarılmış fenerle önündekini büyük bir hamleyle savurur."
   },
   "EPalWazaID::Unique_GhostAnglerfish_SweepBait": {
     "localized_name": "Fenerle kötülükleri uzaklaştırma ritüeli",
-    "description": "GhanglerTürüne ait özel yetenek. Başındaki uzun fenerle önüdekini büyük bir hamleyle savurur."
+    "description": "Ghangler Türüne ait özel yetenek. Başındaki uzun fenerle önüdekini büyük bir hamleyle savurur."
   },
   "EPalWazaID::Unique_GhostBeast_Tossin": {
     "localized_name": "Ruh Koşusu",
@@ -697,15 +705,15 @@
   },
   "EPalWazaID::Unique_GhostDragon_PhosphorousBeam": {
     "localized_name": "Alev Işını",
-    "description": "Eidrolone özgü bir yetenek. Belirli bir süre boyunca yüksek ısıda bir ışın püskürtür. Son anda, ışının hedef aldığı noktada büyük bir patlama meydana getirir."
+    "description": "Eidrolon'a özgü bir yetenek. Belirli bir süre boyunca yüksek ısıda bir ışın püskürtür. Son anda, ışının hedef aldığı noktada büyük bir patlama meydana getirir."
   },
   "EPalWazaID::Unique_GhostDragon_TailSlash": {
     "localized_name": "Kuyruk Darbesi",
-    "description": "Eidrolone özgü bir yetenek. Düşmana hızla yaklaşır ve kuyruğuyla keser gibi saldırır."
+    "description": "Eidrolon'a özgü bir yetenek. Düşmana hızla yaklaşır ve kuyruğuyla keser gibi saldırır."
   },
   "EPalWazaID::Unique_GoldenHorse_Bite": {
     "localized_name": "Vahşi Diş (Toprak)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_GoldenHorse_BiteV2": {
     "localized_name": "Çifte Diş (Toprak)",
@@ -716,20 +724,20 @@
     "description": "Gildane özel yeteneği. İleri hücum eder, sola ve sağa büyük kuvvetle kayalar fırlatır."
   },
   "EPalWazaID::Unique_Gorilla_GroundPunch": {
-    "localized_name": "Yer Yumruğu",
+    "localized_name": "Goril Raund Kombosu",
     "description": "Gorirat özel yeteneği. İki kez yere vurup havaya sıçrar ve güçlü bir yumruk atar."
   },
   "EPalWazaID::Unique_Gorilla_Ground_EarthPunch": {
-    "localized_name": "Yer Yumruğu",
-    "description": "Gorirat Terraözel yeteneği. Yere iki kez vurduktan sonra havaya sıçrar ve toprağın gücünü toplayarak güçlü bir yumruk indirir."
+    "localized_name": "Goril Gümbürtü Kombosu",
+    "description": "Gorirat Terra özel yeteneği. Yere iki kez vurduktan sonra havaya sıçrar ve toprağın gücünü toplayarak güçlü bir yumruk indirir."
   },
   "EPalWazaID::Unique_GrassGolem_ArmCannon": {
     "localized_name": "Kök Topu",
-    "description": "Dualithe özgü bir yetenektir. Kolundan bitki elementli enerji mermileri fırlatır. Mermiler isabetten sonra düşmanı ısrarla takip eden köklere dönüşür ve ayaklarının altından delerek saldırır."
+    "description": "Dualith'e özgü bir yetenektir. Kolundan bitki elementli enerji mermileri fırlatır. Mermiler isabetten sonra düşmanı ısrarla takip eden köklere dönüşür ve ayaklarının altından delerek saldırır."
   },
   "EPalWazaID::Unique_GrassGolem_Dark_DarkArmCannon": {
     "localized_name": "Karanlık Kök",
-    "description": "Dualith Nocte özgü bir yetenektir. Kolundan karanlık elementli enerji mermileri fırlatır. Mermiler isabetten sonra düşmanı ısrarla takip eden köklere dönüşür ve ayaklarının altından delerek saldırır."
+    "description": "Dualith Noct'a özgü bir yetenektir. Kolundan karanlık elementli enerji mermileri fırlatır. Mermiler isabetten sonra düşmanı ısrarla takip eden köklere dönüşür ve ayaklarının altından delerek saldırır."
   },
   "EPalWazaID::Unique_GrassGolem_RocketPunch": {
     "localized_name": "Roket Kolu",
@@ -737,19 +745,19 @@
   },
   "EPalWazaID::Unique_GrassMinotaur_BullRush": {
     "localized_name": "Boğa Hücumu: Öfke",
-    "description": "Elgrovee özgü bir yetenek. Şiddetle kendini coşturur ve art arda 4 kez öfkeli çim türü hücum gerçekleştirir."
+    "description": "Elgrove'e özgü bir yetenek. Şiddetle kendini coşturur ve art arda 4 kez öfkeli çim türü hücum gerçekleştirir."
   },
   "EPalWazaID::Unique_GrassMinotaur_BullRush_Lower": {
     "localized_name": "Boğa Hücumu",
-    "description": "Elgrovee özgü bir yetenek. Vahşice kendini coşturur, 2 kez ardışık olarak çim türü bir hücum gerçekleştirir."
+    "description": "Elgrove'e özgü bir yetenek. Vahşice kendini coşturur, 2 kez ardışık olarak çim türü bir hücum gerçekleştirir."
   },
   "EPalWazaID::Unique_GrassMinotaur_Ice_BullRush": {
     "localized_name": "Kar Hücumu: Öfke",
-    "description": "Elgrove Cryste özgü bir yetenek. Kendini şiddetle harekete geçirir, art arda 4 kez öfke dolu. Buz elementli hücum saldırısı yapar."
+    "description": "Elgrove Cryst'e özgü bir yetenek. Kendini şiddetle harekete geçirir, art arda 4 kez öfke dolu. Buz elementli hücum saldırısı yapar."
   },
   "EPalWazaID::Unique_GrassMinotaur_Ice_BullRush_Lower": {
     "localized_name": "Kar Hücumu",
-    "description": "Elgrove Cryste özgü bir yetenek. Kendini şiddetle harekete geçirir ve ard arda 2 kez Buz elementine sahip hücum saldırısı yapar."
+    "description": "Elgrove Cryst'e özgü bir yetenek. Kendini şiddetle harekete geçirir ve ard arda 2 kez Buz elementine sahip hücum saldırısı yapar."
   },
   "EPalWazaID::Unique_GrassPanda_Electric_ElectricPunch": {
     "localized_name": "Patlayan Yumruk",
@@ -773,7 +781,7 @@
   },
   "EPalWazaID::Unique_GuardianDog_Bite": {
     "localized_name": "Vahşi Diş",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_GuardianDog_BiteV2": {
     "localized_name": "Çifte Diş",
@@ -801,7 +809,7 @@
   },
   "EPalWazaID::Unique_IceCrocodile_SpitAttack": {
     "localized_name": "Zehirli kusma tekniği",
-    "description": "Munchilltürüne özel yetenek. Vücudunda sindirilmeden soğutulmuş el bombalarından 3 tane seri şekilde fırlatıp saldırır. Bazen daha tehlikeli şeyler de fırlatabilir…"
+    "description": "Munchill türüne özel yetenek. Vücudunda sindirilmeden soğutulmuş el bombalarından 3 tane seri şekilde fırlatıp saldırır. Bazen daha tehlikeli şeyler de fırlatabilir…"
   },
   "EPalWazaID::Unique_IceDeer_IceHorn": {
     "localized_name": "Dondurucu Hücum",
@@ -816,8 +824,8 @@
     "description": "Frostallion özel yeteneği. Kanatları etrafında donmuş havayı biriktirerek ileri koşar ve düşmanlarını kesmek için kanatlarını donuk bir kılıç gibi kullanır."
   },
   "EPalWazaID::Unique_IceNarwhal_JumpingHorn": {
-    "localized_name": "Üst Seviye Temizleyici Güç",
-    "description": "Whalaskatürüne özel yetenek. Doğruca ileri doğru kısa bir dalış yaptıktan sonra, göğe doğru fırlayarak saldırır. Fırlarken buz elementli bir patlama gerçekleşir."
+    "localized_name": "Buzlu Yükseliş",
+    "description": "Whalaska özel yeteneği. Doğruca ilerleyip bir anlığına daldıktan sonra, göğe doğru fırlayarak saldırır. Fırlarken Buz Elementi patlaması gerçekleşir."
   },
   "EPalWazaID::Unique_JetDragon_JumpBeam": {
     "localized_name": "Yıldız Işınları",
@@ -841,31 +849,55 @@
   },
   "EPalWazaID::Unique_KingWhale_AquaBlade": {
     "localized_name": "Deniz Kılıcı",
-    "description": "Panthaluse özgü bir yetenektir. Keskin su bıçakları fırlatarak saldırır."
+    "description": "Panthalus'a özgü bir yetenektir. Keskin su bıçakları fırlatarak saldırır."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Yüksek Deniz Kılıcı",
+    "description": "Güçlendirilmiş Panthalus için özel bir yetenektir. Keskin su bıçakları fırlatarak art arda 3 kez saldırır."
   },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Su Tornadosu",
-    "description": "Panthaluse özgü bir yetenektir. Gökyüzüne doğru yükselir ve birden fazla dev kasırga oluşturur. Kasırgalar yavaşça düşmanı takip eder."
+    "description": "Panthalus için özel bir yetenektir. Birden fazla devasa kasırga oluşturur. Kasırgalar düşmanları yavaşça takip eder."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Yüksek Su Tornadosu",
+    "description": "Güçlendirilmiş Panthalus için özel bir yetenektir. Birden fazla devasa kasırga oluşturur. Kasırgalar düşmanları yavaşça takip eder."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
-    "localized_name": "Yer Çatlağı",
-    "description": "Panthalus'e özgü bir yetenek. Suya dalar, kısa bir süre sonra büyük bir hızla dışarı fırlar. Fırlama ivmesiyle çevresine yayılan dalgalar oluşur."
+    "localized_name": "Ulu Yükseliş",
+    "description": "Panthalus için özel bir yetenektir. Suyun altına dalar ve kısa bir süre sonra güçlü bir şekilde sudan fırlar. Dalışın etkisiyle çevresine yayılan halkalar oluşur."
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Yüksek Ulu Yükseliş",
+    "description": "Güçlendirilmiş Panthalus için özel bir yetenektir. Suyun altına dalar ve kısa bir süre sonra güçlü bir şekilde sudan fırlar. Dalışın etkisiyle çevresine yayılan halkalar oluşur."
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Baloncuk Yağmuru",
-    "description": "Panthaluse özgü bir yetenektir. Hedefi takip eden çok sayıda baloncuk fırlatır. Baloncuklar isabetten sonra da yerinde kalır. Temas edildiğinde ya da birkaç saniye sonra patlayarak hasar verir."
+    "description": "Panthalus'a özgü bir yetenektir. Hedefi takip eden çok sayıda baloncuk fırlatır. Baloncuklar isabetten sonra da yerinde kalır. Temas edildiğinde ya da birkaç saniye sonra patlayarak hasar verir."
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Yüksek Baloncuk Yağmuru",
+    "description": "Güçlendirilmiş Panthalus için özel bir yetenektir. Hedefi takip eden çok sayıda baloncuk fırlatır. Baloncuklar hedefe çarptıktan sonra da bulundukları yerde kalır. Baloncuklara dokunulduğunda veya birkaç saniye geçtikten sonra patlayarak hasar verir."
   },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Girdap",
-    "description": "Panthaluse özgü bir yetenektir. Düşmanın etrafında bir girdap oluşturur. Girdap, düşmanı merkeze doğru çekerken daralır, sonunda patlayarak bir su sütunu oluşturur."
+    "description": "Panthalus'a özgü bir yetenektir. Düşmanın etrafında bir girdap oluşturur. Girdap, düşmanı merkeze doğru çekerken daralır, sonunda patlayarak bir su sütunu oluşturur."
+  },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Yüksek Girdap",
+    "description": "Güçlendirilmiş Panthalus için özel bir yetenektir. Düşmanların çevresinde bir girdap oluşturur. Girdap, düşmanları kendine çekerken merkeze doğru daralır. Sonunda patlayarak bir su sütunu yükseltir."
   },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Gelgit Hücumu",
-    "description": "Panthaluse özgü bir beceridir. Tüm vücuduyla düşmana çarparak dalga oluşturur."
+    "description": "Panthalus'a özgü bir beceridir. Tüm vücuduyla düşmana çarparak dalga oluşturur."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Yüksek Gelgit Hücumu",
+    "description": "Güçlendirilmiş Panthalus için özel bir yetenektir. Tüm vücuduyla düşmana çarparak büyük bir dalga oluşturur."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Fırtınalı Buz Darbesi",
-    "description": "Univolt Cryste özgü bir yetenek. Kendi etrafında buz sütunları oluştururken düşmana doğru hücum eder."
+    "description": "Univolt Cryst'e özgü bir yetenek. Kendi etrafında buz sütunları oluştururken düşmana doğru hücum eder."
   },
   "EPalWazaID::Unique_Kirin_LightningTackle": {
     "localized_name": "Şimşek Fırtınası",
@@ -873,23 +905,23 @@
   },
   "EPalWazaID::Unique_LanternButler_LanternFlame": {
     "localized_name": "Fener Alevi",
-    "description": "Loomene özgü bir yetenek. Feneri kaldırır ve düşmanı inatla takip eden birden fazla intikam dolu ruhu çağırır."
+    "description": "Loomen'e özgü bir yetenek. Feneri kaldırır ve düşmanı inatla takip eden birden fazla intikam dolu ruhu çağırır."
   },
   "EPalWazaID::Unique_LeafMomonga_SomerSault": {
     "localized_name": "Yaprak dönüşü tekniği",
-    "description": "HerbilTürüne ait özel yetenek. Kısa bir süre pozisyon aldıktan sonra, düşmana hızla çarparak takla atar."
+    "description": "Herbil Türüne ait özel yetenek. Kısa bir süre pozisyon aldıktan sonra, düşmana hızla çarparak takla atar."
   },
   "EPalWazaID::Unique_LegendDeer_RadiantPurge_Otomo": {
     "localized_name": "Arınma Işığı",
-    "description": "Hartalisözel yeteneği. Gökyüzüne sıçrayarak muazzam bir enerjiyi yoğunlaştırır ve onu yere doğru salar. Yere inen ışık küresi, yeryüzündeki her şeyi arındırır."
+    "description": "Hartalis özel yeteneği. Gökyüzüne sıçrayarak muazzam bir enerjiyi yoğunlaştırır ve onu yere doğru salar. Yere inen ışık küresi, yeryüzündeki her şeyi arındırır."
   },
   "EPalWazaID::Unique_LegendDeer_RadiantWingRush": {
     "localized_name": "Işıltılı Kanat Hücumu",
-    "description": "Hartalisözel yeteneği. Geriye doğru sıçrayarak sırtında ışık kanatları oluşturur ve havadan düşmana doğru hücum eder."
+    "description": "Hartalis özel yeteneği. Geriye doğru sıçrayarak sırtında ışık kanatları oluşturur ve havadan düşmana doğru hücum eder."
   },
   "EPalWazaID::Unique_LegendDeer_WarpPillarBurst": {
     "localized_name": "Işın Sütunu Patlaması",
-    "description": "Hartalisözel yeteneği. Bir anlığına görünmez olduktan sonra, kendi etrafındaki geniş bir alana sayısız ışık sütunu yağdırır."
+    "description": "Hartalis özel yeteneği. Bir anlığına görünmez olduktan sonra, kendi etrafındaki geniş bir alana sayısız ışık sütunu yağdırır."
   },
   "EPalWazaID::Unique_LilyQueen_LilyHealing": {
     "localized_name": "Bereketli Koruma",
@@ -901,7 +933,7 @@
   },
   "EPalWazaID::Unique_LotusDragon_LotusBloom": {
     "localized_name": "Açan Nilüfer",
-    "description": "Ophydiae özgü bir yetenek. Yere dalarak gözden kaybolur. Bir tomurcuk olarak yüzeye çıktıktan sonra açılarak geniş bir alanı saldırıyla vurur."
+    "description": "Ophydia'ya özgü bir yetenek. Yere dalarak gözden kaybolur. Bir tomurcuk olarak yüzeye çıktıktan sonra açılarak geniş bir alanı saldırıyla vurur."
   },
   "EPalWazaID::Unique_Manticore_InfernoStrike": {
     "localized_name": "Volkanik Diş",
@@ -909,7 +941,7 @@
   },
   "EPalWazaID::Unique_MonochromeQueen_BalletJump": {
     "localized_name": "Kara Kanat Dansı",
-    "description": "Solennee özgü bir yetenektir. Çapraz yönde zıplar ve siyah, keskin tüyler fırlatır."
+    "description": "Solenne'e özgü bir yetenektir. Çapraz yönde zıplar ve siyah, keskin tüyler fırlatır."
   },
   "EPalWazaID::Unique_MoonQueen_IceMoonBlade": {
     "localized_name": "Seigetsu Parıltısı",
@@ -925,15 +957,15 @@
   },
   "EPalWazaID::Unique_Mothman_GiantSpore": {
     "localized_name": "Dev Spor",
-    "description": "Silvancee özgü bir yetenek. Düşmanı takip eden devasa sporlar fırlatır. Hedefe çarptığında patlar ve geniş bir alana yayılan şok dalgası oluşturur."
+    "description": "Silvance'e özgü bir yetenek. Düşmanı takip eden devasa sporlar fırlatır. Hedefe çarptığında patlar ve geniş bir alana yayılan şok dalgası oluşturur."
   },
   "EPalWazaID::Unique_Mothman_SporeScatter": {
     "localized_name": "Spor Patlaması",
-    "description": "Silvancee özgü bir yetenek. Patlayan sporları geniş bir alana saçar, belirli bir süre sonra hepsini aynı anda infilak ettirir."
+    "description": "Silvance'e özgü bir yetenek. Patlayan sporları geniş bir alana saçar, belirli bir süre sonra hepsini aynı anda infilak ettirir."
   },
   "EPalWazaID::Unique_MummyPal_MummyAttack": {
     "localized_name": "Mumya Hücumu",
-    "description": "Gildrae özgü bir yetenek. Ellerinden sargı bezleri uzatarak ardı ardına saldırılar gerçekleştirir."
+    "description": "Gildra'ya özgü bir yetenek. Ellerinden sargı bezleri uzatarak ardı ardına saldırılar gerçekleştirir."
   },
   "EPalWazaID::Unique_MysteryMask_LifeSteal": {
     "localized_name": "Ruh Emme",
@@ -949,15 +981,15 @@
   },
   "EPalWazaID::Unique_NightBlueHorse_Neutral_AirStep": {
     "localized_name": "Kraliyet Adımı",
-    "description": "Starryon Primoe özgü bir yetenek. Zarif adımlarla düşmanı şaşırtarak, keskin boynuzuyla keskin darbe gönderir."
+    "description": "Starryon Primo'ya özgü bir yetenek. Zarif adımlarla düşmanı şaşırtarak, keskin boynuzuyla keskin darbe gönderir."
   },
   "EPalWazaID::Unique_NightBlueHorse_Neutral_Tossin": {
     "localized_name": "Gümüş Atın Koşusu",
-    "description": "Starryon Primoe özgü bir yetenek. Parlak alevlerle kaplanarak düşmana doğru hücum eder."
+    "description": "Starryon Primo'ya özgü bir yetenek. Parlak alevlerle kaplanarak düşmana doğru hücum eder."
   },
   "EPalWazaID::Unique_NightBlueHorse_Tossin": {
     "localized_name": "Hayalet Atın Koşusu",
-    "description": "Starryone özgü bir yetenek. Titrek alevlerle kaplanarak düşmana doğru hücum eder."
+    "description": "Starryon'a özgü bir yetenek. Titrek alevlerle kaplanarak düşmana doğru hücum eder."
   },
   "EPalWazaID::Unique_NightLady_FlameNightmare": {
     "localized_name": "Alev Valsi",
@@ -977,7 +1009,7 @@
   },
   "EPalWazaID::Unique_PandaGirl_RapidKick": {
     "localized_name": "Ardışık Döner Tekme",
-    "description": "Leafane özgü bir yetenek. bir şekilde art arda döner tekmeler yapar ve sonunda bir iç enerji dalgası gönderir."
+    "description": "Leafan'a özgü bir yetenek. bir şekilde art arda döner tekmeler yapar ve sonunda bir iç enerji dalgası gönderir."
   },
   "EPalWazaID::Unique_PinkCat_CatPunch": {
     "localized_name": "Yumruk Yağmuru",
@@ -985,11 +1017,11 @@
   },
   "EPalWazaID::Unique_Plesiosaur_LongBreath": {
     "localized_name": "Derin nefes alımı",
-    "description": "BralohaTürüne ait özel yetenek. Uzun boynundan başına doğru, yavaşça bitki elementi nefesi yayar."
+    "description": "Braloha özel yeteneği. Uzun boynundan kafasına doğru, yavaşça Çimen Elementi nefesini yayar."
   },
   "EPalWazaID::Unique_PoseidonOrca_TorrentLaser": {
     "localized_name": "Talasonik Lazer",
-    "description": "NeptiliusTürüne ait özel yetenek. Yükselerek ağzında su toplar. Ardından, yüksek basınçlı suyu yatay ve dikey üç kez savurur. Savrulan noktada yarıklar oluşur ve su fışkırır."
+    "description": "Neptilius Türüne ait özel yetenek. Yükselerek ağzında su toplar. Ardından, yüksek basınçlı suyu yatay ve dikey üç kez savurur. Savrulan noktada yarıklar oluşur ve su fışkırır."
   },
   "EPalWazaID::Unique_PurpleSpider_SpiderRaid": {
     "localized_name": "Ağ Saldırısı Darbesi",
@@ -1013,19 +1045,19 @@
   },
   "EPalWazaID::Unique_RockBeast_Ice_IceHorn": {
     "localized_name": "Buz Patlaması",
-    "description": "Kuprok Cryste özgü bir yetenek. Boynuzuyla zemini kazıyarak yukarı savurur düşmana doğru kar yığınları fırlatır."
+    "description": "Pierdon Cryst'e özgü bir yetenek. Boynuzuyla zemini kazıyarak yukarı savurur düşmana doğru kar yığınları fırlatır."
   },
   "EPalWazaID::Unique_RockBeast_RockHorn": {
     "localized_name": "Boynuz Patlaması",
-    "description": "Kuproke özgü bir yetenek. Boynuzuyla zemini kazıyarak yukarı savurur, düşmana doğru kaya mermileri fırlatır."
+    "description": "Pierdon'a özgü bir yetenek. Boynuzuyla zemini kazıyarak yukarı savurur, düşmana doğru kaya mermileri fırlatır."
   },
   "EPalWazaID::Unique_Ronin_Iai": {
     "localized_name": "Iaigiri",
-    "description": "Bushitüründe özel bir yetenek. Kılıcını tutarak bir anda düşmanının önünde belirir ve ultra hızlı bir kılıç çekme saldırısı gerçekleştirir."
+    "description": "Bushi özel yeteneği. Kılıcını hazırladıktan sonra bir anda düşmanının önünde belirir ve son derece hızlı bir kılıç çekme saldırısı gerçekleştirir."
   },
   "EPalWazaID::Unique_Ronin_Iai_PartnerSkill": {
-    "localized_name": "Ani Kılıç Darbesi",
-    "description": "Bushiözel yeteneği. Kılıcını kuşandıktan sonra bir anda düşmanın önünde belirir ve süper hızlı bir kılıç saldırısı gerçekleştirir."
+    "localized_name": "Iaigiri",
+    "description": "Bushi özel yeteneği. Kılıcını hazırladıktan sonra bir anda düşmanının önünde belirir ve son derece hızlı bir kılıç çekme saldırısı gerçekleştirir."
   },
   "EPalWazaID::Unique_SaintCentaur_OneSpearRushes": {
     "localized_name": "Mızrak Saplama",
@@ -1039,9 +1071,13 @@
     "localized_name": "Su Çarpması",
     "description": "Broncherry Aqua’nın özel yeteneği. Vücudunu yana çevirerek öne doğru atılır, su sıçratırken düşmanlarını savurur."
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Ay Çiçeği Dansı",
+    "description": "Kılıcıyla düşmanlara saldırır. Dansı andıran kılıç kullanışı, rüzgârda dans eden kiraz çiçekleri gibidir."
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Vahşi Diş (Toprak)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_SamuraiDog_BiteV2": {
     "localized_name": "Çifte Diş (Toprak)",
@@ -1049,11 +1085,11 @@
   },
   "EPalWazaID::Unique_SamuraiDog_DashSlash": {
     "localized_name": "Azim Kılıcı",
-    "description": "Pupperaie özgü bir yetenek. Tüm gücüyle koşarken ağzında tuttuğu sopayla düşmana saldırır. Bunu art arda 2 kez gerçekleştirir."
+    "description": "Pupperai'e özgü bir yetenek. Tüm gücüyle koşarken ağzında tuttuğu sopayla düşmana saldırır. Bunu art arda 2 kez gerçekleştirir."
   },
   "EPalWazaID::Unique_ScorpionMan_Erectric_UpperThunder": {
     "localized_name": "Yükselen Yıldırım",
-    "description": "Prixter Luxe özgü bir yetenek. Süperiletkenlik ile düşmanla arasındaki mesafeyi anında kapatır, makasını büyük bir güçle savurur."
+    "description": "Prixter Lux'a özgü bir yetenek. Süperiletkenlik ile düşmanla arasındaki mesafeyi anında kapatır, makasını büyük bir güçle savurur."
   },
   "EPalWazaID::Unique_ScorpionMan_Uppercut": {
     "localized_name": "Aparkat Darbesi",
@@ -1061,11 +1097,11 @@
   },
   "EPalWazaID::Unique_Sekhmet_RollingScratch": {
     "localized_name": "Yuvarlanarak Tırmalama",
-    "description": "Sekhmete özgü bir yetenektir. Dönerek düşmanla mesafeyi hızla kapatır ve tırmalar."
+    "description": "Sekhmet'e özgü bir yetenektir. Dönerek düşmanla mesafeyi hızla kapatır ve tırmalar."
   },
   "EPalWazaID::Unique_Sekhmet_SomersaultScratch": {
     "localized_name": "Ters Takla Tırmalaması",
-    "description": "Sekhmete özgü bir yetenektir. Düşmanı tırmalarken geriye doğru takla atarak mesafe açar."
+    "description": "Sekhmet'e özgü bir yetenektir. Düşmanı tırmalarken geriye doğru takla atarak mesafe açar."
   },
   "EPalWazaID::Unique_SheepBall_Roll": {
     "localized_name": "Döner Hücum",
@@ -1077,11 +1113,11 @@
   },
   "EPalWazaID::Unique_SnakeGirl_SnakeShot": {
     "localized_name": "Zehir Saçıcı",
-    "description": "Venusa'e özgü bir yetenek. Başındaki yılanlar, parabolik bir yörüngede ilerleyen zehir küreleri püskürtür. Çarptığı noktada yayılan zehirli bataklık, ona temas edenleri zehirli duruma düşürür."
+    "description": "Venusa'ya özgü bir yetenek. Başındaki yılanlar, parabolik bir yörüngede ilerleyen zehir küreleri püskürtür. Çarptığı noktada yayılan zehirli bataklık, ona temas edenleri zehirli duruma düşürür."
   },
   "EPalWazaID::Unique_SnowTigerBeastman_SnowImpact": {
     "localized_name": "Buzul Darbesi",
-    "description": "Bastigor özel yeteneği. Kuvvetli bir şekilde kükrer ve havaya sıçrar. Ardından iki kolunu da yere gömerek devasa bir buz yarığı oluşturur. Gücünü yere kanalize etmeye devam ederek sonunda buz enerjisiyle büyük bir patlamaya sebep olur."
+    "description": "Bastigor özel yeteneği. Kuvvetli bir şekilde kükrer ve havaya sıçradıktan sonra, iki kolunu da yere gömerek devasa bir buz yarığı oluşturur. Gücünü yere kanalize etmeye devam ederek, sonunda büyük bir Buz Elementi patlamasına sebep olur."
   },
   "EPalWazaID::Unique_SnowTigerBeastman_TrampleSlash": {
     "localized_name": "Donuk Pençe",
@@ -1091,21 +1127,25 @@
     "localized_name": "İğne Mızrak",
     "description": "Beegarde özel yeteneği. Düşmana yüksek hızla hücum eder, mızrağıyla son darbeyi indirir."
   },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Mavi Ejderha Yumruğu",
+    "description": "Yumruklarıyla düşmanlara saldırır. Zarif hareketlerle gerçekleştirdiği darbeler, kayaları bile parçalar."
+  },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Gözü Kara Nişancı",
-    "description": "Finsidertürüne özel yetenek. Ağzından çift su tabancası çıkarır, sağ ve sol sırayla toplam 6 su mermisi ateşler. Son olarak iki tabancayı birleştirip güçlü tek 1 atış yapar."
+    "description": "Finsider türüne özel yetenek. Ağzından çift su tabancası çıkarır, sağ ve sol sırayla toplam 6 su mermisi ateşler. Son olarak iki tabancayı birleştirip güçlü tek 1 atış yapar."
   },
   "EPalWazaID::Unique_SumoDog_SumoStomp": {
     "localized_name": "Dosukoi Ezmesi",
-    "description": "Bulldosue özgü bir yetenek. Sağ arka bacağını büyük bir savuruşla yere vurur, oluşan şok dalgasıyla önündeki alanı yelpaze şeklinde saldırıya uğratır."
+    "description": "Bulldosu'ya özgü bir yetenek. Sağ arka bacağını büyük bir savuruşla yere vurur, oluşan şok dalgasıyla önündeki alanı yelpaze şeklinde saldırıya uğratır."
   },
   "EPalWazaID::Unique_TentacleTurtle_HydroSpin": {
     "localized_name": "Su Dönüşü",
-    "description": "TurtacleBu türün özel yeteneği. Jet püskürtmeli itici gücü kullanarak, yüksek hızda dönerek düşmana doğru hızla saldırır."
+    "description": "Turtacle Bu türün özel yeteneği. Jet püskürtmeli itici gücü kullanarak, yüksek hızda dönerek düşmana doğru hızla saldırır."
   },
   "EPalWazaID::Unique_ThunderBird_Ice_SnowStrom": {
     "localized_name": "Buz Dalışı",
-    "description": "Beakon Cryste özgü bir yetenek. Önce düşmanın bulunduğu noktadan buzları yukarı doğru fışkırtır. Ardından süzülerek hücum ederken sağa ve sola doğru buzları yükseltmeye devam eder."
+    "description": "Beakon Cryst'e özgü bir yetenek. Önce düşmanın bulunduğu noktadan buzları yukarı doğru fışkırtır. Ardından süzülerek hücum ederken sağa ve sola doğru buzları yükseltmeye devam eder."
   },
   "EPalWazaID::Unique_ThunderBird_ThunderStorm": {
     "localized_name": "Şimşek Dalışı",
@@ -1113,7 +1153,7 @@
   },
   "EPalWazaID::Unique_ThunderDog_Bite": {
     "localized_name": "Vahşi Diş (Yıldırım)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_ThunderDog_BiteV2": {
     "localized_name": "Çifte Diş (Yıldırım)",
@@ -1121,15 +1161,15 @@
   },
   "EPalWazaID::Unique_ThunderDog_Ice_Bite": {
     "localized_name": "Vahşi Diş (Buz)",
-    "description": "Bir düşmana doğru hızlıca atlar ve onu ısırır."
+    "description": "Düşmana doğru hızlıca atlar ve ısırma saldırısı yapar."
   },
   "EPalWazaID::Unique_ThunderDog_Ice_BiteV2": {
     "localized_name": "Çifte Diş (Buz)",
     "description": "Düşmana doğru hızla art arda ısırma saldırıları yapar."
   },
   "EPalWazaID::Unique_ThunderDog_Ice_KoriShorai": {
-    "localized_name": "Yıldırım Çağırma",
-    "description": "Rayhound Cryste özgü bir yetenek. Önüne ardı ardına buz sütunları oluşturur oluşturduğu bu sütunların arasından yüksek hızla hücum ederek ilerler."
+    "localized_name": "Kar Çağırma",
+    "description": "Rayhound Cryst'e özgü bir yetenek. Önüne ardı ardına buz sütunları oluşturur oluşturduğu bu sütunların arasından yüksek hızla hücum ederek ilerler."
   },
   "EPalWazaID::Unique_ThunderDog_InazumaShorai": {
     "localized_name": "Şimşek Çağırma",
@@ -1145,7 +1185,7 @@
   },
   "EPalWazaID::Unique_TropicalOstrich_DashKick": {
     "localized_name": "Hızlı tekme",
-    "description": "PalumbaTürüne ait özel yetenek. Koşarak hız kazanırken, düşmana şiddetli bir tekme atar."
+    "description": "Palumba Türüne ait özel yetenek. Koşarak hız kazanırken, düşmana şiddetli bir tekme atar."
   },
   "EPalWazaID::Unique_Umihebi_Fire_FireWindingTackle": {
     "localized_name": "Magma Yılanı",
@@ -1155,8 +1195,12 @@
     "localized_name": "Sürtünen Çarpma",
     "description": "Jormuntide özel yeteneği. İlerlerken suyla kaplı gövdesini döndüre döndüre, kükreyerek düşmana doğru hücum eder."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Buz Kıran Çekiç",
+    "description": "Büyük çekiciyle düşmanlara saldırır. Görkemli bir savuruşla düşmanlarını acımasızca ezip geçer."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
-    "localized_name": "Buz Patlaması",
+    "localized_name": "Ayaz Patlaması",
     "description": "Reptyro Cryst özel yeteneği. Ön bacaklarını kaldırıp yere vurarak düşmanlarının altında soğuk patlamalarına sebep olur. Aynı anda, üzerlerine kar toplarıyla bombardıman yapar."
   },
   "EPalWazaID::Unique_VolcanicMonster_MagmaAttack": {
@@ -1169,15 +1213,15 @@
   },
   "EPalWazaID::Unique_VolcanoDragon_Ice_IcicleSpit": {
     "localized_name": "Buz Püskürtmesi",
-    "description": "Moldron Cryste özgü bir yetenektir. Ağzından buz parçaları fırlatır. Donmuş zeminde kırağı birikintileri oluşur, temas eden düşmanları dondurarak hasar verir."
+    "description": "Moldron Cryst'e özgü bir yetenektir. Ağzından buz parçaları fırlatır. Donmuş zeminde kırağı birikintileri oluşur, temas eden düşmanları dondurarak hasar verir."
   },
   "EPalWazaID::Unique_VolcanoDragon_MagmaSpit": {
     "localized_name": "Magma Püskürtmesi",
-    "description": "Moldrone özgü bir yetenektir. Ağzından magma parçaları fırlatır. İsabet noktasında magma birikintileri oluşur temas eden düşmanlara hasar verir."
+    "description": "Moldron'a özgü bir yetenektir. Ağzından magma parçaları fırlatır. İsabet noktasında magma birikintileri oluşur temas eden düşmanlara hasar verir."
   },
   "EPalWazaID::Unique_VolcanoDragon_VolcanicLaser": {
     "localized_name": "Magma Lazer",
-    "description": "Moldrone özgü bir yetenektir. Ağzından taşan ısı ışınıyla yeri yakıp kavurur. Isınan zeminde magma birikintileri oluşur, temas edenleri yakar."
+    "description": "Moldron'a özgü bir yetenektir. Ağzından taşan ısı ışınıyla yeri yakıp kavurur. Isınan zeminde magma birikintileri oluşur, temas edenleri yakar."
   },
   "EPalWazaID::Unique_WeaselDragon_FlyingTackle": {
     "localized_name": "Roket Çarpması",
@@ -1193,7 +1237,7 @@
   },
   "EPalWazaID::Unique_WhiteDeer_Dark_DarkPillar": {
     "localized_name": "Karanlık Nova",
-    "description": "Celesdir Nocte özgü bir yetenek. Önündeki geniş bir alanda Karanlık elementli bir patlama oluşturur, ardından yürürken kendi etrafında karanlık sütunlar meydana getirir."
+    "description": "Celesdir Noct'a özgü bir yetenek. Önündeki geniş bir alanda Karanlık elementli bir patlama oluşturur, ardından yürürken kendi etrafında karanlık sütunlar meydana getirir."
   },
   "EPalWazaID::Unique_WhiteDeer_HolyPillar": {
     "localized_name": "Kutsal Nova",
@@ -1213,15 +1257,35 @@
   },
   "EPalWazaID::Unique_WingGolem_Fire_FlameCutter": {
     "localized_name": "Alev Kesici",
-    "description": "Knocklem Ignise özgü bir yetenek. Geniş bir savuruşla sırtındaki alev halkasını fırlatır. Alev halkası, dairesel bir yörünge çizerek uçar."
+    "description": "Knocklem Ignis'e özgü bir yetenek. Geniş bir savuruşla sırtındaki alev halkasını fırlatır. Alev halkası, dairesel bir yörünge çizerek uçar."
   },
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "Yer Kesici",
     "description": "Knocklem özel yeteneği. Büyük bir savuruşla sırtındaki halkayı fırlatır. Halka, dairesel bir rota izleyerek ilerler."
   },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Tutulma",
+    "description": "Astralym için özel bir yetenektir. Yalnızca partner yeteneğinin güçlendirmesi etkinken kullanılabilir. Dönen halkadan son derece güçlü bir ışın fırlatır. Halka, ışını yaymaya devam ederken 360° döner ve önüne çıkan her şeyi yok eder. Kamera yukarı ve aşağı hareket ettirilerek ışının yönü değiştirilebilir."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Ark Pulsarı",
+    "description": "Astralym için özel bir yetenektir. Yalnızca partner yeteneğinin güçlendirmesi etkinken kullanılabilir. Yüksek hızda dönen halkalar fırlatarak düşmanları keser. Bu hareketi üç kez tekrarlar."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Hiper Işın",
+    "description": "Astralym için özel bir yetenektir. Öne eğilerek gücünü toplar ve yüksek güçlü bir enerji topu ateşler."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Çağlayan Yağmuru",
+    "description": "Astralym için özel bir yetenektir. Birden fazla ışık küresini havaya fırlatarak düşmanların üzerine yağdırır. Partner yeteneğinin güçlendirmesi etkinken fırlatılan ışık kürelerinin sayısı artar."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Dünya Sıyırıcı",
+    "description": "Astralym için özel bir yetenektir. Düşmanları takip eden birden fazla ışık küresini ileri doğru fırlatır. Partner yeteneğinin güçlendirmesi etkinken fırlatılan ışık kürelerinin sayısı artar."
+  },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Göz Hücumu",
-    "description": "Şeytan Gözü’nin özel yeteneği. , düşmana doğru hızla atılır. Yere veya duvara çarptığında sekme yapar."
+    "description": "Şeytan Gözü’nün özel yeteneği. , düşmana doğru hızla atılır. Yere veya duvara çarptığında sekme yapar."
   },
   "EPalWazaID::Unique_YakushimaMonster001_SlimePress_Dark": {
     "localized_name": "Slime Baskısı (Karanlık)",
@@ -1237,7 +1301,7 @@
   },
   "EPalWazaID::Unique_YakushimaMonster001_SlimePress_Normal": {
     "localized_name": "Slime Baskısı (Element Yok)",
-    "description": "Kırmızı Slime’nin özel yeteneği. Düşmana doğru zıplayarak saldırır."
+    "description": "Parıldayan Slime’nin özel yeteneği. Düşmana doğru zıplayarak saldırır."
   },
   "EPalWazaID::Unique_YakushimaMonster001_SlimePress_Rainbow": {
     "localized_name": "Slime Baskısı (Gökkuşağı)",
@@ -1249,23 +1313,23 @@
   },
   "EPalWazaID::Unique_YakushimaMonster002_SwordCharge": {
     "localized_name": "Kılıç Şarjı",
-    "description": "Büyülü Kılıç’nin özel yeteneği. , düşmana doğru saplama saldırısı yapar."
+    "description": "Büyülü Kılıç’ın özel yeteneği. , düşmana doğru saplama saldırısı yapar."
   },
   "EPalWazaID::Unique_YakushimaMonster003_BatCharge": {
     "localized_name": "Yarasa Saldırısı",
-    "description": "Mağara Yarasası’nin özel yeteneği. , tüm vücudunu kullanarak düşmana saldırır. Yere veya duvara çarptığında sekme yapar."
+    "description": "Mağara Yarasası’nın özel yeteneği. , tüm vücudunu kullanarak düşmana saldırır. Yere veya duvara çarptığında sekme yapar."
   },
   "EPalWazaID::Unique_Yakushima_EyeTossin": {
     "localized_name": "Sabit Bakışla Hücum",
-    "description": "Cthulhu’nun Gözü’nin özel yeteneği. Düşmana doğru birkaç kez saldırır."
+    "description": "Cthulhu’nun Gözü’nün özel yeteneği. Düşmana doğru birkaç kez saldırır."
   },
   "EPalWazaID::Unique_Yakushima_MouthTossin": {
     "localized_name": "Hızlı Hücum",
-    "description": "Cthulhu’nun Gözü’nin özel yeteneği. Düşmana doğru yüksek hızda defalarca saldırır."
+    "description": "Cthulhu’nun Gözü’nün özel yeteneği. Düşmana doğru yüksek hızda defalarca saldırır."
   },
   "EPalWazaID::Unique_Yakushima_SummonServant": {
     "localized_name": "Hizmetkar Çağırma",
-    "description": "Cthulhu’nun Gözü’nin özel yeteneği. 4 hizmetkar çağırır. Hizmetkarlar düşmana doğru gider ve çarparak hasar verir. Hizmetkarlar saldırıya uğradığında veya belirli bir süre geçtikten sonra yok olur."
+    "description": "Cthulhu’nun Gözü'nün özel becerisi. Dört hizmetkâr çağırır. Hizmetkârlar düşmanlara doğru ilerleyip çarparak hasar verir. Saldırıya uğradıklarında veya belirli bir süre geçtiğinde ortadan kaybolurlar."
   },
   "EPalWazaID::Unique_Yeti_Grass_GrassBall": {
     "localized_name": "Çim Bovlingi",

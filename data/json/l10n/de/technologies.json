@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Explosionsresistente Unterwäsche",
-    "description": "Eine leichte und zugleich widerstandsfähige Unterwäsche aus speziellen Fasern. Macht den Träger immun gegen Explosionsschaden."
+    "description": "Eine Unterwäsche aus „Explosionsresistente Fasern“. Ein eingebauter Mechanismus neutralisiert Explosionsdruckwellen in der Umgebung und macht den Träger sowie die Pals, die mit ihm kämpfen, immun gegen Explosionsschaden."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "Doppelsprungstiefel",
@@ -45,7 +45,7 @@
   },
   "AdditionalInventory_002": {
     "localized_name": "Mittelgroßer Erweiterungsbeutel",
-    "description": "Ein mittelgroßer Beutel, in dem du zusätzliches Gepäck verstauen kannst.Schaltet zusätzliche Inventar-Slotsfrei. Einer davon reicht vollkommen aus."
+    "description": "Ein mittelgroßer Beutel, in dem du zusätzliches Gepäck verstauen kannst. Schaltet zusätzliche Inventar-Slots frei. Einer davon reicht vollkommen aus."
   },
   "AdditionalInventory_003": {
     "localized_name": "Großer Erweiterungsbeutel",
@@ -77,19 +77,19 @@
   },
   "AncientBlastFurnace": {
     "localized_name": "Antiker Hochofen",
-    "description": "Ein spezieller Hochofen, in dem sich mithilfe antiker Technologie alle Arten von Metallbarren raffinieren lassen. Die Rohmaterialien werden zunächst unter Hitzeeinwirkung geschmolzen und anschließend schlagartig abgekühlt und ausgehärtet. Für die Arbeit benötigt man Pals, die Feuererzeugung und Kühlen beherrschen."
+    "description": "Ein spezieller Hochofen, in dem sich mithilfe antiker Technologie alle Arten von Metallbarren raffinieren lassen. Die Rohmaterialien werden zunächst unter Hitzeeinwirkung geschmolzen und anschließend schlagartig abgekühlt und ausgehärtet. Für die Arbeit benötigt man Pals mit hohem Eignungslevel für Feuererzeugung und Kühlung."
   },
   "AncientCookingStove": {
     "localized_name": "Antike Küche",
-    "description": "Eine Küche, die antike Technologie nutzt und sowohl bekannte Gerichte als auch völlig neue Kreationen hervorbringen kann. Die Anlage wird zunächst durch Feuer erhitzt, wonach Gerichte durch sorgfältige Handarbeit vollendet werden. Für den Betrieb werden Pals mit hohem Eignungslevel für Feuererzeugung und Handwerk benötigt."
+    "description": "Eine Küche, die antike Technologie nutzt und sowohl bekannte Gerichte als auch völlig neue Kreationen hervorbringen kann. Die Anlage wird zunächst durch Feuer erhitzt, wonach Gerichte durch sorgfältige Handarbeit vollendet werden. Für die Arbeit benötigt man Pals mit hohem Eignungslevel für Feuererzeugung und Handwerk."
   },
   "AncientElectricGenerator": {
     "localized_name": "Antiker Stromgenerator",
     "description": "Ein Hochleistungsgenerator, der auf Grundlage verlorengeglaubter antiker Technologien entwickelt wurde. Damit lassen sich gewaltige Mengen Strom erzeugen, während des Betriebs besteht jedoch Überhitzungsgefahr. Für die Arbeit benötigt man deshalb neben einem Pal mit hohem Eignungslevel für Stromerzeugung auch einen Pal, der Bewässerung beherrscht."
   },
   "AncientFarmBlock": {
-    "localized_name": "Antiker Kultivator",
-    "description": "Eine antike Kultivierungsanlage, die mit der Kraft des Weltenbaums jede beliebige Pflanze, die auf Palapagos vorkommt, wachsen lassen kann. Benötigt weit weniger Fläche als ein Beerengarten und kann auch drinnen aufgestellt werden, doch der Anbau folgt weiterhin dem herkömmlichen Ablauf. Für den Betrieb werden Pals mit hohem Eignungslevel für Aussaat und Bewässerung benötigt."
+    "localized_name": "Antikes Anbaugerät",
+    "description": "Eine antike Kultivierungsanlage, die mit der Kraft des Weltenbaums jede beliebige Pflanze, die auf Palapagos vorkommt, wachsen lassen kann. Benötigt weit weniger Fläche als ein Beerengarten und kann auch drinnen aufgestellt werden, doch der Anbau folgt weiterhin dem herkömmlichen Ablauf. Für den Betrieb werden Pals mit hohem Eignungslevel für Aussaat, Bewässerung und Sammeln benötigt."
   },
   "AncientHelmet": {
     "localized_name": "Antiker Helm",
@@ -97,7 +97,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "Antiker Synthesator",
-    "description": "Eine antike Produktionsanlage, die mit der Kraft des Weltenbaums jedes beliebige Holz oder Erz synthetisieren kann. Man kann die gewünschte Ressource auswählen, doch die Förderrate selbst ist nicht höher als bei herkömmlichen Anlagen. Aufgrund der hohen Komplexität kann nur ein einziger Pal zugewiesen werden."
+    "description": "Eine antike Produktionsanlage, die mit der Kraft des Weltenbaums jedes beliebige Holz oder Erz synthetisieren kann. Aufgrund der hohen Komplexität kann nur ein einziger Pal zugewiesen werden."
   },
   "AncientRelicRecycler": {
     "localized_name": "Antiker Reliktkonverter",
@@ -105,7 +105,7 @@
   },
   "AncientWorkBench": {
     "localized_name": "Antike Werkbank",
-    "description": "Eine multifunktionale Anlage, mit der sich alle Gegenstände an einem Ort von Pals fertigen lassen. Du selbst kannst dort nicht arbeiten, und auch die Fertigungsdauer ist nicht kürzer als bei gewöhnlichen Anlagen. Aufgrund der hohen Komplexität werden für den Betrieb Pals mit hohem Eignungslevel für Handwerk beziehungsweise Arzneimittelherstellung benötigt."
+    "description": "Eine multifunktionale Anlage, mit der sich alle Gegenstände an einem Ort von Pals fertigen lassen. Du selbst kannst dort nicht arbeiten, und auch die Fertigungsdauer ist nicht kürzer als bei gewöhnlichen Anlagen. Aufgrund der hohen Komplexität werden für die Arbeit Pals mit hohem Eignungslevel für Handwerk und Arzneimittelherstellung benötigt."
   },
   "Ancient_Clinic": {
     "localized_name": "Antike Klinik",
@@ -117,7 +117,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Antikes Palbett",
-    "description": "Ein luxuriöses Palbett, das auf einem antiken Heilpod basiert und weich gepolstert ist. Es bietet die höchste GEI-Regeneration aller Palbetten und beseitigt Erschöpfung im Handumdrehen. Hat die gleiche Größe wie ein großes Palbett, sodass auch große Pals bequem darauf Platz finden."
+    "description": "Ein luxuriöses Palbett, das auf einem antiken Heilpod basiert und weich gepolstert ist. Es bietet eine der höchsten Regenerationsraten aller Palbetten und stellt zusätzlich GEI wieder her. Hat die gleiche Größe wie ein großes Palbett, sodass auch große Pals bequem darauf Platz finden."
   },
   "Ancient_Spa": {
     "localized_name": "Antike heiße Quelle",
@@ -173,11 +173,11 @@
   },
   "BaseCampWorkHard02": {
     "localized_name": "Optimierte Aufsichtskanzel",
-    "description": "Überarbeitete Aufsichtskanzel mit optimierter Materialwahl und Konstruktion. Verfügt über die gewohnten Zuweisungsfunktionen und verlangsamt zusätzlich den GEI-Verlust von Arbeitspals. Die Arbeitsbedingungen verbessern sich etwas, sodass Unzufriedenheit unter den Pals seltener aufkommt."
+    "description": "Überarbeitete Aufsichtskanzel aus hochwertigeren Materialien und mit verbesserter Konstruktion. Verfügt über die gewohnten Zuweisungsfunktionen und verlangsamt zusätzlich den GEI-Verlust von Arbeitspals. Die Arbeitsbedingungen verbessern sich etwas, sodass Unzufriedenheit unter den Pals seltener aufkommt."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Antike Aufsichtskanzel",
-    "description": "Eine Aufsichtskanzel mit rotem Paldium, die antike Technologie nutzt. Über eine holografische Schnittstelle können dem gesamten Lager Anweisungen erteilt werden, während zugleich der Rückgang des GEI-Werts deiner Pals verlangsamt wird. Eine besondere Wellenfrequenz durchströmt das Lager und sorgt dafür, dass deine Pals selbst unter härtesten Arbeitsbedingungen gelassen bleiben."
+    "description": "Eine Aufsichtskanzel, in die rotes Paldium eingelassen ist und die antike Technologie nutzt. Über eine holografische Schnittstelle können dem gesamten Lager Anweisungen erteilt werden, während zugleich der Rückgang des GEI-Werts deiner Pals verlangsamt wird. Eine besondere Wellenfrequenz durchströmt das Lager und sorgt dafür, dass deine Pals selbst unter härtesten Arbeitsbedingungen gelassen bleiben."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Pal-Box-Bedienterminal",
@@ -213,7 +213,7 @@
   },
   "Battle_Armor_Grade_03_Copper": {
     "localized_name": "Metallrüstung",
-    "description": "Eine Rüstung aus Metall. Bietet relativ guten Schutz und hat das passende Gewicht dazu. Kann mithilfe von „Hochwertige Werkbank“ gefertigt werden."
+    "description": "Eine Rüstung aus Metall. Bietet einen ordentlichen Schutz, ist dafür aber auch entsprechend schwer. Kann mithilfe von „Hochwertige Werkbank“ gefertigt werden."
   },
   "Battle_Armor_Grade_03_Copper_Cold": {
     "localized_name": "Kälteresistente Metallrüstung",
@@ -377,7 +377,7 @@
   },
   "Battle_RangeWeapon_HandGun": {
     "localized_name": "Pistole",
-    "description": "Eine Handfeuerwaffe mit guter Feuerrate und ordentlich großem Magazin. Hat eine höhere Schadenswirkung als Alte Pistole. Für die Herstellung wird „Waffen-Werkbank“ benötigt."
+    "description": "Eine Handfeuerwaffe mit guter Feuerrate und ordentlich großem Magazin. Hat eine höhere Schadenswirkung pro Sekunde als Provisorische Pistole. Für die Herstellung wird „Waffen-Werkbank“ benötigt."
   },
   "Battle_RangeWeapon_HomingSphereLauncher": {
     "localized_name": "Zielsuch-Sphärenwerfer",
@@ -393,7 +393,7 @@
   },
   "Battle_RangeWeapon_Rifle": {
     "localized_name": "Einzelschuss-Gewehr",
-    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat eine niedrige Feuerrate, aber wenn der eine Schuss sitzt ... Für die Herstellung wird „Waffen-Fließbandwerk“ benötigt."
+    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat nur eine geringe Magazinkapazität, dafür hat jeder Schuss ordentlich Wumms. Für die Herstellung wird „Waffen-Fließbandwerk“ benötigt."
   },
   "Battle_RangeWeapon_RocketLauncher": {
     "localized_name": "Panzerfaust",
@@ -409,7 +409,7 @@
   },
   "Battle_RangeWeapon_ShotGun": {
     "localized_name": "Doppelflinte",
-    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Hat zwei Schuss. Die geringe Magazingröße macht sie mit höherem Wumms wett. Für die Herstellung wird „Waffen-Fließbandwerk“ benötigt."
+    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Kann zwei Schüsse schnell hintereinander abfeuern. Die geringe Magazingröße macht sie mit höherem Wumms wett. Für die Herstellung wird „Waffen-Fließbandwerk“ benötigt."
   },
   "Battle_RangeWeapon_ShotGun_Multi": {
     "localized_name": "Pumpgun",
@@ -451,6 +451,10 @@
     "localized_name": "Kryofluid",
     "description": "Ein hocheffizientes Kühlmedium auf Basis spezieller, aus Pals gewonnener Komponenten. Wird zur Temperaturregulierung leistungsstarker Anlagen eingesetzt. Kann mithilfe von „Fließbandwerk“ gefertigt werden."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Necromus-Statue",
+    "description": "Eine dekorative Necromus-Statue."
+  },
   "BlastFurnace4": {
     "localized_name": "Industrieller Hochofen",
     "description": "Eine Anlage, in der Hexolit raffiniert werden kann. Dank ihrer Größe können hier mehrere Pals gemeinsam arbeiten. Muss von einem Feuer-Pal angefacht werden."
@@ -469,19 +473,19 @@
   },
   "Cake02": {
     "localized_name": "Pilztorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Das Potenzial eines daraus geschlüpften Pals lässt sich etwas leichter steigern."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Das Potenzial eines daraus geschlüpften Pals lässt sich etwas leichter steigern."
   },
   "Cake03": {
     "localized_name": "Gemüsetorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen statt einem Ei ganze zwei Eier auf einmal."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen statt einem Ei ganze zwei Eier auf einmal."
   },
   "Cake04": {
     "localized_name": "Exquisite Gemüsetorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Mutationen treten bei daraus geschlüpften Pals häufiger auf und ihr Potenzial lässt sich leichter steigern."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Mutationen treten bei daraus geschlüpften Pals häufiger auf und ihr Potenzial lässt sich leichter steigern."
   },
   "Cake05": {
     "localized_name": "Spezialtorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Daraus geschlüpfte Pals erben häufiger die Passivfähigkeiten ihrer Eltern."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Daraus geschlüpfte Pals erben häufiger die Passivfähigkeiten ihrer Eltern."
   },
   "CarbonFiber": {
     "localized_name": "Karbonfaser",
@@ -497,7 +501,7 @@
   },
   "Cement": {
     "localized_name": "Zement",
-    "description": "Wird für den Bau bestimmter Gebäude als Material benötigt. Kann mit einer Hochwertige Werkbank hergestellt werden."
+    "description": "Wird für den Bau bestimmter Gebäude als Material benötigt. Kann mithilfe von „Hochwertige Werkbank“ hergestellt werden."
   },
   "ChargeLaserRifle": {
     "localized_name": "Teslagewehr",
@@ -517,7 +521,7 @@
   },
   "CompositeDesk": {
     "localized_name": "Zeichentisch",
-    "description": "Eine Einrichtung, mit der du mehrere Baupläne zu einem höherwertigen Bauplan verbinden kannst."
+    "description": "Eine Einrichtung, mit der du mehrere Baupläne zu einem höherwertigen Bauplan verbinden kannst. Ermöglicht zudem den Bau dekorativer Baupläne."
   },
   "Computer": {
     "localized_name": "Computer",
@@ -541,7 +545,7 @@
   },
   "Crusher": {
     "localized_name": "Zerkleinerer",
-    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Stein und Holz. Um das Wasserrad zu drehen, benötigt man einen Pal, der „Gießen“ beherrscht."
+    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Stein und Holz. Um das Wasserrad zu drehen, benötigt man einen Pal, der „Bewässern“ beherrscht."
   },
   "CrystalPit": {
     "localized_name": "Hexoquarzmine",
@@ -589,7 +593,11 @@
   },
   "DroneLauncher": {
     "localized_name": "Drohnenwerfer",
-    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 8 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
+    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 9 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Adlerstatue (Modell)",
+    "description": "Eine dekorative Replik einer Adlerstatue. Schnellreise ist damit nicht möglich."
   },
   "ElecBaton": {
     "localized_name": "Betäubungsknüppel",
@@ -639,6 +647,10 @@
     "localized_name": "Expeditionszentrale",
     "description": "Eine Einrichtung, von wo aus du Pals auf Expeditionen entsenden kannst. Die entsandten Pals führen am jeweiligen Zielort Kämpfe durch, sammeln Ressourcen und bringen ihre Beute ins Lager zurück."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Antike Expeditionszentrale",
+    "description": "Eine Einrichtung, von wo aus du Pals auf Expeditionen entsenden kannst. Mithilfe antiker Teleportationstechnologie ist nun der Bau dieser kleineren Expeditionszentrale möglich, bei der man außerdem mehr Expeditionsbelohnungen erhält."
+  },
   "Factory_Hard_04": {
     "localized_name": "Hightech-Fließbandwerk",
     "description": "Eine Werkstatt zur Fertigung von Gegenständen und Rüstungen. Mithilfe modernster Maschinen läuft die Fertigung jetzt blitzschnell. Für die Arbeit benötigt man Pals, die Handwerk beherrschen."
@@ -648,7 +660,7 @@
     "description": "Eine Werkstatt zur Prägung von Goldmünze. Die Arbeit verlangt einiges ab, weshalb die GEI der hier beschäftigten Pals sinkt. Für die Arbeit benötigt man Pals, die Handwerk beherrschen. Wenn du ein Prägewerk baust, besteht die Gefahr, dass die Miliz hart gegen dich durchgreift."
   },
   "Farm_SkillFruits": {
-    "localized_name": "Technikfruchtgarten",
+    "localized_name": "Skillfruchtgarten",
     "description": "Ein Garten, in dem du Technikfrüchte kultivieren kannst. Pflanze hier eine Technikfrucht ein, um später mehrere Früchte der gleichen Sorte zu ernten."
   },
   "FireCultFlagSet": {
@@ -657,11 +669,11 @@
   },
   "FishingBait_2": {
     "localized_name": "Hochwertiger Köder",
-    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, mit der Pals besser anbeißen."
+    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, mit der Pals besser anbeißen und die Menge geangelter Gegenstände ganz leicht erhöht wird."
   },
   "FishingBait_3": {
     "localized_name": "Luxus-Köder",
-    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, die den Balken im Angel-Minispiel etwas größer macht."
+    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, die den Balken im Angel-Minispiel etwas größer macht und die Menge geangelter Gegenstände leicht erhöht."
   },
   "FishingBait_3_A": {
     "localized_name": "Betörender Köder",
@@ -701,7 +713,7 @@
   },
   "Fountain": {
     "localized_name": "Springbrunnen",
-    "description": "Kann im Lager aufgestellt werden und erhöht das Arbeitstempo beim Gießen. Mehrere aufzustellen, bringt keinen zusätzlichen Nutzen."
+    "description": "Kann im Lager aufgestellt werden und erhöht das Arbeitstempo beim Bewässern. Mehrere aufzustellen, bringt keinen zusätzlichen Nutzen."
   },
   "FragGrenade": {
     "localized_name": "Splittergranate",
@@ -768,7 +780,7 @@
     "description": "Ein dekoratives Einrichtungsset. Macht sich gut in deinem Metallhaus."
   },
   "FurnitureSet_15": {
-    "localized_name": "Musikzimmerset",
+    "localized_name": "Klavier-Möbelset",
     "description": "Ein dekoratives Einrichtungsset. Stelle deinen extravaganten Lebensstil zur Schau."
   },
   "FurnitureSet_16": {
@@ -797,11 +809,11 @@
   },
   "FurnitureSet_21": {
     "localized_name": "Viktorianisches Aufbewahrungsset",
-    "description": "Ein antikes Aufbewahrungskistenset. Zur Aufbewahrung von Gegenständen."
+    "description": "Ein viktorianisches Aufbewahrungskistenset. Zur Aufbewahrung von Gegenständen."
   },
   "FurnitureSet_22": {
     "localized_name": "Viktorianisches Aufbewahrungsschrankset",
-    "description": "Ein antikes Aufbewahrungsschrankset. Zur Aufbewahrung von Gegenständen."
+    "description": "Ein viktorianisches Aufbewahrungsschrankset. Zur Aufbewahrung von Gegenständen."
   },
   "FurnitureSet_23": {
     "localized_name": "Uhrenset",
@@ -848,7 +860,7 @@
     "description": "Ein dekoratives Einrichtungsset. Man gönnt sich ja sonst nichts."
   },
   "FurnitureSet_4": {
-    "localized_name": "Efeuset",
+    "localized_name": "Wandpflanzen-Set",
     "description": "Ein dekoratives Einrichtungsset. Bringe Pflanzen an Wänden an, um dein Lager lebendiger zu machen."
   },
   "FurnitureSet_5": {
@@ -872,8 +884,20 @@
     "description": "Ein dekoratives Einrichtungsset. Stelle Pflanzen auf, um dein Lager lebendiger zu machen."
   },
   "FurnitureSet_Japanese": {
-    "localized_name": "Fernöstliches Möbelset",
-    "description": "Ein dekoratives Einrichtungsset im fernöstlichen Stil. Verleihe deinem Lager etwas fernöstliche Eleganz."
+    "localized_name": "Japanisches Möbelset",
+    "description": "Ein dekoratives Einrichtungsset im japanischen Stil. Verleihe deinem Lager etwas fernöstliche Eleganz."
+  },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "Eierreplikenset",
+    "description": "Ein Set mit dekorativen Repliken von Pal-Eiern."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "Dekoratives Terraria-Set",
+    "description": "[Terraria-Collab] Ein dekoratives Einrichtungsset. Ermöglicht den Bau von künstlichen Pflanzen, Gemälden und Statuen."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "Ruinenstadt-Beleuchtungsset",
+    "description": "Ein Beleuchtungsset im Stil der Ruinenstadt. Die Lampen benötigen zum Leuchten Strom."
   },
   "FurnitureTree_Bamboo": {
     "localized_name": "Künstliches Bambusset",
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "Globale Pal-Box",
     "description": "Hier kannst du die genetischen Daten von Pals speichern und Pals aus ihren gespeicherten genetischen Daten wiederherstellen. Außerdem kannst du gespeicherte Daten in andere Welten übertragen."
+  },
+  "GoldBars": {
+    "localized_name": "Gefälschter Goldbarren",
+    "description": "Dekorative Goldbarren. Da es sich um Fälschungen handelt, haben sie keinen Geldwert."
   },
   "GrapplingGun": {
     "localized_name": "Enterhakenpistole",
@@ -985,11 +1013,15 @@
   },
   "IceCrusher": {
     "localized_name": "Gefrierzerkleinerer",
-    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Erz. Für den Betrieb benötigt man Strom sowie einen Pal, der „Kühlung| beherrscht. Sehr effizient."
+    "description": "Eine Anlage zum Zerkleinern und Umwandeln von Erz. Für den Betrieb benötigt man Strom sowie einen Pal, der „Kühlung“ beherrscht. Sehr effizient."
   },
   "IceHorseStatue": {
     "localized_name": "Frostallion-Statue",
     "description": "Eine dekorative Frostallion-Statue."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Frostallion-Noct-Statue",
+    "description": "Eine dekorative Frostallion-Noct-Statue."
   },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "Generator",
@@ -1017,7 +1049,7 @@
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "Pal-Strohbett",
-    "description": "Pals, die nachts in einem Palbett schlafen, regenerieren ihre GEI. Pals, die kein Palbett haben, regenerieren keine GEI. Erholsamer Schlaf ist eben wichtig."
+    "description": "Pals, die nachts in einem Palbett schlafen, regenerieren ihre GEI. Pals, die kein Palbett haben, regenerieren keine GEI."
   },
   "Infra_PalBed_Grade_02": {
     "localized_name": "Pal-Flauschbett",
@@ -1040,8 +1072,8 @@
     "description": "Zur Aufbewahrung von Gegenständen. Ist extrem solide und bietet massig Stauraum. Perfekt geeignet zur sicheren Lagerung all deiner Habseligkeiten."
   },
   "JapaneseStyle_houseset": {
-    "localized_name": "Fernöstliches Bauset",
-    "description": "Ein Set, mit dem du ein Lager im fernöstlichen Stil errichten kannst. Ermöglicht den Bau von Fundamenten, Wänden, Dächern, Treppen und anderen Elementen, die du zum Hausbau benötigst."
+    "localized_name": "Japanisches Bauset",
+    "description": "Ein Set, mit dem du ein Lager im japanischen Stil errichten kannst. Ermöglicht den Bau von Fundamenten, Wänden, Dächern, Treppen und anderen Elementen, die du zum Hausbau benötigst."
   },
   "JetDragonStatue": {
     "localized_name": "Jetragon-Statue",
@@ -1050,6 +1082,10 @@
   "Katana": {
     "localized_name": "Katana",
     "description": "Katana für den Nahkampf. Hervorragend geschärft und perfekt, um Feinde entzweizuschneiden."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Panthalus-Statue",
+    "description": "Eine dekorative Panthalus-Statue."
   },
   "Lab": {
     "localized_name": "Pal-Arbeitsinstitut",
@@ -1085,27 +1121,27 @@
   },
   "LaserGatlingGun": {
     "localized_name": "Laser-Gatlinggewehr",
-    "description": "Verschießt Strahlen mit hoher Feuerrate. Dank der enormen Feuerkraft können damit mehrere Gegner auf einen Schlag „befriedet“ werden."
+    "description": "Feuert blitzschnell strahlenförmige Energiegeschosse ab. Mit seiner überwältigenden Feuerkraft können mehrere Gegner auf einmal ausgeschaltet werden."
   },
   "LaserMiningTool": {
     "localized_name": "Multiplasmaschneider",
-    "description": "Ein tragbarer Plasmaschneider, der Energie bündelt und abfeuert. Ist vielfältig einsetzbar und kann unter anderem zum Abbau von Erz oder zum Holzfällen verwendet werden."
+    "description": "Ein tragbarer Plasmaschneider, der Energie bündelt und abfeuert. Ist vielfältig einsetzbar und kann unter anderem zum Abbau von Erz oder zum Holzfällen verwendet werden. Dank der hohen Energieleistung ist auch der Abbau besonderer Erzarten möglich."
   },
   "LauncherBullet": {
     "localized_name": "Panzerfaustmunition",
     "description": "Munition für Waffen vom Typ „Panzerfaust“. Kann mithilfe von „Waffen-Fließbandwerk II“ gefertigt werden."
   },
   "Launcher_Meteor": {
-    "localized_name": "Meteowerfer",
-    "description": "Eine aus einem Meteoriten gefertigte, verrückte Waffe. Ihre Geschosse schlagen auch ein wie Meteoriten. Kann mithilfe von „Waffen-Fließbandwerk“ gefertigt werden."
+    "localized_name": "Meteowerfer-Set",
+    "description": "Ein Set aus Meteowerfer und Meteokugel. Die Geschosse explodieren beim Aufprall wie Meteoriten. Kann mithilfe von „Waffen-Fließbandwerk“ gefertigt werden."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "Schrottreifes Sturmgewehr",
     "description": "Ein aus Schrott zusammengeschustertes Sturmgewehr. Hat eine vortreffliche Dauerfeuerrate und Reichweite, die Durchschlagskraft eines einzelnen Schusses ist allerdings gering."
   },
   "MakeshiftHandgun": {
-    "localized_name": "Alte Pistole",
-    "description": "Eine aus Schrott zusammengeschusterte Pistole. Ist auf relativ kurze Distanz wirkungsvoll, hat aber nur einen Schuss. Für die Herstellung wird „Waffen-Werkbank“ benötigt."
+    "localized_name": "Provisorische Pistole",
+    "description": "Eine aus Schrott zusammengeschusterte Pistole. Ist auf relativ kurze Distanz wirkungsvoll, kann aber nur einen Schuss nach dem anderen abfeuern. Für die Herstellung wird „Waffen-Werkbank“ benötigt."
   },
   "MakeshiftShotgun": {
     "localized_name": "Schrottreife Flinte",
@@ -1118,6 +1154,10 @@
   "ManganeseIngot": {
     "localized_name": "Koralliumbarren",
     "description": "Eine Legierung mit Korallium-Erz vom Meeresgrund. Kann Energie gut standhalten und wird unter anderem als Material für Waffen verwendet. Kann mithilfe von „Industrieller Hochofen“ hergestellt werden."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Korallium-Mine",
+    "description": "Eine Anlage zur Gewinnung von Korallium-Erz. Der Korallium-Erz-Abbau ist körperlich anstrengend. Überlasse die Arbeit Pals, die sich mit Bergbau auskennen."
   },
   "ManualElectricGenerator": {
     "localized_name": "Manueller Stromgenerator",
@@ -1172,7 +1212,7 @@
     "description": "Eine hochentwickelte antike Zuchtanlage mit Brutzylinder aus Elektroglas. Die Produktion und das Ausbrüten von Eiern erfolgen schnell und vollautomatisch. Zudem wird die Vererbungsrate seltener Fähigkeiten begünstigt. Die Haltung erfolgt holografisch, wodurch der Bedarf für einen großen Weidebereich entfällt."
   },
   "MultiHatchingPalEgg": {
-    "localized_name": "Große Brutmaschine",
+    "localized_name": "Großer Brutkasten",
     "description": "Ein Gerät zum Ausbrüten von Pal-Eiern. Die Temperatur wird automatisch eingestellt, sodass mehrere Eier gleichzeitig bei optimaler Temperatur ausgebrütet werden können."
   },
   "Musket": {
@@ -1212,7 +1252,7 @@
     "description": "Ein Sturmgewehr, das ohne nachzuladen durchfeuern kann. Achtung: Langanhaltendes Dauerfeuer führt zu Überhitzung! Pass also auf Lücken in deiner Verteidigung auf!"
   },
   "OverheatRifleBullet": {
-    "localized_name": "Überhitzungsgewehrmunition",
+    "localized_name": "Überhitzungsmunition",
     "description": "Munition für Waffen vom Typ Überhitzungsgewehr. Kann mithilfe von „Hightech-Waffenfabrik“ gefertigt werden."
   },
   "PALBOX": {
@@ -1228,7 +1268,7 @@
     "description": "Schieße damit auf einen verbündeten Pal, um kurzzeitig seinen Angriff und seine Verteidigung zu steigern. Getroffene Gegner nehmen einfach Schaden."
   },
   "PalDopingShotBullet": {
-    "localized_name": "Boosterpistolenmunition",
+    "localized_name": "Boostermunition",
     "description": "Munition für Waffen vom Typ Boosterpistole. Kann mithilfe von „Waffen-Werkbank“ gefertigt werden."
   },
   "PalDopingShot_2": {
@@ -1249,19 +1289,19 @@
   },
   "PalRevive": {
     "localized_name": "Wiederbelebungsmedizin",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Feuerpfeil-Armbrust (Legendär)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Hochwertige Werkbank“ gefertigt werden."
+    "description": "Eine Medizin, die verletzte, kampfunfähige Pals wieder auf die Beine bringt."
   },
   "PalSphere_Ancient_1": {
     "localized_name": "Soralitsphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Eine hochentwickelte Sphäre, die zu Zeiten der antiken Zivilisation die Koexistenz mit Pals sicherstellte."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Eine hochentwickelte Sphäre, die zu Zeiten der antiken Zivilisation die Koexistenz mit Pals sicherstellte. Kann mithilfe von „Antike Werkbank“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "PalSphere_Ancient_2": {
-    "localized_name": "Paloxitsphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Diese Sphäre nutzt die Kraft des Weltenbaums und gilt als höchste Errungenschaft der antiken Zivilisation."
+    "localized_name": "Antike Sphäre",
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Diese Sphäre nutzt die Kraft des Weltenbaums und gilt als höchste Errungenschaft der antiken Zivilisation. Kann mithilfe von „Antike Werkbank“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "PalSphere_Exotic": {
     "localized_name": "Exotische Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der wundersamen Wirksamkeit lassen sich damit auch abnorme Pals fangen."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der wundersamen Wirksamkeit lassen sich damit auch abnorme Pals fangen. Kann mithilfe von „Hightech-Sphärenfabrik“ gefertigt werden. Ermöglicht zudem den Bau dekorativer Sphärenrepliken."
   },
   "Plastic": {
     "localized_name": "Plaststahl",
@@ -1274,6 +1314,10 @@
   "Polymer": {
     "localized_name": "Polymerplatte",
     "description": "Polymerplatte aus verarbeitetem Öl. Wird unter anderem für die Herstellung von Schusswaffen benötigt. Kann mithilfe von „Fließbandwerk“ gefertigt werden."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Neptilius-Statue",
+    "description": "Eine dekorative Neptilius-Statue."
   },
   "Potion_Extreme": {
     "localized_name": "Extrem-Heiltrank",
@@ -1445,7 +1489,7 @@
   },
   "RoughBullet": {
     "localized_name": "Minderwertige Munition",
-    "description": "Munition für Waffen vom Typ „Muskete“ und „Alte Pistole“. Kann mithilfe von „Waffen-Werkbank“ gefertigt werden."
+    "description": "Munition für Waffen vom Typ „Muskete“ und „Provisorische Pistole“. Kann mithilfe von „Waffen-Werkbank“ gefertigt werden."
   },
   "SFArmor": {
     "localized_name": "Hexolitrüstung",
@@ -1478,6 +1522,10 @@
   "SF_houseset": {
     "localized_name": "Futuristisches Bauset",
     "description": "Ein Set, mit dem du ein Lager im futuristischen Stil errichten kannst. Ermöglicht den Bau von Fundamenten, Wänden, Dächern, Treppen und anderen Elementen, die du zum Hausbau benötigst."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Paladius-Statue",
+    "description": "Eine dekorative Paladius-Statue."
   },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "Super-Angelmagnet",
@@ -1928,7 +1976,7 @@
     "description": "Ermöglicht es dir, auf Quivern Botan zu reiten."
   },
   "SkillUnlock_SnowTigerBeastman": {
-    "localized_name": "Bastigor-Hammer",
+    "localized_name": "Bastigors Hammer",
     "description": "Ermöglicht es dir, auf Bastigor zu reiten."
   },
   "SkillUnlock_SumoDog": {
@@ -2049,7 +2097,7 @@
   },
   "SkyBowArrow": {
     "localized_name": "Mechanikbogen-Pfeil",
-    "description": "Ein verstärkter Pfeil, der mit Waffen vom Typ Mechanikbogen verschossen werden kann. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
+    "description": "Ein verstärkter Pfeil, der mit einem Mechanikbogen verschossen werden kann. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "SkyGrenadeLauncher": {
     "localized_name": "Taktischer Granatwerfer",
@@ -2076,12 +2124,12 @@
     "description": "Munition für Waffen vom Typ Experimentelle Flinte. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "SkySubmachineGun": {
-    "localized_name": "Gefechtsmaschinenpistole",
+    "localized_name": "Gefechts-MP",
     "description": "Eine Maschinenpistole, für deren Fertigung Soralitbarren benötigt werden. Durch Verbesserungen an Magazin und Munition wurde die Unterdrückungswirkung erhöht."
   },
   "SkySubmachineGunBullet": {
-    "localized_name": "Gefechtsmaschinenpistolenmunition",
-    "description": "Munition für Waffen vom Typ Gefechtsmaschinenpistole. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
+    "localized_name": "Gefechts-MP-Munition",
+    "description": "Munition für Waffen vom Typ Gefechts-MP. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "SkyislandIngot": {
     "localized_name": "Soralitbarren",
@@ -2100,8 +2148,8 @@
     "description": "Pals können sich darin entspannen und ihre GEI noch besser regenerieren."
   },
   "Spa3": {
-    "localized_name": "Fernöstliche heiße Quelle",
-    "description": "Eine Anlage, in der müde Pals sich von ihrer Arbeit ausruhen können. Das fernöstliche Ambiente trägt zu einer noch besseren GEI-Regeneration bei."
+    "localized_name": "Japanische heiße Quelle",
+    "description": "Eine Anlage, in der müde Pals sich von ihrer Arbeit ausruhen können. Das japanische Ambiente ermöglicht eine noch bessere GEI-Regeneration."
   },
   "Spear": {
     "localized_name": "Steinspeer",
@@ -2137,31 +2185,31 @@
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "Pal-Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Ist Massenware und wirkt deshalb nur bei schwachen Pals."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Ist Massenware und wirkt deshalb nur bei schwachen Pals. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "Mega-Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Die verbesserte Wirksamkeit macht den Fang von einer größeren Auswahl an Pals möglich. Kann mithilfe von „Pal-Sphären-Werkbank“ gefertigt werden."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Die verbesserte Wirksamkeit macht den Fang von einer größeren Auswahl an Pals möglich. Kann mithilfe von „Pal-Sphären-Werkbank“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "Giga-Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Damit ist auch der Fang etwas stärkerer Pals möglich. Kann mithilfe von „Pal-Sphären-Werkbank“ gefertigt werden."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Damit ist auch der Fang etwas stärkerer Pals möglich. Kann mithilfe von „Pal-Sphären-Werkbank“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "Tera-Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Damit ist auch der Fang durchaus starker Pals möglich. Kann mithilfe von „Pal-Sphären-Fließbandwerk“ gefertigt werden."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Damit ist auch der Fang durchaus starker Pals möglich. Kann mithilfe von „Pal-Sphären-Fließbandwerk“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "Ultra-Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der hohen Wirksamkeit gehen einem damit nur wenige Pals durch die Lappen. Kann mithilfe von „Pal-Sphären-Fließbandwerk II“ gefertigt werden."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der hohen Wirksamkeit gehen einem damit nur wenige Pals durch die Lappen. Kann mithilfe von „Pal-Sphären-Fließbandwerk II“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "Legendäre Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der extrem hohen Wirksamkeit gehen einem damit kaum noch Pals durch die Lappen. Kann mithilfe von „Pal-Sphären-Fließbandwerk II“ gefertigt werden."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der extrem hohen Wirksamkeit gehen einem damit kaum noch Pals durch die Lappen. Kann mithilfe von „Pal-Sphären-Fließbandwerk II“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "Ultimative Sphäre",
-    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der überwältigenden Wirksamkeit lässt sich damit so gut wie jeder Pal fangen. Kann mithilfe von „Pal-Sphären-Fließbandwerk II“ gefertigt werden."
+    "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Dank der überwältigenden Wirksamkeit lässt sich damit so gut wie jeder Pal fangen. Kann mithilfe von „Pal-Sphären-Fließbandwerk II“ gefertigt werden. Außerdem kann eine Sphären-Nachbildung gebaut werden."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "Pal-Sphären-Werkbank",
@@ -2281,7 +2329,7 @@
   },
   "Unlock_Picking_Tier1": {
     "localized_name": "Simpler Schlossknacker",
-    "description": "Ermöglicht es, Schatztruhen, die einen Stahlschlüssel erfordern, einfach aufzubrechen. Kann beliebig oft benutzt werden."
+    "description": "Ermöglicht es, Schatztruhen, die einen Kupferschlüssel erfordern, einfach aufzubrechen. Kann beliebig oft benutzt werden."
   },
   "Unlock_Picking_Tier2": {
     "localized_name": "Hochwertiger Schlossknacker",
@@ -2303,9 +2351,17 @@
     "localized_name": "Wasserbau-Set",
     "description": "Mit diesem Werkzeug kannst du Fundamente direkt auf dem Wasser bauen."
   },
+  "WeaponDisplay": {
+    "localized_name": "Waffenständerset",
+    "description": "Ein Ständerset zum Ausstellen von Waffen. Ermöglicht den Bau einer Standversion, die auf dem Boden oder einem Tisch platziert werden kann, sowie einer Version zur Anbringung an der Wand."
+  },
   "WeaponFactory_Dirty_04": {
     "localized_name": "Hightech-Waffenfabrik",
     "description": "Eine Werkstatt zur Fertigung von Waffen und Munition. Mithilfe modernster Maschinen läuft die Waffenfertigung jetzt blitzschnell. Für die Arbeit benötigt man Pals, die Handwerk beherrschen."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Schrein des Nachhalls (Modell)",
+    "description": "Eine dekorative Nachbildung des Gezeitenschreins. Wenn man sie berührt, geschieht nichts."
   },
   "WidePenetrateShotgun": {
     "localized_name": "Photonenflinte",
@@ -2341,7 +2397,11 @@
   },
   "Workbench": {
     "localized_name": "Primitive Werkbank",
-    "description": "„Primitive Werkbank“ zur Fertigung einfacher Gegenstände. Pals, die „Handwerk“ beherrschen, können dir bei der Arbeit helfen."
+    "description": "Eine Primitive Werkbank zur Fertigung einfacher Gegenstände. Für die Arbeit benötigt man Pals, die Handwerk beherrschen."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Astralym-Statue",
+    "description": "Eine dekorative Astralym-Statue."
   },
   "WorldTreeIngot": {
     "localized_name": "Paloxitbarren",

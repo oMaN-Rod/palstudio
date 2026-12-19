@@ -24,7 +24,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -194570.64,
     "y": 14375.1,
-    "z": 17213.0,
+    "z": 17068.64,
     "id": "WatchTower_11"
   },
   "0EBF6F3D441ACA707517B9B7BAA6590D": {
@@ -45,7 +45,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -348065.06,
     "y": 151660.97,
-    "z": 11552.68,
+    "z": 11346.96,
     "id": "WatchTower_1"
   },
   "15314BE94E2FB8D018D5749BE9A318F0": {
@@ -212,8 +212,8 @@
   "328BCAC94E01988D944C4F85D49E457C": {
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -741294.8,
-    "y": -283378.06,
-    "z": 31715.24,
+    "y": -283415.0,
+    "z": 31525.87,
     "id": "WatchTower_17"
   },
   "33A82FD24431633F5738F8AE02FFAC42": {
@@ -262,7 +262,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -440660.47,
     "y": -159426.78,
-    "z": 15264.55,
+    "z": 15127.69,
     "id": "WatchTower_15"
   },
   "3E8E504B4A3975FD3862E1BC85A5D4F6": {
@@ -311,14 +311,14 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -634614.8,
     "y": -310380.88,
-    "z": 34943.29,
+    "z": 34748.66,
     "id": "WatchTower_21"
   },
   "47E04FF245A4FB6F4E1E9C864ED8F2B0": {
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": 564135.0,
     "y": -574054.25,
-    "z": 37021.56,
+    "z": 36813.11,
     "id": "WatchTower_WorldTree_1"
   },
   "49C3516D459F15C70ABEE88CD7F4D331": {
@@ -346,7 +346,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -428372.0,
     "y": 81104.96,
-    "z": 2593.43,
+    "z": 2372.71,
     "id": "WatchTower_10"
   },
   "4CCF456A440C6CD5F2347AAA3E163F21": {
@@ -414,9 +414,9 @@
   },
   "58A29B814E069D61EC75B1A6E9658FC1": {
     "class": "BP_LevelObject_UnlockMapPoint_C",
-    "x": -192413.88,
+    "x": -192367.55,
     "y": 393187.28,
-    "z": 11260.54,
+    "z": 11136.52,
     "id": "WatchTower_2"
   },
   "596996B948716D3FD2283C8B5C6E829C": {
@@ -458,7 +458,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -784793.9,
     "y": -354726.72,
-    "z": 19680.76,
+    "z": 19487.94,
     "id": "WatchTower_20"
   },
   "603ED0CD4CFB9AFDC9E11F805594CCE5": {
@@ -507,7 +507,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -627561.25,
     "y": -208730.97,
-    "z": 20437.01,
+    "z": 20273.45,
     "id": "WatchTower_18"
   },
   "69A3B9E64018BA4C158BDDA7CD713463": {
@@ -661,7 +661,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": 80120.2,
     "y": 21277.26,
-    "z": 33828.99,
+    "z": 33711.83,
     "id": "WatchTower_8"
   },
   "866881DB443444AA7F4E7C8E5DCDAA29": {
@@ -794,7 +794,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": 508240.53,
     "y": -696869.5,
-    "z": 39688.38,
+    "z": 39503.85,
     "id": "WatchTower_WorldTree_2"
   },
   "ACAE5FB04D48DE4197443E9C0993086B": {
@@ -920,7 +920,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -629186.6,
     "y": -425621.62,
-    "z": 29177.29,
+    "z": 29000.32,
     "id": "WatchTower_19"
   },
   "C5F1A3CA46EAE25B999783B3ECC569ED": {
@@ -962,7 +962,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -30426.69,
     "y": 364547.25,
-    "z": 9125.22,
+    "z": 8995.91,
     "id": "WatchTower_4"
   },
   "CD9FE0D4490874187ED9919D0E4D2A09": {
@@ -1004,7 +1004,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -197246.98,
     "y": 140509.75,
-    "z": 9963.95,
+    "z": 9767.69,
     "id": "WatchTower_3"
   },
   "DC0ECF9241B4410C59EE619F56D1106A": {
@@ -1044,9 +1044,9 @@
   },
   "DEE0F8BB4609C83285CE6CA80B84B679": {
     "class": "BP_LevelObject_UnlockMapPoint_C",
-    "x": -169159.0,
-    "y": 251231.89,
-    "z": 18801.84,
+    "x": -168866.02,
+    "y": 251158.92,
+    "z": 18727.81,
     "id": "WatchTower_6"
   },
   "DF9FB9CB41B43052A9C74FA79A826A50": {
@@ -1074,7 +1074,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -364381.7,
     "y": -55619.27,
-    "z": 21182.74,
+    "z": 21198.17,
     "id": "WatchTower_13"
   },
   "E8A85FF544C205E1B04F7E93109B8197": {
@@ -1086,9 +1086,9 @@
   },
   "E9FC08444BFE7E3EE6E06F84AC8688EC": {
     "class": "BP_LevelObject_UnlockMapPoint_C",
-    "x": -26445.19,
-    "y": 140098.22,
-    "z": 24138.19,
+    "x": -26484.39,
+    "y": 140188.4,
+    "z": 24159.11,
     "id": "WatchTower_7"
   },
   "EA56C74B459DAB2F5F596EA17049167A": {
@@ -1116,7 +1116,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -291317.66,
     "y": 50195.65,
-    "z": 14675.52,
+    "z": 14579.38,
     "id": "WatchTower_9"
   },
   "F1A1AB834E138B2A938D0AA90E9A65E3": {
@@ -1158,7 +1158,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -49811.68,
     "y": -104909.2,
-    "z": 6064.37,
+    "z": 5855.37,
     "id": "WatchTower_12"
   },
   "F6AFBCDA4D7AF6C373407DBC8556FBAE": {
@@ -1214,7 +1214,7 @@
     "class": "BP_LevelObject_UnlockMapPoint_C",
     "x": -809414.25,
     "y": 23955.22,
-    "z": 48140.3,
+    "z": 47985.81,
     "id": "WatchTower_22"
   }
 }

@@ -1,7 +1,7 @@
 {
   "Main_BaseCampLevel": {
     "localized_name": "Confort de la base",
-    "description": "Pour que les Pals travaillent efficacement, l'extension de ta base est indispensable. Commence par augmenter le niveau de ta base jusqu'à 7, et crée un environnement où les Pals pourront vivre confortablement. Une fois que tu seras prêt, tu auras la force nécessaire pour défier la tour."
+    "description": "Pour que les Pals travaillent efficacement, l'extension de ta base est indispensable. Commence par augmenter le niveau de ta base jusqu'à 7, et crée un environnement où les Pals pourront vivre confortablement. Une fois tes préparatifs terminés, tu auras la force nécessaire pour défier la tour."
   },
   "Main_BeginAdventure": {
     "localized_name": "Début de l'aventure",
@@ -13,7 +13,7 @@
   },
   "Main_BuildPalBox": {
     "localized_name": "Première base",
-    "description": "Ouvre le menu de construction avec <keyGuideIcon id=|OpenConstructionMenu| iconScale=|0.7|/> et installe une Boîte à Pal sur un terrain dégagé. Ce sera ton premier camp de base avec les Pals — un point de départ pour tes expéditions. Prends soin de l’aménager, car un jour, lorsque tu viseras les tours au loin, ce lieu deviendra un précieux soutien. Choisis son emplacement avec sagesse."
+    "description": "Ouvre le menu de construction avec <keyGuideIcon id=|OpenConstructionMenu| iconScale=|0.7|/> et installe une Boîte à Pals sur un terrain dégagé. Ce sera ta première base avec les Pals — un point de départ pour tes expéditions. Prends soin de l'aménager, car un jour, lorsque tu viseras les tours au loin, ce lieu deviendra un précieux soutien. Choisis son emplacement avec sagesse."
   },
   "Main_BuildWorkBench_Old": {
     "localized_name": "Début du travail",
@@ -25,11 +25,11 @@
   },
   "Main_Capture30Pal": {
     "localized_name": "Capturer 30 Pals",
-    "description": "Ce terminal possède une fonctionnalité appelée le |Palpédia|, qui collecte des informations sur les Pals. Tu peux y stocker jusqu'à 12 données par type de Pal. Capturer davantage de Pals t'apportera des points d'expérience supplémentaires. Commence par capturer 30 Pals. Avec une équipe aux capacités variées, ces alliés deviendront sans doute tes plus grands atouts face à des ennemis redoutables."
+    "description": "Ce terminal possède une fonctionnalité appelée le « Palpédia », qui collecte des informations sur les Pals. Tu peux y stocker jusqu'à 12 données par type de Pal. Capturer davantage de Pals t'apportera des points d'expérience supplémentaires. Commence par capturer 30 Pals. Avec une équipe aux capacités variées, ces alliés deviendront sans doute tes plus grands atouts face à des ennemis redoutables."
   },
   "Main_CaptureDeerGround": {
     "localized_name": "Zone de Chasse interdite",
-    "description": "Il existe plusieurs zones appelées |zones interdites de chasse| autour de l'île de Palpagos, où l'on trouve des êtres possédant des caractéristiques différentes de celles des Pals habituels. Parmi eux, le Pal nommé {targetpal} est réputé pour posséder une puissance exceptionnelle. Capturer un {targetpal} signifie ouvrir de nouvelles possibilités."
+    "description": "Autour de Palpagos, plusieurs sanctuaires fauniques abritent des êtres différents des autres Pals. Parmi eux, la puissance du Pal nommé {targetpal} serait sans égale. Capturer {targetpal}, c'est s'ouvrir de nouvelles possibilités."
   },
   "Main_CapturePal": {
     "localized_name": "Premier Pal",
@@ -37,15 +37,15 @@
   },
   "Main_CaptureSheepBall": {
     "localized_name": "Le plus faible des compagnons",
-    "description": "Utiliser SheepBall SheepBall possède une faible puissance de combat et se capture très facilement, mais ses petites pattes habiles lui permettent d’aider les humains dans diverses tâches qu’ils devraient normalement accomplir eux-mêmes. Aussi utile que fiable, il deviendra l’un des premiers piliers de votre base en expansion. Il permet également d’obtenir des ressources essentielles comme de la Laine ou de la Viande de Lamball. Commencez par en capturer quelques-uns afin de faciliter le développement de votre base."
+    "description": "Utiliser SheepBall SheepBall possède une faible puissance de combat et se capture très facilement, mais ses petites pattes habiles lui permettent d'aider les humains dans diverses tâches qu'ils devraient normalement accomplir eux-mêmes. Aussi utile que fiable, il deviendra l'un des premiers piliers de votre base en expansion. Il permet également d'obtenir des ressources essentielles comme de la Laine ou de la Viande de Lamball. Commencez par en capturer quelques-uns afin de faciliter le développement de votre base."
   },
   "Main_CaptureSheepBall_Old": {
     "localized_name": "Le Pal le plus faible",
-    "description": "L’île de Palpagos obéit à la loi du plus fort. SheepBall se situe tout en bas de la chaîne alimentaire, et le capturer est un jeu d’enfant. Mais ne te fie pas aux apparences : grâce à ses petites mains habiles, ce Pal peut accomplir de nombreuses tâches à ta place. Capture-en cinq : ils deviendront les premiers piliers de ta base en pleine expansion, des alliés aussi utiles que fiables. Ils te permettront également d'obtenir des ressources essentielles comme Laine ou Viande de Lamball. Dans ce monde impitoyable, il faut savoir tirer parti de tout ce que la nature a à offrir."
+    "description": "L'archipel de Palpagos obéit à la loi du plus fort. SheepBall se situe tout en bas de la chaîne alimentaire, et le capturer est un jeu d'enfant. Mais ne te fie pas aux apparences : grâce à ses petites mains habiles, ce Pal peut accomplir de nombreuses tâches à ta place. Capture-en cinq : ils deviendront les premiers piliers de ta base en pleine expansion, des alliés aussi utiles que fiables. Ils te permettront également d'obtenir des ressources essentielles comme de la Laine ou de la Viande de Lamball. Dans ce monde impitoyable, il faut savoir tirer parti de tout ce que la nature a à offrir."
   },
   "Main_CatchPal": {
     "localized_name": "Capturer un Pal",
-    "description": "Fabrication des Sphère de Pal et capture de Pals : Comme tu l’as remarqué, cette île abrite de nombreuses créatures. Ces êtres, appelés « Pals », possèdent des caractéristiques uniques. Ils s'avéreront d'une aide précieuse lors de ton exploration. Les Pals peuvent être capturés à l’aide d'une Sphère de Pal. Leur fonctionnement est un mystère... mais une fois capturés, les Pals deviennent généralement obéissants envers les humains. Ouvre le menu Technologie et regarde la recette de la Sphère de Pal. Récupère de l'Fragment de paldium, l’un des matériaux requis. Ce minerai bleu luminescent se trouve souvent près des points d'eau. Une fois les matériaux réunis, fabrique une Sphère de Pal sur un Établi de fortune pour pouvoir capturer des Pals. Pour augmenter tes chances, affaiblis d’abord ta cible. Attention toutefois : la plupart des Pals ripostent. Tant que ton équipement est limité, cible de petits Pals peu dangereux."
+    "description": "Fabrication des Sphère de Pal et capture de Pals : Comme tu l'as remarqué, cette île abrite de nombreuses créatures. Ces êtres, appelés « Pals », possèdent des caractéristiques uniques. Ils s'avéreront d'une aide précieuse lors de ton exploration. Les Pals peuvent être capturés à l'aide d'une Sphère de Pal. Leur fonctionnement est un mystère... mais une fois capturés, les Pals deviennent généralement obéissants envers les humains. Ouvre le menu Technologie et regarde la recette de la Sphère de Pal. Récupère le matériau requis : Fragment de paldium. Ce minerai bleu luminescent se trouve souvent près des points d'eau. Une fois les matériaux réunis, fabrique une Sphère de Pal sur un Établi de fortune pour pouvoir capturer des Pals. Pour augmenter tes chances, affaiblis d'abord ta cible. Attention toutefois : la plupart des Pals ripostent. Tant que ton équipement est limité, cible de petits Pals peu dangereux."
   },
   "Main_CollectCrystal": {
     "localized_name": "Paldium",
@@ -53,15 +53,15 @@
   },
   "Main_CollectKeySpheres": {
     "localized_name": "Collection des sphères-clés.",
-    "description": "D’après Zoe, l’île compte huit tours, chacune renfermant une Sphère-clé scellée. Si vous les rassemblez toutes, vous découvrirez peut-être leur véritable nature."
+    "description": "D'après Zoe, l'île compte huit tours, chacune renfermant une Sphère-clé scellée. Si vous les rassemblez toutes, vous découvrirez peut-être leur véritable nature."
   },
   "Main_CraftMealPouch": {
     "localized_name": "La faim est notre pire ennemi",
-    "description": "La faim est le plus grand ennemi. En toutes circonstances, tu ne dois jamais oublier de prendre un repas. Avec un Petit sac de nourriture, toi et tes Pals pourrez vous nourrir plus facilement. De telles petites astuces seront d'une grande aide lors de tes explorations et combats. Note que le Petit sac de nourriture est stocké dans la section |objets clés|, juste à côté de l'inventaire, à l'instar des Pals."
+    "description": "La faim est le plus grand ennemi. En toutes circonstances, n'oublie jamais de prendre un repas. Avec un Petit sac de nourriture, toi et tes Pals pourrez vous nourrir plus facilement. De telles petites astuces seront d'une grande aide lors de tes explorations et combats. Le Petit sac de nourriture va avec l'équipement de Pal dans « Objets clés », près de l'inventaire."
   },
   "Main_CraftPalGear": {
     "localized_name": "Fabrication d'équipement de Pal.",
-    "description": "Afin d'en apprendre plus sur l'histoire de Palpagos, le chef du village vous a conseillé d'aller rendre visite à Zoé, la fille unique du chef du syndicat. Mais avant cela, vous devriez capturer Foxparks pour fabriquer de l'équipement de Pal. Ainsi seulement serez-vous assez préparé pour vous rendre à la tour."
+    "description": "Afin d'en apprendre plus sur l'histoire de Palpagos, le chef du village vous a conseillé d'aller rendre visite à Zoe, la fille unique du chef du syndicat. Mais avant cela, vous devriez capturer Foxparks pour fabriquer de l'équipement de Pal. C'est seulement ainsi que vous pourrez vous rendre à la tour en toute sécurité."
   },
   "Main_CraftPalSphere": {
     "localized_name": "Maître de la capture",
@@ -69,19 +69,19 @@
   },
   "Main_CraftShield": {
     "localized_name": "Protection en Paldium",
-    "description": "En combat, nul ne peut esquiver indéfiniment. Il te faut une défense digne de ce nom, alimentée par le pouvoir du Paldium. Déverrouille la technologie du Bouclier normal et fabrique-le à l’Établi de fortune. Si tu t’y prépares dès maintenant, même les attaques surprises ne te prendront pas au dépourvu."
+    "description": "En combat, nul ne peut esquiver indéfiniment. Il te faut une défense digne de ce nom, alimentée par le pouvoir du Paldium. Déverrouille la technologie du Bouclier normal et fabrique-le à l'Établi de fortune. Si tu t'y prépares dès maintenant, même les attaques surprises ne te prendront pas au dépourvu."
   },
   "Main_CraftTools": {
     "localized_name": "Fabrication d'une hache et d'une pioche",
     "description": "Fabriquer une hache et une pioche Le Bois et la Pierre sont des matériaux de base dont vous aurez toujours besoin. Ils peuvent être ramassés au sol, ou obtenus en frappant arbres et rochers à mains nues. Cependant, pour les collecter efficacement, il est recommandé d'utiliser des outils adaptés comme une hache ou une pioche. Commencez par consulter les recettes sur l'établi, puis rassemblez la quantité nécessaire de Bois et de Pierre afin de fabriquer une Pioche en pierre et une Hache en pierre."
   },
   "Main_Craft_PalGear": {
-    "localized_name": "Compétence Partenaire",
-    "description": "Tous les Pals possèdent une compétence de partenaire, unique à chaque espèce. Commence par déverrouiller la technologie Établi pour équipement de Pal et installe-la dans ta base. Ensuite, débloque la technologie Harnais pour Foxparks et fabrique-la via Établi pour équipement de Pal. Les équipements de type Pal ne vont pas dans l’inventaire habituel : ils sont stockés dans la section des objets clés, juste à côté."
+    "localized_name": "Compétence partenaire",
+    "description": "Tous les Pals possèdent une compétence de partenaire, unique à chaque espèce. Commence par déverrouiller la technologie Établi pour équipement de Pal et installe-la dans ta base. Ensuite, débloque la technologie Harnais pour Foxparks et fabrique-la via Établi pour équipement de Pal. Les équipements de type Pal ne vont pas dans l'inventaire habituel : ils sont stockés dans la section des objets clés, juste à côté."
   },
   "Main_DefeatDesertBoss": {
     "localized_name": "Le gouverneur des sables",
-    "description": "Vous avez vaincu Axel Travers et obtenu la sphère-clé de la Paresse. Rendez-vous à présent à la tour de la Milice populaire."
+    "description": "Vous avez vaincu Axel Travers et obtenu la Sphère-clé de la Paresse. Rendez-vous à présent à la tour de la Milice populaire."
   },
   "Main_DefeatDungeonBoss": {
     "localized_name": "Pal scellé",
@@ -89,7 +89,7 @@
   },
   "Main_DefeatForestBoss": {
     "localized_name": "On ne touche pas aux Pals",
-    "description": "Vous avez vaincu Zoé Rayne et obtenu la sphère-clé de l’Envie. Rendez-vous à présent à la tour de la Ligue pour la Protection des Pals."
+    "description": "Vous avez vaincu Zoe Rayne et obtenu la Sphère-clé de l'Envie. Rendez-vous à présent à la tour de la Ligue pour la protection des Pals."
   },
   "Main_DefeatGrassBoss": {
     "localized_name": "La Fille et la Tour",
@@ -97,39 +97,39 @@
   },
   "Main_DefeatKingWhale": {
     "localized_name": "Panthalus",
-    "description": "Pour pénétrer dans l’Arbre-Monde, vous devrez obtenir la coopération de Panthalus. Retrouvez Panthalus et prouvez votre valeur."
+    "description": "Pour pénétrer dans l'Arbre-Monde, vous devrez obtenir la coopération de Panthalus. Retrouvez Panthalus et prouvez votre valeur."
   },
   "Main_DefeatSakurajimaBoss": {
-    "localized_name": "Ce soir, le Saké est délicieux",
-    "description": "Vous avez vaincu Victor Ashford et obtenu la sphère-clé de la Gourmandise. Rendez-vous à présent à la tour du Clan des Fleurs Lunaires."
+    "localized_name": "Ce soir, le saké est délicieux",
+    "description": "Vous avez vaincu Victor Ashford et obtenu la Sphère-clé de la Gourmandise. Rendez-vous à présent à la tour du clan des Fleurs lunaires."
   },
   "Main_DefeatSkyIslandBoss": {
     "localized_name": "Enfin venu, le printemps tant attendu",
-    "description": "Vous avez vaincu Björn Seligson et obtenu la sphère-clé de la Colère. Rendez-vous à présent à la tour de l’Alliance Azurée."
+    "description": "Vous avez vaincu Björn Seligson et obtenu la Sphère-clé de la Colère. Rendez-vous à présent à la tour de l'Alliance azurée."
   },
   "Main_DefeatSnowyMountainBoss": {
     "localized_name": "Expériences interespèces sur les Pals",
-    "description": "Vous avez vaincu Marcus Dryden et obtenu la sphère-clé de l’Avarice. Rendez-vous à présent à la tour de l’Unité de recherche génétique."
+    "description": "Vous avez vaincu Marcus Dryden et obtenu la Sphère-clé de l'Avarice. Rendez-vous à présent à la tour de l'Unité de recherche génétique."
   },
   "Main_DefeatVikingBoss": {
     "localized_name": "Celui qui endossait toutes les responsabilités",
-    "description": "Vous avez vaincu Saya Kurosaki et obtenu la sphère-clé de la Luxure. Rendez-vous à présent à la tour du Paradis Déchu."
+    "description": "Vous avez vaincu Saya Kurosaki et obtenu la Sphère-clé de la Luxure. Rendez-vous à présent à la tour du Paradis déchu."
   },
   "Main_DefeatVolcanoBoss": {
     "localized_name": "En quête d'une victoire totale",
-    "description": "Vous avez vaincu Lily Everhart et obtenu la sphère-clé de l’Orgueil. Rendez-vous à présent à la tour de la Confrérie des Flammes éternelles."
+    "description": "Vous avez vaincu Lily Everhart et obtenu la Sphère-clé de l'Orgueil. Rendez-vous à présent à la tour de la Confrérie des flammes éternelles."
   },
   "Main_DefeatWildBoss": {
     "localized_name": "Première élimination de boss",
-    "description": "Sur l'île de Palpagos, des Pals puissants régissent leur territoire. Ils peuvent être une menace, mais les vaincre te rapportera une grande expérience, et les capturer te permettra de gagner un allié de poids. La façon dont tu choisis de les affronter dépend de toi. On dit qu'un Pal nommé {targetpal} se trouve quelque part sur l'île. Part à sa recherche, et choisis de le vaincre ou de le capturer."
+    "description": "Dans l'archipel de Palpagos, de puissants Pals règnent sur leur territoire. Ils peuvent être redoutables, mais les vaincre rapporte beaucoup d'expérience, et les capturer t'offre un allié de poids. À toi de choisir comment les affronter. On dit qu'un Pal nommé {targetpal} se trouve quelque part dans l'archipel. Trouve {targetpal}, puis choisis de le vaincre ou de le capturer."
   },
   "Main_DefeatWorldTreeDragon": {
     "localized_name": "Éveil",
-    "description": "Le Dragon Blanc de la Calamité et sa maîtresse s’éveillent de leur longue torpeur. Aucune parole ne s’échange entre vous et elles. L’heure est venue de mettre un terme à tout cela."
+    "description": "Le Dragon Blanc de la Calamité et sa maîtresse s'éveillent de leur longue torpeur. Aucune parole ne s'échange entre vous et elles. L'heure est venue de mettre un terme à tout cela."
   },
   "Main_DefeatWorldTreeMiddleBoss": {
     "localized_name": "Le chemin vers l'abîme",
-    "description": "Vous avez entendu un enregistrement laissé par un gardien, à proximité des profondeurs de l’Arbre-Monde. À partir des coordonnées qui y sont jointes, cherchez des indices."
+    "description": "Vous avez entendu un enregistrement laissé par un gardien, à proximité des profondeurs de l'Arbre-Monde. À partir des coordonnées qui y sont jointes, cherchez des indices."
   },
   "Main_EatFood": {
     "localized_name": "Lutter contre la faim",
@@ -137,15 +137,15 @@
   },
   "Main_EquipClothArmor": {
     "localized_name": "Se protéger",
-    "description": "La nature de l’île de Palpagos est rude, et elle ne fait de cadeau à personne. Pour te protéger du froid et des coups, il est essentiel de te vêtir. Déverrouille la technologie Vêtement en tissu et fabrique-le sur un Établi de fortune. Le matériau nécessaire, « Tissu », peut être obtenu à partir de la Laine d’un Pal laineux. Cherche une créature toute douce et duveteuse."
+    "description": "La nature de l'archipel de Palpagos est rude, et elle ne fait de cadeau à personne. Pour te protéger du froid et des coups, il est essentiel de te vêtir. Déverrouille la technologie Vêtement en tissu et fabrique-le sur un Établi de fortune. Le matériau nécessaire, « Tissu », peut être obtenu à partir de la Laine d'un Pal laineux. Cherche une créature toute douce et duveteuse."
   },
   "Main_GainStatus": {
-    "localized_name": "Renforcement de statut",
-    "description": "C’est en accumulant de l’expérience que l’on forge sa force face à l’adversité. Quand tu montes de niveau, ouvre ton inventaire et améliore l’un de tes attributs. N’aie pas peur du changement — fais le premier pas vers ta propre évolution."
+    "localized_name": "Amélioration des statistiques",
+    "description": "C'est en accumulant de l'expérience que l'on forge sa force face à l'adversité. Quand tu montes de niveau, ouvre ton inventaire et améliore l'un de tes attributs. N'aie pas peur du changement — fais le premier pas vers ta propre évolution."
   },
   "Main_Meal": {
     "localized_name": "Lutter contre la faim",
-    "description": "Manger est la base de tout — combat comme aventure. Heureusement, cette île regorge de plantes portant des fruits savoureux. Cherche des Baie rouge et, une fois trouvés, ouvre ton inventaire pour les consommer et apaiser ta faim."
+    "description": "Manger est la base de tout — combat comme aventure. Heureusement, cette île regorge de plantes portant des fruits savoureux. Pars à la recherche de ce fruit : Baie rouge. Si tu en trouves, ouvre ton inventaire et utilise l'objet Baie rouge pour apaiser ta faim."
   },
   "Main_OpenSurvivalGuide": {
     "localized_name": "Connaissances de survie consignées",
@@ -153,19 +153,19 @@
   },
   "Main_PickupWood": {
     "localized_name": "Première collecte de matériaux",
-    "description": "Parmi toutes les ressources que l’on peut obtenir de la nature, le Bois constitue la base de nombreux outils et installations. Ramasse des branches tombées au sol ou frappe les arbres aux alentours pour collecter du Bois."
+    "description": "Parmi toutes les ressources que l'on peut obtenir de la nature, le Bois constitue la base de nombreux outils et installations. Ramasse des branches tombées au sol ou frappe les arbres aux alentours pour collecter du Bois."
   },
   "Main_PrepareEquipment": {
     "localized_name": "S'équiper",
-    "description": "Fabriquer de l'équipement : Transformez la laine obtenue auprès de SheepBall en Tissu, puis fabriquez une Vêtement en tissu. Utilisez ensuite les propriétés d’auto-régénération du paldium pour confectionner un Bouclier normal. Enfin, équipez-vous d’un Parachute normal afin d’explorer les terrains accidentés. Une fois cet équipement réuni, vous pourrez explorer plus efficacement."
+    "description": "Fabriquer de l'équipement : Transformez la laine obtenue auprès de SheepBall en Tissu, puis fabriquez une Vêtement en tissu. Utilisez ensuite les propriétés d'auto-régénération du paldium pour confectionner un Bouclier normal. Enfin, équipez-vous d'un Parachute normal afin d'explorer les terrains accidentés. Une fois cet équipement réuni, vous pourrez explorer plus efficacement."
   },
   "Main_RayneSyndicate": {
     "localized_name": "Syndicat de Rayne",
-    "description": "Vous avez achevé vos préparatifs. Dirigez-vous vers la tour du Syndicat de Rayne et allez à la rencontre de Zoé"
+    "description": "Vous avez achevé vos préparatifs. Dirigez-vous vers la tour du Syndicat de Rayne et allez à la rencontre de Zoe"
   },
   "Main_ReachWorldTree": {
     "localized_name": "En route pour l'Arbre-Monde",
-    "description": "Vous avez prouvé votre valeur à Panthalus et gagné sa coopération. Panthalus détient la clé permettant d’accéder à l’Arbre-Monde. Rendez-vous à l’Arbre-Monde et cherchez un moyen d’y pénétrer."
+    "description": "Vous avez prouvé votre valeur à Panthalus et gagné sa coopération. Panthalus détient la clé permettant d'accéder à l'Arbre-Monde. Rendez-vous à l'Arbre-Monde et cherchez un moyen d'y pénétrer."
   },
   "Main_ReturnSmallVillage": {
     "localized_name": "Sphères-clés",
@@ -176,24 +176,24 @@
     "description": "Vous avez mis en pratique et assimilé tous les éléments affichés sur le terminal. D'après les informations recueillies auprès d'un survivant de la troupe de première ligne, un village se trouverait aux alentours de la tour du Syndicat de Rayne. Si vous le trouvez, vous pourriez chercher son chef et lui parler."
   },
   "Main_StatusUp": {
-    "localized_name": "Renforcement de statut",
-    "description": "Amélioration du statut : Accumuler de l’expérience et renforcer ses capacités vous aidera à surmonter les difficultés. Lorsque vous gagnez un niveau, ouvrez votre inventaire et améliorez la statistique de votre choix. Vous pourrez ainsi explorer plus efficacement."
+    "localized_name": "Amélioration des statistiques",
+    "description": "Amélioration du statut : Accumuler de l'expérience et renforcer ses capacités vous aidera à surmonter les difficultés. Lorsque vous gagnez un niveau, ouvrez votre inventaire et améliorez la statistique de votre choix. Vous pourrez ainsi explorer plus efficacement."
   },
   "Main_TalkGrassBoss": {
-    "localized_name": "Zoé Rayne",
+    "localized_name": "Zoe Rayne",
     "description": "Le chef vous a conseillé de vous adresser à Zoe pour obtenir des explications plus détaillées. Retournez à la tour du Syndicat de Rayne."
   },
   "Main_TalkSkyBoss": {
     "localized_name": "La sage du ciel",
-    "description": "Vous avez vaincu Auri, mais elle semblait encore avoir de la réserve. Elle paraît différente des autres chefs de tour que vous avez rencontrés jusqu’à présent. Peut-être serait-il bon d’aller écouter ce qu’elle a à dire."
+    "description": "Vous avez vaincu Auri, mais elle semblait encore avoir de la réserve. Elle paraît différente des autres chefs de tour que vous avez rencontrés jusqu'à présent. Peut-être serait-il bon d'aller écouter ce qu'elle a à dire."
   },
   "Main_TalkSkyBossAgain": {
     "localized_name": "Calamité",
-    "description": "Auri semble vouloir vous fournir des informations au sujet de l’Arbre-Monde. La discussion risque d’être longue. Lorsque vous aurez un moment, retournez lui parler."
+    "description": "Auri semble vouloir vous fournir des informations au sujet de l'Arbre-Monde. La discussion risque d'être longue. Lorsque vous aurez un moment, retournez lui parler."
   },
   "Main_TalkWorldTreeNPC": {
     "localized_name": "Péchés",
-    "description": "Vous avez enfin pénétré dans l’Arbre-Monde. Un espace empreint de mystère s’étend devant vous, mais quelque chose d’inquiétant flotte dans l’air. Après avoir observé les alentours pendant quelques instants, vous apercevez une silhouette."
+    "description": "Vous avez enfin pénétré dans l'Arbre-Monde. Un espace empreint de mystère s'étend devant vous, mais quelque chose d'inquiétant flotte dans l'air. Après avoir observé les alentours pendant quelques instants, vous apercevez une silhouette."
   },
   "Main_TutorialStart": {
     "localized_name": "Premiers signes de vie",
@@ -201,11 +201,11 @@
   },
   "Main_UnlockFastTravel": {
     "localized_name": "Activer la statue du Grand Aigle.",
-    "description": "À toutes les équipes d'exploration : L'île de Palpagos demeure encore pleine de mystères. D'après les informations recueillies jusqu'à présent, des statues représentant une créature semblable à un oiseau seraient disséminées à travers l'île. Ces statues semblent reliées entre elles par une technologie inconnue, permettant de se déplacer instantanément de l'une à l'autre. Il serait judicieux d'établir d'abord vos bases à proximité de ces statues avant de poursuivre vos recherches."
+    "description": "À toutes les équipes d'exploration : L'archipel de Palpagos reste plein de mystères, mais d'après les informations recueillies, des statues représentant une créature semblable à un oiseau seraient disséminées sur l'archipel. Reliées par une technologie inconnue, elles permettraient de se téléporter de l'une à l'autre. Mieux vaut d'abord établir vos bases près de ces statues avant de poursuivre vos recherches."
   },
   "Main_UnlockPalBox": {
-    "localized_name": "Boîte à Pal",
-    "description": "Pour vivre en harmonie avec les Pals, une gestion appropriée est indispensable. D’anciens écrits mentionnent une technologie permettant de les conserver : la Boîte à Pal. Ouvre le menu pour accéder à l’écran des technologies et en déchiffrer les plans. Il semble que la Boîte à Pal dispose aussi d’un système pour soigner les Pals blessés."
+    "localized_name": "Boîte à Pals",
+    "description": "Pour vivre en harmonie avec les Pals, une gestion appropriée est indispensable. D'anciens écrits mentionnent une technologie permettant de les conserver : la Boîte à Pals. Ouvre le menu pour accéder à l'écran des technologies et en déchiffrer les plans. Il semble que la Boîte à Pals dispose aussi d'un système pour soigner les Pals blessés."
   },
   "Main_UnlockPalSphere": {
     "localized_name": "Débloquer une technologie",
@@ -213,30 +213,66 @@
   },
   "Main_UseGlider": {
     "localized_name": "Mesures de sécurité",
-    "description": "Cette île regorge de dangers — et les falaises en font partie. Un faux pas, et ce ne sont pas de simples égratignures que tu ramèneras. Déverrouille la technologie du Parachute normal et fabrique-le à l’Établi de fortune. Grâce à cet outil, tu pourras descendre des hauteurs en toute sécurité."
+    "description": "Cette île regorge de dangers — et les falaises en font partie. Un faux pas, et ce ne sont pas de simples égratignures que tu ramèneras. Déverrouille la technologie du Parachute normal et fabrique-le à l'Établi de fortune. Grâce à cet outil, tu pourras descendre des hauteurs en toute sécurité."
   },
   "Main_WorkPal": {
     "localized_name": "Affecter un Pal à une tâche",
-    "description": "Utilisation des Pals comme main-d’œuvre : Les Pals capturés et contenus dans une Sphère de Pal peuvent être gérés et affectés efficacement grâce à une boîte à Pals. Consulte le menu Technologie pour débloquer sa construction, puis installe-la à l’emplacement de ton choix. Depuis la boîte à Pals, tu peux stocker les Pals de ton équipe ou les invoquer à proximité. Les Pals invoqués agissent dans une zone définie autour de la boîte à Pals, qui constitue de fait le périmètre de ta base. Choisis donc soigneusement son emplacement. Chaque Pal cherche automatiquement les tâches qu’il est capable d’effectuer et se met au travail en fonction de ses aptitudes. En recrutant davantage de Pals aux compétences variées, tu pourras gérer ta base de manière toujours plus efficace."
+    "description": "Utilisation des Pals comme main-d'œuvre : Les Pals capturés et contenus dans une Sphère de Pal peuvent être gérés et affectés efficacement grâce à une boîte à Pals. Consulte le menu Technologie pour débloquer sa construction, puis installe-la à l'emplacement de ton choix. Depuis la boîte à Pals, tu peux stocker les Pals de ton équipe ou les invoquer à proximité. Les Pals invoqués agissent dans une zone définie autour de la boîte à Pals, qui constitue de fait le périmètre de ta base. Choisis donc soigneusement son emplacement. Chaque Pal cherche automatiquement les tâches qu'il est capable d'effectuer et se met au travail en fonction de ses aptitudes. En recrutant davantage de Pals aux compétences variées, tu pourras gérer ta base de manière toujours plus efficace."
   },
   "Main_WorkerPal": {
     "localized_name": "Affecter un Pal à une tâche",
-    "description": "Les Pals ne sont pas seulement des compagnons : ils peuvent aussi t’aider dans les travaux du camp. Accède à la Boîte à Pal et, depuis le menu de gestion, choisis l’un des Pals capturés pour le faire rejoindre ta base."
+    "description": "Les Pals ne sont pas seulement des compagnons : ils peuvent aussi t'aider dans les travaux de la base. Accède à la Boîte à Pals et, depuis le menu de gestion, choisis l'un des Pals capturés pour le faire rejoindre ta base."
   },
   "Main_WorldTreeAbyss": {
     "localized_name": "Calamité scellée",
-    "description": "Les gardiens de l’Arbre-Monde vous ont révélé ce qui se déroule actuellement en son sein, ainsi que la véritable identité de la Calamité qui sommeille dans ses profondeurs. L’heure de la fin est désormais toute proche."
+    "description": "Les gardiens de l'Arbre-Monde vous ont révélé ce qui se déroule actuellement en son sein, ainsi que la véritable identité de la Calamité qui sommeille dans ses profondeurs. L'heure de la fin est désormais toute proche."
   },
   "Sub_Angler01": {
     "localized_name": "Une journée idéale pour pêcher",
-    "description": "Alors, la pêche, ça mord ? Le {PalName} traîne normalement dans les eaux par ici. Si t’arrives à en choper un, partage un peu sa chair avec moi, d’accord ?"
+    "description": "Alors, la pêche, ça mord ? Le {PalName} traîne normalement dans les eaux par ici. Si t'arrives à choper un {PalName}, partage un peu sa chair avec moi, d'accord ?"
+  },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "Après mille automnes, le printemps",
+    "description": "Le peuple des Terres astrales vous a demandé de venir en aide à Auri."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "Le souverain captif",
+    "description": "Le peuple du désert vous a demandé de faire entendre raison à Marcus, derrière les barreaux."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "L'âme ravivée",
+    "description": "Un adepte de la Confrérie des flammes éternelles vous a demandé de raviver la flamme de l'âme d'Axel."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Tu ne te mentiras point",
+    "description": "Le peuple de la forêt de bambous vous a demandé de retrouver Lily."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Ivre de liberté",
+    "description": "Saya vous a demandé de récupérer un objet bien particulier."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Sujet sous observation",
+    "description": "Un membre de l'Unité de recherche génétique vous a demandé de vous rendre auprès de Victor."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Le véritable roi",
+    "description": "Le peuple du Paradis déchu vous a demandé de retrouver Björn."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "La fin d'un monde",
+    "description": "Vous avez retrouvé Zenara sur la plage de l'île Venteuse."
   },
   "Sub_BossDefeatReward": {
     "localized_name": "La demande du Chasseur vétéran",
     "description": "Ton regard en dit long... Ce sont là les yeux d'un chasseur avisé. Compte tenu de tes capacités, j'aimerais te demander un service."
   },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Renaissance",
+    "description": "Zenara semble vouloir que vous lui rapportiez des matériaux."
+  },
   "Sub_Breeder01": {
-    "localized_name": "Premiers pas vers la Reproduction",
+    "localized_name": "Premiers pas vers la reproduction",
     "description": "Hé. T'as préparé les gâteaux ? Cinq, ça fait peut-être un peu beaucoup, mais moi, je suis sérieux dans ma démarche de reproduction de Pals. Je compte sur toi !"
   },
   "Sub_Breeder02": {
@@ -249,7 +285,7 @@
   },
   "Sub_Breeder04": {
     "localized_name": "Plan de Reproduction Splatterina",
-    "description": "Est-ce que tu as réuni mes Splatterina ? Dix exemplaires suffiront pour la reproduction. Je compte sur toi !"
+    "description": "T'as réuni mes Splatterina ? Avec dix, j'aurai de quoi les faire se reproduire. Je compte sur toi !"
   },
   "Sub_DeliveryQuartz": {
     "localized_name": "Collecte de Quartz pur",
@@ -277,31 +313,31 @@
   },
   "Sub_Farmer02": {
     "localized_name": "Avis aux gros gourmands !",
-    "description": "Il me reste encore un peu de gâteau, tu crois que ton Pal en voudrait ? S’il est du genre gourmand, il risque de sauter de joie ! C’est vraiment délicieux, tu sais !"
+    "description": "Il me reste encore un peu de gâteau, tu crois que ton Pal en voudrait ? S'il est du genre gourmand, il risque de sauter de joie ! C'est vraiment délicieux, tu sais !"
   },
   "Sub_Farmer03": {
-    "localized_name": "Plat Spécial Maison",
-    "description": "C’est une personne qui a l’air fiable, juste à l’entrée du hameau tout proche ! Tu dois absolument lui remettre ça, d’accord ? Et reviens me voir une fois que ce sera fait ! J’ai une récompense qui t’attendra !"
+    "localized_name": "Plat spécial maison",
+    "description": "C'est une personne qui a l'air fiable, juste à l'entrée du hameau tout proche ! Tu dois absolument lui remettre ça, d'accord ? Et reviens me voir une fois que ce sera fait ! J'ai une récompense qui t'attendra !"
   },
   "Sub_Farmer04": {
-    "localized_name": "Soins Médicaux hors de prix",
-    "description": "Il me manque juste un peu pour payer le traitement... Il me faut 5 000 pièces d’or ! S’il te plaît... aide-moi, je t’en supplie !"
+    "localized_name": "Soins médicaux hors de prix",
+    "description": "Il me manque juste un peu pour payer le traitement... Il me faut 5 000 pièces d'or ! S'il te plaît... aide-moi, je t'en supplie !"
   },
   "Sub_FoodReward": {
     "localized_name": "Requête du Gourmet insolent",
-    "description": "Je me présente : critique gastronomique et conseiller en chef de la Société des Gourmets de Palpagos. Mon palais exigeant fait que je porterai un regard tout particulier sur vos plats. Même si je doute qu'un étranger puisse me satisfaire d'une quelconque façon."
+    "description": "Hmm... Je suis critique culinaire et conseiller en chef de la Société des Gourmets de Palpagos. Avec mon palais exigeant, je vais exceptionnellement juger votre cuisine. Mais je doute qu'une simple personne de passage comme vous puisse me satisfaire."
   },
   "Sub_HowSurviveWorldTree": {
     "localized_name": "L'art de survivre dans l'Arbre-Monde",
-    "description": "Rassemblez 1 unité de bois et 1 unité de souffre, puis retournez voir le donneur de quête."
+    "description": "Rassemblez 1 Bois mystique et 1 Paloxite, puis retournez voir le donneur de quête."
   },
   "Sub_Kigurumi01": {
     "localized_name": "Toi aussi, deviens un Depresso !",
-    "description": "Attends !! Je ne suis pas un Pal, alors ne lance pas cette Sphère, compris ? ... Oh, c’est toi ! Tu viens pour le costume, pas vrai ? Ahah ! Alors, tu as apporté ce qu’il faut ? Il me faut 20 Tissus de qualité et 100 Glandes à venin. Tu sais, il en faut une sacrée quantité pour réussir à reproduire la magnifique fourrure de Depresso !"
+    "description": "Attends !! Je ne suis pas un Pal, alors ne lance pas cette Sphère, compris ? ... Oh, c'est toi ! Tu viens pour le costume, pas vrai ? Ahah ! Alors, tu as apporté ce qu'il faut ? Il me faut 20 Tissus de qualité et 100 Glandes à venin. Tu sais, il en faut une sacrée quantité pour réussir à reproduire la magnifique fourrure de Depresso !"
   },
   "Sub_Kigurumi01_Replay": {
     "localized_name": "Toi aussi, deviens un Depresso !",
-    "description": "Attends !! Je ne suis pas un Pal, alors ne lance pas cette Sphère, compris ? ... Oh, c’est toi ! Tu viens pour le costume, pas vrai ? Ahah ! Alors, tu as apporté ce qu’il faut ? Il me faut 20 Tissus de qualité et 100 Glandes à venin. Tu sais, il en faut une sacrée quantité pour réussir à reproduire la magnifique fourrure de Depresso !"
+    "description": "Attends !! Je ne suis pas un Pal, alors ne lance pas cette Sphère, compris ? ... Oh, c'est toi ! Tu viens pour le costume, pas vrai ? Ahah ! Alors, tu as apporté ce qu'il faut ? Il me faut 20 Tissus de qualité et 100 Glandes à venin. Tu sais, il en faut une sacrée quantité pour réussir à reproduire la magnifique fourrure de Depresso !"
   },
   "Sub_LoneWolf01": {
     "localized_name": "Le loup noir",
@@ -316,7 +352,7 @@
     "description": "Vous avez accepté de vous occuper d'un Pal violent au village."
   },
   "Sub_Nomad01": {
-    "localized_name": "La Descente fait partie de l’Ascension",
+    "localized_name": "La Descente fait partie de l'Ascension",
     "description": "On m'a dit que « Wumpo » est très fort ! Tu penses qu'il pourrait porter mes affaires ?"
   },
   "Sub_Nomad02": {
@@ -324,7 +360,7 @@
     "description": "Les « Sable de nuit étoilée », c'est ce qu'on m'a dit. Ils brillent discrètement après que le soleil soit parti. Si tu en as en trop, tu pourrais m'en donner ? 10 morceaux suffiraient."
   },
   "Sub_Nomad03": {
-    "localized_name": "À la Recherche d’un Donjon",
+    "localized_name": "À la Recherche d'un Donjon",
     "description": "Alors, tu as trouvé un Tombat ? Je l'échangerai contre l'un de mes objets préférés !"
   },
   "Sub_Nomad04": {
@@ -337,46 +373,46 @@
   },
   "Sub_PalDisplay_A_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_B_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_C_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_D_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_E_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_F_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_G_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_H_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PalDisplay_I_01": {
     "localized_name": "Requête du critique de Pals",
-    "description": "Parler au critique de Pals avec un {PalName} invoqué."
+    "description": "Parlez au critique de Pals avec {PalName} invoqué."
   },
   "Sub_PaldexReward": {
     "localized_name": "La mission du Chercheur en écologie de Pal",
-    "description": "Je me charge d'étudier les différentes espèces de Pals. Mes recherches actuelles incluent des espèces non identifiées dans cette région... Vous possédez un Paldex, non ? Vous permettriez que j'y jette un coup d'œil ?"
+    "description": "Je me charge d'étudier les différentes espèces de Pals. Mes recherches actuelles incluent des espèces non identifiées dans cette région... Vous possédez un Palpédia, non ? Vous permettriez que j'y jette un coup d'œil ?"
   },
   "Sub_Ranger01": {
-    "localized_name": "Ce qu’il faut pour chasser",
+    "localized_name": "Ce qu'il faut pour chasser",
     "description": "Tu ne connais pas un Pal calme et posé, qui puisse se déplacer sur le sable comme une planche de surf ? Si tu en trouves un, fais-le moi savoir !"
   },
   "Sub_Ranger02": {
@@ -389,7 +425,7 @@
   },
   "Sub_Ranger04": {
     "localized_name": "Récolte de Nectar",
-    "description": "As-tu trouvé des « Beegarde » ou « Elizabee » ? Trois exemplaires suffisent !"
+    "description": "Tu as trouvé des Beegarde ou des Elizabee ? Trois, ce sera largement suffisant !"
   },
   "Sub_RookieExpeditionTeam01": {
     "localized_name": "Exploratrices en herbe",
@@ -409,23 +445,27 @@
   },
   "Sub_Scholar01": {
     "localized_name": "Prouve la légende !",
-    "description": "Allez, pars à la recherche de ces Pals légendaires ! Mes travaux ont révélé qu'au moins l'un d'entre eux réside dans chacun de ces lieux : la Montagne Sacrée au nord, les Dunes Arides à l'est, et la contrée lointaine des Terres Astrales. Si tu grimpes au sommet de ce grand rocher escarpé là-bas, tu devrais profiter d'une excellente vue. Je compte sur toi."
+    "description": "Allez, pars à la recherche des Pals légendaires ! La Montagne sacrée au nord, les Dunes arides à l'est, et les lointaines Terres astrales... je sais qu'au moins un Pal légendaire se trouvait dans chacun de ces lieux. Si tu grimpes sur ce grand rocher, là-bas, tu verras loin à la ronde. Je compte sur toi !"
   },
   "Sub_Scholar02": {
     "localized_name": "En quête de Motivation",
-    "description": "Aaah... J’ai plus la motivation pour rien, moi... Tu as mis la main sur un Pal qui aide ses compagnons à travailler plus efficacement ? Ce qu’il me faudrait, c’est un Pal capable d’escalader les montagnes les plus raides sans broncher..."
+    "description": "Aaah... J'ai plus la motivation pour rien, moi... Tu as mis la main sur un Pal qui aide ses compagnons à travailler plus efficacement ? Ce qu'il me faudrait, c'est un Pal capable d'escalader les montagnes les plus raides sans broncher..."
   },
   "Sub_Scholar03": {
     "localized_name": "Les recherches de Fuack",
-    "description": "Alors, tu as retrouvé mon p’tit Fuack !?"
+    "description": "Alors, tu as retrouvé mon p'tit Fuack !?"
   },
   "Sub_Scholar04": {
     "localized_name": "Détection de métaux",
-    "description": "Alors, tu as mis la main sur du Chromite ? Avec un détecteur de métaux, tu pourrais peut-être trouver des gisements enfouis quelque part sur cette île."
+    "description": "Alors, tu as mis la main sur de la Chromite ? Avec un détecteur de métaux, tu pourrais peut-être trouver des gisements enfouis quelque part sur cette île."
+  },
+  "Sub_SkinChange": {
+    "localized_name": "Les Pals aussi ont du style",
+    "description": "Une Paldresseuse très élégante vous a présenté l'Atelier de style pour Pals."
   },
   "Sub_StrongOldMan01": {
     "localized_name": "Aventurier en captivité",
-    "description": "Vous avez secouru une personne qui semblait être un habitant de l’île, retenue prisonnière dans une cage. Les membres de la Bande des braconniers semblent avoir remarqué votre intervention et se rassemblent déjà. Pour l’instant, repoussez-les et assurez la sécurité des lieux."
+    "description": "Vous avez secouru une personne qui semblait être un habitant de l'île, retenue prisonnière dans une cage. Les membres de la Bande des braconniers semblent avoir remarqué votre intervention et se rassemblent déjà. Pour l'instant, repoussez-les et assurez la sécurité des lieux."
   },
   "Sub_StrongOldMan02": {
     "localized_name": "Têtes mises à prix",
@@ -437,26 +477,122 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "Souvenirs du passé",
-    "description": "Harold se tient au pied de l’Arbre-Monde, comme s’il souhaitait se confier à vous. Cherche-t-il à affronter son passé et à expier ses fautes ? Ou souhaite-t-il simplement confier son histoire à quelqu’un afin qu’elle ne soit pas oubliée ? À en juger par la détermination qui se lit sur son visage, il a pris sa décision. Mais il est impossible de deviner laquelle."
+    "description": "Harold semble vouloir se confier à vous. Cherche-t-il à affronter son passé et à expier ses fautes ? Ou souhaite-t-il simplement transmettre son histoire afin qu'elle ne soit pas oubliée ? À en juger par la détermination qui se lit sur son visage, il a pris sa décision. Reste à savoir laquelle."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "Derniers instants d'un chevalier",
     "description": "Vous assisterez au dénouement de leur histoire."
   },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "La loi du plus fort",
+    "description": "Depuis que vous lui avez parlé de l'Arbre-Monde et de la calamité, Marcus semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "Toujours plus haut",
+    "description": "Depuis que vous lui avez parlé de l'Arbre-Monde et de la calamité, Axel semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Si c'est avec toi",
+    "description": "Depuis que vous lui avez parlé de l'Arbre-Monde et de la calamité, Zoe semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Pour tenir une promesse",
+    "description": "Depuis que vous lui avez parlé de l'Arbre-Monde et de la calamité, Lily semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Briser l'éternité",
+    "description": "Depuis que vous lui avez parlé de l'Arbre-Monde et de la calamité, Saya semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Expérience de renforcement",
+    "description": "Afin de se préparer au mieux à la calamité, Victor semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Pour qu'advienne l'aube",
+    "description": "Désormais résolue, Auri semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Ensemble, au combat !",
+    "description": "Afin de vaincre la calamité, Björn semble rechercher davantage de puissance."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Requête de Marcus",
+    "description": "Marcus semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Requête d'Axel",
+    "description": "Axel semble vouloir vous affronter de nouveau."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Requête de Saya",
+    "description": "Saya semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Requête de Victor",
+    "description": "Victor semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Requête d'Auri",
+    "description": "Auri semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Requête de Björn",
+    "description": "Björn semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Requête de Marcus",
+    "description": "Marcus semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Requête d'Axel",
+    "description": "Axel semble vouloir vous affronter de nouveau."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Requête de Lily",
+    "description": "Lily semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Requête de Lily",
+    "description": "Lily semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Requête de Saya",
+    "description": "Saya semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Requête de Victor",
+    "description": "Victor semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Requête d'Auri",
+    "description": "Auri semble avoir besoin de votre aide."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Requête de Björn",
+    "description": "Björn semble avoir besoin de votre aide."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Depuis la face cachée de la Lune",
+    "description": "Le Paldresseur que vous avez rencontré au Village de pêcheurs des confins vous a confié une nouvelle mission d'enquête. Fabriquer un Sceau céleste à partir du plan et offrez-le sur l'Autel d'invocation construit dans votre base."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Au-delà des dimensions",
+    "description": "Un Paldresseur accompagné d'une étrange créature vous a confié l'enquête sur un îlot apparu soudainement près du Village de pêcheurs."
+  },
   "Sub_Zoe01": {
-    "localized_name": "Ne te la joue pas juste parce que t’as gagné.",
-    "description": "Tu as réussi à capturer Grizzbolt ? Il paraît qu’il y a plein d’autres Pals super puissants dans le Sanctuaire faunique n°1. Mais bon, c’est sûrement trop pour toi. Si tu veux que je te reconnaisse, va falloir te bouger un peu plus que ça."
+    "localized_name": "T'as gagné ? Pas de quoi frimer",
+    "description": "Tu as réussi à capturer Grizzbolt ? Il paraît qu'il y a plein d'autres Pals super puissants dans le Sanctuaire faunique n°1. Mais bon, c'est sûrement trop pour toi. Si tu veux que je te reconnaisse, va falloir te bouger un peu plus que ça."
   },
   "Sub_Zoe02": {
-    "localized_name": "Je ne te fais pas confiance pour autant.",
-    "description": "Alors, t’as réglé leur compte à ces guignols de la Ligue ? T’as eu la trouille ou quoi ? Je me suis encore plantée en comptant sur toi, visiblement. Faut croire que je vais devoir m’en charger moi-même, comme toujours."
+    "localized_name": "Je ne te fais pas confiance pour autant",
+    "description": "Alors, t'as réglé leur compte à ces guignols de la Ligue ? T'as eu la trouille ou quoi ? Je me suis encore plantée en comptant sur toi, visiblement. Faut croire que je vais devoir m'en charger moi-même, comme toujours."
   },
   "Sub_Zoe03": {
-    "localized_name": "Souvenir d’une Chaleur passée",
-    "description": "T’as trouvé ce que je t’ai demandé ? Je crois que je l’avais laissé près d’un vieux site en ruines. ...Mais bon, c’est sûrement introuvable maintenant. Ça remonte à tellement d’années. T’en fais pas. J’en attendais rien de toute façon."
+    "localized_name": "Souvenir d'une chaleur passée",
+    "description": "T'as trouvé ce que je t'ai demandé ? Je crois que je l'avais laissé près d'un vieux site en ruines. ...Mais bon, c'est sûrement introuvable maintenant. Ça remonte à tellement d'années. T'en fais pas. J'en attendais rien de toute façon."
   },
   "Sub_Zoe04": {
-    "localized_name": "Sphère de Zoé",
+    "localized_name": "Sphère de Zoe",
     "description": "On peut savoir ce que tu fais encore là ? Je t'ai dit que je te filerais ma sphère si tu leur flanquais une raclée."
   },
   "Sub_Zoe_Halloween": {

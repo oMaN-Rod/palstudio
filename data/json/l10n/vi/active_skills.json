@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Bong Bóng Hành Quân",
-    "description": "Kỹ năng độc quyền của Panthalus. Tạo ra hàng loạt bong bóng bao vây kẻ địch và tấn công từ mọi phía."
+    "description": "Kỹ năng độc quyền của Panthalus. Tạo ra hàng loạt bong bóng bao vây quanh kẻ địch. Bong bóng sẽ tụ lại về trung tâm, sau đó phát nổ."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Bong Bóng Hành Quân Siêu Cấp",
+    "description": "Kỹ năng độc quyền của Panthalus đã được cường hóa. Tạo ra hàng loạt bong bóng bao vây quanh kẻ địch. Bong bóng sẽ tụ lại về trung tâm, sau đó gây ra một vụ nổ lớn."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Gió Cắt",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Cú Ép Đá",
-    "description": "Kỹ năng độc quyền của Tetroise . Bật nhảy vọt lên lơ lửng trên không trung, sau đó dùng trọng lượng áp đảo để đè bẹp kẻ địch."
+    "description": "Kỹ năng độc quyền của Tetroise. Bật nhảy vọt lên lơ lửng trên không trung, sau đó dùng trọng lượng áp đảo để đè bẹp kẻ địch."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Thánh Quang Trấn Áp",
@@ -675,6 +679,10 @@
     "localized_name": "Bộ Hành Kịch Độc",
     "description": "Kỹ năng độc quyền của Dandilord. Vừa phun sương độc ăn mòn vừa lướt đi trên mặt đất. Làn sương độc ăn mòn đã phát tán sẽ lưu lại tại chỗ trong một khoảng thời gian nhất định."
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Thương Thuật Hộ Vệ",
+    "description": "Tấn công kẻ địch bằng thương. Kỹ thuật dùng thương do Lily tự rèn luyện để bảo vệ các Pal."
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Nanh Nhọn",
     "description": "Kỹ năng độc quyền của Direhowl. Nhanh chóng nhảy vào kẻ địch và cắn."
@@ -692,7 +700,7 @@
     "description": "Kỹ năng độc quyền của Ghangler. Vung chiếc đèn lồng dài trên đầu, càn quét một vùng rộng ở phía trước."
   },
   "EPalWazaID::Unique_GhostBeast_Tossin": {
-    "localized_name": "Phóng Lửa Hồn",
+    "localized_name": "Xung Kích Linh Hồn",
     "description": "Kỹ năng độc quyền của Maraith. Trong khi chạy chậm, liên tục ném những quả cầu lửa nhấp nháy về phía kẻ địch."
   },
   "EPalWazaID::Unique_GhostDragon_PhosphorousBeam": {
@@ -843,25 +851,49 @@
     "localized_name": "Lưỡi Đao Biển Cả",
     "description": "Kỹ năng độc quyền của Panthalus. Phóng ra những lưỡi đao nước sắc bén để tấn công."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Lưỡi Đao Biển Cả Siêu Cấp",
+    "description": "Kỹ năng độc quyền của Panthalus đã được cường hóa. Phóng ra liên tiếp 3 lưỡi đao nước sắc bén để tấn công."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Vòi Rồng Thủy Lực",
-    "description": "Kỹ năng độc quyền của Panthalus. Bay vút lên trời cao, tạo ra nhiều vòi rồng khổng lồ. Những vòi rồng này sẽ từ từ đuổi theo kẻ địch."
+    "description": "Kỹ năng độc quyền của Panthalus. Tạo ra nhiều vòi rồng khổng lồ. Những vòi rồng này sẽ từ từ di chuyển theo sát kẻ địch."
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Vòi Rồng Thủy Lực Siêu Cấp",
+    "description": "Kỹ năng độc quyền của Panthalus đã được cường hóa. Tạo ra nhiều vòi rồng khổng lồ. Những vòi rồng này sẽ từ từ di chuyển theo sát kẻ địch."
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
     "localized_name": "Cú Bật Nhảy Vĩ Đại",
     "description": "Kỹ năng độc quyền của Panthalus. Lặn xuống nước, sau một lúc lại phóng lên cao. Sức mạnh từ cú lao tạo ra các gợn sóng lan tỏa ra xung quanh."
   },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Cú Bật Nhảy Vĩ Đại Siêu Cấp",
+    "description": "Kỹ năng độc quyền của Panthalus đã được cường hóa. Lặn xuống nước, sau một lúc lại phóng lên cao. Sức mạnh từ cú lao tạo ra các gợn sóng lan tỏa ra xung quanh."
+  },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Mưa Bong Bóng",
     "description": "Kỹ năng độc quyền của Panthalus. Bắn ra một lượng lớn bong bóng truy đuổi mục tiêu. Bong bóng sẽ lưu lại tại chỗ sau khi chạm tới mục tiêu. Khi bị chạm vào hoặc sau vài giây, bong bóng sẽ phát nổ và gây ra sát thương."
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Mưa Bong Bóng Siêu Cấp",
+    "description": "Kỹ năng độc quyền của Panthalus đã được cường hóa. Bắn ra một lượng lớn bong bóng truy đuổi mục tiêu. Bong bóng vẫn nằm lại tại chỗ sau khi chạm vào mục tiêu. Sau khi va chạm hoặc sau vài giây, bong bóng sẽ phát nổ và gây ra sát thương."
   },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Xoáy Nước Tử Thần",
     "description": "Kỹ năng độc quyền của Panthalus. Tạo ra một vòng xoáy bao quanh kẻ địch. Vòng xoáy đó sẽ vừa hút kẻ địch vào trung tâm vừa co lại, cuối cùng phát nổ và dựng lên một cột nước."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Xoáy Nước Tử Thần Siêu Cấp",
+    "description": "Kỹ năng độc quyền của Panthalus đã được cường hóa. Tạo ra một vòng xoáy bao quanh kẻ địch. Vòng xoáy đó sẽ vừa kéo kẻ địch vào trung tâm, thu nhỏ lại, cuối cùng phát nổ thành một cột nước lớn."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Xung Kích Thủy Triều",
     "description": "Kỹ năng độc quyền của Panthalus. Lao cả cơ thể vào kẻ địch và tạo ra những đợt sóng lớn."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Xung Kích Thủy Triều Siêu Cấp",
+    "description": "Kỹ năng độc quyền của Panthalus đã được cường hóa. Lao cả cơ thể vào kẻ địch và tạo ra những đợt sóng lớn."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Gió Lốc Hàn Băng",
@@ -1013,11 +1045,11 @@
   },
   "EPalWazaID::Unique_RockBeast_Ice_IceHorn": {
     "localized_name": "Băng Bộc Phá",
-    "description": "Kỹ năng độc quyền của Kuprok Cryst. Cắm sừng xuống đất rồi hất tung lên, mượn đà bắn hàng loạt đạn tuyết về phía kẻ địch."
+    "description": "Kỹ năng độc quyền của Pierdon Cryst. Cắm sừng xuống đất rồi hất tung lên, mượn đà bắn hàng loạt đạn tuyết về phía kẻ địch."
   },
   "EPalWazaID::Unique_RockBeast_RockHorn": {
     "localized_name": "Sừng Bộc Phá",
-    "description": "Kỹ năng độc quyền của Kuprok. Cắm sừng xuống đất rồi hất tung lên, mượn đà bắn hàng loạt đạn đá về phía kẻ địch."
+    "description": "Kỹ năng độc quyền của Pierdon. Cắm sừng xuống đất rồi hất tung lên, mượn đà bắn hàng loạt đạn đá về phía kẻ địch."
   },
   "EPalWazaID::Unique_Ronin_Iai": {
     "localized_name": "Kiếm Thuật Phi Phàm",
@@ -1038,6 +1070,10 @@
   "EPalWazaID::Unique_SakuraSaurus_Water_SplashTackle": {
     "localized_name": "Cú Húc Thủy Kích",
     "description": "Kỹ năng độc quyền của Broncherry Aqua. Nghiêng người, lao thẳng về phía trước và tạo ra tia nước lớn thổi bay kẻ địch."
+  },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Vũ Điệu Nguyệt Hoa",
+    "description": "Tấn công kẻ địch bằng kiếm. Đường kiếm uyển chuyển như múa, tựa cánh hoa đào bay trong gió."
   },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Nanh Nhọn (Đất)",
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "Đâm Chớp Nhoáng",
     "description": "Kỹ năng độc quyền của Beegarde. Lao về phía kẻ địch với tốc độ cao. Và cuối cùng, đâm ngọn giáo để kết liễu."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Thương Long Quyền",
+    "description": "Tấn công kẻ địch bằng những cú đấm. Những đòn đánh tung ra đầy khí thế, có thể đập vỡ cả tảng đá."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Tay Súng Hiếu Chiến",
@@ -1155,6 +1195,10 @@
     "localized_name": "Xà Chiến",
     "description": "Kỹ năng độc quyền của Jormuntide. Gầm lên và lao tới kẻ địch trong khi uốn lượn cơ thể được bao phủ trong nước."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Búa Phá Băng",
+    "description": "Tấn công kẻ địch bằng búa. Những đòn vung búa đầy uy lực có thể nghiền nát đối thủ không thương tiếc."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Núi Băng Bùng Phát",
     "description": "Kỹ năng độc quyền của Reptyro Cryst. Vung chân trước lên và đập xuống đất làm phun tuyết vào vị trí của kẻ địch. Khi phun, những quả cầu tuyết sẽ rơi xuống xung quanh."
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "Lưỡi Cắt Xoay Vòng",
     "description": "Kỹ năng độc quyền của Knocklem. Vung mạnh tay lấy đà và ném chiếc vòng trên lưng. Chiếc vòng sẽ bay theo quỹ đạo hình tròn."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Thiên Thực",
+    "description": "Kỹ năng độc quyền của Astralym. Chỉ có thể kích hoạt khi đang được cường hóa bởi Kỹ Năng Đồng Hành. Phóng ra luồng tia sáng uy lực cực mạnh từ vòng sáng đang xoay. Vòng sáng vừa chiếu tia sáng vừa xoay 360°, quét sạch mọi thứ trên đường đi. Có thể thay đổi góc chiếu bằng cách điều khiển hướng nhìn lên xuống."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Hào Quang Xung Sao",
+    "description": "Kỹ năng độc quyền của Astralym. Chỉ có thể kích hoạt khi đang được cường hóa bởi Kỹ Năng Đồng Hành. Phóng ra một vòng sáng xoay tốc độ cao để cắt nát kẻ địch. Lặp lại đòn tấn công này 3 lần."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Siêu Pháo",
+    "description": "Kỹ năng độc quyền của Astralym. Rướn người về phía trước để tích tụ sức mạnh, sau đó bắn ra một chùm pháo năng lượng cực mạnh."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Mưa Thác Ánh Sáng",
+    "description": "Kỹ năng độc quyền của Astralym. Bắn nhiều viên đạn sáng lên không trung rồi trút xuống tấn công kẻ địch. Trong thời gian được cường hóa bởi Kỹ Năng Đồng Hành, số lượng đạn sáng được bắn ra sẽ tăng lên."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Nuốt Chửng Hành Tinh",
+    "description": "Kỹ năng độc quyền của Astralym. Bắn ra phía trước nhiều viên đạn sáng truy đuổi kẻ địch. Trong thời gian được cường hóa bởi Kỹ Năng Đồng Hành, số lượng đạn sáng được bắn ra sẽ tăng lên."
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Nhãn Cầu Lao Tới",

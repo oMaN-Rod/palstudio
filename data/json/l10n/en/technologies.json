@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Explosion-Resistant Undershirt",
-    "description": "A lightweight yet durable undergarment made from special fibers. It nullifies damage from explosions."
+    "description": "An undershirt made from Explosion-Resistant Fiber. Its built-in mechanism cancels out the impact of nearby explosions, nullifying explosion damage to both the wearer and the Pal fighting alongside you."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "Double Jump Boots",
@@ -37,7 +37,7 @@
   },
   "Accessory_TalentChecker": {
     "localized_name": "Ability Glasses",
-    "description": "Glasses used to discern hidden Pal potentials. Displays Health, Attack and Defense stats on a scale of 0 to 100."
+    "description": "Glasses used to discern Pals' hidden potential. Displays Health, Attack and Defense potential on a scale of 0 to 100."
   },
   "AdditionalInventory_001": {
     "localized_name": "Small Pouch",
@@ -64,11 +64,11 @@
     "description": "Ancient armor forged from Soralite Ingot. Crafted with the essence of a lost civilization, it boasts overwhelming defensive power and is capable of withstanding cataclysmic threats."
   },
   "AncientArmorCold": {
-    "localized_name": "Cold-Resistant Ancient Armor",
+    "localized_name": "Cold Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its cold resistance has been further enhanced using ancient technology, allowing the wearer to maintain their strength even in extreme cold regions."
   },
   "AncientArmorHeat": {
-    "localized_name": "Heat-Resistant Ancient Armor",
+    "localized_name": "Heat Resistant Ancient Armor",
     "description": "Refined Ancient Armor. Its heat resistance has been further enhanced using ancient technology, allowing it to endure scorching environments"
   },
   "AncientArmorWeight": {
@@ -117,7 +117,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Ancient Pal Bed",
-    "description": "A ulitmate Pal Bed made from ancient recovery pod with soft matress. It offers one of the highest SAN recovery rates of all Pal beds, quickly relieving fatigue. It is the same size as a Large Pal Bed, allowing large Pals to rest comfortably."
+    "description": "A top-quality Pal Bed made from an ancient healing pod lined with soft bedding. It offers one of the highest recovery rates of all Pal Beds and also restores SAN. It is the same size as a Large Pal Bed, allowing large Pals to rest comfortably."
   },
   "Ancient_Spa": {
     "localized_name": "Ancient Hot Spring",
@@ -173,11 +173,11 @@
   },
   "BaseCampWorkHard02": {
     "localized_name": "High Quality Monitoring Stand",
-    "description": "A refined monitoring station with improved materials and structure. In addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. Working conditions are slightly improved, making Pals less likely to become dissatisfied."
+    "description": "A refined monitoring stand with improved materials and structure. In addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. Working conditions are slightly improved, making Pals less likely to become dissatisfied."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Ancient Monitoring Stand",
-    "description": "A monitoring station based on ancient technology, embedded with Red Paldium. It issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals. A special wavelength surrounds the base, keeping Pals calm even in harsh working environments."
+    "description": "A monitoring stand based on ancient technology, embedded with Red Paldium. It issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals. A special wavelength surrounds the base, keeping Pals calm even in harsh working environments."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Palbox Control Device",
@@ -451,6 +451,10 @@
     "localized_name": "Cryogenic Coolant",
     "description": "A high-efficiency cooling medium made from special components derived from Pals. Used to regulate temperature in high-output devices. Can be crafted at Production Assembly Line."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Necromus Statue",
+    "description": "Decorative Necromus statue."
+  },
   "BlastFurnace4": {
     "localized_name": "Gigantic Furnace",
     "description": "Allows refinement of Hexolite. By growing in size, multiple Pals can collaborate to perform smelting. Requires a Fire Pal to light a flame."
@@ -469,7 +473,7 @@
   },
   "Cake02": {
     "localized_name": "Mushroom Cake",
-    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. The talents of the resulting Pals will grow slightly more easily."
+    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. The potential of the resulting Pals will grow slightly more easily."
   },
   "Cake03": {
     "localized_name": "Vegetable Cake",
@@ -477,7 +481,7 @@
   },
   "Cake04": {
     "localized_name": "Extravagant Vegetable Cake",
-    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. Mutations are more likely to occur, and talents will grow more easily."
+    "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg. Mutations are more likely to occur, and potential will grow more easily."
   },
   "Cake05": {
     "localized_name": "Special Cake",
@@ -517,7 +521,7 @@
   },
   "CompositeDesk": {
     "localized_name": "Drafting Table",
-    "description": "A facility that lets you combine multiple schematics to create more advanced ones."
+    "description": "Allows the building of a facility that lets you combine multiple schematics to create more advanced ones. Also permits the production of decorative schematics."
   },
   "Computer": {
     "localized_name": "Computer",
@@ -544,7 +548,7 @@
     "description": "Facility for breaking down Stone and Wood to exchange them for other materials. Requires Pal with the Watering suitability to spin the water turbine."
   },
   "CrystalPit": {
-    "localized_name": "Hexolite Quartz Mine",
+    "localized_name": "Hexolite Quartz Quarry",
     "description": "Facility for producing Hexolite Quartzs. Digging Hexolite Quartzs is grueling physical work. Leave it to a Pal that is good at mining."
   },
   "DamagedScarecrow": {
@@ -590,6 +594,10 @@
   "DroneLauncher": {
     "localized_name": "Drone Launcher",
     "description": "A launcher that fires drones which perform autonomous attacks. Capable of deploying up to 9 units, enabling sustained suppression."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Great Eagle Statue Replica",
+    "description": "A faithful replication of a Great Eagle Statue. For decoration only–does not enable fast travel."
   },
   "ElecBaton": {
     "localized_name": "Stun Baton",
@@ -639,6 +647,10 @@
     "localized_name": "Pal Expedition Station",
     "description": "A facility that allows Pals to be sent on expeditions to places like dungeons. The dispatched Pals engage in battles and gather items, bringing back resources to the base."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Pal Expedition Station (Transmission Type)",
+    "description": "A facility that allows Pals to be sent on expeditions to places like dungeons. The successful implementation of an ancient warp device has resulted in a smaller facility and increased rewards."
+  },
   "Factory_Hard_04": {
     "localized_name": "Advanced Workshop",
     "description": "An Assembly Line for producing items and gear. Advanced machinery has been introduced, enabling high-speed production. Requires Pals that can work with their hands."
@@ -657,11 +669,11 @@
   },
   "FishingBait_2": {
     "localized_name": "High Quality Bait",
-    "description": "Bait that lures in Pals. Improved from Simple Bait to increase the chances of Pals biting the bait."
+    "description": "Bait that lures in Pals. Improved so that Pals bite the bait more easily, and the amount of items obtained from fishing now increases ever so slightly."
   },
   "FishingBait_3": {
     "localized_name": "Deluxe Bait",
-    "description": "Bait that lures in Pals. Improved to slightly enlarge the size of the bar in the fishing minigame."
+    "description": "Bait that lures in Pals. Improved so that the bar in the minigame is slightly larger, and the amount of items obtained from fishing now increases slightly."
   },
   "FishingBait_3_A": {
     "localized_name": "Alluring Bait",
@@ -875,6 +887,18 @@
     "localized_name": "Japanese-Style Furniture Set",
     "description": "Japanese-style decorative furniture set. Transform your base into a traditional Japanese haven."
   },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "Egg Model Set",
+    "description": "A set of Pal Egg models."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "Terraria Decoration Set",
+    "description": "[Tides of Terraria] A set of decorative furniture. Includes paintings, statues, and replicas of plants."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "Gilded City Lighting Set",
+    "description": "A set of light fixtures from the Gilded City. Requires electricity to light."
+  },
   "FurnitureTree_Bamboo": {
     "localized_name": "Faux Bamboo Set",
     "description": "A decorative artificial bamboo set. Use them to create a Bamboo Grove-inspired base. No materials can be obtained from this structure."
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "Global Palbox",
     "description": "A facility that can store the genetic data of Pals and allows you to reconstruct them from this data. The stored genetic data can also be transferred to other worlds."
+  },
+  "GoldBars": {
+    "localized_name": "Fake Gold Bars",
+    "description": "Decorative gold bars. These replicas have no monetary value."
   },
   "GrapplingGun": {
     "localized_name": "Grappling Gun",
@@ -991,6 +1019,10 @@
     "localized_name": "Frostallion Statue",
     "description": "Decorative Frostallion statue."
   },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Frostallion Noct Statue",
+    "description": "Decorative Frostallion Noct statue."
+  },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "Power Generator",
     "description": "Electric Pals at the base can now store electricity, allowing the use of electric facilities."
@@ -1013,7 +1045,7 @@
   },
   "Infra_MachineParts": {
     "localized_name": "Nail",
-    "description": "Necessary for building various facilities. Can be made with a Primitive Workbench."
+    "description": "Necessary for building various facilities. Can be crafted at Primitive Workbench."
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "Straw Pal Bed",
@@ -1050,6 +1082,10 @@
   "Katana": {
     "localized_name": "Katana",
     "description": "Katana for close-range combat. Slices through with razor-sharp precision, cutting cleanly in one strike."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Panthalus Statue",
+    "description": "Decorative Panthalus statue."
   },
   "Lab": {
     "localized_name": "Pal Labor Research Lab",
@@ -1096,8 +1132,8 @@
     "description": "Ammo for the Rocket Launcher and similar weapons. Can be crafted at Weapon Assembly Line II."
   },
   "Launcher_Meteor": {
-    "localized_name": "Meteor Launcher",
-    "description": "A phenomenal weapon that fires a meteor. Upon striking its target, it creates an explosion similar to a meteorite impact. Can be crafted at Weapon Assembly Line."
+    "localized_name": "Meteor Launcher Set",
+    "description": "A set containing Meteor Launcher and Meteorite Ammo. Explodes like a meteorite on impact. Can be crafted at Weapon Assembly Line."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "Makeshift Assault Rifle",
@@ -1118,6 +1154,10 @@
   "ManganeseIngot": {
     "localized_name": "Coralum Ingot",
     "description": "An alloy made from Coralum Ore found on the ocean floor. Highly resistant to energy, making it ideal for crafting weapons. Can be refined at Gigantic Furnace."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Coralum Quarry",
+    "description": "Facility for producing Coralum Ore. Digging Coralum Ore is grueling physical work. Leave it to a Pal that is good at mining."
   },
   "ManualElectricGenerator": {
     "localized_name": "Human-Powered Generator",
@@ -1253,19 +1293,19 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "Sol Sphere",
-    "description": "An item that captures Pals when thrown. A high-grade Sphere from an ancient civilization that secured coexistence with Pals."
+    "description": "An item that captures Pals when thrown. A high-grade Sphere from an ancient civilization that secured coexistence with Pals. Can be crafted at Ancient Workbench. Also unlocks a decorative model of this Sphere."
   },
   "PalSphere_Ancient_2": {
     "localized_name": "Ancient Sphere",
-    "description": "A tool that captures Pals when thrown. An ultimate Sphere created as the pinnacle of an ancient civilization, imbued with the power of the World Tree."
+    "description": "A tool that captures Pals when thrown. An ultimate Sphere created as the pinnacle of an ancient civilization, imbued with the power of the World Tree. Can be crafted at Ancient Workbench. Also unlocks a decorative model of this Sphere."
   },
   "PalSphere_Exotic": {
     "localized_name": "Exotic Sphere",
-    "description": "An item that captures Pals when thrown. Boasting incredible performance, it can capture Pals that fall outside regular standards."
+    "description": "An item that captures Pals when thrown. Boasting incredible performance, it can capture Pals that fall outside regular standards. Can be crafted at Advanced Sphere Assembly Line. Also unlocks a decorative model of this Sphere."
   },
   "Plastic": {
     "localized_name": "Plasteel",
-    "description": "Plasteel created by processing Crude Oil and metal. Can be produced in a Electric Furnace."
+    "description": "Material created by processing Crude Oil and metal. Can be produced in an Electric Furnace."
   },
   "PoliceFlagSet": {
     "localized_name": "PIDF Flag Set",
@@ -1274,6 +1314,10 @@
   "Polymer": {
     "localized_name": "Polymer",
     "description": "Polymer made from refined oil. Required for producing various advanced items such as firearms. Can be crafted at Production Assembly Line."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Neptilius Statue",
+    "description": "Decorative Neptilius statue."
   },
   "Potion_Extreme": {
     "localized_name": "Advanced Recovery Meds",
@@ -1365,7 +1409,7 @@
   },
   "Product_Ingot_Grade_02_Iron": {
     "localized_name": "Improved Furnace",
-    "description": "Uses Ore and Coal to produce Refined Ingots."
+    "description": "Allows refinement of Refined Ingot."
   },
   "Product_Ingot_Grade_03_Steal": {
     "localized_name": "Electric Furnace",
@@ -1478,6 +1522,10 @@
   "SF_houseset": {
     "localized_name": "Futuristic Structure Set",
     "description": "Set for building bases using futuristic architecture. Allows building of futuristic foundations, walls, ceilings, stairs and other things necessary for shelters."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Paladius Statue",
+    "description": "Decorative Paladius statue."
   },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "Powerful Fishing Magnet",
@@ -1601,7 +1649,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Tetroise Saddle",
-    "description": "Saddle for safely riding Tetroise ."
+    "description": "Saddle for safely riding Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Tetroise Primo Saddle",
@@ -2033,7 +2081,7 @@
   },
   "SkyAssaultRifle": {
     "localized_name": "Heavy Assault Rifle",
-    "description": "Ammo for the Heavy Assault Rifle. Can be crafted at Ancient Workbench."
+    "description": "An assault rifle made from Soralite Ingots. It has been enhanced to handle powerful ammo while maintaining its versatility."
   },
   "SkyAssaultRifleBullet": {
     "localized_name": "Heavy Assault Rifle Ammo",
@@ -2053,7 +2101,7 @@
   },
   "SkyGrenadeLauncher": {
     "localized_name": "Tactical Grenade Launcher",
-    "description": "Ammo for the Tactical Grenade Launcher. Can be crafted at Ancient Workbench."
+    "description": "A grenade launcher made from Soralite Ingots. Improved trajectory stability allows for precise long-range bombings."
   },
   "SkyGrenadeLauncherBullet": {
     "localized_name": "Tactical Grenade Launcher Ammo",
@@ -2069,7 +2117,7 @@
   },
   "SkyShotgun": {
     "localized_name": "Prototype Shotgun",
-    "description": "Ammo for the Prototype Shotgun. Can be crafted at Ancient Workbench."
+    "description": "A shotgun made from Soralite Ingots. It delivers overwhelming firepower at close range, and its special magazine also provides high sustained combat capability."
   },
   "SkyShotgunBullet": {
     "localized_name": "Prototype Shotgun Ammo",
@@ -2077,7 +2125,7 @@
   },
   "SkySubmachineGun": {
     "localized_name": "Combat SMG",
-    "description": "Ammo for the Combat SMG. Can be crafted at Ancient Workbench."
+    "description": "A submachine gun made from Soralite Ingots. Its improved magazine and ammunition enhance its suppression power."
   },
   "SkySubmachineGunBullet": {
     "localized_name": "Combat SMG Ammo",
@@ -2133,35 +2181,35 @@
   },
   "Special_PalRankUp": {
     "localized_name": "Pal Essence Condenser",
-    "description": "Combines several Pals of the same type to create a higher-ranked version."
+    "description": "Condenses and combines several Pals of the same type to create a higher-ranked version."
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "Pal Sphere",
-    "description": "An item that captures Pals when thrown. This basic model is only effective on low level Pals."
+    "description": "An item that captures Pals when thrown. This basic model is only effective on low level Pals. Also unlocks a decorative model of this Sphere."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "Mega Sphere",
-    "description": "An item that captures Pals when thrown. Its capabilities have been improved, allowing it to catch a wider range of Pals. Can be crafted at Sphere Workbench."
+    "description": "An item that captures Pals when thrown. Its capabilities have been improved, allowing it to catch a wider range of Pals. Can be crafted at Sphere Workbench. Also unlocks a decorative model of this Sphere."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "Giga Sphere",
-    "description": "An item that captures Pals when thrown. Able to capture moderately powerful Pals. Can be crafted at Sphere Workbench."
+    "description": "An item that captures Pals when thrown. Able to capture moderately powerful Pals. Can be crafted at Sphere Workbench. Also unlocks a decorative model of this Sphere."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "Hyper Sphere",
-    "description": "An item that captures Pals when thrown. Enhanced capabilities allow it to capture even more powerful Pals. Can be crafted at Sphere Assembly Line."
+    "description": "An item that captures Pals when thrown. Enhanced capabilities allow it to capture even more powerful Pals. Can be crafted at Sphere Assembly Line. Also unlocks a decorative model of this Sphere."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "Ultra Sphere",
-    "description": "An item that captures Pals when thrown. Not many Pals can escape its highly efficient design. Can be crafted at Sphere Assembly Line II."
+    "description": "An item that captures Pals when thrown. Not many Pals can escape its highly efficient design. Can be crafted at Sphere Assembly Line II. Also unlocks a decorative model of this Sphere."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "Legendary Sphere",
-    "description": "An item that captures Pals when thrown. Very few Pals can escape its perfected design. Can be crafted at Sphere Assembly Line II."
+    "description": "An item that captures Pals when thrown. Very few Pals can escape its perfected design. Can be crafted at Sphere Assembly Line II. Also unlocks a decorative model of this Sphere."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "Ultimate Sphere",
-    "description": "An item that captures Pals when thrown. Almost no Pals can escape its flawless design. Can be crafted at Sphere Assembly Line II."
+    "description": "An item that captures Pals when thrown. Almost no Pals can escape its flawless design. Can be crafted at Sphere Assembly Line II. Also unlocks a decorative model of this Sphere."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "Sphere Workbench",
@@ -2303,9 +2351,17 @@
     "localized_name": "Aquatic Construction Kit",
     "description": "Construction kit that allows foundations to be placed on water."
   },
+  "WeaponDisplay": {
+    "localized_name": "Weapon Mount Set",
+    "description": "Mounts used to display weapons. Includes flat stands to be placed on floors or tables, and wall-mounted options."
+  },
   "WeaponFactory_Dirty_04": {
     "localized_name": "Advanced Weapon Assembly Line",
     "description": "An Assembly Line for producing weapons and ammunition. Advanced machinery has been introduced, enabling high-speed weapon production. Requires Pals that can work with their hands."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Echoing Shrine Replica",
+    "description": "A decorative replica of an Echoing Shrine. Nothing will happen if you touch it."
   },
   "WidePenetrateShotgun": {
     "localized_name": "Beam Scatter",
@@ -2342,6 +2398,10 @@
   "Workbench": {
     "localized_name": "Primitive Workbench",
     "description": "Primitive Workbench for producing simple items. Pals with Handiwork suitability help speed up production."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Astralym Statue",
+    "description": "Decorative Astralym statue."
   },
   "WorldTreeIngot": {
     "localized_name": "Paloxite Ingot",

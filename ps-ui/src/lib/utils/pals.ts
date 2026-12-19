@@ -28,8 +28,11 @@ export function canBeLucky(character_id: string): [string, boolean] {
 	return ['', true];
 }
 
-// The game only loads this species under this exact character id.
-const EXACT_CHARACTER_IDS = new Map<string, string>([['kingwhale', 'KingWhale_Otomo']]);
+// These species are kept under one exact character id.
+const EXACT_CHARACTER_IDS = new Map<string, string>([
+	['kingwhale', 'KingWhale_Otomo'],
+	['worldtreedragon', 'WorldTreeDragon_otomo']
+]);
 
 export function exactCharacterId(character_id: string): string | null {
 	const bare = character_id

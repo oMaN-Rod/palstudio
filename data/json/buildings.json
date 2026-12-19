@@ -224,8 +224,8 @@
         "count": 20
       }
     ],
-    "material_type": "EPalMapObjectMaterialType::Wood",
-    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
     "hp": 100000,
     "defense": 4,
     "deterioration_damage": 8.0,
@@ -294,6 +294,26 @@
     "defense": 2,
     "deterioration_damage": 3.0,
     "icon": "t_icon_buildobject_ancient_clinic"
+  },
+  "Ancient_DiagonalFence": {
+    "type_a": "Foundation",
+    "type_b": "Found_Basic",
+    "rank": 1,
+    "required_build_work_amount": 0.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "SkyislandIngot",
+        "count": 2
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 4000,
+    "defense": 3,
+    "deterioration_damage": 0.16,
+    "icon": "t_icon_buildobject_ancient_diagonalfence"
   },
   "Ancient_DiagonalWall": {
     "type_a": "Foundation",
@@ -1151,6 +1171,26 @@
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_bench_wood"
   },
+  "BlackCentaurStatue": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 100
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 3000,
+    "defense": 4,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_blackcentaurstatue"
+  },
   "BlastFurnace": {
     "type_a": "Product",
     "type_b": "Prod_Furnace",
@@ -1274,6 +1314,26 @@
     "defense": 5,
     "deterioration_damage": 0.1,
     "icon": "t_icon_buildobject_blastfurnace4"
+  },
+  "BlueprintDecoration": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Fiber",
+        "count": 3
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_blueprintdecoration"
   },
   "Bonsai": {
     "type_a": "Furniture",
@@ -1538,6 +1598,50 @@
     "defense": 2,
     "deterioration_damage": 0.04,
     "icon": "t_icon_buildobject_candlestand"
+  },
+  "CannonDecoration": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 6000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "CopperIngot",
+        "count": 3
+      },
+      {
+        "id": "Wood",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_cannondecoration"
+  },
+  "CartDecoration": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 4000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood",
+        "count": 15
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_cartdecoration"
   },
   "Cauldron": {
     "type_a": "Other",
@@ -2729,6 +2833,30 @@
     "deterioration_damage": 0.0,
     "icon": "t_icon_buildobject_displaycharacter"
   },
+  "EagleStatueReplica": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "StealIngot",
+        "count": 50
+      },
+      {
+        "id": "Stone",
+        "count": 50
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::None",
+    "hp": 3000,
+    "defense": 2,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_eaglestatuereplica"
+  },
   "ElectricCooler": {
     "type_a": "Infrastructure",
     "type_b": "Infra_Environment",
@@ -2791,11 +2919,11 @@
     "materials": [
       {
         "id": "StealIngot",
-        "count": 200
+        "count": 150
       },
       {
         "id": "ElectricOrgan",
-        "count": 200
+        "count": 150
       }
     ],
     "material_type": "EPalMapObjectMaterialType::Stone",
@@ -2964,6 +3092,38 @@
     "defense": 6,
     "deterioration_damage": 0.16,
     "icon": "t_icon_buildobject_expedition"
+  },
+  "ExpeditionAncient": {
+    "type_a": "Pal",
+    "type_b": "Other",
+    "rank": 1,
+    "required_build_work_amount": 50000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "MachineParts2",
+        "count": 15
+      },
+      {
+        "id": "Polymer",
+        "count": 15
+      },
+      {
+        "id": "Pal_crystal_S",
+        "count": 50
+      },
+      {
+        "id": "PalCrystal_Ex",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 4000,
+    "defense": 6,
+    "deterioration_damage": 0.16,
+    "icon": "t_icon_buildobject_expeditionancient"
   },
   "Factory_Hard_01": {
     "type_a": "Product",
@@ -4261,6 +4421,574 @@
     "deterioration_damage": 0.02,
     "icon": "t_icon_buildobject_furnituretree03_yellow"
   },
+  "Furniture_PalEgg": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg"
+  },
+  "Furniture_PalEgg_Dark": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_dark"
+  },
+  "Furniture_PalEgg_Dragon": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_dragon"
+  },
+  "Furniture_PalEgg_Earth": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_earth"
+  },
+  "Furniture_PalEgg_Electricity": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_electricity"
+  },
+  "Furniture_PalEgg_Fire": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_fire"
+  },
+  "Furniture_PalEgg_Ice": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_ice"
+  },
+  "Furniture_PalEgg_Leaf": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_leaf"
+  },
+  "Furniture_PalEgg_Water": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_water"
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Egg",
+        "count": 5
+      },
+      {
+        "id": "Fiber",
+        "count": 5
+      },
+      {
+        "id": "WorldTreeIngot",
+        "count": 1
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palegg_worldtreedragon"
+  },
+  "Furniture_PalSphere": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 1
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere"
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 30
+      },
+      {
+        "id": "SkyislandIngot",
+        "count": 2
+      },
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_ancient1"
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 30
+      },
+      {
+        "id": "WorldTreeIngot",
+        "count": 6
+      },
+      {
+        "id": "Wood_WorldTree",
+        "count": 3
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_ancient2"
+  },
+  "Furniture_PalSphere_Exotic": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 15
+      },
+      {
+        "id": "Plastic",
+        "count": 1
+      },
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "StainlessSteel",
+        "count": 1
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_exotic"
+  },
+  "Furniture_PalSphere_Giga": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 2
+      },
+      {
+        "id": "CopperIngot",
+        "count": 2
+      },
+      {
+        "id": "Wood",
+        "count": 5
+      },
+      {
+        "id": "Stone",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_giga"
+  },
+  "Furniture_PalSphere_Legend": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 5
+      },
+      {
+        "id": "StealIngot",
+        "count": 3
+      },
+      {
+        "id": "Wood_Fine",
+        "count": 3
+      },
+      {
+        "id": "Stone",
+        "count": 20
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_legend"
+  },
+  "Furniture_PalSphere_Master": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 5
+      },
+      {
+        "id": "IronIngot",
+        "count": 3
+      },
+      {
+        "id": "Wood",
+        "count": 10
+      },
+      {
+        "id": "Stone",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_master"
+  },
+  "Furniture_PalSphere_Mega": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 1
+      },
+      {
+        "id": "CopperIngot",
+        "count": 1
+      },
+      {
+        "id": "Wood",
+        "count": 3
+      },
+      {
+        "id": "Stone",
+        "count": 3
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_mega"
+  },
+  "Furniture_PalSphere_Tera": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 3
+      },
+      {
+        "id": "CopperIngot",
+        "count": 3
+      },
+      {
+        "id": "Wood",
+        "count": 8
+      },
+      {
+        "id": "Stone",
+        "count": 8
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_tera"
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Pal_crystal_S",
+        "count": 10
+      },
+      {
+        "id": "StealIngot",
+        "count": 5
+      },
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Plastic",
+        "count": 1
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_furniture_palsphere_ultimate"
+  },
+  "GangTent": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood",
+        "count": 10
+      },
+      {
+        "id": "Cloth",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_gangtent"
+  },
   "GarbageBag_Iron": {
     "type_a": "Furniture",
     "type_b": "Infra_Environment",
@@ -4288,6 +5016,50 @@
     "defense": 2,
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_garbagebag_iron"
+  },
+  "GasTankDecoration": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 8000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "CopperIngot",
+        "count": 20
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_gastankdecoration"
+  },
+  "Glass_DiagonalFence": {
+    "type_a": "Foundation",
+    "type_b": "Found_Basic",
+    "rank": 1,
+    "required_build_work_amount": 0.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 3
+      },
+      {
+        "id": "Pal_crystal_S",
+        "count": 1
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_glass_diagonalfence"
   },
   "Glass_DiagonalWall": {
     "type_a": "Foundation",
@@ -4822,6 +5594,26 @@
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_goalsoccer_iron"
   },
+  "GoldBars": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 1000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "CopperIngot",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_goldbars"
+  },
   "GuardianDogStatue": {
     "type_a": "Furniture",
     "type_b": "Infra_Environment",
@@ -5113,6 +5905,46 @@
     "defense": 4,
     "deterioration_damage": 0.16,
     "icon": "t_icon_buildobject_icehorsestatue"
+  },
+  "IceHorse_DarkStatue": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 100
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 3000,
+    "defense": 4,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_icehorse_darkstatue"
+  },
+  "Iron_DiagonalFence": {
+    "type_a": "Foundation",
+    "type_b": "Found_Basic",
+    "rank": 1,
+    "required_build_work_amount": 0.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "CopperIngot",
+        "count": 3
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_iron_diagonalfence"
   },
   "Iron_DiagonalWall": {
     "type_a": "Foundation",
@@ -5570,6 +6402,26 @@
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_ivy03"
   },
+  "JapaneseStyle_DiagonalFence": {
+    "type_a": "Foundation",
+    "type_b": "Found_Basic",
+    "rank": 1,
+    "required_build_work_amount": 0.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 5
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 500,
+    "defense": 2,
+    "deterioration_damage": 0.02,
+    "icon": "t_icon_buildobject_japanesestyle_diagonalfence"
+  },
   "JapaneseStyle_DiagonalWall": {
     "type_a": "Foundation",
     "type_b": "Found_Basic",
@@ -5665,9 +6517,9 @@
     ],
     "material_type": "EPalMapObjectMaterialType::Wood",
     "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
-    "hp": 2000,
+    "hp": 500,
     "defense": 2,
-    "deterioration_damage": 0.08,
+    "deterioration_damage": 0.02,
     "icon": "t_icon_buildobject_japanesestyle_fence"
   },
   "JapaneseStyle_Pillar": {
@@ -6030,6 +6882,30 @@
     "deterioration_damage": 0.02,
     "icon": "t_icon_buildobject_japanesestyle_wall_01"
   },
+  "JapaneseUmbrella": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_japaneseumbrella"
+  },
   "JetDragonStatue": {
     "type_a": "Furniture",
     "type_b": "Infra_Environment",
@@ -6073,6 +6949,26 @@
     "defense": 2,
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_kakejiku"
+  },
+  "KingWhaleStatue": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 100
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 3000,
+    "defense": 4,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_kingwhalestatue"
   },
   "Koro": {
     "type_a": "Furniture",
@@ -6581,6 +7477,62 @@
     "defense": 2,
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_machinevending01_iron"
+  },
+  "ManganesePit": {
+    "type_a": "Product",
+    "type_b": "Prod_Resource",
+    "rank": 1,
+    "required_build_work_amount": 50000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 70
+      },
+      {
+        "id": "ManganeseOre",
+        "count": 100
+      },
+      {
+        "id": "PalCrystal_Ex",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 10000,
+    "defense": 4,
+    "deterioration_damage": 0.2,
+    "disabled": true
+  },
+  "ManganesePit_2": {
+    "type_a": "Product",
+    "type_b": "Prod_Resource",
+    "rank": 1,
+    "required_build_work_amount": 50000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 70
+      },
+      {
+        "id": "ManganeseOre",
+        "count": 100
+      },
+      {
+        "id": "PalCrystal_Ex",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 10000,
+    "defense": 4,
+    "deterioration_damage": 0.2,
+    "icon": "t_icon_buildobject_manganesepit_2"
   },
   "ManualElectricGenerator": {
     "type_a": "Infrastructure",
@@ -7346,11 +8298,11 @@
     "materials": [
       {
         "id": "StealIngot",
-        "count": 250
+        "count": 125
       },
       {
         "id": "MachineParts2",
-        "count": 50
+        "count": 25
       }
     ],
     "material_type": "EPalMapObjectMaterialType::None",
@@ -7370,15 +8322,15 @@
     "materials": [
       {
         "id": "StealIngot",
-        "count": 300
+        "count": 150
       },
       {
         "id": "MachineParts2",
-        "count": 50
+        "count": 25
       },
       {
         "id": "Bio_Battery",
-        "count": 50
+        "count": 25
       },
       {
         "id": "PalCrystal_Ex",
@@ -7419,6 +8371,30 @@
     "defense": 3,
     "deterioration_damage": 0.15,
     "icon": "t_icon_buildobject_olympiccauldron"
+  },
+  "OpenTent": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood",
+        "count": 10
+      },
+      {
+        "id": "Cloth",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_opentent"
   },
   "OperatingTable": {
     "type_a": "Pal",
@@ -7884,6 +8860,26 @@
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_police_flag"
   },
+  "PoseidonOrcaStatue": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 100
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 3000,
+    "defense": 4,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_poseidonorcastatue"
+  },
   "QuartzPit": {
     "type_a": "Product",
     "type_b": "Prod_Resource",
@@ -7921,8 +8917,8 @@
     "type_b": "Infra_Environment",
     "rank": 1,
     "required_build_work_amount": 50000.0,
-    "required_energy_type": "Electric",
-    "consume_energy_speed": 50.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
     "materials": [
       {
         "id": "IronIngot",
@@ -8127,6 +9123,26 @@
     "defense": 2,
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_sf_desk"
+  },
+  "SF_DiagonalFence": {
+    "type_a": "Foundation",
+    "type_b": "Found_Basic",
+    "rank": 1,
+    "required_build_work_amount": 0.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Polymer",
+        "count": 2
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_sf_diagonalfence"
   },
   "SF_DiagonalWall": {
     "type_a": "Foundation",
@@ -8507,6 +9523,26 @@
     "defense": 4,
     "deterioration_damage": 0.02,
     "icon": "t_icon_buildobject_sf_wall"
+  },
+  "SaintCentaurStatue": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 100
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 3000,
+    "defense": 4,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_saintcentaurstatue"
   },
   "SanityDecrease1": {
     "type_a": "Other",
@@ -9772,6 +10808,26 @@
     "deterioration_damage": 0.2,
     "icon": "t_icon_buildobject_stonepit"
   },
+  "Stone_DiagonalFence": {
+    "type_a": "Foundation",
+    "type_b": "Found_Basic",
+    "rank": 1,
+    "required_build_work_amount": 0.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 3
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 1000,
+    "defense": 2,
+    "deterioration_damage": 0.04,
+    "icon": "t_icon_buildobject_stone_diagonalfence"
+  },
   "Stone_DiagonalWall": {
     "type_a": "Foundation",
     "type_b": "Found_Basic",
@@ -9827,9 +10883,9 @@
     ],
     "material_type": "EPalMapObjectMaterialType::Stone",
     "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
-    "hp": 2000,
+    "hp": 1000,
     "defense": 2,
-    "deterioration_damage": 0.08,
+    "deterioration_damage": 0.04,
     "icon": "t_icon_buildobject_stone_fence"
   },
   "Stone_Gate": {
@@ -10782,6 +11838,26 @@
     "deterioration_damage": 0.04,
     "icon": "t_icon_buildobject_torchstand"
   },
+  "ToriiDecoration": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 7000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 30
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_toriidecoration"
+  },
   "Toro": {
     "type_a": "Furniture",
     "type_b": "Infra_Environment",
@@ -11353,6 +12429,46 @@
     "deterioration_damage": 0.04,
     "icon": "t_icon_buildobject_walltorch02"
   },
+  "WeaponDisplay_Floor": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "CopperIngot",
+        "count": 1
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_weapondisplay_floor"
+  },
+  "WeaponDisplay_Wall": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "CopperIngot",
+        "count": 1
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_weapondisplay_wall"
+  },
   "WeaponFactory_Dirty_01": {
     "type_a": "Product",
     "type_b": "Prod_Craft",
@@ -11473,6 +12589,58 @@
     "deterioration_damage": 0.1,
     "icon": "t_icon_buildobject_weaponfactory_dirty_04"
   },
+  "WellDecoration": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 4000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 10
+      },
+      {
+        "id": "Wood",
+        "count": 10
+      },
+      {
+        "id": "PalFluid",
+        "count": 3
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::None",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_welldecoration"
+  },
+  "WhaleShrineReplica": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "SkyislandIngot",
+        "count": 30
+      },
+      {
+        "id": "Stone",
+        "count": 50
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::None",
+    "hp": 3000,
+    "defense": 2,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_whaleshrinereplica"
+  },
   "Wire_Fence": {
     "type_a": "Furniture",
     "type_b": "Infra_Environment",
@@ -11496,6 +12664,26 @@
     "defense": 2,
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_wire_fence"
+  },
+  "Wood_DiagonalFence": {
+    "type_a": "Foundation",
+    "type_b": "Found_Basic",
+    "rank": 1,
+    "required_build_work_amount": 0.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood",
+        "count": 3
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 500,
+    "defense": 2,
+    "deterioration_damage": 0.02,
+    "icon": "t_icon_buildobject_wood_diagonalfence"
   },
   "Wood_Fence": {
     "type_a": "Foundation",
@@ -11640,6 +12828,26 @@
     "defense": 2,
     "deterioration_damage": 0.08,
     "icon": "t_icon_buildobject_woodenbarricade"
+  },
+  "WoodenBoat01": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 4000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood",
+        "count": 30
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_woodenboat01"
   },
   "Wooden_DiagonalWall": {
     "type_a": "Foundation",
@@ -12018,6 +13226,98 @@
     "deterioration_damage": 0.15,
     "icon": "t_icon_buildobject_workspeedincrease1"
   },
+  "WorldTreeCurvedLamp": {
+    "type_a": "Light",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 10000.0,
+    "required_energy_type": "Electric",
+    "consume_energy_speed": 10.0,
+    "materials": [
+      {
+        "id": "WorldTreeIngot",
+        "count": 20
+      },
+      {
+        "id": "WorldTreeHolyWater",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 4000,
+    "defense": 2,
+    "deterioration_damage": 0.16,
+    "icon": "t_icon_buildobject_worldtreecurvedlamp"
+  },
+  "WorldTreeDragonStatue": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 100
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+    "hp": 3000,
+    "defense": 4,
+    "deterioration_damage": 0.12,
+    "icon": "t_icon_buildobject_worldtreedragonstatue"
+  },
+  "WorldTreeHangingLamp": {
+    "type_a": "Light",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 7000.0,
+    "required_energy_type": "Electric",
+    "consume_energy_speed": 10.0,
+    "materials": [
+      {
+        "id": "WorldTreeIngot",
+        "count": 10
+      },
+      {
+        "id": "WorldTreeHolyWater",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_worldtreehanginglamp"
+  },
+  "WorldTreeLamppost": {
+    "type_a": "Light",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 7000.0,
+    "required_energy_type": "Electric",
+    "consume_energy_speed": 10.0,
+    "materials": [
+      {
+        "id": "WorldTreeIngot",
+        "count": 10
+      },
+      {
+        "id": "WorldTreeHolyWater",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_worldtreelamppost"
+  },
   "YakushimaBoss002_Relic": {
     "type_a": "Furniture",
     "type_b": "Infra_Environment",
@@ -12037,6 +13337,274 @@
     "defense": 4,
     "deterioration_damage": 0.02,
     "icon": "t_icon_buildobject_yakushimaboss002_relic"
+  },
+  "YakushimaKnightStatue": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Stone",
+        "count": 100
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Stone",
+    "material_sub_type": "EPalMapObjectMaterialSubType::None",
+    "hp": 4000,
+    "defense": 2,
+    "deterioration_damage": 0.16,
+    "icon": "t_icon_buildobject_yakushimaknightstatue"
+  },
+  "YakushimaMushroom": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "PoisonMushroom",
+        "count": 20
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 500,
+    "defense": 2,
+    "deterioration_damage": 0.02,
+    "icon": "t_icon_buildobject_yakushimamushroom"
+  },
+  "YakushimaPainting_Cthulhu": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_yakushimapainting_cthulhu"
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_yakushimapainting_desertlandscape"
+  },
+  "YakushimaPainting_DesertVillage": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_yakushimapainting_desertvillage"
+  },
+  "YakushimaPainting_Heart": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_yakushimapainting_heart"
+  },
+  "YakushimaPainting_Slime": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_yakushimapainting_slime"
+  },
+  "YakushimaPainting_Tree": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 2000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 2000,
+    "defense": 2,
+    "deterioration_damage": 0.08,
+    "icon": "t_icon_buildobject_yakushimapainting_tree"
+  },
+  "YakushimaSunflower": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 10
+      },
+      {
+        "id": "Fiber",
+        "count": 10
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 500,
+    "defense": 2,
+    "deterioration_damage": 0.02,
+    "icon": "t_icon_buildobject_yakushimasunflower"
+  },
+  "YakushimaTree01": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 20
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 500,
+    "defense": 2,
+    "deterioration_damage": 0.02,
+    "icon": "t_icon_buildobject_yakushimatree01"
+  },
+  "YakushimaTree02": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 20
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 500,
+    "defense": 2,
+    "deterioration_damage": 0.02,
+    "icon": "t_icon_buildobject_yakushimatree02"
+  },
+  "YakushimaTree03": {
+    "type_a": "Furniture",
+    "type_b": "Infra_Environment",
+    "rank": 1,
+    "required_build_work_amount": 3000.0,
+    "required_energy_type": "None",
+    "consume_energy_speed": 0.0,
+    "materials": [
+      {
+        "id": "Wood_Fine",
+        "count": 20
+      }
+    ],
+    "material_type": "EPalMapObjectMaterialType::Wood",
+    "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+    "hp": 500,
+    "defense": 2,
+    "deterioration_damage": 0.02,
+    "icon": "t_icon_buildobject_yakushimatree03"
   },
   "Zabuton": {
     "type_a": "Furniture",

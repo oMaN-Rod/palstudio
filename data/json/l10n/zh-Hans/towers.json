@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "雷恩盗猎集团的高塔"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "？？？"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "月花众的高塔"
   },
@@ -22,5 +25,17 @@
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "天坠之塔"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "？？？"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "腐蚀雾的源头"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "燐光孢子的源头"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "禁断的研究室"
   }
 }

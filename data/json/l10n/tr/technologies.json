@@ -1,7 +1,7 @@
 {
   "AIcore": {
     "localized_name": "AI Çekirdeği",
-    "description": "Karmaşık karar verme ve otonom kontrolü mümkün kılan, en ileri teknoloji cihazlar için vazgeçilmez bir ana bileşen. Gelişmiş medeniyetin iş fabrikası kullanılarak üretilebilir."
+    "description": "Karmaşık karar verme ve otonom kontrolü mümkün kılan, en ileri teknoloji aygıtlar için vazgeçilmez bir ana bileşen. Gelişmiş medeniyetin iş fabrikası kullanılarak üretilebilir."
   },
   "Accessory_AirDash1": {
     "localized_name": "Havada İleri Atılma Botları",
@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Patlama Önleyici İç Çamaşırı",
-    "description": "Özel liflerden yapılmış, hafif ama dayanıklı bir içlik. Patlamalardan alınan hasarı geçersiz kılar."
+    "description": "Patlama Önleyici Lif ile yapılmış bir içlik. Çevredeki patlamaların etkisini yok eden bir mekanizmaya sahiptir; kuşanan kişiye ve birlikte savaşan Pal'a gelen patlama hasarını geçersiz kılar."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "Çifte Zıplama Botları",
@@ -36,8 +36,8 @@
     "description": "Pasifist yüzüğü. Takan kişinin saldırıları, hedefin Canını 1'den aşağı indirmez."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Beceri Gözlüğü",
-    "description": "Gizli Pal becerilerini fark etmeye yarayan bir gözlük. 0 ile 100 arasındaki bir ölçekte Can, Saldırı ve Savunma istatistiklerini gösterir."
+    "localized_name": "Potansiyel Gözlüğü",
+    "description": "Pal'ın gizli potansiyelini görmeyi sağlayan bir gözlük. Can, Saldırı ve Savunma potansiyel değerlerini 100 üzerinden gösterir."
   },
   "AdditionalInventory_001": {
     "localized_name": "Küçük Kese",
@@ -61,47 +61,47 @@
   },
   "AncientArmor": {
     "localized_name": "Kadim Zırh",
-    "description": "Solrayt Külçesimateryalinden dövülmüş antik zırh. Kayıp bir medeniyetin tüm ustalığı cömertçe buna aktarılmıştır ve büyüleyici bir savunma gücüne sahiptir. Kıyamet düzeyindeki tehditlere bile göğüs gerebilen nihai koruyucu donanımdır."
+    "description": "Soralite Külçesi materyalinden dövülmüş antik bir zırh. Kayıp medeniyetin tüm ustalığı cömertçe işlenmiş ve ezici bir savunma gücü kazandırılmıştır. Kıyamet düzeyindeki tehditlere bile göğüs gerebilen nihai bir koruyucu ekipmandır."
   },
   "AncientArmorCold": {
     "localized_name": "Soğuğa Dayanıklı Kadim Zırh",
-    "description": "GeliştirilmişKadim Zırh. Antik teknoloji sayesinde soğuk direnci daha da artırılmıştır, dondurucu soğuklarda bile gücünü korur."
+    "description": "Geliştirilmiş bir Kadim Zırh. Antik teknoloji sayesinde soğuk direnci daha da artırılmış olup dondurucu soğuklarda bile gücünü koruyabilir."
   },
   "AncientArmorHeat": {
     "localized_name": "Isıya Dayanıklı Kadim Zırh",
-    "description": "GeliştirilmişKadim Zırh. Antik teknoloji sayesinde ısı direnci daha da artırılmıştır, yakıcı sıcaklıktaki ortamlara bile dayanır."
+    "description": "Geliştirilmiş bir Kadim Zırh. Antik teknoloji sayesinde ısı direnci daha da artırılmış olup kavurucu ortamlara bile dayanabilir."
   },
   "AncientArmorWeight": {
     "localized_name": "Hafif Kadim Zırh",
-    "description": "GeliştirilmişKadim Zırh. çine antik bir destek mekanizması yerleştirilmiştir, böylece daha fazla eşya/erzak taşımanıza olanak tanır."
+    "description": "Geliştirilmiş bir Kadim Zırh. Antik bir destek mekanizmasıyla donatılmış olup daha fazla malzeme taşımayı mümkün kılar."
   },
   "AncientBlastFurnace": {
     "localized_name": "Antik Medeniyet Ocağı",
-    "description": "Antik medeniyet teknolojisi kullanılarak tasarlanmış, tüm külçeleri rafine edebilen özel bir ocak. Malzemeleri ateşin ısısıyla eritir ve buzun gücüyle anında dondurup sertleştirerek rafine işlemini gerçekleştirir. Çalışması için |Ateş Yakma| ve |Soğutma| yeteneğine sahip Pal'lar gerekir."
+    "description": "Antik Medeniyet teknolojisi kullanılarak tasarlanmış, tüm külçeleri rafine edebilen özel bir ocak. Malzemeleri ateşin ısısıyla eritip buzun gücüyle hızla soğutarak katılaştırır ve böylece rafine eder. Çalışması için yüksek seviyeli Ateş Yakma ve Soğutma iş uygunluğuna sahip Pal'lar gerekir."
   },
   "AncientCookingStove": {
     "localized_name": "Antik Medeniyet Mutfağı",
-    "description": "Mevcut tariflerden bilinmeyen yeni lezzetlere kadar her şeyi üretebilen antik medeniyet mutfağı. Isıyı ateşle depolar ve el işçiliğiyle her türlü yemeği tamamlar. İşletilmesi için üst düzey |Ateş Yakma| ve |El İşçiliği| yeteneğine sahip Pal'lar gereklidir."
+    "description": "Mevcut yemeklerden bilinmeyen yeni tariflere kadar her şeyi hazırlayabilen Antik Medeniyet mutfağı. Ateşle ısıyı depolayıp el işçiliğiyle tamamlayarak her türlü yemeği hazırlar. Çalışması için yüksek seviyeli Ateş Yakma ve El İşçiliği iş uygunluğuna sahip Pal'lar gerekir."
   },
   "AncientElectricGenerator": {
     "localized_name": "Antik Medeniyet Jeneratörü",
-    "description": "Kayıp kadim teknolojinin yeniden oluşturulmasıyla geliştirilmiş, son derece yüksek verimli bir jeneratör. Muazzam miktarda elektrik üretebilir, ancak çalışırken aşırı ısınma riski taşır. Kullanımı için yüksek seviyede elektrik üretimi uygunluğuna sahip Pal’ların yanı sıra, sulama uygunluğuna sahip Pal’lar da gereklidir."
+    "description": "Kayıp antik teknoloji kullanılarak yeniden oluşturulmuş, son derece verimli bir güç jeneratörü. Muazzam miktarda elektrik üretir ancak çalışırken aşırı ısınmaya yatkındır. Çalışması için yüksek seviyeli Elektrik Üretimi iş uygunluğuna sahip Pal'ların yanı sıra, Sulama iş uygunluğuna sahip Pal'lar da gerekir."
   },
   "AncientFarmBlock": {
     "localized_name": "Antik Medeniyet Yetiştiricisi",
-    "description": "Dünya Ağacı'nın gücüyle Palpagos Adası'ndaki her türlü bitkiyi yetiştirebilen antik medeniyet saksısı. Meyve bahçelerinden çok daha küçüktür ve iç mekana yerleştirilebilir, ancak yetiştirme süreci geleneksel yöntemle aynıdır. Çalışması için üst düzey |Tohum Ekme| ve |Sulama| yeteneğine sahip Pal'lar gerekir."
+    "description": "Dünya Ağacı'nın gücüyle Palpagos Adası'ndaki her türlü bitkiyi yetiştirebilen, Antik Medeniyet'e ait bir yetiştirme cihazı. Meyve Tarlası'na kıyasla çok daha küçüktür ve iç mekâna da yerleştirilebilir, ancak yetiştirme süreci eskisiyle aynıdır. Çalışması için yüksek seviyeli Ekim, Sulama ve Hasat iş uygunluğuna sahip Pal'lar gerekir."
   },
   "AncientHelmet": {
     "localized_name": "Kadim Miğfer",
-    "description": "Solrayt Külçesimateryalinden dövülmüş antik miğfer. Sonsuz zamanın ötesinden miras kalan bir bilgeliği barındırır ve takan kişiyi sarsılmaz bir şekilde korur. Savunma performansı, modern ekipmanların çok ötesindedir."
+    "description": "Soralite Külçesi materyalinden dövülmüş antik bir miğfer. Sonsuz zamanın ötesinden miras kalan bir bilgeliği barındırır ve takan kişiyi sarsılmaz bir şekilde korur. Savunma performansı, modern ekipmanların çok ötesindedir."
   },
   "AncientMultiProduct": {
     "localized_name": "Antik Medeniyet Madde Oluşturucusu",
-    "description": "Dünya Ağacı'nın gücünü kullanarak her türlü odun ve cevheri üretebilen antik medeniyet jeneratörü. İstediğiniz kaynağı seçip elde edebilirsiniz ancak madencilik verimliliği geleneksel tesislerden farklı değildir. Karmaşık yapısı nedeniyle buraya yalnızca 1 Pal atanabilir."
+    "description": "Dünya Ağacı'nın gücünü kullanarak her türlü kereste ve cevheri üretebilen, Antik Medeniyet'e ait bir üretim makinesi. Karmaşık yapısı nedeniyle yalnızca 1 Pal atanabilir."
   },
   "AncientRelicRecycler": {
     "localized_name": "Antik Medeniyet Kalıntı Dönüştürücüsü",
-    "description": "Kayıp bir medeniyetin teknolojisi devşirilerek yapılmış, antik bir madde dönüştürme cihazı. |Antik Medeniyet Kalıntıları|nda bırakılan teknolojiyi çözerek, onları yeni formlara yüceltir. Kalıntıları israf etmeden kullanmak için tasarlanmış, son derece özel bir tesistir."
+    "description": "Kayıp bir medeniyetin teknolojisi devşirilerek yapılmış, antik bir madde dönüştürme aygıtı. |Antik Medeniyet Kalıntıları|nda bırakılan teknolojiyi çözerek, onları yeni formlara yüceltir. Kalıntıları israf etmeden kullanmak için tasarlanmış, son derece özel bir tesistir."
   },
   "AncientWorkBench": {
     "localized_name": "Antik Medeniyet Tezgahı",
@@ -113,27 +113,27 @@
   },
   "Ancient_Houseset": {
     "localized_name": "Antik Medeniyet Yapı Seti",
-    "description": "Kadim uygarlık mimarisiyle üs inşa etmek için bir set. Temel, duvar, çatı ve merdiven gibi bir ev inşa etmek için gerekli olan şeylerin inşasını mümkün kılar."
+    "description": "Antik Medeniyet mimarisiyle üs kurmak için bir set. Temel, duvar, çatı ve merdiven gibi bir ev inşa etmek için gereken yapı parçalarını inşa etmene olanak tanır."
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Antik Medeniyet Pal Yatağı",
-    "description": "Yaşamı iyileştiren kadim bir kapsülün içine yumuşak kumaş serilerek yapılmış, en üst kalite Pal yatağı. Tüm Pal yatakları arasında özellikle yüksek AKL değeri yenileme oranına sahiptir ve yorgunluğu hızla giderir. Büyük Pal Yatağı ile aynı boyuttadır, böylece büyük boyutlu Pal'lar bile rahatça dinlenebilir."
+    "description": "Yaşamı iyileştiren antik bir kapsülün içine yumuşak kumaş serilerek yapılmış, Pal'lar için en üst düzey yatak. Tüm Pal yatakları arasında en yüksek iyileştirme kapasitesine sahiptir ve aynı zamanda AKL değerini de yeniler. Büyük Pal Yatağı ile aynı boyuttadır ve büyük boyutlu Pal'ların da rahatça dinlenmesini sağlar."
   },
   "Ancient_Spa": {
-    "localized_name": "Kadim Teknoloji Kaplıcası",
-    "description": "Palsium bileşenleri eritilmiş özel bir suyla dolu, kadim teknoloji ürünü bir kaplıca. Tüm kaplıcalar arasında en üst sınıf AKL değeri yenileme oranına sahiptir ve aynı zamanda sağlığı da yeniler. Boyutu geleneksel kaplıcalarla aynıdır; yaralı Pal'ları en üst seviyede iyileştirir."
+    "localized_name": "Antik Medeniyet Kaplıcası",
+    "description": "Paldiyum bileşenleri çözündürülmüş özel suyla dolu, Antik Teknoloji ürünü bir kaplıca. Tüm kaplıcalar arasında en üst sınıf Akıl Sağlığı Yenilenmesi oranına sahiptir ve aynı zamanda sağlığı da yeniler. Boyutu geleneksel kaplıcalarla aynıdır; yaralı Pal'ları en üst seviyede iyileştirir."
   },
   "Arrow": {
     "localized_name": "Ok",
-    "description": "Yay ile fırlatılmak üzere kullanılan bir Ok. İlkel Tezgâh kullanılarak üretilebilir."
+    "description": "Yayla fırlatmak için kullanılan bir Ok. İlkel Tezgâh kullanılarak üretilebilir."
   },
   "Arrow_Fire": {
     "localized_name": "Ateş Oku",
-    "description": "Yay ile fırlatılmak üzere kullanılan bir Ateş Oku. İsabet ettiği hedefe <img id=|ElemIcon_Fire|/><uiCommon id=|COMMON_ELEMENT_NAME_Fire| style=|Elem_Fire|/> hasar verir. İlkel Tezgâh kullanılarak üretilebilir."
+    "description": "Yayla fırlatmak için kullanılan bir Ateş Oku. İsabet ettiği hedefe <img id=|ElemIcon_Fire|/><uiCommon id=|COMMON_ELEMENT_NAME_Fire| style=|Elem_Fire|/> hasarı verir. İlkel Tezgâh kullanılarak üretilebilir."
   },
   "Arrow_Poison": {
     "localized_name": "Zehirli Ok",
-    "description": "Yay ile fırlatılmak üzere kullanılan bir Zehirli Ok. İsabet ettiği hedefe <uiCommon id=|ADDITIONAL_EFFECT_Poison| style=|Effect_Poison|/>hasar verir. İlkel Tezgâh kullanılarak üretilebilir."
+    "description": "Yayla fırlatmak için kullanılan bir Zehirli Ok. İsabet ettiği hedefe <uiCommon id=|ADDITIONAL_EFFECT_Poison| style=|Effect_Poison|/> verir. İlkel Tezgâh kullanılarak üretilebilir."
   },
   "AssaultRifleBullet": {
     "localized_name": "Taarruz Tüfeği Mermisi",
@@ -161,23 +161,23 @@
   },
   "BaseCampBattleDirector": {
     "localized_name": "Alarm Zili",
-    "description": "Üsteki Pal'ları alarm durumuna sokan bir zil. Pal davranışını istediğin zaman ister işgalci düşmanlara saldırmak olarak ister tamamen işe odaklanmak olarak belirleyebilirsin."
+    "description": "Üsteki Pal'ların alarm durumunu değiştiren bir zil. İstediğin zaman Pal'ları işgalci düşmanlara karşı koyacak duruma veya tamamen işe odaklanacak duruma geçirebilirsin."
   },
   "BaseCampItemDispenser": {
     "localized_name": "Eşya Geri Alma Makinesi",
-    "description": "Üsteki tüm sandıklarda bulunan eşyalara özgürce erişmeni sağlayan bir cihaz."
+    "description": "Üsteki tüm sandıklarda bulunan eşyalara özgürce erişmeni sağlayan bir aygıt."
   },
   "BaseCampWorkHard": {
-    "localized_name": "İzleme Kürsüsü",
+    "localized_name": "Gözetleme Kulesi",
     "description": "Pal'larına bir üsteki çeşitli işlerde çalışmalarını emret. Belirli türlerden işlere izin verebilir veya bazı işleri yasaklayabilirsin."
   },
   "BaseCampWorkHard02": {
-    "localized_name": "Yüksek Kaliteli Gözlem Kulesi",
-    "description": "Malzemeleri ve yapısı gözden geçirilerek daha rafine hale getirilmiş bir gözlem kulesi. Geleneksel iş emirleri verilebildiği gibi, üsteki Pal'ların AKL değerlerinin düşmesini de zorlaştırır. Çalışma ortamı biraz iyileştiği için Pal'lar daha az memnuniyetsizlik duyacaktır."
+    "localized_name": "Yüksek Kaliteli Gözetleme Kulesi",
+    "description": "Malzemeler ve yapısı gözden geçirilerek daha rafine hale getirilmiş bir gözetleme kulesi. İş Tercihlerini Ayarla komutları verilebildiği gibi, üsteki Pal'ların Akıl Sağlığı değerlerinin düşmesini de zorlaştırır. Çalışma ortamı biraz iyileştiği için Pal'lar daha az memnuniyetsizlik duyacaktır."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Antik Medeniyet Gözetleme Kulesi",
-    "description": "Kırmızı Paldium yerleştirilmiş, antik teknolojiye dayalı bir gözlem kulesi. Hologram arayüzü ile tüm üsse talimatlar verirken, Palların Akıl Sağlığı (SAN) değerinin düşmesini engeller. Özel bir dalga boyu üssü çevreleyerek, zorlu çalışma koşullarında bile Palların zihnini sakin tutar."
+    "description": "Kırmızı Paldiyum yerleştirilmiş, Antik Teknoloji ürünü bir gözetleme kulesi. Hologram arayüzü ile tüm üsse talimatlar verirken, Pal'ların Akıl Sağlığı değerinin düşmesini engeller. Özel bir dalga boyu üssü çevreleyerek, zorlu çalışma koşullarında bile Pal'ların zihnini sakin tutar."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Palbox Kontrol Terminali",
@@ -185,7 +185,7 @@
   },
   "Bat3": {
     "localized_name": "Metal Beyzbol Sopası",
-    "description": "Yakın dövüşte de kullanılabilirMetal Beyzbol Sopası. Hoşuna gitmeyen rakipleri bununla acımasızca döverek etkisiz hâle getirirsin."
+    "description": "Yakın dövüşte de kullanılabilen bir Metal Beyzbol Sopası. Hoşuna gitmeyen rakipleri bununla evire çevire döv."
   },
   "Battle_Armor_Grade_01_Cloth": {
     "localized_name": "Kumaş Kıyafet",
@@ -265,7 +265,7 @@
   },
   "Battle_Cloth": {
     "localized_name": "Kumaş",
-    "description": "Yün dokunarak elde edilmiş bir Kumaş. Zırh üretmek için gereklidir. İlkel Tezgâh kullanılarak üretilebilir."
+    "description": "Yün dokunarak elde edilen Kumaş. Zırh üretmek için gereklidir. İlkel Tezgâh kullanılarak üretilebilir."
   },
   "Battle_Defense_BowGun": {
     "localized_name": "Sabitlenmiş Arbalet",
@@ -429,11 +429,11 @@
   },
   "BeamLauncher": {
     "localized_name": "Işın Fırlatıcı",
-    "description": "Yüksek yoğunluklu ışın fırlatarak geniş bir alanda patlamaya neden olan bir fırlatıcı. [ Seri atış yaparken aşırı ısınmaya dikkat edilmelidir."
+    "description": "Yüksek yoğunluklu bir ışın ateşleyerek geniş bir alanda patlamaya neden olan bir lançerdir. Seri atış sırasında aşırı ısınmaya dikkat edilmelidir."
   },
   "BeamLauncherBullet": {
     "localized_name": "Işın Fırlatıcı Mermisi",
-    "description": "Işın Fırlatıcı ile kullanılan mühimmat. Antik Medeniyet Tezgahı kullanılarak üretilebilir."
+    "description": "Işın Fırlatıcı için kullanılan mühimmat. Antik Medeniyet Tezgahı ile üretilebilir."
   },
   "BeamSword": {
     "localized_name": "Enerji Kılıcı",
@@ -441,15 +441,19 @@
   },
   "BelieverFlagSet": {
     "localized_name": "Hür Pal İttifakı Flama Seti",
-    "description": "Hür Pal İttifakı Örgüt Bayrağıile Hür Pal İttifakı Dikey Flamasıseti. Hür Pal İttifakını alt ettiğinin kanıtıdır."
+    "description": "Hür Pal İttifakı Örgüt Bayrağı ile Hür Pal İttifakı Dikey Flaması seti. Hür Pal İttifakını alt ettiğinin kanıtıdır."
   },
   "Bio_Battery": {
     "localized_name": "Biyobatteri",
-    "description": "Biyoenerjiyi elektrik enerjisi olarak depolayan bir cihaz. Yüksek enerji yoğunluğu gerektiren ekipmanlarda kullanılır. Üretim Montaj Hattı II kullanılarak üretilebilir."
+    "description": "Biyoenerjiyi elektrik enerjisi olarak depolayan bir aygıt. Yüksek enerji yoğunluğu gerektiren ekipmanlarda kullanılır. Üretim Montaj Hattı II kullanılarak üretilebilir."
   },
   "Bio_Coolant": {
     "localized_name": "Kriyojenik Soğutucu",
     "description": "Pal kaynaklı özel bileşenlerden yararlanan yüksek verimli bir soğutucu. Yüksek çıkışlı cihazların sıcaklık kontrolünde kullanılır. Üretim Montaj Hattı kullanılarak üretilebilir."
+  },
+  "BlackCentaurStatue": {
+    "localized_name": "Necromus Heykeli",
+    "description": "Dekoratif Necromus Heykeli."
   },
   "BlastFurnace4": {
     "localized_name": "Devasa Ocak",
@@ -461,7 +465,7 @@
   },
   "BronzeSword": {
     "localized_name": "İlkel Kılıç",
-    "description": "Yakın menzilli dövüşler için. Yüzü son keskindir! Bir kalemden keskin olduğu açık.Üretmek için gerekir."
+    "description": "Yakın dövüş için bir kılıç. Keskinliği hafife alınacak gibi değil! Düşmana yaklaşmak gerektiği için tehlikelerle doludur."
   },
   "BuildableGoddessStatue": {
     "localized_name": "Güç Heykeli",
@@ -469,19 +473,19 @@
   },
   "Cake02": {
     "localized_name": "Mantar Keki",
-    "description": "Üretim Çiftliğisandığına yerleştirildiğinde, bunu yiyerek güç kazanan Pal’ler yumurta üretir. Doğacak Pal’lerin yeteneklerinin biraz daha gelişmiş olma ihtimali artar."
+    "description": "Üretim Çiftliği sandığına konulduğunda, bunu yiyerek canlılık kazanan Pal'lar yumurta üretir. Doğacak Pal'ların potansiyeli biraz daha kolay gelişir."
   },
   "Cake03": {
     "localized_name": "Sebzeli Kek",
-    "description": "Üretim Çiftliğisandığına yerleştirildiğinde, bunu yiyerek güç kazanan Pal’ler yumurta üretir. Aynı anda 2 yumurta bırakır."
+    "description": "Üretim Çiftliği sandığına konulduğunda, bunu yiyerek canlılık kazanan Pal'lar yumurta üretir. Tek seferde 2 yumurta üretir."
   },
   "Cake04": {
     "localized_name": "Lüks Sebze Pastası",
-    "description": "Üretim Çiftliğisandığına yerleştirildiğinde, bunu yiyerek güç kazanan Pal’ler yumurta üretir. Mutasyonların meydana gelme olasılığı artar ve yeteneklerin gelişimi daha kolay hâle gelir."
+    "description": "Üretim Çiftliği sandığına konulduğunda, bunu yiyerek canlılık kazanan Pal'lar yumurta üretir. Mutasyon oluşma ihtimalini artırır ve potansiyelin daha kolay gelişmesini sağlar."
   },
   "Cake05": {
     "localized_name": "Özel Kek",
-    "description": "Üretim Çiftliği sandığına konulduğunda, bunu yiyen Pal canlılık kazanarak yumurta üretir. Ayrıca ebeveynlerinden pasif becerileri miras alma olasılığı artar."
+    "description": "Üretim Çiftliği sandığına konulduğunda, bunu yiyen Pal canlılık kazanarak yumurta üretir. Ebeveynlerinden daha fazla pasif beceri miras alma ihtimalini artırır."
   },
   "CarbonFiber": {
     "localized_name": "Karbon Fiber",
@@ -497,7 +501,7 @@
   },
   "Cement": {
     "localized_name": "Çimento",
-    "description": "Yapılar ve çok daha fazlasının yapımında kullanılan Çimento. Bir Yüksek Kaliteli Çalışma Tezgâhı ile üretilir."
+    "description": "Çimento, yapıların inşasında kullanılan bir malzemedir. Yüksek Kaliteli Çalışma Tezgâhı ile üretilebilir."
   },
   "ChargeLaserRifle": {
     "localized_name": "Şarjlı Tüfek",
@@ -509,7 +513,7 @@
   },
   "Clinic": {
     "localized_name": "Muayenehane",
-    "description": "Üste çalışan Palların sağlığını yönetmek için temel tıbbi tesis. İlaç yapımında uzman bir Pal görevlendirilerek, SAN değerindeki düşüş yavaşlatılabilir, hastalık ve yaralanma riski azaltılabilir. ağlayabildiği hijyenik ortamın belli bir sınırı olsa da, oyunun başlarında üs yönetimindeki hijyen kontrolünün temel taşıdır."
+    "description": "Üste çalışan Palların sağlığını yönetmek için temel tıbbi tesis. İlaç yapımında uzman bir Pal görevlendirilerek, AKL değerindeki düşüş yavaşlatılabilir, hastalık ve yaralanma riski azaltılabilir. ağlayabildiği hijyenik ortamın belli bir sınırı olsa da, oyunun başlarında üs yönetimindeki hijyen kontrolünün temel taşıdır."
   },
   "Cloth2": {
     "localized_name": "Yüksek Kaliteli Kumaş",
@@ -517,7 +521,7 @@
   },
   "CompositeDesk": {
     "localized_name": "Çizim Masası",
-    "description": "Birden fazla şemayı birleştirerek daha gelişmiş şemalar oluşturmanı sağlayan bir tesis."
+    "description": "Birden fazla şemayı birleştirerek daha gelişmiş şemalar oluşturmayı sağlayan bir tesis inşa edilebilir hale gelir. Ayrıca, dekorasyon amaçlı şemalar da inşa edilebilir hale gelir."
   },
   "Computer": {
     "localized_name": "Bilgisayar",
@@ -529,7 +533,7 @@
   },
   "CoolerBox": {
     "localized_name": "Soğutucu Kutu",
-    "description": "Küçük yiyecek kasası. İçinde saklanan yiyeceklerin bozulmasını engellemek için bir Buz Pal'ı ata."
+    "description": "Küçük bir yiyecek deposu. Bir Buz Pal'ı atandığında, içindeki yiyecekler daha zor bozulur."
   },
   "CoolerPalFoodBox": {
     "localized_name": "Soğuk Yiyecek Kutusu",
@@ -541,11 +545,11 @@
   },
   "Crusher": {
     "localized_name": "Öğütücü",
-    "description": "Diğer malzemelerle takas etmek için Taş ve Odun öğüten bir tesis. Su türbinin dönmesi için Sulama iş uygunluğuna sahip bir Pal gerekir."
+    "description": "Taş ve Odun öğüterek başka malzemelere dönüştürebilen bir tesis. Su çarkını döndürmek için Sulama iş uygunluğuna sahip bir Pal gerekir."
   },
   "CrystalPit": {
     "localized_name": "Hexoquartz Madeni",
-    "description": "Heksolit Kuvarsı üretmek için bir tesis. Heksolit Kuvarsı kazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal’lere bırakın."
+    "description": "Heksolit Kuvarsı üretmek için bir tesis. Heksolit Kuvarsı kazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal'lara bırakın."
   },
   "DamagedScarecrow": {
     "localized_name": "Antrenman Mankeni",
@@ -569,7 +573,7 @@
   },
   "DefenseWall_Metal": {
     "localized_name": "Metal Savunma Duvarı",
-    "description": "Düşman müdahalesini engellemek için yapılmış devasa savunma duvarı. Metalden yapılmıştır, son derece sağlamdır."
+    "description": "Dış düşmanların içeri girmesini engellemek için yapılmış devasa bir savunma duvarı. Metalden yapıldığı için son derece sağlamdır."
   },
   "DefenseWall_Wood": {
     "localized_name": "Tahta Savunma Duvarı",
@@ -585,11 +589,15 @@
   },
   "DisplayCharacter": {
     "localized_name": "Sergileme Kafesi",
-    "description": "Yakaladığın Pal'ları izlemek için bir yapı. İçindeki Pal'lar savaşa veya üretime katılamaz ancak karınları da acıkmaz."
+    "description": "Yakaladığın Pal'ları izlemek için bir yapı. İçindeki Pal'lar savaşa veya üretime katılamaz, ancak karınları da acıkmaz."
   },
   "DroneLauncher": {
     "localized_name": "Dron Fırlatıcı",
-    "description": "Otonom saldırı gerçekleştiren dronlar fırlatan bir fırlatıcı. Aynı anda 8 birime kadar konuşlandırılabilir ve sürekli baskı ateşi sağlar."
+    "description": "Otonom saldırı gerçekleştiren dronlar fırlatan bir fırlatıcı. Aynı anda 9 birime kadar konuşlandırılabilir ve sürekli baskı ateşi sağlar."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Büyük Kartal Heykeli Maketi",
+    "description": "Dekoratif Büyük Kartal Heykeli Maketi. Hızlı seyahat için kullanılamaz."
   },
   "ElecBaton": {
     "localized_name": "Elektroşok Sopası",
@@ -597,7 +605,7 @@
   },
   "ElectricArcAssaultRifle": {
     "localized_name": "Plazma Tüfeği",
-    "description": "Merminin çarptığı noktadan elektrik yayan ve birden fazla düşmana zincirleme hasar veren tüfek."
+    "description": "İsabet noktasından yayılan elektriğin birden fazla düşmana zincirleme şekilde ulaştığı bir tüfek."
   },
   "ElectricArcAssaultRifleBullet": {
     "localized_name": "Plazma Tüfeği Mermisi",
@@ -609,7 +617,7 @@
   },
   "ElectricGenerator_Large": {
     "localized_name": "Büyük Güç Jeneratörü",
-    "description": "Elektrik Pal'larıyla çalışan bir güç jeneratörü. Daha büyüktür ve güç üretimi verimliliği artmıştır."
+    "description": "Elektrik tipi Pal'ların ürettiği elektriği depolayan bir tesis. Büyütülmüş ve enerji depolama verimliliği artırılmıştır."
   },
   "ElectricHeater": {
     "localized_name": "Elektrikli Isıtıcı",
@@ -639,13 +647,17 @@
     "localized_name": "Pal Seferi İstasyonu",
     "description": "Pal'ların zindan gibi yerlere seferlere gönderilmesine olanak tanıyan bir tesis. Gönderilen Pal'lar dövüşlere girer ve eşyalar toplar, ardından kaynakları üsse getirir."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Işınlamalı Pal Seferi İstasyonu",
+    "description": "Pal'ları zindan gibi yerlere keşif görevlerine göndermeyi sağlayan bir tesis. Antik Medeniyet'e ait ışınlanma aygıtı kullanılarak küçültülmesi başarıldı ve elde edilen ödül miktarı da artırıldı."
+  },
   "Factory_Hard_04": {
     "localized_name": "Gelişmiş medeniyetin iş fabrikası",
-    "description": "Eşya ve teçhizat üretmek için bir Montaj Hattı. Gelişmiş makinelerin takviyesiyle yüksek hızda küre üretimi mümkün hâle gelmiştir. Ellerini kullanabilen Pal'lar olmadan çalışmaz."
+    "description": "Eşya ve teçhizat üretmek için bir fabrika. Gelişmiş makineler sayesinde eşyalar ve teçhizat daha hızlı üretilebilir. Ellerini kullanabilen Pal'lar gerektirir."
   },
   "Factory_Money": {
     "localized_name": "Altın Para Montaj Hattı",
-    "description": "Altın Para üreten bir fabrika. Zihne yük bindiği için çalışanların SAN değeri (Akıl Sağlığı) düşer. El işçiliği yapabilen bir Pal gereklidir. Bunu inşa ederseniz, Asayiş Güçleri'nin sert baskınlarına maruz kalabilirsiniz, bu yüzden dikkatli olun."
+    "description": "Altın Para üreten bir fabrika. Zihne yük bindiği için çalışanların AKL değeri düşer. El işçiliği yapabilen bir Pal gereklidir. Bunu inşa ederseniz, Asayiş Güçleri'nin sert baskınlarına maruz kalabilirsiniz, bu yüzden dikkatli olun."
   },
   "Farm_SkillFruits": {
     "localized_name": "Yetenek Meyvesi Bahçesi",
@@ -653,15 +665,15 @@
   },
   "FireCultFlagSet": {
     "localized_name": "Ölümsüz Ateş Kardeşliği Flama Seti",
-    "description": "Ölümsüz Ateş Kardeşliği Örgüt Bayrağıile Ölümsüz Ateş Kardeşliği Dikey Flamasıseti. Ölümsüz Ateş Kardeşliğini alt ettiğinin kanıtıdır."
+    "description": "Ölümsüz Ateş Kardeşliği Örgüt Bayrağı ile Ölümsüz Ateş Kardeşliği Dikey Flaması seti. Ölümsüz Ateş Kardeşliğini alt ettiğinin kanıtıdır."
   },
   "FishingBait_2": {
     "localized_name": "Kaliteli Balık Yemi",
-    "description": "Pal’ları çeken balık yemi. Geliştirildi, böylece Pal’ların yeme daha kolay kapılması sağlandı."
+    "description": "Pal’ları çeken balık yemi. Geliştirildi, böylece Pal’lar yeme daha kolay kapılır. Balıkçılıkla elde edilen eşyaların miktarını çok az artırır."
   },
   "FishingBait_3": {
     "localized_name": "Lüks Balık Yemi",
-    "description": "Pal’ları çeken balık yemi. Geliştirildi, mini oyun sırasında çubuğun boyutu biraz büyüdü."
+    "description": "Pal’ları çeken balık yemi. Geliştirildi, böylece mini oyun sırasındaki çubuk biraz büyüdü. Balıkçılıkla elde edilen eşyaların miktarı biraz artar."
   },
   "FishingBait_3_A": {
     "localized_name": "Çekici Balık Yemi",
@@ -677,11 +689,11 @@
   },
   "FishingRod_02_1": {
     "localized_name": "Orta Seviye Olta (Cattiva)",
-    "description": "Pal yakalayabilen bir olta. Yanında yem bulundurarak balık gölgelerinin olduğu su kenarlarında kullanıldığında balık tutmak mümkündür. Daha da geliştirilmiş performansı sayesinde Pal yakalamak biraz daha kolaylaşmıştır."
+    "description": "Pal yakalamaya yarayan bir olta. Yemle birlikte, suyun içinde balık silüetlerinin görüldüğü yerlerde kullanılarak Pal yakalanabilir. Geliştirilmiş performansı sayesinde Pal yakalamak biraz daha kolaydır."
   },
   "FishingRod_03_1": {
     "localized_name": "İleri Seviye Olta (Pengullet)",
-    "description": "Pal yakalayabilen bir olta. Yanında yem bulundurarak balık gölgelerinin olduğu su kenarlarında kullanıldığında balık tutmak mümkündür. Daha da geliştirilmiş performansı sayesinde Pal yakalamak biraz daha kolaylaşmıştır."
+    "description": "Pal yakalamaya yarayan bir olta. Yemle birlikte, suyun içinde balık silüetlerinin görüldüğü yerlerde kullanılarak Pal yakalanabilir. Geliştirilmiş performansı sayesinde Pal yakalamak çok daha kolaydır."
   },
   "FishingSet1": {
     "localized_name": "Başlangıç Seviyesi Olta Takımı",
@@ -693,7 +705,7 @@
   },
   "FlourMill": {
     "localized_name": "Değirmen",
-    "description": "Un üretmek için Buğday öğüten bir tesis. Su türbinin dönmesi için Sulama iş uygunluğuna sahip bir Pal gerekir."
+    "description": "Un üretmek için Buğday öğüten bir tesis. Su çarkını döndürmek için Sulama iş uygunluğuna sahip bir Pal gerekir."
   },
   "FlowerBed": {
     "localized_name": "Çiçek Tarhı",
@@ -716,8 +728,8 @@
     "description": "Orta menzilli çatışmalar için uygun bir Ejderha Bombası. Fırlatıldıktan birkaç saniye sonra patlayarak düşmanlara Ejderha hasarı verir."
   },
   "FragGrenade_Elec": {
-    "localized_name": "Şok Bombası",
-    "description": "Orta menzilli çatışmalar için uygun bir Şok Bombası. Fırlatıldıktan birkaç saniye sonra patlayarak patlama menzilindeki her şeye elektrik verir."
+    "localized_name": "Elektrik Bombası",
+    "description": "Orta menzilli çatışmalar için uygun bir Elektrik Bombası. Fırlatıldıktan birkaç saniye sonra patlayarak patlama menzilindeki her şeye elektrik verir."
   },
   "FragGrenade_Fire": {
     "localized_name": "Yangın Bombası",
@@ -875,12 +887,24 @@
     "localized_name": "Japon Tarzı Mobilya Seti",
     "description": "Japon tarzı dekoratif mobilya seti. Üssünü geleneksel bir Japon evine dönüştür."
   },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "Maket Yumurta Seti",
+    "description": "Pal yumurtası şeklinde tasarlanmış maketlerden oluşan bir set."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "Terraria Dekorasyon Seti",
+    "description": "[Terraria İş Birliği] Dekorasyon amaçlı mobilya seti. Maket bitkiler, tablolar ve heykeller inşa edilebilir hale gelir."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "Harabe Şehri Aydınlatma Seti",
+    "description": "Harabe Şehri aydınlatma seti. Işıklandırmanın çalışması için elektrik gerekir."
+  },
   "FurnitureTree_Bamboo": {
     "localized_name": "Model Bambu Seti",
     "description": "Dekoratif model bambu seti. Ağaçları yerleştirerek bambu ormanı tarzında bir üs inşa et. Bu yapıdan malzeme elde edilemez."
   },
   "FurnitureTree_Cherry": {
-    "localized_name": "Model Tropikal Ağaç Seti",
+    "localized_name": "Model Sakura Seti",
     "description": "Dekoratif model kiraz çiçeği seti. Ağaçları yerleştirerek Sakurajima tarzı bir üs inşa et. Bu yapıdan malzeme elde edilemez."
   },
   "FurnitureTree_Desert": {
@@ -900,16 +924,16 @@
     "description": "Dekoratif model karlı ağaç seti. Ağaçları yerleştirerek karlı dağ tarzında bir üs inşa et. Bu yapıdan malzeme elde edilemez."
   },
   "FurnitureTree_Tropical": {
-    "localized_name": "Model Karlı Ağaç Seti",
+    "localized_name": "Model Tropikal Ağaç Seti",
     "description": "Dekoratif model tropikal ağaç seti. Ağaçları yerleştirerek tropikal tarzda bir üs inşa et. Bu yapıdan malzeme elde edilemez."
   },
   "FurnitureTree_Yellow": {
-    "localized_name": "Model Sakura Seti",
+    "localized_name": "Model Sararan Ağaç Seti",
     "description": "Dekoratif model sarı yapraklı ağaç seti. Ağaçları yerleştirerek doğa temalı bir üs inşa et. Bu yapıdan malzeme elde edilemez."
   },
   "GasMask": {
     "localized_name": "Aşındırıcı Sis Maskesi",
-    "description": "Özel bir filtreleme cihazına sahip maske. Zehirli sis kaynaklı hasarı etkisiz hale getirir."
+    "description": "Özel bir filtreleme aygıtına sahip maske. Aşındırıcı sisten kaynaklanan hasarı etkisiz hâle getirir."
   },
   "GatlingBullet": {
     "localized_name": "Gatling Tüfeği Mermisi",
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "Global Pal Kutusu",
     "description": "Pal'ların genetik verilerini depolayan ve bu veriyi kullanarak onları yeniden inşa etmene olanak tanıyan bir araç. Depolanan genetik veriler başka dünyalara da taşınabilir."
+  },
+  "GoldBars": {
+    "localized_name": "Sahte Altın Külçe",
+    "description": "Dekoratif Altın Külçe. Sahte olduğu için maddi bir değeri yoktur."
   },
   "GrapplingGun": {
     "localized_name": "Halat Tabancası",
@@ -976,12 +1004,12 @@
     "description": "Seni en yakın üsse aktarır. Zindanlarda veya diğer benzer konumlarda kullanılamaz."
   },
   "HugeKitchen": {
-    "localized_name": "Büyük Ölçekli Taş Fırın",
+    "localized_name": "Büyük Mutfak",
     "description": "Yemek pişirmek için gereklidir. Daha büyük olduğu için birden fazla Pal birlikte çalışarak yemek yapabilir. Ateş yakmak için bir Ateş Pal'ı gerekir."
   },
   "HunterFlagSet": {
     "localized_name": "Kaçak Avcılar Çetesi Flama Seti",
-    "description": "Kaçak Avcılar Çetesi Örgüt Bayrağıile Kaçak Avcılar Çetesi Dikey Flamasıseti. Kaçak Avcılar Çetesini alt ettiğinin kanıtıdır."
+    "description": "Kaçak Avcılar Çetesi Örgüt Bayrağı ile Kaçak Avcılar Çetesi Dikey Flaması seti. Kaçak Avcılar Çetesini alt ettiğinin kanıtıdır."
   },
   "IceCrusher": {
     "localized_name": "Soğutmalı Öğütücü",
@@ -990,6 +1018,10 @@
   "IceHorseStatue": {
     "localized_name": "Buzul Heykeli",
     "description": "Dekoratif Buzul Heykeli"
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Frostallion Noct Heykeli",
+    "description": "Dekoratif Frostallion Noct Heykeli."
   },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "Güç Jeneratörü",
@@ -1013,7 +1045,7 @@
   },
   "Infra_MachineParts": {
     "localized_name": "Çivi",
-    "description": "Çeşitli tesisler inşa etmek için gereklidir. İlkel Tezgâh ile yapılabilir."
+    "description": "Çeşitli tesislerin yapımı için gerekli bir parçadır. İlkel Tezgâh ile üretilebilir."
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "Saman Pal Yatağı",
@@ -1050,6 +1082,10 @@
   "Katana": {
     "localized_name": "Katana",
     "description": "Yakın menzilli çatışmalar için Katana. Jilet kadar keskin bir isabetlilikle, hedefini tek darbede ikiye ayırır."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Panthalus Heykeli",
+    "description": "Dekoratif Panthalus Heykeli."
   },
   "Lab": {
     "localized_name": "Pal İş Gücü Araştırma Laboratuvarı",
@@ -1089,15 +1125,15 @@
   },
   "LaserMiningTool": {
     "localized_name": "Çoklu Plazma Kesici",
-    "description": "Plazma enerjisini odaklayıp yansıtabilen taşınabilir bir plazma kesici. Maden kazmaktan ağaç kesmeye kadar geniş bir kullanım alanına sahiptir."
+    "description": "Plazma enerjisini odaklayıp yayabilen taşınabilir bir plazma kesici. Cevher kazmaktan ağaç kesmeye kadar geniş bir kullanım alanına sahiptir. Yüksek enerji çıkışı sayesinde özel cevherleri de çıkarabilir."
   },
   "LauncherBullet": {
     "localized_name": "Roket Mermisi",
     "description": "Roketatar gibi silahlarda kullanılan mühimmat. Silah Montaj Hattı II da üretilebilir."
   },
   "Launcher_Meteor": {
-    "localized_name": "Meteoratar",
-    "description": "Göktaşından işlenerek yapılmış sıra dışı bir silah. Hedefe ulaştığında tıpkı bir göktaşı gibi patlayarak büyük bir patlama yaratır. Silah Montaj Hattı kullanılarak üretilebilir."
+    "localized_name": "Meteoratar Seti",
+    "description": "Meteoratar ve Meteorit Mermisi seti. Çarptığı yerde meteor gibi bir patlamaya neden olur. |Silah Montaj Hattı| ile üretilir."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "Eğreti Taarruz Tüfeği",
@@ -1119,13 +1155,17 @@
     "localized_name": "Koralum Külçesi",
     "description": "Deniz tabanında saklı Koralum Cevheri alaşımı. Enerjiye karşı dayanımı yüksek olup silah gibi eşyaların malzemesi olarak kullanılır. Devasa Ocak kullanılarak işlenebilir."
   },
+  "ManganesePit_2": {
+    "localized_name": "Koralum Madeni",
+    "description": "Koralum Cevheri üretmek için kullanılan bir tesis. Koralum Cevheri çıkarmak zorlu ve güç gerektiren bir iştir. Bu işi madencilikte uzmanlaşmış bir Pal'a bırak."
+  },
   "ManualElectricGenerator": {
     "localized_name": "İnsan Enerjili Jeneratör",
     "description": "Dönüş hareketlerinden elektrik enerjisi üreten bir tesis. Verimliliği düşüktür ve burada çalışan Pal'ların AKL değerinde düşüş görülür fakat bu Pal'lar aynı zamanda deneyim puanı kazanırlar."
   },
   "MeatCutterKnife": {
     "localized_name": "Satır",
-    "description": "Pal'ları parçalamak için bir bıçak. Kuşanıldığında Okşa komutu Parçala hâline gelir. Parçalanan Pal'lar sonsuza dek ortadan kalkar."
+    "description": "Yanına çağırdığın Pal'ları parçalamak için kullanılan bir bıçak. Kuşanıldığında Okşa komutu Parçala olarak değişir. Parçalanan Pal'lar bir daha geri dönmez."
   },
   "MedicalPalBed_04": {
     "localized_name": "Büyük Pal Yatağı",
@@ -1165,15 +1205,15 @@
   },
   "MultiElectricHatchingPalEgg": {
     "localized_name": "Büyük Ölçekli Elektrikli Kuluçka Makinesi",
-    "description": "Pal yumurtalarını kuluçkaya sokan bir cihaz. Güç kaynağı gereklidir ancak birden fazla yumurtanın en uygun sıcaklıkta aynı anda kuluçkaya girmesini sağlar."
+    "description": "Pal yumurtalarını kuluçkaya sokan bir aygıt. Güç kaynağı gereklidir ancak birden fazla yumurtanın en uygun sıcaklıkta aynı anda kuluçkaya girmesini sağlar."
   },
   "MultiElectricHatchingPalEggWithBreed": {
     "localized_name": "Antik Medeniyet Birleştiricisi",
-    "description": "Elektronik camla kaplı, antik medeniyete ait gelişmiş bir çiftleştirme tesisi. Yumurta üretiminden kuluçkaya kadar her şeyi tam otomatik ve hızlı bir şekilde yapar; ayrıca nadir becerilerin kalıtım oranını artırır. Pallar hologram kontrolüyle yönetildiği için geniş bir çiftlik alanına ihtiyaç duymaz."
+    "description": "Elektronik camla kaplı, Antik Medeniyet'e ait gelişmiş bir çiftleştirme tesisi. Yumurta üretiminden kuluçkaya kadar her şeyi tam otomatik ve hızlı bir şekilde yapar; ayrıca nadir becerilerin kalıtım oranını artırır. Pal'lar hologram kontrolüyle yönetildiği için geniş bir çiftlik alanına ihtiyaç duymaz."
   },
   "MultiHatchingPalEgg": {
     "localized_name": "Büyük Yumurta Kuluçka Makinesi",
-    "description": "Pal yumurtalarını çatlatmak için kullanılan cihaz. Otomatik olarak uygun sıcaklığa gelir ve birden fazla yumurtayı aynı anda çatlatabilir."
+    "description": "Pal yumurtalarını çatlatmak için kullanılan aygıt. Otomatik olarak uygun sıcaklığa gelir ve birden fazla yumurtayı aynı anda çatlatabilir."
   },
   "Musket": {
     "localized_name": "Misket Tüfeği",
@@ -1181,15 +1221,15 @@
   },
   "NinjaFlagSet": {
     "localized_name": "Ay Goncası Flama Seti",
-    "description": "Ay Goncası Örgüt Bayrağıile Ay Goncası Dikey Flamasıseti. Ay Goncasını alt ettiğinin kanıtıdır."
+    "description": "Ay Goncası Örgüt Bayrağı ile Ay Goncası Dikey Flaması seti. Ay Goncasını alt ettiğinin kanıtıdır."
   },
   "OctaviaSet01": {
     "localized_name": "ULTRAKILL İş Birliği Seti 1",
-    "description": "[ULTRAKILL İş Birliği] V1 Zırhıve Nişancı Tabancasıseti."
+    "description": "[ULTRAKILL İş Birliği] V1 Zırhı ve Nişancı Tabancası seti."
   },
   "OctaviaSet02": {
     "localized_name": "ULTRAKILL İş Birliği Seti 2",
-    "description": "[ULTRAKILL İş Birliği] V2 Zırhıve Çekirdek Atan Pompalı Tüfekseti."
+    "description": "[ULTRAKILL İş Birliği] V2 Zırhı ve Çekirdek Atan Pompalı Tüfek seti."
   },
   "OilPump": {
     "localized_name": "Ham Petrol Çıkarıcı",
@@ -1197,7 +1237,7 @@
   },
   "OilPump02": {
     "localized_name": "Ham Petrol Çıkarıcı - Yüksek Basınçlı Model",
-    "description": "Yer altının derinliklerinden Ham Petrol pompalayıp çıkaran bir cihaz. Petrol sahası olmayan yerlerde bile Ham Petrol'ü üretebilir, ancak yalnızca üzerinde yapı bulunmayan zemine yerleştirilebilir. Ham Petrol Çıkarıcı'den çok daha fazla elektrik gücü gerektirir."
+    "description": "Yer altının derinliklerinden Ham Petrol pompalayıp çıkaran bir aygıt. Petrol sahası olmayan yerlerde bile Ham Petrol'ü üretebilir, ancak yalnızca üzerinde yapı bulunmayan zemine yerleştirilebilir. Ham Petrol Çıkarıcı'dan çok daha fazla elektrik gücü gerektirir."
   },
   "OlympicCauldron": {
     "localized_name": "Ateş Kazanı",
@@ -1205,7 +1245,7 @@
   },
   "OperatingTable": {
     "localized_name": "Pal Ameliyat Masası",
-    "description": "Pal üzerinde ameliyat yaparak, Pal’in cinsiyetini ve pasif yeteneklerini değiştirebileceğiniz bir tesistir."
+    "description": "Pal üzerinde ameliyat yaparak, Pal'ın cinsiyetini ve pasif yeteneklerini değiştirebileceğiniz bir tesistir."
   },
   "OverheatRifle": {
     "localized_name": "Aşırı Isınan Tüfek",
@@ -1241,7 +1281,7 @@
   },
   "PalHealingGrenade": {
     "localized_name": "Pal İyileştirme Bombası",
-    "description": "Şifa etkisi olan birEl Bombası. Hedefe isabet ettiğinde patlar ve takımındaki Pal’ların HP’sini iyileştirir."
+    "description": "Şifa etkisi olan bir El Bombası. Hedefe isabet ettiğinde patlar ve takımındaki Pal'ların HP'sini iyileştirir."
   },
   "PalMedicineBox": {
     "localized_name": "İlaç Dolabı",
@@ -1253,27 +1293,31 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "Sol-Küre",
-    "description": "Fırlatıldığında Pal'ları yakalayan bir eşya. Antik medeniyette Pal'lar ile bir arada yaşamayı sağlamlaştıran üst düzey bir küre."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Antik Medeniyet döneminde Pal'larla bir arada yaşamayı güvence altına alan üst düzey bir Küre. |Antik Medeniyet Tezgahı| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "PalSphere_Ancient_2": {
     "localized_name": "Kadim Küre",
-    "description": "Fırlatıldığında Pal'ları yakalayan bir eşya. Dünya Ağacı'nın gücünü emen ve antik medeniyetin zirve noktası olarak yaratılan nihai küre."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Dünya Ağacı'nın gücünü özümseyerek Antik Medeniyet'in ulaştığı son nokta olarak yaratılmış nihai Küre. |Antik Medeniyet Tezgahı| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "PalSphere_Exotic": {
     "localized_name": "Egzotik Küre",
-    "description": "Fırlatıldığında Pal'ları yakalayan bir eşya. İnanılmaz performansıyla öne çıkarak normal standartların dışında kalan Pal'ları yakalayabilir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Olağanüstü performansa sahiptir ve standartların ötesindeki Pal'ları bile yakalayabilir. |Gelişmiş Küre Montaj Hattı| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Plastic": {
     "localized_name": "Plastiçelik",
-    "description": "Plastiçelik, Ham Petrol ve metal işlenerek elde edilir. Bir Elektrikli Ocak ile üretilir."
+    "description": "Ham Petrol ve metalin işlenmesiyle üretilen özel bir malzemedir. Elektrikli Ocak ile üretilebilir."
   },
   "PoliceFlagSet": {
     "localized_name": "PASG Flama Seti",
-    "description": "PASG Örgüt Bayrağıile PASG Dikey Flamasıseti. PASG’yi alt ettiğinin kanıtıdır."
+    "description": "PASG Örgüt Bayrağı ile PASG Dikey Flaması seti. PASG'yi alt ettiğinin kanıtıdır."
   },
   "Polymer": {
     "localized_name": "Polimer",
     "description": "Yağ işlenerek yapılan bir Polimer. Silah üretimi gibi işlemler için gereklidir. Üretim Montaj Hattı kullanılarak üretilebilir."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Neptilius Heykeli",
+    "description": "Dekoratif Neptilius Heykeli."
   },
   "Potion_Extreme": {
     "localized_name": "Gelişmiş İyileştirici İlaç",
@@ -1365,7 +1409,7 @@
   },
   "Product_Ingot_Grade_02_Iron": {
     "localized_name": "Geliştirilmiş Ocak",
-    "description": "Saf Külçe üretmek için Cevher ve Kömür kullanır."
+    "description": "Saf Külçe rafine edilebilir hâle gelir."
   },
   "Product_Ingot_Grade_03_Steal": {
     "localized_name": "Elektrikli Ocak",
@@ -1429,7 +1473,7 @@
   },
   "Refrigerator": {
     "localized_name": "Buzdolabı",
-    "description": "Büyük yiyecek kasası. İçinde saklanan yiyeceklerin bozulmasını engellemek için bir Buz Pal'ı ata."
+    "description": "Yüksek kapasiteli bir yiyecek deposu. Bir Buz Pal'ı atandığında, içindeki yiyecekler daha zor bozulur."
   },
   "ReinforcedArrow": {
     "localized_name": "Güçlendirilmiş Ok",
@@ -1479,17 +1523,21 @@
     "localized_name": "Fütüristik yapı seti",
     "description": "Fütüristik tarzı mimariyle üs kurmak için bir set. Temel, duvar, çatı, merdiven gibi, ev inşa etmek için gerekli olan her şeyi inşa etmeye olanak sağlar."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Paladius Heykeli",
+    "description": "Dekoratif Paladius Heykeli."
+  },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "Güçlü Balıkçılık Mıknatısı",
     "description": "İleri düzey kurtarma için gerekli güçlü mıknatıs. Güçlü manyetik kuvvetiyle deniz tabanında kalan kaynakları ve malzemeleri çekip çıkarabilir."
   },
   "SanityDecrease1": {
     "localized_name": "Alfa Dalga Jeneratörü",
-    "description": "Pal'ları rahatlatmak için alfa dalgaları üreten bir cihaz. Üsteki müttefiklerinin AKL değerlerinin düşme hızını azaltır. Bu cihazdan iki veya daha fazla yerleştirmenin ek bir etkisi olmaz."
+    "description": "Pal'ları rahatlatmak için alfa dalgaları üreten bir aygıt. Üsteki müttefiklerinin AKL değerlerinin düşme hızını azaltır. Bu aygıttan iki veya daha fazla yerleştirmenin ek bir etkisi olmaz."
   },
   "ScientistFlagSet": {
     "localized_name": "PAL Genetik Araştırma Birimi Flama Seti",
-    "description": "PAL Genetik Araştırma Birimi Örgüt Bayrağıile PAL Genetik Araştırma Birimi Dikey Flamasıseti. PAL Genetik Araştırma Birimini alt ettiğinin kanıtıdır."
+    "description": "PAL Genetik Araştırma Birimi Örgüt Bayrağı ile PAL Genetik Araştırma Birimi Dikey Flaması seti. PAL Genetik Araştırma Birimini alt ettiğinin kanıtıdır."
   },
   "Shield_01": {
     "localized_name": "Yaygın Kalkan",
@@ -1513,7 +1561,7 @@
   },
   "Shield_07": {
     "localized_name": "Kadim Kalkan",
-    "description": "Kayıp kadim bir teknolojiyle üretilmiş bir kalkandır. Bir süre saldırı almadığında kendini otomatik olarak onarır. Sahip olduğu performansın günümüz teknolojisiyle yeniden üretilmesi mümkün değildir."
+    "description": "Kayıp antik teknolojiyle üretilmiş bir kalkandır. Bir süre saldırı almadığında kendini otomatik olarak onarır. Sahip olduğu performansın günümüz teknolojisiyle yeniden üretilmesi mümkün değildir."
   },
   "Shield_SF": {
     "localized_name": "Gelişmiş Kalkan",
@@ -1577,7 +1625,7 @@
   },
   "SkillUnlock_BlueDragon_Ice": {
     "localized_name": "Azurobe Cryst’in eyeri",
-    "description": "Üzerinde taşıdığında,Azurobe Cryst’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Azurobe Cryst'e binebilmeni sağlar."
   },
   "SkillUnlock_BlueSkyDragon": {
     "localized_name": "Shaolong Eyeri",
@@ -1593,7 +1641,7 @@
   },
   "SkillUnlock_Carbunclo": {
     "localized_name": "Lifmunk'un Hafif Makineli Tüfeği",
-    "description": "Lifmunk için özel olarak üretilmiş bir hafif makineli tüfek. Partner Yeteneğini etkinleştirdiğinde Lifmunk başına çıkıp düşmanlara ateş açar."
+    "description": "Lifmunk için özel olarak üretilmiş bir hafif makineli tüfek. Partner Yeteneğini etkinleştirdiğinde oyuncunun başına çıkar ve saldırıya eşlik ederek ek ateş açar."
   },
   "SkillUnlock_ColorfulBird": {
     "localized_name": "Tocotoco'nun Eldivenleri",
@@ -1673,11 +1721,11 @@
   },
   "SkillUnlock_GhostAnglerfish": {
     "localized_name": "Ghangler'ın eyeri",
-    "description": "Üzerinde taşıdığında,Ghangler’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Ghangler'e binebilmeni sağlar."
   },
   "SkillUnlock_GhostAnglerfish_Fire": {
     "localized_name": "Ghangler Ignis’in eyeri",
-    "description": "Üzerinde taşıdığında,Ghangler Ignis’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Ghangler Ignis'e binebilmeni sağlar."
   },
   "SkillUnlock_GhostBeast": {
     "localized_name": "Maraith Eyeri",
@@ -1685,11 +1733,11 @@
   },
   "SkillUnlock_GhostDragon": {
     "localized_name": "Eidrolon Eyeri",
-    "description": "Sahip olunduğunda,Eidrolone binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Eidrolon'a binilebilir hale gelir."
   },
   "SkillUnlock_GhostDragon_Fire": {
     "localized_name": "Eidrolon Ignis Eyeri",
-    "description": "Sahip olunduğunda,Eidrolon Ignise binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Eidrolon Ignis'e binilebilir hale gelir."
   },
   "SkillUnlock_GoldenHorse": {
     "localized_name": "Gildane Eyeri",
@@ -1697,11 +1745,11 @@
   },
   "SkillUnlock_GrassGolem": {
     "localized_name": "Dualith Eyeri",
-    "description": "Sahip olunduğunda,Dualithe binilebilir ve bitki elementli güçlü bir lazer ışını gönderebilir."
+    "description": "Sahip olunduğunda, Dualith'e binilebilir ve bitki elementli güçlü bir lazer ışını gönderebilir."
   },
   "SkillUnlock_GrassGolem_Dark": {
     "localized_name": "Dualith Noct Eyeri",
-    "description": "Sahip olunduğunda,Dualith Nocte binerek karanlık elementli güçlü bir lazer ışını gönderir."
+    "description": "Sahip olunduğunda, Dualith Noct'a binerek karanlık elementli güçlü bir lazer ışını gönderir."
   },
   "SkillUnlock_GrassMammoth": {
     "localized_name": "Mammorest Eyeri",
@@ -1717,7 +1765,7 @@
   },
   "SkillUnlock_GrassPanda_Electric": {
     "localized_name": "Mossanda Lux'un Bombaatarı",
-    "description": "Üzerine binilen Mossanda Lux'ın bir bombaatar ateşlemesini sağlar."
+    "description": "Üzerine binilen Mossanda Lux'un bir bombaatar ateşlemesini sağlar."
   },
   "SkillUnlock_GuardianDog": {
     "localized_name": "Yakumo Eyeri",
@@ -1757,15 +1805,15 @@
   },
   "SkillUnlock_IceNarwhal": {
     "localized_name": "Whalaska'nın eyeri",
-    "description": "Üzerinde taşıdığında,Whalaska’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Whalaska'ya binebilmeni sağlar."
   },
   "SkillUnlock_IceNarwhal_Fire": {
     "localized_name": "Whalaska Ignis’in eyeri",
-    "description": "Üzerinde taşıdığında,Whalaska Ignis’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Whalaska Ignis'e binebilmeni sağlar."
   },
   "SkillUnlock_IceSeal": {
     "localized_name": "Polapup’un Eyeri",
-    "description": "Üzerinde taşıdığında,Polapup’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Polapup'a binebilmeni sağlar."
   },
   "SkillUnlock_IceSeal_Ground": {
     "localized_name": "Polapup Terra Eyeri",
@@ -1793,11 +1841,11 @@
   },
   "SkillUnlock_KingSunfish": {
     "localized_name": "Solmora Eyeri",
-    "description": "Sahip olunduğunda,Solmorae binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Solmora'ya binilebilir hale gelir."
   },
   "SkillUnlock_KingSunfish_Thunder": {
     "localized_name": "Solmora Lux Eyeri",
-    "description": "Sahip olunduğunda,Solmora Luxe binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Solmora Lux'a binilebilir hale gelir."
   },
   "SkillUnlock_Kirin": {
     "localized_name": "Univolt Eyeri",
@@ -1821,11 +1869,11 @@
   },
   "SkillUnlock_LazyDragon_Electric": {
     "localized_name": "Relaxaurus Lux'un Füzeatarı",
-    "description": "Üzerine binilen Relaxaurus Lux'ın bir füzeatar ateşlemesini sağlar."
+    "description": "Üzerine binilen Relaxaurus Lux'un bir füzeatar ateşlemesini sağlar."
   },
   "SkillUnlock_LegendDeer": {
     "localized_name": "Hartalis Eyeri",
-    "description": "Sahip olunduğunda,Hartalis’e binilebilir ve saldırıları engelleyen bir kalkan oluşturulabilir."
+    "description": "Sahip olunduğunda, Hartalis'e binilebilir ve saldırıları engelleyen bir kalkan oluşturulabilir."
   },
   "SkillUnlock_LotusDragon": {
     "localized_name": "Ophydia Eyeri",
@@ -1845,7 +1893,7 @@
   },
   "SkillUnlock_Monkey_Fire": {
     "localized_name": "Tanzee Ignis'in Taarruz Tüfeği",
-    "description": "Tanzee IgnisÖzel bir küçük saldırı tüfeği. Partner yeteneği etkinleştirildiğinde,Tanzee Ignis, tüfek ateş moduna geçer ve çevredeki düşmanlara ateş eder."
+    "description": "Tanzee Ignis Özel bir küçük saldırı tüfeği. Partner yeteneği etkinleştirildiğinde, Tanzee Ignis, tüfek ateş moduna geçer ve çevredeki düşmanlara ateş eder."
   },
   "SkillUnlock_MoonQueen": {
     "localized_name": "Selyne Eyeri",
@@ -1873,7 +1921,7 @@
   },
   "SkillUnlock_NightBlueHorse_Neutral": {
     "localized_name": "Starryon Primo Eyeri",
-    "description": "Sahip olunduğunda,Starryon Primoe binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Starryon Primo'ya binilebilir hale gelir."
   },
   "SkillUnlock_Penguin": {
     "localized_name": "Pengullet Roketatarı",
@@ -1881,15 +1929,15 @@
   },
   "SkillUnlock_Penguin_Electric": {
     "localized_name": "Pengullet Lux’un roketatarı",
-    "description": "Pengullet Lux'i fırlatmak için kullanılan bir top namlusudur. Partner yeteneği etkinleştirildiğinde,Pengullet Luxfırlatılarak düşmana saldırı yapılır. AncakPengullet Luxbu saldırıdan sonra ölümün eşiğine gelir."
+    "description": "Pengullet Lux'u fırlatmak için kullanılan bir top namlusudur. Partner yeteneği etkinleştirildiğinde, Pengullet Lux fırlatılarak düşmana saldırı yapılır. Ancak Pengullet Lux bu saldırıdan sonra ölümün eşiğine gelir."
   },
   "SkillUnlock_Plesiosaur": {
     "localized_name": "Braloha’nın eyeri",
-    "description": "Üzerinde taşıdığında,Braloha’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Braloha'ya binebilmeni sağlar."
   },
   "SkillUnlock_PoseidonOrca": {
     "localized_name": "Neptilius’un eyeri",
-    "description": "Üzerinde taşıdığında,Neptilius’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Neptilius'a binebilmeni sağlar."
   },
   "SkillUnlock_PurpleSpider": {
     "localized_name": "Tarantriss Eyeri",
@@ -1953,7 +2001,7 @@
   },
   "SkillUnlock_ThunderBird_Ice": {
     "localized_name": "Beakon Cryst Eyeri",
-    "description": "Sahip olunduğunda,Beakon Cryste binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Beakon Cryst'e binilebilir hale gelir."
   },
   "SkillUnlock_ThunderDog": {
     "localized_name": "Rayhound Eyeri",
@@ -1961,7 +2009,7 @@
   },
   "SkillUnlock_ThunderFluffyBird": {
     "localized_name": "Dynamoff Eyeri",
-    "description": "Sahip olunduğunda,Dynamoffe binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Dynamoff'a binilebilir hale gelir."
   },
   "SkillUnlock_Thunderdog_Ice": {
     "localized_name": "Rayhound Cryst Eyeri",
@@ -1969,7 +2017,7 @@
   },
   "SkillUnlock_TropicalOstrich": {
     "localized_name": "Palumba’nın eyeri",
-    "description": "Üzerinde taşıdığında,Palumba’e binebilmeni sağlar."
+    "description": "Üzerinde taşıdığında, Palumba'ya binebilmeni sağlar."
   },
   "SkillUnlock_Umihebi": {
     "localized_name": "Jormuntide Eyeri",
@@ -1993,7 +2041,7 @@
   },
   "SkillUnlock_VolcanoDragon_Ice": {
     "localized_name": "Moldron Cryst Eyeri",
-    "description": "Sahip olunduğunda,Moldron Cryst üzerine binmeyi sağlar."
+    "description": "Sahip olunduğunda, Moldron Cryst üzerine binmeyi sağlar."
   },
   "SkillUnlock_WeaselDragon": {
     "localized_name": "Chillet Eyeri",
@@ -2013,7 +2061,7 @@
   },
   "SkillUnlock_WhiteDeer_Dark": {
     "localized_name": "Celesdir Noct Eyeri",
-    "description": "Sahip olunduğunda,Celesdir Nocte binilebilir hale gelir."
+    "description": "Sahip olunduğunda, Celesdir Noct'a binilebilir hale gelir."
   },
   "SkillUnlock_WhiteShieldDragon": {
     "localized_name": "Silvegis Eyeri",
@@ -2033,7 +2081,7 @@
   },
   "SkyAssaultRifle": {
     "localized_name": "Ağır Taarruz Tüfeği",
-    "description": "Solknight külçesi (Sol-rite Ingot) kullanılarak yapılmış kullanılarak yapılmış saldırı tüfeği. Çok yönlülüğünü korurken, daha yüksek güçlü mühimmat kullanabilmesi için güçlendirilmiştir."
+    "description": "Soralite Külçesi kullanılarak üretilmiş bir saldırı tüfeği. Çok yönlülüğünü korurken daha yüksek güçlü mühimmat kullanabilecek şekilde geliştirilmiştir."
   },
   "SkyAssaultRifleBullet": {
     "localized_name": "Ağır Taarruz Tüfeği Mermisi",
@@ -2041,11 +2089,11 @@
   },
   "SkyBeamSword": {
     "localized_name": "Lazer Kılıç",
-    "description": "Solknight külçesi (Sol-rite Ingot) kullanılarak yapılmışEnerji Kılıcı. Yüksek çıkışlı enerji bıçağı sayesinde hedefi anında kesip atan bir yakın dövüş silahı."
+    "description": "Soralite Külçesi kullanılarak üretilmiş bir Enerji Kılıcı. Yüksek çıkışlı enerji bıçağı sayesinde hedefi anında kesebilen bir yakın dövüş silahıdır."
   },
   "SkyBow": {
     "localized_name": "Mekanik Yay",
-    "description": "Solknight külçesi (Sol-rite Ingot) kullanılarak yapılmış bir yay. Okun çıkış hızı ve delme gücü büyük ölçüde artırılmıştır, yüksek hassasiyetli uzun menzilli atışlar yapmayı sağlar."
+    "description": "Soralite Külçesi kullanılarak üretilmiş bir yay. Okun ilk hızı ve delme gücü büyük ölçüde artırılmış olup, yüksek hassasiyetli uzun menzilli atışlar yapılmasını sağlar."
   },
   "SkyBowArrow": {
     "localized_name": "Mekanik Yay Oku",
@@ -2053,7 +2101,7 @@
   },
   "SkyGrenadeLauncher": {
     "localized_name": "Taktiksel Bomba Atar",
-    "description": "Solknight külçesi (Sol-rite Ingot) kullanılarak yapılmış bomba atar. Balistik istikrarı artırılmış olup, uzun mesafelere hassas bombardıman yapılmasına olanak tanır."
+    "description": "Soralite Külçesi kullanılarak üretilmiş bir bombaatar. Balistik istikrarı artırılmış olup, uzun mesafelere hassas bombardıman yapılmasına olanak tanır."
   },
   "SkyGrenadeLauncherBullet": {
     "localized_name": "Taktik El Bombası Atar Mermisi",
@@ -2064,12 +2112,12 @@
     "description": "Gök Mavisi İttifak Grup Bayrağı ve Gök Mavisi İttifak Dikey Sancağı seti. Gök Mavisi İttifakı'nı alt ettiğinin kanıtıdır."
   },
   "SkyIslandOrePit": {
-    "localized_name": "Sorlit Kazı Alanı",
-    "description": "Güneş Taşıüretmek için bir tesis. Güneş Taşıkazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal’lere bırakın."
+    "localized_name": "Soralite Kazı Alanı",
+    "description": "Soralite üretmek için bir tesis. Soralite kazma çalışması zorlu ve dayanıklılık gerektirir. Bu işi madencilikte yetenekli Pal'lara bırakın."
   },
   "SkyShotgun": {
     "localized_name": "Prototip Pompalı Tüfek",
-    "description": "Solknight külçesi (Sol-rite Ingot) kullanılarak yapılmış bir hafif makineli tüfek. Geliştirilmiş şarjör ve mühimmat sayesinde durdurma/baskılama gücü artırılmıştır."
+    "description": "Soralite Külçesi kullanılarak üretilmiş bir pompalı tüfek. Yakın mesafede ezici bir ateş gücü sergiler ve özel şarjörü sayesinde uzun süre savaşabilme kabiliyeti yüksektir."
   },
   "SkyShotgunBullet": {
     "localized_name": "Prototip Pompalı Tüfek Mermisi",
@@ -2077,15 +2125,15 @@
   },
   "SkySubmachineGun": {
     "localized_name": "Muharebe Hafif Makineli Tüfek",
-    "description": "Solknight külçesi (Sol-rite Ingot) kullanılarak yapılmış bir hafif makineli tüfek. Geliştirilmiş şarjör ve mühimmat sayesinde durdurma/baskılama gücü artırılmıştır."
+    "description": "Soralite Külçesi kullanılarak üretilmiş bir hafif makineli tüfek. Geliştirilmiş şarjör ve mühimmat sayesinde baskı gücü artırılmıştır."
   },
   "SkySubmachineGunBullet": {
     "localized_name": "Hafif Makineli Tüfek Mermisi",
     "description": "Muharebe Hafif Makineli Tüfek ile kullanılan mühimmat. Antik Medeniyet Tezgahı kullanılarak üretilebilir."
   },
   "SkyislandIngot": {
-    "localized_name": "Solrayt Külçesi",
-    "description": "Gökgüneş Diyarı'nda saklı cevherlerden rafine edilen, kadim uygarlığa ait bir metal malzeme. Üst seviye ekipman ve yapıların temelini oluşturan nadir bir işlenmiş malzemedir. Antik Medeniyet Ocağı kullanılarak işlenebilir."
+    "localized_name": "Soralite Külçesi",
+    "description": "Gökgüneş Diyarı'nda saklı cevherlerden rafine edilen, Antik Medeniyet'e ait bir metal malzeme. Üst seviye ekipman ve yapıların temelini oluşturan nadir bir işlenmiş malzemedir. Antik Medeniyet Ocağı kullanılarak rafine edilebilir."
   },
   "Snowman": {
     "localized_name": "Kardan Adam",
@@ -2101,7 +2149,7 @@
   },
   "Spa3": {
     "localized_name": "Japon tarzı kaplıca",
-    "description": "Yorgun Pal’ların dinlenmesi için kullanılan bir tesis. Japon tarzı rahatlatıcı bir ortam sunar ve SAN değerini iyileştirmeye olanak sağlar."
+    "description": "Yorgun Pal'ların dinlenmesi için kullanılan bir tesis. Japon tarzı rahatlatıcı bir ortam sunar ve Akıl Sağlığı değerini iyileştirmeye olanak sağlar."
   },
   "Spear": {
     "localized_name": "Taş Mızrak",
@@ -2120,12 +2168,12 @@
     "description": "Lily'nin çok sevdiği mızrak. Pal'larını ihmal edenleri cezalandırır."
   },
   "Spear_ForestBoss2": {
-    "localized_name": "Lily'nin Mızrağı",
-    "description": "Lily'nin çok sevdiği mızrağın güçlendirilmiş hali. Pal'larını ihmal edenlerin göğsünde delik açar."
+    "localized_name": "Lily'nin Güçlendirilmiş Mızrağı",
+    "description": "Lily'nin çok sevdiği mızrağın güçlendirilmiş hâli. Pal'ları hiçe sayanların bedeninde delik açar."
   },
   "Special_ElectricHatchingPalEgg": {
     "localized_name": "Elektrikli Kuluçka Makinesi",
-    "description": "Pal yumurtalarını kuluçkaya sokan bir cihaz. Elektrik olmadan çalışmaz; ancak çalıştığında, kuluçka makinesinin içi otomatik olarak olması gereken sıcaklıklarda tutulur."
+    "description": "Pal yumurtalarını kuluçkaya sokan bir aygıt. Elektrik olmadan çalışmaz; ancak çalıştığında, kuluçka makinesinin içi otomatik olarak olması gereken sıcaklıklarda tutulur."
   },
   "Special_HatchingPalEgg": {
     "localized_name": "Kuluçka Makinesi",
@@ -2133,35 +2181,35 @@
   },
   "Special_PalRankUp": {
     "localized_name": "Pal Özü Yoğunlaştırıcı",
-    "description": "Aynı türden birkaç tane Pal'ı birleştirerek daha yüksek dereceli bir versiyonu oluşturur."
+    "description": "Aynı türden birkaç Pal'ı yoğunlaştırıp birleştirerek daha yüksek rütbeli bir Pal elde etmeni sağlar."
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "Pal Küresi",
-    "description": "Fırlatıldığında Pal'ları yakalayan bir eşya. Bu temel model yalnızca düşük seviyeli Pal'larda etkilidir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet üretilebilir. Seri üretim modelidir ve yalnızca düşük seviyeli Pal'larda etkilidir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "Mega Küre",
-    "description": "Fırlatıldığında Pal yakalamaya yarayan bir araç. Performansı arttırılmış olup yakalanabilecek Pal yelpazesi genişletilmiştir. Küre Tezgâhı kullanılarak üretilebilir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Performansı artırılmış ve yakalanabilecek Pal çeşitliliği artmıştır. |Küre Tezgâhı| ile üretilebilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "Giga Küre",
-    "description": "Fırlatıldığında Pal yakalamaya yarayan bir araç. Artık belirli ölçüde güçlü Pal'ları da yakalayabilir. Küre Tezgâhı kullanılarak üretilebilir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Orta seviyede güçlü Pal'ların bile yakalanmasını sağlar. |Küre Tezgâhı| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "Hiper Küre",
-    "description": "Fırlatıldığında Pal yakalamaya yarayan bir araç. Oldukça güçlü Pal'ları da yakalayabilir. Küre Montaj Hattı kullanılarak üretilebilir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Oldukça güçlü Pal'lar bile yakalanabilir. |Küre Montaj Hattı| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "Ultra Küre",
-    "description": "Fırlatıldığında Pal yakalamaya yarayan bir araç. Oldukça yüksek performansa sahiptir ve ondan kaçabilecek Pal sayısı azdır. Küre Montaj Hattı II kullanılarak üretilebilir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Oldukça yüksek performansa sahiptir ve kaçabilen Pal sayısı azdır. |Küre Montaj Hattı II| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "Efsanevi Küre",
-    "description": "Fırlatıldığında Pal yakalamaya yarayan bir araç. Son derece yüksek performansa sahiptir ve ondan kaçabilecek Pal neredeyse yoktur. Küre Montaj Hattı II kullanılarak üretilebilir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Çok yüksek performansa sahiptir ve neredeyse hiçbir Pal kaçamaz. |Küre Montaj Hattı II| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "Nihai Küre",
-    "description": "Fırlatıldığında Pal yakalamaya yarayan bir araç. Ezici bir performansa sahiptir ve neredeyse tüm Pal'ları yakalayabilir. Küre Montaj Hattı II kullanılarak üretilebilir."
+    "description": "Fırlatıldığında Pal yakalamayı sağlayan bir alet. Üstün performansa sahiptir ve neredeyse tüm Pal'ları yakalayabilir. |Küre Montaj Hattı II| ile üretilir. Ayrıca, Küre Maketi inşa edilebilir hale gelir."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "Küre Tezgâhı",
@@ -2221,7 +2269,7 @@
   },
   "Supplement": {
     "localized_name": "Enerji İksiri",
-    "description": "İçildiğinde belli bir süre acıkmamayı sağlayan bir içecekEnerji İksiri. Çeşitli besin öğelerinin yoğunlaştırıldığı zengin aromalı bu içecek, keşif sırasında açlığı önler."
+    "description": "İçildiğinde belli bir süre acıkmamayı sağlayan bir içecek Enerji İksiri. Çeşitli besin öğelerinin yoğunlaştırıldığı zengin aromalı bu içecek, keşif sırasında açlığı önler."
   },
   "TableCircular": {
     "localized_name": "Düzenli Masa Seti",
@@ -2233,7 +2281,7 @@
   },
   "Thermal_Core": {
     "localized_name": "Ultra Yüksek Isı Çekirdeği",
-    "description": "Muazzam miktarda ısı enerjisi barındıran yüksek sıcaklıklı bir reaksiyon çekirdeği. Gelişmiş cihazların güç ünitelerinde kullanılır. Üretim Montaj Hattı II kullanılarak üretilebilir."
+    "description": "Muazzam miktarda ısı enerjisi barındıran yüksek sıcaklıklı bir reaksiyon çekirdeği. Gelişmiş aygıtların güç ünitelerinde kullanılır. Üretim Montaj Hattı II kullanılarak üretilebilir."
   },
   "ToolBoxV1": {
     "localized_name": "Büyük Alet Çantası",
@@ -2303,13 +2351,21 @@
     "localized_name": "Su üstü yapı kiti",
     "description": "Su üstünde yapı inşa etmek için kullanılan bir araç. Temelin suyun üzerine yerleştirilebilmesini sağlar."
   },
+  "WeaponDisplay": {
+    "localized_name": "Silah Sergileme Seti",
+    "description": "Silahları sergilemek için kullanılan bir stant. Zemine veya masanın üzerine yerleştirilen yatay tip ve duvara monte edilen duvar tipi inşa edilebilir hale gelir."
+  },
   "WeaponFactory_Dirty_04": {
     "localized_name": "Gelişmiş medeniyetin silah üretim tesisi",
-    "description": "Silah ve cephane üretmek için bir Montaj Hattı. Gelişmiş makinelerin takviyesiyle yüksek hızda küre üretimi mümkün hâle gelmiştir. Ellerini kullanabilen Pal'lar olmadan çalışmaz."
+    "description": "Silah ve mühimmat üretmek için kullanılan bir fabrika. Gelişmiş makineler sayesinde silahlar daha hızlı üretilebilir. Ellerini kullanabilen Pal'lar gerektirir."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Yankı Tapınağı Maketi",
+    "description": "Dekoratif Yankı Tapınağı Maketi. Dokunulduğunda hiçbir şey olmaz."
   },
   "WidePenetrateShotgun": {
     "localized_name": "Işın Saçıcı",
-    "description": "Yakın mesafe çatışmaları için özelleşmiş bir ışın silahı. Sıkıştırılmış enerjiyi genişleyen (saçılan) bir ışın olarak fırlatır."
+    "description": "Yakın mesafe çatışmalarına özel bir ışın silahıdır. Sıkıştırılmış enerjiyi saçılan bir ışın hâlinde ateşler."
   },
   "WidePenetrateShotgunBullet": {
     "localized_name": "Işın Saçıcı Mermisi",
@@ -2317,11 +2373,11 @@
   },
   "WingGlider": {
     "localized_name": "Kanat Paketi",
-    "description": "Sırta takılıp uçmayı sağlayan kanat şeklinde bir cihaz. Wing Celltüketerek itiş gücü sağlar."
+    "description": "Sırta takılıp uçmayı sağlayan kanat şeklinde bir aygıt. Wing Cell tüketerek itiş gücü sağlar."
   },
   "WingGlider_Fuel": {
     "localized_name": "Wing Cell",
-    "description": "Kanat Paketiuçuşu için kullanılan enerji."
+    "description": "Kanat Paketi uçuşu için kullanılan enerji."
   },
   "Wood_Gate": {
     "localized_name": "Tahta Giriş Kapısı",
@@ -2337,18 +2393,22 @@
   },
   "WorkSpeedIncrease1": {
     "localized_name": "Beta Dalga Jeneratörü",
-    "description": "Pal'lara enerji vermek için beta dalgaları üreten bir cihaz. Üsteki Pal'ların çalışma hızını artırır. Bu cihazdan birden fazla yerleştirmenin ek bir etkisi olmaz."
+    "description": "Pal'lara enerji vermek için beta dalgaları üreten bir aygıt. Üsteki Pal'ların çalışma hızını artırır. Bu aygıttan birden fazla yerleştirmenin ek bir etkisi olmaz."
   },
   "Workbench": {
     "localized_name": "İlkel Tezgâh",
     "description": "Basit eşyalar yapmak için bir İlkel Tezgâh. El İşi iş uygunluğuna sahip Pal'lar, üretimin hızlanmasına yardımcı olur."
   },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Astralym Heykeli",
+    "description": "Dekoratif Astralym Heykeli."
+  },
   "WorldTreeIngot": {
     "localized_name": "Pal kalsit külçe",
-    "description": "Güneş TaşıvePal-kalsit'nin eritilip birleştirilmesiyle oluşturulmuş yüce bir alaşım. Antik medeniyet teknolojisi ve Dünya Ağacı'nın gücünün kristalleşmiş hali olan, son derece nadir bir materyal. En üst seviye ekipman ve yapıları inşa etmek için vazgeçilmezdir."
+    "description": "Soralite ile Pal-kalsit eritilip birleştirilerek oluşturulan yüce bir alaşım. Antik Medeniyet'in teknolojisi ile Dünya Ağacı'nın gücünün kristalleşmiş hâli olan son derece nadir bir malzemedir. En üst düzey ekipman ve yapıları üretmek için vazgeçilmezdir."
   },
   "YakushimaBlade": {
     "localized_name": "Meowmere",
-    "description": "[Terraria İş Birliği] Efsaneye göre bu kılıçCroajiro tarafından uzak bir diyardan buraya getirildi. Neden mi? Hiçbir fikrimiz yok... Her savuruşta, sekerek hareket eden bir kedi mermisi fırlatır ve düşmana saldırır."
+    "description": "[Terraria İş Birliği] Efsaneye göre bu kılıç Croajiro tarafından uzak bir diyardan buraya getirildi. Neden mi? Hiçbir fikrimiz yok... Her savuruşta, sekerek hareket eden bir kedi mermisi fırlatır ve düşmana saldırır."
   }
 }

@@ -18,9 +18,9 @@
   {
     "class": "BP_NPCCampSpawner_DLC2_1_C",
     "name": "BP_NPCCampSpawner_DLC2_1_C_UAID_50EBF656371D572A02_1490917033",
-    "x": -791572.6,
-    "y": -292660.12,
-    "z": 6995.57,
+    "x": -790862.6,
+    "y": -297750.12,
+    "z": 7620.79,
     "instance_id": "E5126743441DF80CFCEFDCAD737846FF"
   },
   {
@@ -172,7 +172,7 @@
     "name": "BP_NPCCampSpawner_FireCult_02_01_C_UAID_50EBF656371DB06102_1124982752",
     "x": -352810.0,
     "y": -199150.0,
-    "z": 15848.83,
+    "z": 15923.83,
     "instance_id": "56D9CE5A46DAC98CA7F7CE912BCDB31D"
   },
   {

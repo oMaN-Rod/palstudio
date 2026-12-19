@@ -25,7 +25,7 @@
   },
   "Main_Capture30Pal": {
     "localized_name": "Fange 30 beliebige Pals.",
-    "description": "Dein Gerät verfügt über eine Palpedia, ein Register, das Informationen über Pals sammelt. Für jede Art können bis zu 12 Exemplare registriert werden. Wenn du viele Pals fängst, erhältst du zusätzliche Erfahrungspunkte. Fange zunächst 30 verschiedene Pals. Je bunter deine Truppe ist, desto besser bist du gegen mächtige Feinde gewappnet."
+    "description": "Dein Gerät verfügt über eine Palpedia, ein Register, das Informationen über Pals sammelt. Für jede Art können bis zu 12 Exemplare registriert werden. Wenn du viele Pals fängst, erhältst du zusätzliche Erfahrungspunkte. Fange zunächst 30 Pals. Je bunter deine Truppe ist, desto besser bist du gegen mächtige Feinde gewappnet."
   },
   "Main_CaptureDeerGround": {
     "localized_name": "Naturschutzgebiete",
@@ -69,14 +69,14 @@
   },
   "Main_CraftShield": {
     "localized_name": "Schutz durch Paldium",
-    "description": "Im Kampf wirst du früher oder später getroffen werden. Die Kraft des Paldiums kann dir aber helfen, das Schlimmste zu verhindern. Schalte die Technologie „Normaler Schild“ frei und stelle das Gerät an der WorBench her. Wer gut vorbereitet ist, kann auch einen Überraschungsangriff überstehen."
+    "description": "Im Kampf wirst du früher oder später getroffen werden. Die Kraft des Paldiums kann dir aber helfen, das Schlimmste zu verhindern. Schalte die Technologie „Normaler Schild“ frei und stelle das Gerät an der Primitive Werkbank her. Wer gut vorbereitet ist, kann auch einen Überraschungsangriff überstehen."
   },
   "Main_CraftTools": {
     "localized_name": "Fertigung von Axt und Spitzhacke",
     "description": "Fertigung von Axt und Spitzhacke: Grundmaterialien wie Holz und Stein werden dauerhaft benötigt. Du kannst sie zwar vom Boden aufsammeln oder gewinnen, indem du mit bloßen Händen gegen Bäume und Felsen schlägst, doch wirklich effizient ist das nicht. Um größere Mengen zu beschaffen, brauchst du geeignetes Werkzeug, nämlich eine Axt oder eine Spitzhacke. Wirf an der Werkbank zunächst einen Blick auf die Anleitungen, besorge dann die benötigte Menge an Holz und Stein und fertige dir anschließend eine Steinerne Spitzhacke und eine Steinaxt."
   },
   "Main_Craft_PalGear": {
-    "localized_name": "Fähige Partner",
+    "localized_name": "Partnerfähigkeit",
     "description": "Jede Art von Pal besitzt eine bestimmte Partnerfähigkeit. Manche Pals können zu Transportzwecken als Reittiere oder sogar als Ausrüstung benutzt werden. Schalte zunächst die Technologie „Pal-Ausrüstungs-Werkbank“ frei und errichte die Anlage in deinem Lager. Dann schalte die Technologie „Foxparks-Geschirr“ frei und stelle den Gegenstand an der Pal-Ausrüstungs-Werkbank her. Pal-Ausrüstung ist im Inventar unter „Wichtige Objekte“ zu finden."
   },
   "Main_DefeatDesertBoss": {
@@ -89,7 +89,7 @@
   },
   "Main_DefeatForestBoss": {
     "localized_name": "Liebe deinen Pal wie dich selbst",
-    "description": "Du hast Zoe Rayne besiegt und die Schlüsselsphäre der Eifersucht an dich gebracht. Begib dich als nächstes zum Turm der Liga der Palfreunde."
+    "description": "Du hast Zoe Rayne besiegt und die Schlüsselsphäre des Neids an dich gebracht. Begib dich als nächstes zum Turm der Liga der Palfreunde."
   },
   "Main_DefeatGrassBoss": {
     "localized_name": "Das Mädchen und der Turm",
@@ -101,7 +101,7 @@
   },
   "Main_DefeatSakurajimaBoss": {
     "localized_name": "Der Sake mundet",
-    "description": "Du hast Viktor Ashford besiegt und die Schlüsselsphäre der Maßlosigkeit an dich gebracht. Begib dich als nächstes zum Turm der Gesellschaft des Blumenmondes."
+    "description": "Du hast Victor Ashford besiegt und die Schlüsselsphäre der Maßlosigkeit an dich gebracht. Begib dich als nächstes zum Turm der Gesellschaft des Blumenmondes."
   },
   "Main_DefeatSkyIslandBoss": {
     "localized_name": "Ein Tag wie tausend Herbste",
@@ -109,7 +109,7 @@
   },
   "Main_DefeatSnowyMountainBoss": {
     "localized_name": "Palkensteins Monster",
-    "description": "Du hast Markus Dryden besiegt und die Schlüsselsphäre der Gier an dich gebracht. Begib dich als nächstes zum Turm des Instituts für Genforschung."
+    "description": "Du hast Marcus Dryden besiegt und die Schlüsselsphäre der Gier an dich gebracht. Begib dich als nächstes zum Turm des Instituts für Genforschung."
   },
   "Main_DefeatVikingBoss": {
     "localized_name": "Das Joch der Pflicht",
@@ -231,9 +231,45 @@
     "localized_name": "Ein guter Tag zum Angeln",
     "description": "Na, beißt was an? Hier in Ufernähe sollte es eigentlich {PalName} geben. Wenn du an {PalName}-Fleisch kommst, gib mir bitte unbedingt etwas ab!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "Ein lang ersehnter Frühling",
+    "description": "Eine Sonnenhortbewohnerin hat dich darum gebeten, Auri zu helfen."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "Herrscher hinter Gittern",
+    "description": "Ein Bewohner der Wüste hat dich darum gebeten, Marcus im Gefängnis zur Vernunft zu bringen."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Wiederentflammte Seele",
+    "description": "Du wurdest von einem Anhänger der Ewigen Lohe gebeten, das Feuer in der Seele von Axel wieder zu entfachen."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Selbstbetrug",
+    "description": "Ein Bambushainbewohner hat dich gebeten, Lily ausfindig zu machen."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Freiheitstrunken",
+    "description": "Saya hat dich gebeten, etwas für sie zu besorgen."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Auf dem Prüfstand",
+    "description": "Du wurdest von einem Mitarbeiter des Instituts für Genforschung gebeten, Victor aufzusuchen."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "Königliche Pflichten",
+    "description": "Ein Feybreak-Krieger hat dich gebeten, Björn ausfindig zu machen."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "Planetendämmerung",
+    "description": "Du triffst Zenara am Strand auf der Windstieginsel wieder."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Auftrag des erfahrenen Paljägers",
     "description": "Du bist kein gewöhnlicher Tamer, das sehe ich sofort ... Ein Blick, so scharf wie der eines Jägers ... Vortrefflich. In Anbetracht deiner Fähigkeiten will ich dich um einen Gefallen bitten."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Neugeburt",
+    "description": "Zenara möchte, dass du einige Materialien für sie sammelst."
   },
   "Sub_Breeder01": {
     "localized_name": "Zucht-Grundlagen",
@@ -289,7 +325,7 @@
   },
   "Sub_FoodReward": {
     "localized_name": "Auftrag des arroganten Gourmets",
-    "description": "Ähöm. Ich bin Gastrokritiker und Chefberater der gastronomischen Gesellschaft von Palapagos. Ich habe zwar so meine Ansprüche, aber ausnahmsweise werde ich mir deine Kochkünste zu Gemüte führen. Auch wenn ich bezweifle, dass ein Vagabund wie du meinen Gaumen zufriedenstellen könnte."
+    "description": "Ähem ... Ich bin Gastrokritiker und Chefberater der gastronomischen Gesellschaft von Palapagos. Ich habe zwar so meine Ansprüche, aber ausnahmsweise werde ich mir deine Kochkünste zu Gemüte führen. Auch wenn ich bezweifle, dass ein Vagabund wie du meinen Gaumen zufriedenstellen könnte."
   },
   "Sub_HowSurviveWorldTree": {
     "localized_name": "Überleben im Weltenbaum",
@@ -333,7 +369,7 @@
   },
   "Sub_PalCaptureCountReward": {
     "localized_name": "Auftrag des verständigen Jägers",
-    "description": "Hey! Ich bin hier, um die Zahl der Pals zu überwachen, damit das ökologische Gleichgewicht in dieser Region gewahrt bleibt. Tja, und momentan suche ich jemanden, der die Pal-Population hier etwas ausdünnt ..."
+    "description": "Hey ... Ich bin hier, um die Zahl der Pals zu überwachen, damit das ökologische Gleichgewicht in dieser Region gewahrt bleibt. Tja, und momentan suche ich jemanden, der die Pal-Population hier etwas ausdünnt."
   },
   "Sub_PalDisplay_A_01": {
     "localized_name": "Auftrag des Palkritikers",
@@ -423,6 +459,10 @@
     "localized_name": "Sondengänger",
     "description": "Wie schaut’s aus? Hast du genug Chromit gesammelt? Mit einem Metalldetektor lässt sich Chromit auch unter der Erde mühelos aufspüren!"
   },
+  "Sub_SkinChange": {
+    "localized_name": "Des Cattiva neue Kleider",
+    "description": "Die modebewusste Pal Tamerin hat dir den Pal-Aufhübscher vorgestellt."
+  },
   "Sub_StrongOldMan01": {
     "localized_name": "Der gefangene Abenteurer",
     "description": "Du hast einen Inselbewohner aus einem Käfig befreit. Doch die Wilderer haben Wind davon bekommen und rücken bereits an. Jetzt heißt es erst einmal, sie zurückzuschlagen und für Sicherheit zu sorgen."
@@ -437,11 +477,107 @@
   },
   "Sub_StrongOldMan04": {
     "localized_name": "Die Vergangenheit",
-    "description": "Harold wartet am Fuß des Weltenbaums. Er wirkt, als hätte er dir etwas anzuvertrauen. Ob er sich seiner Vergangenheit stellen will, oder einfach möchte, dass jemand seine Geschichte kennt ... Sein stoischer Blick verrät es nicht."
+    "description": "Harold wirkt, als hätte er dir etwas anzuvertrauen. Ob er sich seiner Vergangenheit stellen will, oder einfach möchte, dass jemand seine Geschichte kennt ... Sein stoischer Blick verrät es nicht."
   },
   "Sub_StrongOldMan05": {
     "localized_name": "Des Ritters letzter Kampf",
     "description": "Werde Zeuge des Schicksals von Harold und seinem Gefährten."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "Die Starken fressen die Schwachen",
+    "description": "Nachdem er von dir mehr über den Weltenbaum und das Unheil erfahren hat, strebt Marcus nach noch größerer Stärke."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "Zu neuen Höhen",
+    "description": "Nachdem Axel von dir vom Weltenbaum und dem Unheil erfahren hat, scheint er nun nach noch mehr Macht zu suchen."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "Mit dir kann ich es mir vorstellen",
+    "description": "Nachdem sie von dir mehr über den Weltenbaum und das Unheil erfahren hat, strebt Zoe nach noch größerer Stärke."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Um mein Versprechen zu halten",
+    "description": "Nachdem Lily von dir vom Weltenbaum und dem Unheil erfahren hat, scheint sie nun nach noch mehr Macht zu suchen."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Wider den ewigen Stillstand",
+    "description": "Nachdem sie von dir mehr über den Weltenbaum und das Unheil erfahren hat, strebt Saya nach noch größerer Stärke."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Experiment zur Leistungssteigerung",
+    "description": "Um gegen das Unheil bestmöglich gewappnet zu sein, strebt Victor nach noch größerer Stärke."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "Für einen neuen Morgen",
+    "description": "Auri scheint fest entschlossen und strebt nach noch größerer Stärke."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Auf denn, Krieger!",
+    "description": "Um das Unheil zu bezwingen, strebt Björn nach noch größerer Stärke."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Marcus’ Auftrag",
+    "description": "Marcus scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Axels Auftrag",
+    "description": "Axel scheint erneut gegen dich kämpfen zu wollen."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Sayas Auftrag",
+    "description": "Saya scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Victors Auftrag",
+    "description": "Victor scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Auris Auftrag",
+    "description": "Auri scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Björns Auftrag",
+    "description": "Björn scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Marcus’ Auftrag",
+    "description": "Marcus scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Axels Auftrag",
+    "description": "Axel scheint erneut gegen dich kämpfen zu wollen."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Lilys Auftrag",
+    "description": "Es sieht so aus, als hätte Lily eine Bitte an dich."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Lilys Auftrag",
+    "description": "Es sieht so aus, als hätte Lily eine Bitte an dich."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Sayas Auftrag",
+    "description": "Saya scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Victors Auftrag",
+    "description": "Victor scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Auris Auftrag",
+    "description": "Auri scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Björns Auftrag",
+    "description": "Björn scheint dich um einen Gefallen bitten zu wollen."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "Aus dem Schatten des Mondes",
+    "description": "Der Pal Tamer, den du im abgelegenen Fischerdorf getroffen hast, hat dir einen weiteren Auftrag erteilt. Stelle anhand des Bauplans ein Himmlisches Siegel her und bringe es an einem Beschwörungsaltar dar, den du in deinem Lager errichtest."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Eine fremde Dimension",
+    "description": "Ein Pal Tamer in Begleitung einer seltsamen Kreatur hat dich gebeten, eine kleine Insel zu untersuchen, die plötzlich nahe dem abgelegenen Fischerdorf aufgetaucht ist."
   },
   "Sub_Zoe01": {
     "localized_name": "Ein Sieg beeindruckt mich nicht",
@@ -457,7 +593,7 @@
   },
   "Sub_Zoe04": {
     "localized_name": "Zoes Sphäre",
-    "description": "Hast du dich noch immer nicht um die Palfreunde gekümmert? Ich hab doch gesagt, meine Sphäre rücke ich erst raus, nachdem du ihnen ’nen Arschtritt verpasst hast."
+    "description": "Hast du dich noch immer nicht um die Palfreunde gekümmert? Ich hab doch gesagt, meine Sphäre rücke ich erst raus, nachdem du ihnen ordentlich den Hintern versohlt hast."
   },
   "Sub_Zoe_Halloween": {
     "localized_name": "Fröhliches Halloween!",

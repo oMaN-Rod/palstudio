@@ -49,7 +49,7 @@
   },
   "Accessory_ColdIce_1": {
     "localized_name": "Talismán de Wumpo",
-    "description": "Accesorio que otorga mucha resistencia al calor. También reduce bastante el daño de hielo."
+    "description": "Accesorio que otorga mucha resistencia al frío. También reduce bastante el daño de hielo."
   },
   "Accessory_CoolResist_1": {
     "localized_name": "Ropa interior antifrío",
@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "Cinto de Warsect Terra",
-    "description": "Accesorio que aumenta bastante la defensa y los PV."
+    "description": "Accesorio que aumenta bastante la defensa y los PV máximos."
   },
   "Accessory_DarkResist_1": {
     "localized_name": "Anillo sellaoscuridad",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Ropa interior blindada",
-    "description": "Ropa interior fabricada con fibras especiales, ligera pero resistente. Anula el daño de las explosiones."
+    "description": "Ropa interior fabricada con «UniqueMaterial Mothman». Cuenta con un mecanismo que contrarresta el impacto de las explosiones cercanas y anula el daño por explosión que reciben quien la lleva y el Pal que combate a su lado."
   },
   "Accessory_FireResist_1": {
     "localized_name": "Anillo antifuego",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "Talismán de equipo de avanzada",
-    "description": "Accesorio que otorga mucha resistencia al frío y al calor. También aumenta bastante los PV."
+    "description": "Accesorio que otorga mucha resistencia al frío y al calor. También aumenta bastante los PV máximos."
   },
   "Accessory_HCMW_1": {
     "localized_name": "Talismán de vendedor ambulante",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "Colgante vital",
-    "description": "Accesorio que aumenta los PV."
+    "description": "Accesorio que aumenta los PV máximos."
   },
   "Accessory_HP_2": {
     "localized_name": "Colgante vital",
-    "description": "Accesorio que aumenta los PV."
+    "description": "Accesorio que aumenta los PV máximos."
   },
   "Accessory_HP_3": {
     "localized_name": "Colgante vital",
-    "description": "Accesorio que aumenta los PV."
+    "description": "Accesorio que aumenta los PV máximos."
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "Ropa interior térmica",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "Gafas de adiestrador Pal",
-    "description": "Gafas de adiestrador Pal. El usuario no puede reducir la salud del objetivo por debajo de 1. Podrás ver el talento oculto de los Pals."
+    "description": "Gafas de adiestrador Pal. El usuario no puede reducir la salud del objetivo por debajo de 1. Podrás ver el potencial oculto de los Pals."
   },
   "Accessory_Nonkilling": {
     "localized_name": "Anillo de clemencia",
@@ -300,8 +300,8 @@
     "description": "Accesorio que permite a tu personaje saltar en el aire 2 veces al llevarlo equipado. También podrás realizar 2 vez una propulsión aérea."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Talentolentes",
-    "description": "Gafas con las que ver los talentos ocultos de los Pals. Los valores PV, ataque y defensa se muestran en una escala de 100."
+    "localized_name": "Gafas de potencial",
+    "description": "Gafas con las que ver el potencial oculto de los Pals. El potencial de PV, ataque y defensa se muestra en una escala de 100."
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "Anillo sellatrueno",
@@ -1435,6 +1435,10 @@
     "localized_name": "Plano de prendido de plumas 4",
     "description": "Si lo llevas encima, desbloquearás la receta de «FurHelmet 5 (Legendary)». Podrás fabricarlo en la «Mesa de trabajo primitiva»."
   },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Plano de réplica de huevo de Astralym",
+    "description": "Mientras se encuentre en tu poder o en tu base, podrás construir una «<MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>»."
+  },
   "Blueprint_GatlingGun_2": {
     "localized_name": "Plano de Ametralladora Gatling 1",
     "description": "Si está en tu poder, se desbloqueará la receta «Gatling Gun (Uncommon)». Se puede elaborar con «WeaponFactory Dirty 03»."
@@ -2033,7 +2037,7 @@
   },
   "Blueprint_LaserGatlingGun_2": {
     "localized_name": "Plano de ametralladora Gatling láser 1",
-    "description": "Si está en tu poder, se desbloqueará la receta «Ametralladora Gatling láser (Uncommon)». Se puede elaborar con «Factory Hard 01»."
+    "description": "Si está en tu poder, se desbloqueará la receta «Ametralladora Gatling láser (Uncommon)». Se puede elaborar con «WeaponFactory Dirty 03»."
   },
   "Blueprint_LaserGatlingGun_3": {
     "localized_name": "Plano de ametralladora Gatling láser 2",
@@ -2501,7 +2505,7 @@
   },
   "Blueprint_SFArmorHeat_2": {
     "localized_name": "Plano de armadura de hexolita ignífuga 1",
-    "description": "Si está en tu poder, se desbloqueará la receta «Armadura de hexolita ignífuga (Uncommon)». Se puede elaborar con «Factory Hard 01»."
+    "description": "Si está en tu poder, se desbloqueará la receta «Armadura de hexolita ignífuga (Uncommon)». Se puede elaborar con «Factory Hard 03»."
   },
   "Blueprint_SFArmorHeat_3": {
     "localized_name": "Plano de armadura de hexolita ignífuga 2",
@@ -3297,7 +3301,7 @@
   },
   "BossDefeatReward_IceNarwhal_Fire": {
     "localized_name": "Prueba de liquidación de Whalaska Ignis",
-    "description": "La prueba de que has derrotado a Whalaska Ignis, la lanza carmesí hostil. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
+    "description": "La prueba de que has derrotado a Whalaska Ignis, la lanza carmesí gentil. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
   },
   "BossDefeatReward_JetDragon": {
     "localized_name": "Prueba de liquidación de Jetragon",
@@ -3408,12 +3412,12 @@
     "description": "La prueba de que has derrotado a Dazzi Noct, el vástago de las nubes negras. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Prueba de liquidación de Kuprok",
-    "description": "La prueba de que has derrotado a Kuprok, el gran mineral errante. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
+    "localized_name": "Prueba de liquidación de Pierdon",
+    "description": "La prueba de que has derrotado a Pierdon, el gran mineral errante. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Prueba de liquidación de Kuprok Cryst",
-    "description": "La prueba de que has derrotado a Kuprok Cryst, el gran témpano errante. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
+    "localized_name": "Prueba de liquidación de Pierdon Cryst",
+    "description": "La prueba de que has derrotado a Pierdon Cryst, el gran témpano errante. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "Prueba de liquidación de Bushi",
@@ -3421,7 +3425,7 @@
   },
   "BossDefeatReward_SaintCentaur": {
     "localized_name": "Prueba de liquidación de Paladius",
-    "description": "La prueba de que has derrotado a Paladius, el paladín de leyenda. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
+    "description": "La prueba de que has derrotado a Paladius y Necromus. Con solo llevarlo encima, aumentarán permanentemente los parámetros de los Pals de tu grupo."
   },
   "BossDefeatReward_SakuraSaurus": {
     "localized_name": "Prueba de liquidación de Broncherry",
@@ -3593,23 +3597,23 @@
   },
   "Cake": {
     "localized_name": "Pastel",
-    "description": "Alimento que se come en ocasiones de celebración. Si lo metes en un cofre dentro de un criadero, los Pals se lo comerán y adquirirán energía para poner huevos."
+    "description": "Alimento que se come en ocasiones de celebración. Si lo metes en un cofre dentro de un «Criadero», los Pals se lo comerán y adquirirán energía para poner huevos."
   },
   "Cake02": {
     "localized_name": "Pastel de setas",
-    "description": "Si lo metes en un cofre de Criadero, los Pals se lo comerán y adquirirán energía para poner huevos. Esto aumentará ligeramente el talento de los Pals recién nacidos."
+    "description": "Si lo metes en un cofre de «Criadero», los Pals se lo comerán y adquirirán energía para poner huevos. Facilita ligeramente que los Pals recién nacidos desarrollen un mayor potencial."
   },
   "Cake03": {
     "localized_name": "Pastel de verduras",
-    "description": "Si lo metes en un cofre de Criadero, los Pals se lo comerán y adquirirán energía para poner huevos. Podrán poner dos huevos de una vez."
+    "description": "Si lo metes en un cofre de «Criadero», los Pals se lo comerán y adquirirán energía para poner huevos. Podrán poner dos huevos de una vez."
   },
   "Cake04": {
     "localized_name": "Pastel de verduras selectas",
-    "description": "Si lo metes en un cofre de Criadero, los Pals se lo comerán y adquirirán energía para poner huevos. Aumenta la probabilidad de mutaciones y el talento de los Pals recién nacidos se desarrollará más fácilmente."
+    "description": "Si lo metes en un cofre de «Criadero», los Pals se lo comerán y adquirirán energía para poner huevos. Aumenta la probabilidad de mutaciones y facilita que los Pals recién nacidos desarrollen un mayor potencial."
   },
   "Cake05": {
     "localized_name": "Pastel especial",
-    "description": "Si lo metes en un cofre de Criadero, los Pals se lo comerán y obtendrán energía para poner huevos. Además, será más fácil que las crías hereden muchas técnicas pasivas de sus padres."
+    "description": "Si lo metes en un cofre de «Criadero», los Pals se lo comerán y obtendrán energía para poner huevos. Además, será más fácil que las crías hereden más habilidades pasivas de sus padres."
   },
   "CarbonFiber": {
     "localized_name": "Fibra de carbono",
@@ -3633,7 +3637,7 @@
   },
   "Cement": {
     "localized_name": "Cemento",
-    "description": "Cemento para construcciones. Puede elaborarse en una Factory Hard 01."
+    "description": "Cemento para construcciones. Puede elaborarse en una «Factory Hard 01»."
   },
   "Charcoal": {
     "localized_name": "Carbón vegetal",
@@ -3885,7 +3889,7 @@
   },
   "CrudeOil": {
     "localized_name": "Petróleo crudo",
-    "description": "Material para procesar diversos productos. Se puede obtener colocando Máquina extractora de petróleo en un campo petrolífero."
+    "description": "Material que puede procesarse para elaborar diversos productos. Se puede obtener colocando una «Máquina extractora de petróleo» en un campo petrolífero."
   },
   "Curry": {
     "localized_name": "Curri de Mammorest",
@@ -3953,23 +3957,23 @@
   },
   "DroneLauncher": {
     "localized_name": "Lanzadrones",
-    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de ocho dispositivos que disparan de forma continuada."
+    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de nueve dispositivos que disparan de forma continuada."
   },
   "DroneLauncher_2": {
     "localized_name": "Lanzadrones",
-    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de ocho dispositivos que disparan de forma continuada."
+    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de nueve dispositivos que disparan de forma continuada."
   },
   "DroneLauncher_3": {
     "localized_name": "Lanzadrones",
-    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de ocho dispositivos que disparan de forma continuada."
+    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de nueve dispositivos que disparan de forma continuada."
   },
   "DroneLauncher_4": {
     "localized_name": "Lanzadrones",
-    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de ocho dispositivos que disparan de forma continuada."
+    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de nueve dispositivos que disparan de forma continuada."
   },
   "DroneLauncher_5": {
     "localized_name": "Lanzadrones",
-    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de ocho dispositivos que disparan de forma continuada."
+    "description": "Lanzadora de drones autónomos. Permite desplegar hasta un máximo de nueve dispositivos que disparan de forma continuada."
   },
   "Eaglestew": {
     "localized_name": "Guiso de Galeclaw",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "Huevo",
     "description": "Frito está buenísimo, pero también sirve de ingrediente para otros platos. Lo ponen los Chikipi."
+  },
+  "Egg_Gold": {
+    "localized_name": "Huevo de oro",
+    "description": "Huevo insólito que emite un resplandor dorado. Los comerciantes pagan mucho por él."
   },
   "ElecBaton": {
     "localized_name": "Porra paralizante",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "Fibra",
-    "description": "Fibra que se obtiene de los árboles. Se emplea como material para fabricar arcos y demás."
+    "description": "Fibra que se obtiene de los árboles. Se emplea como material para fabricar arcos y demás. También se puede obtener descomponiendo Madera en una «Trituradora»."
   },
   "FireOrgan": {
     "localized_name": "Órgano de ignición",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "Cebo de pesca de calidad",
-    "description": "Cebo de pesca para atraer a los Pals. Ha sido mejorado y ahora ha aumentado la probabilidad de que un Pal muerda el anzuelo."
+    "description": "Cebo de pesca para atraer a los Pals. Ha sido mejorado y ahora ha aumentado la probabilidad de que un Pal muerda el anzuelo y también aumenta ligeramente el número de objetos obtenibles con la pesca."
   },
   "FishingBait_2_A": {
     "localized_name": "Cebo de pesca afortunado",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "Cebo de pesca lujoso",
-    "description": "Cebo de pesca lujoso para atraer a los Pals. Ha sido mejorado y ahora la barra durante el minijuego es un poco más grande."
+    "description": "Cebo de pesca para atraer a los Pals. Ha sido mejorado y ahora la barra durante el minijuego es un poco más grande y también aumenta un poco el número de objetos obtenibles con la pesca."
   },
   "FishingBait_3_A": {
     "localized_name": "Cebo de pesca encantador",
@@ -4305,15 +4313,15 @@
   },
   "Fruit__defense_01": {
     "localized_name": "Fruto resistente",
-    "description": "Un fruto valiosísimo y muy difícil de conseguir. Aumenta ligeramente el talento de |Defensa| de un Pal."
+    "description": "Un fruto valiosísimo y muy difícil de conseguir. Aumenta ligeramente el potencial de «Defensa» de un Pal."
   },
   "Fruit_attack_01": {
     "localized_name": "Fruto hercúleo",
-    "description": "Un fruto valiosísimo y muy difícil de conseguir. Aumenta ligeramente el talento de |Ataque| de un Pal."
+    "description": "Un fruto valiosísimo y muy difícil de conseguir. Aumenta ligeramente el potencial de «Ataque» de un Pal."
   },
   "Fruit_hp_01": {
     "localized_name": "Fruto vital",
-    "description": "Un fruto valiosísimo y muy difícil de conseguir. Aumenta ligeramente el talento de |PV| de un Pal."
+    "description": "Un fruto valiosísimo y muy difícil de conseguir. Aumenta ligeramente el potencial de «PV» de un Pal."
   },
   "FurArmor": {
     "localized_name": "Armadura de pelaje",
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "Sombrero Shroomer",
-    "description": "Sombrero inspirado en MushroomDragon Dark."
+    "description": "Sombrero inspirado en Shroomer."
   },
   "HeadEquip059": {
     "localized_name": "Prendido de Ghangler",
@@ -5197,7 +5205,7 @@
   },
   "IceOrgan": {
     "localized_name": "Órgano de hielo",
-    "description": "Material que puedes obtener de los Pals de tipo Hielo. Sirve, entre otras cosas, para elaborar Trap MineFreeze."
+    "description": "Material que puedes obtener de los Pals de tipo Hielo. Sirve, entre otras cosas, para elaborar «Trap MineFreeze»."
   },
   "InkBullet": {
     "localized_name": "Tinta de calcomanía",
@@ -5517,11 +5525,11 @@
   },
   "MachineParts": {
     "localized_name": "Clavo",
-    "description": "Componente necesario para fabricar la mayoría de instalaciones. Puede elaborarse en un Mesa de trabajo primitiva."
+    "description": "Componente necesario para fabricar la mayoría de instalaciones. Puede elaborarse en una «Mesa de trabajo primitiva»."
   },
   "MachineParts2": {
     "localized_name": "Placa de circuito",
-    "description": "Placa de circuito necesarias para fabricar armas de precisión. Pueden elaborarse en una Factory Hard 02."
+    "description": "Placa de circuito necesarias para fabricar maquinaria de precisión. Pueden elaborarse en una «Factory Hard 02»."
   },
   "MachingunBullet": {
     "localized_name": "Balas de ametralladora",
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "Huevo negro",
-    "description": "PalEgg Dark 01. Se oye un murmullo irregular en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dark 01. Se oye un murmullo irregular en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dark_02": {
     "localized_name": "Huevo negro",
-    "description": "PalEgg Dark 02. Se oye un murmullo irregular en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dark 02. Se oye un murmullo irregular en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dark_03": {
     "localized_name": "Huevo negro grande",
-    "description": "PalEgg Dark 03. Se oye un latido maligno en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dark 03. Se oye un latido maligno en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dark_04": {
     "localized_name": "Huevo negro grande",
-    "description": "PalEgg Dark 04. Se oye un latido maligno en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dark 04. Se oye un latido maligno en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dark_05": {
     "localized_name": "Huevo negro gigantesco",
-    "description": "PalEgg Dark 05. Se oyen los movimientos de una criatura del abismo a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dark 05. Se oyen los movimientos de una criatura con un alma del abismo a punto de nacer. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dragon_01": {
     "localized_name": "Huevo de dragón",
-    "description": "PalEgg Dragon 01. Se oye un murmullo travieso en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dragon 01. Se oye un murmullo travieso en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dragon_02": {
     "localized_name": "Huevo de dragón",
-    "description": "PalEgg Dragon 02. Se oye un murmullo travieso en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dragon 02. Se oye un murmullo travieso en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dragon_03": {
     "localized_name": "Huevo de dragón grande",
-    "description": "PalEgg Dragon 03. Se oye un latido insólito en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dragon 03. Se oye un latido insólito en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dragon_04": {
     "localized_name": "Huevo de dragón grande",
-    "description": "PalEgg Dragon 04. Se oye un latido insólito en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dragon 04. Se oye un latido insólito en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Dragon_05": {
     "localized_name": "Huevo de dragón gigantesco",
-    "description": "PalEgg Dragon 05. Se oyen los movimientos de una criatura de alma majestuosa a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Dragon 05. Se oyen los movimientos de una criatura de alma majestuosa a punto de nacer. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Earth_01": {
     "localized_name": "Huevo rugoso",
-    "description": "PalEgg Earth 01. Se oye un plácido murmullo en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Earth 01. Se oye un plácido murmullo en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Earth_02": {
     "localized_name": "Huevo rugoso",
-    "description": "PalEgg Earth 02. Se oye un plácido murmullo en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Earth 02. Se oye un plácido murmullo en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Earth_03": {
     "localized_name": "Huevo rugoso grande",
-    "description": "PalEgg Earth 03. Se oye un solemne latido en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Earth 03. Se oye un solemne latido en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Earth_04": {
     "localized_name": "Huevo rugoso grande",
-    "description": "PalEgg Earth 04. Se oye un solemne latido en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Earth 04. Se oye un solemne latido en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Earth_05": {
     "localized_name": "Huevo rugoso gigantesco",
-    "description": "PalEgg Earth 05. Se oyen los movimientos de una criatura de alma terrestre a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Earth 05. Se oyen los movimientos de una criatura de alma terrestre a punto de nacer. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "Huevo chispeante",
-    "description": "PalEgg Electricity 01. Se oyen débiles chispazos en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Electricity 01. Se oyen débiles chispazos en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Electricity_02": {
     "localized_name": "Huevo chispeante",
-    "description": "PalEgg Electricity 02. Se oyen débiles chispazos en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Electricity 02. Se oyen débiles chispazos en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Electricity_03": {
     "localized_name": "Huevo chispeante grande",
-    "description": "PalEgg Electricity 03. Se oye un latido enérgico. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Electricity 03. Se oye un latido enérgico. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Electricity_04": {
     "localized_name": "Huevo chispeante grande",
-    "description": "PalEgg Electricity 04. Se oye un latido enérgico. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Electricity 04. Se oye un latido enérgico. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Electricity_05": {
     "localized_name": "Huevo chispeante gigantesco",
-    "description": "PalEgg Electricity 05. Se oyen los movimientos de una criatura de alma feroz a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Electricity 05. Se oyen los movimientos de una criatura de alma feroz a punto de nacer. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Fire_01": {
     "localized_name": "Huevo ardiente",
-    "description": "PalEgg Fire 01. Se oye un débil crepitar en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Fire 01. Se oye un débil crepitar en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Fire_02": {
     "localized_name": "Huevo ardiente",
-    "description": "PalEgg Fire 02. Se oye un débil crepitar en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Fire 02. Se oye un débil crepitar en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Fire_03": {
     "localized_name": "Huevo ardiente grande",
-    "description": "PalEgg Fire 03. Se oye un latido ardiente. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Fire 03. Se oye un latido ardiente. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Fire_04": {
     "localized_name": "Huevo ardiente grande",
-    "description": "PalEgg Fire 04. Se oye un latido ardiente. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Fire 04. Se oye un latido ardiente. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Fire_05": {
     "localized_name": "Huevo ardiente gigantesco",
-    "description": "PalEgg Fire 05. Se oyen los movimientos de una criatura de alma ardiente a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Fire 05. Se oyen los movimientos de una criatura de alma ardiente a punto de nacer. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Ice_01": {
     "localized_name": "Huevo escarchado",
-    "description": "PalEgg Ice 01. Se oye un débil murmullo escarchado en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Ice 01. Se oye un débil murmullo escarchado en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Ice_02": {
     "localized_name": "Huevo escarchado",
-    "description": "PalEgg Ice 02. Se oye un débil murmullo escarchado en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Ice 02. Se oye un débil murmullo escarchado en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Ice_03": {
     "localized_name": "Huevo escarchado grande",
-    "description": "PalEgg Ice 03. Se oye un latido helado en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Ice 03. Se oye un latido helado en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Ice_04": {
     "localized_name": "Huevo escarchado grande",
-    "description": "PalEgg Ice 04. Se oye un latido helado en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Ice 04. Se oye un latido helado en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Ice_05": {
     "localized_name": "Huevo escarchado gigantesco",
-    "description": "PalEgg Ice 05. Se oyen los movimientos de una criatura de alma a bajo cero a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Ice 05. Se oyen los movimientos de una criatura de alma a cero absoluto a punto de nacer. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Leaf_01": {
     "localized_name": "Huevo hierba",
-    "description": "PalEgg Leaf 01. Se oye un murmullo vigoroso en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Leaf 01. Se oye un murmullo vigoroso en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Leaf_02": {
     "localized_name": "Huevo hierba",
-    "description": "PalEgg Leaf 02. Se oye un murmullo vigoroso en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Leaf 02. Se oye un murmullo vigoroso en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Leaf_03": {
     "localized_name": "Huevo hierba grande",
-    "description": "PalEgg Leaf 03. Se oye un latido lleno de vida. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Leaf 03. Se oye un latido lleno de vida. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Leaf_04": {
     "localized_name": "Huevo hierba grande",
-    "description": "PalEgg Leaf 04. Se oye un latido lleno de vida. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Leaf 04. Se oye un latido lleno de vida. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Leaf_05": {
     "localized_name": "Huevo hierba gigantesco",
-    "description": "PalEgg Leaf 05. Se oyen los movimientos de una criatura de alma verde a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Leaf 05. Se oyen los movimientos de una criatura de alma verde intenso a punto de nacer. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_MutationPal": {
     "localized_name": "en text",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "Huevo metamorfo",
-    "description": "PalEgg MutationPal 01. Huevo que presenta una mutación especial. Usa una Incubadora para que eclosione."
+    "description": "PalEgg MutationPal 01. Huevo que presenta una mutación especial y que solo aparece en muy contadas ocasiones. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "Huevo metamorfo",
-    "description": "PalEgg MutationPal 02. Huevo que presenta una mutación especial. Usa una Incubadora para que eclosione."
+    "description": "PalEgg MutationPal 02. Huevo que presenta una mutación especial y que solo aparece en muy contadas ocasiones. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "Huevo metamorfo grande",
-    "description": "PalEgg MutationPal 03. Huevo que presenta una mutación especial. Usa una Incubadora para que eclosione."
+    "description": "PalEgg MutationPal 03. Huevo que presenta una mutación especial y que solo aparece en muy contadas ocasiones. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "Huevo metamorfo grande",
-    "description": "PalEgg MutationPal 04. Huevo que presenta una mutación especial. Usa una Incubadora para que eclosione."
+    "description": "PalEgg MutationPal 04. Huevo que presenta una mutación especial y que solo aparece en muy contadas ocasiones. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "Huevo metamorfo gigantesco",
-    "description": "PalEgg MutationPal 05. Huevo que presenta una mutación especial. Usa una Incubadora para que eclosione."
+    "description": "PalEgg MutationPal 05. Huevo que presenta una mutación especial y que solo aparece en muy contadas ocasiones. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Normal_01": {
     "localized_name": "Huevo común",
-    "description": "PalEgg Normal 01. Se oye un débil murmullo en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Normal 01. Se oye un débil murmullo en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Normal_02": {
     "localized_name": "Huevo común",
-    "description": "PalEgg Normal 02. Se oye un débil murmullo en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Normal 02. Se oye un débil murmullo en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Normal_03": {
     "localized_name": "Huevo común grande",
-    "description": "PalEgg Normal 03. Se oye un suave latido. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Normal 03. Se oye un suave latido. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Normal_04": {
     "localized_name": "Huevo común grande",
-    "description": "PalEgg Normal 04. Se oye un suave latido. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Normal 04. Se oye un suave latido. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Normal_05": {
     "localized_name": "Huevo común gigantesco",
-    "description": "PalEgg Normal 05. Se oyen los movimientos de una criatura de buen corazón a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Normal 05. Se oyen los movimientos de una criatura de buen corazón a punto de nacer. Usa una «Incubadora» para que eclosione."
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "Huevo metamorfo brillante",
+    "description": "PalEgg SpecialMutationPal 01. Un huevo con una mutación considerada excepcional, incluso entre los huevos metamorfos más insólitos. Su bello resplandor oculta un sinfín de posibilidades..."
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "Huevo metamorfo brillante",
+    "description": "PalEgg SpecialMutationPal 02. Un huevo con una mutación considerada excepcional, incluso entre los huevos metamorfos más insólitos. Su bello resplandor oculta un sinfín de posibilidades..."
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "Huevo metamorfo grande y brillante",
+    "description": "PalEgg SpecialMutationPal 03. Un huevo con una mutación considerada excepcional, incluso entre los huevos metamorfos más insólitos. Su bello resplandor oculta un sinfín de posibilidades..."
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "Huevo metamorfo grande y brillante",
+    "description": "PalEgg SpecialMutationPal 04. Un huevo con una mutación considerada excepcional, incluso entre los huevos metamorfos más insólitos. Su bello resplandor oculta un sinfín de posibilidades..."
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "Huevo metamorfo gigantesco y brillante",
+    "description": "PalEgg SpecialMutationPal 05. Un huevo con una mutación considerada excepcional, incluso entre los huevos metamorfos más insólitos. Su bello resplandor oculta un sinfín de posibilidades..."
   },
   "PalEgg_Water_01": {
     "localized_name": "Huevo empapado",
-    "description": "PalEgg Water 01. Se oye un murmullo cristalino en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Water 01. Se oye un murmullo cristalino en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Water_02": {
     "localized_name": "Huevo empapado",
-    "description": "PalEgg Water 02. Se oye un murmullo cristalino en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Water 02. Se oye un murmullo cristalino en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Water_03": {
     "localized_name": "Huevo empapado grande",
-    "description": "PalEgg Water 03. Se oye un latido puro en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Water 03. Se oye un latido puro en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Water_04": {
     "localized_name": "Huevo empapado grande",
-    "description": "PalEgg Water 04. Se oye un latido puro en su interior. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Water 04. Se oye un latido puro en su interior. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_Water_05": {
     "localized_name": "Huevo empapado gigantesco",
-    "description": "PalEgg Water 05. Se oyen los movimientos de una criatura de alma traslúcida a punto de nacer. Usa una Incubadora para que eclosione."
+    "description": "PalEgg Water 05. Se oyen los movimientos de una criatura de alma pura a punto de nacer. Usa una «Incubadora» para que eclosione."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "Huevo de Astralym",
+    "description": "Una sustancia con forma de huevo creada por Zenara a partir de una muestra biológica de Astralym. El vástago del Cataclismo irradia ahora una luz serena y apacible, a la espera de nacer."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "Huevo siniestro",
-    "description": "PalEgg WorldTree 01 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una Incubadora para que eclosione."
+    "description": "PalEgg WorldTree 01 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "Huevo siniestro",
-    "description": "PalEgg WorldTree 02 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una Incubadora para que eclosione."
+    "description": "PalEgg WorldTree 02 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "Huevo siniestro grande",
-    "description": "PalEgg WorldTree 03 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una Incubadora para que eclosione."
+    "description": "PalEgg WorldTree 03 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "Huevo siniestro grande",
-    "description": "PalEgg WorldTree 04 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una Incubadora para que eclosione."
+    "description": "PalEgg WorldTree 04 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una «Incubadora» para que eclosione."
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "Huevo siniestro gigantesco",
-    "description": "PalEgg WorldTree 05 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una Incubadora para que eclosione."
+    "description": "PalEgg WorldTree 05 Huevo misterioso que alberga la energía del Árbol del Mundo. Usa una «Incubadora» para que eclosione."
   },
   "PalFluid": {
     "localized_name": "Mucosidad de Pal acuático",
@@ -6489,7 +6521,7 @@
   },
   "PalGenderReverse": {
     "localized_name": "Conversor Pal",
-    "description": "Un remedio misterioso que permite cambiar el sexo del Pal. Se puede utilizar en una Mesa de operaciones Pal."
+    "description": "Una sustancia misteriosa que permite invertir el sexo del Pal. Se puede utilizar en una «Mesa de operaciones Pal»."
   },
   "PalHealingGrenade": {
     "localized_name": "Granada curapals",
@@ -6557,275 +6589,275 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "Implante: Entrenador sanador",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "Implante desechable: Maestría trascendental",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "Implante desechable: Cuerpo adamantino",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "Implante desechable: Llama Eterna",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "Implante desechable: Invasor",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "Implante desechable: Leyenda",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
     "localized_name": "Implante desechable: Velocidad sobrenatural",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "Implante desechable: Babysitter",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "Implante desechable: Blindaje pesado",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "Implante desechable: Inmortal",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "Implante desechable: Constitución única",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "Implante desechable: Maestro",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "Implante desechable: Dios demoníaco",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "Implante desechable: Ayuno supremo",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "Implante desechable: Corazón de rey inmutable",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "Implante desechable: Poco común",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
     "localized_name": "Implante desechable: Surcacielos",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "Implante desechable: Salvación",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
     "localized_name": "Implante desechable: Máquina imparable",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "Implante desechable: Rey de las olas",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "Implante desechable: Vampírico",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "Implante desechable: Bruja",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
     "localized_name": "Implante desechable: Espada sagrada de doble filo",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "Implante desechable: Dios destructor",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
     "localized_name": "Implante desechable: La mano del diablo",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
     "localized_name": "Implante desechable: Muro de carne sagrado",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "Implante desechable: Semillero del árbol sagrado",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "Implante desechable: Salto dimensional",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
     "localized_name": "Implante desechable: Ermitaño",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "Implante: Tranquilo y sereno",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "Implante: Impaciente",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "Implante: Diligencia",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "Implante: Maestría",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "Implante: Maestría trascendental",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "Implante: Piel curtida",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "Implante: Físico fortachón",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "Implante: Cuerpo adamantino",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "Implante: Filántropo",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "Implante: Rapidez",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "Implante: Corredor",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "Implante: Velocidad sobrenatural",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "Implante: Insomnio",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "Implante: Relax",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "Implante: Impulsividad",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "Implante: Valentía",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "Implante: Ferocidad",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "Implante: Dios demoníaco",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "Implante: Explotación",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "Implante: Inapetencia",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "Implante: Huelga de hambre",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "Implante: Ayuno supremo",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "Implante: Actitud positiva",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "Implante: Adicción al trabajo",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "Implante: Corazón de rey inmutable",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Implante: Prevención de fatiga",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "Implante: Recarga maestra",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "Implante: Nobleza",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "Implante: Linaje superior",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "Implante: Energía inagotable",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
     "localized_name": "Implante: Vigor de juventud",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "Implante: Máquina imparable",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "Implante: Nado ágil",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "Implante: Maestría en natación",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "Implante: General de asalto",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "Implante: Estrat. de la fortaleza",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "Implante: Líder talador",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "Implante: Jefe minero",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "Implante: Animador",
-    "description": "Implante que se coloca en el cuerpo del Pal. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una Mesa de operaciones Pal."
+    "description": "Implante que se inserta en el cuerpo de un Pal para cambiar sus habilidades pasivas. Si lo llevas encima, podrás seleccionar la técnica pasiva correspondiente en una «Mesa de operaciones Pal»."
   },
   "PalRevive": {
     "localized_name": "Revitalizador",
@@ -6877,15 +6909,15 @@
   },
   "PalSummon": {
     "localized_name": "Tabla de Bellanoir",
-    "description": "Una tabla con el dibujo de un Bellanoir. Si se la ofreces a Altar de invocación, podrás invocar a un poderoso Pal."
+    "description": "Una tabla con el dibujo de Bellanoir. Si se la ofreces al «Altar de invocación», podrás invocar a un poderoso Pal."
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "Tabla de Xenolord",
-    "description": "Una tabla con el dibujo de un Xenolord. Si se la ofreces a Altar de invocación, podrás invocar a un poderosoXenolord[Lv 65]."
+    "description": "Una tabla con el dibujo de Xenolord. Si se la ofreces al «Altar de invocación», podrás invocar a Xenolord nv. 65, un Pal extremadamente poderoso."
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "Tabla de Xenolord (Ultra)",
-    "description": "Una tabla rebosante del poder de un Xenolord. Si se la ofreces a Altar de invocación, podrás invocar a un Xenolord[Lv ??] de fuerza descomunal."
+    "description": "Una tabla rebosante del poder de Xenolord. Si se la ofreces al «Altar de invocación», podrás invocar a Xenolord [nv. 80], un Pal de fuerza descomunal."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "Trozo de tabla de Xenolord",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "Tabla de Blazamut Ryu",
-    "description": "Una tabla con el dibujo de un KingBahamut Dragon. Si se la ofreces a Altar de invocación, podrás invocar a un poderosoKingBahamut Dragon [nv. 55]."
+    "description": "Una tabla con el dibujo de KingBahamut Dragon. Si se la ofreces al «Altar de invocación», podrás invocar a KingBahamut Dragon nv. 55, un Pal extremadamente poderoso."
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "Tabla de Blazamut Ryu (Ultra)",
-    "description": "Una tabla rebosante del poder de un KingBahamut Dragon. Si se la ofreces a Altar de invocación, podrás invocar a un KingBahamut Dragon [nv. ??] de fuerza descomunal."
+    "description": "Una tabla rebosante del poder de KingBahamut Dragon. Si se la ofreces al «Altar de invocación», podrás invocar a KingBahamut Dragon [nv. 80], un Pal de fuerza descomunal."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "Trozo de tabla de Blazamut Ryu",
@@ -6913,11 +6945,11 @@
   },
   "PalSummon_LegendDeer": {
     "localized_name": "Tabla de Legend Deer",
-    "description": "Una tabla con el dibujo de un Hartalis. Si se la ofreces a Altar de invocación, podrás invocar a un poderosoHartalis[Lv 70]."
+    "description": "Una tabla con el dibujo de Hartalis. Si se la ofreces al «Altar de invocación», podrás invocar a Hartalis nv. 70, un Pal extremadamente poderoso.."
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "Tabla de Legend Deer (Ultra)",
-    "description": "Una tabla rebosante del poder de un Hartalis. Si se la ofreces a Altar de invocación, podrás invocar a un Hartalis[Lv ??] de fuerza descomunal."
+    "description": "Una tabla rebosante del poder de Hartalis. Si se la ofreces al «Altar de invocación», podrás invocar a Hartalis [nv. 80], un Pal de fuerza descomunal."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "Trozo de tabla de Legend Deer",
@@ -6929,15 +6961,15 @@
   },
   "PalSummon_NightLady": {
     "localized_name": "Tabla de Bellanoir",
-    "description": "Una tabla con el dibujo de un Bellanoir. Si se la ofreces a Altar de invocación, podrás invocar a un poderoso Pal al nv. 35."
+    "description": "Una tabla con el dibujo de Bellanoir. Si se la ofreces al «Altar de invocación», podrás invocar a Bellanoir nv. 35, un Pal de gran poder."
   },
   "PalSummon_NightLady_Dark": {
     "localized_name": "Tabla de Bellanoir Libero",
-    "description": "Una tabla con el dibujo de un NightLady Dark. Si se la ofreces a Altar de invocación, podrás invocar a un poderoso Pal al nv. 45."
+    "description": "Una tabla con el dibujo de NightLady Dark. Si se la ofreces al «Altar de invocación», podrás invocar a NightLady Dark nv. 45, un Pal extremadamente poderoso."
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "Tabla de Bellanoir Libero (Ultra)",
-    "description": "Una tabla rebosante del poder de un NightLady Dark. Si se la ofreces a Altar de invocación, podrás invocar a un NightLady Dark [nv. ??] de fuerza descomunal."
+    "description": "Una tabla rebosante del poder de NightLady Dark. Si se la ofreces al «Altar de invocación», podrás invocar a NightLady Dark [nv. 80], un Pal de fuerza descomunal."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "Trozo de roca de Bellanoir Libero",
@@ -6953,27 +6985,27 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "Sello celestial",
-    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Si se ofrece en un Altar de invocación, permite invocar a un ser colosal."
+    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Si se ofrece en un «Altar de invocación», permite invocar a un ser poderoso (nv. 50)."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "Sello celestial «Maestro»",
-    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Si se ofrece en un Altar de invocación, permite invocar a un ser de extraordinario poder."
+    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Si se ofrece en un «Altar de invocación», permite invocar a un ser de fuerza descomunal (nv. 80)."
   },
   "PalUpgradeStone": {
     "localized_name": "Espíritu de Pal pequeño",
-    "description": "Alma abandonada de un pequeño Pal. Si se la ofreces a la Estatua de Poder, podrás extraer sus poderes ocultos."
+    "description": "Alma abandonada de un pequeño Pal. Si se la ofreces a la «Estatua de Poder», podrás extraer su potencial oculto."
   },
   "PalUpgradeStone2": {
     "localized_name": "Espíritu de Pal mediano",
-    "description": "Alma abandonada de Pal. Si se la ofreces a la Estatua de Poder, podrás extraer sus poderes ocultos."
+    "description": "Alma abandonada de un Pal. Si se la ofreces a la «Estatua de Poder», podrás extraer su potencial oculto."
   },
   "PalUpgradeStone3": {
     "localized_name": "Espíritu de Pal grande",
-    "description": "Alma abandonada de un gran Pal. Si se la ofreces a la Estatua de Poder, podrás extraer sus poderes ocultos."
+    "description": "Alma abandonada de un gran Pal. Si se la ofreces a la «Estatua de Poder», podrás extraer su potencial oculto."
   },
   "PalUpgradeStone4": {
     "localized_name": "Espíritu de Pal definitivo",
-    "description": "Alma abandonada de un Pal fuerte y vigoroso. Si se la ofreces a la Estatua de Poder, podrás extraer sus poderes ocultos."
+    "description": "Alma abandonada de un Pal fuerte y vigoroso. Si se la ofreces a la «Estatua de Poder», podrás extraer su potencial oculto."
   },
   "Pal_crystal_L": {
     "localized_name": "Trozo de Paldium",
@@ -7013,7 +7045,7 @@
   },
   "Plastic": {
     "localized_name": "Plastiacero",
-    "description": "Material especial que se fabrica con Petróleo crudo y metal. Puede elaborarse en Horno eléctrico."
+    "description": "Material especial que se fabrica con Petróleo crudo y metal. Puede elaborarse en un «Horno eléctrico»."
   },
   "PlasticArmor": {
     "localized_name": "Armadura de plastiacero",
@@ -7119,9 +7151,45 @@
     "localized_name": "Prueba de la victoria",
     "description": "La insignia de honor que se otorga solo a los vencedores. Quien la lleve demostrará su superioridad en el campo de batalla."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "Disfraz de Marcus",
+    "description": "Un disfraz que te convierte en Marcus."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "Disfraz de Axel",
+    "description": "Un disfraz que te convierte en Axel."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "Disfraz de Lily",
+    "description": "Un disfraz que te convierte en Lily."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "Disfraz de Zoe",
+    "description": "Un disfraz que te convierte en Zoe."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "Armadura Depresso",
     "description": "Parte del torso de un disfraz inspirado en Depresso."
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "Disfraz de Saya",
+    "description": "Un disfraz que te convierte en Saya."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "Disfraz de Victor",
+    "description": "Un disfraz que te convierte en Victor."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "Disfraz de Auri",
+    "description": "Un disfraz que te convierte en Auri."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "Disfraz de Björn",
+    "description": "Un disfraz que te convierte en Björn."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "Disfraz de Zenara",
+    "description": "Un disfraz que te convierte en Zenara. Es rarísimo conseguir algo así."
   },
   "PoisonMushroom": {
     "localized_name": "Seta misteriosa",
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "Estatua de Lifmunk",
-    "description": "Una misteriosa estatua de Pal que puede acabar en tu poder tras capturar a muchos Pals. Los jugadores pueden mejorar sus habilidades haciendo ofrendas a determinadas estatuas."
+    "description": "Misteriosa estatua Pal que se encuentra por todo Palápagos. Los jugadores pueden mejorar sus habilidades haciendo ofrendas a determinadas estatuas."
   },
   "Relic_01": {
     "localized_name": "Estatua de Lamball",
@@ -7708,7 +7776,7 @@
     "description": "Al usarla con un Pal, este aprenderá FlareTornado."
   },
   "SkillCard_FrostBreath": {
-    "localized_name": "Fruta técnica de dragón: Aliento helador",
+    "localized_name": "Fruta técnica de hielo: Aliento helador",
     "description": "Al usarla con un Pal, este aprenderá FrostBreath."
   },
   "SkillCard_GhostFlame": {
@@ -7953,7 +8021,7 @@
   },
   "SkillUnlock_BadCatgirl": {
     "localized_name": "Escopeta de Nyafia",
-    "description": "La escopeta de Nyafia. Al activar la técnica de compañero,Nyafia disparará a todo trapo su escopeta contra los enemigos cercanos."
+    "description": "La escopeta de Nyafia. Al activar la técnica de compañero, Nyafia disparará a todo trapo su escopeta contra los enemigos cercanos."
   },
   "SkillUnlock_BirdDragon": {
     "localized_name": "Sillín de Vanwyrm",
@@ -8017,7 +8085,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Sillín de Tetroise",
-    "description": "Si lo llevas encima, podrás montar a lomos de Tetroise ."
+    "description": "Si lo llevas encima, podrás montar a lomos de Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Sillín de Tetroise Primo",
@@ -8285,7 +8353,7 @@
   },
   "SkillUnlock_LegendDeer": {
     "localized_name": "Sillín de Hartalis",
-    "description": "Si lo llevas encima, podrás montarHartalisa lomos de y tender una barrera para protegerte de los ataques."
+    "description": "Si lo llevas encima, podrás montar a lomos de Hartalis y tender una barrera para protegerte de los ataques."
   },
   "SkillUnlock_LotusDragon": {
     "localized_name": "Sillín de Ophydia",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "Madera",
-    "description": "Material para construir edificios y objetos. Se puede obtener talando árboles."
+    "description": "Material para construir edificios y objetos. Se obtiene principalmente talando árboles. Se puede descomponer en Fibra usando una «Trituradora»."
   },
   "Wood_Ancient": {
     "localized_name": "Corteza antigua",
@@ -9313,23 +9381,23 @@
   },
   "YakushimaHeadEquip001": {
     "localized_name": "Máscara sagrada",
-    "description": "[Colaboración con Terraria] Casco defensivo hecho de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
+    "description": "[Colaboración con Terraria] Protección para la cabeza hecha de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
   },
   "YakushimaHeadEquip001_2": {
     "localized_name": "Máscara sagrada",
-    "description": "[Colaboración con Terraria] Casco defensivo hecho de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
+    "description": "[Colaboración con Terraria] Protección para la cabeza hecha de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
   },
   "YakushimaHeadEquip001_3": {
     "localized_name": "Máscara sagrada",
-    "description": "[Colaboración con Terraria] Casco defensivo hecho de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
+    "description": "[Colaboración con Terraria] Protección para la cabeza hecha de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
   },
   "YakushimaHeadEquip001_4": {
     "localized_name": "Máscara sagrada",
-    "description": "[Colaboración con Terraria] Casco defensivo hecho de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
+    "description": "[Colaboración con Terraria] Protección para la cabeza hecha de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
   },
   "YakushimaHeadEquip001_5": {
     "localized_name": "Máscara sagrada",
-    "description": "[Colaboración con Terraria] Casco defensivo hecho de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
+    "description": "[Colaboración con Terraria] Protección para la cabeza hecha de Lingote sagrado. Está imbuido de poder sagrado y aumenta el daño que infligen «Filomiau», «Excalibur», «Espada Terra» y «Legendario Filomiau»."
   },
   "YakushimaHeadEquip002": {
     "localized_name": "Tocado sagrado",

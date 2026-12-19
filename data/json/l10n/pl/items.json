@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "Pas Warsecta Terra",
-    "description": "Akcesorium, które znacznie zwiększa obronę oraz HP."
+    "description": "Akcesorium, które znacznie zwiększa obronę oraz maksymalne zdrowie."
   },
   "Accessory_DarkResist_1": {
     "localized_name": "Pierścień Mrocznej Odporności",
@@ -81,15 +81,15 @@
   },
   "Accessory_DragonResist_1": {
     "localized_name": "Pierścień Smoczej Odporności",
-    "description": "Akcesorium, które nieznacznie zmniejsza obrażenia smocze."
+    "description": "Akcesorium, które zmniejsza obrażenia smocze."
   },
   "Accessory_DragonResist_2": {
     "localized_name": "Pierścień Smoczej Odporności",
-    "description": "Akcesorium, które nieznacznie zmniejsza obrażenia smocze."
+    "description": "Akcesorium, które zmniejsza obrażenia smocze."
   },
   "Accessory_DragonResist_3": {
     "localized_name": "Pierścień Smoczej Odporności",
-    "description": "Akcesorium, które nieznacznie zmniejsza obrażenia smocze."
+    "description": "Akcesorium, które zmniejsza obrażenia smocze."
   },
   "Accessory_EarthResist_1": {
     "localized_name": "Pierścień Ziemnej Odporności",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Podkoszulek przeciwwybuchowy",
-    "description": "Lekki, a zarazem wytrzymały podkoszulek wykonany ze specjalnych włókien. Neutralizuje obrażenia od wybuchów."
+    "description": "Podkoszulek wykonany z materiału: UniqueMaterial Mothman. Ma mechanizm niwelujący siłę pobliskich wybuchów i neutralizuje obrażenia od wybuchów zadawane noszącemu oraz Palowi walczącemu u jego boku."
   },
   "Accessory_FireResist_1": {
     "localized_name": "Pierścień Ognistej Odporności",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "Talizman zwiadowców",
-    "description": "Akcesorium, które znacznie zwiększa żaroodporność i mrozoodporność. Znacznie podnosi również poziom HP gracza."
+    "description": "Akcesorium, które znacznie zwiększa żaroodporność i mrozoodporność. Znacznie zwiększa również maksymalne zdrowie."
   },
   "Accessory_HCMW_1": {
     "localized_name": "Talizman wędrownego handlarza",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "Amulet Życia",
-    "description": "Akcesorium, które zwiększa HP."
+    "description": "Akcesorium, które zwiększa maksymalne zdrowie."
   },
   "Accessory_HP_2": {
     "localized_name": "Amulet Życia",
-    "description": "Akcesorium, które zwiększa HP."
+    "description": "Akcesorium, które zwiększa maksymalne zdrowie."
   },
   "Accessory_HP_3": {
     "localized_name": "Amulet Życia",
-    "description": "Akcesorium, które zwiększa HP."
+    "description": "Akcesorium, które zwiększa maksymalne zdrowie."
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "Podkoszulek wieloklimatowy",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "Okulary Poskramiacza Pali",
-    "description": "Okulary Poskramiacza Pali. Noszący nie jest w stanie zmniejszyć HP przeciwnika poniżej 1. Pozwalają dostrzec ukryte talenty Pali."
+    "description": "Okulary Poskramiacza Pali. Noszący nie jest w stanie zmniejszyć HP przeciwnika poniżej 1. Pozwalają dostrzec ukryty potencjał Pali."
   },
   "Accessory_Nonkilling": {
     "localized_name": "Pierścień Miłosierdzia",
@@ -300,8 +300,8 @@
     "description": "Akcesorium, które po założeniu pozwala graczowi wykonać podwójny skok w powietrzu. Umożliwia także wykonanie dwóch zrywów w powietrzu."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Okulary umiejętności",
-    "description": "Okulary służące do wykrywania ukrytych zdolności Pali. Pokazują statystyki HP, Ataku i Obrony w skali 0 do 100."
+    "localized_name": "Okulary potencjału",
+    "description": "Okulary służące do wykrywania ukrytego potencjału Pali. Pokazują wartości potencjału dla HP, Ataku i Obrony w skali od 0 do 100."
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "Pierścień Elektrycznej Odporności",
@@ -1073,7 +1073,7 @@
   },
   "Blueprint_BowGun_Fire_2": {
     "localized_name": "Kusza z ognistymi bełtami: Schemat 1",
-    "description": "Będąc w ekwipunku, odblokowuje przepis naBowGun Fire (Uncommon). Można wykonać przy użyciu: Factory Hard 01."
+    "description": "Będąc w ekwipunku, odblokowuje przepis na BowGun Fire (Uncommon). Można wykonać przy użyciu: Factory Hard 01."
   },
   "Blueprint_BowGun_Fire_3": {
     "localized_name": "Kusza z ognistymi bełtami: Schemat 2",
@@ -1434,6 +1434,10 @@
   "Blueprint_FurHelmet_5": {
     "localized_name": "Opaska z piórami: Schemat 4",
     "description": "Będąc w ekwipunku, odblokowuje przepis na FurHelmet 5 (Legendary). Można wykonać przy użyciu: Prymitywny stół warsztatowy."
+  },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Model jaja Astralyma: Schemat",
+    "description": "Gdy posiadasz lub przechowujesz w bazie, <MapObjectName id=|Furniture PalEgg WorldTreeDragon|/> może zostać postawiony."
   },
   "Blueprint_GatlingGun_2": {
     "localized_name": "Kartaczownica Gatlinga: Schemat 1",
@@ -2189,43 +2193,43 @@
   },
   "Blueprint_Octavia001_Armor_5": {
     "localized_name": "Pancerz V1: Schemat 4",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Octavia001 Armor 5 (Legendary). Do wytworzenia potrzeba: Factory Hard 02."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Octavia001 Armor 5 (Legendary). Do wytworzenia potrzeba: Factory Hard 02."
   },
   "Blueprint_Octavia002_Armor_5": {
     "localized_name": "Pancerz V2: Schemat 4",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Octavia002 Armor 5 (Legendary). Do wytworzenia potrzeba: Factory Hard 03."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Octavia002 Armor 5 (Legendary). Do wytworzenia potrzeba: Factory Hard 03."
   },
   "Blueprint_OctaviaRevolver_2": {
     "localized_name": "Rewolwer strzelca wyborowego: Schemat 1",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Rewolwer strzelca wyborowego (Uncommon). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Rewolwer strzelca wyborowego (Uncommon). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
   },
   "Blueprint_OctaviaRevolver_3": {
     "localized_name": "Rewolwer strzelca wyborowego: Schemat 2",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Rewolwer strzelca wyborowego (Rare). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Rewolwer strzelca wyborowego (Rare). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
   },
   "Blueprint_OctaviaRevolver_4": {
     "localized_name": "Rewolwer strzelca wyborowego: Schemat 3",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Rewolwer strzelca wyborowego (Epic). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Rewolwer strzelca wyborowego (Epic). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
   },
   "Blueprint_OctaviaRevolver_5": {
     "localized_name": "Rewolwer strzelca wyborowego: Schemat 4",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Rewolwer strzelca wyborowego (Legendary). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Rewolwer strzelca wyborowego (Legendary). Do wytworzenia potrzeba: WeaponFactory Dirty 02."
   },
   "Blueprint_OctaviaShotgun_2": {
     "localized_name": "Strzelba z wyrzutem rdzenia: Schemat 1",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Strzelba z wyrzutem rdzenia (Uncommon). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Strzelba z wyrzutem rdzenia (Uncommon). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
   },
   "Blueprint_OctaviaShotgun_3": {
     "localized_name": "Strzelba z wyrzutem rdzenia: Schemat 2",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Strzelba z wyrzutem rdzenia (Rare). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Strzelba z wyrzutem rdzenia (Rare). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
   },
   "Blueprint_OctaviaShotgun_4": {
     "localized_name": "Strzelba z wyrzutem rdzenia: Schemat 3",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Strzelba z wyrzutem rdzenia (Epic). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Strzelba z wyrzutem rdzenia (Epic). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
   },
   "Blueprint_OctaviaShotgun_5": {
     "localized_name": "Strzelba z wyrzutem rdzenia: Schemat 4",
-    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na:Strzelba z wyrzutem rdzenia (Legendary). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
+    "description": "[Ultrakill] Posiadanie tego przedmiotu odblokowuje przepis na: Strzelba z wyrzutem rdzenia (Legendary). Do wytworzenia potrzeba: WeaponFactory Dirty 03."
   },
   "Blueprint_OldRevolver_2": {
     "localized_name": "Stary rewolwer: Schemat 1",
@@ -2352,7 +2356,7 @@
     "description": "Posiadanie tego przedmiotu odblokowuje przepis na: Otomo ElementBoost Leaf 1 (Rare). Do wytworzenia potrzeba: Factory Hard 01."
   },
   "Blueprint_Otomo_ElementBoost_Normal_1_2": {
-    "localized_name": "Gwizdek bez wsparcia: Schemat",
+    "localized_name": "Gwizdek neutralnego wsparcia: Schemat",
     "description": "Posiadanie tego przedmiotu odblokowuje przepis na: Otomo ElementBoost Normal 1 (Rare). Do wytworzenia potrzeba: Factory Hard 01."
   },
   "Blueprint_Otomo_ElementBoost_Water_1_2": {
@@ -3408,12 +3412,12 @@
     "description": "Dowód pokonania: [Dazzi Noct, Zrodzona z burzowych chmur]. Wystarczy mieć go przy sobie, by trwale zwiększyć statystyki trzymanych Pali."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Żeton za Kuproka",
-    "description": "Dowód pokonania: [Kuprok, Kroczące złoże rudy]. Wystarczy mieć go przy sobie, by trwale zwiększyć statystyki trzymanych Pali."
+    "localized_name": "Żeton za Pierdona",
+    "description": "Dowód pokonania: [Pierdon, Kroczące złoże rudy]. Wystarczy mieć go przy sobie, by trwale zwiększyć statystyki trzymanych Pali."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Żeton za Kuproka Cryst",
-    "description": "Dowód pokonania: [Kuprok Cryst, Kroczące złoże lodu]. Wystarczy mieć go przy sobie, by trwale zwiększyć statystyki trzymanych Pali."
+    "localized_name": "Żeton za Pierdona Cryst",
+    "description": "Dowód pokonania: [Pierdon Cryst, Kroczące złoże lodu]. Wystarczy mieć go przy sobie, by trwale zwiększyć statystyki trzymanych Pali."
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "Żeton za Bushiego",
@@ -3593,23 +3597,23 @@
   },
   "Cake": {
     "localized_name": "Ciasto",
-    "description": "Danie spożywane podczas świąt. Włóż je do skrzyni w swoim gospodarstwie hodowlanym, aby Pal złożył wyjątkowo zdrowe jajo."
+    "description": "Danie podawane podczas uroczystości. Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo."
   },
   "Cake02": {
     "localized_name": "Ciasto grzybowe",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, z którego wykluje się osobnik o nieco większym potencjale rozwoju swoich talentów."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, z którego wykluje się osobnik o nieco większych szansach na rozwój potencjału."
   },
   "Cake03": {
     "localized_name": "Ciasto warzywne",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie dwa jaja na raz."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie dwa jaja naraz."
   },
   "Cake04": {
     "localized_name": "Wykwintne ciasto warzywne",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, z którego wykluje się osobnik o większym potencjale rozwoju swoich talentów i bardziej podatny na mutacje."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo. Zwiększy się przy tym szansa na mutację, a wykluty Pal będzie miał większą szansę na rozwój potencjału."
   },
   "Cake05": {
     "localized_name": "Ciasto specjalne",
-    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo, a potomstwo będzie łatwiej dziedziczyć więcej umiejętności pasywnych od rodziców."
+    "description": "Włóż ten smakołyk do skrzyni na terenie obiektu Farma hodowlana. Pal, który się nim posili, nabierze sił i zniesie jajo. Zwiększy to szansę, że potomstwo odziedziczy po rodzicach więcej umiejętności pasywnych."
   },
   "CarbonFiber": {
     "localized_name": "Włókno węglowe",
@@ -3633,7 +3637,7 @@
   },
   "Cement": {
     "localized_name": "Cement",
-    "description": "Cement wykorzystywany do tworzenia różnych konstrukcji. Można go wyprodukować w Factory Hard 01."
+    "description": "Cement to materiał wykorzystywany do budowy konstrukcji. Można go wytworzyć w obiekcie Factory Hard 01."
   },
   "Charcoal": {
     "localized_name": "Węgiel drzewny",
@@ -3885,7 +3889,7 @@
   },
   "CrudeOil": {
     "localized_name": "Ropa naftowa",
-    "description": "Materiał, który można przetworzyć na różne produkty. Pozyskiwany dzięki instalacji Ekstraktor ropy naftowej na złożu ropy."
+    "description": "Materiał, który można przetworzyć na różne produkty. Można go pozyskiwać po umieszczeniu obiektu Ekstraktor ropy naftowej na złożu ropy."
   },
   "Curry": {
     "localized_name": "Curry z Mammoresta",
@@ -3929,7 +3933,7 @@
   },
   "DogCoin": {
     "localized_name": "Psia moneta",
-    "description": "Tajemnicza moneta. Podobno są ludzie, którzy takie zbierają. Mimog zazwyczaj ją ma, ale z jakiegoś powodu nie można jej zdobyć poprzez jego pokonanie."
+    "description": "Tajemnicza moneta. Podobno są ludzie, którzy takie zbierają. Mimog zazwyczaj ją ma, ale z jakiegoś powodu nie można jej zdobyć po jego rozbiorze."
   },
   "DoubleBarrelShotgun": {
     "localized_name": "Dubeltówka",
@@ -3953,23 +3957,23 @@
   },
   "DroneLauncher": {
     "localized_name": "Wyrzutnia dronów",
-    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 8 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
+    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 9 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
   },
   "DroneLauncher_2": {
     "localized_name": "Wyrzutnia dronów",
-    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 8 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
+    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 9 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
   },
   "DroneLauncher_3": {
     "localized_name": "Wyrzutnia dronów",
-    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 8 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
+    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 9 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
   },
   "DroneLauncher_4": {
     "localized_name": "Wyrzutnia dronów",
-    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 8 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
+    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 9 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
   },
   "DroneLauncher_5": {
     "localized_name": "Wyrzutnia dronów",
-    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 8 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
+    "description": "Wyrzutnia wystrzeliwująca drony atakujące autonomicznie. Może rozmieścić do 9 jednostek na raz, zapewniając ciągły ostrzał zaporowy."
   },
   "Eaglestew": {
     "localized_name": "Duszony Galeclaw",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "Jajo",
     "description": "Pyszne po usmażeniu, ale można je też wykorzystać do gotowania różnych posiłków. Produkowane przez Chikipi."
+  },
+  "Egg_Gold": {
+    "localized_name": "Złote jajo",
+    "description": "Bardzo rzadkie jajo, które emanuje złotym blaskiem. Kupcy chętnie zapłacą za nie wysoką cenę."
   },
   "ElecBaton": {
     "localized_name": "Pałka ogłuszająca",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "Włókno",
-    "description": "Włókno zebrane z drzew. Materiał wykorzystywany do tworzenia łuków i podobnych przedmiotów."
+    "description": "Włókno pozyskiwane z drzew. Służy do wytwarzania łuków i innych przedmiotów. Można je również uzyskać, rozkładając Drewno za pomocą urządzenia Kruszarka."
   },
   "FireOrgan": {
     "localized_name": "Narząd ognisty",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "Wysokiej jakości przynęta wędkarska",
-    "description": "Przynęta wędkarska służąca do zwabiania Pali. Ulepszona, dzięki czemu Pale chętniej ją łapią."
+    "description": "Przynęta wędkarska służąca do zwabiania Pali. Została ulepszona, dzięki czemu Pale częściej na nią biorą, a liczba przedmiotów zdobywanych podczas łowienia nieznacznie wzrasta."
   },
   "FishingBait_2_A": {
     "localized_name": "Przynęta wędkarska na szczęście",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "Luksusowa przynęta wędkarska",
-    "description": "Przynęta wędkarska służąca do zwabiania Pali. Dzięki ulepszeniu pasek w minigrze jest teraz nieco większy."
+    "description": "Przynęta wędkarska służąca do zwabiania Pali. Została ulepszona, dzięki czemu pasek w minigrze jest teraz nieco większy, a liczba przedmiotów zdobywanych podczas łowienia nieco wzrasta."
   },
   "FishingBait_3_A": {
     "localized_name": "Kusząca przynęta wędkarska",
@@ -4280,7 +4288,7 @@
     "description": "FragGrenade Leaf przydatny do walki na średnim dystansie. Detonuje kilka sekund po wyrzuceniu, zadając wrogom obrażenia typu Roślinny."
   },
   "FragGrenade_Super": {
-    "localized_name": "Granat odłamkowy M67",
+    "localized_name": "Granat odłamkowy Mk2",
     "description": "Ulepszony granat odłamkowy. Eksploduje po kilka sekund po wyrzuceniu, zadając poważne obrażenia wrogom."
   },
   "FragGrenade_Water": {
@@ -4305,15 +4313,15 @@
   },
   "Fruit__defense_01": {
     "localized_name": "Owoc krzepy",
-    "description": "Cenny owoc, niezwykle trudny do zdobycia. Nieznacznie zwiększa Obronę Pala."
+    "description": "Cenny owoc, niezwykle trudny do zdobycia. Nieznacznie zwiększa potencjał Obrony Pala."
   },
   "Fruit_attack_01": {
     "localized_name": "Owoc potęgi",
-    "description": "Cenny owoc, niezwykle trudny do zdobycia. Nieznacznie zwiększa Atak Pala."
+    "description": "Cenny owoc, niezwykle trudny do zdobycia. Nieznacznie zwiększa potencjał Ataku Pala."
   },
   "Fruit_hp_01": {
     "localized_name": "Owoc życia",
-    "description": "Cenny owoc, niezwykle trudny do zdobycia. Nieznacznie zwiększa HP Pala."
+    "description": "Cenny owoc, niezwykle trudny do zdobycia. Nieznacznie zwiększa potencjał HP Pala."
   },
   "FurArmor": {
     "localized_name": "Zbroja ze skóry",
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "Czapka Shroomera",
-    "description": "Kapelusz stylizowany na Pala MushroomDragon Dark."
+    "description": "Kapelusz stylizowany na Pala Shroomer."
   },
   "HeadEquip059": {
     "localized_name": "Ozdoba do włosów Ghanglera",
@@ -5197,7 +5205,7 @@
   },
   "IceOrgan": {
     "localized_name": "Narząd lodowy",
-    "description": "Materiał pozyskiwany od Pali typu Lodowy. Można go użyć do wytwarzania Trap MineFreeze i innych przedmiotów."
+    "description": "Materiał pozyskiwany od Pali typu Lodowy. Służy między innymi do wytworzenia obiektu Trap MineFreeze."
   },
   "InkBullet": {
     "localized_name": "Atrament do naklejek",
@@ -5517,11 +5525,11 @@
   },
   "MachineParts": {
     "localized_name": "Gwóźdź",
-    "description": "Niezbędny do budowy różnych obiektów. Można go wykonać przy użyciu Prymitywny stół warsztatowy."
+    "description": "Element niezbędny do budowy wielu obiektów. Do wytworzenia potrzebny jest Prymitywny stół warsztatowy."
   },
   "MachineParts2": {
     "localized_name": "Płytka drukowana",
-    "description": "Wymagany do wytworzenia precyzyjnego sprzętu. Można stworzyć przy użyciu Factory Hard 02."
+    "description": "Płytka drukowana to element niezbędny do wytwarzania urządzeń precyzyjnych. Do wytworzenia potrzebny jest Factory Hard 02."
   },
   "MachingunBullet": {
     "localized_name": "Amunicja: Karabin maszynowy",
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "Mroczne jajo",
-    "description": "PalEgg Dark 01. Coś dzikiego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dark 01. W środku czuć nieregularne ruchy. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dark_02": {
     "localized_name": "Mroczne jajo",
-    "description": "PalEgg Dark 02. Coś dzikiego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dark 02. W środku czuć nieregularne ruchy. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dark_03": {
     "localized_name": "Duże mroczne jajo",
-    "description": "PalEgg Dark 03. Wściekły skowyt rozlega się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dark 03. W środku czuć złowrogie bicie serca. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dark_04": {
     "localized_name": "Duże mroczne jajo",
-    "description": "PalEgg Dark 04. Wściekły skowyt rozlega się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dark 04. W środku czuć złowrogie bicie serca. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dark_05": {
     "localized_name": "Ogromne mroczne jajo",
-    "description": "PalEgg Dark 05. Cienista dusza woła w środku — jakby miał się narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dark 05. W środku czuć pulsowanie duszy otchłani, jakby z jaja miał się z niej narodzić potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dragon_01": {
     "localized_name": "Smocze jajo",
-    "description": "PalEgg Dragon 01. Coś psotnego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dragon 01. Czuć, że w środku porusza się coś psotnego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dragon_02": {
     "localized_name": "Smocze jajo",
-    "description": "PalEgg Dragon 02. Coś psotnego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dragon 02. Czuć, że w środku porusza się coś psotnego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dragon_03": {
     "localized_name": "Duże smocze jajo",
-    "description": "PalEgg Dragon 03. Coś dziwnego pulsuje w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dragon 03. W środku czuć bicie serca o niespotykanej sile. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dragon_04": {
     "localized_name": "Duże smocze jajo",
-    "description": "PalEgg Dragon 04. Coś dziwnego pulsuje w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dragon 04. W środku czuć bicie serca o niespotykanej sile. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Dragon_05": {
     "localized_name": "Ogromne smocze jajo",
-    "description": "PalEgg Dragon 05. Poważna dusza rozbrzmiewa echem w środku — jakby miał się narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Dragon 05. W środku czuć pulsowanie majestatycznej duszy, jakby z jaja miał się wykluć potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Earth_01": {
     "localized_name": "Kamienne jajo",
-    "description": "PalEgg Earth 01. Coś spokojnego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Earth 01. Czuć, że w środku porusza się coś spokojnego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Earth_02": {
     "localized_name": "Kamienne jajo",
-    "description": "PalEgg Earth 02. Coś spokojnego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Earth 02. Czuć, że w środku porusza się coś spokojnego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Earth_03": {
     "localized_name": "Duże kamienne jajo",
-    "description": "PalEgg Earth 03. Dostojne dudnienie bije w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Earth 03. W środku czuć głębokie, dostojne dudnienie. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Earth_04": {
     "localized_name": "Duże kamienne jajo",
-    "description": "PalEgg Earth 04. Dostojne dudnienie bije w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Earth 04. W środku czuć głębokie, dostojne dudnienie. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Earth_05": {
     "localized_name": "Ogromne kamienne jajo",
-    "description": "PalEgg Earth 05. Ziemna dusza tętni w środku — jakby miał się narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Earth 05. W środku czuć pulsowanie duszy ziemi, jakby z jaja miał się z niej narodzić potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "Elektryczne jajo",
-    "description": "PalEgg Electricity 01. Coś pełnego energii porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Electricity 01. Czuć, że w środku porusza się coś pełnego energii. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Electricity_02": {
     "localized_name": "Elektryczne jajo",
-    "description": "PalEgg Electricity 02. Coś pełnego energii porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Electricity 02. Czuć, że w środku porusza się coś pełnego energii. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Electricity_03": {
     "localized_name": "Duże elektryczne jajo",
-    "description": "PalEgg Electricity 03. Pulsująca energia wibruje w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Electricity 03. Czuć, że w środku pulsuje potężna energia. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Electricity_04": {
     "localized_name": "Duże elektryczne jajo",
-    "description": "PalEgg Electricity 04. Pulsująca energia wibruje w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Electricity 04. Czuć, że w środku pulsuje potężna energia. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Electricity_05": {
     "localized_name": "Ogromne elektryczne jajo",
-    "description": "PalEgg Electricity 05. Burzliwa dusza rośnie w środku — jakby miał się narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Electricity 05. W środku czuć pulsowanie duszy tak burzliwej, jakby miał z niego narodzić się potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Fire_01": {
     "localized_name": "Ogniste jajo",
-    "description": "PalEgg Fire 01. W środku coś gorącego się porusza. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Fire 01. Czuć, że w środku porusza się coś gorącego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Fire_02": {
     "localized_name": "Ogniste jajo",
-    "description": "PalEgg Fire 02. W środku coś gorącego się porusza. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Fire 02. Czuć, że w środku porusza się coś gorącego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Fire_03": {
     "localized_name": "Duże ogniste jajo",
-    "description": "PalEgg Fire 03. W środku płonie pasja. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Fire 03. W środku czuć bicie serca przepełnionego gorącą pasją. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Fire_04": {
     "localized_name": "Duże ogniste jajo",
-    "description": "PalEgg Fire 04. W środku płonie pasja. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Fire 04. W środku czuć bicie serca przepełnionego gorącą pasją. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Fire_05": {
     "localized_name": "Ogromne ogniste jajo",
-    "description": "PalEgg Fire 05. W środku płonie ognista dusza — jakby miał się z niej wykluć potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Fire 05. W środku czuć pulsowanie płonącej duszy, tak silne, jakby z jaja miał się wykluć potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Ice_01": {
     "localized_name": "Lodowe jajo",
-    "description": "PalEgg Ice 01. Coś zimnego tętni w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Ice 01. Czuć, że w środku porusza się coś zimnego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Ice_02": {
     "localized_name": "Lodowe jajo",
-    "description": "PalEgg Ice 02. Coś zimnego tętni w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Ice 02. Czuć, że w środku porusza się coś zimnego. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Ice_03": {
     "localized_name": "Duże lodowe jajo",
-    "description": "PalEgg Ice 03. >Lodowy puls uderza w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Ice 03. Czuć, że w środku bije lodowate serce. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Ice_04": {
     "localized_name": "Duże lodowe jajo",
-    "description": "PalEgg Ice 04. >Lodowy puls uderza w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Ice 04. Czuć, że w środku bije lodowate serce. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Ice_05": {
     "localized_name": "Ogromne lodowe jajo",
-    "description": "PalEgg Ice 05. Mroźna dusza drży w środku — jakby miał się narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Ice 05. W środku czuć pulsowanie duszy zmrożonej do zera absolutnego, tak silne, jakby miał się z niej narodzić potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Leaf_01": {
     "localized_name": "Roślinne jajo",
-    "description": "PalEgg Leaf 01. Coś pełnego życia porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Leaf 01. Czuć, że w środku porusza się coś pełnego życia. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Leaf_02": {
     "localized_name": "Roślinne jajo",
-    "description": "PalEgg Leaf 02. Coś pełnego życia porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Leaf 02. Czuć, że w środku porusza się coś pełnego życia. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Leaf_03": {
     "localized_name": "Duże roślinne jajo",
-    "description": "PalEgg Leaf 03. W środku tętni potężna siła życiowa. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Leaf 03. Czuć, że w środku tętni potężna siła życiowa. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Leaf_04": {
     "localized_name": "Duże roślinne jajo",
-    "description": "PalEgg Leaf 04. W środku tętni potężna siła życiowa. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Leaf 04. Czuć, że w środku tętni potężna siła życiowa. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Leaf_05": {
     "localized_name": "Ogromne roślinne jajo",
-    "description": "PalEgg Leaf 05. W środku rośnie pełna zieleni dusza — jakby miał się z niej narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Leaf 05. W środku czuć pulsowanie duszy tak pełnej zieleni, jakby miał z niej narodzić się potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_MutationPal": {
     "localized_name": "en text",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "Zmutowane jajo",
-    "description": "PalEgg MutationPal 01. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg MutationPal 01. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "Zmutowane jajo",
-    "description": "PalEgg MutationPal 02. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg MutationPal 02. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "Duże zmutowane jajo",
-    "description": "PalEgg MutationPal 03. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg MutationPal 03. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "Duże zmutowane jajo",
-    "description": "PalEgg MutationPal 04. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg MutationPal 04. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "Ogromne zmutowane jajo",
-    "description": "PalEgg MutationPal 05. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg MutationPal 05. Niezwykle rzadkie jajo, które przeszło wyjątkową mutację. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Normal_01": {
     "localized_name": "Zwykłe jajo",
-    "description": "PalEgg Normal 01. Coś delikatnego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Normal 01. W środku czuć delikatne ruchy. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Normal_02": {
     "localized_name": "Zwykłe jajo",
-    "description": "PalEgg Normal 02. Coś delikatnego porusza się w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Normal 02. W środku czuć delikatne ruchy. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Normal_03": {
     "localized_name": "Duże zwykłe jajo",
-    "description": "PalEgg Normal 03. W środku bije spokojny rytm. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Normal 03. W środku czuć spokojne bicie serca. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Normal_04": {
     "localized_name": "Duże zwykłe jajo",
-    "description": "PalEgg Normal 04. W środku bije spokojny rytm. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Normal 04. W środku czuć spokojne bicie serca. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Normal_05": {
     "localized_name": "Ogromne zwykłe jajo",
-    "description": "PalEgg Normal 05. Delikatna dusza pulsuje w środku — jakby miał się narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Normal 05. W środku czuć kipiącego ducha filantropii, jakby miał z niego narodzić się potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "Lśniące zmutowane jajo",
+    "description": "PalEgg SpecialMutationPal 01. Jajo, które przeszło wyjątkową przemianę, niezwykłą nawet wśród bardzo rzadkich mutacji. Jego olśniewający blask skrywa nieznane możliwości..."
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "Lśniące zmutowane jajo",
+    "description": "PalEgg SpecialMutationPal 02. Jajo, które przeszło wyjątkową przemianę, niezwykłą nawet wśród bardzo rzadkich mutacji. Jego olśniewający blask skrywa nieznane możliwości..."
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "Duże lśniące zmutowane jajo",
+    "description": "PalEgg SpecialMutationPal 03. Jajo, które przeszło wyjątkową przemianę, niezwykłą nawet wśród bardzo rzadkich mutacji. Jego olśniewający blask skrywa nieznane możliwości..."
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "Duże lśniące zmutowane jajo",
+    "description": "PalEgg SpecialMutationPal 04. Jajo, które przeszło wyjątkową przemianę, niezwykłą nawet wśród bardzo rzadkich mutacji. Jego olśniewający blask skrywa nieznane możliwości..."
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "Ogromne lśniące zmutowane jajo",
+    "description": "PalEgg SpecialMutationPal 05. Jajo, które przeszło wyjątkową przemianę, niezwykłą nawet wśród bardzo rzadkich mutacji. Jego olśniewający blask skrywa nieznane możliwości..."
   },
   "PalEgg_Water_01": {
     "localized_name": "Wilgotne jajo",
-    "description": "PalEgg Water 01. Coś pływa w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Water 01. Czuć, że w środku coś pływa. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Water_02": {
     "localized_name": "Wilgotne jajo",
-    "description": "PalEgg Water 02. Coś pływa w środku. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Water 02. Czuć, że w środku coś pływa. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Water_03": {
     "localized_name": "Duże wilgotne jajo",
-    "description": "PalEgg Water 03. W środku wiruje czystość. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Water 03. W środku czuć bicie czystego serca. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Water_04": {
     "localized_name": "Duże wilgotne jajo",
-    "description": "PalEgg Water 04. W środku wiruje czystość. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Water 04. W środku czuć bicie czystego serca. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_Water_05": {
     "localized_name": "Ogromne wilgotne jajo",
-    "description": "PalEgg Water 05. W środku kołysze się spokojna dusza — jakby miał się narodzić potwór. Włóż do Inkubator jaj, by się wykluło."
+    "description": "PalEgg Water 05. W środku czuć pulsowanie duszy tak czystej, jakby miał z niej narodzić się potwór. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "Jajo Astralyma",
+    "description": "Substancja w kształcie jaja stworzona przez Zenarę na podstawie próbki biologicznej pozostawionej przez Astralyma. Dziecię Kataklizmu emanuje teraz łagodnym blaskiem, oczekując chwili ponownych narodzin."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "Złowrogie jajo",
-    "description": "PalEgg WorldTree 01. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg WorldTree 01. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "Złowrogie jajo",
-    "description": "PalEgg WorldTree 02. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg WorldTree 02. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "Duże złowrogie jajo",
-    "description": "PalEgg WorldTree 03. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg WorldTree 03. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "Duże złowrogie jajo",
-    "description": "PalEgg WorldTree 04. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg WorldTree 04. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "Ogromne złowrogie jajo",
-    "description": "PalEgg WorldTree 05. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść w urządzeniu Inkubator jaj, by się wykluło."
+    "description": "PalEgg WorldTree 05. Tajemnicze jajo nasycone energią Drzewa Świata. Umieść je w urządzeniu Inkubator jaj, by się wykluło."
   },
   "PalFluid": {
     "localized_name": "Śluz wodnych Pali",
@@ -6489,7 +6521,7 @@
   },
   "PalGenderReverse": {
     "localized_name": "Rewerser Pala",
-    "description": "Specyfik umożliwiający zmianę płci Pala. Do użycia potrzebny jest Stół operacyjny dla Pali."
+    "description": "Tajemniczy specyfik pozwalający zmienić płeć Pala. Do jego użycia potrzebny jest obiekt Stół operacyjny dla Pali."
   },
   "PalHealingGrenade": {
     "localized_name": "Granat uzdrawiający Pale",
@@ -6557,275 +6589,275 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "Implant: Regenerator zdrowia",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "Jednorazowy implant: Mistrzowska technika",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "Jednorazowy implant: Diamentowe ciało",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "Jednorazowy implant: Wieczny płomień",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "Jednorazowy implant: Najeźdźca",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "Jednorazowy implant: Legenda",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
     "localized_name": "Jednorazowy implant: Nadzwyczajna szybkość",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "Jednorazowy implant: Niania",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "Jednorazowy implant: Ciężki pancerz",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "Jednorazowy implant: Nieśmiertelność",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "Jednorazowy implant: Osobliwa natura",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "Jednorazowy implant: Mistrz łowiska",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "Jednorazowy implant: Demoniczny bóg",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "Jednorazowy implant: Asceta",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "Jednorazowy implant: Niezachwiany duch",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "Jednorazowy implant: Rzadkość",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
     "localized_name": "Jednorazowy implant: Podniebny krok",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "Jednorazowy implant: Wybawca",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
     "localized_name": "Jednorazowy implant: Perpetuum mobile",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "Jednorazowy implant: Król fal",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "Jednorazowy implant: Wampiryzm",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "Jednorazowy implant: Wiedźma",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
     "localized_name": "Jednorazowy implant: Obosieczny święty miecz",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "Jednorazowy implant: Bóg zniszczenia",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
     "localized_name": "Jednorazowy implant: Diabelskie dłonie",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
     "localized_name": "Jednorazowy implant: Żywa tarcza sanktuarium",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "Jednorazowy implant: Kolebka Boskiego Drzewa",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "Jednorazowy implant: Skok wymiarowy",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
     "localized_name": "Jednorazowy implant: Pustelnik",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "Implant: Spokój",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "Implant: Niecierpliwość",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "Implant: Powaga",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "Implant: Mistrz rzemiosła",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "Implant: Mistrzowska technika",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "Implant: Twarda skóra",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "Implant: Krzepkie ciało",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "Implant: Diamentowe ciało",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "Implant: Filantrop",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "Implant: Zwinność",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "Implant: Biegacz",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "Implant: Nadzwyczajna szybkość",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "Implant: Bezsenność",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "Implant: Uderzenie łaski",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "Implant: Mięśniak",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "Implant: Odwaga",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "Implant: Zaciekłość",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "Implant: Demoniczny bóg",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "Implant: Pracoholik z przymusu",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "Implant: Niejadek",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "Implant: Dietetyk",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "Implant: Asceta",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "Implant: Optymista",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "Implant: Pracoholik",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "Implant: Niezachwiany duch",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Implant: Reduktor zmęczenia",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "Implant: Mistrz przeładowania",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "Implant: Szlachcic",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "Implant: Wspaniały rodowód",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "Implant: Nieskończona kondycja",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
     "localized_name": "Implant: Zdrów ak ryba",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "Implant: Perpetuum mobile",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "Implant: Elastyczny pływak",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "Implant: Mistrz pływania",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "Implant: Straż przednia",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "Implant: Strateg twierdzy",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "Implant: Brygadzista wycinek",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "Implant: Brygadzista kopalni",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "Implant: Inspirujący przywódca",
-    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego pasywnej umiejętności. Jeśli masz go przy sobie, Stół operacyjny dla Pali umożliwia wybór odpowiedniej umiejętności pasywnej."
+    "description": "Implant wszczepiany w ciało Pala, służący do zmiany jego umiejętności pasywnej. Jeśli masz go przy sobie, obiekt Stół operacyjny dla Pali umożliwia wybór umiejętności pasywnej powiązanej z implantem."
   },
   "PalRevive": {
     "localized_name": "Mikstura wskrzeszenia",
@@ -6877,15 +6909,15 @@
   },
   "PalSummon": {
     "localized_name": "Płyta Bellanoir",
-    "description": "Płyta przedstawiająca Bellanoir. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać potężnego Pala."
+    "description": "Płyta przedstawiająca Bellanoir. Obiekt Ołtarz przywołania pozwala złożyć ją w ofierze, aby przyzwać potężnego Pala."
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "Płyta Xenolorda",
-    "description": "Płyta przedstawiająca Pala Xenolord. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać niezwykle potężnego Pala Xenolord na poziomie 65."
+    "description": "Płyta przedstawiająca Pala Xenolord. Po złożeniu jej w ofierze przy obiekcie Ołtarz przywołania zostanie przyzwany niezwykle potężny Xenolord na poziomie 65."
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "Płyta Xenolorda (ultra)",
-    "description": "Płyta przepełniona energią Pala Xenolord. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać niezwykle potężnego Xenolord (poziom ??)."
+    "description": "Płyta przepełniona energią Pala Xenolord. Po złożeniu jej w ofierze przy obiekcie Ołtarz przywołania zostanie przyzwany niewyobrażalnie potężny Xenolord na poziomie 80."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "Fragment płyty Xenolorda",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "Płyta Blazamuta Ryu",
-    "description": "Płyta przedstawiająca Pala KingBahamut Dragon. Ofiaruj ją w miejscu zwanym Ołtarz przywołania , aby przyzwać potężnego Pala KingBahamut Dragon na poziomie 55."
+    "description": "Płyta przedstawiająca Pala KingBahamut Dragon. Po złożeniu jej w ofierze przy obiekcie Ołtarz przywołania zostanie przyzwany niezwykle potężny KingBahamut Dragon na poziomie 55."
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "Płyta Blazamuta Ryu (ultra)",
-    "description": "Płyta przepełniona energią Pala KingBahamut Dragon. Ofiaruj ją w miejscu zwanym Ołtarz przywołania , aby przyzwać niewyobrażalnie potężnego KingBahamut Dragon (poziom ??)."
+    "description": "Płyta przepełniona energią Pala KingBahamut Dragon. Po złożeniu jej w ofierze przy obiekcie Ołtarz przywołania zostanie przyzwany niewyobrażalnie potężny KingBahamut Dragon na poziomie 80."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "Fragment Płyty Blazamuta Ryu",
@@ -6913,11 +6945,11 @@
   },
   "PalSummon_LegendDeer": {
     "localized_name": "Płyta Hartalisa",
-    "description": "Płyta przedstawiająca Pala Hartalis. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać niezwykle potężnego Pala Hartalis (poziom 70)."
+    "description": "Płyta przedstawiająca Pala Hartalis. Po złożeniu jej w ofierze przy obiekcie Ołtarz przywołania zostanie przyzwany niezwykle potężny Hartalis na poziomie 70."
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "Płyta Hartalisa (ultra)",
-    "description": "Płyta przepełniona energią Pala Hartalis. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać niezwykle potężnego Pala Hartalis (poziom ??)."
+    "description": "Płyta przepełniona energią Pala Hartalis. Po złożeniu jej w ofierze przy obiekcie Ołtarz przywołania zostanie przyzwany niewyobrażalnie potężny Hartalis na poziomie 80."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "Fragment płyty Hartalisa",
@@ -6929,15 +6961,15 @@
   },
   "PalSummon_NightLady": {
     "localized_name": "Płyta Bellanoir",
-    "description": "Płyta przedstawiająca Bellanoir. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać potężną Bellanoir na poziomie 35."
+    "description": "Płyta przedstawiająca Bellanoir. Obiekt Ołtarz przywołania pozwala złożyć ją w ofierze, aby przyzwać potężną Bellanoir na poziomie 35."
   },
   "PalSummon_NightLady_Dark": {
     "localized_name": "Płyta Bellanoir Libero",
-    "description": "Płyta przedstawiająca NightLady Dark. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać potężną NightLady Dark na poziomie 45."
+    "description": "Płyta przedstawiająca NightLady Dark. Obiekt Ołtarz przywołania pozwala złożyć ją w ofierze, aby przyzwać niezwykle potężną NightLady Dark na poziomie 45."
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "Ultra Płyta Bellanoir Libero",
-    "description": "Płyta przepełniona energią NightLady Dark. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać potężną NightLady Dark (poziom ??)."
+    "description": "Płyta przepełniona energią NightLady Dark. Po złożeniu jej w ofierze przy obiekcie Ołtarz przywołania zostanie przyzwana niewyobrażalnie potężna NightLady Dark na poziomie 80."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "Fragment Płyty Bellanoir Libero",
@@ -6953,27 +6985,27 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "Niebiańska pieczęć",
-    "description": "[Tides of Terraria] Pieczęć o nieznanym wzorze. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać potężną istotę."
+    "description": "[Tides of Terraria] Pieczęć, na której widnieje nieznany wzór. Obiekt Ołtarz przywołania pozwala złożyć ją w ofierze, aby przyzwać potężną istotę na poziomie 50."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "Niebiańska pieczęć [Tryb mistrzowski]",
-    "description": "[Tides of Terraria] Pieczęć o nieznanym wzorze. Ofiaruj ją w miejscu zwanym Ołtarz przywołania, aby przyzwać potężną istotę."
+    "description": "[Tides of Terraria] Pieczęć, na której widnieje nieznany wzór. Obiekt Ołtarz przywołania pozwala złożyć ją w ofierze, aby przyzwać niewyobrażalnie potężną istotę na poziomie 80."
   },
   "PalUpgradeStone": {
     "localized_name": "Dusza małego Pala",
-    "description": "Dusza po małym Palu. Może ujawnić ukryte zdolności, jeśli zostanie ofiarowana Posąg Mocy."
+    "description": "Dusza pozostawiona przez małego Pala. Obiekt Posąg Mocy pozwala złożyć ją w ofierze i wydobyć ukryty potencjał."
   },
   "PalUpgradeStone2": {
     "localized_name": "Dusza średniego Pala",
-    "description": "Dusza po Palu. Może ujawnić ukryte zdolności, jeśli zostanie ofiarowana Posąg Mocy."
+    "description": "Dusza pozostawiona przez Pala. Obiekt Posąg Mocy pozwala złożyć ją w ofierze i wydobyć ukryty potencjał."
   },
   "PalUpgradeStone3": {
     "localized_name": "Dusza dużego Pala",
-    "description": "Dusza po dużym Palu. Może ujawnić ukryte zdolności, jeśli zostanie ofiarowana Posąg Mocy."
+    "description": "Dusza pozostawiona przez dużego Pala. Obiekt Posąg Mocy pozwala złożyć ją w ofierze i wydobyć ukryty potencjał."
   },
   "PalUpgradeStone4": {
     "localized_name": "Dusza gigantycznego Pala",
-    "description": "Dusza pozostawiona przez wysoce wyszkolonego Pala. Może wydobyć ukryte zdolności, jeśli zostanie ofiarowana przed obiektem Posąg Mocy."
+    "description": "Dusza pozostawiona przez doskonale wyszkolonego Pala. Obiekt Posąg Mocy pozwala złożyć ją w ofierze i wydobyć ukryty potencjał."
   },
   "Pal_crystal_L": {
     "localized_name": "Bryła Paldium",
@@ -7013,7 +7045,7 @@
   },
   "Plastic": {
     "localized_name": "Plastal",
-    "description": "Plastal otrzymywany przez przetwarzanie Ropa naftowa i metalu. Wytwarza się w Elektryczny piec hutniczy."
+    "description": "Ropa naftowa oraz metal to surowce, które przetwarza się w ten specjalny materiał. Do wytworzenia potrzebny jest Elektryczny piec hutniczy."
   },
   "PlasticArmor": {
     "localized_name": "Zbroja z Plastali",
@@ -7119,9 +7151,45 @@
     "localized_name": "Dowód zwycięstwa",
     "description": "Dowód wygranej przysługujący jedynie zwycięzcom. Ten, kto go posiada, cieszy się uznaniem i przewagą na polu bitwy."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "Kostium Marcusa",
+    "description": "Zestaw ubrań do przebrania się za Marcusa."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "Kostium Axela",
+    "description": "Zestaw ubrań do przebrania się za Axela."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "Kostium Lily",
+    "description": "Zestaw ubrań do przebrania się za Lily."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "Kostium Zoe",
+    "description": "Zestaw ubrań do przebrania się za Zoe."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "Zbroja Depresso",
     "description": "Kostium wzorowany na Depresso."
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "Kostium Sayi",
+    "description": "Zestaw ubrań do przebrania się za Sayę."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "Kostium Victora",
+    "description": "Zestaw ubrań do przebrania się za Victora."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "Kostium Auri",
+    "description": "Zestaw ubrań do przebrania się za Auri."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "Kostium Bjorna",
+    "description": "Zestaw ubrań do przebrania się za Bjorna."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "Kostium Zenary",
+    "description": "Zestaw ubrań do przebrania się za Zenarę. Tylko nielicznym udaje się go zdobyć."
   },
   "PoisonMushroom": {
     "localized_name": "Tajemniczy grzyb",
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "Posążek Lifmunka",
-    "description": "Tajemniczy posąg Pala, który niespodziewanie trafia do ekwipunku po schwytaniu wielu Pali. Złożenie go w ofierze przy określonym posągu pozwala wzmocnić statystyki gracza."
+    "description": "Tajemniczy posąg Pala, który można znaleźć w różnych zakątkach Wyspy Palpagos. Złożenie go w ofierze przy określonym posągu pozwala wzmocnić statystyki gracza."
   },
   "Relic_01": {
     "localized_name": "Posążek Lamballa",
@@ -8017,7 +8085,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Siodło dla Tetroise'a",
-    "description": "Siodło umożliwiające bezpieczną jazdę na Palu Tetroise ."
+    "description": "Siodło umożliwiające bezpieczną jazdę na Palu Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Siodło dla Tetroise'a Primo",
@@ -8149,7 +8217,7 @@
   },
   "SkillUnlock_GrassGolem_Dark": {
     "localized_name": "Siodło dla Dualitha Noct",
-    "description": "Posiadanie tego przedmiotu sprawia, że GrassGolem Dark wystrzeliwuje potężny laser typu roślinnego podczas jazdy."
+    "description": "Posiadanie tego przedmiotu sprawia, że GrassGolem Dark wystrzeliwuje potężny laser typu mrocznego podczas jazdy."
   },
   "SkillUnlock_GrassMammoth": {
     "localized_name": "Siodło dla Mammoresta",
@@ -8285,7 +8353,7 @@
   },
   "SkillUnlock_LegendDeer": {
     "localized_name": "Siodło dla Hartalisa",
-    "description": "Gdy masz ten przedmiot przy sobie, możesz dosiąść Hartalisi stworzyć barierę chroniącą przed atakami."
+    "description": "Gdy masz ten przedmiot przy sobie, możesz dosiąść Hartalis i stworzyć barierę chroniącą przed atakami."
   },
   "SkillUnlock_LotusDragon": {
     "localized_name": "Siodło dla Ophydii",
@@ -8749,7 +8817,7 @@
   },
   "StealArmor": {
     "localized_name": "Zbroja z Palmetalu",
-    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka. Wyposażenie godne bohatera — emanuje odwagą."
+    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka."
   },
   "StealArmorCold": {
     "localized_name": "Zimnoodporna zbroja z Palmetalu",
@@ -8793,19 +8861,19 @@
   },
   "StealArmor_2": {
     "localized_name": "Zbroja z Palmetalu",
-    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka. Wyposażenie godne bohatera — emanuje odwagą."
+    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka."
   },
   "StealArmor_3": {
     "localized_name": "Zbroja z Palmetalu",
-    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka. Wyposażenie godne bohatera — emanuje odwagą."
+    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka."
   },
   "StealArmor_4": {
     "localized_name": "Zbroja z Palmetalu",
-    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka. Wyposażenie godne bohatera — emanuje odwagą."
+    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka."
   },
   "StealArmor_5": {
     "localized_name": "Zbroja z Palmetalu",
-    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka. Wyposażenie godne bohatera — emanuje odwagą."
+    "description": "Zbroja wykonana z Sztaba z Palmetalu. Zapewnia wysoką obronę, ale jest niezwykle ciężka."
   },
   "StealHelmet": {
     "localized_name": "Hełm z Palmetalu",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "Drewno",
-    "description": "Materiał wykorzystywany do budowy obiektów i tworzenia przedmiotów. Można go zdobyć, ścinając drzewa."
+    "description": "Materiał wykorzystywany do budowy obiektów i tworzenia przedmiotów. Pozyskuje się go głównie, ścinając drzewa. Można go rozłożyć na Włókno w urządzeniu Kruszarka."
   },
   "Wood_Ancient": {
     "localized_name": "Starożytna kora",
@@ -9200,7 +9268,7 @@
     "description": "Fragment budowli lub narzędzia starożytnej cywilizacji. Jest przepełniony energią i emituje blask."
   },
   "Yakisoba": {
-    "localized_name": "Smażony makaron zm ięsem Broncherry",
+    "localized_name": "Smażony makaron z mięsem Broncherry",
     "description": "Danie przygotowane przez smażenie makaronu z warzywami i mięsem. Intensywne przyprawy doskonale komponują się z grubymi kawałkami mięsa. Jego zjedzenie zwiększa COMMON_STATUS_RANGE_Attack o 20% na pewien czas."
   },
   "YakushimaArmor001": {
@@ -9313,23 +9381,23 @@
   },
   "YakushimaHeadEquip001": {
     "localized_name": "Bajkowa maska",
-    "description": "[Tides of Terraria] Hełm, którego podstawowym materiałem jest Bajkowa sztabka. Przepełniony boską mocą, zmniejsza obrażenia, które zadają |Meowmere|, |Excalibur|, |Terraostrze| i |Legendarny Meowmere|."
+    "description": "[Tides of Terraria] Materiał, z którego wykonano ten hełm, to Bajkowa sztabka. Jest przepełniony boską mocą i zwiększa obrażenia zadawane za pomocą broni Meowmere, Excalibur, Terraostrze i Legendarny Meowmere."
   },
   "YakushimaHeadEquip001_2": {
     "localized_name": "Bajkowa maska",
-    "description": "[Tides of Terraria] Hełm, którego podstawowym materiałem jest Bajkowa sztabka. Przepełniony boską mocą, zmniejsza obrażenia, które zadają |Meowmere|, |Excalibur|, |Terraostrze| i |Legendarny Meowmere|."
+    "description": "[Tides of Terraria] Materiał, z którego wykonano ten hełm, to Bajkowa sztabka. Jest przepełniony boską mocą i zwiększa obrażenia zadawane za pomocą broni Meowmere, Excalibur, Terraostrze i Legendarny Meowmere."
   },
   "YakushimaHeadEquip001_3": {
     "localized_name": "Bajkowa maska",
-    "description": "[Tides of Terraria] Hełm, którego podstawowym materiałem jest Bajkowa sztabka. Przepełniony boską mocą, zmniejsza obrażenia, które zadają |Meowmere|, |Excalibur|, |Terraostrze| i |Legendarny Meowmere|."
+    "description": "[Tides of Terraria] Materiał, z którego wykonano ten hełm, to Bajkowa sztabka. Jest przepełniony boską mocą i zwiększa obrażenia zadawane za pomocą broni Meowmere, Excalibur, Terraostrze i Legendarny Meowmere."
   },
   "YakushimaHeadEquip001_4": {
     "localized_name": "Bajkowa maska",
-    "description": "[Tides of Terraria] Hełm, którego podstawowym materiałem jest Bajkowa sztabka. Przepełniony boską mocą, zmniejsza obrażenia, które zadają |Meowmere|, |Excalibur|, |Terraostrze| i |Legendarny Meowmere|."
+    "description": "[Tides of Terraria] Materiał, z którego wykonano ten hełm, to Bajkowa sztabka. Jest przepełniony boską mocą i zwiększa obrażenia zadawane za pomocą broni Meowmere, Excalibur, Terraostrze i Legendarny Meowmere."
   },
   "YakushimaHeadEquip001_5": {
     "localized_name": "Bajkowa maska",
-    "description": "[Tides of Terraria] Hełm, którego podstawowym materiałem jest Bajkowa sztabka. Przepełniony boską mocą, zmniejsza obrażenia, które zadają |Meowmere|, |Excalibur|, |Terraostrze| i |Legendarny Meowmere|."
+    "description": "[Tides of Terraria] Materiał, z którego wykonano ten hełm, to Bajkowa sztabka. Jest przepełniony boską mocą i zwiększa obrażenia zadawane za pomocą broni Meowmere, Excalibur, Terraostrze i Legendarny Meowmere."
   },
   "YakushimaHeadEquip002": {
     "localized_name": "Bajkowe nakrycie głowy",

@@ -139,11 +139,12 @@ describe('wiki item listing', () => {
 		expect(orphaned).toEqual([]);
 	});
 
-	// Hiding retired ids clears all but three same-name collisions. These three are a different
+	// Hiding retired ids clears all but four same-name collisions. Three are a different
 	// pattern the redirect table does not cover: a legacy row the game left in place, marked
 	// bLegalInGame=false and priced out, alongside the live row that replaced it. Pinned rather
 	// than asserted empty so the set failing open is caught, and so growth is caught too.
-	it('leaves only the three known legacy-row collisions', () => {
+	// PalSummon is an older slab row whose name now matches the live NightLady one.
+	it('leaves only the four known legacy-row collisions', () => {
 		const seen = new Map<string, string>();
 		const collisions: string[] = [];
 		for (const key of listed) {
@@ -157,7 +158,8 @@ describe('wiki item listing', () => {
 		expect(collisions.sort()).toEqual([
 			'Blueprint_Accessory_Avoid_1 == Blueprint_Accessory_Avoid_1_fix',
 			'Gunpowder == Gunpowder2',
-			'PalEgg_MutationPal == PalEgg_MutationPal_05'
+			'PalEgg_MutationPal == PalEgg_MutationPal_05',
+			'PalSummon == PalSummon_NightLady'
 		]);
 	});
 });

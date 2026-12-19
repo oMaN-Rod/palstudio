@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "Cinturón de Warsect Terra",
-    "description": "Accesorio que aumenta considerablemente la defensa y el PV."
+    "description": "Accesorio que aumenta considerablemente la defensa y los PV máximos."
   },
   "Accessory_DarkResist_1": {
     "localized_name": "Anillo de protección contra la oscuridad",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Ropa interior resistente a explosiones",
-    "description": "Ropa interior hecha de fibras especiales, ligera pero resistente. Aunque ligera, ofrece gran durabilidad. Anula el daño por explosiones."
+    "description": "Ropa interior hecha con UniqueMaterial Mothman. Tiene un mecanismo que contrarresta el impacto de las explosiones cercanas y anula el daño por explosión que reciben el portador y el Pal que lucha a su lado."
   },
   "Accessory_FireResist_1": {
     "localized_name": "Anillo de protección contra el fuego",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "Amuleto del equipo de la vanguardia",
-    "description": "Accesorio con gran resistencia al calor y al frío. También aumenta considerablemente el PV."
+    "description": "Accesorio con gran resistencia al calor y al frío. También aumenta considerablemente los PV máximos."
   },
   "Accessory_HCMW_1": {
     "localized_name": "Amuleto de vendedor ambulante",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "Collar de vitalidad",
-    "description": "Accesorio que aumenta los PV."
+    "description": "Accesorio que aumenta los PV máximos."
   },
   "Accessory_HP_2": {
     "localized_name": "Collar de vitalidad",
-    "description": "Accesorio que aumenta los PV."
+    "description": "Accesorio que aumenta los PV máximos."
   },
   "Accessory_HP_3": {
     "localized_name": "Collar de vitalidad",
-    "description": "Accesorio que aumenta los PV."
+    "description": "Accesorio que aumenta los PV máximos."
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "Ropa interior térmica",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "Gafas de entrenador Pal",
-    "description": "Gafas de entrenador Pal. El portador no puede reducir el PV del objetivo por debajo de 1. Permiten ver el talento oculto de los Pals."
+    "description": "Gafas de entrenador Pal. El portador no puede reducir el PV del objetivo por debajo de 1. Permiten ver el potencial oculto de los Pals."
   },
   "Accessory_Nonkilling": {
     "localized_name": "Anillo de clemencia",
@@ -300,8 +300,8 @@
     "description": "Accesorio que permite al jugador realizar un doble salto en el aire. También permite realizar 2 impulsos aéreos."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Talentolentes",
-    "description": "Gafas que permiten analizar el talento oculto de un Pal. Muestran PV, ataque y defensa en una escala de 100 puntos."
+    "localized_name": "Lentes de potencial",
+    "description": "Gafas que permiten analizar el potencial oculto de un Pal. Muestran el potencial de PV, ataque y defensa en una escala de 100 puntos."
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "Anillo de protección contra el trueno",
@@ -936,7 +936,7 @@
     "description": "Si está en tu poder, se desbloqueará la receta |AncientArmorHeat 3 (Rare)|. Se puede elaborar en una |Mesa de trabajo de la civilización antigua|."
   },
   "Blueprint_AncientArmorHeat_4": {
-    "localized_name": "Plano de armadura antigua resistente al heat 3",
+    "localized_name": "Plano de armadura antigua resistente al calor 3",
     "description": "Si está en tu poder, se desbloqueará la receta |AncientArmorHeat 4 (Epic)|. Se puede elaborar en una |Mesa de trabajo de la civilización antigua|."
   },
   "Blueprint_AncientArmorHeat_5": {
@@ -1435,6 +1435,10 @@
     "localized_name": "Plano de prendido de plumas 4",
     "description": "Si está en tu poder, se desbloqueará la receta |FurHelmet 5 (Legendary)|. Se puede elaborar en una |Mesa de trabajo primitiva|."
   },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Plano del huevo de Astralym de exhibición",
+    "description": "Mientras lo tengas en tu inventario o almacenado en tu base, podrás construir una <MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>."
+  },
   "Blueprint_GatlingGun_2": {
     "localized_name": "Plano de ametralladora Gatling 1",
     "description": "Si está en tu poder, se desbloqueará la receta |Ametralladora Gatling (Uncommon)|. Se puede elaborar en una |WeaponFactory Dirty 03|."
@@ -1864,23 +1868,23 @@
     "description": "Si está en tu poder, se desbloqueará la receta |Capucha de Leezpunk (Common)|. Se puede elaborar en una |Mesa de trabajo primitiva|."
   },
   "Blueprint_HeadEquip026_1": {
-    "localized_name": "Plano de sombrero de Yamiika 1",
+    "localized_name": "Plano de sombrero de Killamari 1",
     "description": "Si está en tu poder, se desbloqueará la receta |Gorro de Killamari (Common)|. Se puede elaborar en una |Mesa de trabajo primitiva|."
   },
   "Blueprint_HeadEquip026_2": {
-    "localized_name": "Plano de sombrero de Yamiika 2",
+    "localized_name": "Plano de sombrero de Killamari 2",
     "description": "Si está en tu poder, se desbloqueará la receta |Gorro de Killamari (Uncommon)|. Se puede elaborar en una |Mesa de trabajo primitiva|."
   },
   "Blueprint_HeadEquip026_3": {
-    "localized_name": "Plano de sombrero de Yamiika 3",
+    "localized_name": "Plano de sombrero de Killamari 3",
     "description": "Si está en tu poder, se desbloqueará la receta |HeadEquip026 2 (Rare)|. Se puede elaborar en una |Mesa de trabajo primitiva|."
   },
   "Blueprint_HeadEquip026_4": {
-    "localized_name": "Plano de sombrero de Yamiika 4",
+    "localized_name": "Plano de sombrero de Killamari 4",
     "description": "Si está en tu poder, se desbloqueará la receta |HeadEquip026 3 (Epic)|. Se puede elaborar en una |Mesa de trabajo primitiva|."
   },
   "Blueprint_HeadEquip026_5": {
-    "localized_name": "Plano de sombrero de Yamiika 1",
+    "localized_name": "Plano de sombrero de Killamari 1",
     "description": "Si está en tu poder, se desbloqueará la receta |Gorro de Killamari (Common)|. Se puede elaborar en una |Mesa de trabajo primitiva|."
   },
   "Blueprint_HeadEquip028_1": {
@@ -3408,12 +3412,12 @@
     "description": "La prueba de que has derrotado a Dazzi Noct, el vástago de las nubes negras. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Prueba de caza de Kuprok",
-    "description": "La prueba de que has derrotado a Kuprok, la gran veta mineral andante. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
+    "localized_name": "Prueba de caza de Pierdon",
+    "description": "La prueba de que has derrotado a Pierdon, la gran veta mineral andante. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Prueba de caza de Kuprok Cryst",
-    "description": "La prueba de que has derrotado a Kuprok Cryst, el gran glaciar andante. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
+    "localized_name": "Prueba de caza de Pierdon Cryst",
+    "description": "La prueba de que has derrotado a Pierdon Cryst, el gran glaciar andante. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "Prueba de caza de Bushi",
@@ -3421,7 +3425,7 @@
   },
   "BossDefeatReward_SaintCentaur": {
     "localized_name": "Prueba de caza de Twin Knights",
-    "description": "La prueba de que has derrotado a Paladius, el paladín de leyenda. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
+    "description": "La prueba de que has derrotado a Twin Knights. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
   },
   "BossDefeatReward_SakuraSaurus": {
     "localized_name": "Prueba de caza de Broncherry",
@@ -3461,7 +3465,7 @@
   },
   "BossDefeatReward_VolcanicMonster": {
     "localized_name": "Prueba de caza de Reptyro",
-    "description": "La prueba de que has derrotado a Reptyro, el rayo a la deriva. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
+    "description": "La prueba de que has derrotado a Reptyro, la bestia tragalava. Con solo llevarlo encima, aumentarán permanentemente los atributos de los Pals de tu equipo."
   },
   "BossDefeatReward_VolcanoDragon": {
     "localized_name": "Prueba de caza de Moldron",
@@ -3597,7 +3601,7 @@
   },
   "Cake02": {
     "localized_name": "Pastel de hongos",
-    "description": "Si se deja en el cofre de Criadero, los Pals que lo consuman y recuperen energía pondrán huevos. El talento de los Pals nacidos aumentará ligeramente."
+    "description": "Si se deja en el cofre de Criadero, los Pals que lo consuman y recuperen energía pondrán huevos. El potencial de los Pals nacidos crecerá con un poco más de facilidad."
   },
   "Cake03": {
     "localized_name": "Pastel de verduras",
@@ -3605,7 +3609,7 @@
   },
   "Cake04": {
     "localized_name": "Pastel de verduras de lujo",
-    "description": "Si se deja en el cofre de Criadero, los Pals que lo consuman y recuperen energía pondrán huevos. Aumenta la probabilidad de mutaciones y el talento también crece con mayor facilidad."
+    "description": "Si se deja en el cofre de Criadero, los Pals que lo consuman y recuperen energía pondrán huevos. Aumenta la probabilidad de mutaciones y el potencial también crece con mayor facilidad."
   },
   "Cake05": {
     "localized_name": "Pastel especial",
@@ -3953,23 +3957,23 @@
   },
   "DroneLauncher": {
     "localized_name": "Lanzador de drones",
-    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 8 unidades, realizando una supresión continua."
+    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 9 unidades, realizando una supresión continua."
   },
   "DroneLauncher_2": {
     "localized_name": "Lanzador de drones",
-    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 8 unidades, realizando una supresión continua."
+    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 9 unidades, realizando una supresión continua."
   },
   "DroneLauncher_3": {
     "localized_name": "Lanzador de drones",
-    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 8 unidades, realizando una supresión continua."
+    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 9 unidades, realizando una supresión continua."
   },
   "DroneLauncher_4": {
     "localized_name": "Lanzador de drones",
-    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 8 unidades, realizando una supresión continua."
+    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 9 unidades, realizando una supresión continua."
   },
   "DroneLauncher_5": {
     "localized_name": "Lanzador de drones",
-    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 8 unidades, realizando una supresión continua."
+    "description": "Lanzador que despliega drones de ataque autónomos. Puede desplegar hasta 9 unidades, realizando una supresión continua."
   },
   "Eaglestew": {
     "localized_name": "Estofado de Galeclaw",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "Huevo",
     "description": "Se puede cocinar o utilizar como ingrediente en platillos. Lo producen los Chikipi."
+  },
+  "Egg_Gold": {
+    "localized_name": "Huevo de oro",
+    "description": "Un huevo muy raro que emite un brillo dorado. Los comerciantes lo compran a un precio muy alto."
   },
   "ElecBaton": {
     "localized_name": "Bastón paralizante",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "Fibra",
-    "description": "Fibra que se obtiene de los árboles. Se emplea como material para fabricar arcos y otras cosas."
+    "description": "Fibra que se obtiene de los árboles. Se emplea como material para fabricar arcos y otras cosas. También se puede obtener desmontando Madera en Trituradora."
   },
   "FireOrgan": {
     "localized_name": "Órgano ígneo",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "Cebo de pesca de alta calidad",
-    "description": "Cebo de pesca para atraer a los Pals. Es más eficaz y los Pals pican más fácilmente el anzuelo."
+    "description": "Cebo de pesca para atraer a los Pals. Fue mejorado para que los Pals muerdan el anzuelo con mayor facilidad y para aumentar ligeramente la cantidad de objetos obtenidos al pescar."
   },
   "FishingBait_2_A": {
     "localized_name": "Cebo de pesca de la suerte",
@@ -4169,11 +4177,11 @@
   },
   "FishingBait_3": {
     "localized_name": "Cebo de pesca lujoso",
-    "description": "Cebo de pesca lujoso para atraer a los Pals. Es más eficaz y la barra del minijuego se ha vuelto un poco más grande."
+    "description": "Cebo de pesca lujoso para atraer a los Pals. Fue mejorado para aumentar ligeramente el tamaño de la barra del minijuego y la cantidad de objetos obtenidos al pescar."
   },
   "FishingBait_3_A": {
     "localized_name": "Cebo de pesca encantador",
-    "description": "Cebo de pesca para atraer a los Pals. Es más eficaz y la barra del minijuego se ha vuelto más grande lo que hace que el minijuego comience con el medidor de captura parcialmente cargado."
+    "description": "Cebo de pesca para atraer a los Pals. Ha sido mejorado: la barra del minijuego es más grande y ahora permite obtener una mayor cantidad de objetos al pescar."
   },
   "FishingBait_3_B": {
     "localized_name": "Cebo de pesca arriesgado",
@@ -4305,15 +4313,15 @@
   },
   "Fruit__defense_01": {
     "localized_name": "Fruto de resistencia",
-    "description": "Fruto muy raro y difícil de obtener. Aumenta ligeramente la Defensa del Pal."
+    "description": "Fruto muy raro y difícil de obtener. Aumenta ligeramente el potencial de Defensa del Pal."
   },
   "Fruit_attack_01": {
     "localized_name": "Fruto de poder",
-    "description": "Fruto muy raro y difícil de obtener. Aumenta ligeramente el Ataque del Pal."
+    "description": "Fruto muy raro y difícil de obtener. Aumenta ligeramente el potencial de Ataque del Pal."
   },
   "Fruit_hp_01": {
     "localized_name": "Fruto de vida",
-    "description": "Fruto muy raro y difícil de obtener. Aumenta ligeramente los PV del Pal."
+    "description": "Fruto muy raro y difícil de obtener. Aumenta ligeramente el potencial de PV del Pal."
   },
   "FurArmor": {
     "localized_name": "Armadura de piel",
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "Sombrero de Shroomer",
-    "description": "Sombrero con diseño inspirado en MushroomDragon Dark."
+    "description": "Sombrero con diseño inspirado en Shroomer."
   },
   "HeadEquip059": {
     "localized_name": "Adorno de cabello de Ghangler",
@@ -6181,7 +6189,7 @@
   },
   "PalAwakening_Grass": {
     "localized_name": "Cristal del despertar de la hierba",
-    "description": "Cristal que concentra la energía del Árbol del Mundo. <img id=|ElemIcon Grass|/><uiCommon id=|COMMON ELEMENT NAME Leaf| style=|Elem Grass|/>Despierta a los Pals tipo <img id=|ElemIcon Grass|/><uiCommon id=|COMMON ELEMENT NAME Leaf| style=|Elem Grass|/> y libera su poder oculto."
+    "description": "Cristal que concentra la energía del Árbol del Mundo. Despierta a los Pals tipo <img id=|ElemIcon Grass|/><uiCommon id=|COMMON ELEMENT NAME Leaf| style=|Elem Grass|/> y libera su poder oculto."
   },
   "PalAwakening_Ground": {
     "localized_name": "Cristal del despertar de la tierra",
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "Huevo oscuro",
-    "description": "PalEgg Dark 01. Se siente un latido irregular. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dark 01. Se siente un latido irregular. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dark_02": {
     "localized_name": "Huevo oscuro",
-    "description": "PalEgg Dark 02. Se siente un latido irregular. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dark 02. Se siente un latido irregular. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dark_03": {
     "localized_name": "Huevo oscuro gigante",
-    "description": "PalEgg Dark 03. Se siente un latido maligno. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dark 03. Se siente un latido maligno. Colócalo en una Incubadora para que eclosione"
   },
   "PalEgg_Dark_04": {
     "localized_name": "Huevo oscuro gigante",
-    "description": "PalEgg Dark 04. Se siente un latido maligno. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dark 04. Se siente un latido maligno. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dark_05": {
     "localized_name": "Huevo oscuro colosal",
-    "description": "PalEgg Dark 05. Se siente el latido oscuro de un criatura abismal a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dark 05. Se siente el latido oscuro de un criatura abismal a punto de nacer. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dragon_01": {
     "localized_name": "Huevo de dragón",
-    "description": "PalEgg Dragon 01. Se siente un latido travieso. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dragon 01. Se siente un latido travieso. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dragon_02": {
     "localized_name": "Huevo de dragón",
-    "description": "PalEgg Dragon 02. Se siente un latido travieso. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dragon 02. Se siente un latido travieso. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dragon_03": {
     "localized_name": "Huevo de dragón gigante",
-    "description": "PalEgg Dragon 03. Se siente un latido fuera de lo común. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dragon 03. Se siente un latido fuera de lo común. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dragon_04": {
     "localized_name": "Huevo de dragón gigante",
-    "description": "PalEgg Dragon 04. Se siente un latido fuera de lo común. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dragon 04. Se siente un latido fuera de lo común. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Dragon_05": {
     "localized_name": "Huevo de dragón colosal",
-    "description": "PalEgg Dragon 05. Se siente el latido majestuoso de una criatura imponente a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Dragon 05. Se siente el latido majestuoso de una criatura imponente a punto de nacer. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Earth_01": {
     "localized_name": "Huevo rugoso",
-    "description": "PalEgg Earth 01. Se siente un latido apacible. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Earth 01. Se siente un latido apacible. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Earth_02": {
     "localized_name": "Huevo rugoso",
-    "description": "PalEgg Earth 02. Se siente un latido apacible. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Earth 02. Se siente un latido apacible. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Earth_03": {
     "localized_name": "Huevo rugoso grande",
-    "description": "PalEgg Earth 03. Se siente un latido profundo y solemne. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Earth 03. Se siente un latido profundo y solemne. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Earth_04": {
     "localized_name": "Huevo rugoso grande",
-    "description": "PalEgg Earth 04. Se siente un latido profundo y solemne. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Earth 04. Se siente un latido profundo y solemne. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Earth_05": {
     "localized_name": "Huevo rugoso colosal",
-    "description": "PalEgg Earth 05. Se siente el latido vibrante de una criatura terrenal a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Earth 05. Se siente el latido vibrante de una criatura terrenal a punto de nacer. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "Huevo chispeante",
-    "description": "PalEgg Electricity 01. Se siente el latido enérgico y explosivo. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Electricity 01. Se siente el latido enérgico y explosivo. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Electricity_02": {
     "localized_name": "Huevo chispeante",
-    "description": "PalEgg Electricity 02. Se siente el latido enérgico y explosivo. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Electricity 02. Se siente el latido enérgico y explosivo. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Electricity_03": {
     "localized_name": "Huevo chispeante grande",
-    "description": "PalEgg Electricity 03. Se siente el poderoso latido de una energía intensa. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Electricity 03. Se siente el poderoso latido de una energía intensa. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Electricity_04": {
     "localized_name": "Huevo chispeante grande",
-    "description": "PalEgg Electricity 04. Se siente el poderoso latido de una energía intensa. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Electricity 04. Se siente el poderoso latido de una energía intensa. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Electricity_05": {
     "localized_name": "Huevo chispeante colosal",
-    "description": "PalEgg Electricity 05. Se siente el latido feroz de una criatura a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Electricity 05. Se siente el latido feroz de una criatura a punto de nacer. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Fire_01": {
     "localized_name": "Huevo ardiente",
-    "description": "PalEgg Fire 01. Se siente un latido ardiente en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Fire 01. Se siente un latido ardiente en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Fire_02": {
     "localized_name": "Huevo ardiente",
-    "description": "PalEgg Fire 02. Se siente un latido ardiente en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Fire 02. Se siente un latido ardiente en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Fire_03": {
     "localized_name": "Huevo ardiente grande",
-    "description": "PalEgg Fire 03. Se siente un latido con una gran pasión en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Fire 03. Se siente un latido con una gran pasión en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Fire_04": {
     "localized_name": "Huevo ardiente grande",
-    "description": "PalEgg Fire 04. Se siente un latido con una gran pasión en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Fire 04. Se siente un latido con una gran pasión en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Fire_05": {
     "localized_name": "Huevo ardiente colosal",
-    "description": "PalEgg Fire 05. Se siente la energía vibrante de un criatura en llamas a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Fire 05. Se siente la energía vibrante de un criatura en llamas a punto de nacer. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Ice_01": {
     "localized_name": "Huevo congelado",
-    "description": "PalEgg Ice 01. Se siente un latido frío. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Ice 01. Se siente un latido frío. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Ice_02": {
     "localized_name": "Huevo congelado",
-    "description": "PalEgg Ice 02. Se siente un latido frío. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Ice 02. Se siente un latido frío. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Ice_03": {
     "localized_name": "Huevo congelado grande",
-    "description": "PalEgg Ice 03. Se siente un latido implacable. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Ice 03. Se siente un latido implacable. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Ice_04": {
     "localized_name": "Huevo congelado grande",
-    "description": "PalEgg Ice 04. Se siente un latido implacable. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Ice 04. Se siente un latido implacable. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Ice_05": {
     "localized_name": "Huevo congelado colosal",
-    "description": "PalEgg Ice 05. Se siente el latido gélido de una criatura en absoluto cero, a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Ice 05. Se siente el latido gélido de una criatura en cero absoluto, a punto de nacer. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Leaf_01": {
     "localized_name": "Huevo esmeralda",
-    "description": "PalEgg Leaf 01. Se siente el latido vibrante de una nueva vida. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Leaf 01. Se siente el latido vibrante de una nueva vida. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Leaf_02": {
     "localized_name": "Huevo esmeralda",
-    "description": "PalEgg Leaf 02. Se siente el latido vibrante de una nueva vida. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Leaf 02. Se siente el latido vibrante de una nueva vida. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Leaf_03": {
     "localized_name": "Huevo esmeralda grande",
-    "description": "PalEgg Leaf 03. Se siente un latido rebosante de energía vital. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Leaf 03. Se siente un latido rebosante de energía vital. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Leaf_04": {
     "localized_name": "Huevo esmeralda grande",
-    "description": "PalEgg Leaf 04. Se siente un latido rebosante de energía vital. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Leaf 04. Se siente un latido rebosante de energía vital. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Leaf_05": {
     "localized_name": "Huevo esmeralda colosal",
-    "description": "PalEgg Leaf 05. Se siente el latido vibrante de un criatura verde a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Leaf 05. Se siente el latido vibrante de un criatura verde a punto de nacer. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_MutationPal": {
     "localized_name": "en text",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "Huevo mutado",
-    "description": "PalEgg MutationPal 01. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg MutationPal 01. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "Huevo mutado",
-    "description": "PalEgg MutationPal 02. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg MutationPal 02. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "Huevo mutado grande",
-    "description": "PalEgg MutationPal 03. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg MutationPal 03. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "Huevo mutado grande",
-    "description": "PalEgg MutationPal 04. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg MutationPal 04. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "Huevo mutado gigante",
-    "description": "PalEgg MutationPal 05. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg MutationPal 05. Un huevo que sufre una mutación especial, extremadamente rara. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_Normal_01": {
     "localized_name": "Huevo común",
-    "description": "PalEgg Normal 01. Se oye un suave latido en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Normal 01. Se oye un suave latido en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Normal_02": {
     "localized_name": "Huevo común",
-    "description": "PalEgg Normal 02. Se oye un suave latido en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Normal 02. Se oye un suave latido en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Normal_03": {
     "localized_name": "Huevo común grande",
-    "description": "PalEgg Normal 03. Se oye un suave latido en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Normal 03. Se oye un suave latido en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Normal_04": {
     "localized_name": "Huevo común grande",
-    "description": "PalEgg Normal 04. Se oye un suave latido en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Normal 04. Se oye un suave latido en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Normal_05": {
     "localized_name": "Huevo común colosal",
-    "description": "PalEgg Normal 05. Se siente la energía vibrante de una criatura bondadosa en su interior. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg Normal 05. Se siente la energía vibrante de una criatura bondadosa en su interior. Colócalo en Incubadora para que eclosione."
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "Huevo mutado brillante",
+    "description": "PalEgg SpecialMutationPal 01. Un huevo que ha experimentado un cambio aún más especial dentro de las extremadamente raras mutaciones. Tras su deslumbrante brillo se oculta un potencial desconocido…"
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "Huevo mutado brillante",
+    "description": "PalEgg SpecialMutationPal 02. Un huevo que ha experimentado un cambio aún más especial dentro de las extremadamente raras mutaciones. Tras su deslumbrante brillo se oculta un potencial desconocido…"
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "Huevo mutado grande brillante",
+    "description": "PalEgg SpecialMutationPal 03. Un huevo que ha experimentado un cambio aún más especial dentro de las extremadamente raras mutaciones. Tras su deslumbrante brillo se oculta un potencial desconocido…"
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "Huevo mutado grande brillante",
+    "description": "PalEgg SpecialMutationPal 04. Un huevo que ha experimentado un cambio aún más especial dentro de las extremadamente raras mutaciones. Tras su deslumbrante brillo se oculta un potencial desconocido…"
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "Huevo mutado gigante brillante",
+    "description": "PalEgg SpecialMutationPal 05. Un huevo que ha experimentado un cambio aún más especial dentro de las extremadamente raras mutaciones. Tras su deslumbrante brillo se oculta un potencial desconocido…"
   },
   "PalEgg_Water_01": {
     "localized_name": "Huevo húmedo",
-    "description": "PalEgg Water 01. Se siente un latido puro en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Water 01. Se siente un latido puro en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Water_02": {
     "localized_name": "Huevo húmedo",
-    "description": "PalEgg Water 02. Se siente un latido puro en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Water 02. Se siente un latido puro en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Water_03": {
     "localized_name": "Huevo húmedo grande",
-    "description": "PalEgg Water 03. Se siente un latido sereno en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Water 03. Se siente un latido sereno en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Water_04": {
     "localized_name": "Huevo húmedo grande",
-    "description": "PalEgg Water 04. Se siente un latido sereno en su interior. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Water 04. Se siente un latido sereno en su interior. Colócalo en una Incubadora para que eclosione."
   },
   "PalEgg_Water_05": {
     "localized_name": "Huevo húmedo colosal",
-    "description": "PalEgg Water 05. Se siente el latido vibrante de una criatura pura a punto de nacer. Colócalo en una Incubadora para que nazca."
+    "description": "PalEgg Water 05. Se siente el latido vibrante de una criatura pura a punto de nacer. Colócalo en una Incubadora para que eclosione."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "Huevo de Astralym",
+    "description": "Una sustancia con forma de huevo creada por Zenara a partir de la muestra biológica que dejó Astralym. La criatura nacida de la Calamidad ahora alberga una luz serena mientras espera el momento de renacer."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "Huevo ominoso",
-    "description": "PalEgg WorldTree 01 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg WorldTree 01 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "Huevo ominoso",
-    "description": "PalEgg WorldTree 02 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg WorldTree 02 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "Huevo ominoso grande",
-    "description": "PalEgg WorldTree 03 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg WorldTree 03 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "Huevo ominoso grande",
-    "description": "PalEgg WorldTree 04 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg WorldTree 04 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en una Incubadora para incubarlo."
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "Huevo ominoso gigante",
-    "description": "PalEgg WorldTree 05 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en Incubadora para incubarlo."
+    "description": "PalEgg WorldTree 05 Un misterioso huevo que contiene la energía del Árbol del Mundo. Colócalo en una Incubadora para incubarlo."
   },
   "PalFluid": {
     "localized_name": "Moco de Pal acuático",
@@ -6881,11 +6913,11 @@
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "Tabla de Xenolord",
-    "description": "Tabla de piedra con la imagen de Xenolord. Ofrécela aAltar de invocación para invocar un Xenolord[Lv 65] extremadamente poderoso."
+    "description": "Tabla de piedra con la imagen de Xenolord. Ofrécela a Altar de invocación para invocar un Xenolord[Lv 65] extremadamente poderoso."
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "Tabla de Xenolord (Ultra)",
-    "description": "Tabla de piedra rebosante del poder de Xenolord. Ofrécela a Altar de invocación para invocar un Xenolord[Lv ??] de fuerza devastadora."
+    "description": "Tabla de piedra rebosante del poder de Xenolord. Ofrécela a Altar de invocación para invocar un Xenolord[Lv 80] de fuerza devastadora."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "Fragmento de tabla de Xenolord",
@@ -6901,7 +6933,7 @@
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "Tabla de Blazamut Ryu (Ultra)",
-    "description": "Tabla de piedra rebosante del poder de KingBahamut Dragon. Ofrécela a Altar de invocación para invocar un KingBahamut Dragon[Lv ??] de fuerza descomunal."
+    "description": "Tabla de piedra rebosante del poder de KingBahamut Dragon. Ofrécela a Altar de invocación para invocar un KingBahamut Dragon[Lv 80] de fuerza descomunal."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "Trozo de tabla de Blazamut Ryu",
@@ -6917,7 +6949,7 @@
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "Tabla de Hartalis (Ultra)",
-    "description": "Tabla de piedra rebosante del poder de Hartalis. Ofrécelo a Altar de invocación para invocar un Hartalis [Lv ??] de fuerza descomunal."
+    "description": "Tabla de piedra rebosante del poder de Hartalis. Ofrécelo a Altar de invocación para invocar un Hartalis [Lv 80] de fuerza descomunal."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "Fragmento de tabla de Hartalis",
@@ -6937,7 +6969,7 @@
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "Tabla de Bellanoir Libero (Ultra)",
-    "description": "Tabla de piedra rebosante del poder de NightLady Dark. Ofrécelo a Altar de invocación para invocar un NightLady Dark[Lv ??] de fuerza descomunal."
+    "description": "Tabla de piedra rebosante del poder de NightLady Dark. Ofrécelo a Altar de invocación para invocar un NightLady Dark[Lv 80] de fuerza descomunal."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "Fragmento de piedra de Bellanoir Libero",
@@ -6948,32 +6980,32 @@
     "description": "Fragmento de una tabla rebosante del poder de NightLady Dark. Reúne todas las piezas para recomponer la tabla."
   },
   "PalSummon_NightLady_Parts": {
-    "localized_name": "Fragmento de piedra de Bellanoir Libero",
+    "localized_name": "Fragmento de piedra de Bellanoir",
     "description": "Fragmento de una tabla con la imagen de Bellanoir. Reúne todas las piezas para recomponer la tabla."
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "Sello celestial",
-    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Ofrécela en un Altar de invocación para invocar a un ser colosal."
+    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Ofrécela en un Altar de invocación para invocar a un ser colosal [Lv 50]."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "Sello celestial (Maestro)",
-    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Ofrécela en un Altar de invocación para invocar a un ser de fuerza descomunal."
+    "description": "[Colaboración con Terraria] Un sello con un patrón desconocido. Ofrécela en un Altar de invocación para invocar a un ser de fuerza descomunal [Lv 80]."
   },
   "PalUpgradeStone": {
     "localized_name": "Alma pequeña de Pal",
-    "description": "Alma dejada por un pequeño Pal. Si se la ofreces a la Estatua de Poder, se desbloquea un talento oculto."
+    "description": "Alma dejada por un pequeño Pal. Si se la ofreces a la Estatua de Poder, se desbloquea su potencial oculto."
   },
   "PalUpgradeStone2": {
     "localized_name": "Alma mediana de Pal",
-    "description": "Alma dejada por un Pal. Si se la ofreces a la Estatua de Poder, se desbloquea un talento oculto."
+    "description": "Alma dejada por un Pal. Si se la ofreces a la Estatua de Poder, se desbloquea su potencial oculto."
   },
   "PalUpgradeStone3": {
     "localized_name": "Alma grande de Pal",
-    "description": "Alma dejada por un gran Pal. Si se la ofreces a la Estatua de Poder, se desbloquea un talento oculto."
+    "description": "Alma dejada por un gran Pal. Si se la ofreces a la Estatua de Poder, se desbloquea su potencial oculto."
   },
   "PalUpgradeStone4": {
     "localized_name": "Alma suprema de Pal",
-    "description": "Alma de un Pal que fue intensamente entrenado. Si se la ofreces a la Estatua de Poder, podrás extraer sus poderes ocultos."
+    "description": "Alma de un Pal que fue intensamente entrenado. Si se la ofreces a la Estatua de Poder, se desbloquea su potencial oculto."
   },
   "Pal_crystal_L": {
     "localized_name": "Trozo de Paldium",
@@ -7119,9 +7151,45 @@
     "localized_name": "Emblema del vencedor",
     "description": "Símbolo de honor otorgado solo a quienes han logrado la victoria. Quien lo posea demuestra su superioridad en el campo de batalla."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "Atuendo de Marcus",
+    "description": "Conjunto de atuendo para convertirte en Marcus."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "Atuendo de Axel",
+    "description": "Conjunto de atuendo para convertirte en Axel."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "Atuendo de Lily",
+    "description": "Conjunto de atuendo para convertirte en Lily."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "Atuendo de Zoe",
+    "description": "Conjunto de atuendo para convertirte en Zoe."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "Armadura disfraz de Depresso",
     "description": "Pechera de disfraz con forma de Depresso."
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "Atuendo de Saya",
+    "description": "Conjunto de atuendo para convertirte en Saya."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "Atuendo de Victor",
+    "description": "Conjunto de atuendo para convertirte en Victor."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "Atuendo de Auri",
+    "description": "Conjunto de atuendo para convertirte en Auri."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "Atuendo de Bjorn",
+    "description": "Conjunto de atuendo para convertirte en Bjorn."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "Atuendo de Zenara",
+    "description": "Conjunto de atuendo para convertirte en Zenara. Es extremadamente raro de conseguir."
   },
   "PoisonMushroom": {
     "localized_name": "Hongo misterioso",
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "Estatua de Lifmunk",
-    "description": "Una extraña estatua reliquia de Pal que aparece de forma inesperada al capturar muchos Pals. Al ofrecerla a cierta estatua, se pueden mejorar las habilidades del jugador."
+    "description": "Extraña estatua de Pal que se encuentra distribuida en distintos lugares de la isla Palápagos. Hazle una ofrenda a una de estas estatuas para mejorar tus habilidades de jugador."
   },
   "Relic_01": {
     "localized_name": "Estatua de Lamball",
@@ -7605,7 +7673,7 @@
   },
   "SkillCard_BubbleShower": {
     "localized_name": "Fruta del saber de oscuridad: Ducha de burbujas",
-    "description": "Al usarlo en un Pal, BubbleShowereste aprenderá ."
+    "description": "Al usarlo en un Pal, este aprenderá BubbleShower."
   },
   "SkillCard_ChargeCanon": {
     "localized_name": "Fruta del saber de dragón: Cañón de carga",
@@ -7845,7 +7913,7 @@
   },
   "SkillCard_SeaGush": {
     "localized_name": "Fruta del saber de agua: Pilar de agua",
-    "description": "Al usarlo en un Pal, SeaGusheste aprenderá ."
+    "description": "Al usarlo en un Pal, este aprenderá SeaGush."
   },
   "SkillCard_SeedMachinegun": {
     "localized_name": "Fruta del saber de planta: Ametralladora de semillas",
@@ -8017,7 +8085,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Silla de montar de Tetroise",
-    "description": "Si lo llevas encima, podrás montar a Tetroise ."
+    "description": "Si lo llevas encima, podrás montar a Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Silla de montar de Tetroise Primo",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "Madera",
-    "description": "Material utilizado en la construcción de estructuras y objetos. Se obtiene principalmente al talar árboles."
+    "description": "Material utilizado en la construcción de estructuras y objetos. Se obtiene principalmente al talar árboles. También se puede obtener desmontando Fibra en Trituradora."
   },
   "Wood_Ancient": {
     "localized_name": "Corteza antigua",
@@ -9373,23 +9441,23 @@
   },
   "YakushimaHeadEquip004": {
     "localized_name": "Capucha sagrada",
-    "description": "[Colaboración con Terraria] Lingote sagradoEquipo defensivo fabricado con . Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
+    "description": "[Colaboración con Terraria] Equipo defensivo fabricado con Lingote sagrado. Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
   },
   "YakushimaHeadEquip004_2": {
     "localized_name": "Capucha sagrada",
-    "description": "[Colaboración con Terraria] Lingote sagradoEquipo defensivo fabricado con . Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
+    "description": "[Colaboración con Terraria] Equipo defensivo fabricado con Lingote sagrado. Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
   },
   "YakushimaHeadEquip004_3": {
     "localized_name": "Capucha sagrada",
-    "description": "[Colaboración con Terraria] Lingote sagradoEquipo defensivo fabricado con . Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
+    "description": "[Colaboración con Terraria] Equipo defensivo fabricado con Lingote sagrado. Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
   },
   "YakushimaHeadEquip004_4": {
     "localized_name": "Capucha sagrada",
-    "description": "[Colaboración con Terraria] Lingote sagradoEquipo defensivo fabricado con . Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
+    "description": "[Colaboración con Terraria] Equipo defensivo fabricado con Lingote sagrado. Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
   },
   "YakushimaHeadEquip004_5": {
     "localized_name": "Capucha sagrada",
-    "description": "[Colaboración con Terraria] Lingote sagradoEquipo defensivo fabricado con . Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
+    "description": "[Colaboración con Terraria] Equipo defensivo fabricado con Lingote sagrado. Está envuelto en un poder sagrado y aumenta el daño infligido con Terraprisma."
   },
   "YakushimaHeadEquip005": {
     "localized_name": "Máscara del Señor de la Luna",

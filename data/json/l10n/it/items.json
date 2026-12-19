@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "Cintura di Warsect Terra",
-    "description": "Un accessorio che aumenta di molto la difesa e i PV."
+    "description": "Un accessorio che aumenta di molto la difesa e i PV massimi."
   },
   "Accessory_DarkResist_1": {
     "localized_name": "Anello di protezione dalle tenebre",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Biancheria ad alta resistenza",
-    "description": "Biancheria resistente ma leggera, realizzata a partire da fibre speciali. Annulla i danni delle esplosioni."
+    "description": "Biancheria realizzata con UniqueMaterial Mothman. È dotata di un meccanismo che neutralizza l'impatto delle esplosioni vicine e annulla i danni da esplosione a chi la indossa e al Pal che combatte al suo fianco."
   },
   "Accessory_FireResist_1": {
     "localized_name": "Anello di protezione dal fuoco",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "Talismano del ricognitore",
-    "description": "Un accessorio che aumenta di molto la resistenza a gelo e calore. Aumenta di molto anche i PV."
+    "description": "Un accessorio che aumenta di molto la resistenza a gelo e calore. Aumenta di molto anche i PV massimi."
   },
   "Accessory_HCMW_1": {
     "localized_name": "Talismano del mercante itinerante",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "Ciondolo vitale",
-    "description": "Un accessorio che aumenta i PV."
+    "description": "Un accessorio che aumenta i PV massimi."
   },
   "Accessory_HP_2": {
     "localized_name": "Ciondolo vitale",
-    "description": "Un accessorio che aumenta i PV."
+    "description": "Un accessorio che aumenta i PV massimi."
   },
   "Accessory_HP_3": {
     "localized_name": "Ciondolo vitale",
-    "description": "Un accessorio che aumenta i PV."
+    "description": "Un accessorio che aumenta i PV massimi."
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "Biancheria termica e ignifuga",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "Occhiali da Addestra-Pal",
-    "description": "Occhiali per Addestra-Pal. Chi li indossa non può far scendere sotto 1 i PV del bersaglio. Permettono di osservare il talento celato di un Pal."
+    "description": "Occhiali per Addestra-Pal. Chi li indossa non può far scendere sotto 1 i PV del bersaglio. Permettono di osservare il potenziale celato di un Pal."
   },
   "Accessory_Nonkilling": {
     "localized_name": "Anello della pietà",
@@ -300,8 +300,8 @@
     "description": "Accessorio che permette al giocatore di saltare due volte a mezz'aria. Permette di fare anche due scatti in aria."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Occhiali del talento",
-    "description": "Occhiali per svelare i talenti segreti di un Pal. Misura il potenziale di PV, Attacco e Difesa su una scala di 100 punti."
+    "localized_name": "Occhiali del potenziale",
+    "description": "Occhiali per svelare il potenziale nascosto di un Pal. Misura il potenziale di PV, Attacco e Difesa su una scala di 100 punti."
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "Anello di protezione dal fulmine",
@@ -744,7 +744,7 @@
     "description": "Un dispositivo che immagazzina l'energia degli esseri viventi sotto forma di elettricità. È l'ideale per macchinari che hanno bisogno di un'elevata densità energetica. Per farlo, hai bisogno di: Factory Hard 03."
   },
   "Bio_Coolant": {
-    "localized_name": "Refrigerante biologico",
+    "localized_name": "Refrigerante criogenico",
     "description": "Un refrigerante dall'elevata efficienza realizzato grazie a componenti speciali ottenuti dai Pal. Permette di regolare la temperatura delle strutture dalla produzione più elevata. Per farlo, hai bisogno di: Factory Hard 02."
   },
   "Blueprint_Accessory_AT_1_2": {
@@ -1420,20 +1420,24 @@
     "description": "Con questo, è possibile realizzare: |Armatura di pelliccia (Legendary)|. Per farlo, hai bisogno di: |Factory Hard 01|."
   },
   "Blueprint_FurHelmet_2": {
-    "localized_name": "Progetto per piuma decorativa 1",
+    "localized_name": "Progetto per piuma decorativa per capelli 1",
     "description": "Con questo, è possibile realizzare: |FurHelmet 2 (Uncommon)|. Per farlo, hai bisogno di: |Banco da lavoro primitivo|."
   },
   "Blueprint_FurHelmet_3": {
-    "localized_name": "Progetto per piuma decorativa 2",
+    "localized_name": "Progetto per piuma decorativa per capelli 2",
     "description": "Con questo, è possibile realizzare: |FurHelmet 3 (Rare)|. Per farlo, hai bisogno di: |Banco da lavoro primitivo|."
   },
   "Blueprint_FurHelmet_4": {
-    "localized_name": "Progetto per piuma decorativa 3",
+    "localized_name": "Progetto per piuma decorativa per capelli 3",
     "description": "Con questo, è possibile realizzare: |FurHelmet 4 (Epic)|. Per farlo, hai bisogno di: |Banco da lavoro primitivo|."
   },
   "Blueprint_FurHelmet_5": {
-    "localized_name": "Progetto per piuma decorativa 4",
+    "localized_name": "Progetto per piuma decorativa per capelli 4",
     "description": "Con questo, è possibile realizzare: |FurHelmet 5 (Legendary)|. Per farlo, hai bisogno di: |Banco da lavoro primitivo|."
+  },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Progetto per uovo di Astralym ornamentale",
+    "description": "Se è nell'inventario o alla base, diventa possibile costruire |<MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>|."
   },
   "Blueprint_GatlingGun_2": {
     "localized_name": "Progetto per mitragliatore gatling 1",
@@ -2033,7 +2037,7 @@
   },
   "Blueprint_LaserGatlingGun_2": {
     "localized_name": "Progetto per gatling laser 1",
-    "description": "Con questo, è possibile realizzare: Gatling laser (Uncommon). Per farlo, hai bisogno di: Factory Hard 01."
+    "description": "Con questo, è possibile realizzare: Gatling laser (Uncommon). Per farlo, hai bisogno di: WeaponFactory Dirty 03."
   },
   "Blueprint_LaserGatlingGun_3": {
     "localized_name": "Progetto per gatling laser 2",
@@ -2501,7 +2505,7 @@
   },
   "Blueprint_SFArmorHeat_2": {
     "localized_name": "Progetto per armatura in exolite per il calore 1",
-    "description": "Con questo, è possibile realizzare: Armatura in exolite per il calore (Uncommon). Per farlo, hai bisogno di: Factory Hard 01."
+    "description": "Con questo, è possibile realizzare: Armatura in exolite per il calore (Uncommon). Per farlo, hai bisogno di: Factory Hard 03."
   },
   "Blueprint_SFArmorHeat_3": {
     "localized_name": "Progetto per armatura in exolite per il calore 2",
@@ -3001,7 +3005,7 @@
   },
   "Blueprint_YakushimaHeadEquip001_3": {
     "localized_name": "Progetto per maschera sacra 2",
-    "description": "[Collaborazione con Terraria] Con questo, è possibile realizzare: |Maschera sacra| (Rare). Per farlo, hai bisogno di: |Banco da lavoro primitivo|."
+    "description": "[Collaborazione con Terraria] Con questo, è possibile realizzare: |Maschera sacra| (Rare). Per farlo, hai bisogno di: |Factory Hard 02|"
   },
   "Blueprint_YakushimaHeadEquip001_4": {
     "localized_name": "Progetto per maschera sacra 3",
@@ -3408,12 +3412,12 @@
     "description": "Prova della vittoria su |Dazzi Noct, discendente delle nubi oscure|. Basta possederla per potenziare in modo permanente le statistiche dei Pal in squadra."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Prova della sconfitta di Kuprok",
-    "description": "Prova della vittoria su |Kuprok, miniera deambulante|. Basta possederla per potenziare in modo permanente le statistiche dei Pal in squadra."
+    "localized_name": "Prova della sconfitta di Pierdon",
+    "description": "Prova della vittoria su |Pierdon, miniera deambulante|. Basta possederla per potenziare in modo permanente le statistiche dei Pal in squadra."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Prova della sconfitta di Kuprok Cryst",
-    "description": "Prova della vittoria su |Kuprok Cryst, ghiacciaio deambulante|. Basta possederla per potenziare in modo permanente le statistiche dei Pal in squadra."
+    "localized_name": "Prova della sconfitta di Pierdon Cryst",
+    "description": "Prova della vittoria su |Pierdon Cryst, ghiacciaio deambulante|. Basta possederla per potenziare in modo permanente le statistiche dei Pal in squadra."
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "Prova della sconfitta di Bushi",
@@ -3593,11 +3597,11 @@
   },
   "Cake": {
     "localized_name": "Torta",
-    "description": "Un cibo per occasioni speciali. Lasciandola nel forziere di un ranch, darà energia ai Pal presenti, che ti ricompenseranno con un uovo."
+    "description": "Un cibo per occasioni speciali. Lasciandola nel forziere di un Ranch per Pal, darà energia ai Pal presenti, che ti ricompenseranno con un uovo."
   },
   "Cake02": {
     "localized_name": "Torta di funghi",
-    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Migliora leggermente il talento dei Pal nascituri."
+    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Rende leggermente più facile lo sviluppo del potenziale dei Pal nascituri."
   },
   "Cake03": {
     "localized_name": "Torta di verdure",
@@ -3605,7 +3609,7 @@
   },
   "Cake04": {
     "localized_name": "Torta di verdure gourmet",
-    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Rende più probabile il verificarsi di mutazioni e lo sviluppo di talenti dei Pal nascituri."
+    "description": "Se la lasci nel forziere del Ranch per Pal, i Pal che la mangiano deporranno delle uova. Rende più probabile il verificarsi di mutazioni e lo sviluppo del potenziale dei Pal nascituri."
   },
   "Cake05": {
     "localized_name": "Torta speciale",
@@ -3953,23 +3957,23 @@
   },
   "DroneLauncher": {
     "localized_name": "Lancia-droni",
-    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a otto insieme, esercitando una pressione costante sul nemico."
+    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a nove insieme, esercitando una pressione costante sul nemico."
   },
   "DroneLauncher_2": {
     "localized_name": "Lancia-droni",
-    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a otto insieme, esercitando una pressione costante sul nemico."
+    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a nove insieme, esercitando una pressione costante sul nemico."
   },
   "DroneLauncher_3": {
     "localized_name": "Lancia-droni",
-    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a otto insieme, esercitando una pressione costante sul nemico."
+    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a nove insieme, esercitando una pressione costante sul nemico."
   },
   "DroneLauncher_4": {
     "localized_name": "Lancia-droni",
-    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a otto insieme, esercitando una pressione costante sul nemico."
+    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a nove insieme, esercitando una pressione costante sul nemico."
   },
   "DroneLauncher_5": {
     "localized_name": "Lancia-droni",
-    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a otto insieme, esercitando una pressione costante sul nemico."
+    "description": "Dispositivo che scaglia droni offensivi automatici. Può schierarne fino a nove insieme, esercitando una pressione costante sul nemico."
   },
   "Eaglestew": {
     "localized_name": "Stufato di Galeclaw",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "Uovo",
     "description": "Buone sia cotte che usate come ingredienti per ricette. Vengono deposte da Chikipi."
+  },
+  "Egg_Gold": {
+    "localized_name": "Uovo d'oro",
+    "description": "Un uovo molto raro, che emana un bagliore dorato. I mercanti offrono cifre notevoli per averlo."
   },
   "ElecBaton": {
     "localized_name": "Bastone stordente",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "Fibra",
-    "description": "Una fibra ricavata dagli alberi. Si usa per creare oggetti come gli archi."
+    "description": "Una fibra ricavata dagli alberi. Si usa per creare oggetti come gli archi. Si ottiene lavorando il Legno nella Pressa."
   },
   "FireOrgan": {
     "localized_name": "Organo per l'ignizione",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "Esca di qualità",
-    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e fa abboccare i Pal più facilmente."
+    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e fa abboccare i Pal più facilmente, aumentando leggermente la quantità di oggetti che puoi ottenere pescando."
   },
   "FishingBait_2_A": {
     "localized_name": "Esca fortunata",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "Esca di prima scelta",
-    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e rende un po' più grande la barretta del minigioco."
+    "description": "Un'esca capace di attirare i Pal. È un prodotto più moderno e rende un po' più grande la barretta del minigioco, aumentando leggermente la quantità di oggetti che puoi ottenere pescando."
   },
   "FishingBait_3_A": {
     "localized_name": "Esca seducente",
@@ -4305,15 +4313,15 @@
   },
   "Fruit__defense_01": {
     "localized_name": "Frutto resistente",
-    "description": "Un frutto prezioso, difficilissimo da ottenere. Migliora il potenziale della difesa di un Pal."
+    "description": "Un frutto prezioso, difficilissimo da ottenere. Migliora leggermente il potenziale della difesa di un Pal."
   },
   "Fruit_attack_01": {
     "localized_name": "Frutto potente",
-    "description": "Un frutto prezioso, difficilissimo da ottenere. Migliora il potenziale dell'attacco di un Pal."
+    "description": "Un frutto prezioso, difficilissimo da ottenere. Migliora leggermente il potenziale dell'attacco di un Pal."
   },
   "Fruit_hp_01": {
     "localized_name": "Frutto vitale",
-    "description": "Un frutto prezioso, difficilissimo da ottenere. Migliora il potenziale dei PV di un Pal."
+    "description": "Un frutto prezioso, difficilissimo da ottenere. Migliora leggermente il potenziale dei PV di un Pal."
   },
   "FurArmor": {
     "localized_name": "Armatura di pelliccia",
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "Cappello di Shroomer",
-    "description": "Cappello ispirato a MushroomDragon Dark."
+    "description": "Cappello ispirato a Shroomer."
   },
   "HeadEquip059": {
     "localized_name": "Decorazione di Ghangler",
@@ -5512,7 +5520,7 @@
     "description": "it Text"
   },
   "LvUP_01": {
-    "localized_name": "Cristallo dell'addestramento (Grande)",
+    "localized_name": "Cristallo dell'addestramento",
     "description": "Dare a un Pal questo cristallo misterioso gli farà guadagnare un livello."
   },
   "MachineParts": {
@@ -6317,7 +6325,7 @@
   },
   "PalEgg_Earth_05": {
     "localized_name": "Uovo robusto gigante",
-    "description": "Un PalEgg Earth 05. La creatura sta per nascere, e senti la sua forza poderosa. Si schiuderà nella Incubatrice per uova."
+    "description": "Un PalEgg Earth 05. La creatura sta per nascere, e senti la poderosa forza della terra. Si schiuderà nella Incubatrice per uova."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "Uovo elettrizzante",
@@ -6357,7 +6365,7 @@
   },
   "PalEgg_Fire_05": {
     "localized_name": "Uovo ardente gigante",
-    "description": "Un PalEgg Fire 05. La creatura sta per nascere, e senti la sua passione. Si schiuderà nella Incubatrice per uova."
+    "description": "Un PalEgg Fire 05. La creatura sta per nascere, e senti la sua passione ardente. Si schiuderà nella Incubatrice per uova."
   },
   "PalEgg_Ice_01": {
     "localized_name": "Uovo gelido",
@@ -6381,11 +6389,11 @@
   },
   "PalEgg_Leaf_01": {
     "localized_name": "Uovo verdeggiante",
-    "description": "Un PalEgg Leaf 01. Si sente un movimento vitale al suo interno. Si schiuderà nella Incubatrice per uova."
+    "description": "Un PalEgg Leaf 01. Si sente un movimento vivace al suo interno. Si schiuderà nella Incubatrice per uova."
   },
   "PalEgg_Leaf_02": {
     "localized_name": "Uovo verdeggiante",
-    "description": "Un PalEgg Leaf 02. Si sente un movimento vitale al suo interno. Si schiuderà nella Incubatrice per uova."
+    "description": "Un PalEgg Leaf 02. Si sente un movimento vivace al suo interno. Si schiuderà nella Incubatrice per uova."
   },
   "PalEgg_Leaf_03": {
     "localized_name": "Super uovo verdeggiante",
@@ -6443,6 +6451,26 @@
     "localized_name": "Uovo generico gigante",
     "description": "Un PalEgg Normal 05. La creatura sta per nascere, e senti la sua gentilezza. Si schiuderà nella Incubatrice per uova."
   },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "Uovo mutante splendente",
+    "description": "PalEgg SpecialMutationPal 01. Un uovo che, tra le già rarissime mutazioni, ha subito una trasformazione ancora più insolita. Nella sua luce abbagliante sono celate possibilità ancora ignote..."
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "Uovo mutante splendente",
+    "description": "PalEgg SpecialMutationPal 02. Un uovo che, tra le già rarissime mutazioni, ha subito una trasformazione ancora più insolita. Nella sua luce abbagliante sono celate possibilità ancora ignote..."
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "Super uovo mutante splendente",
+    "description": "PalEgg SpecialMutationPal 03. Un uovo che, tra le già rarissime mutazioni, ha subito una trasformazione ancora più insolita. Nella sua luce abbagliante sono celate possibilità ancora ignote..."
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "Super uovo mutante splendente",
+    "description": "PalEgg SpecialMutationPal 04. Un uovo che, tra le già rarissime mutazioni, ha subito una trasformazione ancora più insolita. Nella sua luce abbagliante sono celate possibilità ancora ignote..."
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "Uovo mutante gigante splendente",
+    "description": "PalEgg SpecialMutationPal 05. Un uovo che, tra le già rarissime mutazioni, ha subito una trasformazione ancora più insolita. Nella sua luce abbagliante sono celate possibilità ancora ignote..."
+  },
   "PalEgg_Water_01": {
     "localized_name": "Uovo umido",
     "description": "Un PalEgg Water 01. Si sente un movimento fluido al suo interno. Si schiuderà nella Incubatrice per uova."
@@ -6461,7 +6489,11 @@
   },
   "PalEgg_Water_05": {
     "localized_name": "Uovo umido gigante",
-    "description": "Un PalEgg Water 05. La creatura sta per nascere, e senti la sua innocenza. Si schiuderà nella Incubatrice per uova."
+    "description": "Un PalEgg Water 05. La creatura sta per nascere, e senti la serenità di uno specchio d'acqua. Si schiuderà nella Incubatrice per uova."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "Uovo di Astralym",
+    "description": "Una sorta di uovo creato da Zenara facendo uso del campione biologico lasciato da Astralym. Nato come conseguenza della Calamità, adesso emana una luce pacata, in attesa della rinascita."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "Uovo inquietante",
@@ -6881,11 +6913,11 @@
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "Stele di Xenolord",
-    "description": "Stele con una raffigurazione di Xenolord. Offrendola all'Altare di evocazione è possibile evocare un Xenolord [Lv 65] gigante."
+    "description": "Stele con una raffigurazione di Xenolord. Offrendola all'Altare di evocazione è possibile evocare un potentissimo Pal: Xenolord [Liv. 65]."
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "Stele di Xenolord (apoteosi)",
-    "description": "Stele colma del potere di Xenolord. Offrendola all'Altare di evocazione è possibile evocare un Xenolord [Lv ??] dalla forza inimmaginabile."
+    "description": "Stele colma del potere di Xenolord. Offrendola all'Altare di evocazione è possibile evocare un Xenolord [Liv. 80] dalla forza inimmaginabile."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "Frammento di Xenolord",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "Stele di Blazamut Ryu",
-    "description": "Stele con una raffigurazione di KingBahamut Dragon. Offrendola all'Altare di evocazione è possibile evocare un KingBahamut Dragon [Lv 55] gigante."
+    "description": "Stele con una raffigurazione di KingBahamut Dragon. Offrendola all'Altare di evocazione è possibile evocare un potentissimo Pal: KingBahamut Dragon [Liv. 55]."
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "Stele di Blazamut Ryu (apoteosi)",
-    "description": "Stele colma del potere di KingBahamut Dragon. Offrendola all'Altare di evocazione è possibile evocare un KingBahamut Dragon [Lv ??] dalla forza inimmaginabile."
+    "description": "Stele colma del potere di KingBahamut Dragon. Offrendola all'Altare di evocazione è possibile evocare un KingBahamut Dragon [Liv. 80] dalla forza inimmaginabile."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "Frammento di Blazamut Ryu",
@@ -6913,11 +6945,11 @@
   },
   "PalSummon_LegendDeer": {
     "localized_name": "Stele di Hartalis",
-    "description": "Stele con una raffigurazione di Hartalis. Offrendola all'Altare di evocazione è possibile evocare un Hartalis [Lv 70] gigante."
+    "description": "Stele con una raffigurazione di Hartalis. Offrendola all'Altare di evocazione è possibile evocare un potentissimo Pal: Hartalis [Liv. 70]."
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "Stele di Hartalis (apoteosi)",
-    "description": "Stele colma del potere di Hartalis. Offrendola all'Altare di evocazione è possibile evocare un Hartalis [Lv ??] dalla forza inimmaginabile."
+    "description": "Stele colma del potere di Hartalis. Offrendola all'Altare di evocazione è possibile evocare un Hartalis [Liv. 80] dalla forza inimmaginabile."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "Frammento di Hartalis",
@@ -6937,7 +6969,7 @@
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "Stele di Bellanoir Libero [Apoteosi]",
-    "description": "Stele colma del potere di NightLady Dark. Offrendola all'Altare di evocazione è possibile evocare un Pal dalla forza inimmaginabile: NightLady Dark [Liv. ??]."
+    "description": "Stele colma del potere di NightLady Dark. Offrendola all'Altare di evocazione è possibile evocare un Pal dalla forza inimmaginabile: NightLady Dark [Liv. 80]."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "Pietra di Bellanoir Libero",
@@ -6953,27 +6985,27 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "Sigillo celestiale",
-    "description": "[Collaborazione con Terraria] Un sigillo con un simbolo ignoto. Offrendolo all'Altare di evocazione, è possibile evocare una potente creatura."
+    "description": "Collaborazione con Terraria Un sigillo con un simbolo ignoto. Offrendolo all'Altare di evocazione, è possibile evocare una potente creatura [Liv. 50]."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "Sigillo celestiale [Maestro]",
-    "description": "Collaborazione con Terraria Un sigillo con un simbolo ignoto. Offrendolo all'Altare di evocazione, è possibile evocare una creatura dalla forza inconcepibile."
+    "description": "Collaborazione con Terraria Un sigillo con un simbolo ignoto. Offrendolo all'Altare di evocazione, è possibile evocare una creatura dalla forza inconcepibile [Liv. 80]."
   },
   "PalUpgradeStone": {
     "localized_name": "Anima di Pal piccola",
-    "description": "L'anima lasciata da un piccolo Pal. Offrendola alla Statua del potere, sarà possibile rivelare i talenti nascosti."
+    "description": "L'anima lasciata da un piccolo Pal. Offrendola alla Statua del potere, sarà possibile sprigionare il potenziale nascosto."
   },
   "PalUpgradeStone2": {
     "localized_name": "Anima di Pal media",
-    "description": "L'anima lasciata da un Pal. Offrendola alla Statua del potere, sarà possibile rivelare i talenti nascosti."
+    "description": "L'anima lasciata da un Pal. Offrendola alla Statua del potere, sarà possibile sprigionare il potenziale nascosto."
   },
   "PalUpgradeStone3": {
     "localized_name": "Anima di Pal grande",
-    "description": "L'anima lasciata da un grande Pal. Offrendola alla Statua del potere, sarà possibile rivelare i talenti nascosti."
+    "description": "L'anima lasciata da un grande Pal. Offrendola alla Statua del potere, sarà possibile sprigionare il potenziale nascosto."
   },
   "PalUpgradeStone4": {
     "localized_name": "Apoteosi di anima di Pal",
-    "description": "L'anima lasciata da un Pal dalla forte tempra. Offrendola alla Statua del potere, sarà possibile rivelare i talenti nascosti."
+    "description": "L'anima lasciata da un Pal dalla forte tempra. Offrendola alla Statua del potere, sarà possibile sprigionare il potenziale nascosto."
   },
   "Pal_crystal_L": {
     "localized_name": "Blocco di Paldium",
@@ -7119,9 +7151,45 @@
     "localized_name": "Prova della vittoria",
     "description": "Il glorioso stemma di chi ha ottenuto la vittoria. Chi lo possiede, domina i campi di battaglia."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "Vestiti per diventare Marcus",
+    "description": "Set completo per diventare Marcus."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "Vestiti per diventare Axel",
+    "description": "Set completo per diventare Axel."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "Vestiti per diventare Lily",
+    "description": "Set completo per diventare Lily."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "Vestiti per diventare Zoe",
+    "description": "Set completo per diventare Zoe."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "Armatura da aspirante Depresso",
     "description": "Il corpo di un costume con le fattezze di Depresso."
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "Vestiti per diventare Saya",
+    "description": "Set completo per diventare Saya."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "Vestiti per diventare Victor",
+    "description": "Set completo per diventare Victor."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "Vestiti per diventare Auri",
+    "description": "Set completo per diventare Auri."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "Vestiti per diventare Bjorn",
+    "description": "Set completo per diventare Bjorn."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "Vestiti per diventare Zenara",
+    "description": "Set completo per diventare Zenara. In pochissimi riescono a ottenerlo."
   },
   "PoisonMushroom": {
     "localized_name": "Fungo misterioso",
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "Statua di Lifmunk",
-    "description": "Una statua di un Pal, che potresti ritrovarti inspiegabilmente in inventario dopo aver catturato molti Pal. Offrendola a certe statue, puoi potenziare il tuo personaggio."
+    "description": "Una misteriosa statua raffigurante un Pal, rinvenuta in diversi luoghi di Palpagos. Offrendola a una statua specifica, puoi potenziare il tuo personaggio."
   },
   "Relic_01": {
     "localized_name": "Statua di Lamball",
@@ -8017,7 +8085,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Sella di Tetroise",
-    "description": "Questo oggetto permette di cavalcare Tetroise ."
+    "description": "Questo oggetto permette di cavalcare Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Sella di Tetroise Primo",
@@ -8049,7 +8117,7 @@
   },
   "SkillUnlock_DrillGame": {
     "localized_name": "Fascia di Digtoise",
-    "description": "Fascia da battaglia di Digtoise. Attivando l'abilità compagno, puoi far ruotareDigtoise ad alta velocità per aumentare l'efficienza della sua trivella."
+    "description": "Fascia da battaglia di Digtoise. Attivando l'abilità compagno, puoi far ruotare Digtoise ad alta velocità per aumentare l'efficienza della sua trivella."
   },
   "SkillUnlock_Eagle": {
     "localized_name": "Guantoni di Galeclaw",
@@ -9101,11 +9169,11 @@
   },
   "Wood": {
     "localized_name": "Legno",
-    "description": "Una risorsa con cui realizzare strutture e oggetti. Si ricava principalmente tagliando gli alberi."
+    "description": "Una risorsa con cui realizzare strutture e oggetti. Si ricava principalmente tagliando gli alberi. Si ottiene lavorando la Fibra nella Pressa."
   },
   "Wood_Ancient": {
     "localized_name": "Corteccia antica",
-    "description": "La corteccia di un albero, sopravvissuto a lungo in condizioni estreme. È molto spessa, ed emana una forza vitale senza pari."
+    "description": "La corteccia di un albero, sopravvissuto a lungo in condizioni estreme. È molto sottile, ed emana una forza vitale senza pari."
   },
   "Wood_Fine": {
     "localized_name": "Legno duro",

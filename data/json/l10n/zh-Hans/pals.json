@@ -319,6 +319,10 @@
     "localized_name": "帕鲁保护团体 审判官",
     "description": null
   },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "帕鲁保护团体 审判官",
+    "description": null
+  },
   "Believer_Fat_Cane_Tower": {
     "localized_name": "帕鲁保护团体 审判官",
     "description": null
@@ -479,6 +483,10 @@
     "localized_name": "皮皮鸡",
     "description": "它非常弱小，却又非常美味。 与SheepBall同样都是极为弱小的帕鲁。 但不论再怎么对这种帕鲁展开围猎，它们也还是会从某处冒出来。"
   },
+  "ChickenPal_Gold": {
+    "localized_name": "皮皮鸡",
+    "description": null
+  },
   "ClioneTwins": {
     "localized_name": "莉欧·莉涅",
     "description": "要是缺了其中一方，就会从不知何处出现替补者。 然后两者就会像无事发生般，开始和睦的生活在一起。 对于莉欧·莉涅来说，最重要的是「和睦相处」。"
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "杰诺多兰",
-    "description": "- 已抵达目的地，优先搜索个体：流星龙。 - 备注：镇压完成时限 < ://Error_Code:126DC >年前。 - 追记：未发现镇压痕迹，确认目标已被同化，开始清剿。 - 业务联络：不可以忘掉或吃掉重要情报！"
+    "description": "- 已抵达目的地，优先搜索个体：流星龙。 - 备注：镇压完成时限 < ://Error_Code:146DC >年前。 - 追记：未发现镇压痕迹，确认目标已被同化，开始清剿。 - 业务联络：不可以忘掉或吃掉重要情报！"
   },
   "DarkScorpion": {
     "localized_name": "冥铠蝎",
@@ -562,6 +570,10 @@
   "Deer_Ground": {
     "localized_name": "祇岳鹿",
     "description": "拥有最坚硬双角的个体，会成为这种帕鲁的领袖。 一旦失去了角，它的领袖地位也将不复存在。 这时候它只能在同伴的目送下离开，悄然回归尘土。"
+  },
+  "DesertBoss": {
+    "localized_name": "马库斯",
+    "description": null
   },
   "Doctor": {
     "localized_name": "岛民",
@@ -610,6 +622,10 @@
   "ElecSnail_Ground": {
     "localized_name": "金涡蜗",
     "description": "将滚烫的金涡蜗放进浴缸， 享受一场火热浴，这在遥远的古代曾经十分流行。 由于近年复古风潮兴起，它也再度成为了火热新趋势。"
+  },
+  "ElectricBoss": {
+    "localized_name": "阿克塞尔",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "岛民",
@@ -959,6 +975,14 @@
     "localized_name": "雷米儿",
     "description": "鲜艳的外表能帮助它找到命中之人。 自古以来，就有因为雷米儿而触电的事故。 现今的岛上，黄黑相间的纹理被认作危险的颜色。"
   },
+  "ForestBoss": {
+    "localized_name": "莉莉",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "莉莉",
+    "description": null
+  },
   "FoxExorcist": {
     "localized_name": "昭炎狐",
     "description": "聚精会神，从火焰中窥探未来。 要是看见了不合心意的未来，就会一直重抽，直到抽出满意的结果。 所以昭炎狐的未来一直都是一片光明！"
@@ -983,6 +1007,10 @@
     "localized_name": "维克托 & 异构格里芬",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "维克托 & 异构格里芬",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "苍璃 & 霄龙",
     "description": "灵环寄吾心，长相伴君身。 悠悠青天鉴，袅袅霄龙吟。"
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "苍璃 & 霄龙",
     "description": "灵环寄吾心，长相伴君身。 悠悠青天鉴，袅袅霄龙吟。"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "苍璃 & 霄龙",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "佐伊 & 暴电熊",
@@ -1011,6 +1043,14 @@
     "localized_name": "马库斯 & 荷鲁斯",
     "description": "一旦它发现猎物的族群， 就会用灼热的旋风，将那片区域焚烧殆尽。 因此荷鲁斯的栖息地总是飘荡着美味的气息。"
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "马库斯 & 荷鲁斯",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "马库斯 & 荷鲁斯",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "莉莉 & 百合女王",
     "description": "这是一种充满慈爱且温和的帕鲁。 会照顾失去双亲的小帕鲁们。 管教方式是全力释放SolarBeam。"
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "莉莉 & 百合女王",
     "description": "这是一种充满慈爱且温和的帕鲁。 会照顾失去双亲的小帕鲁们。 管教方式是全力释放SolarBeam。"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "莉莉 & 百合女王",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "纱夜 & 辉月伊",
@@ -1031,6 +1075,10 @@
     "localized_name": "辉月伊",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "纱夜 & 辉月伊",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "比约恩 & 霜牙王",
     "description": "一旦看见了圆形的物体，就不自觉的想要来上一拳。 对于SnowTigerBeastMan来说，仅次于生存的难题 就是完成堆雪人。"
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "比约恩 & 霜牙王",
     "description": "一旦看见了圆形的物体，就不自觉的想要来上一拳。 对于SnowTigerBeastMan来说，仅次于生存的难题 就是完成堆雪人。"
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "比约恩 & 霜牙王",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "阿克塞尔 & 波鲁杰克斯",
@@ -1047,11 +1099,19 @@
     "localized_name": "阿克塞尔 & 波鲁杰克斯",
     "description": "它的电击能从伤口进入，以此灼烧对手的全身。 波鲁杰克斯同类之间发生的争吵， 能在一瞬间决出胜负。"
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "阿克塞尔 & 波鲁杰克斯",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "泽娜拉 & 枯星龙",
     "description": "于遥远过去降临于帕洛斯群岛，神秘的帕鲁迎来其终焉。 作为灾厄带来过无数毁灭，后被长久封印。 最终被某位帕鲁驯养师所击败。"
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "泽娜拉 & 枯星龙",
+    "description": "于遥远过去降临于帕洛斯群岛，神秘的帕鲁迎来其终焉。 作为灾厄带来过无数毁灭，后被长久封印。 最终被某位帕鲁驯养师所击败。"
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "泽娜拉 & 枯星龙",
     "description": "于遥远过去降临于帕洛斯群岛，神秘的帕鲁迎来其终焉。 作为灾厄带来过无数毁灭，后被长久封印。 最终被某位帕鲁驯养师所击败。"
   },
@@ -1081,11 +1141,11 @@
   },
   "GhostDragon": {
     "localized_name": "灵曦龙",
-    "description": "直到最近才被目击到的全新帕鲁。 性情沉稳又安静，只是想要自由的生活着。 已经，不再有任何束缚了。"
+    "description": "直到最近才开始被目击到的新型帕鲁。 性情沉稳又安静，只想要自由的生活着。 已经，不再有任何束缚了。"
   },
   "GhostDragon_Fire": {
     "localized_name": "狱熙龙",
-    "description": "最近才开始被目击到的新型帕鲁。 性情暴躁，总是对什么东西发泄怒气。 已经，不会再去相信任何事物。"
+    "description": "直到最近才开始被目击到的新型帕鲁。 性情暴躁，总是对什么东西发泄怒气。 已经，不会再去相信任何事物了。"
   },
   "GhostRabbit": {
     "localized_name": "魅爱莉",
@@ -1469,11 +1529,11 @@
   },
   "IceHorse": {
     "localized_name": "唤冬兽",
-    "description": "帕洛斯群岛之守护神，拥有呼唤严冬之力。 其曾于灾厄席捲大地之际腾空而起， 唤来无尽寒冬，试图封印灾厄。"
+    "description": "帕洛斯群岛之守护神，拥有呼唤严冬之力。 其曾于灾厄席卷大地之际腾空而起， 唤来无尽寒冬，试图封印灾厄。"
   },
   "IceHorse_Dark": {
     "localized_name": "唤夜兽",
-    "description": "帕洛斯群岛之守护神，拥有呼唤黑夜之力。 其曾于灾厄席捲大地之际腾空而起， 唤来无尽暗夜，试图封印灾厄。"
+    "description": "帕洛斯群岛之守护神，拥有呼唤黑夜之力。 其曾于灾厄席卷大地之际腾空而起， 唤来无尽暗夜，试图封印灾厄。"
   },
   "IceNarwhal": {
     "localized_name": "凉晶鲸",
@@ -1509,7 +1569,7 @@
   },
   "JetDragon": {
     "localized_name": "空涡龙",
-    "description": "居于遥远高空，守护帕洛斯群岛。 当灾厄再度甦醒，大地崩裂，天空化作火海之际， 它将以破灭万物之光摧毁灾厄。"
+    "description": "居于遥远高空，守护帕洛斯群岛。 当灾厄再度苏醒，大地崩裂，天空化作火海之际， 它将以破灭万物之光摧毁灾厄。"
   },
   "KabukiMan": {
     "localized_name": "燎火舞伶",
@@ -1617,7 +1677,7 @@
   },
   "LegendDeer": {
     "localized_name": "默世鹿",
-    "description": "于此幽寂之地，不觉心神凝定。 此处已无人，众人皆蒙救度。 救赎之王，请携我共赴无尽之寂。 ——古文书至此戛然而止。"
+    "description": "于此幽寂之地，不觉心神凝定。 此处已无人，众人皆蒙救度。 救赎之王，请携我共赴无尽之寂。 ──古文书至此戛然而止。"
   },
   "LilyQueen": {
     "localized_name": "百合女王",
@@ -1628,7 +1688,7 @@
     "description": "这是一种风度翩翩且行为优雅的帕鲁。 会使用超强巴掌对付无礼之人。 但偶尔也会出现以此为乐的帕鲁。"
   },
   "LittleBriarRose": {
-    "localized_name": "荊棘魔仙",
+    "localized_name": "荆棘魔仙",
     "description": "它的刺上有毒，被刺到会有危险。 与幻悦蝶关系很好， 只有让它吸花蜜时，才会露出开心的表情。"
   },
   "LizardMan": {
@@ -1692,6 +1752,10 @@
     "description": null
   },
   "Male_DarkTrader01_04": {
+    "localized_name": "黑市商人",
+    "description": null
+  },
+  "Male_DarkTrader01_Quest": {
     "localized_name": "黑市商人",
     "description": null
   },
@@ -1888,7 +1952,7 @@
     "description": null
   },
   "Male_Trader01_v16": {
-    "localized_name": "旅行的农园商人",
+    "localized_name": "农园的旅行商人",
     "description": null
   },
   "Male_Trader01_v17": {
@@ -2053,11 +2117,11 @@
   },
   "NightBlueHorse_Neutral": {
     "localized_name": "日耀驹",
-    "description": "它最为自豪的就是自己光彩夺目的鬃毛。 只要有一点脏污，就会害羞的无法集中精力奔跑。 因为容易沾上皮脂污垢，即便是最喜欢的帕鲁驯养师，也不希望被黏糊糊的摸个不停。"
+    "description": "它最为自豪的就是自己光彩夺目的鬃毛。 只要有一点脏污，就会害羞的无法集中精力奔跑。 因为容易沾上皮脂污垢，即便是最喜欢的帕鲁驯养师， 它也不希望被黏糊糊的摸个不停。"
   },
   "NightFox": {
     "localized_name": "露娜蒂",
-    "description": "如果在夜路上发现了露娜蒂的毛， 最好不要將它捡起，而是直接原路返回。 因为那是通往无尽黑夜的单程票。"
+    "description": "如果在夜路上发现了露娜蒂的毛， 最好不要将它捡起，而是直接原路返回。 因为那是通往无尽黑夜的单程票。"
   },
   "NightLady": {
     "localized_name": "贝菈诺娃",
@@ -2211,6 +2275,14 @@
     "localized_name": "伊西斯",
     "description": "一旦它发现猎物的族群， 就会用强力的水流，将那片区域冲刷殆尽。 由于基本上都会把猎物冲到不知道什么地方去， 这一行为究竟能否定义为捕猎，非常的有待商榷。"
   },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "伊西斯",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "焰煌",
+    "description": null
+  },
   "PREDATOR_LazyDragon": {
     "localized_name": "佩克龙",
     "description": "虽然看起来无精打采，但实际上相当凶猛。 它将眼中所见之物全部视为食物， 并不惜一切代价捕食。"
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "狱阎王",
     "description": "它比较喜欢吃正常的肉，但每次吃到肚里的都成了受污染的肉。 这是因为它以暗黑利爪为武器， 但却不知猎物会因此受到诅咒。"
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "狱阎王",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "墨罗娜",
@@ -2235,9 +2311,17 @@
     "localized_name": "面惧",
     "description": "像是假面的部分，貌似并不是它的脸。 仿佛就在眼前，但实际上又似乎并不存在。 常常不知道从哪里，仿佛有双眼睛在注视这边。 转头看去，似乎就在背后。"
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "面惧",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "夜冥驹",
     "description": "它最为自豪的，就是自己如流水般柔顺的鬃毛。 如果发现了毛发分叉，就会害羞的无法集中精力奔跑。 由于静电会导致炸毛，绝对不会让驭雷马靠近。"
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "夜冥驹",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "莉芳",
@@ -2273,7 +2357,7 @@
   },
   "PREDATOR_SifuDog": {
     "localized_name": "汪宗师",
-    "description": "为了到达「无我」的境地而不停的冥想。 直面烦恼并顿悟之后，它都会胃口大开吃到撑， 每当此时就会有所感悟——今天吃太多了。"
+    "description": "为了到达「无我」的境地而不停的冥想。 直面烦恼并顿悟之后，它都会胃口大开吃到撑， 每当此时就会有所感悟──今天吃太多了。"
   },
   "PREDATOR_SnakeGirl": {
     "localized_name": "梅杜娜",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "金棘兽",
     "description": "它的那双巨大的爪子可使它轻轻松松搬起大量东西。 可是因为腿短的关系，走起来很慢， 经常在半路上天就黑了。"
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "金棘兽",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "白绒雪怪",
@@ -2361,11 +2449,11 @@
   },
   "PinkRabbit": {
     "localized_name": "姬小兔",
-    "description": "这种帕鲁的脸上总是挂著微笑。 捣蛋猫偶尔会恶作剧，把它的缎带打成死结， 只有这种时候它才会露出恶鬼般的神色。"
+    "description": "这种帕鲁的脸上总是挂着微笑。 捣蛋猫偶尔会恶作剧，把它的缎带打成死结， 只有这种时候它才会露出恶鬼般的神色。"
   },
   "PinkRabbit_Grass": {
     "localized_name": "艾小兔",
-    "description": "这种帕鲁的脸上总是挂著微笑。 捣蛋猫偶尔会恶作剧，把它的缎带打成死结， 每到这时，它都会笑眯眯的把捣蛋猫暴揍一顿。"
+    "description": "这种帕鲁的脸上总是挂着微笑。 捣蛋猫偶尔会恶作剧，把它的缎带打成死结， 每到这时，它都会笑眯眯的把捣蛋猫暴揍一顿。"
   },
   "PlantSlime": {
     "localized_name": "叶泥泥",
@@ -2384,7 +2472,7 @@
     "description": null
   },
   "Police_Chief": {
-    "localized_name": "没干劲的警长",
+    "localized_name": "毫无干劲的署长",
     "description": null
   },
   "Police_Handgun": {
@@ -2412,7 +2500,7 @@
     "description": null
   },
   "Police_Invader_LaserRifle": {
-    "localized_name": "自卫队 高科技分隊",
+    "localized_name": "自卫队 高科技分队",
     "description": null
   },
   "Police_Invader_MissileLauncher": {
@@ -2420,6 +2508,10 @@
     "description": null
   },
   "Police_Invader_Rifle": {
+    "localized_name": "自卫队 步枪士兵",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
     "localized_name": "自卫队 步枪士兵",
     "description": null
   },
@@ -2783,6 +2875,10 @@
     "localized_name": "海誓龙",
     "description": "它在交配前后，体味会发生巨大变化。 人们认为它找到伴侣前的香味芳香迷人， 将其称为「纯洁之香」。"
   },
+  "SakurajimaBoss": {
+    "localized_name": "纱夜",
+    "description": null
+  },
   "SalesPerson": {
     "localized_name": "流浪商人",
     "description": null
@@ -2844,12 +2940,12 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "武装直升机",
+    "localized_name": "自卫队直升机",
     "description": null
   },
   "Sekhmet": {
     "localized_name": "塞赫麦特",
-    "description": "曾经脾气暴躁并被当作死亡的象征。 当阿努比斯变为死亡的象征后，寻求替代的富人们用酒灌醉它，并将其驯服。 不知从何时起，塞赫麦特成为了高贵的象征。"
+    "description": "曾经脾气暴躁并被当作死亡的象征。 在阿努比斯变为死亡的象征后，寻求替代的富人们用酒灌醉塞赫麦特，并将其驯服。 不知从何时起，塞赫麦特成为了高贵的象征。"
   },
   "Serpent": {
     "localized_name": "滑水蛇",
@@ -2873,7 +2969,11 @@
   },
   "SifuDog": {
     "localized_name": "汪宗师",
-    "description": "为了到达「无我」的境地而不停的冥想。 直面烦恼并顿悟之后，它都会胃口大开吃到撑， 每当此时就会有所感悟——今天吃太多了。"
+    "description": "为了到达「无我」的境地而不停的冥想。 直面烦恼并顿悟之后，它都会胃口大开吃到撑， 每当此时就会有所感悟──今天吃太多了。"
+  },
+  "SkinChangeGuide": {
+    "localized_name": "时髦的帕鲁驯养师",
+    "description": null
   },
   "SkyDragon": {
     "localized_name": "天羽龙",
@@ -2899,6 +2999,10 @@
     "localized_name": "梅杜娜",
     "description": "一遇到不明白的事情，就会和脑袋上的蛇一起开会。 但由于所有的蛇本质上都是它自己， 因此它唯一能弄明白的是，自己什么都不明白。"
   },
+  "SnowBoss": {
+    "localized_name": "维克托",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "白真雪雀",
     "description": "对时间很敏感，每天早晨必然在固定的时间醒来。 帕洛斯群岛的一天之所以被分为24个片段， 据说就是因为从正面看开屏的白真雪雀时， 尾羽上分割的空白区域有24个的缘故。"
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "骑士蜂",
     "description": "它是发誓效忠女皇蜂的仆人。 誓死消灭对女王有害的一切事物。 甚至不惜采取自爆手段，也要守卫女王到最后一刻。"
+  },
+  "SorajimaBoss": {
+    "localized_name": "苍璃",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "岛民",
@@ -2983,6 +3091,10 @@
     "localized_name": "波鲁杰克斯",
     "description": "它的电击能从伤口进入，以此灼烧对手的全身。 波鲁杰克斯同类之间发生的争吵， 能在一瞬间决出胜负。"
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "波鲁杰克斯",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "雷云鹫",
     "description": "要在食物匮乏的高空生存 有时甚至会连猎物的脑子都吃。 一种说法是，雷云鹫为了寻求更稳定的食物来源， 一部分族群从高空迁移到了低空，最终演化成了迅雷鸟。"
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "天坠之民",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "比约恩",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "比约恩",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3164,6 +3284,10 @@
     "description": "与SheepBall相较，这种帕鲁的毛质更加优良， 个性也更适合作为家畜。 但历史上这种帕鲁总是被当成宠物。 毕竟可爱就是正义。"
   },
   "WorldTreeDragon": {
+    "localized_name": "枯星龙",
+    "description": "于遥远过去降临于帕洛斯群岛，神秘的帕鲁迎来其终焉。 作为灾厄带来过无数毁灭，后被长久封印。 最终被某位帕鲁驯养师所击败。"
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "枯星龙",
     "description": "于遥远过去降临于帕洛斯群岛，神秘的帕鲁迎来其终焉。 作为灾厄带来过无数毁灭，后被长久封印。 最终被某位帕鲁驯养师所击败。"
   },

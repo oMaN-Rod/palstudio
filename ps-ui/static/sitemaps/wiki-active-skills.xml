@@ -76,6 +76,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/active-skills/creeping-bubble-ultra</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/active-skills/cross-wind</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -851,6 +856,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-forest-boss-otomo-melee-combo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-garm-bite</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1061,7 +1071,17 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-aqua-blade-ultra</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-aqua-tornado</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-aqua-tornado-ultra</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1071,7 +1091,17 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-breaching-ultra</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-homing-bubble</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-homing-bubble-ultra</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1081,7 +1111,17 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-maelstrom-ultra</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-wave-tackle</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-king-whale-wave-tackle-ultra</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1306,6 +1346,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-sakurajima-boss-otomo-melee-combo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-samurai-dog-bite</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1367,6 +1412,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-soldier-bee-needle-lance</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-sorajima-boss-otomo-melee-combo</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1451,6 +1501,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-viking-boss-otomo-melee-combo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-volcanic-monster-ice-ice-attack</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1527,6 +1582,31 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/active-skills/unique-wing-golem-round-cutter</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-world-tree-dragon-halo-beam</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-world-tree-dragon-halo-cutter</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-world-tree-dragon-paldium-cannon</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-world-tree-dragon-paldium-rain</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/active-skills/unique-world-tree-dragon-paldium-shot</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>

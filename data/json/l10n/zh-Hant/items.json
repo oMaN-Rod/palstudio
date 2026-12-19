@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "格魯力斯腰帶",
-    "description": "可大幅提升防禦力和生命值的飾品。"
+    "description": "可大幅提升防禦力和最大生命值的飾品。"
   },
   "Accessory_DarkResist_1": {
     "localized_name": "抗暗屬性戒指",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "防爆內衣",
-    "description": "用特殊纖維製作，輕盈而結實的內衣。 穿上後可以免受爆炸傷害。"
+    "description": "以「UniqueMaterial Mothman」製成的內衣。 其特殊構造能夠抵消周圍的爆炸衝擊， 可使裝備者及參戰帕魯免受爆炸傷害。"
   },
   "Accessory_FireResist_1": {
     "localized_name": "抗火屬性戒指",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "先遣隊護身符",
-    "description": "同時擁有很強耐熱、耐寒效果的飾品。 還可以大幅提升生命值。"
+    "description": "同時擁有很強的耐熱、耐寒效果的飾品。 還可以大幅提升最大生命值。"
   },
   "Accessory_HCMW_1": {
     "localized_name": "流浪商人護身符",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "生命吊墜",
-    "description": "能夠提升生命值的飾品。"
+    "description": "能夠提升最大生命值的飾品。"
   },
   "Accessory_HP_2": {
     "localized_name": "生命吊墜",
-    "description": "能夠提升生命值的飾品。"
+    "description": "能夠提升最大生命值的飾品。"
   },
   "Accessory_HP_3": {
     "localized_name": "生命吊墜",
-    "description": "能夠提升生命值的飾品。"
+    "description": "能夠提升最大生命值的飾品。"
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "防暑防寒內衣",
@@ -157,15 +157,15 @@
   },
   "Accessory_HeatResist_1": {
     "localized_name": "防暑內衣",
-    "description": "具有耐熱效果的飾品。"
+    "description": "具有耐暑效果的飾品。"
   },
   "Accessory_HeatResist_2": {
     "localized_name": "防暑內衣",
-    "description": "具有耐熱效果的飾品。"
+    "description": "具有耐暑效果的飾品。"
   },
   "Accessory_HeatResist_3": {
     "localized_name": "防暑內衣",
-    "description": "具有耐熱效果的飾品。"
+    "description": "具有耐暑效果的飾品。"
   },
   "Accessory_IceResist_1": {
     "localized_name": "抗冰屬性戒指",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "帕魯馴養師眼鏡",
-    "description": "帕魯馴養師的眼鏡。 裝備者無法將攻擊對象的生命值降到1以下。 戴上可以確認帕魯的隱藏才能。"
+    "description": "帕魯馴養師的眼鏡。 裝備此道具時無法使攻擊對象的生命值低於1以下， 且可以確認帕魯的隱藏潛力。"
   },
   "Accessory_Nonkilling": {
     "localized_name": "慈悲戒指",
@@ -301,7 +301,7 @@
   },
   "Accessory_TalentChecker": {
     "localized_name": "伯樂眼鏡",
-    "description": "配戴這副眼鏡即可確認帕魯身上隱藏的才能。 將以百分制顯示生命值、攻擊及防禦的潛力值。"
+    "description": "能夠確認帕魯隱藏潛力的眼鏡。 將以百分制顯示生命值、攻擊及防禦的潛力值。"
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "抗雷屬性戒指",
@@ -320,15 +320,15 @@
     "description": "可以大幅增加玩家負重上限的飾品。 還可以大幅提升工作速度。"
   },
   "Accessory_WorkSpeed_1": {
-    "localized_name": "勤奮吊墜",
+    "localized_name": "勤勞吊墜",
     "description": "能夠提升工作速度的飾品。"
   },
   "Accessory_WorkSpeed_2": {
-    "localized_name": "勤奮吊墜",
+    "localized_name": "勤勞吊墜",
     "description": "能夠提升工作速度的飾品。"
   },
   "Accessory_WorkSpeed_3": {
-    "localized_name": "勤奮吊墜",
+    "localized_name": "勤勞吊墜",
     "description": "能夠提升工作速度的飾品。"
   },
   "Accessory_defense_1": {
@@ -752,7 +752,7 @@
     "description": "持有此設計圖，即可解鎖「Accessory AT 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_AquaResist_1_2": {
-    "localized_name": "水屬性抵抗戒指設計圖",
+    "localized_name": "抗水屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory AquaResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_Avoid_1": {
@@ -776,19 +776,19 @@
     "description": "持有此設計圖，即可解鎖「Accessory DFHP 1 （Epic）」的配方。 可在「Factory Hard 02」製作。"
   },
   "Blueprint_Accessory_DarkResist_1_2": {
-    "localized_name": "暗屬性抵抗戒指設計圖",
+    "localized_name": "抗暗屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory DarkResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_DragonResist_1_2": {
-    "localized_name": "龍屬性抵抗戒指設計圖",
+    "localized_name": "抗龍屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory DragonResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_EarthResist_1_2": {
-    "localized_name": "地屬性抵抗戒指設計圖",
+    "localized_name": "抗地屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory EarthResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_FireResist_1_2": {
-    "localized_name": "火屬性抵抗戒指設計圖",
+    "localized_name": "抗火屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory FireResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_HCHP_1": {
@@ -804,7 +804,7 @@
     "description": "持有此設計圖，即可解鎖「Accessory HP 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_HeatColdResist_1_2": {
-    "localized_name": "耐熱防寒內衣設計圖",
+    "localized_name": "防暑防寒內衣設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory HeatColdResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_HeatFire_1": {
@@ -812,11 +812,11 @@
     "description": "持有此設計圖，即可解鎖「Accessory HeatFire 1 （Epic）」的配方。 可在「Factory Hard 02」製作。"
   },
   "Blueprint_Accessory_HeatResist_1_2": {
-    "localized_name": "耐熱內衣設計圖",
+    "localized_name": "防暑內衣設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory HeatResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_IceResist_1_2": {
-    "localized_name": "冰屬性抵抗戒指設計圖",
+    "localized_name": "抗冰屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory IceResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_JumpAir_1": {
@@ -828,7 +828,7 @@
     "description": "持有此設計圖，即可解鎖「Accessory JumpAir 2 （Epic）」的配方。 可在「Factory Hard 02」製作。"
   },
   "Blueprint_Accessory_LeafResist_1_2": {
-    "localized_name": "草屬性抵抗戒指設計圖",
+    "localized_name": "抗草屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory LeafResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_MaxWeightUp_01_2": {
@@ -840,7 +840,7 @@
     "description": "持有此設計圖，即可解鎖「Accessory NonkChecker 1 （Epic）」的配方。 可在「Factory Hard 02」製作。"
   },
   "Blueprint_Accessory_NormalResist_1_2": {
-    "localized_name": "無屬性抵抗戒指設計圖",
+    "localized_name": "抗無屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory NormalResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_Otomo_Dargon_1": {
@@ -896,7 +896,7 @@
     "description": "持有此設計圖，即可解鎖「Accessory SuperJumpAir 2 （Epic）」的配方。 可在「Factory Hard 02」製作。"
   },
   "Blueprint_Accessory_ThunderResist_1_2": {
-    "localized_name": "雷屬性抵抗戒指設計圖",
+    "localized_name": "抗雷屬性戒指設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory ThunderResist 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_WKMC_1": {
@@ -908,7 +908,7 @@
     "description": "持有此設計圖，即可解鎖「Accessory WorkSpeed 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_Accessory_defense_1_2": {
-    "localized_name": "防禦吊飾設計圖",
+    "localized_name": "防禦吊墜設計圖",
     "description": "持有此設計圖，即可解鎖「Accessory defense 1 （Rare）」的配方。 可在「Factory Hard 01」製作。"
   },
   "Blueprint_AncientArmorCold_2": {
@@ -1435,6 +1435,10 @@
     "localized_name": "羽毛髮飾設計圖4",
     "description": "持有此設計圖，即可解鎖 「FurHelmet 5（Legendary）」的配方。 可在「初階工作台」製作。"
   },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "枯星龍蛋模型設計圖",
+    "description": "持有或存放在據點中， 即可建造「<MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>」。"
+  },
   "Blueprint_GatlingGun_2": {
     "localized_name": "加特林機槍設計圖1",
     "description": "持有此設計圖，即可解鎖 「加特林機槍（Uncommon）」的配方。 可在「WeaponFactory Dirty 03」製作。"
@@ -1564,19 +1568,19 @@
     "description": "持有它，將解鎖「Head003 5（Legendary）」的配方。「初階工作台」可以進行製作。"
   },
   "Blueprint_Head004_1": {
-    "localized_name": "女巫帽設計圖1",
+    "localized_name": "魔女帽設計圖1",
     "description": "持有此設計圖，即可解鎖 「Head004 2（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_Head004_2": {
-    "localized_name": "女巫帽設計圖2",
+    "localized_name": "魔女帽設計圖2",
     "description": "持有此設計圖，即可解鎖 「Head004 2（Uncommon）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_Head004_3": {
-    "localized_name": "女巫帽設計圖3",
+    "localized_name": "魔女帽設計圖3",
     "description": "持有此設計圖，即可解鎖 「Head004 3（Rare）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_Head004_4": {
-    "localized_name": "女巫帽設計圖4",
+    "localized_name": "魔女帽設計圖4",
     "description": "持有此設計圖，即可解鎖 「Head004 4（Epic）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_Head004_5": {
@@ -1864,24 +1868,24 @@
     "description": "持有此設計圖，即可解鎖 「龐克蜥的兜帽（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip026_1": {
-    "localized_name": "勾魂魷帽子設計圖1",
-    "description": "持有此設計圖，即可解鎖 「勾魂魷帽子（Common）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "勾魂魷帽設計圖1",
+    "description": "持有此設計圖，即可解鎖 「勾魂魷帽（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip026_2": {
-    "localized_name": "勾魂魷帽子設計圖2",
-    "description": "持有此設計圖，即可解鎖 「勾魂魷帽子（Uncommon）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "勾魂魷帽設計圖2",
+    "description": "持有此設計圖，即可解鎖 「勾魂魷帽（Uncommon）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip026_3": {
-    "localized_name": "勾魂魷帽子設計圖3",
+    "localized_name": "勾魂魷帽設計圖3",
     "description": "持有此設計圖，即可解鎖 「HeadEquip026 2（Rare）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip026_4": {
-    "localized_name": "勾魂魷帽子設計圖4",
+    "localized_name": "勾魂魷帽設計圖4",
     "description": "持有此設計圖，即可解鎖 「HeadEquip026 3（Epic）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip026_5": {
-    "localized_name": "勾魂魷帽子設計圖1",
-    "description": "持有此設計圖，即可解鎖 「勾魂魷帽子（Common）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "勾魂魷帽設計圖1",
+    "description": "持有此設計圖，即可解鎖 「勾魂魷帽（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip028_1": {
     "localized_name": "姬小兔的髮飾設計圖1",
@@ -1904,44 +1908,44 @@
     "description": "持有此設計圖，即可解鎖 「姬小兔的髮飾（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip031_1": {
-    "localized_name": "毛撣兒帽子設計圖1",
-    "description": "持有此設計圖，即可解鎖 「毛撣兒帽子（Common）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "毛撣兒帽設計圖1",
+    "description": "持有此設計圖，即可解鎖 「毛撣兒帽（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip031_2": {
-    "localized_name": "毛撣兒帽子設計圖2",
-    "description": "持有此設計圖，即可解鎖 「毛撣兒帽子（Uncommon）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "毛撣兒帽設計圖2",
+    "description": "持有此設計圖，即可解鎖 「毛撣兒帽（Uncommon）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip031_3": {
-    "localized_name": "毛撣兒帽子設計圖3",
+    "localized_name": "毛撣兒帽設計圖3",
     "description": "持有此設計圖，即可解鎖 「HeadEquip031 2（Rare）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip031_4": {
-    "localized_name": "毛撣兒帽子設計圖4",
+    "localized_name": "毛撣兒帽設計圖4",
     "description": "持有此設計圖，即可解鎖 「HeadEquip031 3（Epic）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip031_5": {
-    "localized_name": "毛撣兒帽子設計圖1",
-    "description": "持有此設計圖，即可解鎖 「毛撣兒帽子（Common）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "毛撣兒帽設計圖1",
+    "description": "持有此設計圖，即可解鎖 「毛撣兒帽（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip032_1": {
-    "localized_name": "雷鳴童子帽子設計圖1",
-    "description": "持有此設計圖，即可解鎖 「雷鳴童子帽子（Common）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "雷鳴童子帽設計圖1",
+    "description": "持有此設計圖，即可解鎖 「雷鳴童子帽（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip032_2": {
-    "localized_name": "雷鳴童子帽子設計圖2",
-    "description": "持有此設計圖，即可解鎖 「雷鳴童子帽子（Uncommon）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "雷鳴童子帽設計圖2",
+    "description": "持有此設計圖，即可解鎖 「雷鳴童子帽（Uncommon）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip032_3": {
-    "localized_name": "雷鳴童子帽子設計圖3",
+    "localized_name": "雷鳴童子帽設計圖3",
     "description": "持有此設計圖，即可解鎖 「HeadEquip032 2（Rare）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip032_4": {
-    "localized_name": "雷鳴童子帽子設計圖4",
+    "localized_name": "雷鳴童子帽設計圖4",
     "description": "持有此設計圖，即可解鎖 「HeadEquip032 3（Epic）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_HeadEquip032_5": {
-    "localized_name": "雷鳴童子帽子設計圖1",
-    "description": "持有此設計圖，即可解鎖 「雷鳴童子帽子（Common）」的配方。 可在「初階工作台」製作。"
+    "localized_name": "雷鳴童子帽設計圖1",
+    "description": "持有此設計圖，即可解鎖 「雷鳴童子帽（Common）」的配方。 可在「初階工作台」製作。"
   },
   "Blueprint_Hunter_GangFlag": {
     "localized_name": "盜獵團旗幟設計圖",
@@ -3125,7 +3129,7 @@
   },
   "BossDefeatReward_BlueDragon": {
     "localized_name": "碧海龍的討伐證明",
-    "description": "｢湖中女王 碧海龍｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
+    "description": "｢湖之女王 碧海龍｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
   },
   "BossDefeatReward_BlueThunderHorse": {
     "localized_name": "馭雷馬的討伐證明",
@@ -3149,7 +3153,7 @@
   },
   "BossDefeatReward_CatMage": {
     "localized_name": "闇巫貓的討伐證明",
-    "description": "｢暗黑貓魔導士 暗巫貓｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
+    "description": "｢暗黑貓魔導士 闇巫貓｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
   },
   "BossDefeatReward_CatVampire": {
     "localized_name": "夜幕魔蝠的討伐證明",
@@ -3197,7 +3201,7 @@
   },
   "BossDefeatReward_FengyunDeeper_Electric": {
     "localized_name": "雷隱鹿的討伐證明",
-    "description": "｢滾雷 雷隱鹿｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
+    "description": "｢奔雷 雷隱鹿｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
   },
   "BossDefeatReward_FireKirin": {
     "localized_name": "火麒麟的討伐證明",
@@ -3376,7 +3380,7 @@
     "description": "｢百面使徒 面懼｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
   },
   "BossDefeatReward_NaughtyCat": {
-    "localized_name": "笑魘猫的討伐證明",
+    "localized_name": "笑魘貓的討伐證明",
     "description": "｢棉花糖體型的 笑魘貓｣的討伐證明。 只要持有此道具， 就能永久提升隊伍帕魯的能力值。"
   },
   "BossDefeatReward_NightBlueHorse": {
@@ -3593,23 +3597,23 @@
   },
   "Cake": {
     "localized_name": "蛋糕",
-    "description": "慶祝時會食用的料理。 如果將它放入配種牧場的箱子裡， 吃了它的帕魯會充滿活力並產下帕魯蛋。"
+    "description": "慶祝時會食用的料理。 如果將蛋糕放進「配種牧場」的箱子裡， 吃了蛋糕的帕魯會充滿活力並產下帕魯蛋。"
   },
   "Cake02": {
     "localized_name": "蘑菇蛋糕",
-    "description": "如果將它放入配種牧場的箱子裡， 吃了它後的帕魯會充滿活力並產下帕魯蛋。 由此誕生的帕魯的潛力值會更容易稍微上升。"
+    "description": "如果將蛋糕放進「配種牧場」的箱子裡， 吃了蛋糕的帕魯會充滿活力並產下帕魯蛋。 由此誕生的帕魯的潛力值會稍微容易上升。"
   },
   "Cake03": {
     "localized_name": "蔬菜蛋糕",
-    "description": "如果將它放入配種牧場的箱子裡， 吃了它後的帕魯會充滿活力並產下帕魯蛋， 並且一次可以產下2顆蛋。"
+    "description": "如果將蛋糕放進「配種牧場」的箱子裡， 吃了蛋糕的帕魯會充滿活力並產下帕魯蛋。 並且一次可以產下2顆蛋。"
   },
   "Cake04": {
     "localized_name": "豪華蔬菜蛋糕",
-    "description": "如果將它放入配種牧場的箱子裡， 吃了它後的帕魯會充滿活力並產下帕魯蛋。 由此誕生的帕魯更容易發生突然變異，潛力值也更容易上升。"
+    "description": "如果將蛋糕放進「配種牧場」的箱子裡， 吃了蛋糕的帕魯會充滿活力並產下帕魯蛋。 由此誕生的帕魯更容易發生突然變異，潛力值也更容易上升。"
   },
   "Cake05": {
     "localized_name": "特製蛋糕",
-    "description": "如果將它放入配種牧場的箱子裡， 吃了它後的帕魯會充滿活力並產下帕魯蛋。 藉此誕生的帕魯更容易繼承親代的被動技能。"
+    "description": "如果將蛋糕放進「配種牧場」的箱子裡， 吃了蛋糕的帕魯會充滿活力並產下帕魯蛋。 由此誕生的帕魯更容易繼承親代的被動技能。"
   },
   "CarbonFiber": {
     "localized_name": "碳纖維",
@@ -3633,7 +3637,7 @@
   },
   "Cement": {
     "localized_name": "水泥",
-    "description": "用於建造建築的水泥。 可在Factory Hard 01製作。"
+    "description": "用於建造建築的水泥。 可在「Factory Hard 01」製作。"
   },
   "Charcoal": {
     "localized_name": "木炭",
@@ -3885,7 +3889,7 @@
   },
   "CrudeOil": {
     "localized_name": "原油",
-    "description": "能夠加工成各種製品的素材。 可通過在油田設置原油提煉機來獲得。"
+    "description": "能夠加工成各種製品的素材。 可透過在油田設置「原油提煉機」來獲得。"
   },
   "Curry": {
     "localized_name": "森猛獁咖哩",
@@ -3929,7 +3933,7 @@
   },
   "DogCoin": {
     "localized_name": "汪汪幣",
-    "description": "謎一樣的錢幣。貌似有人在收集。 雖然旺財會持有， 但是不知道為什麽解體並不會掉落。"
+    "description": "謎一樣的錢幣。貌似有人在收集。 雖然旺財會持有， 但是不知道為什麼解體並不會掉落。"
   },
   "DoubleBarrelShotgun": {
     "localized_name": "雙管散彈槍",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "蛋",
     "description": "煎熟後味道鮮美，也可用來製作料理。 飼養皮皮雞即可取得。"
+  },
+  "Egg_Gold": {
+    "localized_name": "金蛋",
+    "description": "散發著金色光輝的蛋，十分稀有。 可被商人高價收購。"
   },
   "ElecBaton": {
     "localized_name": "電擊棒",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "纖維",
-    "description": "採自木材的纖維。 可用來製作弓弦等物品。"
+    "description": "採自木材的纖維。 可用來製作弓弦等物品。 也可透過在「粉碎機」分解木材來取得。"
   },
   "FireOrgan": {
     "localized_name": "噴火器官",
@@ -4157,11 +4165,11 @@
   },
   "FishingBait_2": {
     "localized_name": "優質釣餌",
-    "description": "用來吸引帕魯上鉤的釣餌。 經過改良，更容易引誘帕魯咬餌。"
+    "description": "用來吸引帕魯上鉤的釣餌。 經過改良，更容易引誘帕魯咬餌， 且能稍微增加釣魚時獲得的物品數量。"
   },
   "FishingBait_2_A": {
     "localized_name": "幸運釣餌",
-    "description": "用來吸引帕魯上鉤的釣餌。 在FishingBait 2的基礎上進一步改良， 釣魚時能獲得更多道具。"
+    "description": "用來吸引帕魯上鉤的釣餌。 在FishingBait 2的基礎上進一步改良， 能增加釣魚時獲得的物品數量。"
   },
   "FishingBait_2_B": {
     "localized_name": "快鉤釣餌",
@@ -4169,15 +4177,15 @@
   },
   "FishingBait_3": {
     "localized_name": "奢華釣餌",
-    "description": "用來吸引帕魯上鉤的釣餌。 經過改良，能讓小遊戲的判定條稍微變大。"
+    "description": "用來吸引帕魯上鉤的釣餌。 經過改良，能讓小遊戲的判定條稍微變大， 且能少量增加釣魚時獲得的物品數量。"
   },
   "FishingBait_3_A": {
     "localized_name": "魅惑釣餌",
-    "description": "用來吸引帕魯上鉤的釣餌。 經過改良，能使小遊戲的判定條變大， 釣魚時能獲得更多道具。"
+    "description": "用來吸引帕魯上鉤的釣餌。 經過改良，能使小遊戲的判定條變大， 且增加釣魚時獲得的物品數量。"
   },
   "FishingBait_3_B": {
     "localized_name": "高風險釣餌",
-    "description": "用來吸引帕魯上鉤的釣餌。 由FishingBait 3改造而成，專為挑戰者準備的釣餌。 比起FishingBait 3，小遊戲的判定條較小， 但可以大幅增加釣魚時獲得的道具。"
+    "description": "用來吸引帕魯上鉤的釣餌。 由FishingBait 3改造而成，專為挑戰者準備的釣餌。 相較於FishingBait 3，小遊戲的判定條較小， 但能大幅增加釣魚時獲得的物品數量。"
   },
   "FishingRod_01_1": {
     "localized_name": "初級釣竿（疾旋鼬）",
@@ -4280,7 +4288,7 @@
     "description": "利於中距離戰鬥的FragGrenade Leaf。 投擲數秒後引爆，對敵人造成草屬性傷害。"
   },
   "FragGrenade_Super": {
-    "localized_name": "破片手榴彈Mk2",
+    "localized_name": "改良型破片手榴彈",
     "description": "改良後的破片手榴彈。 投擲數秒後引爆，給大範圍的敵人造成傷害。"
   },
   "FragGrenade_Water": {
@@ -4672,23 +4680,23 @@
     "description": null
   },
   "Head004": {
-    "localized_name": "女巫帽",
+    "localized_name": "魔女帽",
     "description": null
   },
   "Head004_2": {
-    "localized_name": "女巫帽",
+    "localized_name": "魔女帽",
     "description": null
   },
   "Head004_3": {
-    "localized_name": "女巫帽",
+    "localized_name": "魔女帽",
     "description": null
   },
   "Head004_4": {
-    "localized_name": "女巫帽",
+    "localized_name": "魔女帽",
     "description": null
   },
   "Head004_5": {
-    "localized_name": "女巫帽",
+    "localized_name": "魔女帽",
     "description": null
   },
   "Head005": {
@@ -4953,7 +4961,7 @@
   },
   "HeadEquip001_purple": {
     "localized_name": "魔女之冠",
-    "description": "能讓人感受到貝菈露潔【極】的不祥力量。 能取得這件道具的人極為少見。"
+    "description": "能讓人感受到貝菈露潔【極】的不祥力量。 相當稀少之物，擁有之人少之又少。"
   },
   "HeadEquip023": {
     "localized_name": "百合女王的髮飾",
@@ -4984,27 +4992,27 @@
     "description": "模仿Lizardman的兜帽。"
   },
   "HeadEquip026": {
-    "localized_name": "勾魂魷帽子",
+    "localized_name": "勾魂魷帽",
     "description": "模仿勾魂魷的帽子。"
   },
   "HeadEquip026_2": {
-    "localized_name": "勾魂魷帽子",
+    "localized_name": "勾魂魷帽",
     "description": "模仿勾魂魷的帽子。"
   },
   "HeadEquip026_3": {
-    "localized_name": "勾魂魷帽子",
+    "localized_name": "勾魂魷帽",
     "description": "模仿勾魂魷的帽子。"
   },
   "HeadEquip026_4": {
-    "localized_name": "勾魂魷帽子",
+    "localized_name": "勾魂魷帽",
     "description": "模仿勾魂魷的帽子。"
   },
   "HeadEquip026_5": {
-    "localized_name": "勾魂魷帽子",
+    "localized_name": "勾魂魷帽",
     "description": "模仿勾魂魷的帽子。"
   },
   "HeadEquip027": {
-    "localized_name": "黑鴉隱士帽子",
+    "localized_name": "黑鴉隱士帽",
     "description": "模仿黑鴉隱士的帽子。"
   },
   "HeadEquip028": {
@@ -5036,52 +5044,52 @@
     "description": "模仿趴趴鯰的頭套。"
   },
   "HeadEquip031": {
-    "localized_name": "毛撣兒帽子",
+    "localized_name": "毛撣兒帽",
     "description": "模仿毛撣兒的帽子。"
   },
   "HeadEquip031_2": {
-    "localized_name": "毛撣兒帽子",
+    "localized_name": "毛撣兒帽",
     "description": "模仿毛撣兒的帽子。"
   },
   "HeadEquip031_3": {
-    "localized_name": "毛撣兒帽子",
+    "localized_name": "毛撣兒帽",
     "description": "模仿毛撣兒的帽子。"
   },
   "HeadEquip031_4": {
-    "localized_name": "毛撣兒帽子",
+    "localized_name": "毛撣兒帽",
     "description": "模仿毛撣兒的帽子。"
   },
   "HeadEquip031_5": {
-    "localized_name": "毛撣兒帽子",
+    "localized_name": "毛撣兒帽",
     "description": "模仿毛撣兒的帽子。"
   },
   "HeadEquip032": {
-    "localized_name": "雷鳴童子帽子",
+    "localized_name": "雷鳴童子帽",
     "description": "模仿雷鳴童子的帽子。"
   },
   "HeadEquip032_2": {
-    "localized_name": "雷鳴童子帽子",
+    "localized_name": "雷鳴童子帽",
     "description": "模仿雷鳴童子的帽子。"
   },
   "HeadEquip032_3": {
-    "localized_name": "雷鳴童子帽子",
+    "localized_name": "雷鳴童子帽",
     "description": "模仿雷鳴童子的帽子。"
   },
   "HeadEquip032_4": {
-    "localized_name": "雷鳴童子帽子",
+    "localized_name": "雷鳴童子帽",
     "description": "模仿雷鳴童子的帽子。"
   },
   "HeadEquip032_5": {
-    "localized_name": "雷鳴童子帽子",
+    "localized_name": "雷鳴童子帽",
     "description": "模仿雷鳴童子的帽子。"
   },
   "HeadEquip033": {
-    "localized_name": "搗蛋貓帽子",
+    "localized_name": "搗蛋貓帽",
     "description": "模仿搗蛋貓的帽子。"
   },
   "HeadEquip041": {
     "localized_name": "霸王之角",
-    "description": "能讓人感受到殁殃【極】的不祥力量。 能取得這件道具的人極為少見。"
+    "description": "能讓人感受到殁殃【極】的不祥力量。 相當稀少之物，擁有之人少之又少。"
   },
   "HeadEquip044": {
     "localized_name": "傑諾多蘭頭套",
@@ -5093,7 +5101,7 @@
   },
   "HeadEquip046": {
     "localized_name": "救贖王冠",
-    "description": "可以感受到【極】默世鹿不祥的力量。 能取得這件道具的人極為少見。"
+    "description": "可以感受到【極】默世鹿不祥的力量。 相當稀少之物，擁有之人少之又少。"
   },
   "HeadEquip048": {
     "localized_name": "蒼璃的帽子",
@@ -5197,7 +5205,7 @@
   },
   "IceOrgan": {
     "localized_name": "結冰器官",
-    "description": "可從冰屬性帕魯身上取得的素材。 可用來製作Trap MineFreeze等。"
+    "description": "可從冰屬性帕魯身上取得的素材。 可用來製作「Trap MineFreeze」等。"
   },
   "InkBullet": {
     "localized_name": "噴漆顏料彈",
@@ -5517,11 +5525,11 @@
   },
   "MachineParts": {
     "localized_name": "釘子",
-    "description": "製造許多設施時都會用到的零件。 可在初階工作台製作。"
+    "description": "製作許多道具與設施時會用到的零件。 可在「初階工作台」製作。"
   },
   "MachineParts2": {
     "localized_name": "電路板",
-    "description": "製作精密機械時會用到的電路板。 可在Factory Hard 02製作。"
+    "description": "製作精密機械時會用到的電路板。 可在「Factory Hard 02」製作。"
   },
   "MachingunBullet": {
     "localized_name": "機關槍子彈",
@@ -5881,7 +5889,7 @@
   },
   "OctopusGirl_Takoyaki2": {
     "localized_name": "海鮮義大利麵",
-    "description": "大量使用墨沫姬的章魚腿，與新鮮義大利麵一同烹調的海味大餐。 食用後的一段時間內，可令受到的爆炸傷害無效。"
+    "description": "大量使用墨沫姬的章魚腿，與新鮮義大利麵一同烹調的海味大餐。 食用後的一段時間內，可免疫爆炸傷害。"
   },
   "OldRevolver": {
     "localized_name": "古舊左輪手槍",
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "暗黑帕魯蛋",
-    "description": "PalEgg Dark 01。 能感受到不規則的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dark 01。 能感受到不規則的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dark_02": {
     "localized_name": "暗黑帕魯蛋",
-    "description": "PalEgg Dark 02。 能感受到不規則的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dark 02。 能感受到不規則的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dark_03": {
     "localized_name": "大型暗黑帕魯蛋",
-    "description": "PalEgg Dark 03。 能感受到邪惡的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dark 03。 能感受到邪惡的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dark_04": {
     "localized_name": "大型暗黑帕魯蛋",
-    "description": "PalEgg Dark 04。 能感受到邪惡的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dark 04。 能感受到邪惡的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dark_05": {
     "localized_name": "巨大暗黑帕魯蛋",
-    "description": "PalEgg Dark 05。 能感受到深淵靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dark 05。 能感受到深淵靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dragon_01": {
     "localized_name": "龍息帕魯蛋",
-    "description": "PalEgg Dragon 01。 能感受到淘氣的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dragon 01。 能感受到淘氣的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dragon_02": {
     "localized_name": "龍息帕魯蛋",
-    "description": "PalEgg Dragon 02。 能感受到淘氣的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dragon 02。 能感受到淘氣的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dragon_03": {
     "localized_name": "大型龍息帕魯蛋",
-    "description": "PalEgg Dragon 03。 能感受到不同尋常的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dragon 03。 能感受到不同尋常的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dragon_04": {
     "localized_name": "大型龍息帕魯蛋",
-    "description": "PalEgg Dragon 04。 能感受到不同尋常的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dragon 04。 能感受到不同尋常的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Dragon_05": {
     "localized_name": "巨大龍息帕魯蛋",
-    "description": "PalEgg Dragon 05。 能感受到莊嚴靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Dragon 05。 能感受到莊嚴靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Earth_01": {
     "localized_name": "粗糙帕魯蛋",
-    "description": "PalEgg Earth 01。 能感受到穩重的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Earth 01。 能感受到穩重的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Earth_02": {
     "localized_name": "粗糙帕魯蛋",
-    "description": "PalEgg Earth 02。 能感受到穩重的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Earth 02。 能感受到穩重的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Earth_03": {
     "localized_name": "大型粗糙帕魯蛋",
-    "description": "PalEgg Earth 03。 能感受到厚重的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Earth 03。 能感受到厚重的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Earth_04": {
     "localized_name": "大型粗糙帕魯蛋",
-    "description": "PalEgg Earth 04。 能感受到厚重的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Earth 04。 能感受到厚重的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Earth_05": {
     "localized_name": "巨大粗糙帕魯蛋",
-    "description": "PalEgg Earth 05。 能感受到大地靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Earth 05。 能感受到大地靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Electricity_01": {
     "localized_name": "電氣帕魯蛋",
-    "description": "PalEgg Electricity 01。 能感受到奔放的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Electricity 01。 能感受到奔放的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Electricity_02": {
     "localized_name": "電氣帕魯蛋",
-    "description": "PalEgg Electricity 02。 能感受到奔放的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Electricity 02。 能感受到奔放的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Electricity_03": {
     "localized_name": "大型電氣帕魯蛋",
-    "description": "PalEgg Electricity 03。 能感受到能量強烈的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Electricity 03。 能感受到能量強烈的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Electricity_04": {
     "localized_name": "大型電氣帕魯蛋",
-    "description": "PalEgg Electricity 04。 能感受到能量強烈的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Electricity 04。 能感受到能量強烈的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Electricity_05": {
     "localized_name": "巨大電氣帕魯蛋",
-    "description": "PalEgg Electricity 05。 能感受到激情靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Electricity 05。 能感受到激情靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Fire_01": {
     "localized_name": "火熱帕魯蛋",
-    "description": "PalEgg Fire 01。 能感受到火熱的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Fire 01。 能感受到火熱的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Fire_02": {
     "localized_name": "火熱帕魯蛋",
-    "description": "PalEgg Fire 02。 能感受到火熱的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Fire 02。 能感受到火熱的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Fire_03": {
     "localized_name": "大型火熱帕魯蛋",
-    "description": "PalEgg Fire 03。 能感受到激情澎湃的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Fire 03。 能感受到激情澎湃的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Fire_04": {
     "localized_name": "大型火熱帕魯蛋",
-    "description": "PalEgg Fire 04。 能感受到激情澎湃的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Fire 04。 能感受到激情澎湃的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Fire_05": {
     "localized_name": "巨大火熱帕魯蛋",
-    "description": "PalEgg Fire 05。 能感受到熾熱靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Fire 05。 能感受到熾熱靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Ice_01": {
     "localized_name": "冰冷帕魯蛋",
-    "description": "PalEgg Ice 01。 能感受到冰冷的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Ice 01。 能感受到冰冷的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Ice_02": {
     "localized_name": "冰冷帕魯蛋",
-    "description": "PalEgg Ice 02。 能感受到冰冷的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Ice 02。 能感受到冰冷的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Ice_03": {
     "localized_name": "大型冰冷帕魯蛋",
-    "description": "PalEgg Ice 03。 能感受到冷冽的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Ice 03。 能感受到冷冽的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Ice_04": {
     "localized_name": "大型冰冷帕魯蛋",
-    "description": "PalEgg Ice 04。 能感受到冷冽的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Ice 04。 能感受到冷冽的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Ice_05": {
     "localized_name": "巨大冰冷帕魯蛋",
-    "description": "PalEgg Ice 05。 能感受到絕對零度靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Ice 05。 能感受到絕對零度靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Leaf_01": {
     "localized_name": "新綠帕魯蛋",
-    "description": "PalEgg Leaf 01。 能感受到生機勃勃的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Leaf 01。 能感受到生機勃勃的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Leaf_02": {
     "localized_name": "新綠帕魯蛋",
-    "description": "PalEgg Leaf 02。 能感受到生機勃勃的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Leaf 02。 能感受到生機勃勃的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Leaf_03": {
     "localized_name": "大型新綠帕魯蛋",
-    "description": "PalEgg Leaf 03。 能感受到活力旺盛的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Leaf 03。 能感受到活力旺盛的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Leaf_04": {
     "localized_name": "大型新綠帕魯蛋",
-    "description": "PalEgg Leaf 04。 能感受到活力旺盛的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Leaf 04。 能感受到活力旺盛的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Leaf_05": {
     "localized_name": "巨大新綠帕魯蛋",
-    "description": "PalEgg Leaf 05。 能感受到深綠靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Leaf 05。 能感受到深綠靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_MutationPal": {
     "localized_name": "zh Hant Text",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "突變帕魯蛋",
-    "description": "PalEgg MutationPal 01。 發生了非常罕見的特殊變異。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "PalEgg MutationPal 01。 發生了非常罕見的特殊變異。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "突變帕魯蛋",
-    "description": "PalEgg MutationPal 02。 發生了非常罕見的特殊變異。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "PalEgg MutationPal 02。 發生了非常罕見的特殊變異。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "大型突變帕魯蛋",
-    "description": "PalEgg MutationPal 03。 發生了非常罕見的特殊變異。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "PalEgg MutationPal 03。 發生了非常罕見的特殊變異。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "大型突變帕魯蛋",
-    "description": "PalEgg MutationPal 04。 發生了非常罕見的特殊變異。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "PalEgg MutationPal 04。 發生了非常罕見的特殊變異。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "巨大突變帕魯蛋",
-    "description": "PalEgg MutationPal 05。 發生了非常罕見的特殊變異。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "PalEgg MutationPal 05。 發生了非常罕見的特殊變異。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Normal_01": {
     "localized_name": "平凡帕魯蛋",
-    "description": "PalEgg Normal 01。 能感受到溫柔的胎動。 把它放進帕魯蛋孵化器孵化吧。"
+    "description": "PalEgg Normal 01。 能感受到溫柔的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Normal_02": {
     "localized_name": "平凡帕魯蛋",
-    "description": "PalEgg Normal 02。 能感受到溫柔的胎動。 把它放進帕魯蛋孵化器孵化吧。"
+    "description": "PalEgg Normal 02。 能感受到溫柔的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Normal_03": {
     "localized_name": "大型平凡帕魯蛋",
-    "description": "PalEgg Normal 03。 能感受到平靜的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Normal 03。 能感受到平靜的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Normal_04": {
     "localized_name": "大型平凡帕魯蛋",
-    "description": "PalEgg Normal 04。 能感受到平靜的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Normal 04。 能感受到平靜的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Normal_05": {
     "localized_name": "巨大平凡帕魯蛋",
-    "description": "PalEgg Normal 05。 能感受到博愛靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Normal 05。 能感受到博愛靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "閃耀的突變帕魯蛋",
+    "description": "PalEgg SpecialMutationPal 01。 突變帕魯蛋極其罕見，而這顆更是經歷了非同尋常的變化。 那耀眼的光芒之中，潛藏著未知的可能性……"
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "閃耀的突變帕魯蛋",
+    "description": "PalEgg SpecialMutationPal 02。 突變帕魯蛋極其罕見，而這顆更是經歷了非同尋常的變化。 那耀眼的光芒之中，潛藏著未知的可能性……"
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "閃耀的大型突變帕魯蛋",
+    "description": "PalEgg SpecialMutationPal 03。 突變帕魯蛋極其罕見，而這顆更是經歷了非同尋常的變化。 那耀眼的光芒之中，潛藏著未知的可能性……"
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "閃耀的大型突變帕魯蛋",
+    "description": "PalEgg SpecialMutationPal 04。 突變帕魯蛋極其罕見，而這顆更是經歷了非同尋常的變化。 那耀眼的光芒之中，潛藏著未知的可能性……"
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "閃耀的巨大突變帕魯蛋",
+    "description": "PalEgg SpecialMutationPal 05。 突變帕魯蛋極其罕見，而這顆更是經歷了非同尋常的變化。 那耀眼的光芒之中，潛藏著未知的可能性……"
   },
   "PalEgg_Water_01": {
     "localized_name": "潤澤帕魯蛋",
-    "description": "PalEgg Water 01。 能感受到清亮的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Water 01。 能感受到清亮的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Water_02": {
     "localized_name": "潤澤帕魯蛋",
-    "description": "PalEgg Water 02。 能感受到清亮的胎動。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Water 02。 能感受到清亮的胎動。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Water_03": {
     "localized_name": "大型潤澤帕魯蛋",
-    "description": "PalEgg Water 03。 能感受到清澈的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Water 03。 能感受到清澈的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Water_04": {
     "localized_name": "大型潤澤帕魯蛋",
-    "description": "PalEgg Water 04。 能感受到清澈的心跳。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Water 04。 能感受到清澈的心跳。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_Water_05": {
     "localized_name": "巨大潤澤帕魯蛋",
-    "description": "PalEgg Water 05。 能感受到澄澈靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 把它放進帕魯蛋孵化器裡孵化吧。"
+    "description": "PalEgg Water 05。 能感受到澄澈靈魂的蓬勃生氣，彷彿某種奇特生物即將破殼而出。 放進「帕魯蛋孵化器」裡孵化牠吧。"
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "枯星龍蛋",
+    "description": "澤娜拉以枯星龍遺留下來的生物樣本為基礎， 創造出了這顆蛋形物質。 曾經的災厄之子，如今散發著柔和的光芒， 靜靜等待著新生的時刻。"
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "不祥帕魯蛋",
-    "description": "神秘的PalEgg WorldTree 01， 裡面蘊含著世界樹的能量。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "神秘的PalEgg WorldTree 01， 裡面蘊含著世界樹的能量。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "不祥帕魯蛋",
-    "description": "神秘的PalEgg WorldTree 02， 裡面蘊含著世界樹的能量。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "神秘的PalEgg WorldTree 02， 裡面蘊含著世界樹的能量。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "大型不祥帕魯蛋",
-    "description": "神秘的PalEgg WorldTree 03， 裡面蘊含著世界樹的能量。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "神秘的PalEgg WorldTree 03， 裡面蘊含著世界樹的能量。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "大型不祥帕魯蛋",
-    "description": "神秘的PalEgg WorldTree 04， 裡面蘊含著世界樹的能量。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "神秘的PalEgg WorldTree 04， 裡面蘊含著世界樹的能量。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "巨大不祥帕魯蛋",
-    "description": "神秘的PalEgg WorldTree 05， 裡面蘊含著世界樹的能量。 放進帕魯蛋孵化器孵化它吧。"
+    "description": "神秘的PalEgg WorldTree 05， 裡面蘊含著世界樹的能量。 放進「帕魯蛋孵化器」裡孵化牠吧。"
   },
   "PalFluid": {
     "localized_name": "水棲帕魯的黏液",
@@ -6489,7 +6521,7 @@
   },
   "PalGenderReverse": {
     "localized_name": "帕魯性轉藥",
-    "description": "可以改變帕魯性別的神奇藥品。 可在帕魯手術台使用。"
+    "description": "可以改變帕魯性別的神奇藥品。 可在「帕魯手術台」使用。"
   },
   "PalHealingGrenade": {
     "localized_name": "帕魯恢復手榴彈",
@@ -6557,275 +6589,275 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "植入體：療癒教練",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "耗材植入體：卓絕技藝",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "耗材植入體：金剛之軀",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "耗材植入體：永炎",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "耗材植入體：侵略者",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "耗材植入體：傳說",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
     "localized_name": "耗材植入體：神速",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "耗材植入體：寶寶保母",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "耗材植入體：重裝甲",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "耗材植入體：不死之身",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "耗材植入體：特殊體質",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "耗材植入體：湖之主",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "耗材植入體：鬼神",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "耗材植入體：極限絕食",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "耗材植入體：明鏡止水",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "耗材植入體：稀有",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
     "localized_name": "耗材植入體：凌空微步",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "耗材植入體：救世主",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
     "localized_name": "耗材植入體：永動機",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "耗材植入體：破浪王者",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "耗材植入體：吸血鬼",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "耗材植入體：魔女",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
-    "localized_name": "耗材植入體：雙面刃",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "localized_name": "耗材植入體：雙刃聖劍",
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "耗材植入體：破壞神",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
     "localized_name": "耗材植入體：惡魔之手",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
     "localized_name": "耗材植入體：守護聖盾",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "耗材植入體：神樹苗床",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "耗材植入體：次元跳躍",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
     "localized_name": "耗材植入體：仙人",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "植入體：沉著冷靜",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "植入體：急性子",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "植入體：認真",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "植入體：工匠精神",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "植入體：卓絕技藝",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "植入體：堅硬皮膚",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "植入體：頑強肉體",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "植入體：金剛之軀",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "植入體：博愛主義者",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "植入體：俐落",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "植入體：運動健將",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "植入體：神速",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "植入體：不眠",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "植入體：手下留情",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "植入體：腦筋",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "植入體：勇敢",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "植入體：兇猛",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "植入體：鬼神",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "植入體：社畜",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "植入體：小鳥胃",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "植入體：節食大師",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "植入體：極限絕食",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "植入體：正向思考",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "植入體：工作狂",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "植入體：明鏡止水",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "植入體：防過勞幫手",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "植入體：裝填大師",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "植入體：高貴",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "植入體：貴族",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "植入體：無限精力",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
     "localized_name": "植入體：健康寶寶",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "植入體：永動機",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "植入體：悠然泳姿",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "植入體：游泳健將",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "植入體：突襲指揮官",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "植入體：鐵壁軍師",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "植入體：採伐領袖",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "植入體：礦山首領",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "植入體：啦啦隊",
-    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在帕魯手術台選擇對應的被動技能。"
+    "description": "植入帕魯體內、用來改變其被動技能的植入體。 持有此道具時，可在「帕魯手術台」選擇對應的被動技能。"
   },
   "PalRevive": {
     "localized_name": "復活藥",
@@ -6833,59 +6865,59 @@
   },
   "PalSphere": {
     "localized_name": "帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 此為量產款式，只對低等級的帕魯有效。"
+    "description": "可扔出並捕捉帕魯的道具。 量產款式，只對低等級的帕魯有效。"
   },
   "PalSphere_Ancient_1": {
     "localized_name": "烈陽帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 在古代文明中，這種高階帕魯球的存在確立了與帕魯的共存關係。"
+    "description": "可扔出並捕捉帕魯的道具。 在古代文明中，這種高階帕魯球的存在確立了與帕魯的共存關係。"
   },
   "PalSphere_Ancient_2": {
     "localized_name": "遠古帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 集古代文明技術之大成打造，含有世界樹之力的終極帕魯球。"
+    "description": "可扔出並捕捉帕魯的道具。 集古代文明技術之大成打造，含有世界樹之力的終極帕魯球。"
   },
   "PalSphere_Exotic": {
     "localized_name": "超限帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 擁有超凡絕倫的性能，連超規格的帕魯也能捕獲。"
+    "description": "可扔出並捕捉帕魯的道具。 擁有超凡絕倫的性能，連超規格的帕魯也能捕獲。"
   },
   "PalSphere_Giga": {
     "localized_name": "優質帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 此款式可捕捉有一定強度的帕魯。"
+    "description": "可扔出並捕捉帕魯的道具。 此款式可捕捉有一定強度的帕魯。"
   },
   "PalSphere_Legend": {
     "localized_name": "傳奇帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 此款式的性能極高，幾乎沒有帕魯能逃得掉。"
+    "description": "可扔出並捕捉帕魯的道具。 此款式的性能極高，幾乎沒有帕魯能逃得掉。"
   },
   "PalSphere_Master": {
     "localized_name": "大師帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 此款式的性能相當好，沒多少帕魯能逃得掉。"
+    "description": "可扔出並捕捉帕魯的道具。 此款式的性能相當好，沒多少帕魯能逃得掉。"
   },
   "PalSphere_Mega": {
     "localized_name": "高級帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 此款式性能有所提升，可捕捉的帕魯範圍更廣。"
+    "description": "可扔出並捕捉帕魯的道具。 此款式性能有所提升，可捕捉的帕魯範圍更廣。"
   },
   "PalSphere_Robbery": {
     "localized_name": "雷達帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 此款式有低機率能強制捕捉 他人持有的帕魯。"
+    "description": "可扔出並捕捉帕魯的道具。 此款式有低機率能強制捕捉 他人持有的帕魯。"
   },
   "PalSphere_Tera": {
     "localized_name": "特級帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 此款式可捕捉相當強大的帕魯。"
+    "description": "可扔出並捕捉帕魯的道具。 此款式可捕捉相當強大的帕魯。"
   },
   "PalSphere_Ultimate": {
     "localized_name": "究極帕魯球",
-    "description": "投擲這種道具便能捕捉帕魯。 擁有壓倒性的性能，幾乎可以抓住任何帕魯。"
+    "description": "可扔出並捕捉帕魯的道具。 擁有壓倒性的性能，幾乎可以抓住任何帕魯。"
   },
   "PalSummon": {
     "localized_name": "貝菈諾娃的石板",
-    "description": "畫著貝菈諾娃的石板。 只要將其獻給召喚的祭壇， 就能召喚強大的帕魯。"
+    "description": "畫著貝菈諾娃的石板。 只要將其獻給「召喚的祭壇」， 就能召喚強大的帕魯。"
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "傑諾多蘭的石板",
-    "description": "畫著傑諾多蘭的石板。 只要將其獻給召喚的祭壇， 就能召喚非常強大的傑諾多蘭[Lv 65]。"
+    "description": "畫著傑諾多蘭的石板。 只要將其獻給「召喚的祭壇」， 就能召喚非常強大的傑諾多蘭[Lv 65]。"
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "【極】傑諾多蘭的石板",
-    "description": "傑諾多蘭之力滿溢而出的石板。 只要將其獻給召喚的祭壇， 就能召喚強大到令人絕望的傑諾多蘭[Lv ??]。"
+    "description": "傑諾多蘭之力滿溢而出的石板。 只要將其獻給「召喚的祭壇」， 就能召喚強大到令人絕望的傑諾多蘭[Lv 80]。"
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "傑諾多蘭的石板碎片",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "歿殃的石板",
-    "description": "畫著KingBahamut Dragon的石板。 只要將其獻給召喚的祭壇， 就能召喚非常強大的KingBahamut Dragon[Lv 55]。"
+    "description": "畫著KingBahamut Dragon的石板。 只要將其獻給「召喚的祭壇」， 就能召喚非常強大的KingBahamut Dragon[Lv 55]。"
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "【極】歿殃的石板",
-    "description": "KingBahamut Dragon之力滿溢而出的石板。 只要將其獻給召喚的祭壇， 就能召喚強大到令人絕望的KingBahamut Dragon[Lv ??]。"
+    "description": "KingBahamut Dragon之力滿溢而出的石板。 只要將其獻給「召喚的祭壇」， 就能召喚強大到令人絕望的KingBahamut Dragon[Lv 80]。"
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "歿殃的石板碎片",
@@ -6913,11 +6945,11 @@
   },
   "PalSummon_LegendDeer": {
     "localized_name": "默世鹿的石板",
-    "description": "畫著默世鹿的石板。 只要將其獻給召喚的祭壇， 就能召喚非常強大的默世鹿[Lv 70]。"
+    "description": "畫著默世鹿的石板。 只要將其獻給「召喚的祭壇」， 就能召喚非常強大的默世鹿[Lv 70]。"
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "【極】默世鹿的石板",
-    "description": "默世鹿之力滿溢而出的石板。 只要將其獻給召喚的祭壇， 就能召喚強大到令人絕望的默世鹿[Lv ??]。"
+    "description": "默世鹿之力滿溢而出的石板。 只要將其獻給「召喚的祭壇」， 就能召喚強大到令人絕望的默世鹿[Lv 80]。"
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "默世鹿的石板碎片",
@@ -6929,15 +6961,15 @@
   },
   "PalSummon_NightLady": {
     "localized_name": "貝菈諾娃的石板",
-    "description": "畫著貝菈諾娃的石板。 只要將其獻給召喚的祭壇， 就能召喚強大的貝菈諾娃[Lv 35]。"
+    "description": "畫著貝菈諾娃的石板。 只要將其獻給「召喚的祭壇」， 就能召喚強大的貝菈諾娃[Lv 35]。"
   },
   "PalSummon_NightLady_Dark": {
     "localized_name": "貝菈露潔的石板",
-    "description": "畫著NightLady Dark的石板。 只要將其獻給召喚的祭壇， 就能召喚非常強大的NightLady Dark[Lv 45]。"
+    "description": "畫著NightLady Dark的石板。 只要將其獻給「召喚的祭壇」， 就能召喚非常強大的NightLady Dark[Lv 45]。"
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "【極】貝菈露潔的石板",
-    "description": "NightLady Dark之力滿溢而出的石板。 只要將其獻給召喚的祭壇， 就能召喚強大到令人絕望的NightLady Dark[Lv ??]。"
+    "description": "NightLady Dark之力滿溢而出的石板。 只要將其獻給「召喚的祭壇」， 就能召喚強大到令人絕望的NightLady Dark[Lv 80]。"
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "貝菈露潔的石板碎片",
@@ -6953,27 +6985,27 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "天界符",
-    "description": "【泰拉瑞亞合作】 畫著未知圖案的印章。 只要獻給召喚的祭壇， 就能召喚強大的存在。"
+    "description": "【泰拉瑞亞合作】 畫著未知圖案的印章。 只要將其獻給「召喚的祭壇」， 就能召喚強大的存在[Lv 50]。"
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "天界符【大師】",
-    "description": "【泰拉瑞亞合作】 畫著未知圖案的印章。 只要獻給召喚的祭壇， 就能召喚強大到令人絕望的存在。"
+    "description": "【泰拉瑞亞合作】 畫著未知圖案的印章。 只要將其獻給「召喚的祭壇」， 就能召喚強大到令人絕望的存在[Lv 80]。"
   },
   "PalUpgradeStone": {
     "localized_name": "小型帕魯之魂",
-    "description": "帕魯留下來的小型靈魂。 獻給力量之像，可以激發隱藏的才能。"
+    "description": "帕魯留下來的小型靈魂。 獻給「力量之像」，可以激發隱藏的才能。"
   },
   "PalUpgradeStone2": {
     "localized_name": "中等帕魯之魂",
-    "description": "帕魯留下來的靈魂。 獻給力量之像，可以激發隱藏的才能。"
+    "description": "帕魯留下來的靈魂。 獻給「力量之像」，可以激發隱藏的才能。"
   },
   "PalUpgradeStone3": {
     "localized_name": "大型帕魯之魂",
-    "description": "帕魯留下來的大型靈魂。 獻給力量之像，可以激發隱藏的才能。"
+    "description": "帕魯留下來的大型靈魂。 獻給「力量之像」，可以激發隱藏的才能。"
   },
   "PalUpgradeStone4": {
     "localized_name": "究極帕魯之魂",
-    "description": "飽經磨練的帕魯留下來的靈魂。 獻給力量之像，可以激發隱藏的才能。"
+    "description": "飽經磨練的帕魯留下來的靈魂。 獻給「力量之像」，可以激發隱藏的才能。"
   },
   "Pal_crystal_L": {
     "localized_name": "帕魯礦",
@@ -7013,7 +7045,7 @@
   },
   "Plastic": {
     "localized_name": "塑鋼",
-    "description": "由原油和金屬加工製成的素材。 可在電熔爐製作。"
+    "description": "由原油和金屬加工製成的素材。 可在「電熔爐」製作。"
   },
   "PlasticArmor": {
     "localized_name": "塑鋼盔甲",
@@ -7119,9 +7151,45 @@
     "localized_name": "勝者證明",
     "description": "只有勝者才能獲得的榮譽之證。 象徵持有者在戰場上佔有優勢。"
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "馬庫斯的服裝",
+    "description": "能扮成馬庫斯的服裝。"
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "阿克塞爾的服裝",
+    "description": "能扮成阿克塞爾的服裝。"
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "莉莉的服裝",
+    "description": "能扮成莉莉的服裝。"
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "佐伊的服裝",
+    "description": "能扮成佐伊的服裝。"
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "瞅什魔玩偶裝",
     "description": "仿照瞅什魔的樣子製作的玩偶裝衣服。"
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "紗夜的服裝",
+    "description": "能扮成紗夜的服裝。"
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "維克托的服裝",
+    "description": "能扮成維克托的服裝。"
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "蒼璃的服裝",
+    "description": "能扮成蒼璃的服裝。"
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "比約恩的服裝",
+    "description": "能扮成比約恩的服裝。"
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "澤娜拉的服裝",
+    "description": "能扮成澤娜拉的服裝。 相當稀少之物，擁有之人少之又少。"
   },
   "PoisonMushroom": {
     "localized_name": "不可思議的蘑菇",
@@ -7309,7 +7377,7 @@
   },
   "RepairKit": {
     "localized_name": "建築修理套組",
-    "description": "用以修理建築的道具。 可用於修理損壞的建築。"
+    "description": "用於修理建築物的工具。 可用來修理損壞的建築。"
   },
   "RifleBullet": {
     "localized_name": "步槍子彈",
@@ -7892,7 +7960,7 @@
     "description": "用在帕魯身上， 便可讓該帕魯學會ThunderBall。"
   },
   "SkillCard_ThunderFunnel": {
-    "localized_name": "雷之技能果實：等離子浮遊炮",
+    "localized_name": "雷之技能果實：等離子浮游砲",
     "description": "用在帕魯身上， 便可讓該帕魯學會ThunderFunnel。"
   },
   "SkillCard_ThunderRain": {
@@ -8324,8 +8392,8 @@
     "description": "持有此道具即可騎乘MushroomDragon Dark。"
   },
   "SkillUnlock_NaughtyCat": {
-    "localized_name": "笑魘猫專用鞍具",
-    "description": "持有此道具即可騎乘笑魘猫。"
+    "localized_name": "笑魘貓專用鞍具",
+    "description": "持有此道具即可騎乘笑魘貓。"
   },
   "SkillUnlock_NegativeOctopus": {
     "localized_name": "勾魂魷專用手套",
@@ -8617,7 +8685,7 @@
   },
   "SkyShotgun": {
     "localized_name": "原型散彈槍",
-    "description": "用烈陽金屬錠製造的散彈槍。 極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
+    "description": "用烈陽金屬錠製造的散彈槍。 在極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
   },
   "SkyShotgunBullet": {
     "localized_name": "原型散彈槍子彈",
@@ -8625,19 +8693,19 @@
   },
   "SkyShotgun_2": {
     "localized_name": "原型散彈槍",
-    "description": "用烈陽金屬錠製造的散彈槍。 極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
+    "description": "用烈陽金屬錠製造的散彈槍。 在極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
   },
   "SkyShotgun_3": {
     "localized_name": "原型散彈槍",
-    "description": "用烈陽金屬錠製造的散彈槍。 極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
+    "description": "用烈陽金屬錠製造的散彈槍。 在極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
   },
   "SkyShotgun_4": {
     "localized_name": "原型散彈槍",
-    "description": "用烈陽金屬錠製造的散彈槍。 極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
+    "description": "用烈陽金屬錠製造的散彈槍。 在極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
   },
   "SkyShotgun_5": {
     "localized_name": "原型散彈槍",
-    "description": "用烈陽金屬錠製造的散彈槍。 極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
+    "description": "用烈陽金屬錠製造的散彈槍。 在極近距離下能發揮霸道的火力，特殊的彈匣還增強了其持久作戰能力。"
   },
   "SkySubmachineGun": {
     "localized_name": "戰鬥衝鋒槍",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "木材",
-    "description": "建造建築及製作道具的材料。 主要可透過採伐樹木取得。"
+    "description": "建造建築及製作道具的材料。 主要可透過採伐樹木取得。 可以透過「粉碎機」分解成纖維。"
   },
   "Wood_Ancient": {
     "localized_name": "古代樹皮",
@@ -9200,7 +9268,7 @@
     "description": "古代文明建築或物品的碎片。 整體充滿能量，散發光輝。"
   },
   "Yakisoba": {
-    "localized_name": "連理炒麵",
+    "localized_name": "連理龍炒麵",
     "description": "將麵條與蔬菜和肉一起翻炒的料理。 濃郁的調味與厚實的肉塊完美搭配。 食用後的一段時間內，COMMON_STATUS_RANGE_Attack +20%。"
   },
   "YakushimaArmor001": {

@@ -771,6 +771,16 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/desert-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/electric-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/element-boost-aqua-1-pal</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1406,12 +1416,47 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/forest-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/friendship-point-increase-equip-skill</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/full-stomach-down-1-boss-defeat</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/gym-black-griffon-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/gym-blue-sky-dragon-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/gym-elec-panda-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/gym-horus-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/gym-lily-queen-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/gym-moon-queen-otomo</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1447,6 +1492,16 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/gym-name-volcano</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/gym-thunder-dragon-man-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/grass-boss</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1761,6 +1816,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/sakurajima-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/sale-price-down-1</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1792,6 +1852,21 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/self-death-add-item-drop-up-3</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/snow-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/snow-tiger-beastman-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/sorajima-boss</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1971,6 +2046,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/viking-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/witch</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -2027,6 +2107,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/passive-skills/work-suitability-add-rank-monster-farm-2</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/passive-skills/world-tree-dragon</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>

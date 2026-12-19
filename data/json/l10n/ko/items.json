@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "금강벌레의 벨트",
-    "description": "방어력과 HP를 크게 올려주는 장신구."
+    "description": "방어력과 최대 HP를 크게 올려주는 장신구."
   },
   "Accessory_DarkResist_1": {
     "localized_name": "어둠 저항 반지",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "방폭 속옷",
-    "description": "특수 섬유로 제작된 가볍고도 튼튼한 속옷. 폭발 피해를 무효화한다."
+    "description": "|UniqueMaterial Mothman|(으)로 만든 속옷. 주변의 폭발 충격을 상쇄하는 기능이 있어 함께 싸우는 팰과 착용자가 받는 폭발 피해를 무효화한다."
   },
   "Accessory_FireResist_1": {
     "localized_name": "화염 저항 반지",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "선발대의 부적",
-    "description": "상당한 내열 및 방한 효과가 있는 장신구. HP도 크게 증가한다."
+    "description": "상당한 내열 및 내한 효과가 있는 장신구. 최대 HP도 크게 증가한다."
   },
   "Accessory_HCMW_1": {
     "localized_name": "방랑 상인의 부적",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "생명의 펜던트",
-    "description": "HP를 올려주는 장신구."
+    "description": "최대 HP를 올려주는 장신구."
   },
   "Accessory_HP_2": {
     "localized_name": "생명의 펜던트",
-    "description": "HP를 올려주는 장신구."
+    "description": "최대 HP를 올려주는 장신구."
   },
   "Accessory_HP_3": {
     "localized_name": "생명의 펜던트",
-    "description": "HP를 올려주는 장신구."
+    "description": "최대 HP를 올려주는 장신구."
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "내열 방한 속옷",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "팰 조련사의 안경",
-    "description": "팰 조련사의 안경. 장착할 시 공격 대상의 HP를 1 미만으로 깎을 수 없게 된다. 또한 팰의 숨겨진 재능을 볼 수 있게 된다."
+    "description": "팰 조련사의 안경. 장착할 시 공격 대상의 HP를 1 미만으로 깎을 수 없게 된다. 또한 팰의 숨겨진 포텐셜을 볼 수 있게 된다."
   },
   "Accessory_Nonkilling": {
     "localized_name": "힘 조절의 반지",
@@ -300,8 +300,8 @@
     "description": "장착하면 플레이어가 공중에서 추가 점프를 2회 할 수 있도록 보조하는 장신구. 공중 대시 횟수도 2회 추가된다."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "재능 안경",
-    "description": "팰의 잠재된 재능을 확인할 수 있는 안경. 100점 만점을 기준으로 HP, 공격, 방어 재능치가 표시된다."
+    "localized_name": "포텐셜 안경",
+    "description": "팰의 잠재된 포텐셜을 확인할 수 있는 안경. 100점 만점을 기준으로 HP, 공격, 방어 포텐셜 수치가 표시된다."
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "번개 저항 반지",
@@ -561,7 +561,7 @@
   },
   "Axe_Tier_00": {
     "localized_name": "돌 도끼",
-    "description": "나무를 베는 용도의 도끼. 돌로 만들어서 절삭력이 조금 아쉽다."
+    "description": "벌목용 도끼. 돌로 만들었기에 절삭력이 그리 좋지는 않다."
   },
   "Axe_Tier_01": {
     "localized_name": "금속 도끼",
@@ -617,7 +617,7 @@
   },
   "BakedMeat_IceDeer": {
     "localized_name": "얼음사슴 로스트",
-    "description": "얼음 사슴의 고기는 불에서 꺼내면, 급격히 온도가 내려가 신선도가 유지되는 특징이 있다. 고급 비상식량으로도 활용할 수 있는 요리."
+    "description": "얼음사슴의 고기는 불에서 꺼내면, 급격히 온도가 내려가 신선도가 유지되는 특징이 있다. 고급 비상식량으로도 활용할 수 있는 요리."
   },
   "BakedMeat_Kelpie": {
     "localized_name": "켈시 직화구이",
@@ -1435,6 +1435,10 @@
     "localized_name": "깃털 머리 장식 설계도 4",
     "description": "가지고 있으면 |FurHelmet 5 (Legendary)| 레시피가 해제된다. |원시적인 작업대|에서 제작할 수 있다."
   },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "모형 제로버스의 알 설계도",
+    "description": "가지고 있거나 거점에 수납하면 |<MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>|을(를) 건축할 수 있게 된다."
+  },
   "Blueprint_GatlingGun_2": {
     "localized_name": "개틀링 건 설계도 1",
     "description": "가지고 있으면 |개틀링 건 (Uncommon)| 레시피가 해제된다. |WeaponFactory Dirty 03|에서 제작할 수 있다."
@@ -2033,7 +2037,7 @@
   },
   "Blueprint_LaserGatlingGun_2": {
     "localized_name": "레이저 개틀링 건 설계도 1",
-    "description": "가지고 있으면 |레이저 개틀링 건 (Uncommon)| 레시피가 해제된다. |Factory Hard 01|에서 제작할 수 있다."
+    "description": "가지고 있으면 |레이저 개틀링 건 (Uncommon)| 레시피가 해제된다. |WeaponFactory Dirty 03|에서 제작할 수 있다."
   },
   "Blueprint_LaserGatlingGun_3": {
     "localized_name": "레이저 개틀링 건 설계도 2",
@@ -2501,7 +2505,7 @@
   },
   "Blueprint_SFArmorHeat_2": {
     "localized_name": "내열 헥소라이트 갑옷 설계도 1",
-    "description": "가지고 있으면 |내열 헥소라이트 갑옷 (Uncommon)| 레시피가 해제된다. |Factory Hard 01|에서 제작할 수 있다."
+    "description": "가지고 있으면 |내열 헥소라이트 갑옷 (Uncommon)| 레시피가 해제된다. |Factory Hard 03|에서 제작할 수 있다."
   },
   "Blueprint_SFArmorHeat_3": {
     "localized_name": "내열 헥소라이트 갑옷 설계도 2",
@@ -3593,23 +3597,23 @@
   },
   "Cake": {
     "localized_name": "케이크",
-    "description": "축하할 일이 있을 때 먹는 요리. 교배 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다."
+    "description": "축하할 일이 있을 때 먹는 요리. |배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다."
   },
   "Cake02": {
     "localized_name": "버섯 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 태어나는 팰의 재능치를 조금 증가시킨다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 태어나는 팰의 포텐셜이 조금 오르기 쉬워진다."
   },
   "Cake03": {
     "localized_name": "야채 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 한번에 알을 2개 낳을 수 있게 된다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 한번에 알을 2개 낳을 수 있게 된다."
   },
   "Cake04": {
     "localized_name": "호화 야채 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 돌연변이가 발생할 확률이 증가하며, 재능도 증가시킨다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 돌연변이가 발생할 확률이 증가하며, 포텐셜도 오르기 쉬워진다."
   },
   "Cake05": {
     "localized_name": "스페셜 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 부모로부터 패시브 스킬을 더 많이 이어받을 확률을 증가시킨다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 부모로부터 패시브 스킬을 더 많이 이어받을 확률을 증가시킨다."
   },
   "CarbonFiber": {
     "localized_name": "카본 섬유",
@@ -3633,7 +3637,7 @@
   },
   "Cement": {
     "localized_name": "시멘트",
-    "description": "건축물의 소재가 되는 시멘트. Factory Hard 01에서 만들 수 있다."
+    "description": "건축물의 소재가 되는 시멘트. |Factory Hard 01|에서 만들 수 있다."
   },
   "Charcoal": {
     "localized_name": "숯",
@@ -3885,7 +3889,7 @@
   },
   "CrudeOil": {
     "localized_name": "원유",
-    "description": "다양한 제품으로 가공할 수 있는 소재. 유전에 원유 추출기을(를) 설치하면 얻을 수 있다."
+    "description": "다양한 제품으로 가공할 수 있는 소재. 유전에 |원유 추출기|을(를) 설치하면 얻을 수 있다."
   },
   "Curry": {
     "localized_name": "그린모스 카레",
@@ -3953,23 +3957,23 @@
   },
   "DroneLauncher": {
     "localized_name": "드론 발사기",
-    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 8기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
+    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 9기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
   },
   "DroneLauncher_2": {
     "localized_name": "드론 발사기",
-    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 8기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
+    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 9기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
   },
   "DroneLauncher_3": {
     "localized_name": "드론 발사기",
-    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 8기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
+    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 9기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
   },
   "DroneLauncher_4": {
     "localized_name": "드론 발사기",
-    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 8기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
+    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 9기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
   },
   "DroneLauncher_5": {
     "localized_name": "드론 발사기",
-    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 8기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
+    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 9기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
   },
   "Eaglestew": {
     "localized_name": "질풍수리 조림",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "알",
     "description": "구워 먹어도 맛있고 요리 재료로도 좋다. 꼬꼬닭이(가) 낳는다."
+  },
+  "Egg_Gold": {
+    "localized_name": "황금 알",
+    "description": "찬란한 황금빛을 발산하는 아주 희귀한 알. 상인에게 팔면 값을 비싸게 쳐 준다."
   },
   "ElecBaton": {
     "localized_name": "기절 배턴",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "섬유",
-    "description": "나무에서 얻는 섬유. 활 등을 제작하는 소재가 된다."
+    "description": "나무에서 얻는 섬유. 활 등을 제작하는 소재가 된다. 목재을(를) |파쇄기|(으)로 분해해도 얻을 수 있다."
   },
   "FireOrgan": {
     "localized_name": "발화 기관",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "질 좋은 낚시 미끼",
-    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 팰이 미끼를 물 확률이 늘어났다."
+    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 팰이 미끼를 물 확률이 늘어났으며 낚시로 얻는 아이템 획득량이 아주 조금 늘어났다."
   },
   "FishingBait_2_A": {
     "localized_name": "행운의 낚시 미끼",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "호화로운 낚시 미끼",
-    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 미니게임 바의 크기가 조금 커졌다."
+    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 미니게임 바의 크기가 조금 커졌으며 낚시로 얻는 아이템 획득량이 아주 조금 늘어났다."
   },
   "FishingBait_3_A": {
     "localized_name": "매혹적인 낚시 미끼",
@@ -4305,15 +4313,15 @@
   },
   "Fruit__defense_01": {
     "localized_name": "견고의 열매",
-    "description": "정말 구하기 힘든 귀중한 나무열매. 팰의 |방어| 재능을 조금 올려준다."
+    "description": "정말 구하기 힘든 귀중한 나무열매. 팰의 |방어| 포텐셜을 조금 올려준다."
   },
   "Fruit_attack_01": {
     "localized_name": "괴력의 열매",
-    "description": "정말 구하기 힘든 귀중한 나무열매. 팰의 |공격| 재능을 조금 올려준다."
+    "description": "정말 구하기 힘든 귀중한 나무열매. 팰의 |공격| 포텐셜을 조금 올려준다."
   },
   "Fruit_hp_01": {
     "localized_name": "생명의 열매",
-    "description": "정말 구하기 힘든 귀중한 나무열매. 팰의 |HP| 재능을 조금 올려준다."
+    "description": "정말 구하기 힘든 귀중한 나무열매. 팰의 |HP| 포텐셜을 조금 올려준다."
   },
   "FurArmor": {
     "localized_name": "가죽 갑옷",
@@ -4545,23 +4553,23 @@
   },
   "GuidedMissileLauncher": {
     "localized_name": "미사일 발사기",
-    "description": "적을 자동으로 포착해 추적하는 마사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
+    "description": "적을 자동으로 포착해 추적하는 미사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
   },
   "GuidedMissileLauncher_2": {
     "localized_name": "미사일 발사기",
-    "description": "적을 자동으로 포착해 추적하는 마사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
+    "description": "적을 자동으로 포착해 추적하는 미사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
   },
   "GuidedMissileLauncher_3": {
     "localized_name": "미사일 발사기",
-    "description": "적을 자동으로 포착해 추적하는 마사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
+    "description": "적을 자동으로 포착해 추적하는 미사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
   },
   "GuidedMissileLauncher_4": {
     "localized_name": "미사일 발사기",
-    "description": "적을 자동으로 포착해 추적하는 마사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
+    "description": "적을 자동으로 포착해 추적하는 미사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
   },
   "GuidedMissileLauncher_5": {
     "localized_name": "미사일 발사기",
-    "description": "적을 자동으로 포착해 추적하는 마사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
+    "description": "적을 자동으로 포착해 추적하는 미사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다."
   },
   "Gunpowder": {
     "localized_name": "ko Text",
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "머쉬드래곤 모자",
-    "description": "MushroomDragon Dark의 모습을 본뜬 모자."
+    "description": "머쉬드래곤의 모습을 본뜬 모자."
   },
   "HeadEquip059": {
     "localized_name": "빛초롱 머리 장식",
@@ -5197,7 +5205,7 @@
   },
   "IceOrgan": {
     "localized_name": "빙결 기관",
-    "description": "얼음 속성 팰에게서 얻는 소재. Trap MineFreeze 등을 제작하는 소재가 된다."
+    "description": "얼음 속성 팰에게서 얻는 소재. |Trap MineFreeze| 등을 제작하는 소재가 된다."
   },
   "InkBullet": {
     "localized_name": "데칼 잉크",
@@ -5517,11 +5525,11 @@
   },
   "MachineParts": {
     "localized_name": "못",
-    "description": "다양한 시설 건설에 필요한 부품. 원시적인 작업대에서 만들 수 있다."
+    "description": "다양한 시설 건설에 필요한 부품. |원시적인 작업대|에서 만들 수 있다."
   },
   "MachineParts2": {
     "localized_name": "전자기판",
-    "description": "정밀 기기 제작에 필요한 전자기판. Factory Hard 02에서 만들 수 있다."
+    "description": "정밀 기기 제작에 필요한 전자기판. |Factory Hard 02|에서 만들 수 있다."
   },
   "MachingunBullet": {
     "localized_name": "기관총 탄약",
@@ -5837,43 +5845,43 @@
   },
   "OctaviaRevolver": {
     "localized_name": "마크스맨 리볼버",
-    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 던지기가 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
+    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 투척이 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
   },
   "OctaviaRevolver_2": {
     "localized_name": "마크스맨 리볼버",
-    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 던지기가 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
+    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 투척이 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
   },
   "OctaviaRevolver_3": {
     "localized_name": "마크스맨 리볼버",
-    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 던지기가 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
+    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 투척이 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
   },
   "OctaviaRevolver_4": {
     "localized_name": "마크스맨 리볼버",
-    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 던지기가 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
+    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 투척이 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
   },
   "OctaviaRevolver_5": {
     "localized_name": "마크스맨 리볼버",
-    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 던지기가 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
+    "description": "[ULTRAKILL 컬래버] 전력을 이용해 계속 발사할 수 있는 리볼버. 장착 중에는 포획 스피어 투척이 동전 던지기로 변경되며, 마크스맨 리볼버 사격이 코인에 명중할 경우 탄환이 적을 향해 도탄된다."
   },
   "OctaviaShotgun": {
     "localized_name": "코어 이젝트 산탄총",
-    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 눌러 충전하면 코어 발사 사정거리가 증가한다. 마크스맨 리볼버 사격이 코어에 명중할 경우 폭발한다."
+    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 재장전 없이 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 누르면 충전하여 코어 발사의 사정거리가 늘어난다. 마크스맨 리볼버 사격이 코어에 명중할 경우 코어가 폭발한다."
   },
   "OctaviaShotgun_2": {
     "localized_name": "코어 이젝트 산탄총",
-    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 눌러 충전하면 코어 발사 사정거리가 증가한다. 마크스맨 리볼버 사격이 코어에 명중할 경우 폭발한다."
+    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 재장전 없이 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 누르면 충전하여 코어 발사의 사정거리가 늘어난다. 마크스맨 리볼버 사격이 코어에 명중할 경우 코어가 폭발한다."
   },
   "OctaviaShotgun_3": {
     "localized_name": "코어 이젝트 산탄총",
-    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 눌러 충전하면 코어 발사 사정거리가 증가한다. 마크스맨 리볼버 사격이 코어에 명중할 경우 폭발한다."
+    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 재장전 없이 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 누르면 충전하여 코어 발사의 사정거리가 늘어난다. 마크스맨 리볼버 사격이 코어에 명중할 경우 코어가 폭발한다."
   },
   "OctaviaShotgun_4": {
     "localized_name": "코어 이젝트 산탄총",
-    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 눌러 충전하면 코어 발사 사정거리가 증가한다. 마크스맨 리볼버 사격이 코어에 명중할 경우 폭발한다."
+    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 재장전 없이 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 누르면 충전하여 코어 발사의 사정거리가 늘어난다. 마크스맨 리볼버 사격이 코어에 명중할 경우 코어가 폭발한다."
   },
   "OctaviaShotgun_5": {
     "localized_name": "코어 이젝트 산탄총",
-    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 눌러 충전하면 코어 발사 사정거리가 증가한다. 마크스맨 리볼버 사격이 코어에 명중할 경우 폭발한다."
+    "description": "[ULTRAKILL 컬래버] 열에너지를 이용해 재장전 없이 계속 발사할 수 있는 산탄총. 장착 중에는 포획 스피어 던지기가 코어 발사로 변경되며, 길게 누르면 충전하여 코어 발사의 사정거리가 늘어난다. 마크스맨 리볼버 사격이 코어에 명중할 경우 코어가 폭발한다."
   },
   "OctopusGirl_Takoyaki": {
     "localized_name": "옥토비아 타코야키",
@@ -6193,7 +6201,7 @@
   },
   "PalAwakening_Material_Dark": {
     "localized_name": "어둠의 휘석",
-    "description": "세계수의 에너지가 팰의 몸속에 쌓여 형성된 돌. 가공하여 <img id=|ElemIcon Dark|/><uiCommon id=|COMMON ELEMENT NAME Dark| style=|Elem Dark|/> 팰의 숨겨진 힘을 해방하는 아이템을 만들 수 있다.세계수"
+    "description": "세계수의 에너지가 팰의 몸속에 쌓여 형성된 돌. 가공하여 <img id=|ElemIcon Dark|/><uiCommon id=|COMMON ELEMENT NAME Dark| style=|Elem Dark|/> 팰의 숨겨진 힘을 해방하는 아이템을 만들 수 있다."
   },
   "PalAwakening_Material_Dragon": {
     "localized_name": "용의 휘석",
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "암흑의 알",
-    "description": "PalEgg Dark 01. 불규칙한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dark 01. 불규칙한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dark_02": {
     "localized_name": "암흑의 알",
-    "description": "PalEgg Dark 02. 불규칙한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dark 02. 불규칙한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dark_03": {
     "localized_name": "암흑의 대형 알",
-    "description": "PalEgg Dark 03. 사악한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dark 03. 사악한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dark_04": {
     "localized_name": "암흑의 대형 알",
-    "description": "PalEgg Dark 04. 사악한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dark 04. 사악한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dark_05": {
     "localized_name": "암흑의 거대한 알",
-    "description": "PalEgg Dark 05. 괴물이 태어날 듯 심연에 잠긴 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dark 05. 괴물이 태어날 듯 심연에 잠긴 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dragon_01": {
     "localized_name": "용의 알",
-    "description": "PalEgg Dragon 01. 제멋대로인 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dragon 01. 제멋대로인 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dragon_02": {
     "localized_name": "용의 알",
-    "description": "PalEgg Dragon 02. 제멋대로인 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dragon 02. 제멋대로인 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dragon_03": {
     "localized_name": "용의 대형 알",
-    "description": "PalEgg Dragon 03. 틀에서 벗어난 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dragon 03. 틀에서 벗어난 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dragon_04": {
     "localized_name": "용의 대형 알",
-    "description": "PalEgg Dragon 04. 틀에서 벗어난 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dragon 04. 틀에서 벗어난 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Dragon_05": {
     "localized_name": "용의 거대한 알",
-    "description": "PalEgg Dark 05. 괴물이 태어날 듯 장엄한 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Dragon 05. 괴물이 태어날 듯 장엄한 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Earth_01": {
     "localized_name": "거친 느낌의 알",
-    "description": "PalEgg Earth 01. 너그러운 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Earth 01. 너그러운 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Earth_02": {
     "localized_name": "거친 느낌의 알",
-    "description": "PalEgg Earth 02. 너그러운 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Earth 02. 너그러운 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Earth_03": {
     "localized_name": "거친 느낌의 대형 알",
-    "description": "PalEgg Earth 03. 중후한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Earth 03. 중후한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Earth_04": {
     "localized_name": "거친 느낌의 대형 알",
-    "description": "PalEgg Earth 04. 중후한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Earth 04. 중후한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Earth_05": {
     "localized_name": "거친 느낌의 거대한 알",
-    "description": "PalEgg Leaf 05. 괴물이 태어날 듯 대지가 깃든 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Earth 05. 괴물이 태어날 듯 대지가 깃든 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "찌릿찌릿한 알",
-    "description": "PalEgg Electricity 01. 터질 듯한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Electricity 01. 터질 듯한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Electricity_02": {
     "localized_name": "찌릿찌릿한 알",
-    "description": "PalEgg Electricity 02. 터질 듯한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Electricity 02. 터질 듯한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Electricity_03": {
     "localized_name": "찌릿찌릿한 대형 알",
-    "description": "PalEgg Electricity 03. 강력한 에너지가 고동치는 게 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Electricity 03. 강력한 에너지가 고동치는 게 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Electricity_04": {
     "localized_name": "찌릿찌릿한 대형 알",
-    "description": "PalEgg Electricity 04. 강력한 에너지가 고동치는 게 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Electricity 04. 강력한 에너지가 고동치는 게 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Electricity_05": {
     "localized_name": "찌릿찌릿한 거대한 알",
-    "description": "PalEgg Leaf 05. 괴물이 태어날 듯 격렬한 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Electricity 05. 괴물이 태어날 듯 격렬한 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Fire_01": {
     "localized_name": "열기 나는 알",
-    "description": "PalEgg Fire 01. 뜨거운 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Fire 01. 뜨거운 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Fire_02": {
     "localized_name": "열기 나는 알",
-    "description": "PalEgg Fire 02. 뜨거운 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Fire 02. 뜨거운 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Fire_03": {
     "localized_name": "열기 나는 대형 알",
-    "description": "PalEgg Fire 03. 격렬한 정열의 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Fire 03. 격렬한 정열의 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Fire_04": {
     "localized_name": "열기 나는 대형 알",
-    "description": "PalEgg Fire 04. 격렬한 정열의 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Fire 04. 격렬한 정열의 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Fire_05": {
     "localized_name": "열기 나는 거대한 알",
-    "description": "PalEgg Fire 05. 괴물이 태어날 듯 타오르는 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Fire 05. 괴물이 태어날 듯 타오르는 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Ice_01": {
     "localized_name": "얼어붙은 알",
-    "description": "PalEgg Ice 01. 차가운 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Ice 01. 차가운 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Ice_02": {
     "localized_name": "얼어붙은 알",
-    "description": "PalEgg Ice 02. 차가운 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Ice 02. 차가운 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Ice_03": {
     "localized_name": "얼어붙은 대형 알",
-    "description": "PalEgg Ice 03. 냉철한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Ice 03. 냉철한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Ice_04": {
     "localized_name": "얼어붙은 대형 알",
-    "description": "PalEgg Ice 04. 냉철한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Ice 04. 냉철한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Ice_05": {
     "localized_name": "얼어붙은 거대한 알",
-    "description": "PalEgg Ice 05. 괴물이 태어날 듯 절대 영도에 머무는 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Ice 05. 괴물이 태어날 듯 절대 영도에 머무는 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Leaf_01": {
     "localized_name": "신록의 알",
-    "description": "PalEgg Leaf 01. 생생한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Leaf 01. 생생한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Leaf_02": {
     "localized_name": "신록의 알",
-    "description": "PalEgg Leaf 02. 생생한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Leaf 02. 생생한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Leaf_03": {
     "localized_name": "신록의 대형 알",
-    "description": "PalEgg Leaf 03. 생명력 넘치는 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Leaf 03. 생명력 넘치는 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Leaf_04": {
     "localized_name": "신록의 대형 알",
-    "description": "PalEgg Leaf 04. 생명력 넘치는 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Leaf 04. 생명력 넘치는 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Leaf_05": {
     "localized_name": "신록의 거대한 알",
-    "description": "PalEgg Leaf 05. 괴물이 태어날 듯 짙푸른 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Leaf 05. 괴물이 태어날 듯 짙푸른 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_MutationPal": {
     "localized_name": "ko Text",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "돌연변이 알",
-    "description": "아주 드물게 특별한 변이를 거쳐 생겨난 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg MutationPal 01. 아주 드물게 특별한 변이를 거쳐 생겨난 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "돌연변이 알",
-    "description": "아주 드물게 특별한 변이를 거쳐 생겨난 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg MutationPal 02. 아주 드물게 특별한 변이를 거쳐 생겨난 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "돌연변이 대형 알",
-    "description": "아주 드물게 특별한 변이를 거쳐 생겨난 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg MutationPal 03. 아주 드물게 특별한 변이를 거쳐 생겨난 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "돌연변이 대형 알",
-    "description": "아주 드물게 특별한 변이를 거쳐 생겨난 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg MutationPal 04. 아주 드물게 특별한 변이를 거쳐 생겨난 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "돌연변이 거대한 알",
-    "description": "아주 드물게 특별한 변이를 거쳐 생겨난 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg MutationPal 05. 아주 드물게 특별한 변이를 거쳐 생겨난 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Normal_01": {
     "localized_name": "평범한 알",
-    "description": "PalEgg Normal 01. 연약한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Normal 01. 연약한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Normal_02": {
     "localized_name": "평범한 알",
-    "description": "PalEgg Normal 02. 연약한 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Normal 02. 연약한 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Normal_03": {
     "localized_name": "평범한 대형 알",
-    "description": "PalEgg Normal 03. 부드러운 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Normal 03. 부드러운 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Normal_04": {
     "localized_name": "평범한 대형 알",
-    "description": "PalEgg Normal 04. 부드러운 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Normal 04. 부드러운 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Normal_05": {
     "localized_name": "평범하고 거대한 알",
-    "description": "PalEgg Normal 05. 괴물이 태어날 듯 사랑으로 꽉 찬 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Normal 05. 괴물이 태어날 듯 사랑으로 꽉 찬 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "번쩍이는 돌연변이 알",
+    "description": "PalEgg SpecialMutationPal 01. 아주 드물게 특별한 변이를 거친 알 중에서도, 더욱 특수한 변화를 일으킨 알. 그 눈부신 빛 속에, 미지의 가능성이 깃들어 있다……"
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "번쩍이는 돌연변이 알",
+    "description": "PalEgg SpecialMutationPal 02. 아주 드물게 특별한 변이를 거친 알 중에서도, 더욱 특수한 변화를 일으킨 알. 그 눈부신 빛 속에, 미지의 가능성이 깃들어 있다……"
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "번쩍이는 돌연변이 대형 알",
+    "description": "PalEgg SpecialMutationPal 03. 아주 드물게 특별한 변이를 거친 알 중에서도, 더욱 특수한 변화를 일으킨 알. 그 눈부신 빛 속에, 미지의 가능성이 깃들어 있다……"
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "번쩍이는 돌연변이 대형 알",
+    "description": "PalEgg SpecialMutationPal 04. 아주 드물게 특별한 변이를 거친 알 중에서도, 더욱 특수한 변화를 일으킨 알. 그 눈부신 빛 속에, 미지의 가능성이 깃들어 있다……"
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "번쩍이는 돌연변이 거대한 알",
+    "description": "PalEgg SpecialMutationPal 05. 아주 드물게 특별한 변이를 거친 알 중에서도, 더욱 특수한 변화를 일으킨 알. 그 눈부신 빛 속에, 미지의 가능성이 깃들어 있다……"
   },
   "PalEgg_Water_01": {
     "localized_name": "축축한 알",
-    "description": "PalEgg Water 01. 맑은 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Water 01. 맑은 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Water_02": {
     "localized_name": "축축한 알",
-    "description": "PalEgg Water 02. 맑은 태동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Water 02. 맑은 태동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Water_03": {
     "localized_name": "축축한 대형 알",
-    "description": "PalEgg Water 03. 청명한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Water 03. 청명한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Water_04": {
     "localized_name": "축축한 대형 알",
-    "description": "PalEgg Water 04. 청명한 고동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Water 04. 청명한 고동이 느껴진다. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_Water_05": {
     "localized_name": "축축하고 거대한 알",
-    "description": "PalEgg Fire 05. 괴물이 태어날 듯 맑은 영혼의 약동이 느껴진다. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg Water 05. 괴물이 태어날 듯 맑은 영혼의 약동이 느껴진다. |알 부화기|에 넣어 부화시키자."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "제로버스의 알",
+    "description": "제로버스가 남긴 생체 샘플을 기반으로 제날라가 창조한 알 형태의 물질. 재앙이 남긴 아이는, 이젠 온화한 빛을 띤 채 새로 태어날 그때를 기다리고 있다."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "불길한 알",
-    "description": "세계수의 에너지가 깃든 신기한 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg WorldTree 01. 세계수의 에너지가 깃든 신비한 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "불길한 알",
-    "description": "세계수의 에너지가 깃든 신기한 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg WorldTree 02. 세계수의 에너지가 깃든 신비한 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "불길한 대형 알",
-    "description": "세계수의 에너지가 깃든 신기한 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg WorldTree 03. 세계수의 에너지가 깃든 신비한 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "불길한 대형 알",
-    "description": "세계수의 에너지가 깃든 신기한 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg WorldTree 04. 세계수의 에너지가 깃든 신비한 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "불길한 거대한 알",
-    "description": "세계수의 에너지가 깃든 신기한 알. 알 부화기에 넣어 부화시키자."
+    "description": "PalEgg WorldTree 05. 세계수의 에너지가 깃든 신비한 알. |알 부화기|에 넣어 부화시키자."
   },
   "PalFluid": {
     "localized_name": "수생 팰의 점액",
@@ -6489,7 +6521,7 @@
   },
   "PalGenderReverse": {
     "localized_name": "팰 리버서",
-    "description": "팰의 성별을 반전시키는 신비한 약품. 팰 수술대에서 사용할 수 있다."
+    "description": "팰의 성별을 반전시키는 신비한 약품. |팰 수술대|에서 사용할 수 있다."
   },
   "PalHealingGrenade": {
     "localized_name": "팰 회복 수류탄",
@@ -6557,275 +6589,275 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "임플란트: 힐링 코치",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "일회용 임플란트: 초절기교",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "일회용 임플란트: 다이아몬드 보디",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "일회용 임플란트: 영원한 불꽃",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "일회용 임플란트: 침략자",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "일회용 임플란트: 전설",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
     "localized_name": "일회용 임플란트: 신속",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "일회용 임플란트: 베이비시터",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "일회용 임플란트: 중장갑",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "일회용 임플란트: 불사신",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "일회용 임플란트: 특이 체질",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "일회용 임플란트: 터주",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "일회용 임플란트: 귀신",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "일회용 임플란트: 절식의 극의",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "일회용 임플란트: 부동명왕의 마음",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "일회용 임플란트: 희귀",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
     "localized_name": "일회용 임플란트: 하늘 뛰기",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "일회용 임플란트: 구세주",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
     "localized_name": "일회용 임플란트: 영구기관",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "일회용 임플란트: 파도타기 왕",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "일회용 임플란트: 흡혈귀",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "일회용 임플란트: 마녀",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
     "localized_name": "일회용 임플란트: 양날의 성검",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "일회용 임플란트: 파괴신",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
     "localized_name": "일회용 임플란트: 악마의 손",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
     "localized_name": "일회용 임플란트: 성역의 육벽",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "일회용 임플란트: 신수의 못자리",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "일회용 임플란트: 차원 도약",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
     "localized_name": "일회용 임플란트: 선인",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "임플란트: 냉철함",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "임플란트: 성급함",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "임플란트: 성실함",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "임플란트: 장인 기질",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "임플란트: 초절기교",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "임플란트: 단단한 피부",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "임플란트: 억센 육체",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "임플란트: 다이아몬드 보디",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "임플란트: 박애주의자",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "임플란트: 재빠름",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "임플란트: 달리기 왕",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "임플란트: 신속",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "임플란트: 불면",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "임플란트: 힘 조절",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "임플란트: 운동 바보",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "임플란트: 용감",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "임플란트: 사나움",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "임플란트: 귀신",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "임플란트: 일 노예",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "임플란트: 소식",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "임플란트: 식습관의 달인",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "임플란트: 절식의 극의",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "임플란트: 긍정적인 사고",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "임플란트: 일 중독",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "임플란트: 부동명왕의 마음",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "임플란트: 피로 관리사",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "임플란트: 재장전의 달인",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "임플란트: 고귀",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "임플란트: 좋은 혈통",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "임플란트: 넘쳐나는 기력",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
     "localized_name": "임플란트: 건강한 우량아",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "임플란트: 영구기관",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "임플란트: 유연한 헤엄",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "임플란트: 수영의 달인",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "임플란트: 돌격 지휘자",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "임플란트: 철옹성의 책사",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "임플란트: 벌목 관리자",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "임플란트: 광산 관리자",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "임플란트: 동기 부여",
-    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 팰 수술대에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
+    "description": "팰의 신체에 이식하여 패시브 스킬을 변경할 수 있는 임플란트. 가지고 있으면 |팰 수술대|에서 해당하는 패시브 스킬을 선택할 수 있게 된다."
   },
   "PalRevive": {
     "localized_name": "부활약",
@@ -6877,15 +6909,15 @@
   },
   "PalSummon": {
     "localized_name": "벨라누아르의 석판",
-    "description": "벨라누아르의 모습이 그려진 석판. 소환의 제단에 바치면 강대한 팰을 소환할 수 있다."
+    "description": "벨라누아르의 모습이 그려진 석판. |소환의 제단|에 바치면 강대한 팰을 소환할 수 있다."
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "제노드란의 석판",
-    "description": "제노드란의 모습이 그려진 석판. 소환의 제단에 바치면 아주 강대한 제노드란[Lv 65]이(가) 소환된다."
+    "description": "제노드란의 모습이 그려진 석판. |소환의 제단|에 바치면 아주 강대한 제노드란 [Lv 65] 이(가) 소환된다."
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "제노드란[궁극]의 석판",
-    "description": "제노드란의 힘이 흘러넘치는 석판. 소환의 제단에 바치면 절망적인 위력의 제노드란[Lv ??]이(가) 소환된다."
+    "description": "제노드란의 힘이 흘러넘치는 석판. |소환의 제단|에 바치면 절망적인 위력의 제노드란 [Lv 80] 이(가) 소환된다."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "제노드란의 석편",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "마그마드라고의 석판",
-    "description": "KingBahamut Dragon의 모습이 그려진 석판. 소환의 제단에 바치면 아주 강대한 KingBahamut Dragon[Lv 55]이(가) 소환된다."
+    "description": "KingBahamut Dragon의 모습이 그려진 석판. |소환의 제단|에 바치면 아주 강대한 KingBahamut Dragon [Lv 55] 이(가) 소환된다."
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "마그마드라고[궁극]의 석판",
-    "description": "KingBahamut Dragon의 힘이 흘러넘치는 석판. 소환의 제단에 바치면 절망적인 위력의 KingBahamut Dragon[Lv ??]이(가) 소환된다."
+    "description": "KingBahamut Dragon의 힘이 흘러넘치는 석판. |소환의 제단|에 바치면 절망적인 위력의 KingBahamut Dragon [Lv 80] 이(가) 소환된다."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "마그마드라고의 석편",
@@ -6913,11 +6945,11 @@
   },
   "PalSummon_LegendDeer": {
     "localized_name": "레젠디얼의 석판",
-    "description": "레젠디얼의 모습이 그려진 석판. 소환의 제단에 바치면 아주 강대한 레젠디얼[Lv 70]이(가) 소환된다."
+    "description": "레젠디얼의 모습이 그려진 석판. |소환의 제단|에 바치면 아주 강대한 레젠디얼 [Lv 70]이(가) 소환된다."
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "레젠디얼[궁극]의 석판",
-    "description": "레젠디얼의 힘이 흘러넘치는 석판. 소환의 제단에 바치면 절망적인 위력의 레젠디얼[Lv ??]이(가) 소환된다."
+    "description": "레젠디얼의 힘이 흘러넘치는 석판. |소환의 제단|에 바치면 절망적인 위력의 레젠디얼 [Lv 80]이(가) 소환된다."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "레젠디얼의 석편",
@@ -6929,15 +6961,15 @@
   },
   "PalSummon_NightLady": {
     "localized_name": "벨라누아르의 석판",
-    "description": "벨라누아르의 모습이 그려진 석판. 소환의 제단에 바치면 강대한 [Lv 35] 벨라누아르이(가) 소환된다."
+    "description": "벨라누아르의 모습이 그려진 석판. |소환의 제단|에 바치면 강대한 벨라누아르 [Lv 35] 이(가) 소환된다."
   },
   "PalSummon_NightLady_Dark": {
     "localized_name": "벨라루주의 석판",
-    "description": "NightLady Dark의 모습이 그려진 석판. 소환의 제단에 바치면 아주 강대한 [Lv 45] NightLady Dark이(가) 소환된다."
+    "description": "NightLady Dark의 모습이 그려진 석판. |소환의 제단|에 바치면 아주 강대한 NightLady Dark [Lv 45] 이(가) 소환된다."
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "벨라루주[궁극]의 석판",
-    "description": "NightLady Dark의 힘이 흘러넘치는 석판. 소환의 제단에 바치면 절망적인 위력의 NightLady Dark[Lv ??]이(가) 소환된다."
+    "description": "NightLady Dark의 힘이 흘러넘치는 석판. |소환의 제단|에 바치면 절망적인 위력의 NightLady Dark [Lv 80] 이(가) 소환된다."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "벨라루주의 석편",
@@ -6953,27 +6985,27 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "천상의 인장",
-    "description": "[테라리아 컬래버] 미지의 문양이 그려진 석판. 소환의 제단에 바치면 강대한 존재를 소환할 수 있다."
+    "description": "[테라리아 컬래버] 미지의 문양이 그려진 인장. |소환의 제단|에 바치면 강대한 존재[Lv 50]를 소환할 수 있다."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "천상의 인장 [마스터]",
-    "description": "[테라리아 컬래버] 미지의 문양이 그려진 인장. 소환의 제단에 바치면 절망적으로 강력한 존재를 소환할 수 있다."
+    "description": "[테라리아 컬래버] 미지의 문양이 그려진 인장. |소환의 제단|에 바치면 절망적인 위력의 존재[Lv 80]를 소환할 수 있다."
   },
   "PalUpgradeStone": {
     "localized_name": "작은 팰 영혼",
-    "description": "소형 팰이 남긴 영혼. 힘의 석상에 바치면 숨겨진 재능을 끌어낼 수 있다."
+    "description": "소형 팰이 남긴 영혼. |힘의 석상|에 바치면 숨겨진 포텐셜을 끌어낼 수 있다."
   },
   "PalUpgradeStone2": {
     "localized_name": "중간 팰 영혼",
-    "description": "팰이 남긴 영혼. 힘의 석상에 바치면 숨겨진 재능을 끌어낼 수 있다."
+    "description": "팰이 남긴 영혼. |힘의 석상|에 바치면 숨겨진 포텐셜을 끌어낼 수 있다."
   },
   "PalUpgradeStone3": {
     "localized_name": "대형 팰 영혼",
-    "description": "대형 팰이 남긴 영혼. 힘의 석상에 바치면 숨겨진 재능을 끌어낼 수 있다."
+    "description": "대형 팰이 남긴 영혼. |힘의 석상|에 바치면 숨겨진 포텐셜을 끌어낼 수 있다."
   },
   "PalUpgradeStone4": {
     "localized_name": "극한 팰 영혼",
-    "description": "수많은 단련을 거듭한 팰이 남긴 영혼. 힘의 석상에 바치면 숨겨진 재능을 끌어낼 수 있다."
+    "description": "수많은 단련을 거듭한 팰이 남긴 영혼. |힘의 석상|에 바치면 숨겨진 포텐셜을 끌어낼 수 있다."
   },
   "Pal_crystal_L": {
     "localized_name": "팰지움 덩어리",
@@ -6997,7 +7029,7 @@
   },
   "Pickaxe_Tier_00": {
     "localized_name": "돌 곡괭이",
-    "description": "채굴용 곡괭이. 돌로 만들어 효율이 떨어진다."
+    "description": "채굴용 곡괭이. 돌로 만들었기에 효율이 그리 좋지는 않다."
   },
   "Pickaxe_Tier_01": {
     "localized_name": "금속 곡괭이",
@@ -7013,7 +7045,7 @@
   },
   "Plastic": {
     "localized_name": "플라스틸",
-    "description": "원유와(과) 금속을 가공해서 만드는 특수 소재. 전기 화로에서 만들 수 있다."
+    "description": "원유와(과) 금속을 가공해서 만드는 특수 소재. |전기 화로|에서 만들 수 있다."
   },
   "PlasticArmor": {
     "localized_name": "플라스틸 갑옷",
@@ -7119,9 +7151,45 @@
     "localized_name": "승자의 증표",
     "description": "승리를 거머쥔 자만이 얻을 수 있는 영광의 증표. 이것을 지닌 자는 전장에서 우위를 점했음을 증명한 것과 같다."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "마커스 흉내 의상",
+    "description": "마커스로 변할 수 있는 의상 세트."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "액슬 흉내 의상",
+    "description": "액슬로 변할 수 있는 의상 세트."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "릴리 흉내 의상",
+    "description": "릴리로 변할 수 있는 의상 세트."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "조이 흉내 의상",
+    "description": "조이로 변할 수 있는 의상 세트."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "뚱코알라 흉내 갑옷",
     "description": "뚱코알라의 모습을 본뜬 인형 갑옷."
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "사야 흉내 의상",
+    "description": "사야로 변할 수 있는 의상 세트."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "빅터 흉내 의상",
+    "description": "빅터로 변할 수 있는 의상 세트."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "아우리 흉내 의상",
+    "description": "아우리로 변할 수 있는 의상 세트."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "비에른 흉내 의상",
+    "description": "비에른으로 변할 수 있는 의상 세트."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "제날라 흉내 의상",
+    "description": "제날라로 변할 수 있는 의상 세트. 이걸 손에 넣는 일은 극도로 드물다."
   },
   "PoisonMushroom": {
     "localized_name": "이상한 버섯",
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "쿠룰리스 상",
-    "description": "많은 팰을 잡다 보면 갑작스레 주머니에 들어오는 신비한 팰 상. 어떤 상에 바치면 플레이어의 능력을 강화할 수 있다."
+    "description": "팰파고스섬 각지에서 발견되는 신비한 팰 상. 어떤 상에 바치면 플레이어의 능력을 강화할 수 있다."
   },
   "Relic_01": {
     "localized_name": "도로롱 상",
@@ -7788,7 +7856,7 @@
     "description": "팰에게 사용하여 LockonLaser을(를) 가르칠 수 있다."
   },
   "SkillCard_MudShot": {
-    "localized_name": "땅 기술 열매: 모래 돌풍",
+    "localized_name": "땅 기술 열매: 머드 슛",
     "description": "팰에게 사용하여 MudShot을(를) 가르칠 수 있다."
   },
   "SkillCard_PoisonShot": {
@@ -8732,7 +8800,7 @@
     "description": "장착하면 스피어의 비거리가 늘어난다. 더욱 날카로워진 투구로 포획력이 상승한다."
   },
   "SphereModule_Sniper2": {
-    "localized_name": "슬라이더 모듈 Ⅱ",
+    "localized_name": "스나이퍼 모듈 Ⅱ",
     "description": "장착하면 스피어의 비거리가 상당히 늘어난다. 더욱 날카로워진 투구로 포획력이 상승한다."
   },
   "SpringRolls": {
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "목재",
-    "description": "건축물이나 아이템의 재료로 쓴다. 주로 나무를 벌목하여 획득한다."
+    "description": "건축물이나 아이템의 재료로 쓴다. 주로 나무를 벌목하여 획득한다. |파쇄기|(으)로 분해하여 섬유을(를) 얻을 수 있다."
   },
   "Wood_Ancient": {
     "localized_name": "고대 나무 껍질",
@@ -9156,16 +9224,16 @@
     "description": "제약의 극의를 다루는 귀중한 서적. 팰이 읽도록 하여 영구적으로 제약 적성을 한 단계 올릴 수 있다."
   },
   "WorkSuitability_AddTicket_Seeding": {
-    "localized_name": "파종 응용학 Ⅰ",
-    "description": "파종의 극의를 다루는 귀중한 서적. 팰이 읽도록 하여 영구적으로 파종 적성을 한 단계 올릴 수 있다."
+    "localized_name": "씨뿌리기 응용학 Ⅰ",
+    "description": "씨뿌리기의 극의를 다루는 귀중한 서적. 팰이 읽도록 하여 영구적으로 씨뿌리기 적성을 한 단계 올릴 수 있다."
   },
   "WorkSuitability_AddTicket_Transport": {
     "localized_name": "운반 응용학 Ⅰ",
     "description": "운반의 극의를 다루는 귀중한 서적. 팰이 읽도록 하여 영구적으로 운반 적성을 한 단계 올릴 수 있다."
   },
   "WorkSuitability_AddTicket_Watering": {
-    "localized_name": "관개 응용학 Ⅰ",
-    "description": "관개의 극의를 다루는 귀중한 서적. 팰이 읽도록 하여 영구적으로 관개 적성을 한 단계 올릴 수 있다."
+    "localized_name": "물 주기 응용학 Ⅰ",
+    "description": "물 주기의 극의를 다루는 귀중한 서적. 팰이 읽도록 하여 영구적으로 물 주기 적성을 한 단계 올릴 수 있다."
   },
   "WorldTreeHolyWater": {
     "localized_name": "세계수의 성수",

@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "Wieża Syndykatu Rayne"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "？？？"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "Wieża Księżycowego Kwiatu"
   },
@@ -22,5 +25,17 @@
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "Wieża Feybreak"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "？？？"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "Źródło żrącej mgły"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "Źródło fosforyzujących zarodników"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "Zakazane laboratorium"
   }
 }

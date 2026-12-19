@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Terapeuta",
-    "description": "Cura Automática de PV do Jogador +5.0%"
+    "description": "Cura automática de PV do jogador +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Maior Tempo de Invencibilidade na Esquiva",
@@ -144,7 +144,7 @@
     "description": "Aumenta o dano de ataques de terra em 1.0%."
   },
   "BossDefeatReward_DomeArmorDragon": {
-    "localized_name": "Aumento Grande de Dano de Terra",
+    "localized_name": "Aumento Grande de Dano Dracônico",
     "description": "Aumenta o dano de ataques dracônicos em 3.0%."
   },
   "BossDefeatReward_ElecLizard": {
@@ -610,6 +610,14 @@
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Redução de Dano por Explosão",
     "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Direito Extraterritorial",
+    "description": "Preço de venda melhorado: +25.0% (Efeito não acumulável) Enquanto vocês lutarem juntos, todas as ações criminosas serão legalizadas"
+  },
+  "ElectricBoss": {
+    "localized_name": "Coração de Chamas",
+    "description": "Enquanto sofre queimadura, o PV é recuperado rapidamente. A cada 1 s de dança do seu personagem, ataque e defesa +3.0% para Axel. O efeito pode ocorrer até 30 vezes. Passados 10 s após o último aumento, são cancelados 3 aumentos a cada segundo."
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Brincando com Água",
@@ -1119,6 +1127,10 @@
     "localized_name": "Chama Eterna",
     "description": "Aumenta o dano de ataques de fogo em 30.0%. Aumenta o dano de ataques elétricos em 30.0%."
   },
+  "ForestBoss": {
+    "localized_name": "Proteção Efetuada",
+    "description": "Dano causado em Pals: -999.0% Dano causado em humanos +150.0%"
+  },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Maior Aumento de Confiança dos Pals no Grupo",
     "description": "Confiança +50.0%"
@@ -1126,6 +1138,30 @@
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
     "description": "Manutenção de Fartura <NumBlue_13>+10.0%</>"
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Alteração Biológica",
+    "description": "Impede a redução de SAN Enquanto este Pal estiver com você, custo de cirurgias -50% (Efeito não acumulável) Enquanto estiver na base, velocidade de produção de ovos +50.0% para Pals na fazenda de acasalamento (Efeito não acumulável)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Véu de Impecabilidade",
+    "description": "Todas as condições negativas são anuladas Redução de dano de todos os elementos: 15.0% Aumento de velocidade de movimento +20.0% Fôlego máximo +50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "Vamos com tudo!",
+    "description": "Enquanto ataca com habilidade de companheiro, ataque e defesa +50.0%. Enquanto este Pal estiver com você, ao derrotar um inimigo, faz com que ele deixe Moedas de Ouro com 10% de chance. (Efeito não acumulável)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Mestre do Areal",
+    "description": "Enquanto este Pal estiver com você, Provas de Conquista de Recompensa deixadas +100.0% (Efeito não acumulável) Enquanto vocês lutarem juntos, todas as ações criminosas serão legalizadas"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Motivação de Afeto",
+    "description": "Quando a habilidade de companheiro for ativada, ataque +50.0% por 30 s para o alvo da cura."
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Flor Desvairada do Luar Inefável",
+    "description": "Durante a noite, aumento de velocidade de movimento do seu personagem +15.0%. (Efeito não acumulável) Dano de ataques de curta distância do seu personagem +20.0%. (Efeito não acumulável) Velocidade de ataques de curta distância do seu personagem +20.0%. (Efeito não acumulável)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "Dirigente da Milícia Popular de Palpagos",
@@ -1137,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Dirigente dos Caçadores Clandestinos de Rayne",
-    "description": "Ataque +20.0% Velocidade de movimento +10.0%"
+    "description": "Ataque +20.0% Aumento de velocidade de movimento +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Chefe do Bando das Flores e da Lua",
@@ -1154,6 +1190,14 @@
   "GYM_NAME_Volcano": {
     "localized_name": "Líder Espiritual dos Amigos da Chama Eterna",
     "description": "Ataque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Batida Primária",
+    "description": "Dano por condição negativa de queimadura anulado. A cada 1 s de dança do seu personagem, ataque e defesa +1.0% para Axel e Orserk. O efeito pode ocorrer até 30 vezes. Passados 10 s após o último aumento, são cancelados 3 aumentos a cada segundo."
+  },
+  "GrassBoss": {
+    "localized_name": "Passe isso pra cá!",
+    "description": "Enquanto este Pal estiver com você, ao derrotar um inimigo, quantidade de itens deixados +30.0% (Efeito não acumulável) Enquanto este Pal estiver com você, ao derrotar um inimigo, faz com que ele deixe Moedas de Ouro com 10% de chance (Efeito não acumulável)"
   },
   "HP_ACC_up1": {
     "localized_name": "Aumento de PV Nv. 1",
@@ -1197,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Lendário",
-    "description": "Ataque +20.0% Defesa +20.0% Velocidade de movimento +20.0%"
+    "description": "Ataque +20.0% Defesa +20.0% Aumento de velocidade de movimento +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Aumento de Peso Máximo Nv. 1",
@@ -1229,23 +1273,23 @@
   },
   "MiniNushi": {
     "localized_name": "Imponência",
-    "description": "Aumenta o dano de ataques de água em 5.0%. Aumenta o dano de ataques de gelo em 5.0%. Aumenta a defesa em 5.0%."
+    "description": "Aumenta o dano de ataques de água em 5.0% Aumenta o dano de ataques de gelo em 5.0% Defesa +5.0%"
   },
   "MoveSpeed_up_1": {
     "localized_name": "Ligeiro",
-    "description": "Aumenta a velocidade de movimento em 10.0%."
+    "description": "Aumento de velocidade de movimento +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Bom corredor",
-    "description": "Aumenta a velocidade de movimento em 20.0%."
+    "description": "Aumento de velocidade de movimento +20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Vertiginoso",
-    "description": "Aumenta a velocidade de movimento em 30.0%."
+    "description": "Aumento de velocidade de movimento +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Babá",
-    "description": "Enquanto estiver na base, Pals na fazenda de acasalamento têm velocidade de produção de ovos aumentada em 30.0% e a velocidade de incubação é aumentada em 30.0%."
+    "description": "Enquanto estiver na base, confere aos Pals na fazenda de acasalamento: velocidade de produção de ovos +30.0% e velocidade de incubação +30.0%."
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Blindagem Pesada",
@@ -1253,11 +1297,11 @@
   },
   "MutationPal_Immortal": {
     "localized_name": "Imortalidade",
-    "description": "Roubo de vida +5.0% Cura automática do PV de Pals +100.0% Ataque +15.0%"
+    "description": "Absorve 5.0% do dano causado para restaurar PV. Cura automática de PV do Pal +100.0% Ataque +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Constituição Peculiar",
-    "description": "Confere ao jogador e seus Pals: cura automática de PV +50.0% Defesa +25.0% Dano por condição negativa de veneno <Status_Up>anulado</> Dano por condição negativa de queimadura <Status_Up>anulado</>"
+    "description": "Confere ao jogador e seus Pals: cura automática de PV +50.0% Defesa +25.0% Dano por condição negativa de veneno anulado Dano por condição negativa de queimadura anulado"
   },
   "NightOwl": {
     "localized_name": "Notivaguismo",
@@ -1277,11 +1321,11 @@
   },
   "Nushi": {
     "localized_name": "Senhor das Águas",
-    "description": "Aumenta o dano de ataques de água em 20.0%. Aumenta o dano de ataques de gelo em 20.0%. Aumenta a defesa em 20.0%."
+    "description": "Aumenta o dano de ataques de água em 20.0% Aumenta o dano de ataques de gelo em 20.0% Defesa +20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Combustível Sangrento",
-    "description": "Absorve parte do dano causado e restaura seu PV. Não dorme ao cair da noite, continuando a trabalhar."
+    "description": "Absorve 1.0% do dano causado para restaurar PV."
   },
   "PAL_ALLAttack_down1": {
     "localized_name": "Medroso",
@@ -1385,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Prevenção de Exaustão",
-    "description": "Redução do Consumo de Fôlego do Jogador +<NumBlue_13>5.0</>%"
+    "description": "Redução do consumo de Fôlego do jogador +5,0%"
   },
   "Rare": {
     "localized_name": "Da sorte",
@@ -1393,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Mestre da Recarga",
-    "description": "Velocidade de Recarga do Jogador +4.0%"
+    "description": "Velocidade de recarga do jogador +4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Leveza",
@@ -1402,6 +1446,10 @@
   "RideJumpCount_Increase2": {
     "localized_name": "Cruza-Céus",
     "description": "Número de pulos enquanto monta +2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Lâmina da Flor da Lua",
+    "description": "Durante a noite, aumento de velocidade de movimento do seu personagem +15.0%. (Efeito não acumulável) Enquanto vocês lutarem juntos, ataques de curta distância do seu personagem não consumirão fôlego e sempre causarão dano crítico."
   },
   "SalePrice_Down_1": {
     "localized_name": "Deplorável",
@@ -1421,15 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Compartilhamento",
-    "description": "Itens deixados ao morrer +15.0%"
+    "description": "Itens deixados por este Pal ao morrer +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Mentalidade Altruísta",
-    "description": "Itens deixados ao morrer +50.0%"
+    "description": "Itens deixados por este Pal ao morrer +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Banquete Generoso",
-    "description": "Itens deixados ao morrer +100.0%"
+    "description": "Itens deixados por este Pal ao morrer +100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "Modificação Genética",
+    "description": "Impede a redução de SAN Enquanto estiver na base, velocidade de pesquisa +30.0% (Efeito não acumulável) Enquanto estiver na base, chance de mutação espontânea +2.0% (Efeito não acumulável)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Tenacidade",
+    "description": "Anula atordoamento. Anula lançamento para longe. Quando ataca com habilidade de companheiro, ataque e defesa +30.0% por 15 s para Björn e Bastigor. (Efeito não acumulável)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Clara Serenidade",
+    "description": "Todas as condições negativas são anuladas Velocidade de cura automática +500.0% Quanto mais alto o PV, mais aumenta o dano causado (máx. +50.0%)"
   },
   "SphereModule_Curve": {
     "localized_name": "Curva de Esfera +1",
@@ -1497,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Nado Gracioso",
-    "description": "Aumenta a velocidade de movimento sobre a água em 30.0%."
+    "description": "Aumento de velocidade de movimento sobre a água +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Bom Nadador",
-    "description": "Aumenta a velocidade de movimento sobre a água em 40.0%."
+    "description": "Aumento de velocidade de movimento sobre a água +40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Rei dos Surfistas",
-    "description": "Aumenta a velocidade de movimento sobre a água em 50.0%."
+    "description": "Aumento de velocidade de movimento sobre a água +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Resistência ao Frio Nv. 1",
@@ -1569,7 +1629,11 @@
   },
   "Vampire": {
     "localized_name": "Vampiro",
-    "description": "Absorve parte do dano causado e restaura seu PV. Não dorme ao cair da noite, continuando a trabalhar."
+    "description": "Absorve 5.0% do dano causado para restaurar PV. Não dorme ao cair da noite, continuando a trabalhar."
+  },
+  "VikingBoss": {
+    "localized_name": "Firme e Forte",
+    "description": "Anula atordoamento Anula lançamento para longe Ao sofrer dano fatal, resiste com 1 de PV e, por 10 s, torna-se invencível com ataque +100.0% Ao fim do efeito, fica incapacitado"
   },
   "Witch": {
     "localized_name": "Bruxa",
@@ -1619,13 +1683,17 @@
     "localized_name": "Mestre Pecuarista",
     "description": "Fazenda de Aptidão para trabalho +2"
   },
+  "WorldTreeDragon": {
+    "localized_name": "Homeostase",
+    "description": "Cura automática de PV dos Pals +1000.0% Enquanto monta, anula o dano sofrido por seu personagem devido a ataques inimigos (mas continua sujeito à morte instantânea) Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
+  },
   "WorldTree_ATK": {
     "localized_name": "Espada Sagrada de Dois Gumes",
-    "description": "Ataque <NumBlue_13>+</>50.0% Defesa -30.0% Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
+    "description": "Ataque +50.0% Defesa -30.0% Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Deus da Destruição",
-    "description": "Ataque <NumBlue_13>+</>40.0% Defesa <NumBlue_13>+</>20.0% PV máximo -50.0% Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
+    "description": "Ataque +40.0% Defesa +20.0% PV máximo -50.0% Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Mão Demoníaca",
@@ -1633,11 +1701,11 @@
   },
   "WorldTree_DEF": {
     "localized_name": "Muralha de Músculos da Terra Santa",
-    "description": "Defesa <NumBlue_13>+</>50.0% Ataque -30.0% Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
+    "description": "Defesa +50.0% Ataque -30.0% Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
   },
   "WorldTree_FullStomach": {
     "localized_name": "Viveiro da Árvore Divina",
-    "description": "Manutenção de fartura +50% PV -20.0<NumRed_13>%</> Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
+    "description": "Manutenção de fartura +50,0% PV máximo -20.0% Evita que madeira ou rochas da Árvore Mundial desapareçam ao se aproximar"
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Salto Dimensional",

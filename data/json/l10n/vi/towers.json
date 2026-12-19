@@ -11,6 +11,9 @@
   "BOSS_BATTLE_NAME_GrassBoss": {
     "localized_name": "Tháp Tổ Chức Săn Trộm Rayne"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "localized_name": "？？？"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "localized_name": "Tháp Hoa Mặt Trăng"
   },
@@ -22,5 +25,17 @@
   },
   "BOSS_BATTLE_NAME_VikingBoss": {
     "localized_name": "Tháp Feybreak"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "localized_name": "？？？"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "localized_name": "Nguồn gốc của Sương Ăn Mòn"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "localized_name": "Nguồn gốc của Bào Tử Dạ Quang"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "localized_name": "Phòng Thí Nghiệm Cấm"
   }
 }

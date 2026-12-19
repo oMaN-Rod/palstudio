@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "防爆内衣",
-    "description": "用特殊纤维制作，轻便而结实的内衣。 穿上后可以免受爆炸伤害。"
+    "description": "由「防爆纤维」制成的内衣。 其特殊构造能够抵消周围的爆炸冲击， 可使装备者及参战帕鲁免受爆炸伤害。"
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "二段跳靴",
@@ -37,7 +37,7 @@
   },
   "Accessory_TalentChecker": {
     "localized_name": "伯乐眼镜",
-    "description": "能够确认帕鲁隐藏才能的眼镜。 生命值，攻击力和防御力的潜力会以满分100分显示出来。"
+    "description": "能够确认帕鲁隐藏潜力的眼镜。 生命值，攻击力和防御力的潜力值会以满分100分显示出来。"
   },
   "AdditionalInventory_001": {
     "localized_name": "小型扩展背包",
@@ -117,7 +117,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "古代文明帕鲁床",
-    "description": "在治愈生命的古代胶囊里铺上柔软的衬布，是最高级的帕鲁床。 在各类帕鲁床中具有最高的SAN值恢复量，能够迅速缓解疲劳。 尺寸与大型帕鲁床相同，体型较大的帕鲁也能舒适地休息。"
+    "description": "在治愈生命的古代胶囊里铺上柔软的衬布，是最高级的帕鲁床。 在各类帕鲁床中具有最高的恢复量，同时也能恢复SAN值。 尺寸与大型帕鲁床相同，体型较大的帕鲁也能舒适地休息。"
   },
   "Ancient_Spa": {
     "localized_name": "古代文明温泉",
@@ -125,15 +125,15 @@
   },
   "Arrow": {
     "localized_name": "箭",
-    "description": "弓专用的箭。 可在「原始的作业台」制作。"
+    "description": "弓射击时用的箭。 可在「原始的作业台」制作。"
   },
   "Arrow_Fire": {
     "localized_name": "火箭",
-    "description": "「火之弓」与「火箭十字弓」等用的箭。 可对目标造成火属性伤害。 可在「原始的作业台」制作。"
+    "description": "弓射击时用的火箭。 可以对敌人造成<img id=|ElemIcon_Fire|/><uiCommon id=|COMMON_ELEMENT_NAME_Fire| style=|Elem_Fire|/>伤害。 可在「原始的作业台」制作。"
   },
   "Arrow_Poison": {
     "localized_name": "毒箭",
-    "description": "「毒之弓」与「毒箭十字弓」等用的箭。 可以让被射中的目标中毒。 可在「原始的作业台」制作。"
+    "description": "弓射击时用的毒箭。 可以对敌人造成<uiCommon id=|ADDITIONAL_EFFECT_Poison| style=|Effect_Poison|/>伤害。 可在「原始的作业台」制作。"
   },
   "AssaultRifleBullet": {
     "localized_name": "突击步枪子弹",
@@ -153,7 +153,7 @@
   },
   "AutoMealPouch_Tier4": {
     "localized_name": "巨大饲料袋",
-    "description": "装食物的特大口袋。 自动进食专用的食物栏位会开放到3个。 饥饿时会自动消耗栏位内的食物。 只需携带一个就足够了。"
+    "description": "装食物的特大口袋。 自动进食专用的食物栏位会开放到4个。 饥饿时会自动消耗栏位内的食物。 只需携带一个就足够了。"
   },
   "AutoMealPouch_Tier5": {
     "localized_name": "特大饲料袋",
@@ -277,7 +277,7 @@
   },
   "Battle_Defense_Missile": {
     "localized_name": "固定式导弹发射器",
-    "description": "将具备「手工作业」适应性的帕鲁分派到这裡， 它就会操控飞弹发射器坚守据点。"
+    "description": "将具备「手工作业」适应性的帕鲁分派到这里， 它就会操控飞弹发射器坚守据点。"
   },
   "Battle_Glider_Grade_01": {
     "localized_name": "普通滑翔伞",
@@ -333,7 +333,7 @@
   },
   "Battle_MeleeWeapon_Pickaxe_Steal": {
     "localized_name": "帕鲁金属十字镐",
-    "description": "采矿用的十字镐。 以帕鲁金属制造使其獲得惊人的效率。"
+    "description": "采矿用的十字镐。 以帕鲁金属制造使其获得惊人的效率。"
   },
   "Battle_MeleeWeapon_Sword": {
     "localized_name": "剑",
@@ -353,7 +353,7 @@
   },
   "Battle_RangeWeapon_BowGun": {
     "localized_name": "十字弓",
-    "description": "无须用力即可射出「箭」。 装箭需要花些时间，但攻击威力强大。 必须有「优质作业台」才能制作。"
+    "description": "无须用力即可射出「箭」。 装箭需要花些时间，但攻击威力强大。 可在「优质作业台」制作。"
   },
   "Battle_RangeWeapon_CompoundBow": {
     "localized_name": "复合弓",
@@ -451,6 +451,10 @@
     "localized_name": "极低温冷却介质",
     "description": "用帕鲁身上提取的特殊成分制作的高效冷却介质。 用于控制大功率设备的温度。 可在「作业流水线工厂」制作。"
   },
+  "BlackCentaurStatue": {
+    "localized_name": "混沌骑士雕像",
+    "description": "装饰用的混沌骑士雕像。"
+  },
   "BlastFurnace4": {
     "localized_name": "巨大熔炉",
     "description": "可用来冶炼六棱晶锭。 扩大了建筑面积让复数帕鲁可以同时进行冶炼。 需要火系帕鲁点火。"
@@ -469,19 +473,19 @@
   },
   "Cake02": {
     "localized_name": "蘑菇蛋糕",
-    "description": "如果将它放入配种牧场的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋。 由此诞生的帕鲁的潜力值会更容易稍微上升。"
+    "description": "如果将它放入「配种牧场」的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋。 由此诞生的帕鲁的潜力值会稍微容易上升。"
   },
   "Cake03": {
     "localized_name": "蔬菜蛋糕",
-    "description": "如果将它放入配种牧场的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋， 并且一次可以产下2个蛋。"
+    "description": "如果将它放入「配种牧场」的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋， 并且一次可以产下2个蛋。"
   },
   "Cake04": {
     "localized_name": "豪华蔬菜蛋糕",
-    "description": "如果将它放入配种牧场的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋。 由此诞生的帕鲁更容易发生突然变异，潜力值也更容易上升。"
+    "description": "如果将它放入「配种牧场」的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋。 由此诞生的帕鲁更容易发生突然变异，潜力值也更容易上升。"
   },
   "Cake05": {
     "localized_name": "特制蛋糕",
-    "description": "如果将它放入配种牧场的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋。 由此诞生的帕鲁更容易继承亲代的被动技能。"
+    "description": "如果将它放入「配种牧场」的箱子里， 吃了它后的帕鲁会充满活力并产下帕鲁蛋。 由此诞生的帕鲁更容易多继承亲代的被动技能。"
   },
   "CarbonFiber": {
     "localized_name": "碳纤维",
@@ -497,7 +501,7 @@
   },
   "Cement": {
     "localized_name": "水泥",
-    "description": "可成为建筑物素材的水泥。 可在优质作业台制作。"
+    "description": "可成为建筑物素材的水泥。 可在「优质作业台」制作。"
   },
   "ChargeLaserRifle": {
     "localized_name": "充能步枪",
@@ -513,11 +517,11 @@
   },
   "Cloth2": {
     "localized_name": "优质的布",
-    "description": "编织大量「羊毛」制成的「优质的布」。 是制作优质防具时必不可少的素材。 可在「优质作业台」制作。"
+    "description": "编织大量「羊毛」制成的「优质的布」。 是制作优质防具时必不可少的材料。 可在「优质作业台」制作。"
   },
   "CompositeDesk": {
     "localized_name": "制图桌",
-    "description": "通过组合复数设计图， 可以制成更高等级设计图的设施。"
+    "description": "用于组合复数设计图、制作更高等级设计图的设施， 此外装饰用的设计图也可以进行建造。"
   },
   "Computer": {
     "localized_name": "电脑",
@@ -541,7 +545,7 @@
   },
   "Crusher": {
     "localized_name": "粉碎机",
-    "description": "可以将石头或木材粉碎之后 转换成其他素材的设施。 需要有具备「浇水」适应性的帕鲁来使水车转动。"
+    "description": "可以将石头或木材粉碎后， 转换成其他材料的设施。 需要有具备「浇水」适应性的帕鲁来使水车转动。"
   },
   "CrystalPit": {
     "localized_name": "六棱晶矿采矿场",
@@ -569,11 +573,11 @@
   },
   "DefenseWall_Metal": {
     "localized_name": "金属防御墙",
-    "description": "防止外敌入侵的巨大防御墙。 因为是金属制的，所以非常坚固。"
+    "description": "防止外敌入侵的巨大防御墙。 以金属制成，非常坚固。"
   },
   "DefenseWall_Wood": {
     "localized_name": "木制防御墙",
-    "description": "防止外敌入侵的巨大防御墙。 因为是木制的，所以很脆弱。"
+    "description": "防止外敌入侵的巨大防御墙。 以木头制成，相当脆弱。"
   },
   "DimensionPalStorage": {
     "localized_name": "帕鲁次元仓库",
@@ -590,6 +594,10 @@
   "DroneLauncher": {
     "localized_name": "无人机发射器",
     "description": "用于发射能自主攻击的无人机的发射器。 最多可以发射9架，持续压制敌方。"
+  },
+  "EagleStatueReplica": {
+    "localized_name": "巨鹫之像模型",
+    "description": "装饰用的巨鹫之像模型。 无法使用快速传送。"
   },
   "ElecBaton": {
     "localized_name": "电棍",
@@ -639,6 +647,10 @@
     "localized_name": "帕鲁远征所",
     "description": "可以派遣帕鲁到地下城等地方远征的设施。 被派遣的帕鲁会在各地寻找物品或进行战斗， 并将资源带回据点。"
   },
+  "ExpeditionAncient": {
+    "localized_name": "传送型帕鲁远征所",
+    "description": "可以派遣帕鲁到地下城等地远征的设施。 利用古代文明的传送装置， 成功实现了小型化，同时还能获得更多远征报酬。"
+  },
   "Factory_Hard_04": {
     "localized_name": "高等文明作业工厂",
     "description": "用于制作物品及护甲的工厂。 引入了高性能机器，可以快速制作。 需有能进行手工作业的帕鲁。"
@@ -657,15 +669,15 @@
   },
   "FishingBait_2": {
     "localized_name": "优质钓饵",
-    "description": "用来吸引帕鲁上钩的钓饵。 经过改良，更容易诱导帕鲁咬钩。"
+    "description": "用来吸引帕鲁上钩的钓饵。 经过改良，更容易诱导帕鲁咬钩， 且会稍微增加垂钓时获得的物品数量。"
   },
   "FishingBait_3": {
     "localized_name": "奢华钓饵",
-    "description": "用来吸引帕鲁上钩的钓饵。 经过改良，能使小游戏的判定条稍微变大。"
+    "description": "用来吸引帕鲁上钩的钓饵。 经过改良，能使小游戏的判定条稍微变大， 且会少量增加垂钓时获得的物品数量。"
   },
   "FishingBait_3_A": {
     "localized_name": "魅惑钓饵",
-    "description": "用来吸引帕鲁上钩的钓饵。 经过改良，能使小游戏的判定条变大， 垂钓时能获得更多道具。"
+    "description": "用来吸引帕鲁上钩的钓饵。 经过改良，能使小游戏的判定条变大， 且会增加垂钓时获得的物品数量。"
   },
   "FishingPond1": {
     "localized_name": "垂钓池",
@@ -736,7 +748,7 @@
     "description": "利于中等距离战斗的草木手榴弹。 投掷数秒后引爆，给敌人造成草属性伤害。"
   },
   "FragGrenade_Super": {
-    "localized_name": "破片手榴弹Mk2",
+    "localized_name": "改良型破片手榴弹",
     "description": "改良后的破片手榴弹。 投掷数秒后引爆，给大范围的敌人造成伤害。"
   },
   "FragGrenade_Water": {
@@ -856,7 +868,7 @@
     "description": "装饰用的家具套组。 铁桶可不能用来泡澡。"
   },
   "FurnitureSet_6": {
-    "localized_name": "集装箱套組",
+    "localized_name": "集装箱套组",
     "description": "集装箱套组。 可以用来收纳道具。"
   },
   "FurnitureSet_7": {
@@ -865,7 +877,7 @@
   },
   "FurnitureSet_8": {
     "localized_name": "紧急出口标志套装",
-    "description": "装饰用的家具套组。 据说在文明时代曾被视为珍宝。"
+    "description": "装饰用的家具套组。 据说这些东西在文明时代相当重要。"
   },
   "FurnitureSet_9": {
     "localized_name": "观叶植物套装",
@@ -874,6 +886,18 @@
   "FurnitureSet_Japanese": {
     "localized_name": "和风家具套组",
     "description": "装饰用的家具套组。 用它打造日式风格的据点吧。"
+  },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "帕鲁蛋模型套组",
+    "description": "以帕鲁蛋为原型制作的模型套组。"
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "泰拉瑞亚装饰套组",
+    "description": "【泰拉瑞亚联动】 装饰用的家具套组。 可建造植物、绘画作品和雕像模型。"
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "废都照明套组",
+    "description": "废都照明套组。 需要通电才可以使用。"
   },
   "FurnitureTree_Bamboo": {
     "localized_name": "仿真竹子套组",
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "跨界帕鲁终端",
     "description": "具有保存帕鲁的基因序列， 以及通过基因序列复原帕鲁的功能的设施。 保存的基因序列能够带到其他世界使用。"
+  },
+  "GoldBars": {
+    "localized_name": "假金块",
+    "description": "装饰用的金块。 赝品，所以没有实际价值。"
   },
   "GrapplingGun": {
     "localized_name": "爪钩枪",
@@ -985,11 +1013,15 @@
   },
   "IceCrusher": {
     "localized_name": "冷冻粉碎机",
-    "description": "可粉碎金属矿石以转换成其他材料的设施。 虽然要使其工作需要电力供应，以及有「冷却」适应性的帕鲁，但是效率极佳。"
+    "description": "可以粉碎金属矿石并转换成其他材料的设施。 虽然其运作需要电力供应，以及具备「冷却」适应性的帕鲁，但是效率极佳。"
   },
   "IceHorseStatue": {
     "localized_name": "唤冬兽雕像",
     "description": "装饰用的唤冬兽雕像。"
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "唤夜兽雕像",
+    "description": "装饰用的唤夜兽雕像。"
   },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "发电机",
@@ -1013,7 +1045,7 @@
   },
   "Infra_MachineParts": {
     "localized_name": "钉子",
-    "description": "建造大量设施时必不可少的部件。 可在原始的作业台制作。"
+    "description": "许多设施建造时会用到的部件。 可在「原始的作业台」制作。"
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "稻草帕鲁床",
@@ -1050,6 +1082,10 @@
   "Katana": {
     "localized_name": "太刀",
     "description": "近战用的太刀。 刀锋凌厉，斩断一切。"
+  },
+  "KingWhaleStatue": {
+    "localized_name": "奥沧鲸雕像",
+    "description": "装饰用的奥沧鲸雕像。"
   },
   "Lab": {
     "localized_name": "帕鲁工作研究所",
@@ -1096,8 +1132,8 @@
     "description": "「火箭发射器」等使用的弹药。 可在「武器流水线工厂II」制作。"
   },
   "Launcher_Meteor": {
-    "localized_name": "陨石发射器",
-    "description": "加工陨石制作而成的发射器。 命中时会像陨石一样引发爆炸。 可在「武器流水线工厂」制作。"
+    "localized_name": "陨石发射器套组",
+    "description": "陨石发射器与陨石弹的套组。 命中时会像陨石一样引发爆炸。 可在「武器流水线工厂」制作。"
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "破旧的突击步枪",
@@ -1118,6 +1154,10 @@
   "ManganeseIngot": {
     "localized_name": "珊瑚锭",
     "description": "沉睡在海底的珊瑚矿石的合金。 具备很高的能量耐受性，用于制作武器等物品。 可在「巨大熔炉」冶炼。"
+  },
+  "ManganesePit_2": {
+    "localized_name": "珊瑚采矿场",
+    "description": "生产珊瑚矿石的设施。 珊瑚矿石挖掘的工作需要大量体力，相当严苛。 把这些工作交给擅长挖掘的帕鲁吧。"
   },
   "ManualElectricGenerator": {
     "localized_name": "人力发电机",
@@ -1197,7 +1237,7 @@
   },
   "OilPump02": {
     "localized_name": "原油提炼机 高压型",
-    "description": "从地下深处开采抽取原油的装置。 即便在没有油田的地方也能生产原油，但仅能放置在下方没有建筑物的地表。 相比原油提炼机需要更庞大的电力供应。"
+    "description": "从地下深处开采抽取原油的装置。 即便在没有油田的地方也能生产原油，但仅能放置在下方不是建筑物的地表。 相比原油提炼机需要更庞大的电力供应。"
   },
   "OlympicCauldron": {
     "localized_name": "圣火台",
@@ -1253,19 +1293,19 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "烈阳帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 在古代文明中，这种高阶帕鲁球的存在确立了与帕鲁的共存关系。"
+    "description": "可扔出并捕捉帕鲁的道具。 在古代文明中，这种高阶帕鲁球的存在确立了与帕鲁的共存关系。 可在「古代文明工作台」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "PalSphere_Ancient_2": {
     "localized_name": "远古帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 这种帕鲁球含有世界树之力，是古代文明技术登峰造极的成果。"
+    "description": "可扔出并捕捉帕鲁的道具。 这种帕鲁球含有世界树之力，是古代文明技术登峰造极的成果。 可在「古代文明工作台」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "PalSphere_Exotic": {
     "localized_name": "超限帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 拥有超凡绝伦的性能，连超规格的帕鲁也能捕获。"
+    "description": "可扔出并捕捉帕鲁的道具。 拥有超凡绝伦的性能，连超规格的帕鲁也能捕获。 可在「高等文明帕鲁球工厂」制作。 此外，还可建造帕鲁球模型。"
   },
   "Plastic": {
     "localized_name": "塑钢",
-    "description": "由原油和金属加工制成的素材。 可在电气炉制作。"
+    "description": "由原油和金属加工制成的素材。 可在「电气炉」制作。"
   },
   "PoliceFlagSet": {
     "localized_name": "自卫队旗帜套组",
@@ -1274,6 +1314,10 @@
   "Polymer": {
     "localized_name": "聚合物",
     "description": "加工油脂后制成的聚合物。 是制作枪支时必须用到的素材。 可在「作业流水线工厂」制作。"
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "海皇鲸雕像",
+    "description": "装饰用的海皇鲸雕像。"
   },
   "Potion_Extreme": {
     "localized_name": "至高恢复药",
@@ -1441,7 +1485,7 @@
   },
   "RifleBullet": {
     "localized_name": "步枪子弹",
-    "description": "步枪等使用的子弹。 可在「武器制作台」制作。"
+    "description": "步枪等使用的弹药。 可在「武器制作台」制作。"
   },
   "RoughBullet": {
     "localized_name": "劣质弹药",
@@ -1478,6 +1522,10 @@
   "SF_houseset": {
     "localized_name": "未来风建筑套组",
     "description": "解锁此套组即可用未来风建筑建造据点。 可以建造的有地基、墙壁、屋顶和楼梯等 建造房屋时所需的构造。"
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "圣光骑士雕像",
+    "description": "装饰用的圣光骑士雕像。"
   },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "强力渔用磁铁",
@@ -1521,7 +1569,7 @@
   },
   "ShotGunBullet": {
     "localized_name": "霰弹枪子弹",
-    "description": "霰弹枪等使用的子弹。 可在「武器制作台」制作。"
+    "description": "霰弹枪等使用的弹药。 可在「武器制作台」制作。"
   },
   "Signboard": {
     "localized_name": "告示牌",
@@ -2137,31 +2185,31 @@
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 此为量产款式，只对低等级的帕鲁有效。"
+    "description": "可扔出并捕捉帕鲁的道具。 此为量产款式，只对低等级的帕鲁有效。 此外，还可建造该帕鲁球的模型。"
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "高级帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 此款式性能得到提升，可捕捉的帕鲁范围更广。 可在「帕鲁球制作台」制作。"
+    "description": "可扔出并捕捉帕鲁的道具。 此款式性能得到提升，可捕捉的帕鲁范围更广。 可在「帕鲁球制作台」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "优质帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 此款式可捕捉有一定强度的帕鲁。 可在「帕鲁球制作台」制作。"
+    "description": "可扔出并捕捉帕鲁的道具。 此款式可捕捉有一定强度的帕鲁。 可在「帕鲁球制作台」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "特级帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 此款式可捕捉相当强大的帕鲁。 可在「帕鲁球流水线工厂」制作。"
+    "description": "可扔出并捕捉帕鲁的道具。 此款式可捕捉相当强大的帕鲁。 可在「帕鲁球流水线工厂」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "大师帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 此款式性能相当好，没多少帕鲁能逃得掉。 可在「帕鲁球流水线工厂II」制作。"
+    "description": "可扔出并捕捉帕鲁的道具。 此款式性能相当好，没多少帕鲁能逃得掉。 可在「帕鲁球流水线工厂II」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "传奇帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 此款式性能极高，几乎没有帕鲁能逃得掉。 可在「帕鲁球流水线工厂II」制作。"
+    "description": "可扔出并捕捉帕鲁的道具。 此款式性能极高，几乎没有帕鲁能逃得掉。 可在「帕鲁球流水线工厂II」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "究极帕鲁球",
-    "description": "可扔出并捕捉帕鲁的道具。 拥有压倒性的性能，几乎可以抓住任何帕鲁。 可在「帕鲁球流水线工厂II」制作。"
+    "description": "可扔出并捕捉帕鲁的道具。 拥有压倒性的性能，几乎可以抓住任何帕鲁。 可在「帕鲁球流水线工厂II」制作。 此外，还可建造该帕鲁球的模型。"
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "帕鲁球制作台",
@@ -2229,7 +2277,7 @@
   },
   "TableDresser01_Stone": {
     "localized_name": "古典式化妆台",
-    "description": "装饰用的古典式化妆台。"
+    "description": "用来检视自己外貌的化妆台。 可以改变角色的外观。"
   },
   "Thermal_Core": {
     "localized_name": "超高热核心",
@@ -2303,9 +2351,17 @@
     "localized_name": "水上建造套装",
     "description": "用于水上建造的工具。 可以在水面上放置地基。"
   },
+  "WeaponDisplay": {
+    "localized_name": "武器展示套组",
+    "description": "用于展示武器的展示架。 可建造设置在地板或桌面上的平放式， 以及安装在墙上的壁挂式两种类型。"
+  },
   "WeaponFactory_Dirty_04": {
     "localized_name": "高等文明武器工厂",
     "description": "用于生产武器及弹药的工厂。 引入了高性能机器，可以快速制作武器。 需有能进行手工作业的帕鲁。"
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "残响之祠模型",
+    "description": "装饰用的残响之祠模型。 触碰后也不会有任何反应。"
   },
   "WidePenetrateShotgun": {
     "localized_name": "散射光束枪",
@@ -2342,6 +2398,10 @@
   "Workbench": {
     "localized_name": "原始的作业台",
     "description": "用来制作简单道具的「原始的作业台」。 如有具备「手工作业」适应性的帕鲁， 它就会前来协助。"
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "枯星龙雕像",
+    "description": "装饰用的枯星龙雕像。"
   },
   "WorldTreeIngot": {
     "localized_name": "帕鲁树晶锭",

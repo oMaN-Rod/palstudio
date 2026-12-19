@@ -1,7 +1,7 @@
 {
   "AIcore": {
     "localized_name": "Noyau IA",
-    "description": "Un noyau de calcul intégrant un module d'intelligence autonome. Capable de prendre des décisions complexes, ce composant central est indispensable aux équipements de pointe. Fabrication possible à : Chaîne de production avancée."
+    "description": "Un composant permettant de prendre des décisions complexes et d'assurer un contrôle autonome, et qui constitue un élément essentiel des équipements de pointe. Fabrication possible à : Chaîne de production avancée."
   },
   "Accessory_AirDash1": {
     "localized_name": "Bottes de ruée aérienne",
@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Sous-vêtement anti-explosion",
-    "description": "Un sous-vêtement aussi léger que robuste, conçu à partir d'une fibre spéciale. Annule les dégâts causés par les explosions."
+    "description": "Un sous-vêtement confectionné en « Fibre anti-explosion ». Doté d'un mécanisme qui neutralise les ondes de choc des explosions alentour, il annule les dégâts d'explosion subis par son porteur et par les Pals qui combattent à ses côtés."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "Bottes de double saut",
@@ -36,8 +36,8 @@
     "description": "Une bague de pacifiste. Son porteur ne peut pas réduire la santé de sa cible à moins de 1."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "Lunettes de clairvoyance",
-    "description": "Des lunettes qui permettent de déceler les talents cachés des Pals. Les PV, l'attaque et la défense sont affichés sur une échelle de 100."
+    "localized_name": "Lunettes de potentiel",
+    "description": "Des lunettes qui permettent de déceler le potentiel caché des Pals. Le potentiel de PV, d'attaque et de défense est affiché sur une échelle de 100."
   },
   "AdditionalInventory_001": {
     "localized_name": "Petite sacoche d'extension",
@@ -57,23 +57,23 @@
   },
   "Altar": {
     "localized_name": "Autel d'invocation",
-    "description": "Faire offrande d’une tablette à l’effigie d’un Pal sur l'autel permet d’invoquer un puissant Pal Il est essentiel de bien se préparer avant le combat."
+    "description": "Faire offrande d'une tablette à l'effigie d'un Pal sur l'autel permet d'invoquer un puissant Pal. Il est essentiel de bien se préparer avant le combat."
   },
   "AncientArmor": {
     "localized_name": "Armure antique",
-    "description": "Armure antique forgée à partir de Lingot de soralite. Toute l’excellence d’une civilisation disparue y a été concentrée, lui conférant une puissance défensive écrasante. Il s’agit de l’équipement ultime pour affronter les menaces les plus apocalyptiques."
+    "description": "Une armure antique forgée à partir de Lingot de soralite. Fruit du savoir d'une civilisation disparue, elle offre une puissance défensive écrasante. Une protection ultime capable de résister aux menaces les plus dévastatrices."
   },
   "AncientArmorCold": {
     "localized_name": "Armure antique anti-froid",
-    "description": "Version améliorée de la Armure antique. Les technologies antiques ont encore renforcé sa résistance au froid, permettant de conserver toute sa vigueur même dans les régions les plus glaciales."
+    "description": "Une Armure antique améliorée. Les technologies antiques ont renforcé sa résistance au froid, permettant de conserver toute son efficacité même dans les régions glaciales."
   },
   "AncientArmorHeat": {
     "localized_name": "Armure antique anti-chaleur",
-    "description": "Version améliorée de la Armure antique. Les technologies antiques ont encore renforcé sa résistance thermique, lui permettant de supporter les environnements les plus brûlants."
+    "description": "Une Armure antique améliorée. Les technologies antiques ont renforcé sa résistance à la chaleur, lui permettant de supporter les environnements les plus extrêmes."
   },
   "AncientArmorWeight": {
     "localized_name": "Armure antique légère",
-    "description": "Version améliorée de la Armure antique. Un mécanisme d’assistance antique y a été intégré, permettant de transporter une plus grande quantité de ressources."
+    "description": "Une Armure antique améliorée. Elle intègre un mécanisme d'assistance antique permettant de transporter davantage d'équipement."
   },
   "AncientBlastFurnace": {
     "localized_name": "Four antique",
@@ -81,7 +81,7 @@
   },
   "AncientCookingStove": {
     "localized_name": "Cuisine antique",
-    "description": "Cuisine de la civilisation antique permettant de préparer aussi bien des plats classiques que des créations inédites. La chaleur y est accumulée par les flammes, puis chaque préparation est finalisée avec précision à la main. Son utilisation nécessite des Pals possédant un haut niveau d’Allumage de feu et d’Artisanat."
+    "description": "Une cuisine issue d'une civilisation antique capable de préparer des plats existants comme des créations inédites. En accumulant la chaleur des flammes pour ensuite peaufiner les préparations à la main, elle permet de confectionner n'importe quelle recette. Son fonctionnement requiert des Pals possédant un haut niveau dans les capacités Allumage de feu et Artisanat."
   },
   "AncientElectricGenerator": {
     "localized_name": "Générateur antique",
@@ -89,15 +89,15 @@
   },
   "AncientFarmBlock": {
     "localized_name": "Plantation antique",
-    "description": "Plantation de la civilisation antique exploitant la puissance de l’Arbre-monde pour cultiver toutes les plantes de l’île de Palpagos. Bien plus compacte qu’une plantation de baies, elle peut être installée en intérieur, bien que son rendement reste identique à celui des cultures classiques. Son utilisation nécessite des Pals possédant un haut niveau de Semence et d’Arrosage."
+    "description": "Un appareil de culture d'une civilisation antique permettant de faire pousser n'importe quel végétal de l'archipel de Palpagos grâce à la puissance de l'Arbre-Monde. Bien plus compact qu'une plantation de baies, il peut être installé en intérieur bien que le cycle de culture reste identique aux méthodes traditionnelles. Son exploitation requiert des Pals possédant un haut niveau dans les capacités Semence, Arrosage et Collecte."
   },
   "AncientHelmet": {
     "localized_name": "Casque antique",
-    "description": "Casque antique forgé à partir de Lingot de soralite. Héritier d’un savoir transmis à travers les âges, il protège son porteur avec une solidité exceptionnelle. Ses capacités défensives surpassent largement celles des équipements modernes."
+    "description": "Un casque antique forgé à partir de Lingot de soralite. Il renferme une sagesse transmise à travers les âges et protège efficacement son porteur. Ses capacités défensives surpassent largement celles des équipements modernes."
   },
   "AncientMultiProduct": {
     "localized_name": "Synthétiseur de matière antique",
-    "description": "Générateur de la civilisation antique exploitant la puissance de l’Arbre-monde pour produire toutes sortes de bois et de minerais. Il permet de sélectionner librement les ressources à obtenir, bien que son rendement reste identique à celui des installations classiques. En raison de sa structure complexe, un seul Pal peut y être assigné."
+    "description": "Générateur de la civilisation antique exploitant la puissance de l'Arbre-Monde pour produire toutes sortes de bois et de minerais. En raison de sa structure complexe, un seul Pal peut y être assigné."
   },
   "AncientRelicRecycler": {
     "localized_name": "Recycleur de reliques antique",
@@ -105,19 +105,19 @@
   },
   "AncientWorkBench": {
     "localized_name": "Établi antique",
-    "description": "Installation multifonction de la civilisation antique réservée aux Pals, permettant de fabriquer tous les objets au même endroit. Le joueur ne peut pas y travailler, mais la vitesse de fabrication reste identique à celle des installations classiques. Cette technologie avancée nécessite des Pals possédant un haut niveau d’Artisanat et de Pharmacie."
+    "description": "Installation multifonction de la civilisation antique réservée aux Pals, permettant de fabriquer tous les objets au même endroit. Le joueur ne peut pas y travailler, mais la vitesse de fabrication reste identique à celle des installations classiques. Cette technologie avancée nécessite des Pals possédant un haut niveau d'Artisanat et de Pharmacie."
   },
   "Ancient_Clinic": {
     "localized_name": "Clinique antique",
-    "description": "Installation médicale de pointe recréant les technologies médicales avancées de la civilisation antique. Ses capacités de protection sanitaire surpassent largement celles des installations médicales classiques. En y assignant des Pals hautement qualifiés en Pharmacie, il devient possible de maintenir un niveau d’hygiène maximal, même dans les bases soumises aux conditions de travail les plus exigeantes."
+    "description": "Installation médicale de pointe recréant les technologies médicales avancées de la civilisation antique. Ses capacités de protection sanitaire surpassent largement celles des installations médicales classiques. En y assignant des Pals hautement qualifiés en Pharmacie, il devient possible de maintenir un niveau d'hygiène maximal, même dans les bases soumises aux conditions de travail les plus exigeantes."
   },
   "Ancient_Houseset": {
-    "localized_name": "Structures antique",
+    "localized_name": "Structures antiques",
     "description": "Un assortiment pour construire une base dans le style civilisation antique. Permet de fabriquer tout le nécessaire à la construction d'une maison (fondations, murs, toit, escaliers, etc.)."
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Lit antique pour Pal",
-    "description": "Un lit pour Pals de la plus haute qualité, conçu à partir d'une capsule antique aux propriétés curatives et garni d'une douce literie. Parmi tous les lits pour Pals, c'est celui qui restaure le plus de points MEN et permet de dissiper rapidement la fatigue. De la même taille qu'un grand lit pour Pals, il permet même aux plus grands spécimens de se reposer confortablement."
+    "description": "Un lit pour Pals de la plus haute qualité, conçu à partir d'une capsule antique aux propriétés curatives et garni d'une douce literie. Parmi tous les lits pour Pals, il offre l'une des meilleures récupérations et restaure également les points MEN. De la même taille qu'un grand lit pour Pals, il permet même aux plus grands spécimens de se reposer confortablement."
   },
   "Ancient_Spa": {
     "localized_name": "Source chaude antique",
@@ -137,7 +137,7 @@
   },
   "AssaultRifleBullet": {
     "localized_name": "Balles de fusil d'assaut",
-    "description": "Des munitions compatibles notamment avec le Fusil d'assaut. Fabrication possible à : Chaîne de production d’armes."
+    "description": "Des munitions compatibles notamment avec le Fusil d'assaut. Fabrication possible à : Chaîne de production d'armes."
   },
   "AutoMealPouch_Tier1": {
     "localized_name": "Petit sac de nourriture",
@@ -173,11 +173,11 @@
   },
   "BaseCampWorkHard02": {
     "localized_name": "Poste de surveillance amélioré",
-    "description": "Un poste de surveillance à la conception plus raffinée grâce à une révision de ses matériaux et de sa structure. En plus de permettre les mêmes consignes de travail qu'auparavant, elle ralentit la diminution des points MEN des Pals de la base. Les conditions de travail s'en trouvent légèrement améliorées, ce qui réduit également leur mécontentement."
+    "description": "Un poste de surveillance à la conception plus raffinée grâce à une révision de ses matériaux et de sa structure. En plus de permettre les mêmes consignes de travail qu'auparavant, il ralentit la diminution des points MEN des Pals de la base. Les conditions de travail s'en trouvent légèrement améliorées, ce qui réduit également leur mécontentement."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Poste de surveillance antique",
-    "description": "Un poste de surveillance issue d'une technologie antique imprégnée de paldium rouge. Grâce à son interface holographique, donnez vos instructions à toutes vos bases et gérez la consommation de points MEN de vos Pals. Sa longueur d'onde spéciale couvre l'ensemble de vos bases, permettant à vos Pals de mieux supporter la rudesse de leur travail."
+    "description": "Un poste de surveillance issu d'une technologie antique imprégnée de paldium rouge. Grâce à son interface holographique, il permet de donner des instructions à l'ensemble de la base tout en réduisant la diminution des points MEN des Pals. Sa longueur d'onde spéciale couvre l'ensemble de la base, permettant à vos Pals de garder leur calme malgré la rudesse de leurs conditions de travail."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Terminal de Gestion de Boîte à Pals",
@@ -193,39 +193,39 @@
   },
   "Battle_Armor_Grade_01_Cloth_Cold": {
     "localized_name": "Tenue toundra",
-    "description": "Une Vêtement en tissu originaire d'une région froide. Protège contre le gel. Fabrication possible à : Établi de fortune."
+    "description": "Un Vêtement en tissu originaire d'une région froide. Protège contre le gel. Fabrication possible à : Établi de fortune."
   },
   "Battle_Armor_Grade_01_Cloth_Heat": {
     "localized_name": "Tenue tropicale",
-    "description": "Une Vêtement en tissu originaire d'une région chaude. Offre une grande résistance à la chaleur. Fabrication possible à : Établi de fortune."
+    "description": "Un Vêtement en tissu originaire d'une région chaude. Elle offre une grande résistance à la chaleur. Fabrication possible à : Établi de fortune."
   },
   "Battle_Armor_Grade_02_Fur": {
     "localized_name": "Armure en cuir",
-    "description": "Une armure faite de Cuir. Sa durabilité et sa défense ont été améliorées. Fabrication possible à : Établi de qualité."
+    "description": "Une armure faite de cuir. Sa durabilité et sa défense ont été améliorées. Fabrication possible à : Établi de qualité."
   },
   "Battle_Armor_Grade_02_Fur_Cold": {
     "localized_name": "Armure en cuir anti-froid",
-    "description": "Une Armure en cuir originaire d'une région froide. Protège contre le gel. Fabrication possible à : Établi de qualité."
+    "description": "Une Armure en cuir originaire d'une région froide. Elle protège contre le gel. Fabrication possible à : Établi de qualité."
   },
   "Battle_Armor_Grade_02_Fur_Heat": {
     "localized_name": "Armure en cuir anti-chaleur",
-    "description": "Une Armure en cuir originaire d'une région chaude. Offre une grande résistance à la chaleur. Fabrication possible à : Établi de qualité."
+    "description": "Une Armure en cuir originaire d'une région chaude. Elle offre une grande résistance à la chaleur. Fabrication possible à : Établi de qualité."
   },
   "Battle_Armor_Grade_03_Copper": {
     "localized_name": "Armure en métal",
-    "description": "Une armure en métal. Offre une protection correcte malgré son poids important. Fabrication possible à : Établi de qualité."
+    "description": "Une armure en métal. Assez lourde, mais offre une protection correcte. Fabrication possible à : Établi de qualité."
   },
   "Battle_Armor_Grade_03_Copper_Cold": {
     "localized_name": "Armure en métal anti-froid",
-    "description": "Une Armure en métal améliorée. Protège contre le gel. Fabrication possible à : Établi de qualité."
+    "description": "Une Armure en métal améliorée. Elle protège contre le gel. Fabrication possible à : Établi de qualité."
   },
   "Battle_Armor_Grade_03_Copper_Heat": {
     "localized_name": "Armure en métal anti-chaleur",
-    "description": "Une Armure en métal améliorée. Offre une grande résistance à la chaleur. Fabrication possible à : Établi de qualité."
+    "description": "Une Armure en métal améliorée. Elle offre une grande résistance à la chaleur. Fabrication possible à : Établi de qualité."
   },
   "Battle_Armor_Grade_03_Iron": {
     "localized_name": "Armure en métal raffiné",
-    "description": "Une armure en métal noble. Sa robustesse à toute épreuve vient compenser son poids élevé. Fabrication possible à : Chaîne de production."
+    "description": "Une armure en métal raffiné. Sa robustesse à toute épreuve vient compenser son poids élevé. Fabrication possible à : Chaîne de production."
   },
   "Battle_Armor_Grade_03_Iron_Cold": {
     "localized_name": "Armure en métal raffiné anti-froid",
@@ -233,7 +233,7 @@
   },
   "Battle_Armor_Grade_03_Iron_Heat": {
     "localized_name": "Armure en métal raffiné anti-chaleur",
-    "description": "Une Armure en métal raffiné améliorée. Offre une grande résistance à la chaleur. Fabrication possible à : Chaîne de production."
+    "description": "Une Armure en métal raffiné améliorée. Elle offre une grande résistance à la chaleur. Fabrication possible à : Chaîne de production."
   },
   "Battle_Armor_Grade_04_Steal": {
     "localized_name": "Armure en paluminium",
@@ -241,11 +241,11 @@
   },
   "Battle_Armor_Grade_04_Steal_Cold": {
     "localized_name": "Armure en paluminium anti-froid",
-    "description": "Une Armure en paluminium améliorée. Protège contre le gel. Fabrication possible à : Chaîne de production II."
+    "description": "Une Armure en paluminium améliorée. Elle protège contre le gel. Fabrication possible à : Chaîne de production II."
   },
   "Battle_Armor_Grade_04_Steal_Heat": {
     "localized_name": "Armure en paluminium anti-chaleur",
-    "description": "Une Armure en paluminium améliorée. Offre une grande résistance à la chaleur. Fabrication possible à : Chaîne de production II."
+    "description": "Une Armure en paluminium améliorée. Elle offre une grande résistance à la chaleur. Fabrication possible à : Chaîne de production II."
   },
   "Battle_Armor_Grade_05_Plastic": {
     "localized_name": "Armure en plastacier",
@@ -273,7 +273,7 @@
   },
   "Battle_Defense_MachineGun": {
     "localized_name": "Mitrailleuse montée",
-    "description": "Les Pals assignés avec la capacité Artisanat disposeront d'une mitrailleuse pour protéger le camp."
+    "description": "Les Pals assignés avec la capacité Artisanat disposeront d'une mitrailleuse pour protéger la base."
   },
   "Battle_Defense_Missile": {
     "localized_name": "Lance-missiles monté",
@@ -281,27 +281,27 @@
   },
   "Battle_Glider_Grade_01": {
     "localized_name": "Parachute normal",
-    "description": "Permet de planer une fois déplié. Son côté rustique empêche de gagner en vitesse."
+    "description": "Permet de planer une fois déployé. De fabrication rudimentaire, sa vitesse est limitée."
   },
   "Battle_Glider_Grade_02": {
     "localized_name": "Méga planeur",
-    "description": "Permet de planer une fois déplié. Son industrialisation procure une certaine vitesse. Un Établi de qualité est requise pour en fabriquer."
+    "description": "Permet de planer une fois déployé. Modèle de série offrant une vitesse de vol correcte. Fabrication possible à : Établi de qualité."
   },
   "Battle_Glider_Grade_03": {
     "localized_name": "Giga planeur",
-    "description": "Permet de planer une fois déplié. Sa qualité supérieure permet d'atteindre une vitesse considérable. Une Chaîne de production est requise pour en fabriquer."
+    "description": "Permet de planer une fois déployé. Ses performances accrues permettent d'atteindre une vitesse élevée. Fabrication possible à : Chaîne de production."
   },
   "Battle_Glider_Grade_04": {
     "localized_name": "Hyper planeur",
-    "description": "Permet de planer une fois déplié. Sa qualité encore supérieure décuple sa vitesse et sa portance. Une Chaîne de production II est requise pour en fabriquer."
+    "description": "Permet de planer une fois déployé. Vitesse et portance optimisées pour un vol longue distance. Fabrication possible à : Chaîne de production II."
   },
   "Battle_GunPowder_Grade_02": {
     "localized_name": "Poudre à canon",
-    "description": "De la Poudre à canon pour tirer des munitions. Nécessaire à la fabrication des balles. Un Établi de qualité est requise pour en fabriquer."
+    "description": "De la poudre à canon utilisée pour tirer des projectiles. Nécessaire à la fabrication des balles. Fabrication possible à : Établi de qualité."
   },
   "Battle_Helm_Grade_02_Fur": {
     "localized_name": "Barrette à plumes",
-    "description": "Une jolie broche à plumes. Elle semble protéger des coups fatals à la tête. Fabrication possible à : Workbench."
+    "description": "Une jolie broche à plumes. Elle semble protéger des coups mortels à la tête. Fabrication possible à : Workbench."
   },
   "Battle_Helm_Grade_03_Copper": {
     "localized_name": "Heaume en métal",
@@ -309,11 +309,11 @@
   },
   "Battle_Helm_Grade_04_Iron": {
     "localized_name": "Heaume en métal raffiné",
-    "description": "Une armure en métal raffiné. Sa robustesse à toute épreuve vient compenser son poids élevé. Fabrication possible à : Chaîne de production."
+    "description": "Un casque fait de métal raffiné. L'éclat du métal poli accroît sa valeur. Fabrication possible à : Chaîne de production."
   },
   "Battle_Helm_Grade_05_Steal": {
     "localized_name": "Heaume en paluminium",
-    "description": "Un casque en Lingot de paluminium. D'une qualité exemplaire, c'est la marque des guerriers d'élite. Fabrication possible à : Chaîne de production II."
+    "description": "Un casque en lingot de paluminium. D'une qualité exemplaire, c'est la marque d'un guerrier d'élite. Fabrication possible à : Chaîne de production II."
   },
   "Battle_Helm_Grade_06_Plastic": {
     "localized_name": "Casque en plastacier",
@@ -337,15 +337,15 @@
   },
   "Battle_MeleeWeapon_Sword": {
     "localized_name": "Épée",
-    "description": "Une Épée pour le combat rapproché. Un tranchant redoutable, au prix d'une confrontation à haut risque. Fabrication possible à : Établi pour armes."
+    "description": "Une épée pour le combat rapproché. Un tranchant redoutable, au prix d'un combat à haut risque. Fabrication possible à : Établi pour armes."
   },
   "Battle_RangeWeapon_AssaultRifle": {
     "localized_name": "Fusil d'assaut",
-    "description": "Un Fusil d'assaut dont la cadence de tir permet de dominer l'ennemi. Une arme tout indiquée contre les adversaires coriaces. Fabrication possible à : Chaîne de production d’armes."
+    "description": "Un Fusil d'assaut dont la cadence de tir permet de dominer l'ennemi. Une arme tout indiquée contre les adversaires coriaces. Fabrication possible à : Chaîne de production d'armes."
   },
   "Battle_RangeWeapon_Bow1": {
     "localized_name": "Vieil arc",
-    "description": "Une arme primitive d'attaque à distance. Conçue de bric et de broc, sa puissance est limitée. Fabrication possible à : Établi de fortune."
+    "description": "Une arme primitive d'attaque à distance. Fabriquée de bric et de broc, sa puissance est limitée. Fabrication possible à : Établi de fortune."
   },
   "Battle_RangeWeapon_Bow3": {
     "localized_name": "Arc triple",
@@ -353,7 +353,7 @@
   },
   "Battle_RangeWeapon_BowGun": {
     "localized_name": "Arbalète",
-    "description": "Permet de tirer une Flèche sans effort. Un rechargement lent pour un tir puissant. Fabrication possible à : Établi de qualité."
+    "description": "Tire une flèche sans effort. Rechargement lent, mais tir extrêmement puissant. Fabrication possible à : Établi de qualité."
   },
   "Battle_RangeWeapon_CompoundBow": {
     "localized_name": "Arc composite",
@@ -361,31 +361,31 @@
   },
   "Battle_RangeWeapon_FlameThrower": {
     "localized_name": "FlameThrower",
-    "description": "Un Flamethrower capable de projeter du feu sur une longue distance. Permet d'embraser les ennemis. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Un lance-flammes capable de projeter un jet ardent à longue distance. Idéal pour infliger des brûlures continues et embraser vos ennemis. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Battle_RangeWeapon_GatlingGun": {
     "localized_name": "Gatling",
-    "description": "Une mitrailleuse Gatling capable de tirs de suppression rapides. Permet de cribler les ennemis sous un déluge de balles. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Une mitrailleuse Gatling capable de tirs de suppression rapides. Permet de cribler les ennemis sous un déluge de balles. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Battle_RangeWeapon_GrenadeLauncher": {
     "localized_name": "Lance-grenades",
-    "description": "Permet de tirer des grenades qui créent une explosion sur la zone touchée. Particulièrement efficace face à un grand nombre d'ennemis. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Permet de tirer des grenades qui créent une explosion sur la zone touchée. Particulièrement efficace face à un grand nombre d'ennemis. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Battle_RangeWeapon_GuidedMissileLauncher": {
     "localized_name": "Lance-missiles",
-    "description": "Permet de tirer des missiles qui pourchassent les ennemis automatiquement. Ceux-ci explosent à l'impact pour infliger des dégâts sur une zone étendue. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Permet de tirer des missiles qui pourchassent les ennemis automatiquement. Ceux-ci explosent à l'impact pour infliger des dégâts sur une zone étendue. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Battle_RangeWeapon_HandGun": {
     "localized_name": "Pistolet",
-    "description": "Un pistolet à la capacité et à la cadence de tir améliorées. Puissance de feu à la seconde supérieure à celle du Pistolet rouillé. Une Établi pour armes est requise pour en fabriquer."
+    "description": "Un pistolet à la capacité et à la cadence de tir améliorées. Puissance de feu à la seconde supérieure à celle du Pistolet rouillé. Fabrication possible à : Établi pour armes."
   },
   "Battle_RangeWeapon_HomingSphereLauncher": {
     "localized_name": "Lance-sphères à tête chercheuse",
-    "description": "Un lanceur tirant des sphères. Les sphères ainsi tirées poursuivent les Pals. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Un lanceur tirant des sphères. Les sphères ainsi tirées poursuivent les Pals. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Battle_RangeWeapon_LaserRifle": {
     "localized_name": "Fusil laser",
-    "description": "Une arme tirant des lasers. Puissante et facile à manier. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Une arme qui tire des lasers à haute énergie. Puissante et facile à manier. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Battle_RangeWeapon_OldRevolver": {
     "localized_name": "Vieux revolver",
@@ -393,11 +393,11 @@
   },
   "Battle_RangeWeapon_Rifle": {
     "localized_name": "Fusil à un coup",
-    "description": "Un fusil tirant un coup à la fois. Temps de recharge long. Sa capacité réduite est compensée par une grande puissance de feu. Une Chaîne de production d’armes est requise pour en fabriquer."
+    "description": "Un fusil tirant un coup à la fois avec un long temps de recharge. Sa capacité réduite est compensée par une grande puissance de feu. Fabrication possible à : Chaîne de production d'armes."
   },
   "Battle_RangeWeapon_RocketLauncher": {
     "localized_name": "Lance-fusées",
-    "description": "Un Lance-fusées capable de tirer de puissants explosifs à longue distance. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Un Lance-fusées capable de tirer de puissants explosifs à longue distance. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Battle_RangeWeapon_SemiAutoRifle": {
     "localized_name": "Fusil semi-automatique",
@@ -409,15 +409,15 @@
   },
   "Battle_RangeWeapon_ShotGun": {
     "localized_name": "Fusil à double canon",
-    "description": "Un fusil à pompe dévastateur à courte distance. Peut tirer deux coups à la suite. Sa capacité réduite est compensée par une grande puissance de feu. Une Chaîne de production d’armes est requise pour en fabriquer."
+    "description": "Un fusil à pompe dévastateur à courte distance. Peut tirer deux coups à la suite. Sa capacité réduite est compensée par une grande puissance de feu. Fabrication possible à : Chaîne de production d'armes."
   },
   "Battle_RangeWeapon_ShotGun_Multi": {
     "localized_name": "Fusil à pompe",
-    "description": "Un fusil à pompe puissant à la capacité de chargeur améliorée. Inflige d'énormes dégâts à courte distance. Fabrication possible à : Chaîne de production d’armes."
+    "description": "Un fusil à pompe à la capacité de chargeur améliorée. Inflige d'énormes dégâts à courte distance. Fabrication possible à : Chaîne de production d'armes."
   },
   "Battle_RangeWeapon_SphereLauncher": {
     "localized_name": "Lance-sphères à diffusion",
-    "description": "Un nouveau type de lanceur permettant de tirer une grande quantité de sphères à la fois. Optimal pour capturer des Pals en masse. Fabrication possible à : Chaîne de production d’armes."
+    "description": "Un nouveau type d'arme permettant de tirer une grande quantité de sphères à la fois. Optimal pour capturer des Pals en masse. Fabrication possible à : Chaîne de production d'armes."
   },
   "Battle_RangeWeapon_SphereLauncher_Once": {
     "localized_name": "Lance-sphères à un coup",
@@ -429,7 +429,7 @@
   },
   "BeamLauncher": {
     "localized_name": "Canon à impulsion",
-    "description": "Lanceur projetant un faisceau à haute densité provoquant de larges explosions. Attention toutefois au risque de surchauffe lors des tirs répétés."
+    "description": "Un canon projetant un rayon à haute densité provoquant de puissantes explosions en zone. Attention aux risques de surchauffe lors d'un tir prolongé."
   },
   "BeamLauncherBullet": {
     "localized_name": "Munitions de canon à impulsion",
@@ -440,8 +440,8 @@
     "description": "Adaptée au combat rapproché. Carbonise l'adversaire à l'aide d'un laser surpuissant."
   },
   "BelieverFlagSet": {
-    "localized_name": "Ensemble de Drapeaux de la Ligue pour la Protection des Pals",
-    "description": "Un ensemble contenant un Drapeau de la Ligue pour la Protection des Pals et une Bannière de la Ligue pour la Protection des Pals. Symbole de votre victoire sur la Ligue pour la Protection des Pals."
+    "localized_name": "Ensemble de drapeaux de la Ligue pour la protection des Pals",
+    "description": "Un ensemble contenant un Drapeau de la Ligue pour la protection des Pals et une Bannière de la Ligue pour la protection des Pals. Symbole de votre victoire sur la Ligue pour la protection des Pals."
   },
   "Bio_Battery": {
     "localized_name": "Bio-batterie",
@@ -450,6 +450,10 @@
   "Bio_Coolant": {
     "localized_name": "Réfrigérant cryogénique",
     "description": "Un réfrigérant de pointe à base de composants spéciaux dérivés des Pals. Garantissant un refroidissement stable même dans des environnements extrêmes, il est utilisé pour contrôler la température des équipements énergivores. Fabrication possible à : Chaîne de production."
+  },
+  "BlackCentaurStatue": {
+    "localized_name": "Statue de Necromus",
+    "description": "Une statue de Necromus décorative."
   },
   "BlastFurnace4": {
     "localized_name": "Fournaise géante",
@@ -461,7 +465,7 @@
   },
   "BronzeSword": {
     "localized_name": "Épée grossière",
-    "description": "Une épée pour le combat rapproché. Pas mal pour une épée abîmée. Parfaite pour le combat au corps à corps."
+    "description": "Une épée conçue pour le combat rapproché. Son tranchant est plus redoutable qu'il n'y paraît. Mais s'approcher de l'ennemi reste très risqué."
   },
   "BuildableGoddessStatue": {
     "localized_name": "Statue de puissance",
@@ -469,15 +473,15 @@
   },
   "Cake02": {
     "localized_name": "Gâteau aux champignons",
-    "description": "Placez-le dans le coffre de l’Élevage pour que les Pals qui le consomment gagnent en vitalité et pondent des œufs. Les Pals obtenus auront plus de facilité à développer leurs talents."
+    "description": "Placez-le dans le coffre de l'Élevage pour que les Pals qui le consomment gagnent en vitalité et pondent des œufs. Le potentiel des Pals obtenus se développe légèrement plus facilement."
   },
   "Cake03": {
     "localized_name": "Gâteau aux légumes",
-    "description": "Placez-le dans le coffre de l’Élevage pour que les Pals qui le consomment gagnent en vitalité et pondent des œufs. Permet de produire deux œufs à la fois."
+    "description": "Placez-le dans le coffre de l'Élevage pour que les Pals qui le consomment gagnent en vitalité et pondent des œufs. Permet de produire deux œufs à la fois."
   },
   "Cake04": {
     "localized_name": "Gâteau aux légumes raffiné",
-    "description": "Placez-le dans le coffre de l’Élevage pour que les Pals qui le consomment gagnent en vitalité et pondent des œufs. Les mutations deviennent plus fréquentes et les talents se développent plus facilement."
+    "description": "Placez-le dans le coffre de l'Élevage pour que les Pals qui le consomment gagnent en vitalité et pondent des œufs. Les mutations deviennent plus fréquentes et le potentiel des Pals obtenus se développe plus facilement."
   },
   "Cake05": {
     "localized_name": "Gâteau spécial",
@@ -489,7 +493,7 @@
   },
   "Cauldron": {
     "localized_name": "Chaudron de sorcière",
-    "description": "À installer sur la base pour accroître la vitesse de fabrication des médicaments. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Pharmacie. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "CeilingLamp": {
     "localized_name": "Plafonnier",
@@ -497,7 +501,7 @@
   },
   "Cement": {
     "localized_name": "Ciment",
-    "description": "Du ciment faisant office de matériau pour les structures. Peut être fabriqué dans un établi de qualité."
+    "description": "Du Ciment faisant office de matériau pour les structures. Fabrication possible à : Établi de qualité."
   },
   "ChargeLaserRifle": {
     "localized_name": "Fusil chargé",
@@ -505,23 +509,23 @@
   },
   "ChargeLaserRifleBullet": {
     "localized_name": "Balles de fusil chargé",
-    "description": "Des munitions compatibles notamment avec le fusil chargé. Fabrication possible à : Chaîne de production d’armes avancée."
+    "description": "Des munitions compatibles notamment avec le fusil chargé. Fabrication possible à : Chaîne de production d'armes avancée."
   },
   "Clinic": {
     "localized_name": "Clinique",
-    "description": "Installation médicale de base destinée à veiller à la santé des Pals travaillant dans la base. En y assignant des Pals possédant l’aptitude Pharmacie, elle permet de ralentir la diminution du MEN tout en réduisant les risques de maladies et de blessures. Bien que son efficacité en matière d’hygiène reste limitée, elle constitue un élément essentiel à la gestion sanitaire d’une base en début de progression."
+    "description": "Installation médicale de base destinée à veiller à la santé des Pals travaillant dans la base. En y assignant des Pals possédant l'aptitude Pharmacie, elle permet de ralentir la diminution du MEN tout en réduisant les risques de maladies et de blessures. Bien que son efficacité en matière d'hygiène reste limitée, elle constitue un élément essentiel à la gestion sanitaire d'une base en début de progression."
   },
   "Cloth2": {
     "localized_name": "Tissu de qualité",
-    "description": "Du Tissu de qualité obtenu en tissant une grande quantité de Laine. Nécessaire à la fabrication des protections de qualité. Un Établi de qualité est requise pour en fabriquer."
+    "description": "Du tissu de qualité tissé à partir d'une grande quantité de laine. Sert à fabriquer des armures de qualité supérieure. Fabrication possible à : Établi de qualité."
   },
   "CompositeDesk": {
     "localized_name": "Table de dessin",
-    "description": "Une installation qui permet d'associer plusieurs plans pour en obtenir un de qualité supérieure."
+    "description": "Permet de construire une installation qui associe plusieurs plans pour en obtenir un de qualité supérieure. Permet également de construire des plans décoratifs."
   },
   "Computer": {
     "localized_name": "Ordinateur",
-    "description": "Un appareil électronique capable d’effectuer des calculs avancés. Utilisé pour contrôler les systèmes automatisés et les machines de précision, il constitue un composant fondamental des technologies modernes. Fabrication possible à : Chaîne de production II."
+    "description": "Un composant utilisé pour contrôler les systèmes automatisés et les machines de précision, et qui constitue la base des technologies modernes. Fabrication possible à : Chaîne de production II."
   },
   "Cooler": {
     "localized_name": "Climatiseur",
@@ -537,23 +541,23 @@
   },
   "Corrosive_Solvent": {
     "localized_name": "Solvant corrosif",
-    "description": "Un dangereux solvant chimique doté d’un puissant pouvoir de décomposition. Capable de dissoudre métaux et matières organiques, il est utilisé dans les procédés de précision et les traitements spécialisés. Fabrication possible à : Chaîne de production."
+    "description": "Un dangereux solvant chimique doté d'un puissant pouvoir de décomposition. Capable de dissoudre métaux et matières organiques, il est utilisé dans les procédés de précision et les traitements spécialisés. Fabrication possible à : Chaîne de production."
   },
   "Crusher": {
     "localized_name": "Concasseur",
     "description": "Une installation permettant de broyer Pierre et Bois pour obtenir d'autres matériaux. La capacité « arrosage » est requise pour utiliser le moulin à eau."
   },
   "CrystalPit": {
-    "localized_name": "Mine d’hexoquartz",
-    "description": "Une installation pour produire de l'Hexoquartz. Son extraction demande une grande force physique pour extraire l'Hexoquartz. Laisse faire les Pals doué dans l'extraction."
+    "localized_name": "Carrière d'hexoquartz",
+    "description": "Une installation permettant de produire de l'Hexoquartz. L'extraction d'Hexoquartz est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "DamagedScarecrow": {
-    "localized_name": "Mannequin d’entraînement",
+    "localized_name": "Mannequin d'entraînement",
     "description": "Un mannequin d'entraînement à l'effigie de Pengullet."
   },
   "DarkIslandFlagSet": {
-    "localized_name": "Ensemble de drapeaux du Paradis Déchu",
-    "description": "Un ensemble contenant un Drapeau du Paradis Déchu et une Bannière du Paradis Déchu. Symbole de votre victoire sur le Paradis Déchu."
+    "localized_name": "Ensemble de drapeaux du Paradis déchu",
+    "description": "Un ensemble contenant un Drapeau du Paradis déchu et une Bannière du Paradis déchu. Symbole de votre victoire sur le Paradis déchu."
   },
   "DecalGunSet": {
     "localized_name": "Ensemble d'armes décalco",
@@ -561,7 +565,7 @@
   },
   "DefenseWait": {
     "localized_name": "Sac de sable",
-    "description": "Les Pals qui y sont affectés font le guet pour détecter les ennemis en approche."
+    "description": "Permet de condenser plusieurs Pals d'un même type et de les fusionner pour obtenir un individu de rang supérieur."
   },
   "DefenseWall": {
     "localized_name": "Rempart en pierre",
@@ -569,7 +573,7 @@
   },
   "DefenseWall_Metal": {
     "localized_name": "Rempart en métal",
-    "description": "Un mur colossal pour contrer les invasions ennemies. Sa composition en métal le rend très robuste."
+    "description": "Un mur colossal pour contrer les invasions ennemies. Sa composition en métal le rend très solide."
   },
   "DefenseWall_Wood": {
     "localized_name": "Rempart en bois",
@@ -589,7 +593,11 @@
   },
   "DroneLauncher": {
     "localized_name": "Lance-drones",
-    "description": "Lanceur déployant des drones autonomes capables d’attaquer automatiquement. Jusqu’à 9 unités peuvent être déployées simultanément pour assurer une suppression continue."
+    "description": "Un lanceur de drones capables d'attaques autonomes. Peut en déployer jusqu'à neuf simultanément pour assurer une pression continue sur l'ennemi."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Statue du Grand Aigle décorative",
+    "description": "Une réplique décorative de la statue du Grand Aigle. Elle ne permet pas le voyage rapide."
   },
   "ElecBaton": {
     "localized_name": "Matraque électrique",
@@ -597,7 +605,7 @@
   },
   "ElectricArcAssaultRifle": {
     "localized_name": "Fusil à plasma",
-    "description": "Fusil libérant une décharge électrique au point d’impact, qui se propage ensuite en chaîne à plusieurs ennemis."
+    "description": "Un fusil déclenchant une décharge électrique à l'impact, capable de se propager en chaîne entre plusieurs ennemis."
   },
   "ElectricArcAssaultRifleBullet": {
     "localized_name": "Munitions de fusil à plasma",
@@ -609,7 +617,7 @@
   },
   "ElectricGenerator_Large": {
     "localized_name": "Grand générateur",
-    "description": "Une installation permettant de stocker l'électricité produite par les Pals de foudre. Sa capacité de production a augmenté avec sa taille."
+    "description": "Une installation permettant de stocker l'électricité produite par les Pals électriques. Plus grande, elle offre également une meilleure efficacité de production d'électricité."
   },
   "ElectricHeater": {
     "localized_name": "Chauffage électrique",
@@ -617,7 +625,7 @@
   },
   "EnergyLauncherBullet": {
     "localized_name": "Cartouche de plasma",
-    "description": "Des munitions compatibles notamment avec le canon à plasma. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Des munitions compatibles notamment avec le canon à plasma. Fabrication possible à : Chaîne de production d'armes II."
   },
   "EnergyRocketLauncher": {
     "localized_name": "Canon à plasma",
@@ -629,7 +637,7 @@
   },
   "EnergyShotgunBullet": {
     "localized_name": "Cartouches de fusil à pompe énergétique",
-    "description": "Des munitions compatibles notamment avec le fusil à pompe énergétique. Fabrication possible à : Chaîne de production d’armes avancée."
+    "description": "Des munitions compatibles notamment avec le fusil à pompe énergétique. Fabrication possible à : Chaîne de production d'armes avancée."
   },
   "EnergyStorage_Electric": {
     "localized_name": "Condensateur",
@@ -639,29 +647,33 @@
     "localized_name": "Poste d'expédition pour Pals",
     "description": "Une structure permettant d'envoyer des Pals en expédition dans des donjons. Les Pals envoyés combattront et rapporteront diverses ressources à la base."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Poste d'expédition pour Pals à téléportation",
+    "description": "Une structure permettant d'envoyer des Pals en expédition dans des donjons. Grâce au dispositif de téléportation d'une civilisation antique, elle a pu être miniaturisée et rapporte davantage de récompenses."
+  },
   "Factory_Hard_04": {
     "localized_name": "Chaîne de production avancée",
-    "description": "Une usine hautement mécanisée pour la fabrication d’objets et d’équipements. Ses machines de pointe permettent une production ultra-rapide. Un Pal doué en artisanat est requis."
+    "description": "Une usine hautement mécanisée pour la fabrication d'objets et d'équipements. Ses machines de pointe permettent une production ultra-rapide. Un Pal doué en artisanat est requis."
   },
   "Factory_Money": {
     "localized_name": "Usine de fabrication de pièces d'or",
-    "description": "Une usine pour fabriquer de l'Pièce d'or. La charge mentale fait chuter les points MEN des travailleurs. Un Pal doué en artisanat est requis. Attention, une usine augmente les probabilités de subir un contrôle strict de la milice populaire."
+    "description": "Une usine pour fabriquer des Pièce d'or. La charge mentale fait chuter les points MEN des travailleurs. Un Pal doué en artisanat est requis. Attention, une usine augmente les probabilités de subir un contrôle strict de la milice populaire."
   },
   "Farm_SkillFruits": {
     "localized_name": "Plantation de Fruits de Maîtrise",
     "description": "Un champ pour cultiver des Fruits de Maîtrise. Mettre un fruit en terre permet d'en récolter plusieurs du même type."
   },
   "FireCultFlagSet": {
-    "localized_name": "Ensemble de Drapeaux de la Confrérie",
-    "description": "Un ensemble contenant un Drapeau de la Confrérie des Flammes Éternelles et une Bannière de la Confrérie des Flammes Éternelles. Symbole de votre victoire sur la Confrérie des Flammes Éternelles."
+    "localized_name": "Ensemble de drapeaux de la Confrérie des flammes éternelles",
+    "description": "Un ensemble contenant un Drapeau de la Confrérie des flammes éternelles et une Bannière de la Confrérie des flammes éternelles. Symbole de votre victoire sur la Confrérie des flammes éternelles."
   },
   "FishingBait_2": {
     "localized_name": "Appât haut de gamme",
-    "description": "Un appât conçu pour attirer les Pals. Ses améliorations incitent davantage les Pals à mordre à l'hameçon."
+    "description": "Un appât conçu pour attirer les Pals. Ses améliorations incitent davantage les Pals à mordre à l'hameçon et augmentent très légèrement le nombre d'objets obtenus en pêchant."
   },
   "FishingBait_3": {
     "localized_name": "Appât de luxe",
-    "description": "Un appât conçu pour attirer les Pals. Ses améliorations agrandissent légèrement la barre dans le mini-jeu."
+    "description": "Un appât conçu pour attirer les Pals. Ses améliorations agrandissent légèrement la barre dans le mini-jeu et augmentent légèrement le nombre d'objets obtenus en pêchant."
   },
   "FishingBait_3_A": {
     "localized_name": "Appât séduisant",
@@ -685,11 +697,11 @@
   },
   "FishingSet1": {
     "localized_name": "Ensemble de Pêche Basique",
-    "description": "Un ensemble d'appâts de pêche pour néophytes. Vous pourrez pêcher des Pals aquatiques en fabriquant une canne et des appâts."
+    "description": "Un ensemble de canne à pêche et d'appâts pour néophytes. Fabriquez la canne et les appâts pour pouvoir pêcher des Pals au bord de l'eau."
   },
   "FlamethrowerBullet": {
     "localized_name": "Combustible pour lance-flammes",
-    "description": "Du combustible hautement inflammable. Sert de munition pour le lance-flamme et ses variantes. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Du combustible hautement inflammable. Sert de munition pour le lance-flammes et ses variantes. Fabrication possible à : Chaîne de production d'armes II."
   },
   "FlourMill": {
     "localized_name": "Broyeur",
@@ -697,11 +709,11 @@
   },
   "FlowerBed": {
     "localized_name": "Parterre",
-    "description": "À installer sur la base pour accroître la vitesse de collecte. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Collecte. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Fountain": {
     "localized_name": "Fontaine",
-    "description": "À installer sur la base pour accroître la vitesse d'arrosage. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Arrosage. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "FragGrenade": {
     "localized_name": "Grenade à fragmentation",
@@ -875,6 +887,18 @@
     "localized_name": "Ensemble de meubles japonais",
     "description": "Un ensemble de meubles décoratifs de style japonais. Pour donner une touche nipponne à la base."
   },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "Ensemble d'œufs décoratifs",
+    "description": "Ensemble d'œufs de Pals décoratifs."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "Ensemble décoratif Terraria",
+    "description": "[Collaboration Terraria] Ensemble de meubles décoratifs. Permet de construire des plantes décoratives, des tableaux et des statues."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "Ensemble d'éclairages de la cité en ruines",
+    "description": "Ensemble d'éclairages de la cité en ruines. De l'électricité est requise pour les allumer."
+  },
   "FurnitureTree_Bamboo": {
     "localized_name": "Ensemble de bambous décoratifs",
     "description": "Un ensemble de bambous décoratifs. Permet de disposer des bambous pour créer une base au style forêt de bambous. Cette structure ne permet pas d'obtenir des matériaux."
@@ -913,7 +937,7 @@
   },
   "GatlingBullet": {
     "localized_name": "Munitions de gatling",
-    "description": "Des munitions compatibles notamment avec la gatling. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Des munitions compatibles notamment avec la gatling. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Glass_houseset": {
     "localized_name": "Structures en verre",
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "Boîte à Pals globale",
     "description": "Une installation qui permet de sauvegarder les données génétiques des Pals pour ensuite récupérer ces derniers. Les données enregistrées peuvent aussi être transférées vers un autre monde."
+  },
+  "GoldBars": {
+    "localized_name": "Faux lingots d'or",
+    "description": "Des lingots d'or décoratifs. Ce sont des faux : ils n'ont aucune valeur marchande."
   },
   "GrapplingGun": {
     "localized_name": "Pistolet-grappin",
@@ -941,11 +969,11 @@
   },
   "GrapplingGun5": {
     "localized_name": "Ultra pistolet-grappin",
-    "description": "Un pistolet-grappin de haute performance permettant des déplacements fulgurants. Projette un crochet sur une cible pour y tirer l'utilisateur. L’intégration de nouveaux matériaux a permis de réduire significativement le temps de refroidissement."
+    "description": "Un pistolet-grappin de haute performance permettant des déplacements fulgurants. Projette un crochet sur une cible pour y tirer l'utilisateur. L'intégration de nouveaux matériaux a permis de réduire significativement le temps de refroidissement."
   },
   "GrenadeBullet": {
     "localized_name": "Grenade",
-    "description": "Des munitions compatibles notamment avec le lance-grenades. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Des munitions compatibles notamment avec le lance-grenades. Fabrication possible à : Chaîne de production d'armes II."
   },
   "GuildChest": {
     "localized_name": "Coffre de guilde",
@@ -969,7 +997,7 @@
   },
   "HighGrade_Processed_Wood": {
     "localized_name": "Planche de bois raffiné",
-    "description": "Une planche soigneusement façonnée à partir de Bois robuste. Elle possède un magnifique veinage et est utilisée pour les structures de luxe. Peut être fabriquée sur l'établi « Chaîne de production II »."
+    "description": "Une planche soigneusement façonnée à partir de Bois robuste. Elle possède un magnifique veinage et est utilisée pour les structures de luxe. Fabrication possible à : Chaîne de production II."
   },
   "Homeward": {
     "localized_name": "Nuage d'orage",
@@ -980,8 +1008,8 @@
     "description": "Une installation requise pour cuisiner. Sa taille gigantesque permet à plusieurs Pals de cuisiner ensemble. Un Pal de feu est requis pour allumer le feu."
   },
   "HunterFlagSet": {
-    "localized_name": "Ensemble de Drapeaux des Syndicats",
-    "description": "Un ensemble contenant un Drapeau du Syndicats de Rayne et une Bannière du Syndicats de Rayne. Symbole de votre victoire sur les Syndicats de Rayne."
+    "localized_name": "Ensemble de drapeaux du Syndicat de Rayne",
+    "description": "Un ensemble contenant un Drapeau du Syndicat de Rayne et une Bannière du Syndicat de Rayne. Symbole de votre victoire sur le Syndicat de Rayne."
   },
   "IceCrusher": {
     "localized_name": "Broyeur à glace",
@@ -991,13 +1019,17 @@
     "localized_name": "Statue de Frostallion",
     "description": "Une statue de Frostallion décorative."
   },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Statue de Frostallion Noct",
+    "description": "Une statue de Frostallion Noct décorative."
+  },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "Générateur",
     "description": "Permet de stocker l'électricité des Pals de type Foudre de la base pour alimenter les installations électriques."
   },
   "Infra_ElectronicCircuit": {
     "localized_name": "Circuit imprimé",
-    "description": "Des Circuit imprimé nécessaires à la fabrication d'équipement délicat. Peuvent être confectionnées dans une Chaîne de production."
+    "description": "Des Circuit imprimé nécessaires à la fabrication d'équipement délicat. Fabrication possible à : Chaîne de production."
   },
   "Infra_ItemChest_Grade_01": {
     "localized_name": "Coffre en bois",
@@ -1013,7 +1045,7 @@
   },
   "Infra_MachineParts": {
     "localized_name": "Clou",
-    "description": "Des matériaux nécessaires à la fabrication de nombreuses installations. Peuvent être confectionnés sur un établi de fortune."
+    "description": "Des pièces nécessaires à la fabrication de nombreuses installations. Production possible à : Établi de fortune."
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "Lit pour Pal en paille",
@@ -1051,6 +1083,10 @@
     "localized_name": "Katana",
     "description": "Adapté au combat rapproché. Son tranchant coupe en deux du premier coup."
   },
+  "KingWhaleStatue": {
+    "localized_name": "Statue de Panthalus",
+    "description": "Une statue de Panthalus décorative."
+  },
   "Lab": {
     "localized_name": "Centre de recherche sur le travail des Pals",
     "description": "Une installation dédiée à l'étude des différentes tâches des Pals. Faire travailler les Pals ici permet de faire progresser les recherches et d'obtenir divers effets."
@@ -1061,7 +1097,7 @@
   },
   "Lantern": {
     "localized_name": "Lanterne de taille",
-    "description": "Une lanterne à porter à la taille. Elle s’allume automatiquement à la tombée de la nuit. Le mode d’éclairage peut être réglé pour rester allumé en permanence. Une seule suffit amplement."
+    "description": "Une lanterne à porter à la taille. Elle s'allume automatiquement à la tombée de la nuit. Le mode d'éclairage peut être réglé pour rester allumé en permanence. Une seule suffit amplement."
   },
   "Lantern_High": {
     "localized_name": "Lanterne de taille améliorée",
@@ -1077,11 +1113,11 @@
   },
   "LaserBullet": {
     "localized_name": "Cartouche d'énergie",
-    "description": "Des munitions compatibles notamment avec le fusil laser. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Des munitions compatibles notamment avec le fusil laser. Fabrication possible à : Chaîne de production d'armes II."
   },
   "LaserGatlingBullet": {
     "localized_name": "Cartouche de gatling laser",
-    "description": "Des munitions compatibles notamment avec la gatling laser. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Des munitions compatibles notamment avec la gatling laser. Fabrication possible à : Chaîne de production d'armes II."
   },
   "LaserGatlingGun": {
     "localized_name": "Gatling laser",
@@ -1089,15 +1125,15 @@
   },
   "LaserMiningTool": {
     "localized_name": "Découpeur multi-plasma",
-    "description": "Coupe-plasma portatif capable de concentrer puis projeter de l’énergie plasmatique. Adapté aussi bien à l’extraction de minerai qu’à l’abattage d’arbres, il permet également de récolter des minerais spéciaux grâce à sa puissance élevée."
+    "description": "Un découpeur plasma portable capable de projeter un flux d'énergie concentré. Polyvalent, il s'avère aussi efficace pour miner que pour abattre des arbres. Sa puissance extrême permet d'extraire les minerais les plus rares de l'île."
   },
   "LauncherBullet": {
     "localized_name": "Munitions de roquette",
-    "description": "Des munitions compatibles notamment avec le Lance-fusées. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Des munitions compatibles notamment avec le Lance-fusées. Fabrication possible à : Chaîne de production d'armes II."
   },
   "Launcher_Meteor": {
-    "localized_name": "Lance-météorites",
-    "description": "Une arme stupéfiante obtenue à partir d'une météorite. Provoque une explosion dévastatrice simulant la chute d'un astre à l'impact. Fabrication possible à : Chaîne de production d’armes."
+    "localized_name": "Ensemble de lance-météorites",
+    "description": "Un ensemble contenant un Lance-météorites et des Météorites. À l'impact, le projectile explose comme une météorite. Fabrication possible à : Chaîne de production d'armes."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "Fusil d'assaut usé",
@@ -1105,7 +1141,7 @@
   },
   "MakeshiftHandgun": {
     "localized_name": "Pistolet rouillé",
-    "description": "Un pistolet artisanal obtenu à partir de camelote. Plus adapté au combat de proximité, il tire une balle à la fois. Une Établi pour armes est requise pour en fabriquer."
+    "description": "Un pistolet artisanal fabriqué avec des pièces de récupération. Idéal à courte portée, bien qu'il ne tire qu'une balle à la fois. Fabrication possible à : Établi pour armes."
   },
   "MakeshiftShotgun": {
     "localized_name": "Fusil à pompe usé",
@@ -1117,7 +1153,11 @@
   },
   "ManganeseIngot": {
     "localized_name": "Lingot de korallium",
-    "description": "Un alliage composé de minerai de korallium, de minerai de métal et de charbon. Sa grande résistance énergétique en fait un matériau idéal pour la fabrication d'armes. Raffinage possible à : Fournaise géante."
+    "description": "Un alliage de Minerai de korallium enfoui au fond de la mer. Sa grande résistance à l'énergie en fait un matériau utilisé pour fabriquer des armes. Raffinage possible à : Fournaise géante."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Carrière de korallium",
+    "description": "Une installation permettant de produire du Minerai de korallium. L'extraction de Minerai de korallium est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "ManualElectricGenerator": {
     "localized_name": "Générateur manuel",
@@ -1125,7 +1165,7 @@
   },
   "MeatCutterKnife": {
     "localized_name": "Couteau de boucher",
-    "description": "Un couteau pour découper les Pals appelés. Une fois équipé change l'instruction Caresser par Découper. Les Pals découpés sont perdus à tout jamais."
+    "description": "Un couteau permettant de dépecer les Pals invoqués. Une fois équipé, la commande « caresser » est remplacée par « dépecer ». Les Pals dépecés disparaissent définitivement."
   },
   "MedicalPalBed_04": {
     "localized_name": "Grand lit pour Pal",
@@ -1153,23 +1193,23 @@
   },
   "MiningTool": {
     "localized_name": "Wagon minier",
-    "description": "À installer sur la base pour accroître la vitesse d'extraction. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Extraction. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "MissileBullet": {
     "localized_name": "Missile",
-    "description": "Des munitions compatibles notamment avec le lance-missiles. Fabrication possible à : Chaîne de production d’armes II."
+    "description": "Des munitions compatibles notamment avec le lance-missiles. Fabrication possible à : Chaîne de production d'armes II."
   },
   "MonsterFarm": {
     "localized_name": "Exploitation",
-    "description": "Exploitation pour Pals de type mouton ou poulet. Assigner un Pal disposant d’une compétence partenaire spéciale lui permettra de produire des objets."
+    "description": "Exploitation pour Pals de type mouton ou poulet. Assigner un Pal possédant l'aptitude requise pour l'exploitation permet de produire automatiquement des objets."
   },
   "MultiElectricHatchingPalEgg": {
     "localized_name": "Grand incubateur électrique",
     "description": "Une installation pour faire éclore les œufs de Pals. Doit être alimentée en électricité, mais profite d'une température optimale et permet d'y faire éclore plusieurs œufs à la fois."
   },
   "MultiElectricHatchingPalEggWithBreed": {
-    "localized_name": "Incubateur antique",
-    "description": "Un incubateur antique utilisant les technologies les plus avancées de la civilisation antique. Automatise et accélère l'ensemble du processus, de la production des œufs jusqu'à leur éclosion, tout en augmentant les chances d'hériter de compétences rares. Son système de contrôle holographique permet d'élever des Pals sans nécessiter un vaste espace d'élevage."
+    "localized_name": "Centre d'élevage antique",
+    "description": "Une installation d'élevage utilisant les technologies les plus avancées de la civilisation antique. Elle automatise et accélère l'ensemble du processus, de la production des œufs jusqu'à leur éclosion, tout en augmentant les chances d'hériter de compétences rares. Son système de contrôle holographique permet d'élever des Pals sans nécessiter un vaste espace d'élevage."
   },
   "MultiHatchingPalEgg": {
     "localized_name": "Incubateur géant",
@@ -1177,11 +1217,11 @@
   },
   "Musket": {
     "localized_name": "Fusil à mousquet",
-    "description": "Un fusil ancien à la conception rudimentaire. Ses tirs sont dévastateurs, mais le recharger est particulièrement long. Fabrication possible à : Établi pour armes."
+    "description": "Un fusil ancien à la conception rudimentaire. Ses tirs sont dévastateurs, mais le rechargement est particulièrement long. Fabrication possible à : Établi pour armes."
   },
   "NinjaFlagSet": {
-    "localized_name": "Ensemble de Drapeaux des Fleurs Lunaires",
-    "description": "Un ensemble contenant un Drapeau du Clan des Fleurs Lunaires et une Bannière du Clan des Fleurs Lunaires. Symbole de votre victoire sur le Clan des Fleurs Lunaires."
+    "localized_name": "Ensemble de drapeaux du Clan des Fleurs lunaires",
+    "description": "Un ensemble contenant un Drapeau du Clan des Fleurs lunaires et une Bannière du Clan des Fleurs lunaires. Symbole de votre victoire sur le Clan des Fleurs lunaires."
   },
   "OctaviaSet01": {
     "localized_name": "Ensemble Collaboration ULTRAKILL 1",
@@ -1201,7 +1241,7 @@
   },
   "OlympicCauldron": {
     "localized_name": "Brasero",
-    "description": "À installer sur la base pour accroître la vitesse d'allumage. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Allumage de feu. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "OperatingTable": {
     "localized_name": "Table d'opération pour Pals",
@@ -1213,11 +1253,11 @@
   },
   "OverheatRifleBullet": {
     "localized_name": "Balles de fusil à surchauffe",
-    "description": "Des munitions compatibles notamment avec le fusil à surchauffe. Fabrication possible à : Chaîne de production d’armes avancée."
+    "description": "Des munitions compatibles notamment avec le fusil à surchauffe. Fabrication possible à : Chaîne de production d'armes avancée."
   },
   "PALBOX": {
-    "localized_name": "Boîte à Pal",
-    "description": "Une installation pour déposer les Pals capturés. Les Pals à l'intérieur des boîtes récupèrent progressivement leurs PV. La base est définie par un rayon autour de cette installation."
+    "localized_name": "Boîte à Pals",
+    "description": "Une installation pour stocker les Pals capturés. Les Pals à l'intérieur récupèrent progressivement leurs PV. La base est définie par un rayon autour de cette installation."
   },
   "PalBooth": {
     "localized_name": "Marché aux puces (Pals)",
@@ -1245,7 +1285,7 @@
   },
   "PalMedicineBox": {
     "localized_name": "Étagère à remèdes",
-    "description": "Une étagère qui contient des médicaments pour Pal. Les Pals s'en servent pour se soigner quand ils sont malades. Attention à ne pas tomber à court de médicaments."
+    "description": "Une étagère qui contient des médicaments pour les Pals. Les Pals s'en servent pour se soigner quand ils sont malades. Attention à ne pas tomber à court de médicaments."
   },
   "PalRevive": {
     "localized_name": "Potion de résurrection",
@@ -1253,31 +1293,35 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "Sphère Astrale",
-    "description": "Sphère permettant de capturer des Pals. Modèle de haut niveau ayant permis à la civilisation antique d’établir durablement sa coexistence avec les Pals."
+    "description": "Sphère permettant de capturer des Pals. Développée par une civilisation antique, elle a grandement contribué à la coexistence entre les humains et les Pals. Fabrication possible à : Établi antique. Permet également de construire une sphère décorative."
   },
   "PalSphere_Ancient_2": {
     "localized_name": "Sphère Antique",
-    "description": "Sphère permettant de capturer des Pals. Imprégnée de la puissance de l’Arbre-monde, cette sphère ultime incarne l’aboutissement absolu des technologies de la civilisation antique."
+    "description": "Sphère permettant de capturer des Pals. Imprégnée de la puissance de l'Arbre-Monde, cette sphère ultime représente l'aboutissement des technologies antiques. Fabrication possible à : Établi antique. Permet également de construire une sphère décorative."
   },
   "PalSphere_Exotic": {
     "localized_name": "Sphère Exotique",
-    "description": "Sphère permettant de capturer des Pals. Dotée de performances prodigieuses, elle permet de capturer même les Pals les plus exceptionnels."
+    "description": "Sphère permettant de capturer des Pals. Ses performances exceptionnelles permettent même de capturer des Pals hors normes. Fabrication possible à : Chaîne de production de sphères avancée. Permet également de construire une sphère décorative."
   },
   "Plastic": {
     "localized_name": "Plastacier",
-    "description": "Un matériau utilisé pour fabriquer des armes et des armures en plastacier. Obtenu en traitant le pétrole brut et différents métaux dans une fournaise électrique."
+    "description": "Un matériau spécial obtenu en transformant du Pétrole brut et du métal. Production possible à : Fournaise électrique."
   },
   "PoliceFlagSet": {
-    "localized_name": "Ensemble de Drapeaux de la Milice",
-    "description": "Un ensemble contenant un Drapeau de la Milice Populaire et une Bannière de la Milice Populaire. Symbole de votre victoire sur la Milice Populaire."
+    "localized_name": "Ensemble de drapeaux de la Milice populaire",
+    "description": "Un ensemble contenant un Drapeau de la Milice populaire et une Bannière de la Milice populaire. Symbole de votre victoire sur la Milice populaire."
   },
   "Polymer": {
     "localized_name": "Polymère",
     "description": "Du polymère obtenu à partir d'huile. Nécessaire notamment à la fabrication des armes à feu. Fabrication possible à : Chaîne de production."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Statue de Neptilius",
+    "description": "Une statue de Neptilius décorative."
+  },
   "Potion_Extreme": {
     "localized_name": "Potion suprême",
-    "description": "Un remède qui soigne les blessures sur la durée. D’une qualité exceptionnelle, il restaure rapidement les PV."
+    "description": "Un remède qui soigne les blessures sur la durée. D'une qualité exceptionnelle, il restaure rapidement les PV."
   },
   "Processed_Wood": {
     "localized_name": "Planche de bois",
@@ -1289,15 +1333,15 @@
   },
   "Product_Axe_Grade_02": {
     "localized_name": "Hache en métal",
-    "description": "Une hache en métal pouvant couper jusqu'aux bois les plus durs. Efficace pour abattre les arbres robustes poussant dans les zones reculées du continent. Fabrication possible à : Établi de qualité."
+    "description": "Une hache en métal adaptée à l'abattage des bois les plus durs. Efficace pour abattre les arbres robustes poussant dans les zones reculées du continent. Fabrication possible à : Établi de qualité."
   },
   "Product_Axe_Grade_03": {
     "localized_name": "Hache en métal raffiné",
     "description": "Une hache permettant de récolter le Bois robuste issu des arbres qui poussent dans les régions hostiles telles que les volcans ou encore les déserts. Fabrication possible à : Chaîne de production."
   },
   "Product_CoalPit": {
-    "localized_name": "Mine de charbon",
-    "description": "Une installation pour produire du Charbon. Une bonne force physique est nécessaire pour extraire le Charbon. Laisse faire les Pals doué dans l'extraction."
+    "localized_name": "Carrière de charbon",
+    "description": "Une installation permettant de produire du Charbon. L'extraction de Charbon est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Product_Cooking_Grade_01": {
     "localized_name": "Feu de camp",
@@ -1313,11 +1357,11 @@
   },
   "Product_CopperPit": {
     "localized_name": "Carrière de cuivre",
-    "description": "Une installation pour produire du Minerai de métal. Son extraction est encore plus éprouvante et demande une grande force physique pour extraire le Minerai de métal. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire du Minerai de métal. L'extraction de Minerai de métal est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Product_CopperPit_2": {
     "localized_name": "Carrière de cuivre II",
-    "description": "Une installation pour produire du Minerai de métal. Son extraction est encore plus éprouvante et demande une grande force physique pour extraire le Minerai de métal. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire du Minerai de métal en grande quantité. L'extraction de Minerai de métal est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Product_Factory_Hard_Grade_01": {
     "localized_name": "Établi de qualité",
@@ -1393,7 +1437,7 @@
   },
   "Product_QuartzPit": {
     "localized_name": "Carrière de quartz pur",
-    "description": "Une installation pour produire du Quartz pur. Il faut une bonne condition physique pour extraire le Quartz pur. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire du Quartz pur. L'extraction de Quartz pur est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Product_StationDeforest": {
     "localized_name": "Scierie",
@@ -1408,19 +1452,19 @@
     "description": "Permet de produire de la pierre dans la base. Un Pal avec la capacité Extraction est requis pour l'exploiter."
   },
   "Product_SulfurPit": {
-    "localized_name": "Mine de soufre",
-    "description": "Une installation pour produire du Soufre. Une bonne force physique est nécessaire pour extraire le Soufre. Laisse faire les Pals doué dans l'extraction."
+    "localized_name": "Carrière de soufre",
+    "description": "Une installation permettant de produire du Soufre. L'extraction de Soufre est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Product_WeaponFactory_Dirty_Grade_01": {
     "localized_name": "Établi pour armes",
     "description": "Une installation qui permet de fabriquer des armes simples. Un Pal avec la capacité Artisanat est requis pour l'utiliser."
   },
   "Product_WeaponFactory_Dirty_Grade_02": {
-    "localized_name": "Chaîne de production d’armes",
+    "localized_name": "Chaîne de production d'armes",
     "description": "A besoin d'électricité pour fonctionner et produire des armes et des munitions plus rapidement. Un Pal avec la capacité Artisanat est requis pour l'exploiter."
   },
   "Product_WeaponFactory_Dirty_Grade_03": {
-    "localized_name": "Chaîne de production d’armes II",
+    "localized_name": "Chaîne de production d'armes II",
     "description": "A besoin d'électricité pour fonctionner et produire des armes et des munitions encore plus rapidement. Un Pal avec la capacité Artisanat est requis pour l'exploiter."
   },
   "Product_WorkBench_SkillUnlock": {
@@ -1441,7 +1485,7 @@
   },
   "RifleBullet": {
     "localized_name": "Balles de fusil",
-    "description": "Des munitions compatibles notamment avec le fusil. Fabrication possible à : Établi pour armes."
+    "description": "Des munitions compatibles notamment avec le fusil à un coup. Fabrication possible à : Établi pour armes."
   },
   "RoughBullet": {
     "localized_name": "Munitions bas de gamme",
@@ -1479,6 +1523,10 @@
     "localized_name": "Structures de Style Futuriste",
     "description": "Un assortiment pour construire une base de style futuriste. Permet de fabriquer tout le nécessaire à la construction d'une maison (fondations, murs, toit, escaliers, etc.)."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Statue de Paladius",
+    "description": "Une statue de Paladius décorative."
+  },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "Aimant de pêche puissant",
     "description": "Un aimant puissant pour remonter des prises plus lourdes. Sa force magnétique peut extraire les ressources et autres biens oubliés au fond de l'océan."
@@ -1488,8 +1536,8 @@
     "description": "Un dispositif qui génère une onde α pour détendre les Pals. Ralentit la diminution des points MEN des Pals de la base. En installer plusieurs n'augmente pas l'effet."
   },
   "ScientistFlagSet": {
-    "localized_name": "Ensemble de Drapeaux de l'Unité de Recherche",
-    "description": "Un ensemble contenant un Drapeau de l’Unité de Recherche Génétique et une Bannière de l’Unité de Recherche Génétique. Symbole de votre victoire sur l’Unité de Recherche Génétique."
+    "localized_name": "Ensemble de drapeaux de l'Unité de recherche génétique",
+    "description": "Un ensemble contenant un Drapeau de l'Unité de recherche génétique et une Bannière de l'Unité de recherche génétique. Symbole de votre victoire sur l'Unité de recherche génétique."
   },
   "Shield_01": {
     "localized_name": "Bouclier normal",
@@ -1497,19 +1545,19 @@
   },
   "Shield_02": {
     "localized_name": "Méga bouclier",
-    "description": "Un étrange bouclier issu de la technologie paldium. L'amélioration du prototype a renforcé sa défense. Un Établi de qualité est requise pour en fabriquer."
+    "description": "Un étrange bouclier obtenu grâce à la technologie du paldium. L'amélioration du prototype a amélioré sa défense. Fabrication possible à : Établi de qualité"
   },
   "Shield_03": {
     "localized_name": "Giga bouclier",
-    "description": "Un étrange bouclier issu de la technologie du paldium. L'amélioration du prototype a encore renforcé ses propriétés. Une Chaîne de production est requise pour en fabriquer."
+    "description": "Un étrange bouclier obtenu grâce à la technologie du paldium. Des améliorations viennent accroître son efficacité. Fabrication possible à : Chaîne de production"
   },
   "Shield_04": {
     "localized_name": "Hyper bouclier",
-    "description": "Un étrange bouclier issu de la technologie du paldium. Des expériences répétées ont permis de révéler toutes ses qualités. Une Chaîne de production II est requise pour en fabriquer."
+    "description": "Un étrange bouclier obtenu grâce à la technologie du paldium. Des expériences répétées ont permis de révéler toutes ses qualités. Fabrication possible à : Chaîne de production II"
   },
   "Shield_05": {
     "localized_name": "Ultra bouclier",
-    "description": "Un étrange bouclier issu de la technologie du paldium. Des expériences supplémentaires ont permis d'en faire la pièce parfaite. Une Chaîne de production II est requise pour en fabriquer."
+    "description": "Un étrange bouclier issu de la technologie du paldium. Des expériences supplémentaires ont permis d'en faire la pièce parfaite. Fabrication possible à : Chaîne de production II"
   },
   "Shield_07": {
     "localized_name": "Bouclier antique",
@@ -1525,11 +1573,11 @@
   },
   "Signboard": {
     "localized_name": "Pancarte",
-    "description": "Permet d'écrire dessus."
+    "description": "Un panneau sur lequel on peut écrire."
   },
   "Silo": {
     "localized_name": "Silo",
-    "description": "À installer sur la base pour accroître la vitesse de semis. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Semence. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "SkillUnlock_Alpaca": {
     "localized_name": "Selle pour Melpaca",
@@ -1541,7 +1589,7 @@
   },
   "SkillUnlock_AmaterasuWolf_Dark": {
     "localized_name": "Selle pour Kitsun Noct",
-    "description": "La posséder permet de monter Kitsun Noct."
+    "description": "Permet de fabriquer la selle de Kitsun Noct."
   },
   "SkillUnlock_BadCatgirl": {
     "localized_name": "Fusil à pompe de Nyafia",
@@ -1565,27 +1613,27 @@
   },
   "SkillUnlock_BlackMetalDragon": {
     "localized_name": "Selle pour Astegon",
-    "description": "Permet de fabriquer la selle de Astegon."
+    "description": "Permet de fabriquer la selle d'Astegon."
   },
   "SkillUnlock_BlackPuppy": {
     "localized_name": "Harnais pour Smokie",
-    "description": "Un harnais pour Smokie. Son odorat très développé détecte le Chromite à proximité avec l'utilisation d'une compétence partenaire."
+    "description": "Un harnais pour Smokie. Activez sa compétence de partenaire pour détecter l'emplacement de Chromite à proximité."
   },
   "SkillUnlock_BlueDragon": {
     "localized_name": "Selle pour Azurobe",
-    "description": "Permet de fabriquer la selle de Azurobe."
+    "description": "Permet de fabriquer la selle d'Azurobe."
   },
   "SkillUnlock_BlueDragon_Ice": {
     "localized_name": "Selle pour Azurobe Cryst",
-    "description": "Permet de fabriquer la selle de Azurobe Cryst."
+    "description": "Permet de fabriquer la selle d'Azurobe Cryst."
   },
   "SkillUnlock_BlueSkyDragon": {
     "localized_name": "Selle pour Shaolong",
-    "description": "Permet de monter Shaolong."
+    "description": "Permet de fabriquer la selle de Shaolong."
   },
   "SkillUnlock_BlueThunderHorse": {
     "localized_name": "Selle pour Azurmane",
-    "description": "La posséder permet de monter Azurmane."
+    "description": "Permet de fabriquer la selle d'Azurmane."
   },
   "SkillUnlock_Boar": {
     "localized_name": "Selle pour Rushoar",
@@ -1601,27 +1649,27 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Selle pour Tetroise",
-    "description": "Permet de monter Tetroise ."
+    "description": "Permet de fabriquer la selle de Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Selle pour Tetroise Primo",
-    "description": "Permet de monter Tetroise Primo."
+    "description": "Permet de fabriquer la selle de Tetroise Primo."
   },
   "SkillUnlock_DarkMechaDragon": {
     "localized_name": "Selle pour Xenolord",
-    "description": "La posséder permet de monter Xenolord."
+    "description": "Permet de fabriquer la selle de Xenolord."
   },
   "SkillUnlock_Deer": {
     "localized_name": "Selle pour Eikthyrdeer",
-    "description": "Permet de fabriquer la selle de Eikthyrdeer."
+    "description": "Permet de fabriquer la selle d'Eikthyrdeer."
   },
   "SkillUnlock_Deer_Ground": {
     "localized_name": "Selle pour Eikthyrdeer Terra",
-    "description": "Permet de fabriquer la selle de Eikthyrdeer Terra."
+    "description": "Permet de fabriquer la selle d'Eikthyrdeer Terra."
   },
   "SkillUnlock_DomeArmorDragon": {
     "localized_name": "Selle pour Aegidron",
-    "description": "Permet de monter Aegidron."
+    "description": "Permet de fabriquer la selle d'Aegidron."
   },
   "SkillUnlock_ElecPanda": {
     "localized_name": "Minigun pour Grizzbolt",
@@ -1629,11 +1677,11 @@
   },
   "SkillUnlock_FairyDragon": {
     "localized_name": "Selle pour Elphidran",
-    "description": "Permet de fabriquer la selle de Elphidran."
+    "description": "Permet de fabriquer la selle d'Elphidran."
   },
   "SkillUnlock_FairyDragon_Water": {
     "localized_name": "Selle pour Elphidran Aqua",
-    "description": "Permet de fabriquer la selle de Elphidran Aqua."
+    "description": "Permet de fabriquer la selle d'Elphidran Aqua."
   },
   "SkillUnlock_FeatherOstrich": {
     "localized_name": "Selle pour Dazemu",
@@ -1645,7 +1693,7 @@
   },
   "SkillUnlock_FengyunDeeper_Electric": {
     "localized_name": "Selle pour Fenglope Lux",
-    "description": "La posséder permet de monter Fenglope Lux."
+    "description": "Permet de fabriquer la selle de Fenglope Lux."
   },
   "SkillUnlock_FireKirin": {
     "localized_name": "Selle pour Pyrin",
@@ -1657,7 +1705,7 @@
   },
   "SkillUnlock_FlameBuffalo": {
     "localized_name": "Selle pour Arsox",
-    "description": "Permet de fabriquer la selle de Arsox."
+    "description": "Permet de fabriquer la selle d'Arsox."
   },
   "SkillUnlock_FlowerDinosaur": {
     "localized_name": "Selle pour Dinossom",
@@ -1685,11 +1733,11 @@
   },
   "SkillUnlock_GhostDragon": {
     "localized_name": "Selle pour Eidrolon",
-    "description": "Permet de monter Eidrolon."
+    "description": "Permet de fabriquer la selle d'Eidrolon."
   },
   "SkillUnlock_GhostDragon_Fire": {
     "localized_name": "Selle pour Eidrolon Ignis",
-    "description": "Permet de monter Eidrolon Ignis."
+    "description": "Permet de fabriquer la selle d'Eidrolon Ignis."
   },
   "SkillUnlock_GoldenHorse": {
     "localized_name": "Selle pour Gildane",
@@ -1697,11 +1745,11 @@
   },
   "SkillUnlock_GrassGolem": {
     "localized_name": "Selle pour Dualith",
-    "description": "Permet de tirer un puissant laser de type plante en montant Dualith."
+    "description": "Permet de fabriquer la selle de Dualith. Permet de tirer un puissant laser de type Herbe une fois monté."
   },
   "SkillUnlock_GrassGolem_Dark": {
     "localized_name": "Selle pour Dualith Noct",
-    "description": "Permet de tirer un puissant laser de type ténèbres en montant Dualith Noct."
+    "description": "Permet de fabriquer la selle de Dualith Noct. Permet de tirer un puissant laser de type Ténèbres une fois monté."
   },
   "SkillUnlock_GrassMammoth": {
     "localized_name": "Selle pour Mammorest",
@@ -1741,7 +1789,7 @@
   },
   "SkillUnlock_Horus_Water": {
     "localized_name": "Selle pour Faleris Aqua",
-    "description": "La posséder permet de monter Faleris Aqua."
+    "description": "Permet de fabriquer la selle de Faleris Aqua."
   },
   "SkillUnlock_IceDeer": {
     "localized_name": "Selle pour Reindrix",
@@ -1769,7 +1817,7 @@
   },
   "SkillUnlock_IceSeal_Ground": {
     "localized_name": "Selle pour Polapup Terra",
-    "description": "Permet de monter Polapup Terra."
+    "description": "Permet de fabriquer la selle de Polapup Terra."
   },
   "SkillUnlock_JetDragon": {
     "localized_name": "Lance-missiles pour Jetragon",
@@ -1793,19 +1841,19 @@
   },
   "SkillUnlock_KingSunfish": {
     "localized_name": "Selle pour Solmora",
-    "description": "Permet de monter Solmora."
+    "description": "Permet de fabriquer la selle de Solmora."
   },
   "SkillUnlock_KingSunfish_Thunder": {
     "localized_name": "Selle pour Solmora Lux",
-    "description": "Permet de monter Solmora Lux."
+    "description": "Permet de fabriquer la selle de Solmora Lux."
   },
   "SkillUnlock_Kirin": {
     "localized_name": "Selle pour Univolt",
-    "description": "Permet de fabriquer la selle de Univolt."
+    "description": "Permet de fabriquer la selle d'Univolt."
   },
   "SkillUnlock_Kirin_Ice": {
     "localized_name": "Selle pour Univolt Cryst",
-    "description": "Permet de monter Univolt Cryst."
+    "description": "Permet de fabriquer la selle d'Univolt Cryst."
   },
   "SkillUnlock_Kitsunebi": {
     "localized_name": "Harnais pour Foxparks",
@@ -1829,7 +1877,7 @@
   },
   "SkillUnlock_LotusDragon": {
     "localized_name": "Selle pour Ophydia",
-    "description": "Permet de monter Ophydia."
+    "description": "Permet de fabriquer la selle d'Ophydia."
   },
   "SkillUnlock_Manticore": {
     "localized_name": "Selle pour Blazehowl",
@@ -1869,11 +1917,11 @@
   },
   "SkillUnlock_NightBlueHorse": {
     "localized_name": "Selle pour Starryon",
-    "description": "La posséder permet de monter Starryon."
+    "description": "Permet de fabriquer la selle de Starryon."
   },
   "SkillUnlock_NightBlueHorse_Neutral": {
     "localized_name": "Selle pour Starryon Primo",
-    "description": "Permet de monter Starryon Primo."
+    "description": "Permet de fabriquer la selle de Starryon Primo."
   },
   "SkillUnlock_Penguin": {
     "localized_name": "Lance-Roquettes pour Pengullet",
@@ -1893,7 +1941,7 @@
   },
   "SkillUnlock_PurpleSpider": {
     "localized_name": "Selle pour Tarantriss",
-    "description": "La posséder permet de monter Tarantriss."
+    "description": "Permet de fabriquer la selle de Tarantriss."
   },
   "SkillUnlock_RedArmorBird": {
     "localized_name": "Selle pour Ragnahawk",
@@ -1929,11 +1977,11 @@
   },
   "SkillUnlock_SnowTigerBeastman": {
     "localized_name": "Marteau de Bastigor",
-    "description": "La posséder permet de monter Bastigor."
+    "description": "Permet de fabriquer la selle de Bastigor."
   },
   "SkillUnlock_SumoDog": {
     "localized_name": "Selle pour Bulldosu",
-    "description": "Permet de monter Bulldosu."
+    "description": "Permet de fabriquer la selle de Bulldosu."
   },
   "SkillUnlock_Suzaku": {
     "localized_name": "Selle pour Suzaku",
@@ -1945,7 +1993,7 @@
   },
   "SkillUnlock_ThiefBird": {
     "localized_name": "Selle pour Roujay",
-    "description": "Permet de monter Roujay."
+    "description": "Permet de fabriquer la selle de Roujay."
   },
   "SkillUnlock_ThunderBird": {
     "localized_name": "Selle pour Beakon",
@@ -1953,7 +2001,7 @@
   },
   "SkillUnlock_ThunderBird_Ice": {
     "localized_name": "Selle pour Beakon Cryst",
-    "description": "Permet de monter Beakon Cryst."
+    "description": "Permet de fabriquer la selle de Beakon Cryst."
   },
   "SkillUnlock_ThunderDog": {
     "localized_name": "Selle pour Rayhound",
@@ -1961,11 +2009,11 @@
   },
   "SkillUnlock_ThunderFluffyBird": {
     "localized_name": "Selle pour Dynamoff",
-    "description": "Permet de monter Dynamoff."
+    "description": "Permet de fabriquer la selle de Dynamoff."
   },
   "SkillUnlock_Thunderdog_Ice": {
     "localized_name": "Selle pour Rayhound Cryst",
-    "description": "Permet de monter Thunderdog_Ice."
+    "description": "Permet de fabriquer la selle de Thunderdog_Ice."
   },
   "SkillUnlock_TropicalOstrich": {
     "localized_name": "Selle pour Palumba",
@@ -1989,11 +2037,11 @@
   },
   "SkillUnlock_VolcanoDragon": {
     "localized_name": "Selle pour Moldron",
-    "description": "Permet de monter Moldron."
+    "description": "Permet de fabriquer la selle de Moldron."
   },
   "SkillUnlock_VolcanoDragon_Ice": {
     "localized_name": "Selle pour Moldron Cryst",
-    "description": "Permet de monter Moldron Cryst."
+    "description": "Permet de fabriquer la selle de Moldron Cryst."
   },
   "SkillUnlock_WeaselDragon": {
     "localized_name": "Selle pour Chillet",
@@ -2005,19 +2053,19 @@
   },
   "SkillUnlock_WhiteAlienDragon": {
     "localized_name": "Selle pour Xenogard",
-    "description": "La posséder permet de monter Xenogard."
+    "description": "Permet de fabriquer la selle de Xenogard."
   },
   "SkillUnlock_WhiteDeer": {
     "localized_name": "Selle pour Celesdir",
-    "description": "La posséder permet de monter Celesdir."
+    "description": "Permet de fabriquer la selle de Celesdir."
   },
   "SkillUnlock_WhiteDeer_Dark": {
     "localized_name": "Selle pour Celesdir Noct",
-    "description": "Permet de monter Celesdir Noct."
+    "description": "Permet de fabriquer la selle de Celesdir Noct."
   },
   "SkillUnlock_WhiteShieldDragon": {
     "localized_name": "Selle pour Silvegis",
-    "description": "La posséder permet de monter Silvegis."
+    "description": "Permet de fabriquer la selle de Silvegis."
   },
   "SkillUnlock_Yeti": {
     "localized_name": "Selle pour Wumpo",
@@ -2032,44 +2080,44 @@
     "description": "Une installation pour modifier l'apparence. Sert à donner une apparence spéciale aux Pals. Permet notamment d'utiliser les apparences obtenues en dehors du jeu."
   },
   "SkyAssaultRifle": {
-    "localized_name": "Fusil d’assaut astral",
-    "description": "Fusil d’assaut fabriqué à partir de lingots de soralite. Conservant toute sa polyvalence, il a été renforcé pour utiliser des munitions encore plus puissantes."
+    "localized_name": "Fusil d'assaut astral",
+    "description": "Un fusil d'assaut fabriqué à partir de lingots de soralite. Polyvalent, il a été amélioré pour permettre l'utilisation de munitions à la puissance accrue."
   },
   "SkyAssaultRifleBullet": {
-    "localized_name": "Cartouches de fusil d’assaut astral",
-    "description": "Des munitions compatibles avec le Fusil d’assaut astral. Fabrication possible à : Établi antique."
+    "localized_name": "Cartouches de fusil d'assaut astral",
+    "description": "Des munitions compatibles avec le Fusil d'assaut astral. Fabrication possible à : Établi antique."
   },
   "SkyBeamSword": {
     "localized_name": "Épée laser",
-    "description": "Épée rayonnante fabriquée à partir de lingots de soralite. Cette arme de mêlée tranche instantanément sa cible grâce à sa lame énergétique à très haute puissance."
+    "description": "Une arme de courte portée fabriquée à partir de lingots de soralite. Elle tranche instantanément ses cibles grâce à une lame d'énergie."
   },
   "SkyBow": {
     "localized_name": "Arc astral",
-    "description": "Arc forgé à partir de lingots de soralite. Sa vitesse de tir et sa puissance de pénétration ont été considérablement améliorées, permettant des tirs de précision à longue distance."
+    "description": "Un arc fabriqué à partir de lingots de soralite. Sa vitesse initiale et sa capacité de pénétration ont été améliorées, permettant des tirs précis à très longue distance."
   },
   "SkyBowArrow": {
-    "localized_name": "Flèches d’arc astral",
-    "description": "Une flèche renforcée destinée à l’Arc astral. Fabrication possible à : Établi antique."
+    "localized_name": "Flèches d'arc astral",
+    "description": "Une flèche renforcée destinée à l'Arc astral. Fabrication possible à : Établi antique."
   },
   "SkyGrenadeLauncher": {
     "localized_name": "Lance-grenades astral",
-    "description": "Lance-grenades fabriqué à partir de lingots de soralite. Sa trajectoire stabilisée permet des bombardements précis à longue distance."
+    "description": "Un lance-grenades fabriqué à partir de lingots de soralite. Sa trajectoire a été stabilisée, le rendant capable de tirer des explosifs avec une grande précision à longue distance."
   },
   "SkyGrenadeLauncherBullet": {
     "localized_name": "Munitions de lance-grenades astral",
     "description": "Des munitions compatibles avec le Lance-grenades astral. Fabrication possible à : Établi antique."
   },
   "SkyIslandFlagSet": {
-    "localized_name": "Ensemble de drapeaux de l'Alliance Azurée",
-    "description": "Un ensemble contenant un Drapeau de l'Alliance Azurée et une Bannière de l'Alliance Azurée. Symbole de votre victoire sur l'Alliance Azurée."
+    "localized_name": "Ensemble de drapeaux de l'Alliance azurée",
+    "description": "Un ensemble contenant un Drapeau de l'Alliance azurée et une Bannière de l'Alliance azurée. Symbole de votre victoire sur l'Alliance azurée."
   },
   "SkyIslandOrePit": {
     "localized_name": "Carrière de soralite",
-    "description": "Une installation pour produire du Soralite. Une bonne force physique est nécessaire pour extraire le Soralite. Laisse faire les Pals doués dans l'extraction."
+    "description": "Une installation permettant de produire du Soralite. L'extraction de Soralite est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "SkyShotgun": {
     "localized_name": "Fusil à pompe astral",
-    "description": "Fusil à pompe fabriqué à partir de lingots de soralite. Dévastateur à courte portée, il bénéficie également d’un chargeur spécial améliorant son endurance au combat."
+    "description": "Un fusil à pompe fabriqué à partir de lingots de soralite. Doté d'une puissance de feu dévastatrice à bout portant, son chargeur à la forme singulière lui assure également une meilleure endurance en combat."
   },
   "SkyShotgunBullet": {
     "localized_name": "Cartouches de fusil à pompe astral",
@@ -2077,7 +2125,7 @@
   },
   "SkySubmachineGun": {
     "localized_name": "Pistolet-mitrailleur astral",
-    "description": "Pistolet-mitrailleur fabriqué à partir de lingots de soralite. Son chargeur et ses munitions améliorés renforcent considérablement sa capacité de suppression."
+    "description": "Un pistolet-mitrailleur fabriqué à partir de lingots de soralite. Son chargeur et ses munitions améliorés le rendent encore plus redoutable."
   },
   "SkySubmachineGunBullet": {
     "localized_name": "Balles de pistolet-mitrailleur astral",
@@ -2085,11 +2133,11 @@
   },
   "SkyislandIngot": {
     "localized_name": "Lingot de soralite",
-    "description": "Métal d'une civilisation antique, raffiné à partir de minerai issu des Terres Astrales. Ce matériau de fabrication rare sert de base aux équipements de haut niveau et aux structures d'envergure. Raffinage possible à : Four antique."
+    "description": "Métal d'une civilisation antique, raffiné à partir de minerai issu des Terres astrales. Ce matériau de fabrication rare sert de base aux équipements de haut niveau et aux structures d'envergure. Raffinage possible à : Four antique."
   },
   "Snowman": {
     "localized_name": "Bonhomme de neige",
-    "description": "À installer sur la base pour accroître la vitesse de refroidissement. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Réfrigération. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Spa": {
     "localized_name": "Source chaude",
@@ -2113,7 +2161,7 @@
   },
   "Spear_3": {
     "localized_name": "Lance en métal raffiné",
-    "description": "Une lance adaptée au combat rapproché. Sa conception en métal noble accroît son attaque. Fabrication possible à : Chaîne de production."
+    "description": "Une lance adaptée au combat rapproché. Sa conception en métal raffiné accroît son attaque. Fabrication possible à : Chaîne de production."
   },
   "Spear_ForestBoss": {
     "localized_name": "Lance de Lily",
@@ -2121,7 +2169,7 @@
   },
   "Spear_ForestBoss2": {
     "localized_name": "Lance de Lily améliorée",
-    "description": "Une version améliorée de la lance autrefois prisée par Lily. Parfaite pour transpercer quiconque maltraite Pals."
+    "description": "Une version améliorée de la lance préférée de Lily. Son courroux s'abattra sur quiconque maltraite les Pals."
   },
   "Special_ElectricHatchingPalEgg": {
     "localized_name": "Incubateur électrique",
@@ -2132,40 +2180,40 @@
     "description": "Il suffit d'y installer un œuf de Pal pour le faire éclore."
   },
   "Special_PalRankUp": {
-    "localized_name": "Capsule d’essence de Pal",
-    "description": "Permet de synthétiser plusieurs Pals du même type pour renforcer celui dont le rang a augmenté."
+    "localized_name": "Capsule d'essence de Pal",
+    "description": "Permet de condenser plusieurs Pals d'un même type et de les fusionner pour obtenir un individu de rang supérieur."
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "Sphère de Pal",
-    "description": "Sphère permettant de capturer des Pals. Produite en masse, elle n’est efficace que contre les Pals de faible niveau."
+    "description": "Permet de fabriquer une sphère capable de capturer des Pals. Produite en masse, elle n'est efficace que contre les Pals de faible niveau. Permet également de construire une sphère décorative."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "Méga Sphère",
-    "description": "La lancer permet de capturer des Pals. Ses performances améliorées permettent de capturer une plus grande variété de Pals. Fabrication possible à : Établi pour sphères."
+    "description": "Sphère permettant de capturer des Pals. Ses performances améliorées permettent de capturer une plus grande variété de Pals. Fabrication possible à : Établi pour sphères. Permet également de construire une sphère décorative."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "Giga Sphère",
-    "description": "La lancer permet de capturer des Pals. Permet de capturer des Pals d'une puissance modérée. Fabrication possible à : Établi pour sphères."
+    "description": "Sphère permettant de capturer des Pals. Elle permet de capturer des Pals d'une puissance modérée. Fabrication possible à : Établi pour sphères. Permet également de construire une sphère décorative."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "Hyper Sphère",
-    "description": "La lancer permet de capturer des Pals. Permet de capturer des Pals plus puissants. Fabrication possible à : Chaîne de production de sphères."
+    "description": "Sphère permettant de capturer des Pals. Elle permet de capturer des Pals plus puissants. Fabrication possible à : Chaîne de production de sphères. Permet également de construire une sphère décorative."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "Ultra Sphère",
-    "description": "La lancer permet de capturer des Pals. Ses excellentes performances laissent peu de chances d'évasion. Fabrication possible à : Chaîne de production de sphères II."
+    "description": "Sphère permettant de capturer des Pals. Ses excellentes performances laissent peu de chances d'évasion. Fabrication possible à : Chaîne de production de sphères II. Permet également de construire une sphère décorative."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "Sphère Légendaire",
-    "description": "La lancer permet de capturer des Pals. Son efficacité redoutable empêche la quasi totalité des Pals de s'en échapper. Fabrication possible à : Chaîne de production de sphères II."
+    "description": "Sphère permettant de capturer des Pals. D'une efficacité remarquable, presque aucun Pal ne peut lui échapper. Fabrication possible à : Chaîne de production de sphères II. Permet également de construire une sphère décorative."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "Sphère Ultime",
-    "description": "La lancer permet de capturer des Pals. Ses performances exceptionnelles permettent de capturer la très grande majorité des Pals. Fabrication possible à : Chaîne de production de sphères II."
+    "description": "Sphère permettant de capturer des Pals. Ses performances exceptionnelles permettent de capturer la très grande majorité des Pals. Fabrication possible à : Chaîne de production de sphères II. Permet également de construire une sphère décorative."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "Établi pour sphères",
-    "description": "Un établi pour sphères permettant de capturer des Pals. Un Pal avec la capacité Artisanat est requis pour l'exploiter."
+    "description": "Un établi à sphères permettant de capturer des Pals. Un Pal avec la capacité Artisanat est requis pour l'exploiter."
   },
   "Special_SphereFactory_Black_Grade_02": {
     "localized_name": "Chaîne de production de sphères",
@@ -2205,7 +2253,7 @@
   },
   "StainlessSteel": {
     "localized_name": "Hexolite",
-    "description": "Un alliage composé de chromite, de minerai de métal et de hexoquartz. Il sert de matériau pour des équipements et constructions avancés. Raffinage possible à : Fournaise géante."
+    "description": "Un alliage de Chromite et de Hexoquartz. Il sert de matériau pour des équipements et constructions avancés. Raffinage possible à : Fournaise géante."
   },
   "Stone_Gate": {
     "localized_name": "Portail en pierre",
@@ -2217,15 +2265,15 @@
   },
   "Stump": {
     "localized_name": "Souche et hache",
-    "description": "À installer sur la base pour accroître la vitesse d'abattage. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Abattage. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Supplement": {
     "localized_name": "Tonique nutritif",
-    "description": "Un concentré de nutriments savoureux qui inhibe la sensation de faim pendant une durée limitée. Idéal pour ne pas s'encombrer lors de longues expéditions."
+    "description": "Un Tonique nutritif qui empêche d'avoir faim pendant un certain temps. Une boisson riche en nutriments qui prévient la faim pendant l'aventure."
   },
   "TableCircular": {
     "localized_name": "Ensemble de tables rangées",
-    "description": "Un ensemble de tables rangées. Pour un camp propre et épuré."
+    "description": "Un ensemble de tables rangées. Pour une base propre et épurée."
   },
   "TableDresser01_Stone": {
     "localized_name": "Buffet ancien",
@@ -2237,7 +2285,7 @@
   },
   "ToolBoxV1": {
     "localized_name": "Grosse caisse à outils",
-    "description": "À installer sur la base pour augmenter la vitesse d'artisanat. En placer plusieurs n'accorde aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Artisanat. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Torch": {
     "localized_name": "Torche sur pied",
@@ -2245,7 +2293,7 @@
   },
   "TransmissionTower": {
     "localized_name": "Poteau électrique",
-    "description": "À installer sur la base pour accroître la vitesse de production d'électricité. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Génération d'énergie. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Trap_LegHold": {
     "localized_name": "Piège (petit)",
@@ -2301,15 +2349,23 @@
   },
   "WaterBuildKit": {
     "localized_name": "Kit de construction flottante",
-    "description": "Ensemble d’outils permettant de construire sur l’eau. Permet de placer des fondations directement à la surface."
+    "description": "Des outils pour construire des structures flottantes. Permet d'établir une base à la surface de l'eau."
+  },
+  "WeaponDisplay": {
+    "localized_name": "Ensemble de présentoirs d'arme",
+    "description": "Présentoir permettant d'exposer des armes. Permet de construire un modèle à plat, à poser au sol ou sur une table, et un modèle mural, à fixer au mur."
   },
   "WeaponFactory_Dirty_04": {
-    "localized_name": "Chaîne de production d’armes avancée",
-    "description": "Une usine hautement mécanisée pour la fabrication d’armes et de munitions. Ses machines de pointe permettent une production rapide et massive. Un Pal doué en artisanat est requis."
+    "localized_name": "Chaîne de production d'armes avancée",
+    "description": "Une usine hautement mécanisée pour la fabrication d'armes et de munitions. Ses machines de pointe permettent une production rapide et massive. Un Pal doué en artisanat est requis."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Autel de l'écho décoratif",
+    "description": "Une réplique décorative de l'autel de l'écho. La toucher ne déclenche rien."
   },
   "WidePenetrateShotgun": {
     "localized_name": "Disperseur à faisceau",
-    "description": "Arme à faisceau spécialisée dans le combat rapproché. Elle projette l’énergie comprimée sous la forme d’un faisceau dispersé."
+    "description": "Arme de combat rapproché projetant des rayons d'énergie comprimée."
   },
   "WidePenetrateShotgunBullet": {
     "localized_name": "Munitions de disperseur à faisceau",
@@ -2317,11 +2373,11 @@
   },
   "WingGlider": {
     "localized_name": "Ailes dorsales",
-    "description": "Dispositif ailé à équiper dans le dos pour prendre son envol. Utilise du Cellule ailée comme source de propulsion."
+    "description": "Un module ailé dorsal permettant de voler. Consomme de la Cellule ailée pour se propulser."
   },
   "WingGlider_Fuel": {
     "localized_name": "Cellule ailée",
-    "description": "Source d’énergie utilisée pour alimenter le Ailes dorsales."
+    "description": "Énergie qui permet de voler avec les Ailes dorsales."
   },
   "Wood_Gate": {
     "localized_name": "Portail en bois",
@@ -2341,14 +2397,18 @@
   },
   "Workbench": {
     "localized_name": "Établi de fortune",
-    "description": "Un Établi de fortune pour créer des objets simples. Un Pal avec la capacité Artisanat saura se montrer utile."
+    "description": "Un Établi de fortune pour créer des objets simples. Les Pals dotés de la capacité Artisanat peuvent aider à la fabrication."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Statue d'Astralym",
+    "description": "Une statue d'Astralym décorative."
   },
   "WorldTreeIngot": {
     "localized_name": "Lingot de paloxite",
-    "description": "Alliage suprême obtenu par la fusion de Soralite et de Paloxite. Matériau d’une extrême rareté, il cristallise les technologies de la civilisation antique et de la puissance de l’Arbre-Monde. Indispensable à la création des équipements et constructions les plus avancés."
+    "description": "Alliage suprême de Soralite et de Paloxite. Fruit du savoir des civilisations antiques et de la puissance de l'Arbre-Monde, il s'agit d'un matériau d'une rareté extrême. Indispensable à la création des équipements et structures les plus avancés."
   },
   "YakushimaBlade": {
     "localized_name": "Épée Arc-en-ciel",
-    "description": "[Collaboration Terraria] Selon la légende, cette épée aurait été rapportée d’un pays lointain par Croajiro. Mais personne ne connaît la raison exacte... À chaque coup porté, elle libère des projectiles rebondissants qui attaquent les ennemis."
+    "description": "[Collaboration Terraria] Selon la légende, cette épée aurait été rapportée d'un pays lointain par Croajiro. Mais personne ne connaît la raison exacte... À chaque coup porté, elle libère des projectiles rebondissants qui attaquent les ennemis."
   }
 }

@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Trang Phục Chống Cháy Nổ",
-    "description": "Trang phục được làm từ sợi đặc biệt, mỏng nhẹ nhưng vô cùng bền chắn. Miễn nhiễm với sát thương từ các vụ nổ."
+    "description": "Đồ lót được làm từ “Sợi Chống Cháy Nổ”. Có cơ chế triệt tiêu chấn động từ các vụ nổ xung quanh, vô hiệu hóa sát thương nổ lên người trang bị và Pal đang cùng chiến đấu."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "Giày Nhảy Hai Bước",
@@ -37,7 +37,7 @@
   },
   "Accessory_TalentChecker": {
     "localized_name": "Kính Tiềm Năng",
-    "description": "Chiếc kính cho phép bạn nhìn thấy tiềm năng của Pal. Hiển thị các chỉ số về Máu, Tấn Công, và Phòng Thủ theo thang điểm 100."
+    "description": "Chiếc kính cho phép bạn nhìn thấy tiềm năng của Pal. Hiển thị các chỉ số tiềm năng về Máu, Tấn Công, và Phòng Thủ theo thang điểm 100."
   },
   "AdditionalInventory_001": {
     "localized_name": "Túi Mở Rộng Cỡ Nhỏ",
@@ -97,7 +97,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "Máy Tạo Vật Chất Văn Minh Cổ Đại",
-    "description": "Máy tạo tài nguyên của nền văn minh cổ đại khai thác sức mạnh Cây Thế Giới để tạo ra mọi loại gỗ và quặng. Bạn có thể chọn loại tài nguyên muốn thu thập, nhưng hiệu suất khai thác không đổi. Do cấu trúc phức tạp, nên mỗi máy chỉ có thể giao cho 1 Pal."
+    "description": "Cỗ máy tạo tài nguyên của nền văn minh cổ đại, khai thác sức mạnh Cây Thế Giới để tạo ra mọi loại gỗ và quặng. Do cấu trúc phức tạp, nên ở mỗi máy chỉ có thể giao việc cho 1 Pal."
   },
   "AncientRelicRecycler": {
     "localized_name": "Máy Chuyển Hóa Di Vật Văn Minh Cổ Đại",
@@ -117,7 +117,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Giường Pal Văn Minh Cổ Đại",
-    "description": "Chiếc giường cao cấp nhất cho Pal, được làm từ kén trị liệu cổ đại và lớp vải lót mềm mại. Có khả năng phục hồi chỉ số Minh Mẫn cao nhất trong tất cả các loại giường Pal, giúp xua tan mệt mỏi nhanh chóng. Kích thước tương đương với Giường Pal Cỡ Lớn, các Pal to lớn cũng có thể nằm thoải mái."
+    "description": "Chiếc giường cao cấp nhất cho Pal, được làm từ kén trị liệu cổ đại và lớp vải lót mềm mại. Có khả năng phục hồi cao nhất trong tất cả các loại Giường Pal, đồng thời giúp hồi phục cả chỉ số Minh Mẫn. Kích thước tương đương với Giường Pal Cỡ Lớn, các Pal to lớn cũng có thể nằm thoải mái."
   },
   "Ancient_Spa": {
     "localized_name": "Suối Nước Nóng Văn Minh Cổ Đại",
@@ -420,7 +420,7 @@
     "description": "Loại súng phóng thế hệ mới, bắn ra hàng loạt Quả Cầu cùng lúc. Tha hồ săn bắt hàng loạt Pal. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Vũ Khí”."
   },
   "Battle_RangeWeapon_SphereLauncher_Once": {
-    "localized_name": "Súng Phóng Cầu Tầm Xa",
+    "localized_name": "Súng Phóng Cầu Đơn Phát",
     "description": "Loại súng dùng để phóng Quả Cầu. Có thể bắt được những Pal ở khoảng cách xa hơn. Có thể chế tạo tại “Bàn Chế Tạo Vũ Khí”."
   },
   "Battle_RangeWeapon_SubmachineGun": {
@@ -451,6 +451,10 @@
     "localized_name": "Chất Làm Mát Siêu Lạnh",
     "description": "Chất làm mát hiệu suất cao sử dụng các thành phần đặc biệt chiết xuất từ Pal. Thường dùng để kiểm soát nhiệt độ cho các thiết bị công suất lớn. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất”."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Tượng Necromus",
+    "description": "Tượng Necromus dùng để trang trí."
+  },
   "BlastFurnace4": {
     "localized_name": "Lò Khổng Lồ",
     "description": "Có thể tinh luyện Hexolite. Nhiều Pal có thể cùng hợp lực tinh luyện nhờ được mở rộng quy mô. Cần Pal hệ Lửa để đốt lửa."
@@ -469,19 +473,19 @@
   },
   "Cake02": {
     "localized_name": "Bánh Nấm",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Giúp các Pal được sinh ra có thể dễ dàng phát triển tài năng hơn một chút."
+    "description": "Khi đặt vào rương “Trang Trại Phối Giống”, Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Giúp Pal được sinh ra có thể dễ dàng phát triển tiềm năng hơn một chút."
   },
   "Cake03": {
     "localized_name": "Bánh Rau Củ",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Đẻ được 2 quả trứng một lần."
+    "description": "Khi đặt vào rương “Trang Trại Phối Giống”, Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Đẻ được 2 quả trứng một lần."
   },
   "Cake04": {
     "localized_name": "Bánh Rau Củ Thượng Hạng",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Dễ xảy ra đột biến hơn, đồng thời tài năng cũng dễ phát triển hơn."
+    "description": "Khi đặt vào rương “Trang Trại Phối Giống”, Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Dễ xảy ra đột biến hơn, đồng thời tiềm năng cũng dễ phát triển hơn."
   },
   "Cake05": {
     "localized_name": "Bánh Đặc Biệt",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn món này sẽ được tiếp thêm sinh lực và tiến hành đẻ trứng. Giúp tăng tỉ lệ trứng thừa hưởng được các kỹ năng bị động hơn từ cha mẹ."
+    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn món này sẽ được tiếp thêm sinh lực và tiến hành đẻ trứng. Giúp tăng tỉ lệ trứng thừa hưởng được các kỹ năng bị động từ cha mẹ."
   },
   "CarbonFiber": {
     "localized_name": "Sợi Carbon",
@@ -497,7 +501,7 @@
   },
   "Cement": {
     "localized_name": "Xi Măng",
-    "description": "Xi Măng được sử dụng làm vật liệu xây dựng. Có thể được tạo ra tại Bàn Gia Công Cao Cấp."
+    "description": "Xi Măng được sử dụng làm vật liệu xây dựng. Có thể được tạo ra tại “Bàn Gia Công Cao Cấp”."
   },
   "ChargeLaserRifle": {
     "localized_name": "Súng Trường Năng Lượng",
@@ -505,7 +509,7 @@
   },
   "ChargeLaserRifleBullet": {
     "localized_name": "Đạn Súng Trường Năng Lượng",
-    "description": "Đạn sử dụng cho các loại “Súng Trường Năng Lượng”. Có thể chế tạo tại “Dây Chuyền Lắp Ráp Văn Minh Tiên Tiến”."
+    "description": "Đạn sử dụng cho các loại “Súng Trường Năng Lượng”. Có thể chế tạo tại “Xưởng Vũ Khí Văn Minh Tiên Tiến”."
   },
   "Clinic": {
     "localized_name": "Trạm Y Tế",
@@ -517,7 +521,7 @@
   },
   "CompositeDesk": {
     "localized_name": "Bàn Vẽ Kỹ Thuật",
-    "description": "Cơ sở có thể tạo ra bản thiết kế tiên tiến hơn bằng cách kết hợp nhiều bản thiết kế."
+    "description": "Cho phép xây dựng cơ sở có thể kết hợp nhiều bản thiết kế để tạo ra các bản thiết kế cao cấp hơn. Ngoài ra, còn có thể tạo các bản thiết kế dùng để trang trí."
   },
   "Computer": {
     "localized_name": "Máy Tính",
@@ -589,7 +593,11 @@
   },
   "DroneLauncher": {
     "localized_name": "Thiết Bị Phóng Drone",
-    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 8 drone cùng lúc để liên tục áp chế mục tiêu."
+    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 9 drone cùng lúc để liên tục áp chế mục tiêu."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "Mô Hình Tượng Đại Bàng",
+    "description": "Tượng Đại Bàng Mô Hình dùng để trang trí. Không có chức năng Dịch Chuyển Nhanh."
   },
   "ElecBaton": {
     "localized_name": "Gậy Điện",
@@ -629,7 +637,7 @@
   },
   "EnergyShotgunBullet": {
     "localized_name": "Đạn Súng Săn Năng Lượng",
-    "description": "Đạn sử dụng cho các loại “Súng Săn Năng Lượng”. Có thể chế tạo tại “Dây Chuyền Lắp Ráp Văn Minh Tiên Tiến”."
+    "description": "Đạn sử dụng cho các loại “Súng Săn Năng Lượng”. Có thể chế tạo tại “Xưởng Vũ Khí Văn Minh Tiên Tiến”."
   },
   "EnergyStorage_Electric": {
     "localized_name": "Tụ Điện",
@@ -638,6 +646,10 @@
   "Expedition": {
     "localized_name": "Trạm Phái Cử Pal",
     "description": "Cơ sở cho Pal đi thám hiểm hầm ngục hoặc nơi tương tự. Pal được cử đi sẽ thu thập và chiến đấu ở nhiều nơi, mang tài nguyên về căn cứ."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Trạm Phái Cử Pal Dịch Chuyển",
+    "description": "Cơ sở để phái cử Pal đi thám hiểm hầm ngục hoặc nơi tương tự. Nhờ sử dụng thiết bị dịch chuyển của nền văn minh cổ đại, cơ sở đã được thu nhỏ và lượng phần thưởng nhận được cũng tăng lên."
   },
   "Factory_Hard_04": {
     "localized_name": "Nhà Máy Chế Tạo Văn Minh Tiên Tiến",
@@ -657,11 +669,11 @@
   },
   "FishingBait_2": {
     "localized_name": "Mồi Câu Cao Cấp",
-    "description": "Mồi câu để thu hút Pal. Đã được cải tiến, khiến Pal dễ cắn câu hơn."
+    "description": "Mồi câu để thu hút Pal. Đã được cải tiến, giúp Pal dễ cắn câu hơn và lượng vật phẩm nhận được khi câu cá tăng lên một ít."
   },
   "FishingBait_3": {
     "localized_name": "Mồi Câu Xa Xỉ",
-    "description": "Mồi câu để thu hút Pal. Đã được cải tiến để giúp tăng nhẹ kích thước vạch hiển thị trong Thử Thách Nhỏ."
+    "description": "Mồi câu để thu hút Pal. Đã được cải tiến để giúp tăng nhẹ kích thước vạch hiển thị trong Thử Thách Nhỏ, và lượng vật phẩm nhận được khi câu cá tăng lên một ít."
   },
   "FishingBait_3_A": {
     "localized_name": "Mồi Câu Mê Hoặc",
@@ -875,6 +887,18 @@
     "localized_name": "Bộ Nội Thất Kiểu Nhật",
     "description": "Bộ nội thất trang trí kiểu Nhật. Xây dựng căn cứ theo phong cách Nhật Bản."
   },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "Bộ Trứng Mô Hình",
+    "description": "Bộ mô hình trang trí mô phỏng hình dáng Trứng Pal."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "Bộ Trang Trí Terraria",
+    "description": "[Hợp tác với Terraria] Bộ nội thất trang trí. Có thể xây dựng các mô hình cây cối, tranh và tượng."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "Bộ Đèn Chiếu Sáng Cố Đô",
+    "description": "Bộ đèn chiếu sáng của Cố Đô. Cần có điện để thắp sáng."
+  },
   "FurnitureTree_Bamboo": {
     "localized_name": "Bộ Mô Hình Cây Tre",
     "description": "Bộ mô hình cây tre dùng để trang trí. Đặt thêm một số cây để tạo phong cách rừng tre cho căn cứ. Không thể thu thập nguyên liệu từ công trình này."
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "Palbox Toàn Cầu",
     "description": "Cơ sở có thể lưu trữ dữ liệu gen của Pal hoặc khôi phục Pal từ dữ liệu gen đã lưu trữ. Dữ liệu gen đã lưu trữ có thể được chuyển sang thế giới khác."
+  },
+  "GoldBars": {
+    "localized_name": "Thỏi Vàng Giả",
+    "description": "Thỏi vàng dùng để trang trí. Vì là hàng giả nên không có giá trị về mặt tiền bạc."
   },
   "GrapplingGun": {
     "localized_name": "Súng Bắn Móc",
@@ -991,6 +1019,10 @@
     "localized_name": "Tượng Frostallion",
     "description": "Tượng Frostallion dùng để trang trí."
   },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Tượng Frostallion Noct",
+    "description": "Tượng Frostallion Noct dùng để trang trí."
+  },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "Máy Phát Điện",
     "description": "Pal hệ Sấm ở căn cứ đã có thể tích trữ điện, nhờ đó các cơ sở sử dụng điện đã có thể hoạt động."
@@ -1012,8 +1044,8 @@
     "description": "Có thể đựng được nhiều vật phẩm hơn nữa và độ bền cũng được tăng lên đáng kể. Pal có năng lực |Vận Chuyển| sẽ tự động vận chuyển vật phẩm."
   },
   "Infra_MachineParts": {
-    "localized_name": "Đinh Vít",
-    "description": "Linh kiện cần thiết để xây dựng nhiều công trình. Có thể được tạo ra tại Bàn Gia Công Nguyên Thủy."
+    "localized_name": "Đinh",
+    "description": "Linh kiện cần thiết để xây dựng nhiều công trình. Có thể được tạo ra tại “Bàn Gia Công Nguyên Thủy”."
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "Giường Pal Bằng Rơm",
@@ -1050,6 +1082,10 @@
   "Katana": {
     "localized_name": "Thanh Katana",
     "description": "Thanh Katana dùng trong cận chiến. Cực kỳ sắc bén, có thể chém đôi mục tiêu trong một nhát kiếm."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Tượng Panthalus",
+    "description": "Tượng Panthalus dùng để trang trí."
   },
   "Lab": {
     "localized_name": "Viện Nghiên Cứu Công Việc Pal",
@@ -1096,8 +1132,8 @@
     "description": "Đạn sử dụng cho các loại “Súng Phóng Tên Lửa”. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Vũ Khí II”."
   },
   "Launcher_Meteor": {
-    "localized_name": "Đại Bác Thiên Thạch",
-    "description": "Một thứ vũ khí phi thường được chế tạo từ mảnh vỡ thiên thạch. Tạo ra vụ nổ lớn như thiên thạch rơi khi chạm mục tiêu. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Vũ Khí”."
+    "localized_name": "Bộ Đại Bác Thiên Thạch",
+    "description": "Một bộ gồm Đại Bác Thiên Thạch và Đạn Thiên Thạch. Tạo ra vụ nổ lớn như thiên thạch rơi khi chạm mục tiêu. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Vũ Khí”."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "Súng Trường Tự Chế",
@@ -1118,6 +1154,10 @@
   "ManganeseIngot": {
     "localized_name": "Thỏi Coralum",
     "description": "Hợp kim của Quặng Coralum tìm thấy dưới đáy biển. Chịu được năng lượng cao, chuyên dùng để chế tạo vũ khí và các vật phẩm khác. Có thể tinh luyện tại “Lò Khổng Lồ”."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Mỏ Khai Thác Coralum",
+    "description": "Cơ sở sản xuất Quặng Coralum. Công việc khai thác Quặng Coralum rất vất vả và đòi hỏi thể lực. Hãy giao cho những Pal giỏi Khai Thác."
   },
   "ManualElectricGenerator": {
     "localized_name": "Máy Phát Điện Bằng Sức Người",
@@ -1213,7 +1253,7 @@
   },
   "OverheatRifleBullet": {
     "localized_name": "Đạn Súng Trường Quá Nhiệt",
-    "description": "Đạn sử dụng cho các loại “Súng Trường Quá Nhiệt”. Có thể chế tạo tại “Dây Chuyền Lắp Ráp Văn Minh Tiên Tiến”."
+    "description": "Đạn sử dụng cho các loại “Súng Trường Quá Nhiệt”. Có thể chế tạo tại “Xưởng Vũ Khí Văn Minh Tiên Tiến”."
   },
   "PALBOX": {
     "localized_name": "Palbox",
@@ -1253,19 +1293,19 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "Quả Cầu Soralite",
-    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Quả cầu cao cấp, minh chứng cho sự chung sống hòa hợp với Pal trong nền văn minh cổ đại."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Quả cầu cao cấp, minh chứng cho sự chung sống hòa hợp với Pal trong nền văn minh cổ đại. Có thể chế tạo tại “Bàn Chế Tạo Văn Minh Cổ Đại”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "PalSphere_Ancient_2": {
     "localized_name": "Quả Cầu Pal Cổ Đại",
-    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Quả cầu tối thượng mang sức mạnh của Cây Thế Giới, đỉnh cao của nền văn minh cổ đại."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Quả cầu tối thượng mang sức mạnh của Cây Thế Giới, đỉnh cao của nền văn minh cổ đại. Có thể chế tạo tại “Bàn Chế Tạo Văn Minh Cổ Đại”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "PalSphere_Exotic": {
     "localized_name": "Quả Cầu Exotic",
-    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Sở hữu hiệu năng đáng kinh ngạc, có thể bắt cả những Pal vượt ngoài tiêu chuẩn."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Sở hữu hiệu năng đáng kinh ngạc, có thể bắt cả những Pal vượt xa mức thông thường. Có thể chế tạo tại “Nhà Máy Quả Cầu Pal Văn Minh Tiên Tiến”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Plastic": {
     "localized_name": "Thép Plasteel",
-    "description": "Vật liệu đặc biệt được tạo ra bằng cách gia công Dầu Thô và kim loại. Có thể được tạo ra tại Lò Điện."
+    "description": "Vật liệu đặc biệt được tạo ra bằng cách gia công Dầu Thô và kim loại. Có thể được tạo ra tại “Lò Điện”."
   },
   "PoliceFlagSet": {
     "localized_name": "Bộ Cờ Của Đội Tự Vệ",
@@ -1274,6 +1314,10 @@
   "Polymer": {
     "localized_name": "Vật Liệu Polymer",
     "description": "Vật Liệu Polymer được tinh luyện từ dầu. Nguyên liệu cần thiết để chế tạo súng và các trang bị khác. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất”."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Tượng Neptilius",
+    "description": "Tượng Neptilius dùng để trang trí."
   },
   "Potion_Extreme": {
     "localized_name": "Thuốc Hồi Phục Đặc Cấp",
@@ -1479,6 +1523,10 @@
     "localized_name": "Bộ Cấu Kiện Kiến Trúc Tương Lai",
     "description": "Bộ cấu kiện để xây dựng căn cứ theo phong cách tương lai. Bao gồm các thành phần cần thiết như nền nhà, tường, mái nhà, cầu thang và các vật liệu khác."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Tượng Paladius",
+    "description": "Tượng Paladius dùng để trang trí."
+  },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "Nam Châm Câu Cá Siêu Mạnh",
     "description": "Thanh nam châm mạnh mẽ cần thiết cho việc trục vớt nâng cao. Có thể kéo các tài nguyên và vật tư còn sót lại dưới đáy biển lên bằng lực từ mạnh mẽ."
@@ -1601,7 +1649,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Yên Cưỡi Tetroise",
-    "description": "Khi sở hữu vật phẩm này, bạn có thể cưỡi lên Tetroise ."
+    "description": "Khi sở hữu vật phẩm này, bạn có thể cưỡi lên Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Yên Cưỡi Tetroise Primo",
@@ -1809,7 +1857,7 @@
   },
   "SkillUnlock_Kitsunebi": {
     "localized_name": "Dây Giữ Foxparks",
-    "description": "Dây cương để giữ Foxparks. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể ôm Foxparkslên và sử dụng như một vũ khí phun lửa để tấn công."
+    "description": "Dây cương để giữ Foxparks. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể ôm Foxparks lên và sử dụng như một vũ khí phun lửa để tấn công."
   },
   "SkillUnlock_Kitsunebi_Ice": {
     "localized_name": "Dây Cương Foxparks Cryst",
@@ -1881,7 +1929,7 @@
   },
   "SkillUnlock_Penguin_Electric": {
     "localized_name": "Súng Phóng Tên Lửa Pengullet Lux",
-    "description": "Khẩu súng dùng để phóng Pengullet Lux. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể bắnPengullet Lux để tấn công kẻ địch. Sau khi bắn đi, Pengullet Lux sẽ rơi vào trạng thái bất tỉnh."
+    "description": "Khẩu súng dùng để phóng Pengullet Lux. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể bắn Pengullet Lux để tấn công kẻ địch. Sau khi bắn đi, Pengullet Lux sẽ rơi vào trạng thái bất tỉnh."
   },
   "SkillUnlock_Plesiosaur": {
     "localized_name": "Yên Cưỡi Braloha",
@@ -2133,35 +2181,35 @@
   },
   "Special_PalRankUp": {
     "localized_name": "Máy Tinh Luyện Pal",
-    "description": "Kết hợp nhiều Pal cùng loài và tổng hợp sức mạnh để tạo ra phiên bản có cấp bậc cao hơn."
+    "description": "Kết hợp và tổng hợp sức mạnh từ nhiều Pal cùng loài để tạo ra cá thể có cấp bậc cao hơn."
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "Quả Cầu Pal",
-    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Được sản xuất đại trà, chỉ hiệu quả với Pal cấp thấp."
+    "description": "Có thể chế tạo công cụ bắt Pal bằng cách ném vào Pal. Được sản xuất đại trà, chỉ hiệu quả với Pal cấp thấp. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "Quả Cầu Mega",
-    "description": "Dụng cụ để ném và bắt giữ Pal. Hiệu suất được cải thiện, có thể bắt được nhiều loại Pal hơn. Có thể chế tạo tại “Bàn Chế Tạo Quả Cầu Pal”."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Hiệu suất đã được cải thiện, có thể bắt được nhiều loại Pal hơn. Có thể chế tạo tại “Bàn Chế Tạo Quả Cầu Pal”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "Quả Cầu Giga",
-    "description": "Dụng cụ để ném và bắt giữ Pal. Có thể bắt được cả những Pal mạnh hơn. Có thể chế tạo tại “Bàn Chế Tạo Quả Cầu Pal”."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Có thể bắt cả những Pal tương đối mạnh. Có thể chế tạo tại “Bàn Chế Tạo Quả Cầu Pal”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "Quả Cầu Hyper",
-    "description": "Dụng cụ để ném và bắt giữ Pal. Có thể bắt được những Pal tương đối mạnh. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal”."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Có thể bắt cả những Pal cực kỳ mạnh. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "Quả Cầu Ultra",
-    "description": "Dụng cụ để ném và bắt giữ Pal. Hiệu suất vượt trội, rất ít Pal có thể thoát. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal II”."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Có hiệu suất vượt trội, rất ít Pal có thể chạy thoát. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal II”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "Quả Cầu Legendary",
-    "description": "Dụng cụ để ném và bắt giữ Pal. Hiệu suất cực cao, gần như không Pal nào chạy thoát. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal II”."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Có hiệu suất cực cao, gần như không có Pal nào chạy thoát. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal II”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "Quả Cầu Ultimate",
-    "description": "Dụng cụ để ném và bắt giữ Pal. Mang sức mạnh áp đảo, có thể bắt được hầu hết các Pal. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal II”."
+    "description": "Công cụ bắt Pal bằng cách ném vào Pal. Sở hữu hiệu năng áp đảo, có thể bắt được hầu hết các Pal. Có thể chế tạo tại “Nhà Máy Dây Chuyền Sản Xuất Quả Cầu Pal II”. Ngoài ra, còn có thể xây dựng mô hình quả cầu trang trí."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "Bàn Chế Tạo Quả Cầu Pal",
@@ -2253,7 +2301,7 @@
   },
   "Trap_LegHold_Big": {
     "localized_name": "Bẫy Kẹp (Lớn)",
-    "description": "Có thể giữ chân đối phương khi giẫm trúng. Chỉ có hiệu quả với Pal nhỏ."
+    "description": "Có thể giữ chân đối phương khi giẫm trúng. Chỉ có hiệu quả với Pal cỡ lớn."
   },
   "Trap_MineAttack": {
     "localized_name": "Mìn Đất",
@@ -2303,9 +2351,17 @@
     "localized_name": "Bộ Công Cụ Xây Dựng Trên Nước",
     "description": "Công cụ dùng để xây dựng trên mặt nước. Cho phép đặt nền móng ngay trên mặt nước."
   },
+  "WeaponDisplay": {
+    "localized_name": "Bộ Trưng Bày Vũ Khí",
+    "description": "Giá đỡ dùng để trưng bày vũ khí. Có thể xây dựng loại đặt nằm ngang trên sàn hoặc bàn, và loại treo tường."
+  },
   "WeaponFactory_Dirty_04": {
-    "localized_name": "Dây Chuyền Lắp Ráp Văn Minh Tiên Tiến",
+    "localized_name": "Xưởng Vũ Khí Văn Minh Tiên Tiến",
     "description": "Nhà máy sản xuất vũ khí và đạn dược. Sử dụng máy móc hiệu suất cao nên có thể sản xuất vũ khí ở tốc độ cao. Cần Pal có khả năng làm việc thủ công."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Mô Hình Miếu Thờ Vọng Âm",
+    "description": "Mô hình Miếu Thờ Vọng Âm dùng để trang trí. Chạm vào cũng không có gì xảy ra."
   },
   "WidePenetrateShotgun": {
     "localized_name": "Súng Năng Lượng Tán Xạ",
@@ -2342,6 +2398,10 @@
   "Workbench": {
     "localized_name": "Bàn Gia Công Nguyên Thủy",
     "description": "|Bàn Gia Công Nguyên Thủy| để chế tạo những vật phẩm đơn giản. Các Pal có năng lực |Công Việc Thủ Công| sẽ giúp bạn thực hiện công việc."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Tượng Astralym",
+    "description": "Tượng Astralym dùng để trang trí."
   },
   "WorldTreeIngot": {
     "localized_name": "Thỏi Paloxite",

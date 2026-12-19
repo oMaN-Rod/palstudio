@@ -3726,6 +3726,59 @@
     "add_accessory": false,
     "disabled": false
   },
+  "DesertBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "ShopSellPrice_Money_Increase",
+        "value": 25.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "ShopBuyPrice_Money_Increase",
+        "value": -25.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "ElectricBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "Dance_StackBuff",
+        "value": 3.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "ElementBoost_Aqua_1_PAL": {
     "rank": 1,
     "effects": [
@@ -6779,6 +6832,35 @@
     "add_accessory": false,
     "disabled": false
   },
+  "ForestBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "DamageRateToPal",
+        "value": -999.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "DamageRateToHuman",
+        "value": 150.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "FriendshipPoint_Increase_EquipSkill": {
     "rank": -1,
     "effects": [
@@ -6825,6 +6907,170 @@
     "add_melee_weapon": false,
     "add_armor": true,
     "add_accessory": true,
+    "disabled": false
+  },
+  "GYM_BlackGriffon_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "Sanity_DecreaseInvalid",
+        "value": 0.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "ResistAdditionalEffect_All",
+        "value": 100.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "ElementResist_All",
+        "value": 15.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "MoveSpeed",
+        "value": 20.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "PalSP_Increase",
+        "value": 50.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_ElecPanda_Otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "PartnerSkillExecuting_AttackDefenseUp",
+        "value": 50.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_Horus_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "GainItemDrop_BountyProof",
+        "value": 100.0,
+        "target": "ToSelfAndTrainer"
+      },
+      {
+        "type": "GainItemDrop_BountyProof",
+        "value": 100.0,
+        "target": "ToActiveOtomo"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_LilyQueen_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "HealTarget_AttackUp",
+        "value": 50.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_MoonQueen_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "MoveSpeed",
+        "value": 15.0,
+        "target": "ToTrainer"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
     "disabled": false
   },
   "GYM_NAME_Desert": {
@@ -7021,6 +7267,69 @@
     "invoke_reserve": false,
     "invoke_in_party": false,
     "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "Dance_StackBuff",
+        "value": 1.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": true,
+    "invoke_worker": false,
+    "invoke_riding": true,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "GrassBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "GainItemDrop",
+        "value": 30.0,
+        "target": "ToSelfAndTrainer"
+      },
+      {
+        "type": "DefeatEnemy_DropMoney",
+        "value": 10.0,
+        "target": "ToSelfAndTrainer"
+      },
+      {
+        "type": "GainItemDrop",
+        "value": 30.0,
+        "target": "ToActiveOtomo"
+      },
+      {
+        "type": "DefeatEnemy_DropMoney",
+        "value": 10.0,
+        "target": "ToActiveOtomo"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
+    "invoke_always": false,
     "invoke_in_base": false,
     "add_pal": false,
     "add_rare_pal": false,
@@ -7589,7 +7898,7 @@
     "disabled": false
   },
   "MutationPal_Babysitter": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "PalEggHatchingSpeed",
@@ -7618,7 +7927,7 @@
     "disabled": false
   },
   "MutationPal_ExplosionResist": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "ExplosionResist",
@@ -7642,7 +7951,7 @@
     "disabled": false
   },
   "MutationPal_Immortal": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "LifeSteal",
@@ -7676,7 +7985,7 @@
     "disabled": false
   },
   "MutationPal_Mutant": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "AutoHPRegeneRate",
@@ -7703,8 +8012,8 @@
     "invoke_worker": false,
     "invoke_riding": false,
     "invoke_reserve": false,
-    "invoke_in_party": true,
-    "invoke_always": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
     "invoke_in_base": false,
     "add_pal": false,
     "add_rare_pal": false,
@@ -8548,7 +8857,7 @@
       {
         "type": "Defense",
         "value": 15.0,
-        "target": "None"
+        "target": "ToSelf"
       },
       {
         "type": "CraftSpeed",
@@ -8620,7 +8929,7 @@
     "disabled": false
   },
   "RideJumpCount_Increase2": {
-    "rank": 4,
+    "rank": 6,
     "effects": [
       {
         "type": "RideJumpCount_Increase",
@@ -8633,6 +8942,30 @@
     "invoke_riding": true,
     "invoke_reserve": false,
     "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "SakurajimaBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "MoveSpeed",
+        "value": 15.0,
+        "target": "ToTrainer"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": true,
     "invoke_always": false,
     "invoke_in_base": false,
     "add_pal": false,
@@ -8824,6 +9157,98 @@
     "invoke_always": true,
     "invoke_in_base": false,
     "add_pal": true,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "SnowBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "LabResearchSpeed",
+        "value": 30.0,
+        "target": "ToBuildObject"
+      },
+      {
+        "type": "MutationRate",
+        "value": 2.0,
+        "target": "ToBuildObject"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": false,
+    "invoke_in_base": true,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "SnowTigerBeastman_otomo": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "LeanBackInvalid_ForPassiveSkill",
+        "value": 0.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "KnockbackInvalid_ForPassiveSkill",
+        "value": 0.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "SorajimaBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "ResistAdditionalEffect_All",
+        "value": 100.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "AutoHPRegeneRate",
+        "value": 500.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "DamageRateByHighHP",
+        "value": 50.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
     "add_rare_pal": false,
     "add_shot_weapon": false,
     "add_melee_weapon": false,
@@ -9100,7 +9525,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 80.0,
+        "value": 100.0,
         "target": "ToSelf"
       }
     ],
@@ -9691,6 +10116,35 @@
     "add_accessory": false,
     "disabled": false
   },
+  "VikingBoss": {
+    "rank": 4,
+    "effects": [
+      {
+        "type": "LeanBackInvalid_ForPassiveSkill",
+        "value": 0.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "KnockbackInvalid_ForPassiveSkill",
+        "value": 0.0,
+        "target": "ToSelf"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
   "Witch": {
     "rank": 4,
     "effects": [
@@ -9749,7 +10203,7 @@
     "effects": [
       {
         "type": "CollectItemDrop_NaturalObject",
-        "value": 80.0,
+        "value": 100.0,
         "target": "ToSelf"
       }
     ],
@@ -9977,6 +10431,40 @@
     "invoke_always": true,
     "invoke_in_base": false,
     "add_pal": true,
+    "add_rare_pal": false,
+    "add_shot_weapon": false,
+    "add_melee_weapon": false,
+    "add_armor": false,
+    "add_accessory": false,
+    "disabled": false
+  },
+  "WorldTreeDragon": {
+    "rank": 5,
+    "effects": [
+      {
+        "type": "AutoHPRegeneRate",
+        "value": 1000.0,
+        "target": "ToSelf"
+      },
+      {
+        "type": "RideDamageInvalid_ForTrainer",
+        "value": 0.0,
+        "target": "ToTrainer"
+      },
+      {
+        "type": "WorldTreeDecayImmunity",
+        "value": 0.0,
+        "target": "ToSelfAndTrainer"
+      }
+    ],
+    "invoke_active_party": false,
+    "invoke_worker": false,
+    "invoke_riding": false,
+    "invoke_reserve": false,
+    "invoke_in_party": false,
+    "invoke_always": true,
+    "invoke_in_base": false,
+    "add_pal": false,
     "add_rare_pal": false,
     "add_shot_weapon": false,
     "add_melee_weapon": false,

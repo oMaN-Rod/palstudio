@@ -1,7 +1,7 @@
 {
   "Alpaca": {
     "localized_name": "Melpaca",
-    "description": "Ne jamais se laisser berner par sa douceur apparente. Un seul de ses coups de pied ultra rapides suffit pour envoyer sa victime de l'autre côté du globe."
+    "description": "Ne jamais se laisser berner par sa douceur apparente. Un seul de ses coups de pied ultra-rapides suffit pour envoyer sa victime de l'autre côté du globe."
   },
   "AmaterasuWolf": {
     "localized_name": "Kitsun",
@@ -20,7 +20,7 @@
     "description": null
   },
   "Ambassador01": {
-    "localized_name": "Ambassadeur de la Ville du Désert",
+    "localized_name": "Ambassadeur de la ville du désert",
     "description": null
   },
   "Anubis": {
@@ -36,27 +36,27 @@
     "description": null
   },
   "Arena_Female_Presenter": {
-    "localized_name": "Paldresseur Amical",
+    "localized_name": "Paldresseuse amicale",
     "description": null
   },
   "Arena_Female_Soldier02": {
-    "localized_name": "Paldresseuse à Potentiel",
+    "localized_name": "Paldresseuse à potentiel",
     "description": null
   },
   "Arena_Female_Soldier03": {
-    "localized_name": "Paldresseuse Aguerrie",
+    "localized_name": "Paldresseuse aguerrie",
     "description": null
   },
   "Arena_Female_Soldier04": {
-    "localized_name": "Paldresseuse au Sommet",
+    "localized_name": "Paldresseuse au sommet",
     "description": null
   },
   "Arena_FireCult_FlameThrower": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "Arena_Hunter_Fat_GatlingGun": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Arena_Male_DarkTrader02": {
@@ -64,31 +64,31 @@
     "description": null
   },
   "Arena_Male_Police_old": {
-    "localized_name": "Réincarné",
+    "localized_name": "Homme réincarné",
     "description": null
   },
   "Arena_Male_Soldier02": {
-    "localized_name": "Paldresseur Novice",
+    "localized_name": "Paldresseur novice",
     "description": null
   },
   "Arena_Male_Soldier02_Invader": {
-    "localized_name": "Paldresseur Bouillonnant",
+    "localized_name": "Paldresseur bouillonnant",
     "description": null
   },
   "Arena_Male_Soldier03": {
-    "localized_name": "Paldresseur sans Pitié",
+    "localized_name": "Paldresseur sans pitié",
     "description": null
   },
   "Arena_Male_Soldier04": {
-    "localized_name": "Paldresseur Combatif",
+    "localized_name": "Paldresseur combatif",
     "description": null
   },
   "Arena_Ninja": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Arena_NinjaElite": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "Arena_PalPassive_Doctor": {
@@ -96,7 +96,7 @@
     "description": null
   },
   "Arena_Ranger04": {
-    "localized_name": "La Chasseuse au Parfum envoûtant",
+    "localized_name": "La chasseuse au parfum envoûtant",
     "description": null
   },
   "Arena_Reward_Emote": {
@@ -108,23 +108,23 @@
     "description": null
   },
   "Arena_Scholar01": {
-    "localized_name": "Le Chercheur en quête de Légendes",
+    "localized_name": "Le chercheur en quête de légendes",
     "description": null
   },
   "Arena_Scientist_LaserRifle": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Arena_Soldier": {
-    "localized_name": "Mercenaire Solide",
+    "localized_name": "Mercenaire robuste",
     "description": null
   },
   "Arena_Viking": {
-    "localized_name": "Guerrier du Paradis Déchu",
+    "localized_name": "Guerrier du Paradis déchu",
     "description": null
   },
   "Arena_VikingElite": {
-    "localized_name": "Berserker du Paradis Déchu",
+    "localized_name": "Berserker du Paradis déchu",
     "description": null
   },
   "BOSS_Believer_CrossBow": {
@@ -184,7 +184,7 @@
     "description": null
   },
   "BOSS_Hunter_Rifle": {
-    "localized_name": "Recherché : Gwendou",
+    "localized_name": "Recherché : Hawk",
     "description": null
   },
   "BOSS_Male_DesertPeople": {
@@ -265,7 +265,7 @@
   },
   "BadCatgirl": {
     "localized_name": "Nyafia",
-    "description": "Déteste par-dessus tout qu’on voie ses deux yeux. Si l’on tente de les observer de force, Nyafia fond en larmes et refuse toute interaction pendant environ deux semaines."
+    "description": "Déteste par-dessus tout qu'on voie ses deux yeux. Si l'on tente de les observer de force, Nyafia fond en larmes et refuse toute interaction pendant environ deux semaines."
   },
   "Baphomet": {
     "localized_name": "Incineram",
@@ -288,68 +288,72 @@
     "description": "Le superbe cristal qui constitue sa queue s'effrite à sa mort. La croyance selon laquelle posséder plusieurs Mau Cryst apporterait richesse et prospérité lui permettait d'être traité comme un roi."
   },
   "Believer_Bat": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "Believer_Bat_Camp02": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "Believer_Bat_Invader": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "Believer_CrossBow": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "Believer_CrossBow_Camp02": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "Believer_CrossBow_Invader": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "Believer_CrossBow_Tower": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "Believer_Fat_Cane": {
-    "localized_name": "Ligue pour la Protection des Pals - Juge",
+    "localized_name": "Ligue pour la protection des Pals – juge",
+    "description": null
+  },
+  "Believer_Fat_Cane_Quest": {
+    "localized_name": "Ligue pour la protection des Pals – juge",
     "description": null
   },
   "Believer_Fat_Cane_Tower": {
-    "localized_name": "Ligue pour la Protection des Pals - Juge",
+    "localized_name": "Ligue pour la protection des Pals – juge",
     "description": null
   },
   "Believer_Fat_GatlingGun": {
-    "localized_name": "Ligue pour la Protection des Pals - Juge",
+    "localized_name": "Ligue pour la protection des Pals – juge",
     "description": null
   },
   "Believer_Fat_Prisoner": {
-    "localized_name": "Ligue pour la Protection des Pals - Juge",
+    "localized_name": "Ligue pour la protection des Pals – juge",
     "description": null
   },
   "Believer_Prisoner": {
-    "localized_name": "Ligue pour la Protection des Pals - Adhérent",
+    "localized_name": "Ligue pour la protection des Pals – adhérent",
     "description": null
   },
   "BerryGoat": {
     "localized_name": "Caprity",
-    "description": "Tant qu’il n’est pas affamé, le buisson sur son dos produit des baies. Il les offre à celui ou celle qui lui plaît : si le charme opère, le couple est formé."
+    "description": "Tant qu'il n'est pas affamé, le buisson sur son dos produit des baies. Il les offre à celui ou celle qui lui plaît : si le charme opère, le couple est formé."
   },
   "BerryGoat_Dark": {
     "localized_name": "Caprity Noct",
-    "description": "Le goût des baies qui poussent sur son dos change en fonction de son état émotionnel. Plus il grandit dans un environnement rude, plus ses baies deviennent sucrées ; c’est pourquoi la plupart des Caprity Noct élevés en captivité ne développent jamais ces baies et ne connaissent donc jamais l’amour."
+    "description": "Le goût des baies qui poussent sur son dos change en fonction de son état émotionnel. Plus il grandit dans un environnement rude, plus ses baies deviennent sucrées ; c'est pourquoi la plupart des Caprity Noct élevés en captivité ne développent jamais ces baies et ne connaissent donc jamais l'amour."
   },
   "BirdDragon": {
     "localized_name": "Vanwyrm",
-    "description": "Une flûte fabriquée à partir de l’exosquelette de Vanwyrm se ferait entendre au-delà de mille montagnes. Dans les guerres d’autrefois, elle servait de signal d’assaut."
+    "description": "Une flûte fabriquée à partir de l'exosquelette de Vanwyrm se ferait entendre au-delà de mille montagnes. Dans les guerres d'autrefois, elle servait de signal d'assaut."
   },
   "BirdDragon_Ice": {
     "localized_name": "Vanwyrm Cryst",
-    "description": "Une flûte fabriquée à partir de l’exosquelette de Vanwyrm Cryst se ferait entendre au-delà de mille montagnes. Dans les guerres d’autrefois, elle était utilisée comme cri de victoire."
+    "description": "Une flûte fabriquée à partir de l'exosquelette de Vanwyrm Cryst se ferait entendre au-delà de mille montagnes. Dans les guerres d'autrefois, elle était utilisée comme cri de victoire."
   },
   "BlackCentaur": {
     "localized_name": "Necromus",
@@ -361,7 +365,7 @@
   },
   "BlackGriffon": {
     "localized_name": "Shadowbeak",
-    "description": "Une existence taboue née au terme de la folie. Ses liens génétiques avec les autres Pals ont disparu, à tel point qu’il pourrait bien ne plus appartenir à leur espèce."
+    "description": "Une existence taboue née au terme de la folie. Ses liens génétiques avec les autres Pals ont disparu, à tel point qu'il pourrait bien ne plus appartenir à leur espèce."
   },
   "BlackMetalDragon": {
     "localized_name": "Astegon",
@@ -376,7 +380,7 @@
     "description": "Sa flamme bleu clair est à peine froide au toucher, mais les objets exposés en continu gèlent lentement. Apportez-y une bouteille de lait et hop : du lait glacé !"
   },
   "Blacksmith01": {
-    "localized_name": "Forgeron en Activité",
+    "localized_name": "Apprenti forgeron",
     "description": null
   },
   "BlueDragon": {
@@ -397,11 +401,11 @@
   },
   "BlueSkyDragon": {
     "localized_name": "Shaolong",
-    "description": "Le jour où il rencontre l’être avec qui il doit partager sa vie, il retire l’anneau flottant près du centre de son corps et l’échange avec le sien."
+    "description": "Le jour où il rencontre l'être avec qui il doit partager sa vie, il retire l'anneau flottant au milieu de son corps pour l'échanger avec celui de son partenaire."
   },
   "BlueThunderHorse": {
     "localized_name": "Azurmane",
-    "description": "Comme Univolt, il était autrefois considéré comme lié au dieu de la foudre. À mesure que la foi en Univolt s’estompa, Azurmane fut vu comme le véritable messager divin. Mais avec le temps, tous deux finirent relégués au rang de simples chevaux de trait."
+    "description": "Comme Univolt, il était autrefois considéré comme lié au dieu de la foudre. À mesure que la foi en Univolt s'estompa, Azurmane fut vu comme le véritable messager divin. Mais avec le temps, tous deux finirent relégués au rang de simples chevaux de trait."
   },
   "BlueberryFairy": {
     "localized_name": "Prunelia",
@@ -417,42 +421,42 @@
   },
   "BrownRabbit": {
     "localized_name": "Lapiron",
-    "description": "Il aime écouter la voix de la terre pour l’aider à se diriger et éviter les sols instables quand il court. Mais il arrive que celle-ci le trahisse... et qu’il enchaîne alors les chutes."
+    "description": "Il aime écouter la voix de la terre pour l'aider à se diriger et éviter les sols instables quand il court. Mais il arrive que celle-ci le trahisse... et qu'il enchaîne alors les chutes."
   },
   "CactusDoll": {
     "localized_name": "Needoll",
-    "description": "Les épines de Needoll s’allongent ou se rétractent selon l’intensité de ses émotions. Ne succombez pas à l'envie de le serrer dans vos bras. Certains ont essayé, ils ont eu des problèmes..."
+    "description": "Les épines de Needoll s'allongent ou se rétractent selon l'intensité de ses émotions. Ne succombez pas à l'envie de le serrer dans vos bras. Certains ont essayé, ils ont eu des problèmes..."
   },
   "CactusDoll_Dark": {
     "localized_name": "Needoll Noct",
-    "description": "Les épines de Needoll Noct s’allongent ou se rétractent selon l’intensité de ses émotions. Plein d’affection pour son Paldresseur, il cherche souvent à se blottir contre lui... Mais accepter son amour signifie aussi accepter la douleur qui l’accompagne."
+    "description": "Les épines de Needoll Noct s'allongent ou se rétractent selon l'intensité de ses émotions. Plein d'affection pour son Paldresseur, il cherche souvent à se blottir contre lui... Mais accepter son amour signifie aussi accepter la douleur qui l'accompagne."
   },
   "CandleGhost": {
     "localized_name": "Sootseer",
-    "description": "On pensait autrefois que plus la fin du monde approchait, plus sa flamme faiblissait. Les prophètes de malheur ont maintes fois annoncé qu’elle s’éteignait... mais il ne s’agit que d’un simple caprice de Sootseer. Du moins, pour l’instant."
+    "description": "On pensait autrefois que plus la fin du monde approchait, plus sa flamme faiblissait. Les prophètes de malheur ont maintes fois annoncé qu'elle s'éteignait... mais il ne s'agit que d'un simple caprice de Sootseer. Du moins, pour l'instant."
   },
   "CaptainPenguin": {
     "localized_name": "Penking",
-    "description": "En réalité, cette espèce n’a presque aucun lien avec Pengullet. Mais comme on la couvre d’attentions sans raison, elle fait de son mieux pour se donner des airs importants."
+    "description": "En réalité, cette espèce n'a presque aucun lien avec Pengullet. Mais comme on la couvre d'attentions sans raison, elle fait de son mieux pour se donner des airs importants."
   },
   "CaptainPenguin_Black": {
     "localized_name": "Penking Lux",
-    "description": "Pour mieux chasser sous l’eau, il a acquis le pouvoir de l’électricité, ce qui a changé sa couleur. Depuis, les Pengullet le tiennent à distance. Mais allez savoir pourquoi... il s’est trouvé un nouveau disciple : Pengullet Lux."
+    "description": "Pour mieux chasser sous l'eau, il a acquis le pouvoir de l'électricité, ce qui a changé sa couleur. Depuis, les Pengullet le tiennent à distance. Mais allez savoir pourquoi... il s'est trouvé un nouveau disciple : Pengullet Lux."
   },
   "CaravanLeader01": {
-    "localized_name": "Capitaine de Caravane",
+    "localized_name": "Capitaine de caravane",
     "description": null
   },
   "CaravanLeader02": {
-    "localized_name": "Capitaine de Caravane",
+    "localized_name": "Capitaine de caravane",
     "description": null
   },
   "CaravanLeader03": {
-    "localized_name": "Capitaine de Caravane",
+    "localized_name": "Capitaine de caravane",
     "description": null
   },
   "CaravanLeader04": {
-    "localized_name": "Capitaine de Caravane",
+    "localized_name": "Capitaine de caravane",
     "description": null
   },
   "Carbunclo": {
@@ -461,35 +465,39 @@
   },
   "CatBat": {
     "localized_name": "Tombat",
-    "description": "Apparaît soudainement devant d'autres Pals et déploie fièrement ses ailes pour s’exhiber. On pourrait croire à une tentative d’intimidation, mais son expression semble plutôt empreinte d’une étrange extase."
+    "description": "Apparaît soudainement devant d'autres Pals et déploie fièrement ses ailes pour s'exhiber. On pourrait croire à une tentative d'intimidation, mais son expression semble plutôt empreinte d'une étrange extase."
   },
   "CatMage": {
     "localized_name": "Katress",
-    "description": "Manipule les pouvoirs de l’ombre pour exécuter d’étranges sortilèges. Il aime consommer ses aliments crus. Il est en mauvais termes avec Wixen."
+    "description": "Manipule les pouvoirs de l'ombre pour exécuter d'étranges sortilèges. Il aime consommer ses aliments crus. Il est en mauvais termes avec Wixen."
   },
   "CatMage_Fire": {
     "localized_name": "Katress Ignis",
-    "description": "L’éducation de ses parents lui a appris à ne plus se soucier de détails tels que le fait que la nourriture soit crue ou non. Il préfère tout ce qui est épicé. Il est en mauvais termes avec Wixen Noct."
+    "description": "L'éducation de ses parents lui a appris à ne plus se soucier de détails tels que le fait que la nourriture soit crue ou non. Il préfère tout ce qui est épicé. Il est en mauvais termes avec Wixen Noct."
   },
   "CatVampire": {
     "localized_name": "Felbat",
-    "description": "Bondit sur sa proie depuis les ténèbres et l’enferme dans ses ailes semblables à une cape. Mieux vaut ne pas savoir ce qui s’y passe... ni pourquoi l’intérieur de ses ailes est rouge."
+    "description": "Bondit sur sa proie depuis les ténèbres et l'enferme dans ses ailes semblables à une cape. Mieux vaut ne pas savoir ce qui s'y passe... ni pourquoi l'intérieur de ses ailes est rouge."
   },
   "ChickenPal": {
     "localized_name": "Chikipi",
     "description": "Aussi frêle que délicieux, c'est l'un des Pals les plus faibles avec SheepBall. Peu importe combien en sont chassés, ils continuent d'apparaître."
   },
+  "ChickenPal_Gold": {
+    "localized_name": "Chikipi",
+    "description": null
+  },
   "ClioneTwins": {
     "localized_name": "Amione",
-    "description": "Si l’un des deux vient à manquer, un remplaçant surgit de nulle part. Ils reprennent alors leur vie ensemble comme si rien ne s’était passé. Pour eux, l’important est simplement de rester unis."
+    "description": "Si l'un des deux vient à manquer, un remplaçant surgit de nulle part. Ils reprennent alors leur vie ensemble comme si rien ne s'était passé. Pour eux, l'important est simplement de rester unis."
   },
   "CloverFairy": {
     "localized_name": "Clovee",
-    "description": "Autrefois, certains individus arboraient trois feuilles ou plus sur le front. Considérés comme des symboles de chance, les spécimens aux feuilles abondantes ont été capturés en masse. L’espèce a depuis commencé à évoluer vers un nombre de feuilles moindre."
+    "description": "Autrefois, certains individus arboraient trois feuilles ou plus sur le front. Considérés comme des symboles de chance, les spécimens aux feuilles abondantes ont été capturés en masse. L'espèce a depuis commencé à évoluer vers un nombre de feuilles moindre."
   },
   "ClownRabbit": {
     "localized_name": "Dupin",
-    "description": "Il arrive parfois que la doublure qu’il invoque finisse par le remplacer. Lui-même ne saurait dire si le Dupin d'hier est le Dupin d'aujourd'hui."
+    "description": "Il arrive parfois que la doublure qu'il invoque finisse par le remplacer. Lui-même ne saurait dire si le Dupin d'hier est le Dupin d'aujourd'hui."
   },
   "ColorfulBird": {
     "localized_name": "Tocotoco",
@@ -501,7 +509,7 @@
   },
   "CubeTurtle": {
     "localized_name": "Tetroise",
-    "description": "Les pierres empilées sur son dos semblent dotées d’une volonté propre. Si on les retire et les laisse à distance, elles se mettent à bouger toutes seules pour retrouver leur place."
+    "description": "Les pierres empilées sur son dos semblent dotées d'une volonté propre. Si on les retire et les laisse à distance, elles se mettent à bouger toutes seules pour retrouver leur place."
   },
   "CubeTurtle_Neutral": {
     "localized_name": "Tetroise Primo",
@@ -509,7 +517,7 @@
   },
   "CuteButterfly": {
     "localized_name": "Cinnamoth",
-    "description": "Inhaler ses écailles procure un plaisir incomparable. Bien que des mesures aient été envisagées pour renforcer la régulation, les associations de protection des Pals s’y sont farouchement opposées, empêchant toute avancée."
+    "description": "Inhaler ses écailles procure un plaisir incomparable. Bien que des mesures aient été envisagées pour renforcer la régulation, les associations de protection des Pals s'y sont farouchement opposées, empêchant toute avancée."
   },
   "CuteFox": {
     "localized_name": "Vixy",
@@ -521,7 +529,7 @@
   },
   "DandelionGirl": {
     "localized_name": "Souffline",
-    "description": "Peut enfermer ses mauvais souvenirs dans ses touffes de coton. Il ne reste alors qu’au vent d’emporter sa morosité."
+    "description": "Peut enfermer ses mauvais souvenirs dans ses touffes de coton. Il ne reste alors qu'au vent d'emporter sa morosité."
   },
   "DarkAlien": {
     "localized_name": "Xenovader",
@@ -533,15 +541,15 @@
   },
   "DarkCrow": {
     "localized_name": "Cawgnito",
-    "description": "Autrefois, il sillonnait librement le ciel. Mais après avoir perdu face à Galeclaw, il y renonça pour vivre discrètement dans l’obscurité."
+    "description": "Autrefois, il sillonnait librement le ciel. Mais après avoir perdu face à Galeclaw, il y renonça pour vivre discrètement dans l'obscurité."
   },
   "DarkFlameFox": {
     "localized_name": "Majex",
-    "description": "Les mains sur les hanches donnent l’impression que ce Pal prend la pose. En réalité, il ne fait que lutter pour ne pas basculer sous le poids de sa queue et de ses cheveux."
+    "description": "Les mains sur les hanches donnent l'impression que ce Pal prend la pose. En réalité, il ne fait que lutter pour ne pas basculer sous le poids de sa queue et de ses cheveux."
   },
   "DarkMechaDragon": {
     "localized_name": "Xenolord",
-    "description": "- Arrivée à destination. Spécimen : priorité à la recherche du |Dragon Météore|. - Remarque : le délai de soumission est dépassé de <://Error_Code:126DC> années. - Mise à jour : aucune trace de soumission trouvée. Naturalisation confirmée. L'élimination commence. - Note interne : Ne pas oublier ni consommer d’informations critiques !"
+    "description": "- Arrivée à destination. Spécimen : priorité à la recherche du « Dragon Météore ». - Remarque : le délai de soumission est dépassé de < ://Error_Code:146DC > années. - Mise à jour : aucune trace de soumission trouvée. Naturalisation confirmée. L'élimination commence. - Note interne : Ne pas oublier ni consommer d'informations critiques !"
   },
   "DarkScorpion": {
     "localized_name": "Menasting",
@@ -549,10 +557,10 @@
   },
   "DarkScorpion_Ground": {
     "localized_name": "Menasting Terra",
-    "description": "Son corps est une entité d’énergie dont l’intérieur est entièrement vide. Il remplit sa carapace de terre et de minéraux afin d’atteindre une masse écrasante. Ceux qui sont frappés par lui ne peuvent qu’émettre des gémissements dignes de l’enfer."
+    "description": "Son corps est une entité d'énergie dont l'intérieur est entièrement vide. Il remplit sa carapace de terre et de minéraux afin d'atteindre une masse écrasante. Ceux qui sont frappés par lui ne peuvent qu'émettre des gémissements dignes de l'enfer."
   },
   "DeathPenalty_guide": {
-    "localized_name": "Paldresseuse Aguerrie",
+    "localized_name": "Paldresseuse aguerrie",
     "description": null
   },
   "Deer": {
@@ -563,13 +571,17 @@
     "localized_name": "Eikthyrdeer Terra",
     "description": "L'individu aux bois les plus durs devient le chef. Mais il perd ce statut quand ces derniers tombent. Il doit alors quitter le troupeau pour retourner à la terre."
   },
+  "DesertBoss": {
+    "localized_name": "Marcus",
+    "description": null
+  },
   "Doctor": {
     "localized_name": "Habitant de l'Île",
     "description": null
   },
   "DomeArmorDragon": {
     "localized_name": "Aegidron",
-    "description": "Autrefois, à une époque où les moyens de communication étaient rares, on envoyait parfois de simples signaux en faisant clignoter la lumière à l’intérieur des ailes de Aegidron."
+    "description": "Autrefois, à une époque où les moyens de communication étaient rares, on envoyait parfois de simples signaux en faisant clignoter la lumière à l'intérieur des ailes d'Aegidron."
   },
   "DreamDemon": {
     "localized_name": "Daedream",
@@ -577,7 +589,7 @@
   },
   "DrillGame": {
     "localized_name": "Digtoise",
-    "description": "Il existe un conte intitulé « La foreuse de Digtoise ». Il raconte l’histoire d’un Digtoise possédant à la fois la carapace la plus résistante et la foreuse la plus perçante, qui réfléchit aux paradoxes du monde."
+    "description": "Il existe un conte intitulé « La foreuse de Digtoise ». Il raconte l'histoire d'un Digtoise possédant à la fois la carapace la plus résistante et la foreuse la plus perçante, qui réfléchit aux paradoxes du monde."
   },
   "Eagle": {
     "localized_name": "Galeclaw",
@@ -593,7 +605,7 @@
   },
   "ElecLizard": {
     "localized_name": "Slowatt",
-    "description": "Ils font ce qu’ils veulent, dorment quand ils veulent et mangent ce qui leur plaît. Pour maintenir un tel mode de vie, les Slowatt doivent sûrement faire des efforts en secret. ...Du moins, c’est ce que les anciens habitants de l’île préféraient croire."
+    "description": "Ils font ce qu'ils veulent, dorment quand ils veulent et mangent ce qui leur plaît. Pour maintenir un tel mode de vie, les Slowatt doivent sûrement faire des efforts en secret. ...Du moins, c'est ce que les anciens habitants de l'île préféraient croire."
   },
   "ElecPanda": {
     "localized_name": "Grizzbolt",
@@ -601,15 +613,19 @@
   },
   "ElecPomeranian": {
     "localized_name": "Puffolt",
-    "description": "Lorsqu’il est plongé dans l’eau, son pelage duveteux en absorbe une grande quantité. En se secouant pour l’expulser, il libère une grande décharge électrique. Se baigner avec lui est à vos risques et périls."
+    "description": "Lorsqu'il est plongé dans l'eau, son pelage duveteux en absorbe une grande quantité. En se secouant pour l'expulser, il libère une grande décharge électrique. Se baigner avec lui est à vos risques et périls."
   },
   "ElecSnail": {
     "localized_name": "Snock",
-    "description": "Jeter un Snock dans son bain afin de profiter d’un bain électrique est une méthode de santé traditionnelle. Autrement dit, une activité dangereuse."
+    "description": "Jeter un Snock dans son bain afin de profiter d'un bain électrique est une méthode de santé traditionnelle. Autrement dit, une activité dangereuse."
   },
   "ElecSnail_Ground": {
-    "localized_name": "Snock Lux",
-    "description": "Autrefois, on chauffait un Snock Lux avant de le jeter dans l’eau du bain afin d’en élever brutalement la température. Longtemps tombée en désuétude, cette pratique connaît aujourd’hui un regain d’intérêt."
+    "localized_name": "Snock Terra",
+    "description": "Autrefois, on chauffait un Snock Terra avant de le jeter dans l'eau du bain afin d'en élever brutalement la température. Longtemps tombée en désuétude, cette pratique connaît aujourd'hui un regain d'intérêt."
+  },
+  "ElectricBoss": {
+    "localized_name": "Axel",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "Habitant de l'Île",
@@ -684,15 +700,15 @@
     "description": null
   },
   "Epicure01": {
-    "localized_name": "Chasseur de Cuisine Raffinée",
+    "localized_name": "Chasseur de cuisine raffinée",
     "description": null
   },
   "Escort_PalTamer01": {
-    "localized_name": "Paldresseur Protecteur",
+    "localized_name": "Paldresseur protecteur",
     "description": null
   },
   "Escort_Warrior01": {
-    "localized_name": "Mercenaire Protecteur",
+    "localized_name": "Mercenaire protecteur",
     "description": null
   },
   "FairyDragon": {
@@ -701,11 +717,11 @@
   },
   "FairyDragon_Water": {
     "localized_name": "Elphidran Aqua",
-    "description": "Aussi innocent qu'il en a l'air. C'est peut-être ce qui explique l'absence totale de mauvaises intentions dans ses actions."
+    "description": "Aussi innocent qu'il en a l'air. C'est peut-être ce qui explique l'absence totale de mauvaises intentions dans ses actions, même après avoir tué quelqu'un."
   },
   "FeatherOstrich": {
     "localized_name": "Dazemu",
-    "description": "Un pas, oubliez vos doutes. Deux pas, oubliez vos soucis. Trois pas, oubliez vos peurs. Et affrontez n’importe quel ennemi."
+    "description": "Un pas, oubliez vos doutes. Deux pas, oubliez vos soucis. Trois pas, oubliez vos peurs. Et affrontez n'importe quel ennemi."
   },
   "Female_DTairikuPeople01_v01": {
     "localized_name": "Habitant de l'Île",
@@ -736,7 +752,7 @@
     "description": null
   },
   "Female_Kunoichi01": {
-    "localized_name": "Alliance Azurée — Exécuteur",
+    "localized_name": "Alliance azurée – exécuteur",
     "description": null
   },
   "Female_Nomad01_v01": {
@@ -768,7 +784,7 @@
     "description": null
   },
   "Female_Presenter01": {
-    "localized_name": "Paldresseur Amical",
+    "localized_name": "Paldresseuse amicale",
     "description": null
   },
   "Female_Ranger01_v01": {
@@ -812,7 +828,7 @@
     "description": null
   },
   "Female_Soldier03_Invader": {
-    "localized_name": "Paldresseuses Jumelles",
+    "localized_name": "Paldresseuses jumelles",
     "description": null
   },
   "Female_Soldier04": {
@@ -820,7 +836,7 @@
     "description": null
   },
   "Female_Soldier04_Invader": {
-    "localized_name": "Paldresseuses Jumelles",
+    "localized_name": "Paldresseuses jumelles",
     "description": null
   },
   "Female_SorajimaPeople01": {
@@ -861,59 +877,59 @@
   },
   "FengyunDeeper": {
     "localized_name": "Fenglope",
-    "description": "Il y a bien longtemps, sa beauté en faisait un sujet de prédilection pour les peintres. Mais avec le temps, sa fourrure et ses cornes ont fini par servir de matériaux pour créer des œuvres d’art."
+    "description": "Il y a bien longtemps, sa beauté en faisait un sujet de prédilection pour les peintres. Mais avec le temps, sa fourrure et ses cornes ont fini par servir de matériaux pour créer des œuvres d'art."
   },
   "FengyunDeeper_Electric": {
     "localized_name": "Fenglope Lux",
     "description": "Il y a bien longtemps, on pensait que dessiner un Fenglope Lux ferait s'abattre la foudre sur soi. Mais au fil des années, les représentations de Fenglope Lux devinrent des sortes d'amulettes pour se prémunir contre cette même foudre."
   },
   "FireCult_FlameThrower": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_FlameThrower_Invader": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_FlameThrower_Relax": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_GrenadeLauncher": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_MissileLauncher": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_Prisoner": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_Rifle": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_Rifle_Invader": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_Rifle_Relax": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireCult_RocketLauncher": {
-    "localized_name": "Confrérie des Flammes Éternelles - Martyre",
+    "localized_name": "Confrérie des flammes éternelles – martyr",
     "description": null
   },
   "FireKirin": {
     "localized_name": "Pyrin",
-    "description": "Son corps entier agit comme un organe de dissipation thermique extrêmement efficace, lui conférant une endurance remarquable. Lorsqu’on le monte, il prend soin d’éviter de brûler son cavalier."
+    "description": "Son corps entier agit comme un organe de dissipation thermique extrêmement efficace, lui conférant une endurance remarquable. Lorsqu'on le monte, il prend soin d'éviter de brûler son cavalier."
   },
   "FireKirin_Dark": {
     "localized_name": "Pyrin Noct",
-    "description": "Il brûle une mystérieuse matière noire pour produire de l’énergie et rejette les particules obscures restantes par tout son corps. Lorsqu’on le monte, il veille à éviter que son cavalier ne sombre dans les ténèbres."
+    "description": "Il brûle une mystérieuse matière noire pour produire de l'énergie et rejette les particules obscures restantes par tout son corps. Lorsqu'on le monte, il veille à éviter que son cavalier ne sombre dans les ténèbres."
   },
   "FlameBambi": {
     "localized_name": "Rooby",
@@ -925,11 +941,11 @@
   },
   "FlowerDinosaur": {
     "localized_name": "Dinossom",
-    "description": "Échappe à tout contrôle une fois en colère et se déchaîne comme une tornade. L’expression « marcher sur la queue d’un Dinossom » signifie mettre quelqu’un en colère."
+    "description": "Échappe à tout contrôle une fois en colère et se déchaîne comme une tornade. L'expression « marcher sur la queue d'un Dinossom » signifie mettre quelqu'un en colère."
   },
   "FlowerDinosaur_Electric": {
     "localized_name": "Dinossom Lux",
-    "description": "Frappé par la foudre, il a échappé de peu à la mort. L’expression « la foudre frappe un Dinossom Lux » signifie échapper de justesse à la mort."
+    "description": "Frappé par la foudre, il a échappé de peu à la mort. L'expression « la foudre frappe un Dinossom Lux » signifie échapper de justesse à la mort."
   },
   "FlowerDoll": {
     "localized_name": "Petallia",
@@ -937,11 +953,11 @@
   },
   "FlowerDoll_Fire": {
     "localized_name": "Petallia Ignis",
-    "description": "À la fin de sa vie, il se consume et se réduit en cendres. Le sol alentour devient particulièrement fertile, pendant une dizaine d’années, une végétation abondante y prospère."
+    "description": "À la fin de sa vie, il se consume et se réduit en cendres. Le sol alentour devient particulièrement fertile, pendant une dizaine d'années, une végétation abondante y prospère."
   },
   "FlowerPrince": {
     "localized_name": "Dandilord",
-    "description": "Depuis des temps immémoriaux, il demeure auprès de l’Arbre, protégeant inlassablement quelque chose. Ce qu’il protège aujourd’hui, et pour quelle raison, Dandilord ne cherche pas à le discerner. Car l’Arbre, lui, en détient le savoir. Et seule la brume qu’il manipule laisse entrevoir la vérité."
+    "description": "Depuis des temps immémoriaux, il demeure auprès de l'Arbre, protégeant inlassablement quelque chose. Ce qu'il protège aujourd'hui, et pour quelle raison, Dandilord ne cherche pas à le discerner. Car l'Arbre, lui, en détient le savoir. Et seule la brume qu'il manipule laisse entrevoir la vérité."
   },
   "FlowerRabbit": {
     "localized_name": "Flopie",
@@ -949,47 +965,63 @@
   },
   "FluffyBird": {
     "localized_name": "Muffly",
-    "description": "Le duvet autour de son visage absorbe les chocs. Même projeté au loin, il s’en sort sans difficulté. En revanche, il a du mal à lisser ses plumes et ne peut pas se gratter là où ça démange, ce qui le frustre un peu."
+    "description": "Le duvet autour de son visage absorbe les chocs. Même projeté au loin, il s'en sort sans difficulté. En revanche, il a du mal à lisser ses plumes et ne peut pas se gratter là où ça démange, ce qui le frustre un peu."
   },
   "FlyingManta": {
     "localized_name": "Celaray",
-    "description": "Chevauche le vent et voyage au gré de ses envies. Lorsqu’il trouve un partenaire au fil de sa route, son voyage s’achève."
+    "description": "Chevauche le vent et voyage au gré de ses envies. Lorsqu'il trouve un partenaire au fil de sa route, son voyage s'achève."
   },
   "FlyingManta_Thunder": {
     "localized_name": "Celaray Lux",
-    "description": "Ses motifs tape-à-l'œil l'aident à trouver un partenaire. Mais les nombreux accidents causés par ses chocs électriques ont fini par faire du motif rayé jaune et noir un symbole de danger sur l'île."
+    "description": "Ses motifs tape-à-l'œil l'aident à trouver un partenaire. Mais les nombreux accidents d'électrocution causés par Celaray Lux ont fini par faire du motif rayé jaune et noir un symbole de danger sur l'île."
+  },
+  "ForestBoss": {
+    "localized_name": "Lily",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "Lily",
+    "description": null
   },
   "FoxExorcist": {
     "localized_name": "Flaracle",
-    "description": "Il concentre son esprit pour lire l’avenir dans les flammes. Si l’avenir qu’il aperçoit ne lui convient pas, il recommence jusqu’à en obtenir un favorable. C’est pourquoi son avenir brille toujours !"
+    "description": "Il concentre son esprit pour lire l'avenir dans les flammes. Si l'avenir qu'il aperçoit ne lui convient pas, il recommence jusqu'à en obtenir un favorable. C'est pourquoi son avenir brille toujours !"
   },
   "FoxMage": {
     "localized_name": "Wixen",
-    "description": "Manipule le pouvoir de la lumière et exécute de mystérieux sorts. Il préfère tout manger bien grillé, voire très cuit. Ne s’entend pas avec Katress."
+    "description": "Manipule le pouvoir de la lumière et exécute de mystérieux sorts. Il préfère tout manger bien grillé, voire très cuit. Ne s'entend pas avec Katress."
   },
   "FoxMage_Dark": {
     "localized_name": "Wixen Noct",
-    "description": "L’éducation de ses parents l’a amené à ne plus se soucier de détails comme le fait que la nourriture soit cuite ou non. Il préfère tout ce qui est sucré. Ne s’entend pas avec Katress Ignis."
+    "description": "L'éducation de ses parents l'a amené à ne plus se soucier de détails comme le fait que la nourriture soit cuite ou non. Il préfère tout ce qui est sucré. Ne s'entend pas avec Katress Ignis."
   },
   "GYM_BlackGriffon": {
     "localized_name": "Victor & Shadowbeak",
-    "description": "Une existence taboue née au terme de la folie. Ses liens génétiques avec les autres Pals ont disparu, à tel point qu’il pourrait bien ne plus appartenir à leur espèce."
+    "description": "Une existence taboue née au terme de la folie. Ses liens génétiques avec les autres Pals ont disparu, à tel point qu'il pourrait bien ne plus appartenir à leur espèce."
   },
   "GYM_BlackGriffon_2": {
     "localized_name": "Victor & Shadowbeak",
-    "description": "Une existence taboue née au terme de la folie. Ses liens génétiques avec les autres Pals ont disparu, à tel point qu’il pourrait bien ne plus appartenir à leur espèce."
+    "description": "Une existence taboue née au terme de la folie. Ses liens génétiques avec les autres Pals ont disparu, à tel point qu'il pourrait bien ne plus appartenir à leur espèce."
   },
   "GYM_BlackGriffon_2_Avatar": {
     "localized_name": "Victor & Shadowbeak",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Victor & Shadowbeak",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "Auri & Shaolong",
-    "description": "Le jour où il rencontre l’être avec qui il doit partager sa vie, il retire l’anneau flottant près du centre de son corps et l’échange avec le sien."
+    "description": "Le jour où il rencontre l'être avec qui il doit partager sa vie, il retire l'anneau flottant au milieu de son corps pour l'échanger avec celui de son partenaire."
   },
   "GYM_BlueSkyDragon_2": {
     "localized_name": "Auri & Shaolong",
-    "description": "Le jour où il rencontre l’être avec qui il doit partager sa vie, il retire l’anneau flottant près du centre de son corps et l’échange avec le sien."
+    "description": "Le jour où il rencontre l'être avec qui il doit partager sa vie, il retire l'anneau flottant au milieu de son corps pour l'échanger avec celui de son partenaire."
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Auri & Shaolong",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "Zoe & Grizzbolt",
@@ -1005,11 +1037,19 @@
   },
   "GYM_Horus": {
     "localized_name": "Marcus & Faleris",
-    "description": "Lorsqu’il repère un groupe de proies, il déchaîne un tourbillon de flammes qui réduit toute la zone en cendres. Les terres où vivent les Faleris dégagent une délicieuse odeur."
+    "description": "Lorsqu'il repère un groupe de proies, il déchaîne un tourbillon de flammes qui réduit toute la zone en cendres. Les terres où vivent les Faleris dégagent une délicieuse odeur."
   },
   "GYM_Horus_2": {
     "localized_name": "Marcus & Faleris",
-    "description": "Lorsqu’il repère un groupe de proies, il déchaîne un tourbillon de flammes qui réduit toute la zone en cendres. Les terres où vivent les Faleris dégagent une délicieuse odeur."
+    "description": "Lorsqu'il repère un groupe de proies, il déchaîne un tourbillon de flammes qui réduit toute la zone en cendres. Les terres où vivent les Faleris dégagent une délicieuse odeur."
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "Marcus & Faleris",
+    "description": null
   },
   "GYM_LilyQueen": {
     "localized_name": "Lily & Lyleen",
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "Lily & Lyleen",
     "description": "Calme et plein de bienveillance, ce Pal veille sur les petits Pals ayant perdu leurs parents. Pour les discipliner, il utilise un SolarBeam à pleine puissance."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Lily & Lyleen",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "Saya & Selyne",
@@ -1031,6 +1075,10 @@
     "localized_name": "Selyne",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Saya & Selyne",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "Björn & Bastigor",
     "description": "La vue de tout objet rond lui donne une envie irrépressible de le frapper. Pour SnowTigerBeastMan, le plus grand défi — après simplement vivre — est de réussir à faire un bonhomme de neige."
@@ -1039,13 +1087,21 @@
     "localized_name": "Björn & Bastigor",
     "description": "La vue de tout objet rond lui donne une envie irrépressible de le frapper. Pour SnowTigerBeastMan, le plus grand défi — après simplement vivre — est de réussir à faire un bonhomme de neige."
   },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "Björn & Bastigor",
+    "description": null
+  },
   "GYM_ThunderDragonMan": {
     "localized_name": "Axel & Orserk",
-    "description": "Il fait circuler un courant électrique dans les blessures de ses adversaires, les brûlant de l’intérieur. Les combats entre Orserk se règlent en un instant."
+    "description": "Il fait circuler un courant électrique dans les blessures de ses adversaires, les brûlant de l'intérieur. Les combats entre Orserk se règlent en un instant."
   },
   "GYM_ThunderDragonMan_2": {
     "localized_name": "Axel & Orserk",
-    "description": "Il fait circuler un courant électrique dans les blessures de ses adversaires, les brûlant de l’intérieur. Les combats entre Orserk se règlent en un instant."
+    "description": "Il fait circuler un courant électrique dans les blessures de ses adversaires, les brûlant de l'intérieur. Les combats entre Orserk se règlent en un instant."
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Axel & Orserk",
+    "description": null
   },
   "GYM_WorldTreeDragon": {
     "localized_name": "Zenara & Astralym",
@@ -1055,21 +1111,25 @@
     "localized_name": "Zenara & Astralym",
     "description": "Vestige d'un mystérieux Pal qui s'abattit sur Palpagos dans un passé lointain. Porteur de la Calamité, il sema la destruction avant d'être scellé pendant des siècles. Il fut finalement vaincu par un certain Paldresseur."
   },
+  "GYM_WorldTreeDragon_3": {
+    "localized_name": "Zenara & Astralym",
+    "description": "Vestige d'un mystérieux Pal qui s'abattit sur Palpagos dans un passé lointain. Porteur de la Calamité, il sema la destruction avant d'être scellé pendant des siècles. Il fut finalement vaincu par un certain Paldresseur."
+  },
   "Ganesha": {
     "localized_name": "Teafant",
     "description": "Une grande quantité d'eau s'écoule de ce qui semble être sa trompe, mais il ne s'agirait là que de mucus nasal. Des discussions animées occupent ainsi les chercheurs."
   },
   "Garm": {
     "localized_name": "Direhowl",
-    "description": "Le lien entre les Direhowl et les humains s’est estompé depuis longtemps, mais leur mode de chasse trouve son origine dans les chasses qu’ils menaient autrefois à leurs côtés."
+    "description": "Le lien entre les Direhowl et les humains s'est estompé depuis longtemps, mais leur mode de chasse trouve son origine dans les chasses qu'ils menaient autrefois à leurs côtés."
   },
   "GhostAnglerfish": {
     "localized_name": "Ghangler",
-    "description": "Un leurre lumineux qui perce les ténèbres. Les Pals égarés, attirés par sa lueur, n’ont plus aucune chance de lui échapper... Car GhostAnglerFish les guidera sans relâche, jusqu’à ce qu’ils retrouvent enfin le chemin de leur foyer."
+    "description": "Un leurre lumineux qui perce les ténèbres. Les Pals égarés, attirés par sa lueur, n'ont plus aucune chance de lui échapper... Car GhostAnglerFish les guidera sans relâche, jusqu'à ce qu'ils retrouvent enfin le chemin de leur foyer."
   },
   "GhostAnglerfish_Fire": {
     "localized_name": "Ghangler Ignis",
-    "description": "Son leurre incandescent ne sert pas qu’à attirer les proies, mais aussi à cuire de savoureux mets. Les Pals, attirés par l’odeur alléchante, ne peuvent plus s’échapper une fois repérés par Ghangler Ignis... car ils seront chaleureusement invités à partager un bon repas."
+    "description": "Son leurre incandescent ne sert pas qu'à attirer les proies, mais aussi à cuire de savoureux mets. Les Pals, attirés par l'odeur alléchante, ne peuvent plus s'échapper une fois repérés par Ghangler Ignis... car ils seront chaleureusement invités à partager un bon repas."
   },
   "GhostBeast": {
     "localized_name": "Maraith",
@@ -1081,7 +1141,7 @@
   },
   "GhostDragon": {
     "localized_name": "Eidrolon",
-    "description": "Un nouveau Pal récemment observé. D’un tempérament calme et docile, il mène une vie paisible et libre. Il n’est désormais lié à rien ni à personne."
+    "description": "Un nouveau Pal récemment observé. D'un tempérament calme et docile, il mène une vie paisible et libre. Il n'est désormais lié à rien ni à personne."
   },
   "GhostDragon_Fire": {
     "localized_name": "Eidrolon Ignis",
@@ -1089,11 +1149,11 @@
   },
   "GhostRabbit": {
     "localized_name": "Nitemary",
-    "description": "Porte sa propre âme avec lui. Lorsqu’il trouve un partenaire à son goût, il lui arrache son âme de force pour la mêler à la sienne et ne faire qu’un."
+    "description": "Porte sa propre âme avec lui. Lorsqu'il trouve un partenaire à son goût, il lui arrache son âme de force pour la mêler à la sienne et ne faire qu'un."
   },
   "GhostRabbit_Grass": {
     "localized_name": "Nitemary Botan",
-    "description": "Porte sa propre âme avec lui. Lorsqu’il trouve quelqu’un qu’il aime profondément, il lui lance la sienne pour la mêler à celle de l’autre et ne faire qu’un."
+    "description": "Porte sa propre âme avec lui. Lorsqu'il trouve quelqu'un qu'il aime profondément, il lui lance la sienne pour la mêler à celle de l'autre et ne faire qu'un."
   },
   "GoldenHorse": {
     "localized_name": "Gildane",
@@ -1117,27 +1177,27 @@
   },
   "GrassGolem": {
     "localized_name": "Dualith",
-    "description": "Une seule vie, mais deux consciences. Parfois, leurs avis divergent et cela tourne vite à la dispute. Tant qu’elles ne se sont pas réconciliées, personne ne sait où cette armure va se diriger !"
+    "description": "Une seule vie, mais deux consciences. Parfois, leurs avis divergent et cela tourne vite à la dispute. Tant qu'elles ne se sont pas réconciliées, personne ne sait où cette armure va se diriger !"
   },
   "GrassGolem_Dark": {
     "localized_name": "Dualith Noct",
-    "description": "Une seule vie, mais deux consciences. Les désaccords sont fréquents au quotidien, et les disputes ne manquent pas. Pourtant, dès que le combat commence, cœur et corps ne font plus qu’un !"
+    "description": "Une seule vie, mais deux consciences. Les désaccords sont fréquents au quotidien, et les disputes ne manquent pas. Pourtant, dès que le combat commence, cœur et corps ne font plus qu'un !"
   },
   "GrassMammoth": {
     "localized_name": "Mammorest",
-    "description": "La végétation sur le dos d’un Mammorest varie d’un individu à l’autre. Autrefois prisé comme ornement vivant, il existait même des spécialistes chargés de l’élaguer."
+    "description": "La végétation sur le dos d'un Mammorest varie d'un individu à l'autre. Autrefois prisé comme ornement vivant, il existait même des spécialistes chargés de l'élaguer."
   },
   "GrassMammoth_Ice": {
     "localized_name": "Mammorest Cryst",
-    "description": "La végétation sur son dos est propre à chaque individu. On a déjà retrouvé, sur le dos d’un Mammorest Cryst, des graines de plantes considérées comme éteintes, encore à l’état gelé."
+    "description": "La végétation sur son dos est propre à chaque individu. On a déjà retrouvé, sur le dos d'un Mammorest Cryst, des graines de plantes considérées comme éteintes, encore à l'état gelé."
   },
   "GrassMinotaur": {
     "localized_name": "Elgrove",
-    "description": "Les feuilles accrochées à ses cornes ne peuvent être arrachées, quel que soit l’effort fourni. Lorsqu’elles tombent d’elles-mêmes, Elgrove comprend que sa fin est proche."
+    "description": "Les feuilles accrochées à ses cornes ne peuvent être arrachées, quel que soit l'effort fourni. Lorsqu'elles tombent d'elles-mêmes, Elgrove comprend que sa fin est proche."
   },
   "GrassMinotaur_Ice": {
     "localized_name": "Elgrove Cryst",
-    "description": "De son vivant, ses cornes de glace ne fondent jamais. Mais dès que l’eau s’en met à couler, Elgrove Cryst sait que ses derniers instants approchent."
+    "description": "De son vivant, ses cornes de glace ne fondent jamais. Mais dès que l'eau s'en met à couler, Elgrove Cryst sait que ses derniers instants approchent."
   },
   "GrassPanda": {
     "localized_name": "Mossanda",
@@ -1157,7 +1217,7 @@
   },
   "GrimGirl": {
     "localized_name": "Splatterina",
-    "description": "Son instinct le pousse à réduire ses proies en charpie. L'ordre d'arrachage des membres dépend de l'espèce. Il n'y a donc qu'à prier pour que la tête arrive en premier."
+    "description": "Son instinct le pousse à réduire ses proies en charpie. L'ordre dans lequel il les démembre varie d'un individu à l'autre. Une fois pris par Splatterina, il ne reste qu'à prier pour que la tête vienne en premier."
   },
   "Guard_Rifle": {
     "localized_name": "Garde",
@@ -1169,7 +1229,7 @@
   },
   "GuardianDog": {
     "localized_name": "Yakumo",
-    "description": "Doté d’une nature qui repousse le mal, il était censé devenir un partenaire de choix et entretenir durablement de bonnes relations avec les habitants de l’île. Aujourd’hui, les Yakumo dressent une barrière maléfique entre eux et les humains."
+    "description": "Doté d'une nature qui repousse le mal, il était censé devenir un partenaire de choix et entretenir durablement de bonnes relations avec les habitants de l'île. Aujourd'hui, les Yakumo dressent une barrière maléfique entre eux et les humains."
   },
   "HadesBird": {
     "localized_name": "Helzephyr",
@@ -1177,7 +1237,7 @@
   },
   "HadesBird_Electric": {
     "localized_name": "Helzephyr Lux",
-    "description": "Fait s’abattre la foudre des enfers. Considéré comme une sous-espèce de Helzephyr, mais une autre théorie avance que c’est au contraire un Helzephyr Lux frappé par cette foudre qui serait devenu Helzephyr."
+    "description": "Fait s'abattre la foudre des enfers. Considéré comme une sous-espèce de Helzephyr, mais une autre théorie avance que c'est au contraire un Helzephyr Lux frappé par cette foudre qui serait devenu Helzephyr."
   },
   "HadesBird_Oilrig": {
     "localized_name": "Helzephyr",
@@ -1221,11 +1281,11 @@
   },
   "HoodGhost": {
     "localized_name": "Hoodle",
-    "description": "Lorsqu’il s’endort, il se dissipe. Lorsqu’il s’endort, il n’est plus là. Puisqu’un Hoodle endormi n’existe pas, c’est qu’il ne dort pas."
+    "description": "Lorsqu'il s'endort, il se dissipe. Lorsqu'il s'endort, il n'est plus là. Puisqu'un Hoodle endormi n'existe pas, c'est qu'il ne dort pas."
   },
   "Horus": {
     "localized_name": "Faleris",
-    "description": "Lorsqu’il repère un groupe de proies, il déchaîne un tourbillon de flammes qui réduit toute la zone en cendres. Les terres où vivent les Faleris dégagent une délicieuse odeur."
+    "description": "Lorsqu'il repère un groupe de proies, il déchaîne un tourbillon de flammes qui réduit toute la zone en cendres. Les terres où vivent les Faleris dégagent une délicieuse odeur."
   },
   "Horus_Oilrig": {
     "localized_name": "Faleris",
@@ -1233,231 +1293,231 @@
   },
   "Horus_Water": {
     "localized_name": "Faleris Aqua",
-    "description": "Lorsqu’il repère un troupeau de proies, il déchaîne un puissant courant qui emporte tout sur son passage. La plupart du temps, ses proies sont simplement emportées au loin, ce qui laisse sérieusement planer le doute quant à l’efficacité de sa chasse."
+    "description": "Lorsqu'il repère un troupeau de proies, il déchaîne un puissant courant qui emporte tout sur son passage. La plupart du temps, ses proies sont simplement emportées au loin, ce qui laisse sérieusement planer le doute quant à l'efficacité de sa chasse."
   },
   "Hunter_Bat": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Hunter_Bat_Invader": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Hunter_BowGun": {
-    "localized_name": "Braconniers — Arbalétrier",
+    "localized_name": "Braconniers – arbalétrier",
     "description": null
   },
   "Hunter_BowGun_Oilrig": {
-    "localized_name": "Braconniers — Arbalétrier",
+    "localized_name": "Braconniers – arbalétrier",
     "description": null
   },
   "Hunter_Fat_GatlingGun": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Hunter_Fat_GatlingGun_Invader": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Hunter_Fat_GatlingGun_LargeOilrig": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Hunter_Fat_GatlingGun_MiniOilrig": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Hunter_Fat_GatlingGun_Oilrig": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Hunter_Fat_GatlingGun_Tower": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Hunter_Fat_Prisoner": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Hunter_FlameThrower": {
-    "localized_name": "Braconniers — Nettoyeur",
+    "localized_name": "Braconniers – nettoyeur",
     "description": null
   },
   "Hunter_FlameThrower_Invader": {
-    "localized_name": "Braconniers — Nettoyeur",
+    "localized_name": "Braconniers – nettoyeur",
     "description": null
   },
   "Hunter_FlameThrower_LargeOilrig": {
-    "localized_name": "Braconniers — Nettoyeur",
+    "localized_name": "Braconniers – nettoyeur",
     "description": null
   },
   "Hunter_FlameThrower_MiiniOilrig": {
-    "localized_name": "Braconniers — Nettoyeur",
+    "localized_name": "Braconniers – nettoyeur",
     "description": null
   },
   "Hunter_FlameThrower_Oilrig": {
-    "localized_name": "Braconniers — Nettoyeur",
+    "localized_name": "Braconniers – nettoyeur",
     "description": null
   },
   "Hunter_Grenade": {
-    "localized_name": "Braconniers — Grenadier",
+    "localized_name": "Braconniers – grenadier",
     "description": null
   },
   "Hunter_GrenadeLauncher": {
-    "localized_name": "Braconniers — Vétéran",
+    "localized_name": "Braconniers – vétéran",
     "description": null
   },
   "Hunter_GrenadeLauncher_LargeOilrig": {
-    "localized_name": "Braconniers — Vétéran",
+    "localized_name": "Braconniers – vétéran",
     "description": null
   },
   "Hunter_GrenadeLauncher_Oilrig": {
-    "localized_name": "Braconniers — Vétéran",
+    "localized_name": "Braconniers – vétéran",
     "description": null
   },
   "Hunter_Grenade_Invader": {
-    "localized_name": "Braconniers — Grenadier",
+    "localized_name": "Braconniers – grenadier",
     "description": null
   },
   "Hunter_Grenade_LargeOilrig": {
-    "localized_name": "Braconniers — Grenadier",
+    "localized_name": "Braconniers – grenadier",
     "description": null
   },
   "Hunter_Grenade_MiniOilrig": {
-    "localized_name": "Braconniers — Grenadier",
+    "localized_name": "Braconniers – grenadier",
     "description": null
   },
   "Hunter_Grenade_Oilrig": {
-    "localized_name": "Braconniers — Grenadier",
+    "localized_name": "Braconniers – grenadier",
     "description": null
   },
   "Hunter_Handgun": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Hunter_Handgun_Invader": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Hunter_Handgun_MiniOilrig": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Hunter_Handgun_Quest_StrongOldMan": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Hunter_Katana": {
-    "localized_name": "Braconniers — Épéiste",
+    "localized_name": "Braconniers – épéiste",
     "description": null
   },
   "Hunter_Katana_Oilrig": {
-    "localized_name": "Braconniers — Épéiste",
+    "localized_name": "Braconniers – épéiste",
     "description": null
   },
   "Hunter_LaserRifle": {
-    "localized_name": "Braconniers — Technophile",
+    "localized_name": "Braconniers – technophile",
     "description": null
   },
   "Hunter_LaserRifle_Oilrig": {
-    "localized_name": "Braconniers — Technophile",
+    "localized_name": "Braconniers – technophile",
     "description": null
   },
   "Hunter_MissileLauncher": {
-    "localized_name": "Braconniers — Intercepteur",
+    "localized_name": "Braconniers – intercepteur",
     "description": null
   },
   "Hunter_MissileLauncher_LargeOilrig": {
-    "localized_name": "Braconniers — Intercepteur",
+    "localized_name": "Braconniers – intercepteur",
     "description": null
   },
   "Hunter_MissileLauncher_Oilrig": {
-    "localized_name": "Braconniers — Intercepteur",
+    "localized_name": "Braconniers – intercepteur",
     "description": null
   },
   "Hunter_Prisoner": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Hunter_Rifle": {
-    "localized_name": "Braconniers — Tireur",
+    "localized_name": "Braconniers – tireur",
     "description": null
   },
   "Hunter_Rifle_Invader": {
-    "localized_name": "Braconniers — Tireur",
+    "localized_name": "Braconniers – tireur",
     "description": null
   },
   "Hunter_Rifle_LargeOilrig": {
-    "localized_name": "Braconniers — Tireur",
+    "localized_name": "Braconniers – tireur",
     "description": null
   },
   "Hunter_Rifle_MiniOilrig": {
-    "localized_name": "Braconniers — Tireur",
+    "localized_name": "Braconniers – tireur",
     "description": null
   },
   "Hunter_Rifle_Oilrig": {
-    "localized_name": "Braconniers — Tireur",
+    "localized_name": "Braconniers – tireur",
     "description": null
   },
   "Hunter_Rifle_Tower": {
-    "localized_name": "Braconniers — Tireur",
+    "localized_name": "Braconniers – tireur",
     "description": null
   },
   "Hunter_RocketLauncher": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Hunter_RocketLauncher_Invader": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Hunter_RocketLauncher_LargeOilrig": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Hunter_RocketLauncher_MiniOilrig": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Hunter_RocketLauncher_Oilrig": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Hunter_RocketLauncher_Oilrig_LD": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Hunter_RocketLauncher_Quest_StrongOldMan": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Hunter_Shotgun": {
-    "localized_name": "Braconniers — Chasseur",
+    "localized_name": "Braconniers – chasseur",
     "description": null
   },
   "Hunter_Shotgun_Invader": {
-    "localized_name": "Braconniers — Chasseur",
+    "localized_name": "Braconniers – chasseur",
     "description": null
   },
   "Hunter_Shotgun_LargeOilrig": {
-    "localized_name": "Braconniers — Chasseur",
+    "localized_name": "Braconniers – chasseur",
     "description": null
   },
   "Hunter_Shotgun_MiniOilrig": {
-    "localized_name": "Braconniers — Chasseur",
+    "localized_name": "Braconniers – chasseur",
     "description": null
   },
   "Hunter_Shotgun_Oilrig": {
-    "localized_name": "Braconniers — Chasseur",
+    "localized_name": "Braconniers – chasseur",
     "description": null
   },
   "Hunter_Shotgun_Quest_StrongOldMan": {
-    "localized_name": "Braconniers — Chasseur",
+    "localized_name": "Braconniers – chasseur",
     "description": null
   },
   "IceCrocodile": {
     "localized_name": "Munchill",
-    "description": "Sa bouche est un véritable réfrigérateur naturel. Lorsqu’elle se referme, l’intérieur devient si frais qu’il empêche la nourriture de pourrir, grâce à une salive aux propriétés conservatrices uniques. Elle pourrait servir de garde-manger pour humains... mais mieux vaut ne pas trop creuser la question côté hygiène."
+    "description": "Sa bouche est un véritable réfrigérateur naturel. Lorsqu'elle se referme, l'intérieur devient si frais qu'il empêche la nourriture de pourrir, grâce à une salive aux propriétés conservatrices uniques. Elle pourrait servir de garde-manger pour humains... mais mieux vaut ne pas trop creuser la question côté hygiène."
   },
   "IceDeer": {
     "localized_name": "Reindrix",
@@ -1469,11 +1529,11 @@
   },
   "IceHorse": {
     "localized_name": "Frostallion",
-    "description": "Divinité gardienne de Palpagos, celle qui appelle l’hiver. Lorsqu’autrefois une calamité s’abattit sur ces terres, il s’éleva dans les cieux et, déchaînant un hiver sans fin, scella le fléau."
+    "description": "Divinité gardienne de Palpagos, celle qui appelle l'hiver. Lorsqu'autrefois une calamité s'abattit sur ces terres, il s'éleva dans les cieux et, déchaînant un hiver sans fin, scella le fléau."
   },
   "IceHorse_Dark": {
     "localized_name": "Frostallion Noct",
-    "description": "Divinité gardienne de Palpagos, celle qui appelle la nuit. Lorsqu’autrefois une calamité s’abattit sur ces terres, il s’éleva dans les cieux et, déchaînant des ténèbres sans fin, scella le fléau."
+    "description": "Divinité gardienne de Palpagos, celle qui appelle la nuit. Lorsqu'autrefois une calamité s'abattit sur ces terres, il s'éleva dans les cieux et, déchaînant des ténèbres sans fin, scella le fléau."
   },
   "IceNarwhal": {
     "localized_name": "Whalaska",
@@ -1481,19 +1541,19 @@
   },
   "IceNarwhal_Fire": {
     "localized_name": "Whalaska Ignis",
-    "description": "Est devenu rouge pour ne plus être confondu avec un bloc de glace. Mais les Pals ne percevant pas la couleur rouge, ses efforts furent vains et son espace personnel continua d'être envahi."
+    "description": "Est devenu rouge pour ne plus être confondu avec un bloc de glace. Mais certains Pals ne percevant pas la couleur rouge, ses efforts furent vains et son espace personnel continua d'être envahi."
   },
   "IceSeal": {
     "localized_name": "Polapup",
-    "description": "Celui qui glisse le plus vite sur la neige est le plus respecté. Parfois, un excès d’élan envoie l’un d’eux bondir si haut... qu’il retombe du ciel. En période de rivalité pour le titre de chef, ces incidents se multiplient. Prévisions météo : ciel dégagé avec quelques chutes de Polapup."
+    "description": "Celui qui glisse le plus vite sur la neige est le plus respecté. Parfois, un excès d'élan envoie l'un d'eux bondir si haut... qu'il retombe du ciel. En période de rivalité pour le titre de chef, ces incidents se multiplient. Prévisions météo : ciel dégagé avec quelques chutes de Polapup."
   },
   "IceSeal_Ground": {
     "localized_name": "Polapup Terra",
-    "description": "Celui qui glisse le plus vite sur la neige est le plus respecté. Parfois, un excès d’élan envoie l’un d’eux bondir si loin... qu’il finit enfoui dans la neige. En période de rivalité pour le titre de chef, ces incidents se multiplient. Prévisions d’embouteillages : Polapup Terra."
+    "description": "Celui qui glisse le plus vite sur la neige est le plus respecté. Parfois, un excès d'élan envoie l'un d'eux bondir si loin... qu'il finit enfoui dans la neige. En période de rivalité pour le titre de chef, ces incidents se multiplient. Prévisions d'embouteillages : Polapup Terra."
   },
   "IceWitch": {
     "localized_name": "Icelyn",
-    "description": "La chaleur me fait fondre... mais j’adore les bains de soleil. L’eau brûlante me liquéfie... mais je raffole des sources chaudes. Si je devais choisir ma fin, ce serait par temps clair, dans un onsen à ciel ouvert."
+    "description": "La chaleur me fait fondre... mais j'adore les bains de soleil. L'eau brûlante me liquéfie... mais je raffole des sources chaudes. Si je devais choisir ma fin, ce serait par temps clair, dans un onsen à ciel ouvert."
   },
   "Inspector": {
     "localized_name": "Marchand de Pals",
@@ -1501,19 +1561,19 @@
   },
   "JellyfishFairy": {
     "localized_name": "Jelliette",
-    "description": "Ce Pal ressemble étrangement à Jellroy. Très sociable, il arrive qu’il ait plusieurs rendez-vous en même temps. Dans ce cas, il demande à son ami Jellroy de le remplacer. En échange ? Un petit rencard."
+    "description": "Ce Pal ressemble comme deux gouttes d'eau à Jellroy. Très sociable, il arrive qu'il ait plusieurs rendez-vous en même temps. Dans ce cas, il demande à son ami Jellroy de le remplacer. En échange ? Un petit rencard."
   },
   "JellyfishGhost": {
     "localized_name": "Jellroy",
-    "description": "Ce Pal ressemble comme deux gouttes d’eau à Jelliette. Quand cette dernière est indisponible, il prend parfois sa place en douce. Son jeu d’acteur est si convaincant... que personne ne remarque jamais la supercherie."
+    "description": "Ce Pal ressemble comme deux gouttes d'eau à Jelliette. Quand Jelliette est indisponible, il prend parfois sa place en douce. Son jeu d'acteur est si convaincant... que personne ne remarque jamais la supercherie."
   },
   "JetDragon": {
     "localized_name": "Jetragon",
-    "description": "Depuis les cieux, il veille sur l’île de Palpagos. Quand la calamité renaîtra, que la terre se fendra et que le ciel s’embrasera, Il est destiné à anéantir la calamité dans un éclair de destruction totale."
+    "description": "Depuis les cieux, il veille sur l'archipel de Palpagos. Quand la calamité renaîtra, que la terre se fendra et que le ciel s'embrasera, Il est destiné à anéantir la calamité dans un éclair de destruction totale."
   },
   "KabukiMan": {
     "localized_name": "Renjishi",
-    "description": "Lorsqu’il fait face à un adversaire, ses mouvements paraissent, à première vue, excessifs et remplis d’ouvertures. Mais chose étrange, l’opposant se retrouve dominé... et finit par en rester captivé."
+    "description": "Lorsqu'il fait face à un adversaire, ses mouvements paraissent, à première vue, excessifs et remplis d'ouvertures. Mais chose étrange, l'opposant se retrouve dominé... et finit par en rester captivé."
   },
   "Kelpie": {
     "localized_name": "Kelpsea",
@@ -1525,7 +1585,7 @@
   },
   "KendoFrog": {
     "localized_name": "Croajiro",
-    "description": "Quiconque commet une faute au sein du groupe sera sommé de se donner la mort. En perçant son sac vocal gonflé à l’extrême avec une branche, il sera propulsé au-delà de l’atmosphère, vers l’au-delà."
+    "description": "Quiconque commet une faute au sein du groupe sera sommé de se donner la mort. En perçant son sac vocal gonflé à l'extrême avec une branche, il sera propulsé au-delà de l'atmosphère, vers l'au-delà."
   },
   "KendoFrog_Dark": {
     "localized_name": "Croajiro Noct",
@@ -1541,23 +1601,23 @@
   },
   "KingBahamut": {
     "localized_name": "Blazamut",
-    "description": "La légende raconte qu’il serait né lors d’une éruption volcanique. Il a même existé un groupe aux théories douteuses qui affirmait que ces terres n’étaient autre que le dos d’un Blazamut géant."
+    "description": "La légende raconte qu'il serait né lors d'une éruption volcanique. Il a même existé un groupe aux théories douteuses qui affirmait que ces terres n'étaient autre que le dos d'un Blazamut géant."
   },
   "KingBahamut_Dragon": {
     "localized_name": "Blazamut Ryu",
-    "description": "Surgi des profondeurs de la terre il y a fort longtemps, ses flammes déchaînées, dénuées de toute pitié, ne s’éteignirent qu’après avoir réduit l’île entière en cendres. C’est ce que l’on appelle le « Feu éternel »."
+    "description": "Surgi des profondeurs de la terre il y a fort longtemps, ses flammes déchaînées, dénuées de toute pitié, ne s'éteignirent qu'après avoir réduit l'île entière en cendres. C'est ce que l'on appelle le « Feu éternel »."
   },
   "KingSunfish": {
     "localized_name": "Solmora",
-    "description": "Il obtient sa propulsion en tournant sa queue en spirale, comme une vis. D’après certaines études, il pourrait nager à plus de 88 miles à l'heure... si son corps survivait à une telle vitesse."
+    "description": "Il obtient sa propulsion en tournant sa queue en spirale, comme une vis. D'après certaines études, il pourrait nager à plus de 88 miles à l'heure... si son corps survivait à une telle vitesse."
   },
   "KingSunfish_Thunder": {
     "localized_name": "Solmora Lux",
-    "description": "Sa queue en spirale lui permet de générer de l’électricité. Théoriquement, il pourrait produire jusqu’à 1,21 gigawatt... mais son corps se désintégrerait instantanément, rendant l’expérience peu pratique."
+    "description": "Sa queue en spirale lui permet de générer de l'électricité. Théoriquement, il pourrait produire jusqu'à 1,21 gigawatt... mais son corps se désintégrerait instantanément, rendant l'expérience peu pratique."
   },
   "KingWhale": {
     "localized_name": "Panthalus",
-    "description": "Dernier survivant de son espèce, il a longtemps attendu, porté par la mission qui lui avait été confiée. Son devoir accompli, il appela sa mère... mais seul l’écho lui répondit."
+    "description": "Dernier survivant de son espèce, il a longtemps attendu, porté par la mission qui lui avait été confiée. Son devoir accompli, il appela sa mère... mais seul l'écho lui répondit."
   },
   "BOSS_KingWhale_Otomo": {
     "localized_name": "Panthalus",
@@ -1565,23 +1625,23 @@
   },
   "Kirin": {
     "localized_name": "Univolt",
-    "description": "Autrefois considéré comme le messager du dieu de la foudre, nul n’osait le chasser. Mais le jour où on le vit mourir frappé par la foudre, la croyance vacilla... et il dégringola littéralement au rang de cheval de trait."
+    "description": "Autrefois considéré comme le messager du dieu de la foudre, nul n'osait le chasser. Mais le jour où on le vit mourir frappé par la foudre, la croyance vacilla... et il dégringola littéralement au rang de cheval de trait."
   },
   "Kirin_Ice": {
     "localized_name": "Univolt Cryst",
-    "description": "Autrefois considéré comme le messager du dieu de l’hiver, nul n’osait le chasser. Mais le jour où on le vit trébucher sur la glace, la croyance vacilla... et il dégringola littéralement au rang de cheval de trait."
+    "description": "Autrefois considéré comme le messager du dieu de l'hiver, nul n'osait le chasser. Mais le jour où on le vit trébucher sur la glace, la croyance vacilla... et il dégringola littéralement au rang de cheval de trait."
   },
   "Kitsunebi": {
     "localized_name": "Foxparks",
-    "description": "Très peu habile dans sa manipulation du feu à la naissance, le Foxparks s'étouffe constamment avec ses propres flammes. Ses éternuements peuvent provoquer des feux de forêt."
+    "description": "Peu après sa naissance, Foxparks maîtrise encore mal le feu : à la moindre occasion, il crache des flammes et s'étrangle avec. Ses éternuements sont une cause connue de feux de forêt."
   },
   "Kitsunebi_Ice": {
     "localized_name": "Foxparks Cryst",
-    "description": "Peu habile à contrôler le froid dès sa naissance, Foxparks Cryst s'étouffe souvent avec le gel qu'il respire. Lorsqu'il attrape un rhume, ses écoulements nasaux se figent, rendant sa respiration difficile et provoque un mouvement de panique."
+    "description": "Peu après sa naissance, il maîtrise encore mal le froid : à la moindre occasion, il souffle du gel et s'étrangle avec. Lorsqu'il attrape un rhume, ses écoulements nasaux gèlent et l'empêchent de respirer, ce qui a le don de le faire paniquer."
   },
   "LanternButler": {
     "localized_name": "Loomen",
-    "description": "La lumière énigmatique de sa lanterne révèle les vérités du monde. Si elle vous éblouit... c’est sans doute que votre conscience n’est pas si claire."
+    "description": "La lumière énigmatique de sa lanterne révèle les vérités du monde. Si elle vous éblouit... c'est sans doute que votre conscience n'est pas si claire."
   },
   "LavaGirl": {
     "localized_name": "Flambelle",
@@ -1645,11 +1705,11 @@
   },
   "LongCat": {
     "localized_name": "Valentail",
-    "description": "Dans les peintures anciennes, ils apparaissent bien plus petits qu’aujourd’hui. Ces dernières années, certaines parties de leur corps semblent s’allonger à un rythme inquiétant. On estime qu’ils pourraient atteindre près de dix fois leur taille actuelle d’ici cent ans."
+    "description": "Dans les peintures anciennes, ils apparaissent bien plus petits qu'aujourd'hui. Ces dernières années, certaines parties de leur corps semblent s'allonger à un rythme inquiétant. On estime qu'ils pourraient atteindre près de dix fois leur taille actuelle d'ici cent ans."
   },
   "LotusDragon": {
     "localized_name": "Ophydia",
-    "description": "Dans les eaux où vit Ophydia, poussent de nombreuses fleurs à l’apparence presque identique à la sienne. À maintes reprises, des recherches ont été menées pour tenter de multiplier cette fleur, mais dès que la main de l’homme intervient, elle finit toujours par se faner."
+    "description": "Dans les eaux où vit Ophydia, poussent de nombreuses fleurs à l'apparence presque identique à la sienne. À maintes reprises, des recherches ont été menées pour tenter de multiplier cette fleur, mais dès que la main de l'homme intervient, elle finit toujours par se faner."
   },
   "Male_Angler01_v01": {
     "localized_name": "Habitant de l'Île",
@@ -1695,6 +1755,10 @@
     "localized_name": "Contrebandier",
     "description": null
   },
+  "Male_DarkTrader01_Quest": {
+    "localized_name": "Contrebandier",
+    "description": null
+  },
   "Male_DarkTrader02": {
     "localized_name": "Marchand de médailles",
     "description": null
@@ -1708,23 +1772,23 @@
     "description": null
   },
   "Male_Ninja01": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Male_Ninja01_Seabase": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Male_NinjaElite01": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "Male_NinjaElite01_Invader": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "Male_NinjaElite01_Seabase": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "Male_People02": {
@@ -1768,11 +1832,11 @@
     "description": null
   },
   "Male_Scientist01_LaserRifle": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Male_Scientist01_LaserRifle_Invader": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Male_SnowPeople01": {
@@ -1784,7 +1848,7 @@
     "description": null
   },
   "Male_Soldier01_EnemyGroup": {
-    "localized_name": "Mercenaire Solide",
+    "localized_name": "Mercenaire robuste",
     "description": null
   },
   "Male_Soldier02": {
@@ -1792,11 +1856,11 @@
     "description": null
   },
   "Male_Soldier02_EnemyGroup": {
-    "localized_name": "Mercenaire Solide",
+    "localized_name": "Mercenaire robuste",
     "description": null
   },
   "Male_Soldier02_Invader": {
-    "localized_name": "Paldresseur Bouillonnant",
+    "localized_name": "Paldresseur bouillonnant",
     "description": null
   },
   "Male_Soldier03": {
@@ -1969,7 +2033,7 @@
   },
   "Monkey_Fire": {
     "localized_name": "Tanzee Ignis",
-    "description": "Ses paumes ont évolué pour lui permettre d’attraper des objets brûlants sans se brûler. S’il n’a plus de munitions, il pourrait bien saisir le canon surchauffé de son arme... et s’en servir pour frapper."
+    "description": "Ses paumes ont évolué pour lui permettre d'attraper des objets brûlants sans se brûler. S'il n'a plus de munitions, il pourrait bien saisir le canon surchauffé de son arme... et s'en servir pour frapper."
   },
   "MonochromeQueen": {
     "localized_name": "Solenne",
@@ -1977,7 +2041,7 @@
   },
   "MoonChild": {
     "localized_name": "Wistella",
-    "description": "À la fin de sa vie, une nouvelle étoile vient briller quelque part dans le ciel. Elle scintille d’autant plus fort que les souvenirs qu’elle laisse sont nombreux."
+    "description": "À la fin de sa vie, une nouvelle étoile vient briller quelque part dans le ciel. Elle scintille d'autant plus fort que les souvenirs qu'elle laisse sont nombreux."
   },
   "MoonQueen": {
     "localized_name": "Selyne",
@@ -1993,23 +2057,23 @@
   },
   "Mothman": {
     "localized_name": "Silvance",
-    "description": "Depuis des temps immémoriaux, il se tient près de l’arbre, protégeant quelque chose. Ce qu’il protège, et pourquoi, Silvance l’ignore. Mais l’Arbre le lui murmure. Et les spores qu’il commande sauront reconnaître l’ennemi."
+    "description": "Depuis des temps immémoriaux, il se tient près de l'arbre, protégeant quelque chose. Ce qu'il protège, et pourquoi, Silvance l'ignore. Mais l'Arbre le lui murmure. Et les spores qu'il commande sauront reconnaître l'ennemi."
   },
   "MummyPal": {
     "localized_name": "Gildra",
-    "description": "Ses organes, semblables à des bandages dorés, sont étonnamment élastiques. Pour éviter qu’ils ne se déchirent en se desséchant, il faut les maintenir quotidiennement bien hydratés."
+    "description": "Ses organes, semblables à des bandages dorés, sont étonnamment élastiques. Pour éviter qu'ils ne se déchirent en se desséchant, il faut les maintenir quotidiennement bien hydratés."
   },
   "MushroomDragon": {
     "localized_name": "Shroomer",
-    "description": "Inhaler une grande quantité de ses spores provoque un état de transe. Si Shroomer reste parfois immobile, ce n’est pas pour imiter un champignon : il plane complètement à cause de ses propres spores."
+    "description": "Inhaler une grande quantité de ses spores provoque un état de transe. Si Shroomer reste parfois immobile, ce n'est pas pour imiter un champignon : il plane complètement à cause de ses propres spores."
   },
   "MushroomDragon_Dark": {
     "localized_name": "Shroomer Noct",
-    "description": "Une grande quantité de spores suffit à bloquer la lumière du soleil. Si Shroomer Noct reste parfois immobile, ce n’est pas pour imiter un champignon, mais simplement parce que ses propres spores l’empêchent de voir."
+    "description": "Une grande quantité de spores suffit à bloquer la lumière du soleil. Si Shroomer Noct reste parfois immobile, ce n'est pas pour imiter un champignon, mais simplement parce que ses propres spores l'empêchent de voir."
   },
   "MushroomLady": {
     "localized_name": "Mycora",
-    "description": "Les humains ne sont pour cette espèce que des cibles idéales de parasitisme. Cette apparence n’est pas le fruit du hasard : elle les met en confiance afin de propager ses spores plus efficacement."
+    "description": "Les humains ne sont pour cette espèce que des cibles idéales de parasitisme. Cette apparence n'est pas le fruit du hasard : elle les met en confiance afin de propager ses spores plus efficacement."
   },
   "Mutant": {
     "localized_name": "Lunaris",
@@ -2017,7 +2081,7 @@
   },
   "MysteryMask": {
     "localized_name": "Omascul",
-    "description": "Manipule quiconque croise son regard. C'est d'ailleurs souvent dans ce but si Lunaris reste à vos côtés."
+    "description": "Il semble que la partie ressemblant à un masque ne soit pas son vrai visage. Il donne l'impression d'être présent sans réellement l'être. Comme s'il nous observait toujours depuis quelque part. Comme s'il se trouvait là lorsque l'on se retourne."
   },
   "NPC_Dungeon_Shop": {
     "localized_name": "Colporteur",
@@ -2049,11 +2113,11 @@
   },
   "NightBlueHorse": {
     "localized_name": "Starryon",
-    "description": "Sa crinière majestueuse est sa plus grande fierté. À la moindre pointe fourchue, la honte le gagne et il ne parvient plus à se concentrer pour courir. L’électricité statique risquant d’abîmer son crin, il ne veut surtout pas approcher Azurmane."
+    "description": "Sa crinière majestueuse est sa plus grande fierté. À la moindre pointe fourchue, la honte le gagne et il ne parvient plus à se concentrer pour courir. L'électricité statique risquant d'abîmer son crin, il ne veut surtout pas approcher Azurmane."
   },
   "NightBlueHorse_Neutral": {
     "localized_name": "Starryon Primo",
-    "description": "Sa crinière lumineuse est sa plus grande fierté. Qu’elle se salisse ne serait-ce qu’un peu, et la honte le gagne, au point de lui faire perdre toute concentration en pleine course. Même s’il apprécie son Paldresseur, il préfère qu’on évite de trop le toucher — les traces grasses lui sont insupportables."
+    "description": "Sa crinière lumineuse est sa plus grande fierté. Qu'elle se salisse ne serait-ce qu'un peu, et la honte le gagne, au point de lui faire perdre toute concentration en pleine course. Même s'il apprécie son Paldresseur, il préfère qu'on évite de trop le toucher — les traces grasses lui sont insupportables."
   },
   "NightFox": {
     "localized_name": "Nox",
@@ -2061,70 +2125,70 @@
   },
   "NightLady": {
     "localized_name": "Bellanoir",
-    "description": "N’existant pas, elle se contentait de contempler le monde en silence. Puis vint le jour où elle désira être regardée. Cette incarnation d’un désir tourné contre le monde extérieur fut alors définie comme la « Dame de la folie »."
+    "description": "N'existant pas, elle se contentait de contempler le monde en silence. Puis vint le jour où elle désira être regardée. Cette incarnation d'un désir tourné contre le monde extérieur fut alors définie comme la « Dame de la folie »."
   },
   "NightLady_Dark": {
     "localized_name": "Bellanoir Libero",
-    "description": "Une fois libérée, son désir devint si ardent qu’aucun apaisement ne lui fut plus possible. Elle en vint à désirer un double d’elle-même capable de la contempler. Ses sœurs, elles aussi tournées vers l’observation et en rupture avec le monde extérieur, furent repoussées dans l’entre-deux... et finirent par fermer les yeux."
+    "description": "Une fois libérée, son désir devint si ardent qu'aucun apaisement ne lui fut plus possible. Elle en vint à désirer un double d'elle-même capable de la contempler. Ses sœurs, elles aussi tournées vers l'observation et en rupture avec le monde extérieur, furent repoussées dans l'entre-deux... et finirent par fermer les yeux."
   },
   "Ninja01_Tower": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "NinjaElite01_Tower": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "NinjaElite_Bowgun": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "NinjaElite_Grenade": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "NinjaElite_NoEquip": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "Ninja_Bowgun": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Ninja_Bowgun_Seabase": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Ninja_Grenade": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Ninja_NoEquip": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Ninja_Prisoner": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "OctopusGirl": {
     "localized_name": "Gloopie",
-    "description": "Avant de dormir à ses côtés, mieux vaut faire le point sur vos plans le lendemain. Les marques de ses ventouses ressemblent à s’y méprendre à des suçons. Se faire aspirer en pleine nuit pourrait entraîner de fâcheux malentendus..."
+    "description": "Avant de dormir à ses côtés, mieux vaut faire le point sur vos plans le lendemain. Les marques de ses ventouses ressemblent à s'y méprendre à des suçons. Se faire aspirer en pleine nuit pourrait entraîner de fâcheux malentendus..."
   },
   "OctopusGirl_Neutral": {
     "localized_name": "Gloopie Primo",
-    "description": "Avant de dormir à ses côtés, mieux vaut vérifier vos plans pour le lendemain. Les marques de ses ventouses ressemblent à s’y méprendre à des morsures. Se faire aspirer en pleine nuit pourrait provoquer des inquiétudes inutiles."
+    "description": "Avant de dormir à ses côtés, mieux vaut vérifier vos plans pour le lendemain. Les marques de ses ventouses ressemblent à s'y méprendre à des morsures. Se faire aspirer en pleine nuit pourrait provoquer des inquiétudes inutiles."
   },
   "OniGhostGirl": {
     "localized_name": "Bakemi",
-    "description": "Surprendre les gens est sa raison de vivre, mais personne n'en a peur. Attendris par sa mignonnerie, la plupart font tout de même semblant de sursauter pour lui faire plaisir. Au final, ce Pal fait sourire plus qu’il n’effraie."
+    "description": "Surprendre les gens est sa raison de vivre, mais personne n'en a peur. Attendris par sa mignonnerie, la plupart font tout de même semblant de sursauter pour lui faire plaisir. Au final, ce Pal fait sourire plus qu'il n'effraie."
   },
   "POLICE_HawkBird": {
-    "localized_name": "Milice Populaire — Chevaucheur",
+    "localized_name": "Milice populaire — chevaucheur",
     "description": null
   },
   "POLICE_ThunderDog": {
-    "localized_name": "Milice Populaire — Chevaucheur",
+    "localized_name": "Milice populaire — chevaucheur",
     "description": null
   },
   "PREDATOR_AmaterasuWolf": {
@@ -2137,11 +2201,11 @@
   },
   "PREDATOR_BirdDragon": {
     "localized_name": "Vanwyrm",
-    "description": "Une flûte fabriquée à partir de l’exosquelette de Vanwyrm se ferait entendre au-delà de mille montagnes. Dans les guerres d’autrefois, elle servait de signal d’assaut."
+    "description": "Une flûte fabriquée à partir de l'exosquelette de Vanwyrm se ferait entendre au-delà de mille montagnes. Dans les guerres d'autrefois, elle servait de signal d'assaut."
   },
   "PREDATOR_CandleGhost": {
     "localized_name": "Sootseer",
-    "description": "On pensait autrefois que plus la fin du monde approchait, plus sa flamme faiblissait. Les prophètes de malheur ont maintes fois annoncé qu’elle s’éteignait... mais il ne s’agit que d’un simple caprice de Sootseer. Du moins, pour l’instant."
+    "description": "On pensait autrefois que plus la fin du monde approchait, plus sa flamme faiblissait. Les prophètes de malheur ont maintes fois annoncé qu'elle s'éteignait... mais il ne s'agit que d'un simple caprice de Sootseer. Du moins, pour l'instant."
   },
   "PREDATOR_DarkScorpion": {
     "localized_name": "Menasting",
@@ -2149,7 +2213,7 @@
   },
   "PREDATOR_DrillGame": {
     "localized_name": "Digtoise",
-    "description": "Il existe un conte intitulé « La foreuse de Digtoise ». Il raconte l’histoire d’un Digtoise possédant à la fois la carapace la plus résistante et la foreuse la plus perçante, qui réfléchit aux paradoxes du monde."
+    "description": "Il existe un conte intitulé « La foreuse de Digtoise ». Il raconte l'histoire d'un Digtoise possédant à la fois la carapace la plus résistante et la foreuse la plus perçante, qui réfléchit aux paradoxes du monde."
   },
   "PREDATOR_FairyDragon": {
     "localized_name": "Elphidran",
@@ -2157,11 +2221,11 @@
   },
   "PREDATOR_FeatherOstrich": {
     "localized_name": "Dazemu",
-    "description": "Un pas, oubliez vos doutes. Deux pas, oubliez vos soucis. Trois pas, oubliez vos peurs. Et affrontez n’importe quel ennemi."
+    "description": "Un pas, oubliez vos doutes. Deux pas, oubliez vos soucis. Trois pas, oubliez vos peurs. Et affrontez n'importe quel ennemi."
   },
   "PREDATOR_FlowerDinosaur": {
     "localized_name": "Dinossom",
-    "description": "Échappe à tout contrôle une fois en colère et se déchaîne comme une tornade. L’expression « marcher sur la queue d’un Dinossom » signifie mettre quelqu’un en colère."
+    "description": "Échappe à tout contrôle une fois en colère et se déchaîne comme une tornade. L'expression « marcher sur la queue d'un Dinossom » signifie mettre quelqu'un en colère."
   },
   "PREDATOR_FlowerRabbit_Quest": {
     "localized_name": "Flopie",
@@ -2169,7 +2233,7 @@
   },
   "PREDATOR_Garm": {
     "localized_name": "Direhowl",
-    "description": "Le lien entre les Direhowl et les humains s’est estompé depuis longtemps, mais leur mode de chasse trouve son origine dans les chasses qu’ils menaient autrefois à leurs côtés."
+    "description": "Le lien entre les Direhowl et les humains s'est estompé depuis longtemps, mais leur mode de chasse trouve son origine dans les chasses qu'ils menaient autrefois à leurs côtés."
   },
   "PREDATOR_Garm_Quest": {
     "localized_name": "Direhowl",
@@ -2189,11 +2253,11 @@
   },
   "PREDATOR_GrassMammoth_Ice": {
     "localized_name": "Mammorest Cryst",
-    "description": "La végétation sur son dos est propre à chaque individu. On a déjà retrouvé, sur le dos d’un Mammorest Cryst, des graines de plantes considérées comme éteintes, encore à l’état gelé."
+    "description": "La végétation sur son dos est propre à chaque individu. On a déjà retrouvé, sur le dos d'un Mammorest Cryst, des graines de plantes considérées comme éteintes, encore à l'état gelé."
   },
   "PREDATOR_GrassMinotaur_Ice": {
     "localized_name": "Elgrove Cryst",
-    "description": "De son vivant, ses cornes de glace ne fondent jamais. Mais dès que l’eau s’en met à couler, Elgrove Cryst sait que ses derniers instants approchent."
+    "description": "De son vivant, ses cornes de glace ne fondent jamais. Mais dès que l'eau s'en met à couler, Elgrove Cryst sait que ses derniers instants approchent."
   },
   "PREDATOR_GrassPanda": {
     "localized_name": "Mossanda",
@@ -2201,15 +2265,23 @@
   },
   "PREDATOR_GrimGirl": {
     "localized_name": "Splatterina",
-    "description": "Son instinct le pousse à réduire ses proies en charpie. L'ordre d'arrachage des membres dépend de l'espèce. Il n'y a donc qu'à prier pour que la tête arrive en premier."
+    "description": "Son instinct le pousse à réduire ses proies en charpie. L'ordre dans lequel il les démembre varie d'un individu à l'autre. Une fois pris par Splatterina, il ne reste qu'à prier pour que la tête vienne en premier."
   },
   "PREDATOR_HadesBird_Electric": {
     "localized_name": "Helzephyr Lux",
-    "description": "Fait s’abattre la foudre des enfers. Considéré comme une sous-espèce de Helzephyr, mais une autre théorie avance que c’est au contraire un Helzephyr Lux frappé par cette foudre qui serait devenu Helzephyr."
+    "description": "Fait s'abattre la foudre des enfers. Considéré comme une sous-espèce de Helzephyr, mais une autre théorie avance que c'est au contraire un Helzephyr Lux frappé par cette foudre qui serait devenu Helzephyr."
   },
   "PREDATOR_Horus_Water": {
     "localized_name": "Faleris Aqua",
-    "description": "Lorsqu’il repère un troupeau de proies, il déchaîne un puissant courant qui emporte tout sur son passage. La plupart du temps, ses proies sont simplement emportées au loin, ce qui laisse sérieusement planer le doute quant à l’efficacité de sa chasse."
+    "description": "Lorsqu'il repère un troupeau de proies, il déchaîne un puissant courant qui emporte tout sur son passage. La plupart du temps, ses proies sont simplement emportées au loin, ce qui laisse sérieusement planer le doute quant à l'efficacité de sa chasse."
+  },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "Faleris Aqua",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "Blazamut",
+    "description": null
   },
   "PREDATOR_LazyDragon": {
     "localized_name": "Relaxaurus",
@@ -2219,29 +2291,41 @@
     "localized_name": "Blazehowl Noct",
     "description": "Même s'il préfère la viande saine, il finit toujours par la manger contaminée. Cela est dû à ses griffes obscures qu'il utilise comme arme, ce qui a pour effet de maudire ses proies malgré lui."
   },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "Blazehowl Noct",
+    "description": null
+  },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "Solenne",
     "description": "Après chaque bonne expérience, elle ressent le besoin viscéral d'en vivre une tout aussi mauvaise. Élever correctement Solenne demande donc une sacrée force de caractère."
   },
   "PREDATOR_MummyPal": {
     "localized_name": "Gildra",
-    "description": "Ses organes, semblables à des bandages dorés, sont étonnamment élastiques. Pour éviter qu’ils ne se déchirent en se desséchant, il faut les maintenir quotidiennement bien hydratés."
+    "description": "Ses organes, semblables à des bandages dorés, sont étonnamment élastiques. Pour éviter qu'ils ne se déchirent en se desséchant, il faut les maintenir quotidiennement bien hydratés."
   },
   "PREDATOR_MushroomDragon": {
     "localized_name": "Shroomer",
-    "description": "Inhaler une grande quantité de ses spores provoque un état de transe. Si Shroomer reste parfois immobile, ce n’est pas pour imiter un champignon : il plane complètement à cause de ses propres spores."
+    "description": "Inhaler une grande quantité de ses spores provoque un état de transe. Si Shroomer reste parfois immobile, ce n'est pas pour imiter un champignon : il plane complètement à cause de ses propres spores."
   },
   "PREDATOR_MysteryMask": {
     "localized_name": "Omascul",
-    "description": "Manipule quiconque croise son regard. C'est d'ailleurs souvent dans ce but si Lunaris reste à vos côtés."
+    "description": "Il semble que la partie ressemblant à un masque ne soit pas son vrai visage. Il donne l'impression d'être présent sans réellement l'être. Comme s'il nous observait toujours depuis quelque part. Comme s'il se trouvait là lorsque l'on se retourne."
+  },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "Omascul",
+    "description": null
   },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "Starryon",
-    "description": "Sa crinière majestueuse est sa plus grande fierté. À la moindre pointe fourchue, la honte le gagne et il ne parvient plus à se concentrer pour courir. L’électricité statique risquant d’abîmer son crin, il ne veut surtout pas approcher Azurmane."
+    "description": "Sa crinière majestueuse est sa plus grande fierté. À la moindre pointe fourchue, la honte le gagne et il ne parvient plus à se concentrer pour courir. L'électricité statique risquant d'abîmer son crin, il ne veut surtout pas approcher Azurmane."
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "Starryon",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "Leafan",
-    "description": "Comment perfectionner l'art martial de ses ancêtres ? L'entraînement ! Comment éviter toute distraction amoureuse ? L'entraînement ! L'heure de révéler ses sentiments est arrivée ? Rejet assuré ! Les techniques de l’amour ne font pas partie de l’héritage... il ne reste que les regrets !"
+    "description": "Comment perfectionner l'art martial de ses ancêtres ? L'entraînement ! Comment éviter toute distraction amoureuse ? L'entraînement ! L'heure de révéler ses sentiments est arrivée ? Rejet assuré ! Les techniques de l'amour ne font pas partie de l'héritage... il ne reste que les regrets !"
   },
   "PREDATOR_PinkLizard": {
     "localized_name": "Lovander",
@@ -2265,7 +2349,7 @@
   },
   "PREDATOR_Ronin_Dark": {
     "localized_name": "Bushi Noct",
-    "description": "Lorsqu’il meurt, son corps se change en lame, transmise à la génération suivante. Si le Bushi qui en hérite manque de force d’esprit, il est assailli par les voix des morts qu’elle renferme, se transforme en Bushi Noct et erre sans fin."
+    "description": "Lorsqu'il meurt, son corps se change en lame, transmise à la génération suivante. Si le Bushi qui en hérite manque de force d'esprit, il est assailli par les voix des morts qu'elle renferme, se transforme en Bushi Noct et erre sans fin."
   },
   "PREDATOR_ScorpionMan": {
     "localized_name": "Prixter",
@@ -2273,7 +2357,7 @@
   },
   "PREDATOR_SifuDog": {
     "localized_name": "Dogen",
-    "description": "Il médite sans relâche pour atteindre la paix intérieure. Après avoir fait face à ses désirs et retrouvé son calme, il mange à sa faim... avant de soupirer : « Aujourd’hui encore, j’ai trop mangé. »"
+    "description": "Il médite sans relâche pour atteindre la paix intérieure. Après avoir fait face à ses désirs et retrouvé son calme, il mange à sa faim... avant de soupirer : « Aujourd'hui encore, j'ai trop mangé. »"
   },
   "PREDATOR_SnakeGirl": {
     "localized_name": "Venusa",
@@ -2289,7 +2373,7 @@
   },
   "PREDATOR_Umihebi_Fire": {
     "localized_name": "Jormuntide Ignis",
-    "description": "La légende raconte qu’un guerrier, injustement condamné et précipité dans un volcan, revint à la vie sous la forme de Jormuntide Ignis et réduisit le royaume en cendres."
+    "description": "La légende raconte qu'un guerrier, injustement condamné et précipité dans un volcan, revint à la vie sous la forme de Jormuntide Ignis et réduisit le royaume en cendres."
   },
   "PREDATOR_Umihebi_Fire_Quest": {
     "localized_name": "Jormuntide Ignis",
@@ -2301,11 +2385,11 @@
   },
   "PREDATOR_VolcanoDragon": {
     "localized_name": "Moldron",
-    "description": "Chez les individus en bonne santé, la lave qui s’écoule sur leur dos circule de façon fluide. De mauvaises habitudes finissent par en perturber le flux, jusqu’à provoquer un véritable engorgement. Dans les cas les plus graves, une explosion soudaine peut survenir."
+    "description": "Chez les individus en bonne santé, la lave qui s'écoule sur leur dos circule de façon fluide. De mauvaises habitudes finissent par en perturber le flux, jusqu'à provoquer un véritable engorgement. Dans les cas les plus graves, une explosion soudaine peut survenir."
   },
   "PREDATOR_Werewolf_Ice": {
     "localized_name": "Loupmoon Cryst",
-    "description": "Ses cornes sont faites d’une mystérieuse glace qui ne fond jamais. La glace pilée obtenue en les brisant est paraît-il délicieuse... mais aussi bien celui qui en mange que Loupmoon Cryst en ressortent avec un sérieux mal de tête."
+    "description": "Ses cornes sont faites d'une mystérieuse glace qui ne fond jamais. La glace pilée obtenue en les brisant est paraît-il délicieuse... mais aussi bien celui qui en mange que Loupmoon Cryst en ressortent avec un sérieux mal de tête."
   },
   "PREDATOR_WhiteShieldDragon_Quest": {
     "localized_name": "Silvegis",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "Cryolinx Terra",
     "description": "Ses grands bras lui permettent de transporter tout et n'importe quoi, à condition de ne pas être pressé, car la taille réduite de ses jambes ne joue pas en sa faveur."
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "Cryolinx Terra",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "Wumpo",
@@ -2341,7 +2429,7 @@
   },
   "PandaGirl": {
     "localized_name": "Leafan",
-    "description": "Comment perfectionner l'art martial de ses ancêtres ? L'entraînement ! Comment éviter toute distraction amoureuse ? L'entraînement ! L'heure de révéler ses sentiments est arrivée ? Rejet assuré ! Les techniques de l’amour ne font pas partie de l’héritage... il ne reste que les regrets !"
+    "description": "Comment perfectionner l'art martial de ses ancêtres ? L'entraînement ! Comment éviter toute distraction amoureuse ? L'entraînement ! L'heure de révéler ses sentiments est arrivée ? Rejet assuré ! Les techniques de l'amour ne font pas partie de l'héritage... il ne reste que les regrets !"
   },
   "Penguin": {
     "localized_name": "Pengullet",
@@ -2361,11 +2449,11 @@
   },
   "PinkRabbit": {
     "localized_name": "Ribbuny",
-    "description": "Un Pal qui affiche en permanence un sourire radieux. Cependant, il arrive que Cattiva s’amuse à nouer ses tentacules. Dans ce cas, Ribbuny se met à le tabasser... sans jamais cesser de sourire."
+    "description": "Un Pal qui affiche en permanence un sourire radieux. Cependant, il arrive que Cattiva s'amuse à nouer ses tentacules. Dans ce cas, Ribbuny se met à le tabasser... sans jamais cesser de sourire."
   },
   "PinkRabbit_Grass": {
     "localized_name": "Ribbuny Botan",
-    "description": "Un Pal qui affiche en permanence un sourire radieux. Cependant, il arrive que Cattiva s’amuse à serrer ses tentacules en nœuds. Dans ce cas, Ribbuny se met à le tabasser... sans jamais cesser de sourire."
+    "description": "Un Pal qui affiche en permanence un sourire radieux. Cependant, il arrive que Cattiva s'amuse à serrer ses tentacules en nœuds. Dans ce cas, il se met à le tabasser... sans jamais cesser de sourire."
   },
   "PlantSlime": {
     "localized_name": "Gumoss",
@@ -2380,100 +2468,104 @@
     "description": "Dans son haleine, se cache une substance miraculeuse semblable à du pollen, capable de polliniser n'importe quelle plante. Pour un Pal végétal, c'est un compagnon plutôt complexe à gérer."
   },
   "Police_BowGun": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Chief": {
-    "localized_name": "Chef de la Milice Populaire Blasé",
+    "localized_name": "Milice populaire – Chef démotivé",
     "description": null
   },
   "Police_Handgun": {
-    "localized_name": "Milice Populaire — Garde",
+    "localized_name": "Milice populaire – Garde",
     "description": null
   },
   "Police_Invader_CrossBow": {
-    "localized_name": "Milice Populaire — Émeutier",
+    "localized_name": "Milice populaire – Émeutier",
     "description": null
   },
   "Police_Invader_FlameThrower": {
-    "localized_name": "Milice Populaire — Nettoyeur",
+    "localized_name": "Milice populaire – Nettoyeur",
     "description": null
   },
   "Police_Invader_GrenadeLauncher": {
-    "localized_name": "Milice Populaire — Vétéran",
+    "localized_name": "Milice populaire – Vétéran",
     "description": null
   },
   "Police_Invader_Handgun": {
-    "localized_name": "Milice Populaire — Garde",
+    "localized_name": "Milice populaire – Garde",
     "description": null
   },
   "Police_Invader_Katana": {
-    "localized_name": "Milice Populaire — Épéiste",
+    "localized_name": "Milice populaire – Épéiste",
     "description": null
   },
   "Police_Invader_LaserRifle": {
-    "localized_name": "Milice Populaire — Technophile",
+    "localized_name": "Milice populaire – Technophile",
     "description": null
   },
   "Police_Invader_MissileLauncher": {
-    "localized_name": "Milice Populaire — Intercepteur",
+    "localized_name": "Milice populaire – Intercepteur",
     "description": null
   },
   "Police_Invader_Rifle": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Invader_RocketLauncher": {
-    "localized_name": "Milice Populaire — Spationaute",
+    "localized_name": "Milice populaire – Lance-roquettes",
     "description": null
   },
   "Police_Invader_Shotgun": {
-    "localized_name": "Milice Populaire – Élite",
+    "localized_name": "Milice populaire – Élite",
     "description": null
   },
   "Police_Rifle": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Rifle_Crime_Lv4": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Rifle_Crime_Lv5": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Rifle_Tower": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Shield_Tower": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Shotgun": {
-    "localized_name": "Milice Populaire – Élite",
+    "localized_name": "Milice populaire – Élite",
     "description": null
   },
   "Police_Shotgun_Tower": {
-    "localized_name": "Milice Populaire – Élite",
+    "localized_name": "Milice populaire – Élite",
     "description": null
   },
   "Police_TreasureGuard_NarrowSite": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_Vigilance": {
-    "localized_name": "Milice Populaire — Fusilier",
+    "localized_name": "Milice populaire – Fusilier",
     "description": null
   },
   "Police_old_Prisoner": {
-    "localized_name": "Ancien Chef de la Milice Populaire Incarcéré",
+    "localized_name": "Ancien chef de la Milice populaire incarcéré",
     "description": null
   },
   "PoseidonOrca": {
     "localized_name": "Neptilius",
-    "description": "Après le scellement de la Calamité, un héros du Paradis Déchu croisa sa route. Dans les mers proches, cette créature ne se révèle qu'aux plus valeureux. Une telle rencontre est inscrite dans le destin."
+    "description": "Après le scellement de la Calamité, un héros du Paradis déchu croisa sa route. Dans les mers proches, cette créature ne se révèle qu'aux plus valeureux. Une telle rencontre est inscrite dans le destin."
   },
   "PurpleSpider": {
     "localized_name": "Tarantriss",
@@ -2496,35 +2588,35 @@
     "description": null
   },
   "Quest_Hunter_Fat_GatlingGun01": {
-    "localized_name": "Braconniers — Broyeur",
+    "localized_name": "Braconniers – broyeur",
     "description": null
   },
   "Quest_Hunter_FlameThrower": {
-    "localized_name": "Braconniers — Nettoyeur",
+    "localized_name": "Braconniers – nettoyeur",
     "description": null
   },
   "Quest_Hunter_Katana01": {
-    "localized_name": "Braconniers — Épéiste",
+    "localized_name": "Braconniers – épéiste",
     "description": null
   },
   "Quest_Hunter_RocketLauncher01": {
-    "localized_name": "Braconniers – Élite",
+    "localized_name": "Braconniers – élite",
     "description": null
   },
   "Quest_Male_Ninja01": {
-    "localized_name": "Clan des Fleurs Lunaires — Genin",
+    "localized_name": "Clan des Fleurs lunaires – genin",
     "description": null
   },
   "Quest_Male_NinjaElite01": {
-    "localized_name": "Clan des Fleurs Lunaires — Jonin",
+    "localized_name": "Clan des Fleurs lunaires – jonin",
     "description": null
   },
   "Quest_Male_Scientist01_LaserRifle": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Quest_Scientist_FlameThrower": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "RAID_DarkMechaDragon": {
@@ -2624,7 +2716,7 @@
     "description": "Ses gesticulations incessantes seraient une imitation des fleurs dans le vent dans le but d'échapper à ses ennemis, mais certains rétorquent que ses fleurs rouges en mouvement sont simplement trop effrayantes pour être approchées."
   },
   "Respawn_guide": {
-    "localized_name": "Paldresseur Amical",
+    "localized_name": "Paldresseuse amicale",
     "description": null
   },
   "Reward_BossDefeat": {
@@ -2741,19 +2833,19 @@
   },
   "RockBeast": {
     "localized_name": "Pierdon",
-    "description": "Il se cogne contre des rochers plus durs afin de conserver la forme qui lui plaît. Si vous en voyez un dans cet état, mieux vaut le laisser tranquille. Chez les humains, cela reviendrait sans doute à s’être coupé la frange trop court."
+    "description": "Il se cogne contre des rochers plus durs afin de conserver la forme qui lui plaît. Si vous en voyez un dans cet état, mieux vaut le laisser tranquille. Chez les humains, cela reviendrait sans doute à s'être coupé la frange trop court."
   },
   "RockBeast_Ice": {
     "localized_name": "Pierdon Cryst",
-    "description": "Il prend des bains de soleil, changeant d’angle pour modeler sa glace selon la forme qu’il préfère. Si vous en voyez un dans cet état, mieux vaut le laisser tranquille. Chez les humains, cela reviendrait sans doute à avoir tenté une barbe un peu trop audacieuse."
+    "description": "Il prend des bains de soleil, changeant d'angle pour modeler sa glace selon la forme qu'il préfère. Si vous en voyez un dans cet état, mieux vaut le laisser tranquille. Chez les humains, cela reviendrait sans doute à avoir tenté une barbe un peu trop audacieuse."
   },
   "Ronin": {
     "localized_name": "Bushi",
-    "description": "Lorsqu’il meurt, son corps se change en lame, transmise à la génération suivante. Si quelqu’un d’autre qu’un Bushi la brandit, il est assailli par les voix des morts qu’elle renferme et sombre dans la folie."
+    "description": "Lorsqu'il meurt, son corps se change en lame, transmise à la génération suivante. Si quelqu'un d'autre qu'un Bushi la brandit, il est assailli par les voix des morts qu'elle renferme et sombre dans la folie."
   },
   "Ronin_Dark": {
     "localized_name": "Bushi Noct",
-    "description": "Lorsqu’il meurt, son corps se change en lame, transmise à la génération suivante. Si le Bushi qui en hérite manque de force d’esprit, il est assailli par les voix des morts qu’elle renferme, se transforme en Bushi Noct et erre sans fin."
+    "description": "Lorsqu'il meurt, son corps se change en lame, transmise à la génération suivante. Si le Bushi qui en hérite manque de force d'esprit, il est assailli par les voix des morts qu'elle renferme, se transforme en Bushi Noct et erre sans fin."
   },
   "SUMMON_DarkAlien": {
     "localized_name": "Xenovader",
@@ -2777,11 +2869,15 @@
   },
   "SakuraSaurus": {
     "localized_name": "Broncherry",
-    "description": "Son odeur corporelle change radicalement avant et après avoir trouvé un partenaire. Celle qu’il dégage ensuite est particulièrement appréciée et est appelée « parfum du premier amour »."
+    "description": "Son odeur corporelle change radicalement avant et après avoir trouvé un partenaire. Celle qu'il dégage ensuite est particulièrement appréciée et est appelée « parfum du premier amour »."
   },
   "SakuraSaurus_Water": {
     "localized_name": "Broncherry Aqua",
-    "description": "Son odeur corporelle change radicalement avant et après avoir trouvé un partenaire. Celle qu’il dégage avant cela est particulièrement appréciée et est appelée « parfum de pureté »."
+    "description": "Son odeur corporelle change radicalement avant et après avoir trouvé un partenaire. Celle qu'il dégage avant cela est particulièrement appréciée et est appelée « parfum de pureté »."
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Saya",
+    "description": null
   },
   "SalesPerson": {
     "localized_name": "Colporteur",
@@ -2809,26 +2905,26 @@
   },
   "SamuraiDog": {
     "localized_name": "Pupperai",
-    "description": "Les querelles de territoire entre Pupperai commencent souvent par un simple regard... et se terminent par celui qui dégaine le plus vite. D’ailleurs, mieux vaut éviter d'apprendre « Pas bouger » à un Pupperai apprivoisé : au signal « Vas‑y », son instinct le pousse aussitôt à passer à l’attaque."
+    "description": "Les querelles de territoire entre Pupperai commencent souvent par un simple regard... et se terminent par celui qui dégaine le plus vite. D'ailleurs, mieux vaut éviter d'apprendre « Pas bouger » à un individu apprivoisé : au signal « Vas-y », son instinct le pousse aussitôt à passer à l'attaque."
   },
   "Scientist_FlameThrower": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Scientist_FlameThrower_Invader": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Scientist_GrenadeLauncher": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Scientist_MissileLauncher": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "Scientist_Prisoner": {
-    "localized_name": "Unité de Recherche Génétique – Équipe d’exécution",
+    "localized_name": "Unité de recherche génétique – équipe d'exécution",
     "description": null
   },
   "ScorpionMan": {
@@ -2837,19 +2933,19 @@
   },
   "ScorpionMan_Electric": {
     "localized_name": "Prixter Lux",
-    "description": "Il peut planter sa queue dans l’ennemi et lui injecter de l’électricité. Mais sa décharge est si faible qu’un bon coup de poing reste bien plus efficace."
+    "description": "Il peut planter sa queue dans l'ennemi et lui injecter de l'électricité. Mais sa décharge est si faible qu'un bon coup de poing reste bien plus efficace."
   },
   "SecurityDrone": {
     "localized_name": "Hélicoptère de Combat",
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "Hélicoptère de Combat",
+    "localized_name": "Milice populaire – Hélicoptère",
     "description": null
   },
   "Sekhmet": {
     "localized_name": "Sekhmet",
-    "description": "Autrefois symbole de mort, elle était redoutée pour son tempérament farouche. Lorsque Anubis endossa ce rôle, les puissants cherchèrent une nouvelle figure à leur image. Ils l’enivrèrent de vin, calmèrent sa colère et redéfinirent ce qu’elle incarnait. Ainsi, Sekhmet devint un symbole de noblesse."
+    "description": "Autrefois symbole de mort, elle était redoutée pour son tempérament farouche. Lorsque Anubis endossa ce rôle, les puissants cherchèrent une nouvelle figure à leur image. Ils l'enivrèrent de vin, calmèrent sa colère et redéfinirent ce qu'elle incarnait. Ainsi, Sekhmet devint un symbole de noblesse."
   },
   "Serpent": {
     "localized_name": "Surfent",
@@ -2873,15 +2969,19 @@
   },
   "SifuDog": {
     "localized_name": "Dogen",
-    "description": "Il médite sans relâche pour atteindre la paix intérieure. Après avoir fait face à ses désirs et retrouvé son calme, il mange à sa faim... avant de soupirer : « Aujourd’hui encore, j’ai trop mangé. »"
+    "description": "Il médite sans relâche pour atteindre la paix intérieure. Après avoir fait face à ses désirs et retrouvé son calme, il mange à sa faim... avant de soupirer : « Aujourd'hui encore, j'ai trop mangé. »"
+  },
+  "SkinChangeGuide": {
+    "localized_name": "Paldresseuse élégante",
+    "description": null
   },
   "SkyDragon": {
     "localized_name": "Quivern",
-    "description": "Dormir en serrant un Quivern contre soi procure un confort digne du paradis. Mais avec un individu au sommeil agité, on risque de se faire écraser... et d’y être envoyé pour de bon."
+    "description": "Dormir en serrant un Quivern contre soi procure un confort digne du paradis. Mais avec un individu au sommeil agité, on risque de se faire écraser... et d'y être envoyé pour de bon."
   },
   "SkyDragon_Grass": {
     "localized_name": "Quivern Botan",
-    "description": "Quand on serre un Quivern Botan dans ses bras, s’il dégage une odeur de soleil et de prairie, le lendemain sera radieux. S’il sent le linge mal séché, une pluie torrentielle s’annonce."
+    "description": "Quand on serre un Quivern Botan dans ses bras, s'il dégage une odeur de soleil et de prairie, le lendemain sera radieux. S'il sent le linge mal séché, une pluie torrentielle s'annonce."
   },
   "SleeveRabbit": {
     "localized_name": "Lapure",
@@ -2889,19 +2989,23 @@
   },
   "SmallArmadillo": {
     "localized_name": "Kikit",
-    "description": "Le foot de Kikit était populaire autrefois. Les actions de la Ligue pour la Protection des Pals l'ont fait interdire depuis, malgré le fait que cela les aidait à se débarrasser de leur corne."
+    "description": "Le foot de Kikit était très populaire il y a une dizaine d'années. Il est rapidement tombé en désuétude face à la vive opposition de la Ligue pour la protection des Pals. Pourtant, les Kikit eux-mêmes ne voyaient pas cela d'un mauvais œil, car cela leur permettait de se débarrasser de leur ancienne carapace."
   },
   "SmallYeti": {
     "localized_name": "Snugloo",
-    "description": "L’expression « regarder dans les yeux d’un Snugloo » signifie chercher l’essence invisible des choses. Curieusement, aucun chercheur n’a jamais vérifié si cette créature possédait réellement des yeux."
+    "description": "L'expression « regarder dans les yeux d'un Snugloo » signifie chercher l'essence invisible des choses. Curieusement, aucun chercheur n'a jamais vérifié si cette créature possédait réellement des yeux."
   },
   "SnakeGirl": {
     "localized_name": "Venusa",
     "description": "Consulte les serpents sur sa tête dès que quelque chose lui échappe. Mais comme ils partagent tous sa propre conscience, elle comprend simplement qu'elle n'y comprend rien."
   },
+  "SnowBoss": {
+    "localized_name": "Victor",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "Frostplume",
-    "description": "Extrêmement sensible au temps, il se réveille toujours à la même heure chaque matin. On raconte que la division du jour en 24 segments sur l’île de Palpagos s’inspire de l’étalement de ses ailes. En effet, lorsque l’on regarde Frostplume de face, les espaces entre ses ailes repliées forment 24 sections distinctes."
+    "description": "Extrêmement sensible au temps, il se réveille toujours à la même heure chaque matin. On raconte que la division du jour en 24 segments dans l'archipel de Palpagos s'inspire de l'étalement de ses ailes. En effet, lorsque l'on regarde Frostplume de face, les espaces entre ses ailes repliées forment 24 sections distinctes."
   },
   "SnowTigerBeastman": {
     "localized_name": "Bastigor",
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "Beegarde",
     "description": "Un serviteur qui jure allégeance à Elizabee. Il éliminera tous ceux susceptibles de nuire à sa reine, quitte à y laisser sa vie."
+  },
+  "SorajimaBoss": {
+    "localized_name": "Auri",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "Habitant de l'Île",
@@ -2921,11 +3029,11 @@
   },
   "StuffedShark_Fire": {
     "localized_name": "Finsider Ignis",
-    "description": "On peut plonger la main dans sa bouche sans jamais toucher le fond. Un chercheur, persuadé qu’il s’agissait d’un espace interdimensionnel, a tenté d’y glisser tout son corps, pensant en faire un sac de couchage. Mais comme la créature s’est mise à avoir des haut-le-cœur... il a fallu se rendre à l’évidence : c’est bien un organe interne."
+    "description": "On peut plonger la main dans sa bouche sans jamais toucher le fond. Un chercheur, persuadé qu'il s'agissait d'un espace interdimensionnel, a tenté d'y glisser tout son corps, pensant en faire un sac de couchage. Mais comme la créature s'est mise à avoir des haut-le-cœur... il a fallu se rendre à l'évidence : c'est bien un organe interne."
   },
   "SumoDog": {
     "localized_name": "Bulldosu",
-    "description": "Autrefois, sur l’île, existait un divertissement appelé « sumo Bulldosu ». Lorsqu’il s’agissait d’un Bulldosu de tout premier rang, même la charge d’un Rushoar ne suffisait pas à l’ébranler : c’était au contraire le Rushoar qui finissait projeté au loin."
+    "description": "Autrefois, sur l'île, existait un divertissement appelé « sumo Bulldosu ». Lorsqu'il s'agissait d'un Bulldosu de tout premier rang, même la charge d'un Rushoar ne suffisait pas à l'ébranler : c'était au contraire le Rushoar qui finissait projeté au loin."
   },
   "Suzaku": {
     "localized_name": "Suzaku",
@@ -2941,15 +3049,15 @@
   },
   "SweetsSheep_Ground": {
     "localized_name": "Woolipop Terra",
-    "description": "Sa fourrure exhale un parfum sucré et entêtant, mais sa chair est d’une amertume atroce. Les Pals carnivores attirés par l’odeur y plantent les crocs et finissent les yeux révulsés, terrassés par l’amertume."
+    "description": "Sa fourrure exhale un parfum sucré et entêtant, mais sa chair est d'une amertume atroce. Les Pals carnivores attirés par l'odeur y plantent les crocs et finissent les yeux révulsés, terrassés par l'amertume."
   },
   "SwordCutlassfish": {
     "localized_name": "Skutlass",
-    "description": "Cette espèce possède une étrange faculté : elle peut dissocier temporairement son corps et manier ses os comme des lames pour lacérer ses ennemis. Mais si elle ne reconstitue pas rapidement son corps, elle finit elle aussi par y laisser la vie. Chez les jeunes individus, il se murmure qu’un jeu risqué circule : rester dissociés le plus longtemps possible... sans y laisser la vie."
+    "description": "Cette espèce possède une étrange faculté : elle peut dissocier temporairement son corps et manier ses os comme des lames pour lacérer ses ennemis. Mais si elle ne reconstitue pas rapidement son corps, elle finit elle aussi par y laisser la vie. Chez les jeunes individus, il se murmure qu'un jeu risqué circule : rester dissociés le plus longtemps possible... sans y laisser la vie."
   },
   "SwordCutlassfish_Fire": {
     "localized_name": "Skutlass Ignis",
-    "description": "Il peut séparer son corps et trancher ses ennemis avec ses os. Mais s’il ne reconstitue pas rapidement son corps, il finit lui aussi par y laisser la vie. Chez les individus âgés, il se murmure qu’ils prolongeraient leur existence en restant volontairement dissociés plus longtemps, comme pour raviver leur instinct de survie... à moins que ce ne soit qu’une légende."
+    "description": "Il peut séparer son corps et trancher ses ennemis avec ses os. Mais s'il ne reconstitue pas rapidement son corps, il finit lui aussi par y laisser la vie. Chez les individus âgés, il se murmure qu'ils prolongeraient leur existence en restant volontairement dissociés plus longtemps, comme pour raviver leur instinct de survie... à moins que ce ne soit qu'une légende."
   },
   "TentacleTurtle": {
     "localized_name": "Turtacle",
@@ -2961,7 +3069,7 @@
   },
   "ThiefBird": {
     "localized_name": "Roujay",
-    "description": "Il a les doigts un peu trop agiles et profite du moindre moment d’inattention pour dérober ce qui lui plaît. Même s’il est sur le point d’être découvert, cela ne l’inquiète guère : il lui suffit de voler les « yeux » de sa victime, et dès lors, plus personne ne voit rien."
+    "description": "Il a les doigts un peu trop agiles et profite du moindre moment d'inattention pour dérober ce qui lui plaît. Même s'il est sur le point d'être découvert, cela ne l'inquiète guère : il lui suffit de voler les « yeux » de sa victime, et dès lors, plus personne ne voit rien."
   },
   "ThunderBird": {
     "localized_name": "Beakon",
@@ -2969,7 +3077,7 @@
   },
   "ThunderBird_Ice": {
     "localized_name": "Beakon Cryst",
-    "description": "Résistant aux régions froides, il supporte le gel malgré sa silhouette élancée. La puissance de son attaque en piqué est redoutable : on dirait la chute d’un gigantesque pic de glace."
+    "description": "Résistant aux régions froides, il supporte le gel malgré sa silhouette élancée. La puissance de son attaque en piqué est redoutable : on dirait la chute d'un gigantesque pic de glace."
   },
   "ThunderDog": {
     "localized_name": "Rayhound",
@@ -2977,66 +3085,78 @@
   },
   "ThunderDog_Ice": {
     "localized_name": "Rayhound Cryst",
-    "description": "Lorsqu’il sprinte à pleine vitesse dans les plaines enneigées, il soulève un véritable blizzard. La visibilité devient si mauvaise que les Rayhound Cryst entrent fréquemment en collision."
+    "description": "Lorsqu'il sprinte à pleine vitesse dans les plaines enneigées, il soulève un véritable blizzard. La visibilité devient si mauvaise que les Rayhound Cryst entrent fréquemment en collision."
   },
   "ThunderDragonMan": {
     "localized_name": "Orserk",
-    "description": "Il fait circuler un courant électrique dans les blessures de ses adversaires, les brûlant de l’intérieur. Les combats entre Orserk se règlent en un instant."
+    "description": "Il fait circuler un courant électrique dans les blessures de ses adversaires, les brûlant de l'intérieur. Les combats entre Orserk se règlent en un instant."
+  },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "Orserk",
+    "description": null
   },
   "ThunderFluffyBird": {
     "localized_name": "Dynamoff",
-    "description": "Vivant à haute altitude, où la nourriture est rare, il en vient parfois à manger jusqu’au cerveau de ses ennemis. On pense qu’un groupe en quête d’une alimentation plus stable est descendu vers les basses altitudes et a évolué pour devenir Beakon."
+    "description": "Vivant à haute altitude, où la nourriture est rare, il en vient parfois à manger jusqu'au cerveau de ses ennemis. On pense qu'un groupe en quête d'une alimentation plus stable est descendu vers les basses altitudes et a évolué pour devenir Beakon."
   },
   "TropicalOstrich": {
     "localized_name": "Palumba",
-    "description": "Grâce à sa danse unique, il perturbe le rythme de ses ennemis. Lors des luttes pour le territoire, celui qui se laisse emporter par le rythme de l'autre perd. La séduction, l'ennui, tout se résume à une danse ! Mais qu’en est-il de la danse destinée aux humains... quel sens lui donner ?"
+    "description": "Grâce à sa danse unique, il perturbe le rythme de ses ennemis. Lors des luttes pour le territoire, celui qui se laisse emporter par le rythme de l'autre perd. La séduction, l'ennui, tout se résume à une danse ! Mais qu'en est-il de la danse destinée aux humains... quel sens lui donner ?"
   },
   "Umihebi": {
     "localized_name": "Jormuntide",
-    "description": "La légende raconte qu’un sage, injustement condamné et précipité dans un tourbillon, revint à la vie sous la forme de Jormuntide et anéantit le royaume."
+    "description": "La légende raconte qu'un sage, injustement condamné et précipité dans un tourbillon, revint à la vie sous la forme de Jormuntide et anéantit le royaume."
   },
   "Umihebi_Fire": {
     "localized_name": "Jormuntide Ignis",
-    "description": "La légende raconte qu’un guerrier, injustement condamné et précipité dans un volcan, revint à la vie sous la forme de Jormuntide Ignis et réduisit le royaume en cendres."
+    "description": "La légende raconte qu'un guerrier, injustement condamné et précipité dans un volcan, revint à la vie sous la forme de Jormuntide Ignis et réduisit le royaume en cendres."
   },
   "VenusFlytrap": {
     "localized_name": "Carnibora",
-    "description": "Peu regardant sur ce qu’il mange, ce Pal souffre souvent d’aphtes à la bouche située au sommet de sa tête. Il utilise alors celle de son visage. Jusqu’à ce qu’il attrape des aphtes, elle aussi."
+    "description": "Peu regardant sur ce qu'il mange, ce Pal souffre souvent d'aphtes à la bouche située au sommet de sa tête. Il utilise alors celle de son visage. Jusqu'à ce qu'il attrape des aphtes, elle aussi."
   },
   "Viking": {
-    "localized_name": "Guerrier du Paradis Déchu",
+    "localized_name": "Guerrier du Paradis déchu",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "Björn",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "Björn",
     "description": null
   },
   "VikingElite_Tower": {
-    "localized_name": "Berserker du Paradis Déchu",
+    "localized_name": "Berserker du Paradis déchu",
     "description": null
   },
   "Viking_Elite": {
-    "localized_name": "Berserker du Paradis Déchu",
+    "localized_name": "Berserker du Paradis déchu",
     "description": null
   },
   "Viking_Elite_Invader": {
-    "localized_name": "Berserker du Paradis Déchu",
+    "localized_name": "Berserker du Paradis déchu",
     "description": null
   },
   "Viking_GrenadeLauncher": {
-    "localized_name": "Guerrier du Paradis Déchu",
+    "localized_name": "Guerrier du Paradis déchu",
     "description": null
   },
   "Viking_Melee": {
-    "localized_name": "Guerrier du Paradis Déchu",
+    "localized_name": "Guerrier du Paradis déchu",
     "description": null
   },
   "Viking_Prisoner": {
-    "localized_name": "Guerrier du Paradis Déchu",
+    "localized_name": "Guerrier du Paradis déchu",
     "description": null
   },
   "Viking_RocketLauncher": {
-    "localized_name": "Berserker du Paradis Déchu",
+    "localized_name": "Berserker du Paradis déchu",
     "description": null
   },
   "Viking_Tower": {
-    "localized_name": "Guerrier du Paradis Déchu",
+    "localized_name": "Guerrier du Paradis déchu",
     "description": null
   },
   "VioletFairy": {
@@ -3048,7 +3168,7 @@
     "description": null
   },
   "Visitor_Hunter_Rifle": {
-    "localized_name": "Braconniers — Nouvelle recrue",
+    "localized_name": "Braconniers – nouvelle recrue",
     "description": null
   },
   "Visitor_Present": {
@@ -3069,11 +3189,11 @@
   },
   "VolcanoDragon": {
     "localized_name": "Moldron",
-    "description": "Chez les individus en bonne santé, la lave qui s’écoule sur leur dos circule de façon fluide. De mauvaises habitudes finissent par en perturber le flux, jusqu’à provoquer un véritable engorgement. Dans les cas les plus graves, une explosion soudaine peut survenir."
+    "description": "Chez les individus en bonne santé, la lave qui s'écoule sur leur dos circule de façon fluide. De mauvaises habitudes finissent par en perturber le flux, jusqu'à provoquer un véritable engorgement. Dans les cas les plus graves, une explosion soudaine peut survenir."
   },
   "VolcanoDragon_Ice": {
     "localized_name": "Moldron Cryst",
-    "description": "Chez les individus en bonne santé, la température du fluide qui parcourt leur dos reste stable. Lorsqu’ils s’emballent, cet équilibre se dérègle, provoquant vaporisation ou solidification. Dans les cas les plus graves, cela peut entraîner une mort subite."
+    "description": "Chez les individus en bonne santé, la température du fluide qui parcourt leur dos reste stable. Lorsqu'ils s'emballent, cet équilibre se dérègle, provoquant vaporisation ou solidification. Dans les cas les plus graves, cela peut entraîner une mort subite."
   },
   "WeaponsDealer": {
     "localized_name": "fr_Text",
@@ -3085,7 +3205,7 @@
   },
   "WeaselDragon_Fire": {
     "localized_name": "Chillet Ignis",
-    "description": "Peut se mettre en boule et tourbillonner à une vitesse folle. Autrefois, les gens domestiquaient des Chillet pour les faire tourner au milieu du lait et ainsi produire leur propre beurre."
+    "description": "Peut se mettre en boule et tourbillonner en projetant des étincelles. Ce phénomène se produit aussi lorsqu'il est excité. Le caresser trop longtemps peut le faire s'embraser."
   },
   "Werewolf": {
     "localized_name": "Loupmoon",
@@ -3093,19 +3213,19 @@
   },
   "Werewolf_Ice": {
     "localized_name": "Loupmoon Cryst",
-    "description": "Ses cornes sont faites d’une mystérieuse glace qui ne fond jamais. La glace pilée obtenue en les brisant est paraît-il délicieuse... mais aussi bien celui qui en mange que Loupmoon Cryst en ressortent avec un sérieux mal de tête."
+    "description": "Ses cornes sont faites d'une mystérieuse glace qui ne fond jamais. La glace pilée obtenue en les brisant est paraît-il délicieuse... mais aussi bien celui qui en mange que Loupmoon Cryst en ressortent avec un sérieux mal de tête."
   },
   "WhiteAlienDragon": {
     "localized_name": "Xenogard",
-    "description": "Se nourrit d’informations pour produire de l’énergie. Semble transmettre régulièrement des données à quelqu’un. — Allô ? J’ai mangé le message avant de le lire... vous disiez quoi ?"
+    "description": "Se nourrit d'informations pour produire de l'énergie. Semble transmettre régulièrement des données à quelqu'un. — Allô ? J'ai mangé le message avant de le lire... vous disiez quoi ?"
   },
   "WhiteDeer": {
     "localized_name": "Celesdir",
-    "description": "Les textes anciens le décrivent comme la « bête du salut ». La lumière émise par Celesdir purifie toute chose. Tout ce qu’elle touche disparaît de ce monde sans laisser la moindre trace."
+    "description": "Les textes anciens le décrivent comme la « bête du salut ». La lumière émise par Celesdir purifie toute chose. Tout ce qu'elle touche disparaît de ce monde sans laisser la moindre trace."
   },
   "WhiteDeer_Dark": {
     "localized_name": "Celesdir Noct",
-    "description": "Sa lumière éblouissante engendre, en même temps, des ombres. Il répand des ténèbres qui enveloppent toute chose, afin de restaurer le chaos tel qu’il doit être. Car nul monde ne peut exister sans équilibre."
+    "description": "Sa lumière éblouissante engendre, en même temps, des ombres. Il répand des ténèbres qui enveloppent toute chose, afin de restaurer le chaos tel qu'il doit être. Car nul monde ne peut exister sans équilibre."
   },
   "WhiteMoth": {
     "localized_name": "Sibelyx",
@@ -3117,7 +3237,7 @@
   },
   "WhiteShieldDragon": {
     "localized_name": "Silvegis",
-    "description": "Les pièces métalliques autour de son cou possèdent des propriétés magnétiques. Si celles de ses pattes s’en approchent trop, elles s’y collent. Lorsque des débris métalliques s’y accumulent, il se met à nettoyer à contrecœur... et s’agace quand ils ne partent pas facilement."
+    "description": "Les pièces métalliques autour de son cou possèdent des propriétés magnétiques. Si celles de ses pattes s'en approchent trop, elles s'y collent. Lorsque des débris métalliques s'y accumulent, il se met à nettoyer à contrecœur... et s'agace quand ils ne partent pas facilement."
   },
   "WhiteTiger": {
     "localized_name": "Cryolinx",
@@ -3128,11 +3248,11 @@
     "description": "Ses grands bras lui permettent de transporter tout et n'importe quoi, à condition de ne pas être pressé, car la taille réduite de ses jambes ne joue pas en sa faveur."
   },
   "WildlifeSanctuaryDrone": {
-    "localized_name": "Drone de Défense",
+    "localized_name": "Drone de défense",
     "description": null
   },
   "WildlifeSanctuary_guide": {
-    "localized_name": "Paldresseur Novice",
+    "localized_name": "Paldresseur novice",
     "description": null
   },
   "WindChimes": {
@@ -3145,11 +3265,11 @@
   },
   "WingGolem": {
     "localized_name": "Knocklem",
-    "description": "Peut se décomposer en 215 morceaux. Une fois réassemblé, cet étrange Pal se remet à bouger comme si de rien n’était. Si l’on mélange des pièces provenant d’un autre individu, son identité s’effondre... et il sombre dans une crise existentielle."
+    "description": "Peut se décomposer en 215 morceaux. Une fois réassemblé, cet étrange Pal se remet à bouger comme si de rien n'était. Si l'on mélange des pièces provenant d'un autre individu, son identité s'effondre... et il sombre dans une crise existentielle."
   },
   "WingGolem_Fire": {
     "localized_name": "Knocklem Ignis",
-    "description": "Une fois réassemblé, cet étrange Pal se remet à bouger comme si de rien n’était. Mais si l’on mélange des pièces provenant d’un autre individu, une erreur fatale survient dans son esprit... et il finit par surchauffer."
+    "description": "Une fois réassemblé, cet étrange Pal se remet à bouger comme si de rien n'était. Mais si l'on mélange des pièces provenant d'un autre individu, une erreur fatale survient dans son esprit... et il finit par surchauffer."
   },
   "WingGolem_Oilrig": {
     "localized_name": "Knocklem",
@@ -3157,13 +3277,17 @@
   },
   "WizardOwl": {
     "localized_name": "Hoocrates",
-    "description": "Se perd souvent dans ses pensées, au point d’avoir du mal à dormir. « Je pense, donc je suis. »"
+    "description": "Se perd souvent dans ses pensées, au point d'avoir du mal à dormir. « Je pense, donc je suis. »"
   },
   "WoolFox": {
     "localized_name": "Cremis",
-    "description": "Comparé à SheepBall, sa laine est plus fine et son tempérament mieux adapté à la domestication. Il a pourtant toujours été élevé comme un simple animal de compagnie. Le mignon l’emporte sur tout."
+    "description": "Comparé à SheepBall, sa laine est plus fine et son tempérament mieux adapté à la domestication. Il a pourtant toujours été élevé comme un simple animal de compagnie. Le mignon l'emporte sur tout."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "Vestige d'un mystérieux Pal qui s'abattit sur Palpagos dans un passé lointain. Porteur de la Calamité, il sema la destruction avant d'être scellé pendant des siècles. Il fut finalement vaincu par un certain Paldresseur."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "Vestige d'un mystérieux Pal qui s'abattit sur Palpagos dans un passé lointain. Porteur de la Calamité, il sema la destruction avant d'être scellé pendant des siècles. Il fut finalement vaincu par un certain Paldresseur."
   },
@@ -3228,7 +3352,7 @@
     "description": null
   },
   "Yamishima_guide5": {
-    "localized_name": "Mercenaire Protecteur",
+    "localized_name": "Mercenaire protecteur",
     "description": null
   },
   "Yeti": {

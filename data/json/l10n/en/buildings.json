@@ -39,6 +39,10 @@
     "localized_name": "Ancient Clinic",
     "description": "A top-tier medical facility that reproduces advanced ancient medical technology. It offers significantly greater protective capability than a standard clinic. By assigning a Pal with Medicine Production suitability, even bases with harsh working conditions can maintain the highest level of hygiene."
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Ancient Diagonal Fence",
+    "description": "Fencing built on foundations and roofs for keeping out intruders. Recreates the architectural style of ancient civilizations."
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "Ancient Diagonal Wall",
     "description": "An angled wall built on triangular foundations to keep out intruders. Recreates the architectural style of ancient civilizations."
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Ancient Pal Bed",
-    "description": "A ulitmate Pal Bed made from ancient recovery pod with soft matress. It offers one of the highest SAN recovery rates of all Pal beds, quickly relieving fatigue. It is the same size as a Large Pal Bed, allowing large Pals to rest comfortably."
+    "description": "A top-quality Pal Bed made from an ancient healing pod lined with soft bedding. It offers one of the highest recovery rates of all Pal Beds and also restores SAN. It is the same size as a Large Pal Bed, allowing large Pals to rest comfortably."
   },
   "Ancient_Pillars": {
     "localized_name": "Ancient Pillar",
@@ -93,7 +97,7 @@
   },
   "Ancient_TriangleWall": {
     "localized_name": "Ancient Triangular Wall",
-    "description": "Triangular wall built on a foundation to keep out intruders. Can be used to create create clean, futuristic architecture."
+    "description": "Triangular wall built on a foundation to keep out intruders. Recreates the architectural style of ancient civilizations."
   },
   "Ancient_TriangleWallReverse": {
     "localized_name": "Ancient Triangular Wall (Inverted)",
@@ -161,11 +165,11 @@
   },
   "BaseCampWorkHard02": {
     "localized_name": "High Quality Monitoring Stand",
-    "description": "A refined monitoring station with improved materials and structure. In addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. Working conditions are slightly improved, making Pals less likely to become dissatisfied."
+    "description": "A refined monitoring stand with improved materials and structure. In addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. Working conditions are slightly improved, making Pals less likely to become dissatisfied."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Ancient Monitoring Stand",
-    "description": "A monitoring station based on ancient technology, embedded with Red Paldium. It issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals. A special wavelength surrounds the base, keeping Pals calm even in harsh working environments."
+    "description": "A monitoring stand based on ancient technology, embedded with Red Paldium. It issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals. A special wavelength surrounds the base, keeping Pals calm even in harsh working environments."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Palbox Control Device",
@@ -187,6 +191,10 @@
     "localized_name": "Wooden Bench",
     "description": "Decorative wooden bench."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Necromus Statue",
+    "description": "Decorative Necromus statue."
+  },
   "BlastFurnace": {
     "localized_name": "Primitive Furnace",
     "description": "Allows refinement of Ingot. The quality leaves much to desire, and processing is slow. Requires a Fire Pal to light a flame."
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "Gigantic Furnace",
     "description": "Allows refinement of Hexolite. By growing in size, multiple Pals can collaborate to perform smelting. Requires a Fire Pal to light a flame."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "Schematics",
+    "description": "Decorative schematics."
   },
   "Bonsai": {
     "localized_name": "Bonsai",
@@ -247,6 +259,14 @@
     "localized_name": "Majestic Candlestick",
     "description": "An imposing candlestick lit by the Brothers of the Eternal Pyre and revered as sacred. It can be placed on the ground. Requires a Fire Pal to light a flame."
   },
+  "CannonDecoration": {
+    "localized_name": "Decorative Cannon",
+    "description": "A faithful replication of a cannon. For decoration only–will not fire."
+  },
+  "CartDecoration": {
+    "localized_name": "Cart",
+    "description": "Decorative cart."
+  },
   "Cauldron": {
     "localized_name": "Witch Cauldron",
     "description": "Place in base to improve medicine manufacturing speed. Placing more than one has no additional effect."
@@ -273,7 +293,7 @@
   },
   "Chair02_Iron": {
     "localized_name": "Iron Chair",
-    "description": "Decorative wooden chair."
+    "description": "Decorative iron chair."
   },
   "Chair02_Stone": {
     "localized_name": "Antique Green Wooden Chair",
@@ -348,12 +368,12 @@
     "description": "Facility for breaking down Stone and Wood to exchange them for other materials. Requires Pal with the Watering trait to spin the water turbine."
   },
   "CrystalPit": {
-    "localized_name": "Hexolite Quartz Mine",
+    "localized_name": "Hexolite Quartz Quarry",
     "description": "Facility for producing Hexolite Quartzs. Digging Hexolite Quartzs is grueling physical work. Leave it to a Pal that is good at mining."
   },
   "Curtain01_Wall_Stone": {
     "localized_name": "Antique Curtain",
-    "description": "Decorative antique curtain. Can be placed on walls."
+    "description": "Decorative antique curtain. Can be placed on a wall."
   },
   "DamagedScarecrow": {
     "localized_name": "Training Dummy",
@@ -423,6 +443,10 @@
     "localized_name": "Viewing Cage",
     "description": "Container for observing captured Pals. Pals inside cannot participate in battle or production, but they do not become hungry."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Great Eagle Statue Replica",
+    "description": "A faithful replication of a Great Eagle Statue. For decoration only–does not enable fast travel."
+  },
   "ElectricCooler": {
     "localized_name": "Electric Cooler",
     "description": "A device that blows cool air, lowering the temperature of a base. Using electricity, it can really lower the temperature. Requires an Ice Pal for cooling."
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "Pal Expedition Station",
     "description": "A facility that allows Pals to be sent on expeditions to places like dungeons. The dispatched Pals engage in battles and gather items, bringing back resources to the base."
+  },
+  "ExpeditionAncient": {
+    "localized_name": "Pal Expedition Station (Transmission Type)",
+    "description": "A facility that allows Pals to be sent on expeditions to places like dungeons. The successful implementation of an ancient warp device has resulted in a smaller facility and increased rewards."
   },
   "Factory_Hard_01": {
     "localized_name": "High-Quality Workbench",
@@ -671,81 +699,173 @@
     "localized_name": "Faux Golden Foliage C",
     "description": "A realistic replication of some golden foliage. For decoration only. Cannot be harvested for materials."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Common Egg Model",
+    "description": "A perfect model of a Common Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Dark Egg Model",
+    "description": "A perfect model of a Dark Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Dragon Egg Model",
+    "description": "A perfect model of a Dragon Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Rocky Egg Model",
+    "description": "A perfect model of a Rocky Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Electric Egg Model",
+    "description": "A perfect model of an Electric Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Scorching Egg Model",
+    "description": "A perfect model of a Scorching Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Frozen Egg Model",
+    "description": "A perfect model of a Frozen Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Verdant Egg Model",
+    "description": "A perfect model of a Verdant Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Damp Egg Model",
+    "description": "A perfect model of a Damp Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Astralym Egg Model",
+    "description": "A perfect model of an Astralym Egg. For decoration only–cannot be used to hatch Pals."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Pal Sphere Model",
+    "description": "A faithful replication of a Pal Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Sol Sphere Model",
+    "description": "A faithful replication of a Sol Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Ancient Sphere Model",
+    "description": "A faithful replication of an Ancient Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Exotic Sphere Model",
+    "description": "A faithful replication of an Exotic Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Giga Sphere Model",
+    "description": "A faithful replication of a Giga Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Legendary Sphere Model",
+    "description": "A faithful replication of a Legendary Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Ultra Sphere Model",
+    "description": "A faithful replication of a Ultra Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Mega Sphere Model",
+    "description": "A faithful replication of a Mega Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Hyper Sphere Model",
+    "description": "A faithful replication of a Hyper Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Ultimate Sphere Model",
+    "description": "A faithful replication of an Ultimate Sphere. For decoration only–cannot be used to capture Pals."
+  },
+  "GangTent": {
+    "localized_name": "Rayne Syndicate Tent",
+    "description": "Decorative Rayne Syndicate tent."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Garbage Bag",
     "description": "Decorative garbage bag."
   },
+  "GasTankDecoration": {
+    "localized_name": "Gas Tank",
+    "description": "Decorative Gas Tank. Will not explode, even if struck."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Glass Diagonal Fence",
+    "description": "Fence built on foundations or roofs to prevent falls. Made of industrial-strength glass, it is extremely durable."
+  },
   "Glass_DiagonalWall": {
     "localized_name": "Glass Diagonal Wall",
-    "description": "An angled wall built on triangular foundations for keeping out intruders. Made of industrial-strength glass, it's quite sturdy."
+    "description": "An angled wall built on triangular foundations for keeping out intruders. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_DoorWall": {
     "localized_name": "Glass Wall and Door",
-    "description": "Door built on a foundation. Becomes an entrance. Made of industrial-strength glass, it's quite sturdy."
+    "description": "Door built on a foundation. Becomes an entrance. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_Fence": {
     "localized_name": "Glass Fence",
-    "description": "Fence built on foundations or roofs to prevent falls. Made of industrial-strength glass, it's quite sturdy."
+    "description": "Fence built on foundations or roofs to prevent falls. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_PyramidRoof": {
     "localized_name": "Glass Pyramid Roof",
-    "description": "A pyramidal roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it's quite sturdy."
+    "description": "A pyramidal roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_SlantedRoof": {
     "localized_name": "Glass Slanted Roof",
-    "description": "Slanted roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it's quite sturdy."
+    "description": "Slanted roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_SlopedRoofCorner": {
     "localized_name": "Glass Slanted Triangular Roof",
-    "description": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind. Made of industrial-strength glass, it's quite sturdy."
+    "description": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_SlopedRoofCornerReverse": {
     "localized_name": "Glass Slanted Corner Roof (Inverted)",
-    "description": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it's quite sturdy."
+    "description": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_TriangleFoundation": {
     "localized_name": "Glass Triangular Foundation",
-    "description": "A triangular foundation for building walls or facilities on. Made of industrial-strength glass, it's quite sturdy."
+    "description": "A triangular foundation for building walls or facilities on. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_TriangleRoof": {
     "localized_name": "Glass Triangular Roof",
-    "description": "A triangular roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it's quite sturdy."
+    "description": "A triangular roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_TriangleStairsCorner": {
     "localized_name": "Glass Corner Roof",
-    "description": "A corner roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it's quite sturdy."
+    "description": "A corner roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_TriangleWall": {
     "localized_name": "Glass Triangular Wall",
-    "description": "Triangular wall built on a foundation for keeping out intruders. Made of industrial-strength glass, it's quite sturdy."
+    "description": "Triangular wall built on a foundation for keeping out intruders. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_TriangleWallReverse": {
     "localized_name": "Glass Triangular Wall (Inverted)",
-    "description": "An inverted triangular wall built on a foundation for keeping out intruders. Made of industrial-strength glass, it's quite sturdy."
+    "description": "An inverted triangular wall built on a foundation for keeping out intruders. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_WallGate": {
     "localized_name": "Glass Pal Passage Entrance",
-    "description": "An entrance to a Pal passage built on a foundation. Made of industrial-strength glass, it's quite sturdy."
+    "description": "An entrance to a Pal passage built on a foundation. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_WindowWall": {
     "localized_name": "Glass Wall and Window",
-    "description": "Wall with windows, built on foundations for keeping out intruders. Made of industrial-strength glass, it's quite sturdy."
+    "description": "Wall with windows, built on foundations for keeping out intruders. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_foundation": {
     "localized_name": "Glass Foundation",
-    "description": "A foundation for building walls or facilities on. Made of industrial-strength glass, it's quite sturdy."
+    "description": "A foundation for building walls or facilities on. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_roof": {
     "localized_name": "Glass Roof",
-    "description": "A roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it's quite sturdy."
+    "description": "A roof built on top of walls to keep out the rain and wind. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_stair": {
     "localized_name": "Glass Stairs",
-    "description": "Stairs placed below a foundation or roof for climbing up. Made of industrial-strength glass, it's quite sturdy."
+    "description": "Stairs placed below a foundation or roof for climbing up. Made of industrial-strength glass, it is extremely durable."
   },
   "Glass_wall": {
     "localized_name": "Glass Wall",
-    "description": "Walls built on foundations for keeping out intruders. Made of industrial-strength glass, it's quite sturdy."
+    "description": "Walls built on foundations for keeping out intruders. Made of industrial-strength glass, it is extremely durable."
   },
   "GlobalPalStorage": {
     "localized_name": "Global Palbox",
@@ -758,6 +878,10 @@
   "GoalSoccer_Iron": {
     "localized_name": "Soccer Goal",
     "description": "Decorative soccer goal. Kicking a SheepBall into it will get you no points."
+  },
+  "GoldBars": {
+    "localized_name": "Fake Gold Bars",
+    "description": "Decorative gold bars. These replicas have no monetary value."
   },
   "GuardianDogStatue": {
     "localized_name": "Yakumo Statue",
@@ -802,6 +926,14 @@
   "IceHorseStatue": {
     "localized_name": "Frostallion Statue",
     "description": "Decorative Frostallion statue."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Frostallion Noct Statue",
+    "description": "Decorative Frostallion Noct statue."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Metal Diagonal Fence",
+    "description": "Fence built on foundations or roofs to prevent falls. Made from metal, it is extremely durable."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Metal Diagonal Wall",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "Horizontal Wall Ivy",
     "description": "Decorative horizontal ivy. Can be placed on a wall."
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Japanese-Style Diagonal Fence",
+    "description": "Fence built on foundations or roofs to prevent falls. Can be used to create stylish Japanese-style architecture."
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Japanese-Style Diagonal Wall",
@@ -971,6 +1107,10 @@
     "localized_name": "Japanese-Style Wall",
     "description": "Walls built on foundations for keeping out intruders. You can create stylish Japanese-style architecture."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Japanese Umbrella",
+    "description": "Decorative Japanese Umbrella. Perfect for Japanese-style buildings."
+  },
   "JetDragonStatue": {
     "localized_name": "Jetragon Statue",
     "description": "Decorative Jetragon statue."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "Hanging Scroll",
     "description": "Decorative hanging scroll. Perfect for Japanese-style buildings."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Panthalus Statue",
+    "description": "Decorative Panthalus statue."
   },
   "Koro": {
     "localized_name": "Incense Burner",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Cola Vending Machine",
     "description": "Decorative cola vending machine. Cannot be used to buy items."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Coralum Quarry",
+    "description": "Facility for producing Coralum Ore. Digging Coralum Ore is grueling physical work. Leave it to a Pal that is good at mining."
   },
   "ManualElectricGenerator": {
     "localized_name": "Human-Powered Generator",
@@ -1133,7 +1281,7 @@
   },
   "Mirror01_Wall_Stone": {
     "localized_name": "Antique Wall Mirror",
-    "description": "Decorative antique wall mirror. Can be placed on walls."
+    "description": "Decorative antique wall mirror. Can be placed on a wall."
   },
   "Mirror02_Stone": {
     "localized_name": "Antique Mirror",
@@ -1174,6 +1322,10 @@
   "OlympicCauldron": {
     "localized_name": "Flame Cauldron",
     "description": "Place in base to improve fire-making speed. Placing more than one has no additional effect."
+  },
+  "OpenTent": {
+    "localized_name": "Tent",
+    "description": "Decorative tent."
   },
   "OperatingTable": {
     "localized_name": "Pal Surgery Table",
@@ -1247,6 +1399,10 @@
     "localized_name": "PIDF Standard",
     "description": "Decorative PIDF Standard."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Neptilius Statue",
+    "description": "Decorative Neptilius statue."
+  },
   "QuartzPit": {
     "localized_name": "Pure Quartz Quarry",
     "description": "A facility for producing Pure Quartz. Mining Pure Quartz is grueling physical work. Leave it to Pals skilled at mining."
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "Laboratory Desk",
     "description": "Decorative laboratory desk."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "Clean Diagonal Fence",
+    "description": "Fence built on foundations or roofs to prevent falls. Can be used to create clean, futuristic architecture."
   },
   "SF_DiagonalWall": {
     "localized_name": "Clean Diagonal Wall",
@@ -1329,7 +1489,7 @@
   },
   "SF_TriangleWall": {
     "localized_name": "Clean Triangular Wall",
-    "description": "Triangular wall built on a foundation to keep out intruders. Can be used to create create clean, futuristic architecture."
+    "description": "Triangular wall built on a foundation to keep out intruders. Can be used to create clean, futuristic architecture."
   },
   "SF_TriangleWallReverse": {
     "localized_name": "Clean Triangular Wall (Inverted)",
@@ -1358,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "Clean Wall",
     "description": "Walls built on foundations to keep out intruders. Can be used to create clean, futuristic architecture."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Paladius Statue",
+    "description": "Decorative Paladius statue."
   },
   "SanityDecrease1": {
     "localized_name": "Alpha Wave Generator",
@@ -1389,7 +1553,7 @@
   },
   "Shelf01_Wall_Stone": {
     "localized_name": "Antique Wall Cabinet",
-    "description": "Antique cabinet for storing items. Can be placed on walls."
+    "description": "Antique cabinet for storing items. Can be placed on a wall."
   },
   "Shelf02_Iron": {
     "localized_name": "Long Iron Shelf",
@@ -1457,7 +1621,7 @@
   },
   "SignExit_Wall_Iron": {
     "localized_name": "Emergency Exit Wall Sign",
-    "description": "Decorative emergency exit sign. Can be placed on walls."
+    "description": "Decorative emergency exit sign. Can be placed on a wall."
   },
   "Signboard": {
     "localized_name": "Sign",
@@ -1546,6 +1710,10 @@
   "StonePit": {
     "localized_name": "Stone Pit",
     "description": "A facility for producing Stone. Mining Stone is hard work that requires much physical endurance. Leave it to Pals skilled at mining."
+  },
+  "Stone_DiagonalFence": {
+    "localized_name": "Stone Diagonal Fence",
+    "description": "Fence built on foundations or roofs to prevent falls. Made from stone, it is reasonably sturdy."
   },
   "Stone_DiagonalWall": {
     "localized_name": "Stone Diagonal Wall",
@@ -1723,6 +1891,10 @@
     "localized_name": "Mounted Torch",
     "description": "A light source that provides illumination to a base even at night. Requires a Fire Pal to light a flame."
   },
+  "ToriiDecoration": {
+    "localized_name": "Torii",
+    "description": "Decorative traditional Japanese gate. Perfect for Japanese-style buildings."
+  },
   "Toro": {
     "localized_name": "Stone Lantern",
     "description": "Decorative Stone Lantern. Perfect for Japanese-style buildings."
@@ -1821,11 +1993,19 @@
   },
   "WallTorch": {
     "localized_name": "Wall Torch",
-    "description": "A light source that provides illumination to a base even at night. It can be placed on walls. Requires a Fire Pal to light a flame."
+    "description": "A light source that provides illumination to a base even at night. Can be placed on a wall. Requires a Fire Pal to light a flame."
   },
   "WallTorch02": {
     "localized_name": "Majestic Wall Torch",
-    "description": "An imposing torch lit by the Brothers of the Eternal Pyre and revered as sacred. It can be placed on walls. Requires a Fire Pal to light a flame."
+    "description": "An imposing torch lit by the Brothers of the Eternal Pyre and revered as sacred. Can be placed on a wall. Requires a Fire Pal to light a flame."
+  },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Weapon Mount (Flat)",
+    "description": "Display mount for weapons. Can be placed on a floor or table."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Weapon Mount (Wall)",
+    "description": "Display mount for weapons. Can be placed on a wall."
   },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Weapon Workbench",
@@ -1843,9 +2023,21 @@
     "localized_name": "Advanced Weapon Assembly Line",
     "description": "An Assembly Line for producing weapons and ammunition. Advanced machinery has been introduced, enabling high-speed weapon production. Requires Pals that can work with their hands."
   },
+  "WellDecoration": {
+    "localized_name": "Well",
+    "description": "Decorative well."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Echoing Shrine Replica",
+    "description": "A decorative replica of an Echoing Shrine. Nothing will happen if you touch it."
+  },
   "Wire_Fence": {
     "localized_name": "Wire Fence",
     "description": "Decorative wired fence."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Wooden Diagonal Fence",
+    "description": "Fence built on foundations or roofs to prevent falls. Made from wood, it breaks easily."
   },
   "Wood_Fence": {
     "localized_name": "Wooden Fence",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Wooden Barricade",
     "description": "Decorative wooden barricade."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Small Wooden Boat",
+    "description": "Decorative small wooden boat. Can also be placed on water."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Wooden Diagonal Wall",
@@ -1943,9 +2139,73 @@
     "localized_name": "Beta Wave Generator",
     "description": "A device that emits beta waves to energize Pals. Increases the work speed of Base Pals. Placing more than one has no additional effect."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Large Gilded City Street Lamp",
+    "description": "A large Gilded City street lamp that provides illumination. Requires electricity to light."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Astralym Statue",
+    "description": "Decorative Astralym statue."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Gilded City Ceiling Lamp",
+    "description": "A Gilded City ceiling light that provides illumination. Requires electricity to light. Can be placed on ceilings."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Gilded City Street Lamp",
+    "description": "A Gilded City street lamp that provides illumination. Requires electricity to light."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Moon Lord Statue",
-    "description": "[Tides of Terraria] A gleaming golden statue of the Moon Lord. Proof of those strong enough to overcome a hopeless battle."
+    "description": "[Tides of Terraria] A gleaming golden statue of Moon Lord. Proof of those strong enough to overcome a hopeless battle."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Heroic Statue",
+    "description": "[Tides of Terraria] A statue of a hero clad in holy armor."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Giant Mushroom",
+    "description": "[Tides of Terraria] A realistic replication of a gigantic mushroom. For decoration only–cannot be harvested for materials."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "Evil Presence",
+    "description": "[Tides of Terraria] A painting that can be hung on a wall."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "Desiccated Dunes",
+    "description": "[Tides of Terraria] A painting that can be hung on a wall."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "Duneshelter",
+    "description": "[Tides of Terraria] A painting that can be hung on a wall."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "Underground Reward",
+    "description": "[Tides of Terraria] A painting that can be hung on a wall."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "First Encounter",
+    "description": "[Tides of Terraria] A painting that can be hung on a wall."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "Happy Little Tree",
+    "description": "[Tides of Terraria] A painting that can be hung on a wall."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Sunflower",
+    "description": "[Tides of Terraria] A realistic replication of a sunflower. For decoration only–cannot be harvested for materials."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Faux Terraria Greenery A",
+    "description": "[Tides of Terraria] A realistic replication of some greenery. For decoration only–cannot be harvested for materials."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Faux Terraria Greenery B",
+    "description": "[Tides of Terraria] A realistic replication of some greenery. For decoration only–cannot be harvested for materials."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Faux Terraria Greenery C",
+    "description": "[Tides of Terraria] A realistic replication of some greenery. For decoration only–cannot be harvested for materials."
   },
   "Zabuton": {
     "localized_name": "Japanese Floor Cushion",

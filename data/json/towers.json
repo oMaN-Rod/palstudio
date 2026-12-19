@@ -27,6 +27,13 @@
     "z": -45.0,
     "boss_type": "GrassBoss"
   },
+  "BOSS_BATTLE_NAME_KingWhaleBoss": {
+    "class": "BP_PalBossTower_KingWhale_C",
+    "x": -108093.81,
+    "y": 77936.07,
+    "z": 547.61,
+    "boss_type": "KingWhaleBoss"
+  },
   "BOSS_BATTLE_NAME_SakurajimaBoss": {
     "class": "BP_PalBossTower_C",
     "x": -29427.57,
@@ -54,5 +61,33 @@
     "y": -435828.0,
     "z": 19038.92,
     "boss_type": "VikingBoss"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeBoss": {
+    "class": "BP_PalBossTower_LastBoss_C",
+    "x": 495634.25,
+    "y": -756824.4,
+    "z": 42595.0,
+    "boss_type": "WorldTreeBoss"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss1": {
+    "class": "BP_PalBossTower_MiddleBoss_C",
+    "x": 630703.1,
+    "y": -612728.6,
+    "z": 28495.0,
+    "boss_type": "WorldTreeMiddleBoss1"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss2": {
+    "class": "BP_PalBossTower_MiddleBoss_C",
+    "x": 405135.0,
+    "y": -730345.0,
+    "z": 22864.0,
+    "boss_type": "WorldTreeMiddleBoss2"
+  },
+  "BOSS_BATTLE_NAME_WorldTreeMiddleBoss3": {
+    "class": "BP_PalBossTower_MiddleBoss_C",
+    "x": 622547.5,
+    "y": -759171.06,
+    "z": 21255.78,
+    "boss_type": "WorldTreeMiddleBoss3"
   }
 }

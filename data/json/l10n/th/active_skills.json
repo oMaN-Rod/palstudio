@@ -28,7 +28,7 @@
     "description": "ยิงกระสุนพลังงานมังกรใส่จุดที่มีศัตรู เมื่อกระสุนพลังงานยิงโดนศัตรูจะกระจายตัว และระเบิดพื้นที่ด้านหน้าเป็นวงกว้าง"
   },
   "EPalWazaID::BlizzardLance": {
-    "localized_name": "ไอซ์สปาร์ก",
+    "localized_name": "ไอซ์เบิร์ก",
     "description": "เรียกใบมีดน้ำแข็งคมกริบ จากปลายเท้าศัตรู"
   },
   "EPalWazaID::BubbleShot": {
@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "ขบวนฟองสบู่",
-    "description": "สกิลเฉพาะตัวของPanthalusสร้างฟองออกมารอบๆศัตรู ในปริมาณมหาศาล ล้อมรอบเเละโจมตี"
+    "description": "สกิลเฉพาะตัวของPanthalus สร้างฟองจำนวนมากออกมาล้อมรอบศัตรู ฟองอากาศจะมารวมตัวกันที่ศูนย์กลางก่อนจะระเบิด"
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "ขบวนฟองสบู่ขั้นสูง",
+    "description": "สกิลเฉพาะตัวของPanthalusที่ได้รับการเสริมพลัง สร้างฟองจำนวนมากออกมาล้อมรอบศัตรู ฟองอากาศจะมารวมตัวกันที่ศูนย์กลางก่อนจะเกิดการระเบิดครั้งใหญ่"
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "ครอสวินด์",
@@ -409,7 +413,7 @@
   },
   "EPalWazaID::Thunderbolt": {
     "localized_name": "ไลต์นิงโบลต์",
-    "description": "ชาร์จพลังงานสายฟ้า แล้วยิงลำแสงทรงพลังออกไปหาศัตรู"
+    "description": "ชาร์จพลังงานสายฟ้า แล้วปล่อยกระแสไฟฟ้าแรงสูงออกไปหาศัตรู"
   },
   "EPalWazaID::Tremor": {
     "localized_name": "ร็อกเบิสต์",
@@ -593,7 +597,7 @@
   },
   "EPalWazaID::Unique_Deer_Ground_DirtyHorn": {
     "localized_name": "แมดฮอร์น",
-    "description": "สกิลเฉพาะตัวของ Eikthyrdeer Terra มุ่งหน้าพุ่งชนศัตรู หมุนโคลนเป็นวงกลมเเละโจมตี เมื่อต้องการโจมตีระหว่างการแปลงร่าง สามารถกำหนดทิศทางการมุ่งหน้าของตัวละครได้"
+    "description": "สกิลเฉพาะตัวของ Eikthyrdeer Terra มุ่งหน้าพุ่งชนศัตรู หมุนโคลนเป็นวงกลมเเละโจมตี เมื่อกดใช้งานระหว่างขี่ จะสามารถกำหนดทิศทางการมุ่งหน้าของตัวละครได้"
   },
   "EPalWazaID::Unique_Deer_PushupHorn": {
     "localized_name": "ฮอร์นอัปเปอร์",
@@ -640,7 +644,7 @@
     "description": "สกิลเฉพาะตัวของ Dazemu เร่งความเร็วในอึดใจ แล้วพุ่งอย่างรวดเร็วไปข้างหน้า"
   },
   "EPalWazaID::Unique_FengyunDeeper_CloudTempest": {
-    "localized_name": "กราวด์เทมเพสต์",
+    "localized_name": "คลาวด์เทมเพสต์",
     "description": "สกิลเฉพาะตัวของ Fenglope ควบคุมอากาศให้โอบล้อมตัวแล้วพุ่งชนศัตรู"
   },
   "EPalWazaID::Unique_FengyunDeeper_Electric_ThunderTempest": {
@@ -672,8 +676,12 @@
     "description": "สกิลเฉพาะตัวของ Dandilord ร่ายรำพร้อมพ่นหมอกกัดกร่อนออกมา หมอกกัดกร่อนที่ปล่อยออกมาจะยังคงตกค้างอยู่ในบริเวณนั้นเป็นระยะเวลาหนึ่ง"
   },
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
-    "localized_name": "ทางเดินแห่งอิซัน",
+    "localized_name": "ทางเดินแห่งพิษ",
     "description": "สกิลเฉพาะตัวของ Dandilord พ่นหมอกกัดกร่อนออกมาพร้อมกับพุ่งไถลไปบนพื้น หมอกกัดกร่อนที่ปล่อยออกมาจะยังคงตกค้างอยู่ในบริเวณนั้นเป็นระยะเวลาหนึ่ง"
+  },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "วิชาหอกพิทักษ์",
+    "description": "ใช้หอกโจมตีศัตรู วิชาหอกที่ Lily ฝึกฝนมาด้วยตนเองเพื่อปกป้องพาล"
   },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "ไวลด์แฟงก์",
@@ -843,25 +851,49 @@
     "localized_name": "ดาบแห่งท้องทะเล",
     "description": "สกิลเฉพาะตัวของPanthalus โจมตีด้วยดาบน้ำเเหลมคม"
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "ดาบแห่งท้องทะเลขั้นสูง",
+    "description": "สกิลเฉพาะตัวของPanthalusที่ได้รับการเสริมพลัง ยิงคมดาบน้ำที่แหลมคมออกมาโจมตีต่อเนื่อง 3 ครั้ง"
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "พายุหมุนวารี",
-    "description": "สกิลเฉพาะตัวของPanthalus สร้างพายุทอร์นาโดขนาดมหึมาหลายลูก พายุทอร์นาโดจะค่อย ๆ ติดตามศัตรู"
+    "description": "สกิลเฉพาะตัวของPanthalus สร้างพายุทอร์นาโดขนาดมหึมาหลายลูก พายุทอร์นาโดจะค่อยๆ ติดตามศัตรู"
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "พายุหมุนวารีขั้นสูง",
+    "description": "สกิลเฉพาะตัวของPanthalusที่ได้รับการเสริมพลัง สร้างพายุทอร์นาโดขนาดมหึมาหลายลูก พายุทอร์นาโดจะค่อยๆ ติดตามศัตรู"
   },
   "EPalWazaID::Unique_KingWhale_Breaching": {
-    "localized_name": "การทำลายล้างผืนดิน",
-    "description": "สกิลเฉพาะตัวของPanthalus ดำลงใต้น้ำ และหลังจากผ่านไปครู่หนึ่งจะพุ่งขึ้นมาอย่างรุนแรง พร้อมสร้างระลอกคลื่นแผ่กระจายออกไปรอบด้าน"
+    "localized_name": "วาฬยักษ์กระโจน",
+    "description": "สกิลเฉพาะตัวของPanthalus ดำลงใต้น้ำ และหลังจากผ่านไปครู่หนึ่งจะพุ่งขึ้นมาอย่างรุนแรง พร้อมสร้างระลอกคลื่นแผ่กระจายออกไปรอบด้านด้วยแรงกระโจน"
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "วาฬยักษ์กระโจนขั้นสูง",
+    "description": "สกิลเฉพาะตัวของPanthalusที่ได้รับการเสริมพลัง ดำลงใต้น้ำ และหลังจากผ่านไปครู่หนึ่งจะพุ่งขึ้นมาอย่างรุนแรง พร้อมสร้างระลอกคลื่นแผ่กระจายออกไปรอบด้านด้วยแรงกระโจน"
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "ฝนฟองสบู่",
-    "description": "สกิลเฉพาะตัวของPanthalusล็อกเป้าออกมาเเล้วปล่อยฟองมาปริมาณมาก ฟองจะติดอยู่ตรงนั้่นหลังจากกระทบเป้าหมายแล้ว"
+    "description": "สกิลเฉพาะตัวของPanthalus ปล่อยฟองสบู่ติดตามเป้าหมายออกมาเป็นปริมาณมาก ฟองจะติดอยู่ตรงนั้่นหลังจากกระทบเป้าหมายแล้ว ฟองสบู่จะแตกออกและสร้างความเสียหายเมื่อถูกสัมผัสหรือเมื่อเวลาผ่านไปไม่กี่วินาที"
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "ฝนฟองสบู่ขั้นสูง",
+    "description": "สกิลเฉพาะตัวของPanthalusที่ได้รับการเสริมพลัง ปล่อยฟองสบู่ติดตามเป้าหมายออกมาเป็นปริมาณมาก ฟองสบู่จะติดอยู่ตรงนั้นหลังจากกระทบเป้าหมายแล้ว ฟองสบู่จะแตกออกและสร้างความเสียหายเมื่อถูกสัมผัสหรือเมื่อเวลาผ่านไปไม่กี่วินาที"
   },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "มหาสมุทรคลั่ง",
     "description": "สกิลเฉพาะตัวของPanthalus สร้างน้ำวนรอบศัตรู ศัตรูจะถูกลากไปในน้ำวนพร้อมกับถูกบีบอัด ท้ายสุดจะระเบิดเเละกายเป็นเสาน้ำ"
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "มหาสมุทรคลั่งขั้นสูง",
+    "description": "สกิลเฉพาะตัวของPanthalusที่ได้รับการเสริมพลัง สร้างน้ำวนรอบศัตรู ศัตรูจะถูกลากไปในน้ำวนพร้อมกับถูกบีบอัด ท้ายสุดจะระเบิดและกลายเป็นเสาน้ำ"
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "พุ่งทะเลคลั่ง",
     "description": "สกิลเฉพาะตัวของPanthalusพุ่งชน ทำให้เกิดคลื่น"
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "พุ่งทะเลคลั่งขั้นสูง",
+    "description": "สกิลเฉพาะตัวของPanthalusที่ได้รับการเสริมพลัง ใช้ทั้งตัวพุ่งชนศัตรู พร้อมสร้างคลื่นขนาดใหญ่"
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "พายุลมน้ำแข็งฟาดฟัน",
@@ -1013,11 +1045,11 @@
   },
   "EPalWazaID::Unique_RockBeast_Ice_IceHorn": {
     "localized_name": "น้ำแข็งพิฆาต",
-    "description": "สกิลเฉพาะตัวของKuprok Cryst ใช้เขาทั้งสองข้างขุดเซาะพื้นดินแล้วเสยขึ้น เพื่อส่งก้อนน้ำแข็งพุ่งเข้าใส่ศัตรู"
+    "description": "สกิลเฉพาะตัวของPierdon Cryst ใช้เขาทั้งสองข้างขุดเซาะพื้นดินแล้วเสยขึ้น เพื่อส่งก้อนน้ำแข็งพุ่งเข้าใส่ศัตรู"
   },
   "EPalWazaID::Unique_RockBeast_RockHorn": {
     "localized_name": "พุ่งเขาพิฆาต",
-    "description": "ทักษะเฉพาะตัวของKuprok ใช้เขาขุดคุ้ย ขุดเซาะพื้นดิน และปลดปล้อยกระดแปถสุนกินใส่ศัตรู"
+    "description": "สกิลเฉพาะตัวของPierdon ใช้เขางัดเสยพื้นดินขึ้นมา พร้อมทั้งยิงกระสุนหินใส่ศัตรู"
   },
   "EPalWazaID::Unique_Ronin_Iai": {
     "localized_name": "ดาบอิไอกิริ",
@@ -1038,6 +1070,10 @@
   "EPalWazaID::Unique_SakuraSaurus_Water_SplashTackle": {
     "localized_name": "สแปลชแท็กเคิล",
     "description": "สกิลเฉพาะตัวของ Broncherry Aqua ตั้งท่าในเเนวนอนเตรียมสู้เเละ เป่าศัตรูให้กระเด็นพร้อมกับยกละอองน้ำขึ้น"
+  },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "ระบำบุปผาจันทรา",
+    "description": "ใช้ดาบโจมตีศัตรู กระบวนดาบที่พลิ้วไหวราวกับร่ายรำ อ่อนช้อยดุจกลีบซากุระที่เริงระบำในสายลม"
   },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "เขี้ยวอำมหิต(ดิน)",
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "นีดเดิลสเปียร์",
     "description": "สกิลเฉพาะตัวของ Beegarde พุ่งชนศัตรูด้วยความเร็วสูง แล้วตบท้ายด้วยแทงหอกใส่ศัตรู"
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "หมัดมังกรคราม",
+    "description": "ใช้หมัดโจมตีศัตรู การชกโจมตีที่ปล่อยออกมาด้วยท่วงท่าพลิ้วไหว บดขยี้ได้กระทั่งหิน"
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "ทริกเกอร์แฮปปี้",
@@ -1155,6 +1195,10 @@
     "localized_name": "โอเชียนสเนก",
     "description": "สกิลเฉพาะตัวของ Jormuntide ร้องคำราม เรียกสายน้ำมาโอบล้อมตัว แล้วพุ่งชนศัตรู"
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "ค้อนทลายน้ำแข็ง",
+    "description": "ใช้ค้อนใหญ่โจมตีศัตรู ทุบทำลายศัตรูอย่างไร้ความปรานีด้วยการเหวี่ยงที่ทรงพลัง"
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "ฟรอสต์เบิสต์",
     "description": "สกิลเฉพาะตัวของ Reptyro Cryst เงื้อขาหน้าขึ้นกระทืบพื้น สร้างหิมะให้ผุดขึ้นตรงจุดที่ศัตรูอยู่ ตอนที่เกิดหิมะจะเกิดลูกบอลหิมะโปรยปราย"
@@ -1176,7 +1220,7 @@
     "description": "สกิลเฉพาะตัวของMoldron พ่นก้อนแมกมาจากปากแล้วยิงออกไป เมื่อกระทบพื้นจะเกิด แอ่งแมกมา และสร้างดาเมจแก่ศัตรูที่สัมผัส"
   },
   "EPalWazaID::Unique_VolcanoDragon_VolcanicLaser": {
-    "localized_name": "สายฝนฟองน้ำ",
+    "localized_name": "เลเซอร์แมกมา",
     "description": "สกิลเฉพาะตัวของMoldron ปล่อยลำแสงความร้อนจากปากเผาผลาญพื้นดินจนราบเป็นหน้ากลอง พื้นดินที่ถูกเผาจะเกิด แอ่งแมกมา และสร้างความเสียหายแก่ศัตรูที่สัมผัส"
   },
   "EPalWazaID::Unique_WeaselDragon_FlyingTackle": {
@@ -1218,6 +1262,26 @@
   "EPalWazaID::Unique_WingGolem_RoundCutter": {
     "localized_name": "กราวด์คัตเตอร์",
     "description": "สกิลเฉพาะตัวของ Knocklem เงื้อแขนขึ้นอย่างแรงแล้วขว้างวงแหวนบนหลังออกไป วงแหวนจะบินเป็นวิถีโค้งคล้ายวาดวงกลม"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "อุปราคา",
+    "description": "สกิลเฉพาะของAstralym เปิดใช้งานได้เฉพาะช่วงที่ได้รับการเสริมพลังจากสกิลพาร์ตเนอร์เท่านั้น ปล่อยลำแสงอานุภาพสูงสุดยอดออกจากวงแหวนที่หมุน วงแหวนจะหมุนรอบทิศ 360 องศาขณะที่ยังคงปล่อยลำแสง กวาดล้างทุกสิ่งอย่าง ปรับองศาส่องลำแสงได้ด้วยการควบคุมมุมกล้องขึ้นลง"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "อาร์คพัลซาร์",
+    "description": "สกิลเฉพาะของAstralym เปิดใช้งานได้เฉพาะช่วงที่ได้รับการเสริมพลังจากสกิลพาร์ตเนอร์เท่านั้น ยิงวงแหวนที่หมุนด้วยความเร็วสูงออกไปเชือดเฉือนศัตรู จะโจมตีซ้ำแบบนี้ทั้งหมดสามครั้ง"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "ไฮเปอร์เบลเซอร์",
+    "description": "สกิลเฉพาะของAstralym โน้มตัวไปข้างหน้าเพื่อสะสมพลัง แล้วยิงปืนใหญ่พลังงานอานุภาพสูงออกไป"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "แคสเคดชาวเวอร์",
+    "description": "สกิลเฉพาะของAstralym ยิงกระสุนแสงหลายลูกขึ้นสู่ท้องฟ้า และให้ตกลงมาใส่ศัตรู ขณะได้รับผลเสริมพลังจากสกิลพาร์ตเนอร์ จำนวนกระสุนแสงที่ยิงออกไปจะเพิ่มขึ้น"
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "เอิร์ธเกรเซอร์",
+    "description": "สกิลเฉพาะของAstralym ยิงกระสุนแสงติดตามเป้าหมายหลายลูกไปด้านหน้า ขณะได้รับผลเสริมพลังจากสกิลพาร์ตเนอร์ จำนวนกระสุนแสงที่ยิงออกไปจะเพิ่มขึ้น"
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "พุ่งชนด้วยลูกตา",
@@ -1265,7 +1329,7 @@
   },
   "EPalWazaID::Unique_Yakushima_SummonServant": {
     "localized_name": "อัญเชิญบริวาณ",
-    "description": "สกิลเฉพาะตัวของ Eye of Cthulhu อัญเชิญบริวารออกมา 4 ตน บริวารจะพุ่งเข้าหาศัตรูและสร้างความเสียหายเมื่อปะทะ หากถูกโจมตีหรือเวลาผ่านไประยะหนึ่ง บริวารจะสลายหายไป"
+    "description": "สกิลเฉพาะตัวของ Eye of Cthulhu อัญเชิญบริวารออกมา 4 ตัว บริวารจะพุ่งเข้าหาศัตรูและสร้างความเสียหายเมื่อปะทะ หากถูกโจมตีหรือเวลาผ่านไประยะหนึ่ง บริวารจะสลายหายไป"
   },
   "EPalWazaID::Unique_Yeti_Grass_GrassBall": {
     "localized_name": "กราสโบว์ลิง",

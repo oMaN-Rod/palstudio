@@ -265,7 +265,7 @@
   },
   "BadCatgirl": {
     "localized_name": "妮瞅莎",
-    "description": "異常討厭被人盯著雙眼看。 如果有人強行盯著，牠就會突然哭出來 之後兩週左右的時間，會對對方不理不睬。"
+    "description": "異常討厭被人盯著雙眼看。 如果有人強行盯著，牠就會突然哭出來 之後兩週左右的時間，都對對方不理不睬。"
   },
   "Baphomet": {
     "localized_name": "炎魔羊",
@@ -316,6 +316,10 @@
     "description": null
   },
   "Believer_Fat_Cane": {
+    "localized_name": "帕魯保護團體 審判官",
+    "description": null
+  },
+  "Believer_Fat_Cane_Quest": {
     "localized_name": "帕魯保護團體 審判官",
     "description": null
   },
@@ -433,7 +437,7 @@
   },
   "CaptainPenguin": {
     "localized_name": "企丸王",
-    "description": "其實牠與企丸丸是毫無關係的物種。 但因為什麽都不做就能獲得大家的追捧， 所以就努力擺出一副高傲的態度。"
+    "description": "其實牠與企丸丸是毫無關係的物種。 但因為什麼都不做就能獲得大家的追捧， 所以就努力擺出一副高傲的態度。"
   },
   "CaptainPenguin_Black": {
     "localized_name": "閃丸王",
@@ -478,6 +482,10 @@
   "ChickenPal": {
     "localized_name": "皮皮雞",
     "description": "極為弱小，但也極為美味。 和SheepBall並列為最弱小的帕魯。 不管再怎麼捕捉這種帕魯，牠們還是會從某處冒出來。"
+  },
+  "ChickenPal_Gold": {
+    "localized_name": "皮皮雞",
+    "description": null
   },
   "ClioneTwins": {
     "localized_name": "莉歐·莉涅",
@@ -541,7 +549,7 @@
   },
   "DarkMechaDragon": {
     "localized_name": "傑諾多蘭",
-    "description": "- 已抵達目的地，優先搜尋個體：流星龍。 - 備註：鎮壓完成時限 < ://Error_Code:126DC >年前。 - 追記：未發現鎮壓痕跡，確認目標已被同化，開始清剿。 - 業務聯絡：不可以忘記或吃掉重要情報！"
+    "description": "- 已抵達目的地，優先搜尋個體：流星龍。 - 備註：鎮壓完成時限 < ://Error_Code:146DC >年前。 - 追記：未發現鎮壓痕跡，確認目標已被同化，開始清剿。 - 業務聯絡：不可以忘記或吃掉重要情報！"
   },
   "DarkScorpion": {
     "localized_name": "冥鎧蠍",
@@ -557,11 +565,15 @@
   },
   "Deer": {
     "localized_name": "紫霞鹿",
-    "description": "擁有最富有力量感的雙角的個體，會成為這種帕魯的領袖。 一旦失去了犄角斷裂就會大受打擊。 這時候牠就會默默離開族群，在遠離人煙的地方結束一生。"
+    "description": "擁有最富有力量感的雙角的個體，會成為這種帕魯的領袖。 一旦犄角斷裂就會大受打擊。 這時候牠就會默默離開族群，在遠離人煙的地方結束一生。"
   },
   "Deer_Ground": {
     "localized_name": "祇岳鹿",
     "description": "擁有最堅硬雙角的個體，會成為這種帕魯的領袖。 一旦失去了犄角就會失去領袖的地位。 這時候牠只能在同伴的目送下離開，悄然回歸塵土。"
+  },
+  "DesertBoss": {
+    "localized_name": "馬庫斯",
+    "description": null
   },
   "Doctor": {
     "localized_name": "島民",
@@ -610,6 +622,10 @@
   "ElecSnail_Ground": {
     "localized_name": "金渦蝸",
     "description": "將加熱後的金渦蝸放進浴缸， 享受一場滾燙的熱水澡，在遙遠的過去曾經十分流行。 近年來由於復古風潮興起，如今再度成為熱門新潮流。"
+  },
+  "ElectricBoss": {
+    "localized_name": "阿克塞爾",
+    "description": null
   },
   "Emote_location_A_01": {
     "localized_name": "島民",
@@ -959,6 +975,14 @@
     "localized_name": "雷米兒",
     "description": "鮮豔的外表能幫助牠找到命中之人。 自古以來，就有因為雷米兒而觸電的事故。 現今的島上，黃黑相間的條紋被視為危險的顏色。"
   },
+  "ForestBoss": {
+    "localized_name": "莉莉",
+    "description": null
+  },
+  "ForestBoss_Quest_Ally": {
+    "localized_name": "莉莉",
+    "description": null
+  },
   "FoxExorcist": {
     "localized_name": "昭炎狐",
     "description": "聚精會神，從火焰中窺探未來。 要是看見了不合心意的未來，就會一直重抽，直到抽出滿意的結果。 所以昭炎狐的未來一直都是一片光明！"
@@ -983,6 +1007,10 @@
     "localized_name": "維克托 & 異構格里芬",
     "description": null
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "維克托 & 異構格里芬",
+    "description": null
+  },
   "GYM_BlueSkyDragon": {
     "localized_name": "蒼璃 & 霄龍",
     "description": "靈環寄吾心，長相伴君身。 悠悠青天鑑，裊裊霄龍吟。"
@@ -990,6 +1018,10 @@
   "GYM_BlueSkyDragon_2": {
     "localized_name": "蒼璃 & 霄龍",
     "description": "靈環寄吾心，長相伴君身。 悠悠青天鑑，裊裊霄龍吟。"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "蒼璃 & 霄龍",
+    "description": null
   },
   "GYM_ElecPanda": {
     "localized_name": "佐伊 & 暴電熊",
@@ -1011,6 +1043,14 @@
     "localized_name": "馬庫斯 & 荷魯斯",
     "description": "每當牠發現一群獵物， 就會用灼熱的旋風將整個區域焚燒殆盡。 因此荷魯斯的棲息地常飄著美味的香氣。"
   },
+  "GYM_Horus_otomo": {
+    "localized_name": "馬庫斯 & 荷魯斯",
+    "description": null
+  },
+  "GYM_Horus_otomo_Quest_DesertBoss": {
+    "localized_name": "馬庫斯 & 荷魯斯",
+    "description": null
+  },
   "GYM_LilyQueen": {
     "localized_name": "莉莉 & 百合女王",
     "description": "滿懷慈愛且性格溫和的帕魯。 牠會照顧失去父母的年幼帕魯， 但也會用毫無保留的SolarBeam來管教牠們。"
@@ -1018,6 +1058,10 @@
   "GYM_LilyQueen_2": {
     "localized_name": "莉莉 & 百合女王",
     "description": "滿懷慈愛且性格溫和的帕魯。 牠會照顧失去父母的年幼帕魯， 但也會用毫無保留的SolarBeam來管教牠們。"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "莉莉 & 百合女王",
+    "description": null
   },
   "GYM_MoonQueen": {
     "localized_name": "紗夜 & 輝月伊",
@@ -1031,6 +1075,10 @@
     "localized_name": "輝月伊",
     "description": null
   },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "紗夜 & 輝月伊",
+    "description": null
+  },
   "GYM_SnowTigerBeastman": {
     "localized_name": "比約恩 & 霜牙王",
     "description": "一旦看見了圓形的物體，就不自覺的想要來上一拳。 對於SnowTigerBeastMan來說，僅次於生存的難題 就是完成堆雪人。"
@@ -1038,6 +1086,10 @@
   "GYM_SnowTigerBeastman_2": {
     "localized_name": "比約恩 & 霜牙王",
     "description": "一旦看見了圓形的物體，就不自覺的想要來上一拳。 對於SnowTigerBeastMan來說，僅次於生存的難題 就是完成堆雪人。"
+  },
+  "GYM_SnowTigerBeastman_otomo": {
+    "localized_name": "比約恩 & 霜牙王",
+    "description": null
   },
   "GYM_ThunderDragonMan": {
     "localized_name": "阿克塞爾 & 波魯傑克斯",
@@ -1047,11 +1099,19 @@
     "localized_name": "阿克塞爾 & 波魯傑克斯",
     "description": "牠的電擊能從傷口進入，以此灼燒對手的全身。 波魯傑克斯同類之間發生的爭吵， 能在一瞬間決出勝負。"
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "阿克塞爾 & 波魯傑克斯",
+    "description": null
+  },
   "GYM_WorldTreeDragon": {
     "localized_name": "澤娜拉 & 枯星龍",
     "description": "於遙遠過去降臨於帕洛斯群島，神秘的帕魯迎來其終焉。 作為災厄帶來無數毀滅，後來被長久封印。 最後被某位帕魯馴養師所擊敗。"
   },
   "GYM_WorldTreeDragon_2": {
+    "localized_name": "澤娜拉 & 枯星龍",
+    "description": "於遙遠過去降臨於帕洛斯群島，神秘的帕魯迎來其終焉。 作為災厄帶來無數毀滅，後來被長久封印。 最後被某位帕魯馴養師所擊敗。"
+  },
+  "GYM_WorldTreeDragon_3": {
     "localized_name": "澤娜拉 & 枯星龍",
     "description": "於遙遠過去降臨於帕洛斯群島，神秘的帕魯迎來其終焉。 作為災厄帶來無數毀滅，後來被長久封印。 最後被某位帕魯馴養師所擊敗。"
   },
@@ -1081,11 +1141,11 @@
   },
   "GhostDragon": {
     "localized_name": "靈曦龍",
-    "description": "直到最近才被目擊到的全新帕魯。 性情沉穩安靜，只是想要自由的生活著。 已經，不再有任何束縛了。"
+    "description": "直到最近才開始被目擊到的新型帕魯。 性情沉穩安靜，只想要自由的生活著。 已經，不再有任何束縛了。"
   },
   "GhostDragon_Fire": {
     "localized_name": "獄熙龍",
-    "description": "最近才開始被目擊到的新型帕魯。 性情暴躁，總是對什麼東西發洩怒氣。 已經，不會再去相信任何事物。"
+    "description": "直到最近才開始被目擊到的新型帕魯。 性情暴躁，總是在對什麼東西發洩怒氣。 已經，不會再去相信任何事物了。"
   },
   "GhostRabbit": {
     "localized_name": "魅愛莉",
@@ -1477,7 +1537,7 @@
   },
   "IceNarwhal": {
     "localized_name": "涼晶鯨",
-    "description": "只要睡著就會有帕鲁誤以為牠是浮冰，並在牠的背上休息。 由於個性溫和，所以就算醒了也不會把牠們趕走。 但其實個人空間被侵犯，讓牠內心壓力很大。"
+    "description": "只要睡著就會有帕魯誤以為牠是浮冰，並在牠的背上休息。 由於個性溫和，所以就算醒了也不會把牠們趕走。 但其實個人空間被侵犯，讓牠內心壓力很大。"
   },
   "IceNarwhal_Fire": {
     "localized_name": "桃晶鯨",
@@ -1617,7 +1677,7 @@
   },
   "LegendDeer": {
     "localized_name": "默世鹿",
-    "description": "於此幽寂之地，不覺心神凝定。 此處已無人，眾人皆蒙救度。 救贖之王，請攜我共赴無盡之寂。 ——古老的文獻到這裡就中斷了。"
+    "description": "於此幽寂之地，不覺心神凝定。 此處已無人，眾人皆蒙救度。 救贖之王，請攜我共赴無盡之寂。 ──古老的文獻到這裡就中斷了。"
   },
   "LilyQueen": {
     "localized_name": "百合女王",
@@ -1692,6 +1752,10 @@
     "description": null
   },
   "Male_DarkTrader01_04": {
+    "localized_name": "黑市商人",
+    "description": null
+  },
+  "Male_DarkTrader01_Quest": {
     "localized_name": "黑市商人",
     "description": null
   },
@@ -1888,7 +1952,7 @@
     "description": null
   },
   "Male_Trader01_v16": {
-    "localized_name": "旅行的農場商人",
+    "localized_name": "農場的旅行商人",
     "description": null
   },
   "Male_Trader01_v17": {
@@ -2032,8 +2096,8 @@
     "description": null
   },
   "NaughtyCat": {
-    "localized_name": "笑魘猫",
-    "description": "一踏進笑魘猫的地盤， 牠監視來者的眼睛就會閃閃發光。 這不是比喻，牠們的雙眼是真的會發光。"
+    "localized_name": "笑魘貓",
+    "description": "一踏進笑魘貓的地盤， 牠監視來者的眼睛就會閃閃發光。 這不是比喻，牠們的雙眼是真的會發光。"
   },
   "NegativeKoala": {
     "localized_name": "瞅什魔",
@@ -2053,7 +2117,7 @@
   },
   "NightBlueHorse_Neutral": {
     "localized_name": "日耀駒",
-    "description": "牠最自豪的就是自己光彩奪目的鬃毛。 只要有一點髒污，就會害羞的無法集中精神奔跑。 因為容易沾黏上皮脂污垢，即便是最喜歡的帕魯馴養師，也不希望被黏糊糊的摸個不停。"
+    "description": "牠最自豪的就是自己光彩奪目的鬃毛。 只要有一點髒污，就會害羞的無法集中精神奔跑。 因為容易沾黏上皮脂污垢，即便是最喜歡的帕魯馴養師， 牠也不希望被黏糊糊地摸個不停。"
   },
   "NightFox": {
     "localized_name": "露娜蒂",
@@ -2211,6 +2275,14 @@
     "localized_name": "伊西斯",
     "description": "每當牠發現一群獵物， 就會用強力的水流將整個區域沖刷殆盡。 由於多數時候獵物會被沖走，失去蹤影， 這一行徑能否被定義為捕獵，還有待商確。"
   },
+  "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+    "localized_name": "伊西斯",
+    "description": null
+  },
+  "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+    "localized_name": "焰煌",
+    "description": null
+  },
   "PREDATOR_LazyDragon": {
     "localized_name": "佩克龍",
     "description": "牠的眼神總是空洞無神，但性格卻相當兇猛。 牠會把映入眼簾的一切都認定為獵物， 並不惜一切代價捕食。"
@@ -2218,6 +2290,10 @@
   "PREDATOR_Manticore_Dark": {
     "localized_name": "獄閻王",
     "description": "牠比較喜歡吃正常的肉，但每次吃到肚裡的都成了受汙染的肉。 這是因為牠以暗黑利爪為武器， 但卻不知獵物會因此受到詛咒。"
+  },
+  "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+    "localized_name": "獄閻王",
+    "description": null
   },
   "PREDATOR_MonochromeQueen": {
     "localized_name": "墨羅娜",
@@ -2235,9 +2311,17 @@
     "localized_name": "面懼",
     "description": "看起來像是假面的部分，似乎不是牠的臉。 彷彿就在眼前，但實際上又似乎不存在。 常常彷彿有雙眼睛不知道從哪裡，盯著這邊看。 轉頭看去，似乎就在背後。"
   },
+  "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+    "localized_name": "面懼",
+    "description": null
+  },
   "PREDATOR_NightBlueHorse": {
     "localized_name": "夜冥駒",
     "description": "牠最自豪的，就是自己如流水般柔順的鬃毛。 如果發現了毛髮分叉，就會害羞到無法集中精神奔跑。 由於靜電會導致炸毛，所以牠絕對不會想靠近馭雷馬。"
+  },
+  "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+    "localized_name": "夜冥駒",
+    "description": null
   },
   "PREDATOR_PandaGirl": {
     "localized_name": "莉芳",
@@ -2273,7 +2357,7 @@
   },
   "PREDATOR_SifuDog": {
     "localized_name": "汪宗師",
-    "description": "為了到達「無我」的境地而不停的冥想。 面對煩惱並頓悟之後，牠都會胃口大開吃到撐， 每當此時就會有所感悟——今天吃太多了。"
+    "description": "為了到達「無我」的境地而不停的冥想。 面對煩惱並頓悟之後，牠都會胃口大開吃到撐， 每當此時就會有所感悟──今天吃太多了。"
   },
   "PREDATOR_SnakeGirl": {
     "localized_name": "梅杜娜",
@@ -2314,6 +2398,10 @@
   "PREDATOR_WhiteTiger_Ground": {
     "localized_name": "金棘獸",
     "description": "牠擁有巨大的爪子，能夠輕輕鬆鬆地搬運大量東西。 但短腿卻讓牠走路綬慢， 往往走在半路上就已經天黑了。"
+  },
+  "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+    "localized_name": "金棘獸",
+    "description": null
   },
   "PREDATOR_Yeti": {
     "localized_name": "白絨雪怪",
@@ -2365,7 +2453,7 @@
   },
   "PinkRabbit_Grass": {
     "localized_name": "艾小兔",
-    "description": "這種帕魯的臉上總是掛著微笑。 搗蛋貓偶爾會惡作劇，把牠的緞帶打成死結， 每到這時，牠都會笑瞇瞇的把搗蛋貓暴揍一頓。"
+    "description": "這種帕魯的臉上總是掛著微笑。 搗蛋貓偶爾會惡作劇，把牠的緞帶打成死結， 每到這時，牠都會笑咪咪的把搗蛋貓暴揍一頓。"
   },
   "PlantSlime": {
     "localized_name": "葉泥泥",
@@ -2384,7 +2472,7 @@
     "description": null
   },
   "Police_Chief": {
-    "localized_name": "沒幹勁的警長",
+    "localized_name": "毫無幹勁的署長",
     "description": null
   },
   "Police_Handgun": {
@@ -2420,6 +2508,10 @@
     "description": null
   },
   "Police_Invader_Rifle": {
+    "localized_name": "自衛隊 步槍兵",
+    "description": null
+  },
+  "Police_Invader_Rifle_Quest_DesertBoss": {
     "localized_name": "自衛隊 步槍兵",
     "description": null
   },
@@ -2783,6 +2875,10 @@
     "localized_name": "海誓龍",
     "description": "牠的體味在交配前後會有很大的變化。 人們認為牠找到伴侶前的香味相當宜人， 並稱之為「純潔的香味」。"
   },
+  "SakurajimaBoss": {
+    "localized_name": "紗夜",
+    "description": null
+  },
   "SalesPerson": {
     "localized_name": "流浪商人",
     "description": null
@@ -2844,12 +2940,12 @@
     "description": null
   },
   "SecurityDrone_Field": {
-    "localized_name": "武裝直升機",
+    "localized_name": "自衛隊直升機",
     "description": null
   },
   "Sekhmet": {
     "localized_name": "塞赫麥特",
-    "description": "曾經脾氣暴躁並被當作死亡的象徵。 當阿努比斯變為死亡的象徵後，尋求替代的富人用酒灌醉它，並將其馴服。 不知從何時​​起，塞赫麥特成為了高貴的象徵。"
+    "description": "曾經脾氣暴躁並被當作死亡的象徵。 在阿努比斯變為死亡的象徵後，尋求替代的富人們用酒灌醉塞赫麥特，並將其馴服。 不知從何時​​起，塞赫麥特成為了高貴的象徵。"
   },
   "Serpent": {
     "localized_name": "滑水蛇",
@@ -2873,7 +2969,11 @@
   },
   "SifuDog": {
     "localized_name": "汪宗師",
-    "description": "為了到達「無我」的境地而不停的冥想。 面對煩惱並頓悟之後，牠都會胃口大開吃到撐， 每當此時就會有所感悟——今天吃太多了。"
+    "description": "為了到達「無我」的境地而不停的冥想。 面對煩惱並頓悟之後，牠都會胃口大開吃到撐， 每當此時就會有所感悟──今天吃太多了。"
+  },
+  "SkinChangeGuide": {
+    "localized_name": "時髦的帕魯馴養師",
+    "description": null
   },
   "SkyDragon": {
     "localized_name": "天羽龍",
@@ -2899,6 +2999,10 @@
     "localized_name": "梅杜娜",
     "description": "一遇到不明白的事情，就會和腦袋上的蛇一起開會。 但由於所有的蛇本質上都是牠自己， 因此牠唯一能弄清楚的是，自己什麼都不明白。"
   },
+  "SnowBoss": {
+    "localized_name": "維克托",
+    "description": null
+  },
   "SnowPeafowl": {
     "localized_name": "白真雪雀",
     "description": "對時間很敏感，每天早晨必然在固定的時間醒來。 帕洛斯群島的一天之所以被分成24個片段， 據說是因為從正面看開屏的白真雪雀時， 尾羽上分割的空白區域有24個的緣故。"
@@ -2910,6 +3014,10 @@
   "SoldierBee": {
     "localized_name": "騎士蜂",
     "description": "立誓效忠女皇蜂的僕人。 這種帕魯誓死消滅傷害女王的事物。 牠們甚至會用自爆的手段，守護女王到最後一刻。"
+  },
+  "SorajimaBoss": {
+    "localized_name": "蒼璃",
+    "description": null
   },
   "SorajimaTowerGuide": {
     "localized_name": "島民",
@@ -2983,6 +3091,10 @@
     "localized_name": "波魯傑克斯",
     "description": "牠的電擊能從傷口進入，以此灼燒對手的全身。 波魯傑克斯同類之間發生的爭吵， 能在一瞬間決出勝負。"
   },
+  "ThunderDragonMan_Quest_ElectricBoss": {
+    "localized_name": "波魯傑克斯",
+    "description": null
+  },
   "ThunderFluffyBird": {
     "localized_name": "雷雲鷲",
     "description": "要在食物匱乏的高空生存 有時甚至會連獵物的腦子都吃。 有一種說法是，雷雲鷲為了尋求更穩定的食物來源， 一部分族群從高空遷移到了低空，最後演化成了迅雷鳥。"
@@ -3005,6 +3117,14 @@
   },
   "Viking": {
     "localized_name": "天墜之民",
+    "description": null
+  },
+  "VikingBoss": {
+    "localized_name": "比約恩",
+    "description": null
+  },
+  "VikingBoss_Quest_Ally": {
+    "localized_name": "比約恩",
     "description": null
   },
   "VikingElite_Tower": {
@@ -3164,6 +3284,10 @@
     "description": "與SheepBall相較，這種帕魯的毛質更加優良， 個性也更適合作為家畜。 但歷史上這種帕魯總是被當成寵物。 畢竟可愛就是正義。"
   },
   "WorldTreeDragon": {
+    "localized_name": "枯星龍",
+    "description": "於遙遠過去降臨於帕洛斯群島，神秘的帕魯迎來其終焉。 作為災厄帶來無數毀滅，後來被長久封印。 最後被某位帕魯馴養師所擊敗。"
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "枯星龍",
     "description": "於遙遠過去降臨於帕洛斯群島，神秘的帕魯迎來其終焉。 作為災厄帶來無數毀滅，後來被長久封印。 最後被某位帕魯馴養師所擊敗。"
   },

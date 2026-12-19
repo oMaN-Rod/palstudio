@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Explosionsresistente Unterwäsche",
-    "description": "Eine leichte und zugleich widerstandsfähige Unterwäsche aus speziellen Fasern. Macht den Träger immun gegen Explosionsschaden."
+    "description": "Eine Unterwäsche aus „UniqueMaterial Mothman“. Ein eingebauter Mechanismus neutralisiert Explosionsdruckwellen in der Umgebung und macht den Träger sowie die Pals, die mit ihm kämpfen, immun gegen Explosionsschaden."
   },
   "Accessory_FireResist_1": {
     "localized_name": "Feuerschutzring",
@@ -349,7 +349,7 @@
   },
   "AdditionalInventory_002": {
     "localized_name": "Mittelgroßer Erweiterungsbeutel",
-    "description": "Ein mittelgroßer Beutel, in dem du zusätzliches Gepäck verstauen kannst.Schaltet zusätzliche Inventar-Slotsfrei. Einer davon reicht vollkommen aus."
+    "description": "Ein mittelgroßer Beutel, in dem du zusätzliches Gepäck verstauen kannst. Schaltet zusätzliche Inventar-Slots frei. Einer davon reicht vollkommen aus."
   },
   "AdditionalInventory_003": {
     "localized_name": "Großer Erweiterungsbeutel",
@@ -889,7 +889,7 @@
   },
   "Blueprint_Accessory_SuperJumpAir_1": {
     "localized_name": "Aeroläufer V3: Bauplan",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Accessory JumpAir 2 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Accessory SuperJumpAir 1 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_Accessory_SuperJumpAir_2": {
     "localized_name": "Aeroläufer X: Bauplan",
@@ -1049,11 +1049,11 @@
   },
   "Blueprint_BeamSword_4": {
     "localized_name": "Strahlenschwert: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Strahlenschwert (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Strahlenschwert (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_BeamSword_5": {
     "localized_name": "Strahlenschwert: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Strahlenschwert (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Strahlenschwert (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_BowGun_2": {
     "localized_name": "Armbrust: Bauplan 1",
@@ -1073,35 +1073,35 @@
   },
   "Blueprint_BowGun_Fire_2": {
     "localized_name": "Feuerpfeil-Armbrust: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_BowGun_Fire_3": {
     "localized_name": "Feuerpfeil-Armbrust: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_BowGun_Fire_4": {
     "localized_name": "Feuerpfeil-Armbrust: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_BowGun_Fire_5": {
     "localized_name": "Feuerpfeil-Armbrust: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_BowGun_Poison_2": {
     "localized_name": "Giftpfeil-Armbrust: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Multi-Raketenwerfer (Common)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_BowGun_Poison_3": {
     "localized_name": "Giftpfeil-Armbrust: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_BowGun_Poison_4": {
     "localized_name": "Giftpfeil-Armbrust: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_BowGun_Poison_5": {
     "localized_name": "Giftpfeil-Armbrust: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Poison (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CandleStand": {
     "localized_name": "Feierlicher Leuchter: Bauplan",
@@ -1157,19 +1157,19 @@
   },
   "Blueprint_ClothArmor_2": {
     "localized_name": "Stoffkleidung: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Metallrüstung (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Stoffkleidung (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_ClothArmor_3": {
     "localized_name": "Stoffkleidung: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Metallrüstung (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Stoffkleidung (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_ClothArmor_4": {
     "localized_name": "Stoffkleidung: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Metallrüstung (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Stoffkleidung (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_ClothArmor_5": {
     "localized_name": "Stoffkleidung: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Hochwertige Metallrüstung (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Stoffkleidung (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_CompoundBow_2": {
     "localized_name": "Compoundbogen: Bauplan 1",
@@ -1189,27 +1189,27 @@
   },
   "Blueprint_ConservationGroupBannerA": {
     "localized_name": "Liga der Palfreunde-Flagge: Bauplan",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für |<MapObjectName id=|ConservationGroupBannerA|/>“ freigeschaltet."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „<MapObjectName id=|ConservationGroupBannerA|/>“ freigeschaltet."
   },
   "Blueprint_ConservationGroupBannerB": {
     "localized_name": "Liga der Palfreunde-Querbanner: Bauplan",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für |<MapObjectName id=|ConservationGroupBannerB|/>“ freigeschaltet."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „<MapObjectName id=|ConservationGroupBannerB|/>“ freigeschaltet."
   },
   "Blueprint_CopperArmorCold_2": {
     "localized_name": "Kälteresistente Metallrüstung: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorHeat 5 (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorCold 2 (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CopperArmorCold_3": {
     "localized_name": "Kälteresistente Metallrüstung: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorCold 2 (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorCold 3 (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CopperArmorCold_4": {
     "localized_name": "Kälteresistente Metallrüstung: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorCold 3 (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorCold 4 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CopperArmorCold_5": {
     "localized_name": "Kälteresistente Metallrüstung: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorCold 4 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorCold 5 (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CopperArmorHeat_2": {
     "localized_name": "Hitzeresistente Metallrüstung: Bauplan 1",
@@ -1225,19 +1225,19 @@
   },
   "Blueprint_CopperArmorHeat_5": {
     "localized_name": "Hitzeresistente Metallrüstung: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorHeat 4 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „CopperArmorHeat 5 (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CopperArmor_2": {
     "localized_name": "Metallrüstung: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Paluminiumrüstung (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Metallrüstung （Uncommon）“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CopperArmor_3": {
     "localized_name": "Metallrüstung: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Paluminiumrüstung (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für |Metallrüstung (Rare)| freigeschaltet. Der Gegenstand kann anschließend mithilfe von |Factory Hard 01| gefertigt werden."
   },
   "Blueprint_CopperArmor_4": {
     "localized_name": "Metallrüstung: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Paluminiumrüstung (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Metallrüstung （Epic）“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_CopperArmor_5": {
     "localized_name": "Metallrüstung: Bauplan 4",
@@ -1329,11 +1329,11 @@
   },
   "Blueprint_EnergyShotgun_3": {
     "localized_name": "Plasmaflinte: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Plasmaflinte (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Plasmaflinte (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 04“ gefertigt werden."
   },
   "Blueprint_EnergyShotgun_4": {
     "localized_name": "Plasmaflinte: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Plasmaflinte (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Plasmaflinte (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 04“ gefertigt werden."
   },
   "Blueprint_EnergyShotgun_5": {
     "localized_name": "Plasmaflinte: Bauplan 4",
@@ -1357,19 +1357,19 @@
   },
   "Blueprint_FlameThrower_2": {
     "localized_name": "Flammenwerfer: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_FlameThrower_3": {
     "localized_name": "Flammenwerfer: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Granatwerfer (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_FlameThrower_4": {
     "localized_name": "Flammenwerfer: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Granatwerfer (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower（Epic）“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_FlameThrower_5": {
     "localized_name": "Flammenwerfer: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Granatwerfer (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_FurArmorCold_2": {
     "localized_name": "Kälteresistente Fellrüstung: Bauplan 1",
@@ -1405,19 +1405,19 @@
   },
   "Blueprint_FurArmor_2": {
     "localized_name": "Fellrüstung: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Hochwertige Metallrüstung (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Fellrüstung (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_FurArmor_3": {
     "localized_name": "Fellrüstung: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Hochwertige Metallrüstung (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Fellrüstung (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_FurArmor_4": {
     "localized_name": "Fellrüstung: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Hochwertige Metallrüstung (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Fellrüstung (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_FurArmor_5": {
     "localized_name": "Fellrüstung: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Paluminiumrüstung (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Fellrüstung (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
   },
   "Blueprint_FurHelmet_2": {
     "localized_name": "Federhaarschmuck: Bauplan 1",
@@ -1434,6 +1434,10 @@
   "Blueprint_FurHelmet_5": {
     "localized_name": "Federhaarschmuck: Bauplan 4",
     "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FurHelmet 5 (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+  },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Astralym-Ei (Modell): Bauplan",
+    "description": "Dieser Bauplan ermöglicht den Bau von „<MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>“, solange er mitgeführt oder im Lager aufbewahrt wird."
   },
   "Blueprint_GatlingGun_2": {
     "localized_name": "Gatlinggewehr: Bauplan 1",
@@ -1453,7 +1457,7 @@
   },
   "Blueprint_GrenadeLauncher_2": {
     "localized_name": "Granatwerfer: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Granatwerfer (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Granatwerfer (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_GrenadeLauncher_3": {
     "localized_name": "Granatwerfer: Bauplan 2",
@@ -1569,7 +1573,7 @@
   },
   "Blueprint_Head004_2": {
     "localized_name": "Hexenhut: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head004 2 (Common)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head004 2 (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_Head004_3": {
     "localized_name": "Hexenhut: Bauplan 3",
@@ -1825,19 +1829,19 @@
   },
   "Blueprint_Head017_1": {
     "localized_name": "Katress-Hut: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head016 2 (Common)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head017 2 (Common)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_Head017_2": {
     "localized_name": "Katress-Hut: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head016 2 (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head017 2 (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_Head017_3": {
     "localized_name": "Katress-Hut: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head016 3 (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head017 3 (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_Head017_4": {
     "localized_name": "Katress-Hut: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head016 4 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Head017 4 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_Head017_5": {
     "localized_name": "Designplan für den Kremers Hut 5",
@@ -1897,7 +1901,7 @@
   },
   "Blueprint_HeadEquip028_4": {
     "localized_name": "Ribbuny-Haarreif: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „HeadEquip028 2 (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „HeadEquip028 3 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_HeadEquip028_5": {
     "localized_name": "Ribbuny-Haarreif: Bauplan 1",
@@ -1937,7 +1941,7 @@
   },
   "Blueprint_HeadEquip032_4": {
     "localized_name": "Dazzi-Hut: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „HeadEquip031 3 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „HeadEquip032 3 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_HeadEquip032_5": {
     "localized_name": "Dazzi-Hut: Bauplan 1",
@@ -2033,11 +2037,11 @@
   },
   "Blueprint_LaserGatlingGun_2": {
     "localized_name": "Laser-Gatlinggewehr: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Laser-Gatlinggewehr (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Laser-Gatlinggewehr (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von WeaponFactory Dirty 03 gefertigt werden."
   },
   "Blueprint_LaserGatlingGun_3": {
     "localized_name": "Laser-Gatlinggewehr: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Laser-Gatlinggewehr (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Laser-Gatlinggewehr （Rare）“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_LaserGatlingGun_4": {
     "localized_name": "Laser-Gatlinggewehr: Bauplan 3",
@@ -2049,19 +2053,19 @@
   },
   "Blueprint_LaserRifle_2": {
     "localized_name": "Lasergewehr: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Lasergewehr (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Lasergewehr (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_LaserRifle_3": {
     "localized_name": "Lasergewehr: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Lasergewehr (Rare“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_LaserRifle_4": {
     "localized_name": "Lasergewehr: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Lasergewehr (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_LaserRifle_5": {
     "localized_name": "Lasergewehr: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „FlameThrower (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Lasergewehr (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 03“ gefertigt werden."
   },
   "Blueprint_Launcher_Default_2": {
     "localized_name": "Panzerfaust: Bauplan 1",
@@ -2085,7 +2089,7 @@
   },
   "Blueprint_LilyQueenStatue": {
     "localized_name": "Lyleen-Statue: Bauplan",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für |<MapObjectName id=|LilyQueenStatue|/>“ freigeschaltet."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „<MapObjectName id=|LilyQueenStatue|/>“ freigeschaltet."
   },
   "Blueprint_MakeshiftAssaultRifle_2": {
     "localized_name": "Schrottreifes Sturmgewehr: Bauplan 1",
@@ -2105,19 +2109,19 @@
   },
   "Blueprint_MakeshiftHandgun_2": {
     "localized_name": "Alte Pistole: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Alte Pistole (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Provisorische Pistole (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
   },
   "Blueprint_MakeshiftHandgun_3": {
     "localized_name": "Alte Pistole: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Alte Pistole (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Provisorische Pistole (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
   },
   "Blueprint_MakeshiftHandgun_4": {
     "localized_name": "Alte Pistole: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Alte Pistole (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Provisorische Pistole (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
   },
   "Blueprint_MakeshiftHandgun_5": {
     "localized_name": "Alte Pistole: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Alte Pistole (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Provisorische Pistole (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
   },
   "Blueprint_MakeshiftShotgun_2": {
     "localized_name": "Schrottreife Flinte: Bauplan 1",
@@ -2248,7 +2252,7 @@
     "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Otomo ATDark ElementBoost 1 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_Otomo_ATDragon_ElementBoost_1": {
-    "localized_name": "Zepter des Drachengotts: Bauplan",
+    "localized_name": "Zepter des Drachengottes: Bauplan",
     "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Otomo ATDragon ElementBoost 1 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_Otomo_ATEarth_ElementBoost_1": {
@@ -2297,7 +2301,7 @@
   },
   "Blueprint_Otomo_DFElectricity_ElementBoost_1": {
     "localized_name": "Schutzsiegel des Orserk: Bauplan",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Otomo DFWater ElementBoost 1 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Otomo DFElectricity ElementBoost 1 (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_Otomo_DFFire_ElementBoost_1": {
     "localized_name": "Schutzsiegel des Blazamut: Bauplan",
@@ -2385,7 +2389,7 @@
   },
   "Blueprint_PalSummon_YakushimaBoss002": {
     "localized_name": "Himmlisches Siegel: Bauplan",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „PalSummon YakushimaBoss002“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „PalSummon YakushimaBoss002“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Primitive Werkbank“ gefertigt werden."
   },
   "Blueprint_PlasticArmorCold_2": {
     "localized_name": "Kälteresistente Plaststahlrüstung: Bauplan 1",
@@ -2485,7 +2489,7 @@
   },
   "Blueprint_SFArmorCold_2": {
     "localized_name": "Kälteresistente Hexolitrüstung: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Hitzeresistente Hexolitrüstung (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 03“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Kälteresistente Hexolitrüstung (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 03“ gefertigt werden."
   },
   "Blueprint_SFArmorCold_3": {
     "localized_name": "Kälteresistente Hexolitrüstung: Bauplan 2",
@@ -2501,7 +2505,7 @@
   },
   "Blueprint_SFArmorHeat_2": {
     "localized_name": "Hitzeresistente Hexolitrüstung: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Hitzeresistente Hexolitrüstung (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Hitzeresistente Hexolitrüstung (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 03“ gefertigt werden."
   },
   "Blueprint_SFArmorHeat_3": {
     "localized_name": "Hitzeresistente Hexolitrüstung: Bauplan 2",
@@ -2720,24 +2724,24 @@
     "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Experimentelle Flinte (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "Blueprint_SkySubmachineGun_2": {
-    "localized_name": "Gefechtsmaschinenpistole: Bauplan 1",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechtsmaschinenpistole (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
+    "localized_name": "Gefechts-MP: Bauplan 1",
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechts-MP (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "Blueprint_SkySubmachineGun_3": {
-    "localized_name": "Gefechtsmaschinenpistole: Bauplan 2",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechtsmaschinenpistole (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
+    "localized_name": "Gefechts-MP: Bauplan 2",
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechts-MP (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "Blueprint_SkySubmachineGun_4": {
-    "localized_name": "Gefechtsmaschinenpistole: Bauplan 3",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechtsmaschinenpistole (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
+    "localized_name": "Gefechts-MP: Bauplan 3",
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechts-MP (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "Blueprint_SkySubmachineGun_5": {
-    "localized_name": "Gefechtsmaschinenpistole: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechtsmaschinenpistole (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
+    "localized_name": "Gefechts-MP: Bauplan 4",
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Gefechts-MP (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "Blueprint_Spear_ForestBoss2_5": {
     "localized_name": "Lilys verbesserter Speer: Bauplan 4",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Spear ForestBoss2 (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Spear ForestBoss2 (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 04“ gefertigt werden."
   },
   "Blueprint_Spear_ForestBoss_5": {
     "localized_name": "Lilys Speer: Bauplan 4",
@@ -2889,43 +2893,43 @@
   },
   "Blueprint_YakushimaArmor001": {
     "localized_name": "Heiliger Plattenpanzer: Bauplan",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaArmor001_2": {
     "localized_name": "Heiliger Plattenpanzer: Bauplan 1",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaArmor001_3": {
     "localized_name": "Heiliger Plattenpanzer: Bauplan 2",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaArmor001_4": {
     "localized_name": "Heiliger Plattenpanzer: Bauplan 3",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaArmor001_5": {
     "localized_name": "Heiliger Plattenpanzer: Bauplan 4",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Plattenpanzer (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade002": {
     "localized_name": "Terraklinge: Bauplan",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraklinge (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraklinge“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade002_2": {
     "localized_name": "Terraklinge: Bauplan 1",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraklinge (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraklinge| (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade002_3": {
     "localized_name": "Terraklinge: Bauplan 2",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraklinge| (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade002_4": {
     "localized_name": "Terraklinge: Bauplan 3",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraklinge| (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade002_5": {
     "localized_name": "Terraklinge: Bauplan 4",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraklinge| (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade003": {
     "localized_name": "Terraprisma: Bauplan",
@@ -2953,19 +2957,19 @@
   },
   "Blueprint_YakushimaBlade004_2": {
     "localized_name": "Excalibur: Bauplan 1",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur| (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade004_3": {
     "localized_name": "Excalibur: Bauplan 2",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraprisma (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur| (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade004_4": {
     "localized_name": "Excalibur: Bauplan 3",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraprisma (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur| (Epic).“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBlade004_5": {
     "localized_name": "Excalibur: Bauplan 4",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Terraprisma (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Excalibur| (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
   },
   "Blueprint_YakushimaBoss002_Relic": {
     "localized_name": "Mondherrenstatue: Bauplan",
@@ -2993,83 +2997,83 @@
   },
   "Blueprint_YakushimaHeadEquip001": {
     "localized_name": "Heilige Maske: Bauplan",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip001_2": {
     "localized_name": "Heilige Maske: Bauplan 1",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske| (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip001_3": {
     "localized_name": "Heilige Maske: Bauplan 2",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip001_4": {
     "localized_name": "Heilige Maske: Bauplan 3",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip001_5": {
     "localized_name": "Heilige Maske: Bauplan 4",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Maske| (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip002": {
     "localized_name": "Heiliger Kopfschutz: Bauplan",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip002_2": {
     "localized_name": "Heiliger Kopfschutz: Bauplan 1",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz| (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip002_3": {
     "localized_name": "Heiliger Kopfschutz: Bauplan 2",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz| (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip002_4": {
     "localized_name": "Heiliger Kopfschutz: Bauplan 3",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz| (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip002_5": {
     "localized_name": "Heiliger Kopfschutz: Bauplan 4",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Kopfschutz| (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip003": {
     "localized_name": "Heiliger Helm: Bauplan",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip003_2": {
     "localized_name": "Heiliger Helm: Bauplan 1",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip003_3": {
     "localized_name": "Heiliger Helm: Bauplan 2",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip003_4": {
     "localized_name": "Heiliger Helm: Bauplan 3",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Nachtglüh“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm| (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip003_5": {
     "localized_name": "Heiliger Helm: Bauplan 4",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heiliger Helm (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip004": {
     "localized_name": "Heilige Kapuze: Bauplan",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip004_2": {
     "localized_name": "Heilige Kapuze: Bauplan 1",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze| (Uncommon)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip004_3": {
     "localized_name": "Heilige Kapuze: Bauplan 2",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze| (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip004_4": {
     "localized_name": "Heilige Kapuze: Bauplan 3",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze (Rare)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze| (Epic)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaHeadEquip004_5": {
     "localized_name": "Heilige Kapuze: Bauplan 4",
-    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „WeaponFactory Dirty 02“ gefertigt werden."
+    "description": "[Terraria-Collab] Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „Heilige Kapuze| (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 02“ gefertigt werden."
   },
   "Blueprint_YakushimaLantern001": {
     "localized_name": "Nachtglüh: Bauplan",
@@ -3217,7 +3221,7 @@
   },
   "BossDefeatReward_FlowerPrince": {
     "localized_name": "Dandilord-Blütenblatt",
-    "description": "Ein Nachweis, dass du Dandilord besiegt hast, und einer der Schlüssel, um die Barriere der Siegelkammer im Innersten des Weltenbaums aufzuheben."
+    "description": "Ein Nachweis, dass du „Nebelgeist im Baumschatten“ Dandilord besiegt hast, und einer der Schlüssel, um die Barriere der Siegelkammer im Innersten des Weltenbaums aufzuheben."
   },
   "BossDefeatReward_FoxExorcist": {
     "localized_name": "Flaracle-Jagdtrophäe",
@@ -3361,7 +3365,7 @@
   },
   "BossDefeatReward_Mothman": {
     "localized_name": "Silvance-Fühler",
-    "description": "Ein Nachweis, dass du Silvance besiegt hast, und einer der Schlüssel, um die Barriere der Siegelkammer im Innersten des Weltenbaums aufzuheben."
+    "description": "Ein Nachweis, dass du „Purpurschatten der Ewigkeit“ Silvance besiegt hast, und einer der Schlüssel, um die Barriere der Siegelkammer im Innersten des Weltenbaums aufzuheben."
   },
   "BossDefeatReward_MushroomLady": {
     "localized_name": "Mycora-Jagdtrophäe",
@@ -3377,7 +3381,7 @@
   },
   "BossDefeatReward_NaughtyCat": {
     "localized_name": "Grintale-Jagdtrophäe",
-    "description": "Ein Nachweis, dass du „Marshmallowförmiges“ Grintale besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft.."
+    "description": "Ein Nachweis, dass du „Marshmallowförmiges“ Grintale besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
   },
   "BossDefeatReward_NightBlueHorse": {
     "localized_name": "Starryon-Jagdtrophäe",
@@ -3385,7 +3389,7 @@
   },
   "BossDefeatReward_PinkRabbit_Grass": {
     "localized_name": "Ribbuny-Botan-Jagdtrophäe",
-    "description": "Ein Nachweis, dass du „Über beide Ohren lächelndes“ Ribbuny Botan besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
+    "description": "Ein Nachweis, dass du „Strahlendes Lächeln“ Ribbuny Botan besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
   },
   "BossDefeatReward_PlantSlime": {
     "localized_name": "Gumoss-Jagdtrophäe",
@@ -3408,12 +3412,12 @@
     "description": "Ein Nachweis, dass du „Schwarze Donnerwolke“ Dazzi Noct besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Kuprok-Jagdtrophäe",
-    "description": "Ein Nachweis, dass du „Wandelnde Erzader“ Kuprok besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
+    "localized_name": "Pierdon-Jagdtrophäe",
+    "description": "Ein Nachweis, dass du „Wandelnde Erzader“ Pierdon besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Kuprok-Cryst-Jagdtrophäe",
-    "description": "Ein Nachweis, dass du „Wandelnde Eisader“ Kuprok Cryst besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
+    "localized_name": "Pierdon-Cryst-Jagdtrophäe",
+    "description": "Ein Nachweis, dass du „Wandelnde Eisader“ Pierdon Cryst besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "Bushi-Jagdtrophäe",
@@ -3421,7 +3425,7 @@
   },
   "BossDefeatReward_SaintCentaur": {
     "localized_name": "Zwillingsritter-Jagdtrophäe",
-    "description": "Ein Nachweis, dass du die Zwillingsritter besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
+    "description": "Ein Nachweis, dass du „Heiliger Ritter der Legende“ Paladius, oder „Dunkler Ritter der Legende“ Necromus, besiegt hast. Erhöht die Statuswerte der Pals in deinem Team dauerhaft."
   },
   "BossDefeatReward_SakuraSaurus": {
     "localized_name": "Broncherry-Jagdtrophäe",
@@ -3597,19 +3601,19 @@
   },
   "Cake02": {
     "localized_name": "Pilztorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Das Potenzial eines daraus geschlüpften Pals lässt sich etwas leichter steigern."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Das Potenzial eines daraus geschlüpften Pals lässt sich etwas leichter steigern."
   },
   "Cake03": {
     "localized_name": "Gemüsetorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen statt einem Ei ganze zwei Eier auf einmal."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen statt einem Ei ganze zwei Eier auf einmal."
   },
   "Cake04": {
     "localized_name": "Exquisite Gemüsetorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Mutationen treten bei daraus geschlüpften Pals häufiger auf und ihr Potenzial lässt sich leichter steigern."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Mutationen treten bei daraus geschlüpften Pals häufiger auf und ihr Potenzial lässt sich leichter steigern."
   },
   "Cake05": {
     "localized_name": "Spezialtorte",
-    "description": "Stelle diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Daraus geschlüpfte Pals erben häufiger die Passivfähigkeiten ihrer Eltern."
+    "description": "Lege diese Torte in die Truhe auf der Zuchtfarm, und die so motivierten Pals legen dir nach dem Essen ein Ei. Daraus geschlüpfte Pals erben häufiger die Passivfähigkeiten ihrer Eltern."
   },
   "CarbonFiber": {
     "localized_name": "Karbonfaser",
@@ -3633,7 +3637,7 @@
   },
   "Cement": {
     "localized_name": "Zement",
-    "description": "Wird für den Bau bestimmter Gebäude als Material benötigt. Kann mit einer Factory Hard 01 hergestellt werden."
+    "description": "Wird für den Bau bestimmter Gebäude als Material benötigt. Kann mithilfe von „Factory Hard 01“ hergestellt werden."
   },
   "Charcoal": {
     "localized_name": "Holzkohle",
@@ -3789,7 +3793,7 @@
   },
   "CopperArmor": {
     "localized_name": "Metallrüstung",
-    "description": "Eine Rüstung aus Metall. Bietet relativ guten Schutz und hat das passende Gewicht dazu."
+    "description": "Eine Rüstung aus Metall. Bietet einen gewissen Schutz, ist dafür aber auch entsprechend schwer."
   },
   "CopperArmorCold": {
     "localized_name": "Kälteresistente Metallrüstung",
@@ -3833,19 +3837,19 @@
   },
   "CopperArmor_2": {
     "localized_name": "Metallrüstung",
-    "description": "Eine Rüstung aus Metall. Bietet relativ guten Schutz und hat das passende Gewicht dazu."
+    "description": "Eine Rüstung aus Metall. Bietet einen gewissen Schutz, ist dafür aber auch entsprechend schwer."
   },
   "CopperArmor_3": {
     "localized_name": "Metallrüstung",
-    "description": "Eine Rüstung aus Metall. Bietet relativ guten Schutz und hat das passende Gewicht dazu."
+    "description": "Eine Rüstung aus Metall. Bietet einen gewissen Schutz, ist dafür aber auch entsprechend schwer."
   },
   "CopperArmor_4": {
     "localized_name": "Metallrüstung",
-    "description": "Eine Rüstung aus Metall. Bietet relativ guten Schutz und hat das passende Gewicht dazu."
+    "description": "Eine Rüstung aus Metall. Bietet einen gewissen Schutz, ist dafür aber auch entsprechend schwer."
   },
   "CopperArmor_5": {
     "localized_name": "Metallrüstung",
-    "description": "Eine Rüstung aus Metall. Bietet relativ guten Schutz und hat das passende Gewicht dazu."
+    "description": "Eine Rüstung aus Metall. Bietet einen gewissen Schutz, ist dafür aber auch entsprechend schwer."
   },
   "CopperHelmet": {
     "localized_name": "Metallhelm",
@@ -3921,7 +3925,7 @@
   },
   "DeerStew": {
     "localized_name": "Eikthyrdeer-Stew",
-    "description": "Zartschmelzendes, liebevoll geschmortes Wild. Das bissfeste Gemüse bringt die Zartheit des Fleischs zur vollen Geltung. Steigert vorübergehend die Verteidigung um 20 %."
+    "description": "Zartschmelzendes, liebevoll geschmortes Wild. Das bissfeste Gemüse bringt die Zartheit des Fleisches zur vollen Geltung. Steigert vorübergehend die Verteidigung um 20 %."
   },
   "Diamond": {
     "localized_name": "Diamant",
@@ -3933,43 +3937,43 @@
   },
   "DoubleBarrelShotgun": {
     "localized_name": "Doppelflinte",
-    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Hat zwei Schuss. Die geringe Magazingröße macht sie mit höherem Wumms wett."
+    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Kann zwei Schüsse schnell hintereinander abfeuern. Die geringe Magazingröße macht sie mit höherem Wumms wett."
   },
   "DoubleBarrelShotgun_2": {
     "localized_name": "Doppelflinte",
-    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Hat zwei Schuss. Die geringe Magazingröße macht sie mit höherem Wumms wett."
+    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Kann zwei Schüsse schnell hintereinander abfeuern. Die geringe Magazingröße macht sie mit höherem Wumms wett."
   },
   "DoubleBarrelShotgun_3": {
     "localized_name": "Doppelflinte",
-    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Hat zwei Schuss. Die geringe Magazingröße macht sie mit höherem Wumms wett."
+    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Kann zwei Schüsse schnell hintereinander abfeuern. Die geringe Magazingröße macht sie mit höherem Wumms wett."
   },
   "DoubleBarrelShotgun_4": {
     "localized_name": "Doppelflinte",
-    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Hat zwei Schuss. Die geringe Magazingröße macht sie mit höherem Wumms wett."
+    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Kann zwei Schüsse schnell hintereinander abfeuern. Die geringe Magazingröße macht sie mit höherem Wumms wett."
   },
   "DoubleBarrelShotgun_5": {
     "localized_name": "Doppelflinte",
-    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Hat zwei Schuss. Die geringe Magazingröße macht sie mit höherem Wumms wett."
+    "description": "Eine Flinte, die auf kurze Distanz Tod und Verderben sät. Kann zwei Schüsse schnell hintereinander abfeuern. Die geringe Magazingröße macht sie mit höherem Wumms wett."
   },
   "DroneLauncher": {
     "localized_name": "Drohnenwerfer",
-    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 8 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
+    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 9 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
   },
   "DroneLauncher_2": {
     "localized_name": "Drohnenwerfer",
-    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 8 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
+    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 9 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
   },
   "DroneLauncher_3": {
     "localized_name": "Drohnenwerfer",
-    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 8 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
+    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 9 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
   },
   "DroneLauncher_4": {
     "localized_name": "Drohnenwerfer",
-    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 8 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
+    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 9 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
   },
   "DroneLauncher_5": {
     "localized_name": "Drohnenwerfer",
-    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 8 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
+    "description": "Eine Waffe, mit der sich autonome Angriffsdrohnen verschießen lassen. Bis zu 9 Drohnen können gleichzeitig eingesetzt werden, um anhaltenden Druck auf Gegner auszuüben."
   },
   "Eaglestew": {
     "localized_name": "Galeclaw-Gulasch",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "Ei",
     "description": "Ist gleichermaßen als Spiegelei oder als Zutat in allerlei Gerichten lecker. Wird von Chikipi gelegt."
+  },
+  "Egg_Gold": {
+    "localized_name": "Goldei",
+    "description": "Ein überaus seltenes, goldglänzendes Ei. Erzielt beim Händler einen guten Preis."
   },
   "ElecBaton": {
     "localized_name": "Betäubungsknüppel",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "Fasern",
-    "description": "Aus Holz gewonnene Fasern. Werden unter anderem als Material zur Herstellung von Bögen verwendet."
+    "description": "Aus Bäumen gewonnene Pflanzenfasern. Werden unter anderem als Material zur Herstellung von Bögen verwendet. Sie lassen sich außerdem durch das Zerkleinern von Holz im Zerkleinerer gewinnen."
   },
   "FireOrgan": {
     "localized_name": "Feuerdrüse",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "Hochwertiger Köder",
-    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, mit der Pals besser anbeißen."
+    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, mit der Pals besser anbeißen und die Menge geangelter Gegenstände ganz leicht erhöht wird."
   },
   "FishingBait_2_A": {
     "localized_name": "Glücksköder",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "Luxus-Köder",
-    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, die den Balken im Angel-Minispiel etwas größer macht."
+    "description": "Ein Angelköder, mit dem sich Pals ködern lassen. Hat eine verbesserte Rezeptur, die den Balken im Angel-Minispiel etwas größer macht und die Menge geangelter Gegenstände leicht erhöht."
   },
   "FishingBait_3_A": {
     "localized_name": "Betörender Köder",
@@ -4396,8 +4404,8 @@
     "description": "Hübsche Haarnadel aus Federn. Schützt möglicherweise irgendwie vor tödlichen Kopfverletzungen."
   },
   "GYM_Head_Desert": {
-    "localized_name": "Markus-Cosplayhut",
-    "description": "Eine Kopfbedeckung, mit der du zu Markus werden kannst."
+    "localized_name": "Marcus-Cosplayhut",
+    "description": "Eine Kopfbedeckung, mit der du zu Marcus werden kannst."
   },
   "GYM_Head_Electric": {
     "localized_name": "Axel-Cosplayhut",
@@ -4416,8 +4424,8 @@
     "description": "Eine Kopfbedeckung, mit der du zu Saya werden kannst."
   },
   "GYM_Head_Snow": {
-    "localized_name": "Viktor-Cosplayhut",
-    "description": "Eine Kopfbedeckung, mit der du zu Viktor werden kannst."
+    "localized_name": "Victor-Cosplayhut",
+    "description": "Eine Kopfbedeckung, mit der du zu Victor werden kannst."
   },
   "GYM_Head_Viking": {
     "localized_name": "Björn-Cosplayhut",
@@ -4585,23 +4593,23 @@
   },
   "HandGun_Default": {
     "localized_name": "Pistole",
-    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und ordentlich großem Magazin. Hat eine höhere Schadenswirkung als Alte Pistole."
+    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und größerem Magazin. Hat eine höhere Schadensrate pro Sekunde als Provisorische Pistole."
   },
   "HandGun_Default_2": {
     "localized_name": "Pistole",
-    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und ordentlich großem Magazin. Hat eine höhere Schadenswirkung als Alte Pistole."
+    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und größerem Magazin. Hat eine höhere Schadensrate pro Sekunde als Provisorische Pistole."
   },
   "HandGun_Default_3": {
     "localized_name": "Pistole",
-    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und ordentlich großem Magazin. Hat eine höhere Schadenswirkung als Alte Pistole."
+    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und größerem Magazin. Hat eine höhere Schadensrate pro Sekunde als Provisorische Pistole."
   },
   "HandGun_Default_4": {
     "localized_name": "Pistole",
-    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und ordentlich großem Magazin. Hat eine höhere Schadenswirkung als Alte Pistole."
+    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und größerem Magazin. Hat eine höhere Schadensrate pro Sekunde als Provisorische Pistole."
   },
   "HandGun_Default_5": {
     "localized_name": "Pistole",
-    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und ordentlich großem Magazin. Hat eine höhere Schadenswirkung als Alte Pistole."
+    "description": "Eine Handfeuerwaffe mit verbesserter Feuerrate und größerem Magazin. Hat eine höhere Schadensrate pro Sekunde als Provisorische Pistole."
   },
   "HandgunBullet": {
     "localized_name": "Pistolenmunition",
@@ -5100,8 +5108,8 @@
     "description": "Eine Kopfbedeckung, mit der du zu Auri werden kannst."
   },
   "HeadEquip049": {
-    "localized_name": "Zenala-Cosplayhut",
-    "description": "Eine Kopfbedeckung, mit der du zu Zenala werden kannst. Nur die Wenigsten kommen je in ihren Besitz."
+    "localized_name": "Zenara-Cosplayhut",
+    "description": "Eine Kopfbedeckung, mit der du zu Zenara werden kannst. Nur die Wenigsten kommen je in ihren Besitz."
   },
   "HeadEquip050": {
     "localized_name": "Herbil-Haarreif",
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "Shroomer-Hut",
-    "description": "Hut im Stil eines MushroomDragon Dark."
+    "description": "Hut im Stil eines Shroomer."
   },
   "HeadEquip059": {
     "localized_name": "Ghangler-Haarschmuck",
@@ -5320,36 +5328,36 @@
     "description": "Katana für den Nahkampf. Hervorragend geschärft und perfekt, um Feinde entzweizuschneiden."
   },
   "KeySphere_01": {
-    "localized_name": "Schlüsselsphäre der Eifersucht",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus Neid auf das Gedeihen der Menschheit erwuchs eine Sünde, die alles ins Verderben riss.“"
+    "localized_name": "Schlüsselsphäre des Neids",
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus Neid auf das Gedeihen der Menschheit erwuchs eine Sünde, die alles ins Verderben riss.“"
   },
   "KeySphere_02": {
     "localized_name": "Schlüsselsphäre des Hochmuts",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus dem anmaßenden Streben nach Koexistenz erwuchs eine Sünde, die das Unheil heraufbeschwor.“"
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus dem anmaßenden Streben nach Koexistenz erwuchs eine Sünde, die das Unheil heraufbeschwor.“"
   },
   "KeySphere_03": {
     "localized_name": "Schlüsselsphäre der Gier",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der Weigerung, das eigene Los anzunehmen, erwuchs eine Sünde, die fremde Fäden an sich riss.“"
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der Weigerung, das eigene Los anzunehmen, erwuchs eine Sünde, die fremde Fäden an sich riss.“"
   },
   "KeySphere_04": {
     "localized_name": "Schlüsselsphäre des Müßiggangs",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der Abkehr von der Menschlichkeit erwuchs eine Sünde, die den Weg in den Untergang ebnete.“"
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der Abkehr von der Menschlichkeit erwuchs eine Sünde, die den Weg in den Untergang ebnete.“"
   },
   "KeySphere_05": {
     "localized_name": "Schlüsselsphäre der Maßlosigkeit",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus dem Raub der Lebenskraft des Planeten erwuchs eine Sünde, deren Hunger niemals gestillt werden konnte.“"
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus dem Raub der Lebenskraft des Planeten erwuchs eine Sünde, deren Hunger niemals gestillt werden konnte.“"
   },
   "KeySphere_06": {
     "localized_name": "Schlüsselsphäre der Genusssucht",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus dem Streben nach dem äußersten Tabu erwuchs eine Sünde, die sich über die Grenzen menschlicher Ordnung hinwegsetzte.“"
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus dem Streben nach dem äußersten Tabu erwuchs eine Sünde, die sich über die Grenzen menschlicher Ordnung hinwegsetzte.“"
   },
   "KeySphere_07": {
     "localized_name": "Schlüsselsphäre des Zorns",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der blinden Hingabe an den Zorn erwuchs eine Sünde, die Tod und Verderben säte.“"
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der blinden Hingabe an den Zorn erwuchs eine Sünde, die Tod und Verderben säte.“"
   },
   "KeySphere_08": {
     "localized_name": "Schlüsselsphäre der Ursünde",
-    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl ihr Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass sie Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der Verneinung allen Lebens erwuchs eine Sünde, die dennoch ins Dasein trat.“"
+    "description": "Ein Relikt einer uralten Zivilisation, die einst an diesem Ort florierte. Obwohl sein Zweck noch nicht vollends entschlüsselt ist, deuten neuere Forschungen darauf hin, dass es Teil einer gewaltigen Vorrichtung gewesen sein könnte. „Aus der Verneinung allen Lebens erwuchs eine Sünde, die dennoch ins Dasein trat.“"
   },
   "Lantern": {
     "localized_name": "Tragbare Laterne",
@@ -5369,23 +5377,23 @@
   },
   "LaserGatlingGun": {
     "localized_name": "Laser-Gatlinggewehr",
-    "description": "Verschießt Strahlen mit hoher Feuerrate. Dank der enormen Feuerkraft können damit mehrere Gegner auf einen Schlag „befriedet“ werden."
+    "description": "Feuert blitzschnell strahlenförmige Energiegeschosse ab. Mit seiner überwältigenden Feuerkraft können mehrere Gegner auf einmal ausgeschaltet werden."
   },
   "LaserGatlingGun_2": {
     "localized_name": "Laser-Gatlinggewehr",
-    "description": "Verschießt Strahlen mit hoher Feuerrate. Dank der enormen Feuerkraft können damit mehrere Gegner auf einen Schlag „befriedet“ werden."
+    "description": "Feuert blitzschnell strahlenförmige Energiegeschosse ab. Mit seiner überwältigenden Feuerkraft können mehrere Gegner auf einmal ausgeschaltet werden."
   },
   "LaserGatlingGun_3": {
     "localized_name": "Laser-Gatlinggewehr",
-    "description": "Verschießt Strahlen mit hoher Feuerrate. Dank der enormen Feuerkraft können damit mehrere Gegner auf einen Schlag „befriedet“ werden."
+    "description": "Feuert blitzschnell strahlenförmige Energiegeschosse ab. Mit seiner überwältigenden Feuerkraft können mehrere Gegner auf einmal ausgeschaltet werden."
   },
   "LaserGatlingGun_4": {
     "localized_name": "Laser-Gatlinggewehr",
-    "description": "Verschießt Strahlen mit hoher Feuerrate. Dank der enormen Feuerkraft können damit mehrere Gegner auf einen Schlag „befriedet“ werden."
+    "description": "Feuert blitzschnell strahlenförmige Energiegeschosse ab. Mit seiner überwältigenden Feuerkraft können mehrere Gegner auf einmal ausgeschaltet werden."
   },
   "LaserGatlingGun_5": {
     "localized_name": "Laser-Gatlinggewehr",
-    "description": "Verschießt Strahlen mit hoher Feuerrate. Dank der enormen Feuerkraft können damit mehrere Gegner auf einen Schlag „befriedet“ werden."
+    "description": "Feuert blitzschnell strahlenförmige Energiegeschosse ab. Mit seiner überwältigenden Feuerkraft können mehrere Gegner auf einmal ausgeschaltet werden."
   },
   "LaserMiningTool": {
     "localized_name": "Multiplasmaschneider",
@@ -5552,24 +5560,24 @@
     "description": "Ein aus Schrott zusammengeschustertes Sturmgewehr. Hat eine vortreffliche Dauerfeuerrate und Reichweite, die Durchschlagskraft eines einzelnen Schusses ist allerdings gering."
   },
   "MakeshiftHandgun": {
-    "localized_name": "Alte Pistole",
-    "description": "Eine aus Schrott zusammengeschusterte Pistole. Ist auf relativ kurze Distanz wirkungsvoll, hat aber nur einen Schuss."
+    "localized_name": "Provisorische Pistole",
+    "description": "Eine aus Schrott zusammengeschusterte Pistole. Für Kämpfe auf kurze Distanz geeignet, feuert aber nur Schuss für Schuss."
   },
   "MakeshiftHandgun_2": {
-    "localized_name": "Alte Pistole",
-    "description": "Eine aus Schrott zusammengeschusterte Pistole. Ist auf relativ kurze Distanz wirkungsvoll, hat aber nur einen Schuss."
+    "localized_name": "Provisorische Pistole",
+    "description": "Eine aus Schrott zusammengeschusterte Pistole. Für Kämpfe auf kurze Distanz geeignet, feuert aber nur Schuss für Schuss."
   },
   "MakeshiftHandgun_3": {
-    "localized_name": "Alte Pistole",
-    "description": "Eine aus Schrott zusammengeschusterte Pistole. Ist auf relativ kurze Distanz wirkungsvoll, hat aber nur einen Schuss."
+    "localized_name": "Provisorische Pistole",
+    "description": "Eine aus Schrott zusammengeschusterte Pistole. Für Kämpfe auf kurze Distanz geeignet, feuert aber nur Schuss für Schuss."
   },
   "MakeshiftHandgun_4": {
-    "localized_name": "Alte Pistole",
-    "description": "Eine aus Schrott zusammengeschusterte Pistole. Ist auf relativ kurze Distanz wirkungsvoll, hat aber nur einen Schuss."
+    "localized_name": "Provisorische Pistole",
+    "description": "Eine aus Schrott zusammengeschusterte Pistole. Für Kämpfe auf kurze Distanz geeignet, feuert aber nur Schuss für Schuss."
   },
   "MakeshiftHandgun_5": {
-    "localized_name": "Alte Pistole",
-    "description": "Eine aus Schrott zusammengeschusterte Pistole. Ist auf relativ kurze Distanz wirkungsvoll, hat aber nur einen Schuss."
+    "localized_name": "Provisorische Pistole",
+    "description": "Eine aus Schrott zusammengeschusterte Pistole. Für Kämpfe auf kurze Distanz geeignet, feuert aber nur Schuss für Schuss."
   },
   "MakeshiftShotgun": {
     "localized_name": "Schrottreife Flinte",
@@ -5641,10 +5649,10 @@
   },
   "MeatCutterKnife": {
     "localized_name": "Fleischerbeil",
-    "description": "Ein Messer, mit dem du Pals schlachten kannst. Wenn du es ausgerüstet hast, ändert sich die Option „Streicheln“ zu „Schlachten“. Ein geschlachteter Pal ist für immer weg."
+    "description": "Ein Messer, mit dem du gerufene Pals schlachten kannst. Wenn du es ausgerüstet hast, ändert sich die Option „Streicheln“ zu „Schlachten“. Ein geschlachteter Pal ist für immer weg."
   },
   "MeatSauce": {
-    "localized_name": "Hackfleischsoße",
+    "localized_name": "Bolognesesoße",
     "description": "Ein Gericht aus Pasta mit Fleischsoße. Wenn Sie essen, wird der SAN-Wert für eine bestimmte Zeit weniger stark reduziert, und Angriff erhöht sich um +10%."
   },
   "Meat_BerryGoat": {
@@ -5812,7 +5820,7 @@
     "description": "Ein Trank, der die Stimmung erheblich verbessert. Nach dem Konsum erhöht sich das Arbeitstempo für eine gewisse Zeit, allerdings sinkt die GEI."
   },
   "NightStone": {
-    "localized_name": "Sternsand",
+    "localized_name": "Nachtsternensand",
     "description": "Sand, den man nachts in der Wüste finden kann. Wird als Material für bestimmte Accessoires verwendet."
   },
   "NightVisionGoggles": {
@@ -5924,7 +5932,7 @@
     "description": "Ein Accessoire, das den Angriff deiner Pals beim gemeinsamen Kampf erhöht und deren Schattenschaden beträchtlich verstärkt."
   },
   "Otomo_ATDragon_ElementBoost_1": {
-    "localized_name": "Zepter des Drachengotts",
+    "localized_name": "Zepter des Drachengottes",
     "description": "Ein Accessoire, das den Angriff deiner Pals beim gemeinsamen Kampf erhöht und deren Drachenschaden beträchtlich verstärkt."
   },
   "Otomo_ATEarth_ElementBoost_1": {
@@ -6144,7 +6152,7 @@
     "description": "Ein Sturmgewehr, das ohne nachzuladen durchfeuern kann. Achtung: Langanhaltendes Dauerfeuer führt zu Überhitzung! Pass also auf Lücken in deiner Verteidigung auf!"
   },
   "OverheatRifleBullet": {
-    "localized_name": "Überhitzungsgewehrmunition",
+    "localized_name": "Überhitzungsmunition",
     "description": "Munition für Waffen vom Typ Überhitzungsgewehr. Kann mithilfe von „WeaponFactory Dirty 04“ gefertigt werden."
   },
   "OverheatRifle_2": {
@@ -6228,7 +6236,7 @@
     "description": "Ein Stein, der sich bildet, wenn sich im Körper eines Pals Weltenbaumenergie anreichert. Durch Verarbeitung wird daraus ein Gegenstand, mit dem sich das verborgene Potenzial von Pals vom Typ <img id=|ElemIcon Water|/><uiCommon id=|COMMON ELEMENT NAME Water| style=|Elem Water|/> entfesseln lässt."
   },
   "PalAwakening_Neutral": {
-    "localized_name": "Neutraler Erweckungskristall",
+    "localized_name": "Neutralerweckungskristall",
     "description": "Ein mit der Energie des Weltenbaums angereicherter Kristall. Erweckt Pals vom Typ <img id=|ElemIcon Neutral|/><uiCommon id=|COMMON ELEMENT NAME Normal| style=|Elem Neutral|/> und entfesselt ihr verborgenes Potenzial."
   },
   "PalAwakening_Water": {
@@ -6248,7 +6256,7 @@
     "description": "Schieße damit auf einen verbündeten Pal, um kurzzeitig seinen Angriff und seine Verteidigung zu steigern. Getroffene Gegner nehmen einfach Schaden."
   },
   "PalDopingShotBullet": {
-    "localized_name": "Boosterpistolenmunition",
+    "localized_name": "Boostermunition",
     "description": "Munition für Waffen vom Typ Boosterpistole. Kann mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
   },
   "PalDopingShot_2": {
@@ -6277,7 +6285,7 @@
   },
   "PalEgg_Dark_05": {
     "localized_name": "Düsteres Riesenei",
-    "description": "Ein PalEgg Leaf 05. Eine mächtige, unergründliche Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Dark 05. Eine mächtige, unergründliche Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Dragon_01": {
     "localized_name": "Drachen-Ei",
@@ -6297,15 +6305,15 @@
   },
   "PalEgg_Dragon_05": {
     "localized_name": "Drachen-Riesenei",
-    "description": "Ein PalEgg Dragon 05. Eine mächtige, erhabene Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Dragon 05. Eine mächtige, erhabene Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Earth_01": {
     "localized_name": "Zerfurchtes Ei",
-    "description": "Ein PalEgg Earth 01. Etwas Großmütiges pulsiert darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Earth 01. Etwas Großmütiges regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Earth_02": {
     "localized_name": "Zerfurchtes Ei",
-    "description": "Ein PalEgg Earth 02. Etwas Großmütiges pulsiert darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Earth 02. Etwas Großmütiges regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Earth_03": {
     "localized_name": "Zerfurchtes Jumboei",
@@ -6317,7 +6325,7 @@
   },
   "PalEgg_Earth_05": {
     "localized_name": "Zerfurchtes Riesenei",
-    "description": "Ein PalEgg Earth 05. Eine mächtige, unerschütterliche Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Earth 05. Eine mächtige, unerschütterliche Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "Knisterndes Ei",
@@ -6337,7 +6345,7 @@
   },
   "PalEgg_Electricity_05": {
     "localized_name": "Knisterndes Riesenei",
-    "description": "Ein PalEgg Electricity 05 Eine mächtige, ungestüme Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Electricity 05. Eine mächtige, ungestüme Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Fire_01": {
     "localized_name": "Heißes Ei",
@@ -6357,7 +6365,7 @@
   },
   "PalEgg_Fire_05": {
     "localized_name": "Heißes Riesenei",
-    "description": "Ein PalEgg Fire 05. Eine mächtige, brennende Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Fire 05. Eine brennende Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Ice_01": {
     "localized_name": "Gefrorenes Ei",
@@ -6377,7 +6385,7 @@
   },
   "PalEgg_Ice_05": {
     "localized_name": "Gefrorenes Riesenei",
-    "description": "Ein PalEgg Ice 05. Eine mächtige, eisige Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Ice 05. Eine mächtige, eisige Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Leaf_01": {
     "localized_name": "Saftig grünes Ei",
@@ -6397,7 +6405,7 @@
   },
   "PalEgg_Leaf_05": {
     "localized_name": "Saftig grünes Riesenei",
-    "description": "Ein PalEgg Leaf 05. Eine mächtige, vor Lebenskraft strotzende Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Leaf 05. Eine mächtige, vor Lebenskraft strotzende Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_MutationPal": {
     "localized_name": "en text",
@@ -6405,23 +6413,23 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "Mutiertes Ei",
-    "description": "Ein äußerst seltenes Ei, das eine ungewöhnliche Mutation aufweist. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg MutationPal 01. Dieses äußerst seltene Ei weist eine ungewöhnliche Mutation auf. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "Mutiertes Ei",
-    "description": "Ein äußerst seltenes Ei, das eine ungewöhnliche Mutation aufweist. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg MutationPal 02. Dieses äußerst seltene Ei weist eine ungewöhnliche Mutation auf. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "Mutiertes Jumboei",
-    "description": "Ein äußerst seltenes Ei, das eine ungewöhnliche Mutation aufweist. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg MutationPal 03. Dieses äußerst seltene Ei weist eine ungewöhnliche Mutation auf. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "Mutiertes Jumboei",
-    "description": "Ein äußerst seltenes Ei, das eine ungewöhnliche Mutation aufweist. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg MutationPal 04. Dieses äußerst seltene Ei weist eine ungewöhnliche Mutation auf. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "Mutiertes Riesenei",
-    "description": "Ein äußerst seltenes Ei, das eine ungewöhnliche Mutation aufweist. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg MutationPal 05. Dieses äußerst seltene Ei weist eine ungewöhnliche Mutation auf. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_Normal_01": {
     "localized_name": "Gewöhnliches Ei",
@@ -6441,7 +6449,27 @@
   },
   "PalEgg_Normal_05": {
     "localized_name": "Gewöhnliches Riesenei",
-    "description": "Ein PalEgg Normal 05. Eine mächtige, friedvolle Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Normal 05. Eine mächtige, friedvolle Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "Strahlendes mutiertes Ei",
+    "description": "Ein PalEgg SpecialMutationPal 01. Dieses Ei hat eine selbst für mutierte Eier besonders außergewöhnliche Veränderung durchlaufen. Sein strahlender Glanz kündet von einem ungeahnten Potenzial ..."
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "Strahlendes mutiertes Ei",
+    "description": "Ein PalEgg SpecialMutationPal 02. Dieses Ei hat eine selbst für mutierte Eier besonders außergewöhnliche Veränderung durchlaufen. Sein strahlender Glanz kündet von einem ungeahnten Potenzial ..."
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "Strahlendes mutiertes Jumboei",
+    "description": "Ein PalEgg SpecialMutationPal 03. Dieses Ei hat eine selbst für mutierte Eier besonders außergewöhnliche Veränderung durchlaufen. Sein strahlender Glanz kündet von einem ungeahnten Potenzial ..."
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "Strahlendes mutiertes Jumboei",
+    "description": "Ein PalEgg SpecialMutationPal 04. Dieses Ei hat eine selbst für mutierte Eier besonders außergewöhnliche Veränderung durchlaufen. Sein strahlender Glanz kündet von einem ungeahnten Potenzial ..."
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "Strahlendes mutiertes Riesenei",
+    "description": "Ein PalEgg SpecialMutationPal 05. Dieses Ei hat eine selbst für mutierte Eier besonders außergewöhnliche Veränderung durchlaufen. Sein strahlender Glanz kündet von einem ungeahnten Potenzial ..."
   },
   "PalEgg_Water_01": {
     "localized_name": "Feuchtes Ei",
@@ -6461,27 +6489,31 @@
   },
   "PalEgg_Water_05": {
     "localized_name": "Feuchtes Riesenei",
-    "description": "Ein PalEgg Water 05 Eine mächtige, wogende Seele regt sich darin. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg Water 05. Eine mächtige, wogende Seele regt sich darin, als würde bald ein Ungeheuer erwachen. Lege es zum Ausbrüten in einen Brutkasten."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "Astralym-Ei",
+    "description": "Ein eiförmiges Objekt, das Zenara aus der von Astralym hinterlassenen Gewebeprobe erschaffen hat. In sanftes Licht gehüllt ruht darin das Vermächtnis des Unheils und wartet auf seine Neugeburt."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "Unheilvolles Ei",
-    "description": "Ein geheimnisvolles Ei, in dem die Energie des Weltenbaums pulsiert. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg WorldTree 01. In diesem geheimnisvollen Ei pulsiert die Energie des Weltenbaums. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "Unheilvolles Ei",
-    "description": "Ein geheimnisvolles Ei, in dem die Energie des Weltenbaums pulsiert. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg WorldTree 02. In diesem geheimnisvollen Ei pulsiert die Energie des Weltenbaums. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "Unheilvolles Jumboei",
-    "description": "Ein geheimnisvolles Ei, in dem die Energie des Weltenbaums pulsiert. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg WorldTree 03. In diesem geheimnisvollen Ei pulsiert die Energie des Weltenbaums. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "Unheilvolles Jumboei",
-    "description": "Ein geheimnisvolles Ei, in dem die Energie des Weltenbaums pulsiert. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg WorldTree 04. In diesem geheimnisvollen Ei pulsiert die Energie des Weltenbaums. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "Unheilvolles Riesenei",
-    "description": "Ein geheimnisvolles Ei, in dem die Energie des Weltenbaums pulsiert. Lege es zum Ausbrüten in einen Brutkasten."
+    "description": "Ein PalEgg WorldTree 05. In diesem geheimnisvollen Ei pulsiert die Energie des Weltenbaums. Lege es zum Ausbrüten in einen Brutkasten."
   },
   "PalFluid": {
     "localized_name": "Wasserpal-Schleim",
@@ -6536,8 +6568,8 @@
     "description": "Eine funkelnde Kugel, die von Pals gewonnen wird. Erzielt beim Händler einen guten Preis."
   },
   "PalItem_ToSell_02": {
-    "localized_name": "Seltene Federn",
-    "description": "Leuchtende Federn, die von Pals gewonnen werden. Erzielen beim Händler einen guten Preis."
+    "localized_name": "Seltene Feder",
+    "description": "Eine leuchtende Feder, die von einem Pal stammt. Sie erzielt beim Händler einen guten Preis."
   },
   "PalItem_ToSell_03": {
     "localized_name": "Seltenes Organ",
@@ -6557,279 +6589,279 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "Implantat: Heilcoach",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "Einweg-Implantat: Goldenes Händchen",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "Einweg-Implantat: Diamantkörper",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "Einweg-Implantat: Ewige Lohe",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "Einweg-Implantat: Eindringling",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "Einweg-Implantat: Legendär",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
     "localized_name": "Einweg-Implantat: Blitzschnell",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "Einweg-Implantat: Babysitter",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "Einweg-Implantat: Bollwerk",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "Einweg-Implantat: Unsterblich",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "Einweg-Implantat: Anomalie",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "Einweg-Implantat: Teichfürst",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "Einweg-Implantat: Schattenherrscher",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "Einweg-Implantat: Asket",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "Einweg-Implantat: Unerschütterlich",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "Einweg-Implantat: Außergewöhnlich",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
     "localized_name": "Einweg-Implantat: Himmelsläufer",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "Einweg-Implantat: Erlöser",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
     "localized_name": "Einweg-Implantat: Endloser Antrieb",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "Einweg-Implantat: Wellenkönig",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "Einweg-Implantat: Vampir",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "Einweg-Implantat: Hexe",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
     "localized_name": "Einweg-Implantat: Weiheklinge",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "Einweg-Implantat: Avatar der Zerstörung",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
     "localized_name": "Einweg-Implantat: Teufelshände",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
     "localized_name": "Einweg-Implantat: Sakralleib",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "Einweg-Implantat: Weltenkeim",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "Einweg-Implantat: Dimensionsriss",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
     "localized_name": "Einweg-Implantat: Erleuchteter",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "Implantat: Konzentration",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "Implantat: Ungeduld",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "Implantat: Fleißig",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "Implantat: Handwerksmeister",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "Implantat: Goldenes Händchen",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "Implantat: Hart im Nehmen",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "Implantat: Stämmiger Wuchs",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "Implantat: Diamantkörper",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "Implantat: Philanthrop",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "Implantat: Flink",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "Implantat: Guter Läufer",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "Implantat: Blitzschnell",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "Implantat: Insomnie",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "Implantat: Rücksichtsvoll",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "Implantat: Mehr Kraft als Verstand",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "Implantat: Mutig",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "Implantat: Wild",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "Implantat: Schattenherrscher",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "Implantat: Arbeitsvieh",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "Implantat: Genügsam",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "Implantat: Fastenprofi",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "Implantat: Asket",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "Implantat: Positive Gedanken",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "Implantat: Workaholic",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "Implantat: Unerschütterlich",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Implantat: Ausdauerprofi",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "Implantat: Nachlademeister",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "Implantat: Kostbar",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "Implantat: Edles Fell",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "Implantat: Unermüdlich",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
-    "localized_name": "Implantat: Wildfang",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "localized_name": "Implantat: Fit wie ein Turnschuh",
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "Implantat: Endloser Antrieb",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "Implantat: Stromlinienform",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "Implantat: Guter Schwimmer",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "Implantat: Angriffsstratege",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "Implantat: Festungskommandant",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "Implantat: Forstmeister",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "Implantat: Oberbergmann",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "Implantat: Motivationscoach",
-    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn du diesen Gegenstand im Inventar hast, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
+    "description": "Implantat, das in den Körper eines Pals eingesetzt wird, um dessen Passivfähigkeiten zu verändern. Wenn sich dieser Gegenstand im Lager oder Inventar befindet, kannst du die entsprechende Passivfähigkeit am Pal-OP-Tisch auswählen."
   },
   "PalRevive": {
     "localized_name": "Wiederbelebungsmedizin",
-    "description": "Wenn sich dieser Bauplan im Lager oder Inventar befindet, wird die Anleitung für „BowGun Fire (Legendary)“ freigeschaltet. Der Gegenstand kann anschließend mithilfe von „Factory Hard 01“ gefertigt werden."
+    "description": "Eine Medizin, die verletzte, kampfunfähige Pals wieder auf die Beine bringt."
   },
   "PalSphere": {
     "localized_name": "Pal-Sphäre",
@@ -6840,7 +6872,7 @@
     "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Eine hochentwickelte Sphäre, die zu Zeiten der antiken Zivilisation die Koexistenz mit Pals sicherstellte."
   },
   "PalSphere_Ancient_2": {
-    "localized_name": "Paloxitsphäre",
+    "localized_name": "Antike Sphäre",
     "description": "Ein Hilfsmittel, mit dem sich Pals fangen lassen. Diese Sphäre nutzt die Kraft des Weltenbaums und gilt als höchste Errungenschaft der antiken Zivilisation."
   },
   "PalSphere_Exotic": {
@@ -6881,11 +6913,11 @@
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "Xenolord-Steintafel",
-    "description": "Eine Steintafel mit dem Bildnis von Xenolord. Opferst du sie am Beschwörungsaltar, erscheint ein extrem mächtiges Xenolord [St. 65]."
+    "description": "Eine Steintafel mit dem Bildnis von Xenolord. Opferst du sie am Beschwörungsaltar, erscheint ein extrem mächtiges Xenolord [Lv. 65]."
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "Xenolord-(Ultra)-Steintafel",
-    "description": "Die Energie von Xenolord quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges Xenolord [St. ??]."
+    "description": "Die Energie von Xenolord quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges Xenolord [Lv. 80]."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "Xenolord-Steinscherbe",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "Blazamut-Ryu-Steintafel",
-    "description": "Eine Steintafel mit dem Bildnis von KingBahamut Dragon. Opferst du sie am Beschwörungsaltar, erscheint ein extrem mächtiges KingBahamut Dragon [St. 55]."
+    "description": "Eine Steintafel mit dem Bildnis von KingBahamut Dragon. Opferst du sie am Beschwörungsaltar, erscheint ein extrem mächtiges KingBahamut Dragon [Lv. 55]."
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "Blazamut-Ryu-(Ultra)-Steintafel",
-    "description": "Die Energie von KingBahamut Dragon quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges KingBahamut Dragon [St. ??]."
+    "description": "Die Energie von KingBahamut Dragon quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges KingBahamut Dragon [Lv. 80]."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "Blazamut-Ryu-Steinscherbe",
@@ -6917,7 +6949,7 @@
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "Hartalis-(Ultra)-Steintafel",
-    "description": "Die Energie von Hartalis quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges Hartalis [Lv. ??]."
+    "description": "Die Energie von Hartalis quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges Hartalis [Lv. 80]."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "Hartalis-Steinscherbe",
@@ -6929,15 +6961,15 @@
   },
   "PalSummon_NightLady": {
     "localized_name": "Bellanoir-Steintafel",
-    "description": "Eine Steintafel mit dem Bildnis von Bellanoir. Opferst du sie am Beschwörungsaltar, erscheint ein mächtiges Bellanoir [St. 35]."
+    "description": "Eine Steintafel mit dem Bildnis von Bellanoir. Opferst du sie am Beschwörungsaltar, erscheint ein mächtiges Bellanoir [Lv. 35]."
   },
   "PalSummon_NightLady_Dark": {
     "localized_name": "Bellanoir-Libero-Steintafel",
-    "description": "Eine Steintafel mit dem Bildnis von NightLady Dark. Opferst du sie am Beschwörungsaltar, erscheint ein extrem mächtiges NightLady Dark [St. 45]."
+    "description": "Eine Steintafel mit dem Bildnis von NightLady Dark. Opferst du sie am Beschwörungsaltar, erscheint ein extrem mächtiges NightLady Dark [Lv. 45]."
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "Bellanoir-Libero-(Ultra)-Steintafel",
-    "description": "Die Energie von NightLady Dark quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges NightLady Dark [St. ??]."
+    "description": "Die Energie von NightLady Dark quillt nur so aus dieser Steintafel. Opferst du sie am Beschwörungsaltar, erscheint ein ultramächtiges NightLady Dark [Lv. 80]."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "Bellanoir-Libero-Steinscherbe",
@@ -6953,11 +6985,11 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "Himmlisches Siegel",
-    "description": "[Terraria-Collab] Ein Siegel mit unbekanntem Muster. Opfere es am Beschwörungsaltar, um ein mächtiges Wesen zu beschwören."
+    "description": "[Terraria-Collab] Ein Siegel mit kryptischem Muster. Opfere es am Beschwörungsaltar, um ein mächtiges Wesen [Lv 50] zu beschwören."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "Himmlisches Siegel [Meister]",
-    "description": "[Terraria-Collab] Ein Siegel mit kryptischem Muster. Opfere es am Beschwörungsaltar, um ein Wesen von überwältigender Stärke zu beschwören."
+    "description": "[Terraria-Collab] Ein Siegel mit kryptischem Muster. Opfere es am Beschwörungsaltar, um ein Wesen [Lv 80] von überwältigender Stärke zu beschwören."
   },
   "PalUpgradeStone": {
     "localized_name": "Kleine Pal-Seele",
@@ -7119,9 +7151,45 @@
     "localized_name": "Siegerabzeichen",
     "description": "Ein Ehrenabzeichen, das nur den Siegreichen verliehen wird. Als dessen Träger stellst du deine Überlegenheit auf dem Schlachtfeld zur Schau."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "Marcus-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Marcus verwandeln kannst."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "Axel-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Axel verwandeln kannst."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "Lily-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Lily verwandeln kannst."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "Zoe-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Zoe verwandeln kannst."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "Depresso-Cosplayrüstung",
     "description": "Der Brustteil eines Depresso-Kostüms."
+  },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "Saya-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Saya verwandeln kannst."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "Victor-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Victor verwandeln kannst."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "Auri-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Auri verwandeln kannst."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "Björn-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Björn verwandeln kannst."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "Zenara-Kostüm",
+    "description": "Ein Kostümset, mit dem du dich in Zenara verwandeln kannst. Eine Rarität, die nur Auserwählten zuteilwird."
   },
   "PoisonMushroom": {
     "localized_name": "Sonderbarer Pilz",
@@ -7185,23 +7253,23 @@
   },
   "PumpActionShotgun": {
     "localized_name": "Pumpgun",
-    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz eine unschlagbare Feuerkraft."
+    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz einen unschlagbaren Schaden pro Sekunde."
   },
   "PumpActionShotgun_2": {
     "localized_name": "Pumpgun",
-    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz eine unschlagbare Feuerkraft."
+    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz einen unschlagbaren Schaden pro Sekunde."
   },
   "PumpActionShotgun_3": {
     "localized_name": "Pumpgun",
-    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz eine unschlagbare Feuerkraft."
+    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz einen unschlagbaren Schaden pro Sekunde."
   },
   "PumpActionShotgun_4": {
     "localized_name": "Pumpgun",
-    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz eine unschlagbare Feuerkraft."
+    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz einen unschlagbaren Schaden pro Sekunde."
   },
   "PumpActionShotgun_5": {
     "localized_name": "Pumpgun",
-    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz eine unschlagbare Feuerkraft."
+    "description": "Eine Flinte mit größerem Magazin. Liefert auf kurze Distanz einen unschlagbaren Schaden pro Sekunde."
   },
   "Quartz": {
     "localized_name": "Reinquarz",
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "Lifmunk-Statuette",
-    "description": "Eine rätselhafte Pal-Statuette, die in deinen Besitz gelangt, wenn du viele Pals fängst. Opfere sie einer bestimmten Statue, um stärker zu werden."
+    "description": "Eine rätselhafte Pal-Statuette, die überall auf Palpagos zu finden ist. Opfere sie einer bestimmten Statue, um stärker zu werden."
   },
   "Relic_01": {
     "localized_name": "Lamball-Statuette",
@@ -7317,7 +7385,7 @@
   },
   "RoughBullet": {
     "localized_name": "Minderwertige Munition",
-    "description": "Munition für Waffen vom Typ Muskete und Alte Pistole. Kann mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
+    "description": "Munition für Waffen vom Typ Muskete und Provisorische Pistole. Kann mithilfe von „WeaponFactory Dirty 01“ gefertigt werden."
   },
   "Ruby": {
     "localized_name": "Rubin",
@@ -7549,394 +7617,394 @@
   },
   "SingleShotRifle": {
     "localized_name": "Einzelschuss-Gewehr",
-    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat eine niedrige Feuerrate, aber wenn der eine Schuss sitzt ..."
+    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat nur eine geringe Magazinkapazität, dafür hat jeder Schuss ordentlich Wumms."
   },
   "SingleShotRifle_2": {
     "localized_name": "Einzelschuss-Gewehr",
-    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat eine niedrige Feuerrate, aber wenn der eine Schuss sitzt ..."
+    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat nur eine geringe Magazinkapazität, dafür hat jeder Schuss ordentlich Wumms."
   },
   "SingleShotRifle_3": {
     "localized_name": "Einzelschuss-Gewehr",
-    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat eine niedrige Feuerrate, aber wenn der eine Schuss sitzt ..."
+    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat nur eine geringe Magazinkapazität, dafür hat jeder Schuss ordentlich Wumms."
   },
   "SingleShotRifle_4": {
     "localized_name": "Einzelschuss-Gewehr",
-    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat eine niedrige Feuerrate, aber wenn der eine Schuss sitzt ..."
+    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat nur eine geringe Magazinkapazität, dafür hat jeder Schuss ordentlich Wumms."
   },
   "SingleShotRifle_5": {
     "localized_name": "Einzelschuss-Gewehr",
-    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat eine niedrige Feuerrate, aber wenn der eine Schuss sitzt ..."
+    "description": "Ein Gewehr mit Einzellademechanismus. Das Nachladen dauert etwas. Hat nur eine geringe Magazinkapazität, dafür hat jeder Schuss ordentlich Wumms."
   },
   "SkillCard_AcidRain": {
-    "localized_name": "Wassertechnikfrucht: Säureschauer",
+    "localized_name": "Wasserskillfrucht: Säureschauer",
     "description": "Bringe einem Pal damit AcidRain bei."
   },
   "SkillCard_AirBlade": {
-    "localized_name": "Technikfrucht: Luftklinge",
+    "localized_name": "Skillfrucht: Luftklinge",
     "description": "Bringe einem Pal damit AirBlade bei."
   },
   "SkillCard_AirCanon": {
-    "localized_name": "Technikfrucht: Luftkanone",
+    "localized_name": "Skillfrucht: Luftkanone",
     "description": "Bringe einem Pal damit AirCanon bei."
   },
   "SkillCard_Apocalypse": {
-    "localized_name": "Schattentechnikfrucht: Apokalypse",
+    "localized_name": "Schattenskillfrucht: Apokalypse",
     "description": "Bringe einem Pal damit Apocalypse bei."
   },
   "SkillCard_AquaJet": {
-    "localized_name": "Wassertechnikfrucht: Aquajet",
+    "localized_name": "Wasserskillfrucht: Aquajet",
     "description": "Bringe einem Pal damit AquaJet bei."
   },
   "SkillCard_BeamSlicer": {
-    "localized_name": "Drachentechnikfrucht: Strahlenschere",
+    "localized_name": "Drachenskillfrucht: Strahlenschere",
     "description": "Bringe einem Pal damit BeamSlicer bei."
   },
   "SkillCard_BlastCanon": {
-    "localized_name": "Drachentechnikfrucht: Sprengkanone",
+    "localized_name": "Drachenskillfrucht: Sprengkanone",
     "description": "Bringe einem Pal damit BlastCanon bei."
   },
   "SkillCard_BlizzardLance": {
-    "localized_name": "Eistechnikfrucht: Eisberg",
+    "localized_name": "Eisskillfrucht: Eisberg",
     "description": "Bringe einem Pal damit BlizzardLance bei."
   },
   "SkillCard_BubbleShot": {
-    "localized_name": "Wassertechnikfrucht: Blubberschuss",
+    "localized_name": "Wasserskillfrucht: Blubberschuss",
     "description": "Bringe einem Pal damit BubbleShot bei."
   },
   "SkillCard_BubbleShower": {
-    "localized_name": "Schattentechnikfrucht: Giftdusche",
+    "localized_name": "Schattenskillfrucht: Giftdusche",
     "description": "Bringe einem Pal damit BubbleShower bei."
   },
   "SkillCard_ChargeCanon": {
-    "localized_name": "Drachentechnikfrucht: Turbokanone",
+    "localized_name": "Drachenskillfrucht: Turbokanone",
     "description": "Bringe einem Pal damit ChargeCanon bei."
   },
   "SkillCard_Commet": {
-    "localized_name": "Drachentechnikfrucht: Komet",
+    "localized_name": "Drachenskillfrucht: Komet",
     "description": "Bringe einem Pal damit Commet bei."
   },
   "SkillCard_CrossWind": {
-    "localized_name": "Grastechnikfrucht: Kreuzwind",
+    "localized_name": "Grasskillfrucht: Kreuzwind",
     "description": "Bringe einem Pal damit CrossWind bei."
   },
   "SkillCard_DarkArrow": {
-    "localized_name": "Schattentechnikfrucht: Schattenpfeil",
+    "localized_name": "Schattenskillfrucht: Schattenpfeil",
     "description": "Bringe einem Pal damit DarkArrow bei."
   },
   "SkillCard_DarkCanon": {
-    "localized_name": "Schattentechnikfrucht: Schattenkanone",
+    "localized_name": "Schattenskillfrucht: Schattenkanone",
     "description": "Bringe einem Pal damit DarkCanon bei."
   },
   "SkillCard_DarkLaser": {
-    "localized_name": "Schattentechnikfrucht: Schattenlaser",
+    "localized_name": "Schattenskillfrucht: Schattenlaser",
     "description": "Bringe einem Pal damit DarkLaser bei."
   },
   "SkillCard_DarkLegion": {
-    "localized_name": "Schattentechnikfrucht: Irrlichtschwarm",
+    "localized_name": "Schattenskillfrucht: Irrlichtschwarm",
     "description": "Bringe einem Pal damit DarkLegion bei."
   },
   "SkillCard_DarkPulse": {
-    "localized_name": "Schattentechnikfrucht: Düsterfächer",
+    "localized_name": "Schattenskillfrucht: Düsterfächer",
     "description": "Bringe einem Pal damit DarkPulse bei."
   },
   "SkillCard_DarkWave": {
-    "localized_name": "Schattentechnikfrucht: Düsterwelle",
+    "localized_name": "Schattenskillfrucht: Düsterwelle",
     "description": "Bringe einem Pal damit DarkWave bei."
   },
   "SkillCard_DiamondFall": {
-    "localized_name": "Eistechnikfrucht: Diamantsturz",
+    "localized_name": "Eisskillfrucht: Diamantsturz",
     "description": "Bringe einem Pal damit DiamondFall bei."
   },
   "SkillCard_DiversionLaser": {
-    "localized_name": "Wassertechnikfrucht: Hochdruck-Jet",
+    "localized_name": "Wasserskillfrucht: Hochdruck-Jet",
     "description": "Bringe einem Pal damit DiversionLaser bei."
   },
   "SkillCard_DragonBreath": {
-    "localized_name": "Drachentechnikfrucht: Drachenatem",
+    "localized_name": "Drachenskillfrucht: Drachenatem",
     "description": "Bringe einem Pal damit DragonBreath bei."
   },
   "SkillCard_DragonCanon": {
-    "localized_name": "Drachentechnikfrucht: Drachenkanone",
+    "localized_name": "Drachenskillfrucht: Drachenkanone",
     "description": "Bringe einem Pal damit DragonCanon bei."
   },
   "SkillCard_DragonMeteor": {
-    "localized_name": "Drachentechnikfrucht: Drachenmeteor",
+    "localized_name": "Drachenskillfrucht: Drachenmeteor",
     "description": "Bringe einem Pal damit DragonMeteor bei."
   },
   "SkillCard_DragonWave": {
-    "localized_name": "Drachentechnikfrucht: Drachenwelle",
+    "localized_name": "Drachenskillfrucht: Drachenwelle",
     "description": "Bringe einem Pal damit DragonWave bei."
   },
   "SkillCard_ElecWave": {
-    "localized_name": "Elektrotechnikfrucht: Elektroschockwelle",
+    "localized_name": "Elektroskillfrucht: Elektroschockwelle",
     "description": "Bringe einem Pal damit ElecWave bei."
   },
   "SkillCard_Eruption": {
-    "localized_name": "Feuertechnikfrucht: Vulkanischer Regen",
+    "localized_name": "Feuerskillfrucht: Vulkanischer Regen",
     "description": "Bringe einem Pal damit Eruption bei."
   },
   "SkillCard_FireBall": {
-    "localized_name": "Feuertechnikfrucht: Feuerkugel",
+    "localized_name": "Feuerskillfrucht: Feuerkugel",
     "description": "Bringe einem Pal damit FireBall bei."
   },
   "SkillCard_FireBlast": {
-    "localized_name": "Feuertechnikfrucht: Feuerschuss",
+    "localized_name": "Feuerskillfrucht: Feuerschuss",
     "description": "Bringe einem Pal damit FireBlast bei."
   },
   "SkillCard_FireSeed": {
-    "localized_name": "Feuertechnikfrucht: Geisterlohe",
+    "localized_name": "Feuerskillfrucht: Geisterlohe",
     "description": "Bringe einem Pal damit FireSeed bei."
   },
   "SkillCard_FlameFunnel": {
-    "localized_name": "Feuertechnikfrucht: Feuertrichter",
+    "localized_name": "Feuerskillfrucht: Feuertrichter",
     "description": "Bringe einem Pal damit FlameFunnel bei."
   },
   "SkillCard_FlameWall": {
-    "localized_name": "Feuertechnikfrucht: Feuerwall",
+    "localized_name": "Feuerskillfrucht: Feuerwall",
     "description": "Bringe einem Pal damit FlameWall bei."
   },
   "SkillCard_Flamethrower": {
-    "localized_name": "Feuertechnikfrucht: Feuerhauch",
+    "localized_name": "Feuerskillfrucht: Feuerhauch",
     "description": "Bringe einem Pal damit Flamethrower bei."
   },
   "SkillCard_FlareArrow": {
-    "localized_name": "Feuertechnikfrucht: Lohepfeil",
+    "localized_name": "Feuerskillfrucht: Lohepfeil",
     "description": "Bringe einem Pal damit FlareArrow bei."
   },
   "SkillCard_FlareTornado": {
-    "localized_name": "Feuertechnikfrucht: Lohesturm",
+    "localized_name": "Feuerskillfrucht: Lohesturm",
     "description": "Bringe einem Pal damit FlareTornado bei."
   },
   "SkillCard_FrostBreath": {
-    "localized_name": "Eistechnikfrucht: Eishauch",
+    "localized_name": "Eisskillfrucht: Eishauch",
     "description": "Bringe einem Pal damit FrostBreath bei."
   },
   "SkillCard_GhostFlame": {
-    "localized_name": "Schattentechnikfrucht: Seelenflammen",
+    "localized_name": "Schattenskillfrucht: Seelenflammen",
     "description": "Bringe einem Pal damit GhostFlame bei."
   },
   "SkillCard_GrassTornado": {
-    "localized_name": "Grastechnikfrucht: Grastornado",
+    "localized_name": "Grasskillfrucht: Grastornado",
     "description": "Bringe einem Pal damit GrassTornado bei."
   },
   "SkillCard_GravityShot": {
-    "localized_name": "Schattentechnikfrucht: Schattenschuss",
+    "localized_name": "Schattenskillfrucht: Schattenschuss",
     "description": "Bringe einem Pal damit GravityShot bei."
   },
   "SkillCard_HolyBlast": {
-    "localized_name": "Technikfrucht: Heiliger Zorn",
+    "localized_name": "Skillfrucht: Heiliger Zorn",
     "description": "Bringe einem Pal damit HolyBlast bei."
   },
   "SkillCard_HydroPump": {
-    "localized_name": "Wassertechnikfrucht: Hydrostrahl",
+    "localized_name": "Wasserskillfrucht: Hydrostrahl",
     "description": "Bringe einem Pal damit HydroPump bei."
   },
   "SkillCard_HydroSlicer": {
-    "localized_name": "Wassertechnikfrucht: Hydropeitsche",
+    "localized_name": "Wasserskillfrucht: Hydropeitsche",
     "description": "Bringe einem Pal damit HydroSlicer bei."
   },
   "SkillCard_HyperBeam": {
-    "localized_name": "Technikfrucht: Palstrahl",
+    "localized_name": "Skillfrucht: Palstrahl",
     "description": "Bringe einem Pal damit HyperBeam bei."
   },
   "SkillCard_IceAge": {
-    "localized_name": "Eistechnikfrucht: Winterwelt",
+    "localized_name": "Eisskillfrucht: Winterwelt",
     "description": "Bringe einem Pal damit IceAge bei."
   },
   "SkillCard_IceBlade": {
-    "localized_name": "Eistechnikfrucht: Eisschnitter",
+    "localized_name": "Eisskillfrucht: Eisschnitter",
     "description": "Bringe einem Pal damit IceBlade bei."
   },
   "SkillCard_IceMissile": {
-    "localized_name": "Eistechnikfrucht: Eisrakete",
+    "localized_name": "Eisskillfrucht: Eisrakete",
     "description": "Bringe einem Pal damit IceMissile bei."
   },
   "SkillCard_IceWall": {
-    "localized_name": "Eistechnikfrucht: Eiswall",
+    "localized_name": "Eisskillfrucht: Eiswall",
     "description": "Bringe einem Pal damit IceWall bei."
   },
   "SkillCard_IcicleLine": {
-    "localized_name": "Eistechnikfrucht: Eisschneise",
+    "localized_name": "Eisskillfrucht: Eisschneise",
     "description": "Bringe einem Pal damit IcicleLine bei."
   },
   "SkillCard_IciclePierce": {
-    "localized_name": "Eistechnikfrucht: Zapfenspeer",
+    "localized_name": "Eisskillfrucht: Zapfenspeer",
     "description": "Bringe einem Pal damit IciclePierce bei."
   },
   "SkillCard_IcicleThrow": {
-    "localized_name": "Eistechnikfrucht: Eishagel",
+    "localized_name": "Eisskillfrucht: Eishagel",
     "description": "Bringe einem Pal damit IcicleThrow bei."
   },
   "SkillCard_Inferno": {
-    "localized_name": "Feuertechnikfrucht: Höllenfahrt",
+    "localized_name": "Feuerskillfrucht: Höllenfahrt",
     "description": "Bringe einem Pal damit Inferno bei."
   },
   "SkillCard_LightningStrike": {
-    "localized_name": "Elektrotechnikfrucht: Blitzschlag",
+    "localized_name": "Elektroskillfrucht: Blitzschlag",
     "description": "Bringe einem Pal damit LightningStrike bei."
   },
   "SkillCard_LineGeyser": {
-    "localized_name": "Wassertechnikfrucht: Geysirschneise",
+    "localized_name": "Wasserskillfrucht: Geysirschneise",
     "description": "Bringe einem Pal damit LineGeyser bei."
   },
   "SkillCard_LineThunder": {
-    "localized_name": "Elektrotechnikfrucht: Blitzstrahl",
+    "localized_name": "Elektroskillfrucht: Blitzstrahl",
     "description": "Bringe einem Pal damit LineThunder bei."
   },
   "SkillCard_LockonLaser": {
-    "localized_name": "Elektrotechnikfrucht: Lock-on-Laser",
+    "localized_name": "Elektroskillfrucht: Lock-on-Laser",
     "description": "Bringe einem Pal damit LockonLaser bei."
   },
   "SkillCard_MudShot": {
-    "localized_name": "Erdtechnikfrucht: Schlammschuss",
+    "localized_name": "Erdskillfrucht: Schlammschuss",
     "description": "Bringe einem Pal damit MudShot bei."
   },
   "SkillCard_PoisonShot": {
-    "localized_name": "Schattentechnikfrucht: Giftschuss",
+    "localized_name": "Schattenskillfrucht: Giftschuss",
     "description": "Bringe einem Pal damit PoisonShot bei."
   },
   "SkillCard_PowerBall": {
-    "localized_name": "Technikfrucht: Powerbombe",
+    "localized_name": "Skillfrucht: Powerbombe",
     "description": "Bringe einem Pal damit PowerBall bei."
   },
   "SkillCard_PowerShot": {
-    "localized_name": "Technikfrucht: Powerschuss",
+    "localized_name": "Skillfrucht: Powerschuss",
     "description": "Bringe einem Pal damit PowerShot bei."
   },
   "SkillCard_Psychokinesis": {
-    "localized_name": "Schattentechnikfrucht: Psychogravitation",
+    "localized_name": "Schattenskillfrucht: Psychogravitation",
     "description": "Bringe einem Pal damit Psychokinesis bei."
   },
   "SkillCard_RangeThunder": {
-    "localized_name": "Elektrotechnikfrucht: Zorndonner",
+    "localized_name": "Elektroskillfrucht: Zorndonner",
     "description": "Bringe einem Pal damit RangeThunder bei."
   },
   "SkillCard_ReflectiveShuriken": {
-    "localized_name": "Grastechnikfrucht: Reflexblatt",
+    "localized_name": "Grasskillfrucht: Reflexblatt",
     "description": "Bringe einem Pal damit ReflectiveShuriken bei."
   },
   "SkillCard_RipTide": {
-    "localized_name": "Wassertechnikfrucht: Springflut",
+    "localized_name": "Wasserskillfrucht: Springflut",
     "description": "Bringe einem Pal damit RipTide bei."
   },
   "SkillCard_RockBeat": {
-    "localized_name": "Erdtechnikfrucht: Felshammer",
+    "localized_name": "Erdskillfrucht: Felshammer",
     "description": "Bringe einem Pal damit RockBeat bei."
   },
   "SkillCard_RockLance": {
-    "localized_name": "Erdtechnikfrucht: Geolanze",
+    "localized_name": "Erdskillfrucht: Geolanze",
     "description": "Bringe einem Pal damit RockLance bei."
   },
   "SkillCard_RootAttack": {
-    "localized_name": "Grastechnikfrucht: Wurzelpeitsche",
+    "localized_name": "Grasskillfrucht: Wurzelpeitsche",
     "description": "Bringe einem Pal damit RootAttack bei."
   },
   "SkillCard_RootLance": {
-    "localized_name": "Grastechnikfrucht: Ringelranke",
+    "localized_name": "Grasskillfrucht: Ringelranke",
     "description": "Bringe einem Pal damit RootLance bei."
   },
   "SkillCard_SandTornado": {
-    "localized_name": "Erdtechnikfrucht: Sandtornado",
+    "localized_name": "Erdskillfrucht: Sandtornado",
     "description": "Bringe einem Pal damit SandTornado bei."
   },
   "SkillCard_SandTwister": {
-    "localized_name": "Erdtechnikfrucht: Dünenwirbel",
+    "localized_name": "Erdskillfrucht: Dünenwirbel",
     "description": "Bringe einem Pal damit SandTwister bei."
   },
   "SkillCard_SeaGush": {
-    "localized_name": "Wassertechnikfrucht: Wassersäulen",
+    "localized_name": "Wasserskillfrucht: Wassersäulen",
     "description": "Bringe einem Pal damit SeaGush bei."
   },
   "SkillCard_SeedMachinegun": {
-    "localized_name": "Grastechnikfrucht: Samen-MG",
+    "localized_name": "Grasskillfrucht: Samen-MG",
     "description": "Bringe einem Pal damit SeedMachinegun bei."
   },
   "SkillCard_SeedMine": {
-    "localized_name": "Grastechnikfrucht: Samenmine",
+    "localized_name": "Grasskillfrucht: Samenmine",
     "description": "Bringe einem Pal damit SeedMine bei."
   },
   "SkillCard_SelfDestruct": {
-    "localized_name": "Technikfrucht: Selbstzerstörung",
+    "localized_name": "Skillfrucht: Selbstzerstörung",
     "description": "Bringe einem Pal damit SelfDestruct bei."
   },
   "SkillCard_ShadowBall": {
-    "localized_name": "Schattentechnikfrucht: Albtraumball",
+    "localized_name": "Schattenskillfrucht: Albtraumball",
     "description": "Bringe einem Pal damit ShadowBall bei."
   },
   "SkillCard_SolarBeam": {
-    "localized_name": "Grastechnikfrucht: Solarkanone",
+    "localized_name": "Grasskillfrucht: Solarkanone",
     "description": "Bringe einem Pal damit SolarBeam bei."
   },
   "SkillCard_SpecialCutter": {
-    "localized_name": "Grastechnikfrucht: Multischnitter",
+    "localized_name": "Grasskillfrucht: Multischnitter",
     "description": "Bringe einem Pal damit SpecialCutter bei."
   },
   "SkillCard_SpreadPulse": {
-    "localized_name": "Elektrotechnikfrucht: Funkenschuss",
+    "localized_name": "Elektroskillfrucht: Funkenschuss",
     "description": "Bringe einem Pal damit SpreadPulse bei."
   },
   "SkillCard_StoneShotgun": {
-    "localized_name": "Erdtechnikfrucht: Steinsalve",
+    "localized_name": "Erdskillfrucht: Steinsalve",
     "description": "Bringe einem Pal damit StoneShotgun bei."
   },
   "SkillCard_ThreeThunder": {
-    "localized_name": "Elektrotechnikfrucht: Tri-Blitz",
+    "localized_name": "Elektroskillfrucht: Tri-Blitz",
     "description": "Bringe einem Pal damit ThreeThunder bei."
   },
   "SkillCard_ThrowRock": {
-    "localized_name": "Erdtechnikfrucht: Felskanone",
+    "localized_name": "Erdskillfrucht: Felskanone",
     "description": "Bringe einem Pal damit ThrowRock bei."
   },
   "SkillCard_ThunderBall": {
-    "localized_name": "Elektrotechnikfrucht: Kugelblitz",
+    "localized_name": "Elektroskillfrucht: Kugelblitz",
     "description": "Bringe einem Pal damit ThunderBall bei."
   },
   "SkillCard_ThunderFunnel": {
-    "localized_name": "Elektrotechnikfrucht: Plasmatrichter",
+    "localized_name": "Elektroskillfrucht: Plasmatrichter",
     "description": "Bringe einem Pal damit ThunderFunnel bei."
   },
   "SkillCard_ThunderRain": {
-    "localized_name": "Elektrotechnikfrucht: Blitzdusche",
+    "localized_name": "Elektroskillfrucht: Blitzdusche",
     "description": "Bringe einem Pal damit ThunderRain bei."
   },
   "SkillCard_ThunderSpear": {
-    "localized_name": "Elektrotechnikfrucht: Donnerspeer",
+    "localized_name": "Elektroskillfrucht: Donnerspeer",
     "description": "Bringe einem Pal damit ThunderSpear bei."
   },
   "SkillCard_ThunderStorm": {
-    "localized_name": "Elektrotechnikfrucht: Donnerwetter",
+    "localized_name": "Elektroskillfrucht: Donnerwetter",
     "description": "Bringe einem Pal damit ThunderStorm bei."
   },
   "SkillCard_Thunderbolt": {
-    "localized_name": "Elektrotechnikfrucht: Donnerkeil",
+    "localized_name": "Elektroskillfrucht: Donnerkeil",
     "description": "Bringe einem Pal damit Thunderbolt bei."
   },
   "SkillCard_Tremor": {
-    "localized_name": "Erdtechnikfrucht: Steinberster",
+    "localized_name": "Erdskillfrucht: Steinberster",
     "description": "Bringe einem Pal damit Tremor bei."
   },
   "SkillCard_TriSpark": {
-    "localized_name": "Elektrotechnikfrucht: Tri-Funken",
+    "localized_name": "Elektroskillfrucht: Tri-Funken",
     "description": "Bringe einem Pal damit TriSpark bei."
   },
   "SkillCard_WallSplash": {
-    "localized_name": "Wassertechnikfrucht: Gischtwand",
+    "localized_name": "Wasserskillfrucht: Gischtwand",
     "description": "Bringe einem Pal damit WallSplash bei."
   },
   "SkillCard_WaterBall": {
-    "localized_name": "Wassertechnikfrucht: Wasserbombe",
+    "localized_name": "Wasserskillfrucht: Wasserbombe",
     "description": "Bringe einem Pal damit WaterBall bei."
   },
   "SkillCard_WaterGun": {
-    "localized_name": "Wassertechnikfrucht: Aquaschuss",
+    "localized_name": "Wasserskillfrucht: Aquaschuss",
     "description": "Bringe einem Pal damit WaterGun bei."
   },
   "SkillCard_WindBurst": {
-    "localized_name": "Grastechnikfrucht: Windschlag",
+    "localized_name": "Grasskillfrucht: Windschlag",
     "description": "Bringe einem Pal damit WindBurst bei."
   },
   "SkillCard_WindCutter": {
-    "localized_name": "Grastechnikfrucht: Windschneider",
+    "localized_name": "Grasskillfrucht: Windschneider",
     "description": "Bringe einem Pal damit WindCutter bei."
   },
   "SkillUnlock_Alpaca": {
@@ -8404,7 +8472,7 @@
     "description": "Ermöglicht es dir, auf SkyDragon Grass zu reiten."
   },
   "SkillUnlock_SnowTigerBeastman": {
-    "localized_name": "Bastigor-Hammer",
+    "localized_name": "Bastigors Hammer",
     "description": "Ermöglicht es dir, auf Bastigor zu reiten."
   },
   "SkillUnlock_SumoDog": {
@@ -8561,7 +8629,7 @@
   },
   "SkyBowArrow": {
     "localized_name": "Mechanikbogen-Pfeil",
-    "description": "Ein verstärkter Pfeil, der mit Waffen vom Typ Mechanikbogen verschossen werden kann. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
+    "description": "Ein verstärkter Pfeil, der mit einem Mechanikbogen verschossen werden kann. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "SkyBow_2": {
     "localized_name": "Mechanikbogen",
@@ -8640,27 +8708,27 @@
     "description": "Eine Flinte, für deren Fertigung Soralitbarren benötigt werden. Auf kürzeste Distanz entfaltet sie eine überwältigende Feuerkraft und ist dank des Spezialmagazins auch in längeren Gefechten eine verlässliche Wahl."
   },
   "SkySubmachineGun": {
-    "localized_name": "Gefechtsmaschinenpistole",
+    "localized_name": "Gefechts-MP",
     "description": "Eine Maschinenpistole, für deren Fertigung Soralitbarren benötigt werden. Durch Verbesserungen an Magazin und Munition wurde die Unterdrückungswirkung erhöht."
   },
   "SkySubmachineGunBullet": {
-    "localized_name": "Gefechtsmaschinenpistolenmunition",
-    "description": "Munition für Waffen vom Typ Gefechtsmaschinenpistole. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
+    "localized_name": "Gefechts-MP-Munition",
+    "description": "Munition für Waffen vom Typ Gefechts-MP. Kann mithilfe von „Antike Werkbank“ gefertigt werden."
   },
   "SkySubmachineGun_2": {
-    "localized_name": "Gefechtsmaschinenpistole",
+    "localized_name": "Gefechts-MP",
     "description": "Eine Maschinenpistole, für deren Fertigung Soralitbarren benötigt werden. Durch Verbesserungen an Magazin und Munition wurde die Unterdrückungswirkung erhöht."
   },
   "SkySubmachineGun_3": {
-    "localized_name": "Gefechtsmaschinenpistole",
+    "localized_name": "Gefechts-MP",
     "description": "Eine Maschinenpistole, für deren Fertigung Soralitbarren benötigt werden. Durch Verbesserungen an Magazin und Munition wurde die Unterdrückungswirkung erhöht."
   },
   "SkySubmachineGun_4": {
-    "localized_name": "Gefechtsmaschinenpistole",
+    "localized_name": "Gefechts-MP",
     "description": "Eine Maschinenpistole, für deren Fertigung Soralitbarren benötigt werden. Durch Verbesserungen an Magazin und Munition wurde die Unterdrückungswirkung erhöht."
   },
   "SkySubmachineGun_5": {
-    "localized_name": "Gefechtsmaschinenpistole",
+    "localized_name": "Gefechts-MP",
     "description": "Eine Maschinenpistole, für deren Fertigung Soralitbarren benötigt werden. Durch Verbesserungen an Magazin und Munition wurde die Unterdrückungswirkung erhöht."
   },
   "SkyislandIngot": {
@@ -8809,23 +8877,23 @@
   },
   "StealHelmet": {
     "localized_name": "Paluminiumhelm",
-    "description": "Ein Helm aus Paluminiumbarren. Das Symbol eines wahren Kriegers. Ist von allerfeinster Qualität und adelt seinen Träger."
+    "description": "Ein Helm aus Paluminiumbarren. Von allen beneidete Spitzenqualität. Ein Zeichen eines Kriegers, das seinen Träger auswählt."
   },
   "StealHelmet_2": {
     "localized_name": "Paluminiumhelm",
-    "description": "Ein Helm aus Paluminiumbarren. Das Symbol eines wahren Kriegers. Ist von allerfeinster Qualität und adelt seinen Träger."
+    "description": "Ein Helm aus Paluminiumbarren. Von allen beneidete Spitzenqualität. Ein Zeichen eines Kriegers, das seinen Träger auswählt."
   },
   "StealHelmet_3": {
     "localized_name": "Paluminiumhelm",
-    "description": "Ein Helm aus Paluminiumbarren. Das Symbol eines wahren Kriegers. Ist von allerfeinster Qualität und adelt seinen Träger."
+    "description": "Ein Helm aus Paluminiumbarren. Von allen beneidete Spitzenqualität. Ein Zeichen eines Kriegers, das seinen Träger auswählt."
   },
   "StealHelmet_4": {
     "localized_name": "Paluminiumhelm",
-    "description": "Ein Helm aus Paluminiumbarren. Das Symbol eines wahren Kriegers. Ist von allerfeinster Qualität und adelt seinen Träger."
+    "description": "Ein Helm aus Paluminiumbarren. Von allen beneidete Spitzenqualität. Ein Zeichen eines Kriegers, das seinen Träger auswählt."
   },
   "StealHelmet_5": {
     "localized_name": "Paluminiumhelm",
-    "description": "Ein Helm aus Paluminiumbarren. Das Symbol eines wahren Kriegers. Ist von allerfeinster Qualität und adelt seinen Träger."
+    "description": "Ein Helm aus Paluminiumbarren. Von allen beneidete Spitzenqualität. Ein Zeichen eines Kriegers, das seinen Träger auswählt."
   },
   "StealIngot": {
     "localized_name": "Paluminiumbarren",
@@ -8932,7 +9000,7 @@
     "description": "Erhellt die Nacht und schützt vor Kälte. Kann theoretisch auch für den Nahkampf verwendet werden."
   },
   "TreasureBoxKey01": {
-    "localized_name": "Stahlschlüssel",
+    "localized_name": "Kupferschlüssel",
     "description": "Ein Schlüssel zum Öffnen verschlossener Schatztruhen."
   },
   "TreasureBoxKey02": {
@@ -8973,11 +9041,11 @@
   },
   "Unko_L": {
     "localized_name": "Kackhaufen",
-    "description": "Seine bloße Präsenz nötigt Respekt ab. Aromatisch und formvollendet. Kurzum: überlegen."
+    "description": "Seine bloße Präsenz wirkt einschüchternd. Geruch und Form machen klar: Dies ist das Werk eines großen Exemplars."
   },
   "Unko_S": {
     "localized_name": "Kacke",
-    "description": "Tierkot. Versorgt den Boden mit Nährstoffen und ist essentieller Teil des Ökosystems. Stinkt."
+    "description": "Tierkot. Versorgt den Boden mit Nährstoffen und ist essentieller Teil des Ökosystems. Der beißende Geruch ist weniger erfreulich."
   },
   "UnlockEquipmentSlot_Accessory_01": {
     "localized_name": "Wundersame Accessoire-Schatulle",
@@ -8997,7 +9065,7 @@
   },
   "Unlock_Picking_Tier1": {
     "localized_name": "Simpler Schlossknacker",
-    "description": "Ermöglicht es, Schatztruhen, die einen Stahlschlüssel erfordern, einfach aufzubrechen. Kann beliebig oft benutzt werden."
+    "description": "Ermöglicht es, Schatztruhen, die einen Kupferschlüssel erfordern, einfach aufzubrechen. Kann beliebig oft benutzt werden."
   },
   "Unlock_Picking_Tier2": {
     "localized_name": "Hochwertiger Schlossknacker",
@@ -9017,23 +9085,23 @@
   },
   "WeakerBow": {
     "localized_name": "Alter Bogen",
-    "description": "Eine primitive Fernkampfwaffe. Musste schon mehrmals ausgebessert werden und verfügt über eine geringe Angriffskraft."
+    "description": "Eine primitive Fernkampfwaffe. Aus allerlei Teilen zusammengeflickt, verfügt sie über eine geringe Durchschlagskraft."
   },
   "WeakerBow_2": {
     "localized_name": "Alter Bogen",
-    "description": "Eine primitive Fernkampfwaffe. Musste schon mehrmals ausgebessert werden und verfügt über eine geringe Angriffskraft."
+    "description": "Eine primitive Fernkampfwaffe. Aus allerlei Teilen zusammengeflickt, verfügt sie über eine geringe Durchschlagskraft."
   },
   "WeakerBow_3": {
     "localized_name": "Alter Bogen",
-    "description": "Eine primitive Fernkampfwaffe. Musste schon mehrmals ausgebessert werden und verfügt über eine geringe Angriffskraft."
+    "description": "Eine primitive Fernkampfwaffe. Aus allerlei Teilen zusammengeflickt, verfügt sie über eine geringe Durchschlagskraft."
   },
   "WeakerBow_4": {
     "localized_name": "Alter Bogen",
-    "description": "Eine primitive Fernkampfwaffe. Musste schon mehrmals ausgebessert werden und verfügt über eine geringe Angriffskraft."
+    "description": "Eine primitive Fernkampfwaffe. Aus allerlei Teilen zusammengeflickt, verfügt sie über eine geringe Durchschlagskraft."
   },
   "WeakerBow_5": {
     "localized_name": "Alter Bogen",
-    "description": "Eine primitive Fernkampfwaffe. Musste schon mehrmals ausgebessert werden und verfügt über eine geringe Angriffskraft."
+    "description": "Eine primitive Fernkampfwaffe. Aus allerlei Teilen zusammengeflickt, verfügt sie über eine geringe Durchschlagskraft."
   },
   "WhaleWhistle": {
     "localized_name": "Gezeitenflöte",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "Holz",
-    "description": "Material für Gebäude und Gegenstände. Wird hauptsächlich durch Fällen von Bäumen gewonnen."
+    "description": "Material für Gebäude und Gegenstände. Wird hauptsächlich durch Fällen von Bäumen gewonnen. Kann im Zerkleinerer zerkleinert werden, um Fasern zu erhalten."
   },
   "Wood_Ancient": {
     "localized_name": "Uralte Baumrinde",

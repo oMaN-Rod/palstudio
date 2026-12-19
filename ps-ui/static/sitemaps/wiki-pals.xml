@@ -406,6 +406,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/believer-fat-cane-quest</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/believer-fat-cane-tower</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -606,6 +611,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/chicken-pal-gold</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/clione-twins</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -711,6 +721,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/desert-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/doctor</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -767,6 +782,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/elec-snail-ground</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/electric-boss</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1206,6 +1226,16 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/forest-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/forest-boss-quest-ally</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/fox-exorcist</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1236,12 +1266,22 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-black-griffon-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-blue-sky-dragon</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-blue-sky-dragon-2</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-blue-sky-dragon-otomo</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1271,12 +1311,27 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-horus-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-horus-otomo-quest-desert-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-lily-queen</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-lily-queen-2</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-lily-queen-otomo</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1296,12 +1351,22 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-moon-queen-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-snow-tiger-beastman</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-snow-tiger-beastman-2</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-snow-tiger-beastman-otomo</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1316,12 +1381,22 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-thunder-dragon-man-otomo</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-world-tree-dragon</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/gym-world-tree-dragon-2</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/gym-world-tree-dragon-3</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -2121,6 +2196,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/male-dark-trader01-quest</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/male-dark-trader02</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -2766,12 +2846,27 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/predator-horus-water-quest-viking-boss-capture01</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/predator-king-bahamut-quest-electric-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/predator-lazy-dragon</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/predator-manticore-dark</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/predator-manticore-dark-quest-viking-boss-capture01</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -2796,7 +2891,17 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/predator-mystery-mask-quest-viking-boss-capture02</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/predator-night-blue-horse</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/predator-night-blue-horse-quest-viking-boss-rejoin</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -2892,6 +2997,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/predator-white-tiger-ground</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/predator-white-tiger-ground-quest-viking-boss-capture03</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -3027,6 +3137,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/police-invader-rifle</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/police-invader-rifle-quest-desert-boss</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -3481,6 +3596,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/sakurajima-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/sales-person</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -3596,6 +3716,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/skin-change-guide</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/sky-dragon</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -3626,6 +3751,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/snow-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/snow-peafowl</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -3637,6 +3767,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/soldier-bee</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/sorajima-boss</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -3731,6 +3866,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/pals/thunder-dragon-man-quest-electric-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/pals/thunder-fluffy-bird</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -3757,6 +3897,16 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/pals/viking</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/viking-boss</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/pals/viking-boss-quest-ally</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -3956,7 +4106,7 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>https://palstudio.app/wiki/pals/world-tree-dragon</loc>
+		<loc>https://palstudio.app/wiki/pals/boss-world-tree-dragon-otomo</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>

@@ -11,7 +11,14 @@ import { expData, palsData } from '$lib/data';
 import { getStats } from '$lib/utils';
 import { getAppState } from '$states';
 import { EntryState } from '$types';
-import { editAwakened, editImported, handleMaxOutPal } from './pals';
+import {
+	editAlpha,
+	editAwakened,
+	editImported,
+	editLucky,
+	exactCharacterId,
+	handleMaxOutPal
+} from './pals';
 
 function pal() {
 	return {
@@ -61,6 +68,33 @@ describe('editImported', () => {
 		expect(target.is_boss).toBe(false);
 		expect(target.is_lucky).toBe(false);
 		expect(target.character_id).toBe('SheepBall');
+	});
+});
+
+describe('exact character ids', () => {
+	it.each(['BOSS_WorldTreeDragon_otomo', 'BOSS_KingWhale_Otomo'])(
+		'keeps %s whatever the alpha and lucky toggles say',
+		(id) => {
+			const target = { ...pal(), character_id: id, is_boss: true };
+			for (const toggle of [editAlpha, editLucky, editLucky, editAlpha]) {
+				toggle(target);
+				expect(target.character_id).toBe(id);
+				expect(target.is_boss || target.is_lucky).toBe(true);
+			}
+		}
+	);
+
+	it.each([
+		['KingWhale', 'BOSS_KingWhale_Otomo'],
+		['WorldTreeDragon', 'BOSS_WorldTreeDragon_otomo']
+	])('turns a plain %s into %s', (plain, exact) => {
+		const target = { ...pal(), character_id: plain };
+		editAlpha(target);
+		expect(target.character_id).toBe(exact);
+	});
+
+	it('leaves the tower form alone', () => {
+		expect(exactCharacterId('GYM_WorldTreeDragon')).toBeNull();
 	});
 });
 

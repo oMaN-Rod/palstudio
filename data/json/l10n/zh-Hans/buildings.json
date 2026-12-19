@@ -21,7 +21,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "古代文明物质生成器",
-    "description": "利用世界树之力可以生成各种木材和矿石的古代文明生成器。 由于构造复杂，只能分派1只帕鲁。"
+    "description": "可以利用世界树之力生成各种木材和矿石的古代文明生成器。 由于构造复杂，只能分派1只帕鲁。"
   },
   "AncientRelicRecycler": {
     "localized_name": "古代文明遗物转换器",
@@ -39,6 +39,10 @@
     "localized_name": "古代文明诊疗所",
     "description": "复现了古代高级医疗技术的顶级医疗设施。 保护能力远远凌驾于普通的诊所之上。 只需为其分派熟练的制药帕鲁，即便据点的工作条件非常严苛，也能将卫生等级维持在最高水准。"
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "古代文明的对角栅栏",
+    "description": "建在地基或屋顶上，用于防止坠落的栅栏。 复现了古代文明的建筑样式。"
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "古代文明对角墙",
     "description": "建在三角地基上，用于防止入侵者的对角墙壁。 复现了古代文明的建筑样式。"
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "古代文明帕鲁床",
-    "description": "在治愈生命的古代胶囊里铺上柔软的衬布，是最高级的帕鲁床。 在各类帕鲁床中具有最高的SAN值恢复量，能够迅速缓解疲劳。 尺寸与大型帕鲁床相同，体型较大的帕鲁也能舒适地休息。"
+    "description": "在治愈生命的古代胶囊里铺上柔软的衬布，是最高级的帕鲁床。 在各类帕鲁床中具有最高的恢复量，同时也能恢复SAN值。 尺寸与大型帕鲁床相同，体型较大的帕鲁也能舒适地休息。"
   },
   "Ancient_Pillars": {
     "localized_name": "古代文明立柱",
@@ -187,6 +191,10 @@
     "localized_name": "木制长椅",
     "description": "装饰用的木制长椅。"
   },
+  "BlackCentaurStatue": {
+    "localized_name": "混沌骑士雕像",
+    "description": "装饰用的混沌骑士雕像。"
+  },
   "BlastFurnace": {
     "localized_name": "原始的炉子",
     "description": "可冶炼金属锭。 品质不佳，速度慢。 需要火系帕鲁点火。"
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "巨大熔炉",
     "description": "可用来冶炼六棱晶锭。 扩大了建筑面积让复数帕鲁可以同时进行冶炼。 需要火系帕鲁点火。"
+  },
+  "BlueprintDecoration": {
+    "localized_name": "设计图",
+    "description": "装饰用的设计图。"
   },
   "Bonsai": {
     "localized_name": "盆栽",
@@ -246,6 +258,14 @@
   "CandleStand": {
     "localized_name": "庄严烛台",
     "description": "燃烧着永炎同心会所信奉之火的庄严烛台。 此照明设施可设置在地板上。 需要火系帕鲁点火。"
+  },
+  "CannonDecoration": {
+    "localized_name": "大炮模型",
+    "description": "装饰用的大炮模型。 无法发射炮弹。"
+  },
+  "CartDecoration": {
+    "localized_name": "手拉车",
+    "description": "装饰用的手拉车。"
   },
   "Cauldron": {
     "localized_name": "魔女之釜",
@@ -345,7 +365,7 @@
   },
   "Crusher": {
     "localized_name": "粉碎机",
-    "description": "可以将石头或木材粉碎之后 转换成其他素材的设施。 需要有具备「浇水」适应性的帕鲁来使水车转动。"
+    "description": "可以将石头或木材粉碎后， 转换成其他材料的设施。 需要有具备「浇水」适应性的帕鲁来使水车转动。"
   },
   "CrystalPit": {
     "localized_name": "六棱晶矿采矿场",
@@ -423,6 +443,10 @@
     "localized_name": "观赏笼",
     "description": "放置抓来的帕鲁的观赏用笼子。 在里头的帕鲁无法战斗或进行作业， 但也不会肚子饿。"
   },
+  "EagleStatueReplica": {
+    "localized_name": "巨鹫之像模型",
+    "description": "装饰用的巨鹫之像模型。 无法使用快速传送。"
+  },
   "ElectricCooler": {
     "localized_name": "电气降温器",
     "description": "输送冷风，降低据点温度的装置。 使用电力，可大幅降低温度。 需要冰系帕鲁冷却。"
@@ -454,6 +478,10 @@
   "Expedition": {
     "localized_name": "帕鲁远征所",
     "description": "可以派遣帕鲁到地下城等地方远征的设施。 被派遣的帕鲁会在各地寻找物品或进行战斗， 并将资源带回据点。"
+  },
+  "ExpeditionAncient": {
+    "localized_name": "传送型帕鲁远征所",
+    "description": "可以派遣帕鲁到地下城等地远征的设施。 利用古代文明的传送装置， 成功实现了小型化，同时还能获得更多远征报酬。"
   },
   "Factory_Hard_01": {
     "localized_name": "优质作业台",
@@ -671,9 +699,101 @@
     "localized_name": "仿真黄叶树C",
     "description": "装饰用的黄叶树木模型。 拆除该建筑物无法获得材料。"
   },
+  "Furniture_PalEgg": {
+    "localized_name": "平凡帕鲁蛋模型",
+    "description": "装饰用的平凡帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "暗黑帕鲁蛋模型",
+    "description": "装饰用的暗黑帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "龙蛋模型",
+    "description": "装饰用的龙蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "粗糙帕鲁蛋模型",
+    "description": "装饰用的粗糙帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "电气帕鲁蛋模型",
+    "description": "装饰用的电气帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "发热帕鲁蛋模型",
+    "description": "装饰用的发热帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "结冰帕鲁蛋模型",
+    "description": "装饰用的结冰帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "新绿帕鲁蛋模型",
+    "description": "装饰用的新绿帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "潮湿帕鲁蛋模型",
+    "description": "装饰用的潮湿帕鲁蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "枯星龙蛋模型",
+    "description": "装饰用的枯星龙蛋模型。 无法从该建筑物中孵化出帕鲁。"
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "帕鲁球模型",
+    "description": "装饰用的帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "烈阳帕鲁球模型",
+    "description": "装饰用的烈阳帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "远古帕鲁球模型",
+    "description": "装饰用的远古帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "超限帕鲁球模型",
+    "description": "装饰用的超限帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "优质帕鲁球模型",
+    "description": "装饰用的优质帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "传奇帕鲁球模型",
+    "description": "装饰用的传奇帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "大师帕鲁球模型",
+    "description": "装饰用的大师帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "高级帕鲁球模型",
+    "description": "装饰用的高级帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "特级帕鲁球模型",
+    "description": "装饰用的特级帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "究极帕鲁球模型",
+    "description": "装饰用的究极帕鲁球模型。 该建筑物无法捕捉帕鲁。"
+  },
+  "GangTent": {
+    "localized_name": "盗猎团帐篷",
+    "description": "装饰用的盗猎团帐篷。"
+  },
   "GarbageBag_Iron": {
     "localized_name": "垃圾袋",
     "description": "装饰用的垃圾袋。"
+  },
+  "GasTankDecoration": {
+    "localized_name": "储气罐",
+    "description": "装饰用的储气罐。 即使受到攻击也不会爆炸。"
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "玻璃对角栅栏",
+    "description": "建在地基或屋顶上，用于防止坠落的栅栏。 以钢化玻璃制成，非常坚固。"
   },
   "Glass_DiagonalWall": {
     "localized_name": "玻璃对角墙",
@@ -759,6 +879,10 @@
     "localized_name": "足球球门",
     "description": "装饰用的足球球门。 将SheepBall踢进球门也无法得分。"
   },
+  "GoldBars": {
+    "localized_name": "假金块",
+    "description": "装饰用的金块。 赝品，所以没有实际价值。"
+  },
   "GuardianDogStatue": {
     "localized_name": "八云犬雕像",
     "description": "装饰用的八云犬雕像。"
@@ -797,11 +921,19 @@
   },
   "IceCrusher": {
     "localized_name": "冷冻粉碎机",
-    "description": "可粉碎金属矿石以转换成其他材料的设施。 虽然要使其工作需要电力供应，以及有「冷却」适应性的帕鲁，但是效率极佳。"
+    "description": "可以粉碎金属矿石并转换成其他材料的设施。 虽然其运作需要电力供应，以及具备「冷却」适应性的帕鲁，但是效率极佳。"
   },
   "IceHorseStatue": {
     "localized_name": "唤冬兽雕像",
     "description": "装饰用的唤冬兽雕像。"
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "唤夜兽雕像",
+    "description": "装饰用的唤夜兽雕像。"
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "金属对角栅栏",
+    "description": "建在地基或屋顶上，用于防止坠落的栅栏。 以金属制成，非常坚固。"
   },
   "Iron_DiagonalWall": {
     "localized_name": "金属对角墙",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "悬挂式长型藤蔓",
     "description": "装饰用的长型藤蔓。 可以安装在墙上。"
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "和风对角栅栏",
+    "description": "建在地基或屋顶上，用于防止坠落的栅栏。 可以建造出时尚的日式建筑。"
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "和风对角墙",
@@ -971,6 +1107,10 @@
     "localized_name": "和风墙壁",
     "description": "建在地基上，用于防止入侵者的墙壁。 可以建造出时尚的日式建筑。"
   },
+  "JapaneseUmbrella": {
+    "localized_name": "和伞",
+    "description": "装饰用的和伞。 可在建造和风的建筑时配合使用。"
+  },
   "JetDragonStatue": {
     "localized_name": "空涡龙雕像",
     "description": "装饰用的空涡龙雕像。"
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "挂轴",
     "description": "装饰用的挂轴。 可在建造和风的建筑时配合使用。"
+  },
+  "KingWhaleStatue": {
+    "localized_name": "奥沧鲸雕像",
+    "description": "装饰用的奥沧鲸雕像。"
   },
   "Koro": {
     "localized_name": "香炉",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "可乐自动贩卖机",
     "description": "装饰用的可乐自动贩卖机。 无法用来购买道具。"
+  },
+  "ManganesePit_2": {
+    "localized_name": "珊瑚采矿场",
+    "description": "生产珊瑚矿石的设施。 珊瑚矿石挖掘的工作需要大量体力，相当严苛。 把这些工作交给擅长挖掘的帕鲁吧。"
   },
   "ManualElectricGenerator": {
     "localized_name": "人力发电机",
@@ -1169,11 +1317,15 @@
   },
   "OilPump02": {
     "localized_name": "原油提炼机 高压型",
-    "description": "从地下深处开采抽取原油的装置。 即便在没有油田的地方也能生产原油，但仅能放置在下方没有建筑物的地表。 相比原油提炼机需要更庞大的电力供应。"
+    "description": "从地下深处开采抽取原油的装置。 即便在没有油田的地方也能生产原油，但仅能放置在下方不是建筑物的地表。 相比原油提炼机需要更庞大的电力供应。"
   },
   "OlympicCauldron": {
     "localized_name": "圣火台",
     "description": "如配置在据点， 可以提升「生火」的工作速度。 即使配置复数个，其效果也不会叠加。"
+  },
+  "OpenTent": {
+    "localized_name": "帐篷",
+    "description": "装饰用的帐篷。"
   },
   "OperatingTable": {
     "localized_name": "帕鲁手术台",
@@ -1193,7 +1345,7 @@
   },
   "PalFoodBox": {
     "localized_name": "饲料箱",
-    "description": "用于存放帕鲁饲料的箱子。 肚子饿了的帕鲁会来这裡吃饲料。 记得随时补充饲料，别让箱子空了。"
+    "description": "用于存放帕鲁饲料的箱子。 肚子饿了的帕鲁会来这里吃饲料。 记得随时补充饲料，别让箱子空了。"
   },
   "PalMedicineBox": {
     "localized_name": "药品柜",
@@ -1247,6 +1399,10 @@
     "localized_name": "自卫队队旗",
     "description": "装饰用的自卫队队旗。"
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "海皇鲸雕像",
+    "description": "装饰用的海皇鲸雕像。"
+  },
   "QuartzPit": {
     "localized_name": "纯水晶采矿场",
     "description": "生产纯水晶的设施。 挖掘纯水晶的工作需要大量体力，相当严苛。 把这些工作交给擅长挖掘的帕鲁吧。"
@@ -1257,7 +1413,7 @@
   },
   "RepairBench": {
     "localized_name": "修理台",
-    "description": "可以修理损坏道具的工作台。 修理需要消耗素材。"
+    "description": "可以修理损坏道具的工作台。 修理时需要消耗材料。"
   },
   "Rug01_Stone": {
     "localized_name": "古典式地毯",
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "研究室风格书桌",
     "description": "装饰用的研究室风格书桌。"
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "简约对角栅栏",
+    "description": "建在地基或屋顶上，用于防止坠落的栅栏。 可以建造出近未来风格的简约建筑。"
   },
   "SF_DiagonalWall": {
     "localized_name": "简约对角墙",
@@ -1358,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "简约墙壁",
     "description": "建在地基上，用于防止入侵者的墙壁。 可以建造出近未来风格的简约建筑。"
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "圣光骑士雕像",
+    "description": "装饰用的圣光骑士雕像。"
   },
   "SanityDecrease1": {
     "localized_name": "α波发生器",
@@ -1547,6 +1711,10 @@
     "localized_name": "采石场",
     "description": "用于生产石头的设施。 挖掘石头非常辛苦，需要体力。 交给擅长挖掘的帕鲁吧。"
   },
+  "Stone_DiagonalFence": {
+    "localized_name": "石制对角栅栏",
+    "description": "建在地基或屋顶上，用于防止坠落的栅栏。 以石头制成，还算坚固。"
+  },
   "Stone_DiagonalWall": {
     "localized_name": "石制对角墙",
     "description": "建在三角地基上，用于防止入侵者的对角墙壁。 以石头制成，还算坚固。"
@@ -1669,7 +1837,7 @@
   },
   "TableDresser01_Stone": {
     "localized_name": "古典式化妆台",
-    "description": "装饰用的古典式化妆台。"
+    "description": "用来检视自己外貌的化妆台。 可以改变角色的外观。"
   },
   "TableSide01_Iron": {
     "localized_name": "铁木边桌",
@@ -1722,6 +1890,10 @@
   "Torch": {
     "localized_name": "固定式火把",
     "description": "可在黑夜照亮据点的光源。 需要火系帕鲁点火。"
+  },
+  "ToriiDecoration": {
+    "localized_name": "鸟居",
+    "description": "装饰用的鸟居。 可在建造和风的建筑时配合使用。"
   },
   "Toro": {
     "localized_name": "石灯笼",
@@ -1827,6 +1999,14 @@
     "localized_name": "庄严壁挂火把",
     "description": "燃烧着永炎同心会所信奉之火的庄严壁挂火把。 此照明设施可设置在墙壁上。 需要火系帕鲁点火。"
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "武器展示架（平放式）",
+    "description": "用于展示武器的展示架。 可以设置在地板或桌面上。"
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "武器展示架（壁挂式）",
+    "description": "用于展示武器的展示架。 可以安装在墙壁上。"
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "武器制作台",
     "description": "生产武器及弹药的制作台。 作业场规模较小，无法制作高级武器。 需有能进行手工作业的帕鲁。"
@@ -1843,9 +2023,21 @@
     "localized_name": "高等文明武器工厂",
     "description": "用于生产武器及弹药的工厂。 引入了高性能机器，可以快速制作武器。 需有能进行手工作业的帕鲁。"
   },
+  "WellDecoration": {
+    "localized_name": "水井",
+    "description": "装饰用的水井。"
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "残响之祠模型",
+    "description": "装饰用的残响之祠模型。 触碰后也不会有任何反应。"
+  },
   "Wire_Fence": {
     "localized_name": "铁丝网围栏",
     "description": "装饰用的铁丝网围栏。"
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "木制对角栅栏",
+    "description": "建在地基或屋顶上，用于防止坠落的栅栏。 以木头制成，相当脆弱。"
   },
   "Wood_Fence": {
     "localized_name": "木制栅栏",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "木制路障",
     "description": "装饰用的木制路障。"
+  },
+  "WoodenBoat01": {
+    "localized_name": "木制小船",
+    "description": "装饰用的木制小船。 也可建造在水面上。"
   },
   "Wooden_DiagonalWall": {
     "localized_name": "木制对角墙",
@@ -1943,9 +2139,73 @@
     "localized_name": "β波发生器",
     "description": "发出β波让帕鲁活动更活跃的装置。 提升据点内帕鲁的工作速度。 即使配置复数个，其效果也不会叠加。"
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "废都大型路灯",
+    "description": "可以当作光源的废都大型路灯。 需要通电才可以使用。"
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "枯星龙雕像",
+    "description": "装饰用的枯星龙雕像。"
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "废都天花板吊灯",
+    "description": "可以当作光源的废都天花板吊灯。 需要通电才可以使用。 可设置在天花板上。"
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "废都路灯",
+    "description": "可以当作光源的废都路灯。 需要通电才可以使用。"
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "月亮领主雕像",
     "description": "【泰拉瑞亚联动】 散发着金色光芒的月亮领主雕像。 跨越绝望之战后的强者证明。"
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "英雄雕像",
+    "description": "【泰拉瑞亚联动】 身披神圣盔甲的英雄雕像。"
+  },
+  "YakushimaMushroom": {
+    "localized_name": "巨型蘑菇",
+    "description": "【泰拉瑞亚联动】 装饰用的巨大蘑菇。 拆除该建筑物无法获得材料。"
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "恶灵现世",
+    "description": "【泰拉瑞亚联动】 可挂在墙上展示的绘画作品。"
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "荒漠沙丘",
+    "description": "【泰拉瑞亚联动】 可挂在墙上展示的绘画作品。"
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "沙漠之镇",
+    "description": "【泰拉瑞亚联动】 可挂在墙上展示的绘画作品。"
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "地下馈赠",
+    "description": "【泰拉瑞亚联动】 可挂在墙上展示的绘画作品。"
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "初次邂逅",
+    "description": "【泰拉瑞亚联动】 可挂在墙上展示的绘画作品。"
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "快乐小树",
+    "description": "【泰拉瑞亚联动】 可挂在墙上展示的绘画作品。"
+  },
+  "YakushimaSunflower": {
+    "localized_name": "向日葵",
+    "description": "【泰拉瑞亚联动】 装饰用的向日葵。 拆除该建筑物无法获得材料。"
+  },
+  "YakushimaTree01": {
+    "localized_name": "泰拉瑞亚树木A模型",
+    "description": "【泰拉瑞亚联动】 装饰用的树木模型。 拆除该建筑物无法获得材料。"
+  },
+  "YakushimaTree02": {
+    "localized_name": "泰拉瑞亚树木B模型",
+    "description": "【泰拉瑞亚联动】 装饰用的树木模型。 拆除该建筑物无法获得材料。"
+  },
+  "YakushimaTree03": {
+    "localized_name": "泰拉瑞亚树木C模型",
+    "description": "【泰拉瑞亚联动】 装饰用的树木模型。 拆除该建筑物无法获得材料。"
   },
   "Zabuton": {
     "localized_name": "坐垫",

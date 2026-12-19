@@ -53,7 +53,11 @@
   },
   "EPalWazaID::CreepingBubble": {
     "localized_name": "Marcha de burbujas",
-    "description": "Habilidad exclusiva de Panthalus. Genera numerosas burbujas alrededor del enemigo, rodeándolo y atacando."
+    "description": "Habilidad exclusiva de Panthalus. Genera numerosas burbujas alrededor del enemigo, rodeándolo y atacando. Las burbujas se contraen hacia el centro y generan una explosión."
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "localized_name": "Hipermarcha de burbujas",
+    "description": "Habilidad exclusiva y potenciada de Panthalus. Genera numerosas burbujas alrededor del enemigo, rodeándolo y atacando. Las burbujas se contraen hacia el centro y generan una enorme explosión."
   },
   "EPalWazaID::CrossWind": {
     "localized_name": "Viento cruzado",
@@ -549,7 +553,7 @@
   },
   "EPalWazaID::Unique_CubeTurtle_CubePress": {
     "localized_name": "Prensa de piedra",
-    "description": "Habilidad exclusiva de Tetroise . Salta como si flotara y aplasta al enemigo con su enorme peso."
+    "description": "Habilidad exclusiva de Tetroise. Salta como si flotara y aplasta al enemigo con su enorme peso."
   },
   "EPalWazaID::Unique_CubeTurtle_Neutral_HolyPress": {
     "localized_name": "Prensa sagrada",
@@ -674,6 +678,10 @@
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
     "localized_name": "Paseo venenoso",
     "description": "Habilidad exclusiva de Dandilord. Se desliza mientras exhala niebla corrosiva. La niebla permanece durante cierto tiempo."
+  },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "localized_name": "Lanza protectora",
+    "description": "Ataca a los enemigos con una lanza. Una técnica de lanza que Lily perfeccionó por su cuenta para proteger a los Pals."
   },
   "EPalWazaID::Unique_Garm_Bite": {
     "localized_name": "Dentellada salvaje",
@@ -843,25 +851,49 @@
     "localized_name": "Hoja marina",
     "description": "Habilidad exclusiva de Panthalus. Lanza afiladas cuchillas de agua para atacar."
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "localized_name": "Hiperhoja marina",
+    "description": "Habilidad exclusiva y potenciada de Panthalus. Lanza 3 veces afiladas cuchillas de agua para atacar."
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "localized_name": "Tornado acuático",
     "description": "Habilidad exclusiva de Panthalus. Vuela hacia el cielo y genera múltiples tornados gigantes. Los tornados persiguen lentamente a los enemigos."
   },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "localized_name": "Hipertornado acuático",
+    "description": "Habilidad exclusiva y potenciada de Panthalus. Vuela hacia el cielo y genera múltiples tornados gigantes. Los tornados persiguen lentamente a los enemigos."
+  },
   "EPalWazaID::Unique_KingWhale_Breaching": {
-    "localized_name": "Brecha terrestre",
-    "description": "Habilidad exclusiva de Panthalus. Se sumerge bajo el agua y, tras unos instantes, emerge con gran fuerza. El impulso al salir genera ondas expansivas a su alrededor."
+    "localized_name": "Gran emersión",
+    "description": "Habilidad exclusiva de Panthalus. Se sumerge bajo el agua y, tras un breve momento, emerge con fuerza. El impulso al salir genera ondas que se expanden a su alrededor."
+  },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "localized_name": "Hipergran emersión",
+    "description": "Habilidad exclusiva y potenciada de Panthalus. Se sumerge bajo el agua y, tras unos instantes, emerge con gran fuerza. El impulso al salir genera ondas expansivas a su alrededor."
   },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "localized_name": "Lluvia de burbujas",
     "description": "Habilidad exclusiva de Panthalus. Dispara gran cantidad de burbujas teledirigidas. Las burbujas permanecen en el lugar tras impactar. Al tocarlas o tras unos segundos, estallan e infligen daño."
   },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "localized_name": "Hiperlluvia de burbujas",
+    "description": "Habilidad exclusiva y potenciada de Panthalus. Dispara gran cantidad de burbujas teledirigidas. Las burbujas permanecen en el lugar tras impactar. Al tocarlas o tras unos segundos, estallan e infligen daño."
+  },
   "EPalWazaID::Unique_KingWhale_Maelstrom": {
     "localized_name": "Maelstrom",
     "description": "Habilidad exclusiva de Panthalus. Genera un remolino alrededor del enemigo. El remolino atrae al enemigo mientras se contrae hacia el centro, y finalmente explota levantando una columna de agua."
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "localized_name": "Hipermaelstrom",
+    "description": "Habilidad exclusiva y potenciada de Panthalus. Genera un remolino alrededor del enemigo. El remolino atrae al enemigo mientras se contrae hacia el centro, y finalmente explota levantando una columna de agua."
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "localized_name": "Carga de marea",
     "description": "Habilidad exclusiva de Panthalus. Embiste con todo el cuerpo contra el enemigo, generando olas."
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "localized_name": "Hipercarga de marea",
+    "description": "Habilidad exclusiva y potenciada de Panthalus. Embiste con todo el cuerpo contra el enemigo, generando olas."
   },
   "EPalWazaID::Unique_Kirin_Ice_IceTackle": {
     "localized_name": "Golpe helado veloz",
@@ -1013,11 +1045,11 @@
   },
   "EPalWazaID::Unique_RockBeast_Ice_IceHorn": {
     "localized_name": "Explosión de hielo",
-    "description": "Habilidad exclusiva de Kuprok Cryst. Remueve el suelo con los cuernos y lanza masas de nieve."
+    "description": "Habilidad exclusiva de Pierdon Cryst. Remueve el suelo con los cuernos y lanza masas de nieve."
   },
   "EPalWazaID::Unique_RockBeast_RockHorn": {
     "localized_name": "Explosión de cuerno",
-    "description": "Habilidad exclusiva de Kuprok. Remueve el suelo con los cuernos y lanza proyectiles rocosos."
+    "description": "Habilidad exclusiva de Pierdon. Remueve el suelo con los cuernos y lanza proyectiles rocosos."
   },
   "EPalWazaID::Unique_Ronin_Iai": {
     "localized_name": "Esgrima Iaido",
@@ -1038,6 +1070,10 @@
   "EPalWazaID::Unique_SakuraSaurus_Water_SplashTackle": {
     "localized_name": "Placaje Acuático",
     "description": "Habilidad exclusiva de Broncherry Aqua. Se posiciona de lado y embiste con una poderosa carga, levantando una gran salpicadura de agua y lanzando al enemigo."
+  },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Danza de la Flor Lunar",
+    "description": "Ataca a los enemigos con una katana. Su manejo de la espada, semejante a una danza, es como pétalos de cerezo bailando al viento."
   },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "localized_name": "Dentellada salvaje (tierra)",
@@ -1090,6 +1126,10 @@
   "EPalWazaID::Unique_SoldierBee_NeedleLance": {
     "localized_name": "Aguijón lacerante",
     "description": "Habilidad exclusiva de Beegarde. Se lanza a toda velocidad hacia el enemigo, rematándolo con una estocada de su lanza."
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "localized_name": "Puño del Dragón Azul",
+    "description": "Ataca a los enemigos con los puños. Los golpes que lanza con movimientos fluidos son capaces de destrozar hasta la roca."
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "localized_name": "Gatillo fácil",
@@ -1155,6 +1195,10 @@
     "localized_name": "Serpiente marina",
     "description": "Habilidad exclusiva de Jormuntide. Lanza un grito y se lanza hacia el enemigo mientras su cuerpo está envuelto en agua."
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "localized_name": "Martillo rompehielos",
+    "description": "Ataca a los enemigos con un gran martillo. Con un golpe devastador, aplasta sin piedad a cualquiera que se le oponga."
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "localized_name": "Explosión de escarcha",
     "description": "Habilidad exclusiva de Reptyro Cryst. Golpea el suelo con las patas delanteras para levantar una nevisca hacia la posición del enemigo y desencadena una precipitación de bolas de nieve."
@@ -1219,6 +1263,26 @@
     "localized_name": "Rajasuelos",
     "description": "Habilidad exclusiva de Knocklem. Da un enorme giro para lanzar el anillo que hay sobre su lomo y este vuela en círculos."
   },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "localized_name": "Eclipse",
+    "description": "Habilidad exclusiva de Astralym. Solo puede activarse mientras esté potenciado por la habilidad de compañero. Dispara un rayo de potencia extrema desde un aro giratorio. El aro gira 360° mientras mantiene el rayo activo, destruyendo todo a su paso. Puedes ajustar el ángulo vertical del rayo moviendo la cámara hacia arriba o abajo."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "localized_name": "Pulsar eléctrico",
+    "description": "Habilidad exclusiva de Astralym. Solo puede activarse mientras esté potenciado por la habilidad de compañero. Lanza un aro que gira a gran velocidad y corta a los enemigos. Repite el ataque tres veces."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "localized_name": "Hiperllamarada",
+    "description": "Habilidad exclusiva de Astralym. Se inclina hacia delante y acumula energía, para luego disparar un cañón de energía de gran potencia."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "localized_name": "Lluvia en cascada",
+    "description": "Habilidad exclusiva de Astralym. Dispara varios proyectiles de luz hacia el cielo para que lluevan sobre los enemigos. Mientras esté potenciado por la habilidad de compañero, aumenta la cantidad de proyectiles de luz disparados."
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "localized_name": "Arrasador terrestre",
+    "description": "Habilidad exclusiva de Astralym. Dispara hacia delante varios proyectiles de luz que persiguen a los enemigos. Mientras esté potenciado por la habilidad de compañero, aumenta la cantidad de proyectiles de luz disparados."
+  },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "localized_name": "Embestida ocular",
     "description": "Habilidad exclusiva de Ojo demoníaco. Embiste contra el enemigo. Rebota si impacta con el suelo o una pared."
@@ -1268,7 +1332,7 @@
     "description": "Habilidad exclusiva de Ojo de Cthulhu. Invoca 4 esbirros que se lanzan contra los enemigos y causan daño al impactar. Desaparecen al ser atacados o tras cierto tiempo."
   },
   "EPalWazaID::Unique_Yeti_Grass_GrassBall": {
-    "localized_name": "Bola de cristal",
+    "localized_name": "Perforación de hierba",
     "description": "Habilidad exclusiva de Wumpo Botan. Hace rodar una bola de hierba mientras avanza, y la lanza cuando ha crecido lo suficiente, provocando una explosión."
   },
   "EPalWazaID::Unique_Yeti_SnowBall": {

@@ -13,11 +13,11 @@
   },
   "AncientElectricGenerator": {
     "localized_name": "고대 문명 발전기",
-    "description": "소실된 고대 기술을 복원해 만든 초고효율 발전기. 막대한 전력을 생산할 수 있으나 가동 중에 과열을 일으킬 위험성이 있다. 운용하려면 높은 등급의 발전 적성을 가진 팰과 관개 적성을 가진 팰이 필요하다."
+    "description": "소실된 고대 기술을 복원해 만든 초고효율 발전기. 막대한 전력을 생산할 수 있으나 가동 중에 과열을 일으킬 위험성이 있다. 운용하려면 높은 등급의 발전 적성을 가진 팰과 물 주기 적성을 가진 팰이 필요하다."
   },
   "AncientFarmBlock": {
     "localized_name": "고대 문명 재배기",
-    "description": "세계수의 힘을 이용해 팰파고스섬 내 여러 식물을 재배하는 고대 문명 재배기. 열매 농원보다 적은 면적을 차지하며 실내 재배도 가능하지만, 재배 방법은 기존 시설과 다르지 않다. 가동하려면 높은 등급의 파종, 관개, 채집 적성을 가진 팰이 필요하다."
+    "description": "세계수의 힘을 이용해 팰파고스섬 내 여러 식물을 재배하는 고대 문명 재배기. 열매 농원보다 적은 면적을 차지하며 실내 재배도 가능하지만, 재배 방법은 기존 시설과 다르지 않다. 가동하려면 높은 등급의 씨뿌리기, 물 주기, 채집 적성을 가진 팰이 필요하다."
   },
   "AncientMultiProduct": {
     "localized_name": "고대 문명 물질 생성기",
@@ -39,6 +39,10 @@
     "localized_name": "고대 문명 진료소",
     "description": "고대의 첨단 의료 시설을 현대에 재현한 의료 시설의 최고봉. 일반적인 진료소와는 비교도 안 될 만큼 높은 보호 능력을 보유하고 있다. 숙련된 제약 적성 팰을 배치하면 가혹한 노동이 부과된 거점이라 해도 위생 레벨을 최고로 유지할 수 있도록 해 준다."
   },
+  "Ancient_DiagonalFence": {
+    "localized_name": "고대 문명 대각 울타리",
+    "description": "토대나 지붕 위에 짓는 낙하 방지용 울타리. 고대 문명의 건축 양식을 재현했다."
+  },
   "Ancient_DiagonalWall": {
     "localized_name": "고대 문명 대각 벽",
     "description": "삼각 토대 위에 지어 침입자를 막는 대각 벽. 고대 문명의 건축 양식을 재현했다."
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "고대 문명 팰 침대",
-    "description": "생명을 치유하는 고대 포드에 부드러운 천을 깐 최고급 팰 침대. 여러 팰 침대 중에서도 특히 높은 SAN 수치 회복량을 자랑하여, 팰의 피로를 아주 빠르게 풀어 준다. 대형 팰 침대와 같은 사이즈이므로 대형 팰도 쾌적히 쉴 수 있다."
+    "description": "생명을 치유하는 고대 포드에 부드러운 천을 깐 최고급 팰 침대. 모든 팰 침대 중에서도 최고 수준의 회복량을 자랑하며, SAN 수치도 회복시킨다. 대형 팰 침대와 같은 사이즈이므로 대형 팰도 쾌적히 쉴 수 있다."
   },
   "Ancient_Pillars": {
     "localized_name": "고대 문명 기둥",
@@ -187,6 +191,10 @@
     "localized_name": "나무 벤치",
     "description": "장식용 나무 벤치."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "켄타나이트 상",
+    "description": "장식용 켄타나이트 상."
+  },
   "BlastFurnace": {
     "localized_name": "원시적인 화로",
     "description": "금속 주괴을(를) 제련할 수 있다. 품질이 썩 좋지 않고 속도가 느리다. 화염 팰이 불을 붙여줘야 한다."
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "거대한 화로",
     "description": "헥소라이트을(를) 제련할 수 있다. 거대화를 거쳐 여러 팰이 힘을 합쳐 제련할 수 있게 되었다. 화염 팰이 불을 붙여줘야 한다."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "설계도",
+    "description": "장식용 설계도."
   },
   "Bonsai": {
     "localized_name": "분재",
@@ -245,7 +257,15 @@
   },
   "CandleStand": {
     "localized_name": "장엄한 촛대",
-    "description": "영원한 불꽃의 동지가 숭배하는 불이 붙은 장엄한 촛대. 벽에 설치하여 주변의 어둠을 밝힌다. 화염 팰이 불을 붙여줘야 한다."
+    "description": "영원한 불꽃의 동지가 숭배하는 불이 붙은 장엄한 촛대. 바닥에 설치하여 주변의 어둠을 밝힌다. 화염 팰이 불을 붙여줘야 한다."
+  },
+  "CannonDecoration": {
+    "localized_name": "모형 대포",
+    "description": "장식용 모형 대포. 포탄은 발사되지 않는다."
+  },
+  "CartDecoration": {
+    "localized_name": "수레",
+    "description": "장식용 수레."
   },
   "Cauldron": {
     "localized_name": "마녀의 냄비",
@@ -345,7 +365,7 @@
   },
   "Crusher": {
     "localized_name": "파쇄기",
-    "description": "돌 혹은 목재을(를) 분쇄하여 다른 소재로 변환할 수 있는 시설. 물레방아를 돌리는 |관개| 적성의 팰이 필요하다."
+    "description": "돌 혹은 목재을(를) 분쇄하여 다른 소재로 변환할 수 있는 시설. 물레방아를 돌리는 |물 주기| 적성의 팰이 필요하다."
   },
   "CrystalPit": {
     "localized_name": "헥소 석영 채굴장",
@@ -388,7 +408,7 @@
     "description": "팰을 배치해 전투에 대비하는 방어 시설. |수작업| 적성을 가진 팰을 배치하면 미사일 발사기를 사용해 거점을 수호한다."
   },
   "DefenseWait": {
-    "localized_name": "토양",
+    "localized_name": "모래주머니",
     "description": "적에게서 거점을 방어할 때 쓰는 방어 시설. 팰을 배치하면 다른 작업 대신 망을 보며 전투를 준비한다."
   },
   "DefenseWall": {
@@ -412,7 +432,7 @@
     "description": "장식용 앤티크 책상."
   },
   "DimensionPalStorage": {
-    "localized_name": "팰 복원 스토리지",
+    "localized_name": "팰 차원 스토리지",
     "description": "포획한 팰을 대량으로 보관하는 시설. 길드 멤버라면 누구든 팰을 넣거나 꺼낼 수 있다. 개인 설정을 통해 개인용 팰 보관고로 사용하는 것도 가능하다."
   },
   "DismantlingConveyor": {
@@ -422,6 +442,10 @@
   "DisplayCharacter": {
     "localized_name": "감상용 케이지",
     "description": "포획한 팰을 감상하는 박스. 안에 든 팰은 전투도 작업도 불가능하지만 대신 배가 고플 일도 없다."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "모형 참수리 상",
+    "description": "장식용 모형 참수리 상. 빠른 이동은 사용할 수 없다."
   },
   "ElectricCooler": {
     "localized_name": "전기 냉방기",
@@ -455,6 +479,10 @@
     "localized_name": "팰 원정소",
     "description": "팰을 던전 등의 장소로 원정을 보낼 수 있는 시설. 파견된 팰은 각지에서 아이템 수집과 전투를 수행한 후 거점으로 자원을 가지고 돌아온다."
   },
+  "ExpeditionAncient": {
+    "localized_name": "전송형 팰 원정소",
+    "description": "팰을 던전 등의 장소로 원정을 보낼 수 있는 시설. 고대 문명의 워프 장치를 활용하여 소형화에 성공했으며, 보상 획득량도 증가했다."
+  },
   "Factory_Hard_01": {
     "localized_name": "상급 작업대",
     "description": "아이템 및 방어구를 제작하는 데 필요한 상급 작업대. 아직 작업장이 협소해 빠른 제작은 불가능하다. 수작업이 가능한 팰이 필요하다."
@@ -477,31 +505,31 @@
   },
   "FarmBlockV2_Berries": {
     "localized_name": "열매 농원",
-    "description": "빨간 열매을(를) 기를 수 있는 농원. 금방 수확할 수 있지만 먹어도 그다지 배가 차지 않는다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "빨간 열매을(를) 기를 수 있는 농원. 금방 수확할 수 있지만 먹어도 그다지 배가 차지 않는다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "FarmBlockV2_Carrot": {
     "localized_name": "당근 농원",
-    "description": "당근을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "당근을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "FarmBlockV2_Lettuce": {
     "localized_name": "양상추 농원",
-    "description": "양상추을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "양상추을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "FarmBlockV2_Onion": {
     "localized_name": "양파 농원",
-    "description": "양파을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "양파을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "FarmBlockV2_Potato": {
     "localized_name": "감자 농원",
-    "description": "감자을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "감자을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "FarmBlockV2_tomato": {
     "localized_name": "토마토 농원",
-    "description": "토마토을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "토마토을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "FarmBlockV2_wheet": {
     "localized_name": "밀 농원",
-    "description": "밀을(를) 기를 수 있는 농원. 수확까지 걸리는 시간은 평균. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "밀을(를) 기를 수 있는 농원. 수확까지 걸리는 시간은 평균. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "Farm_SkillFruits": {
     "localized_name": "기술 열매 농원",
@@ -509,7 +537,7 @@
   },
   "FastTravelPoint": {
     "localized_name": "참수리 상",
-    "description": "꼬꼬닭을(를) 흉내 낸 비석. 세우면 첫 여행을 떠날 수 있다."
+    "description": "꼬꼬닭을(를) 흉내 낸 비석. 설치하면 빠른 이동을 사용할 수 있다."
   },
   "FireCult_Banner": {
     "localized_name": "영원한 불꽃의 동지 휘장",
@@ -521,7 +549,7 @@
   },
   "FireStand": {
     "localized_name": "의식용 촛대",
-    "description": "영원한 불꽃의 동지가 숭배하는 불이 붙은 의식용 촛대. 벽에 설치하여 주변의 어둠을 밝힌다. 화염 팰이 불을 붙여줘야 한다."
+    "description": "영원한 불꽃의 동지가 숭배하는 불이 붙은 의식용 촛대. 바닥에 설치하여 주변의 어둠을 밝힌다. 화염 팰이 불을 붙여줘야 한다."
   },
   "FishingPond1": {
     "localized_name": "낚시터",
@@ -533,7 +561,7 @@
   },
   "FlourMill": {
     "localized_name": "제분기",
-    "description": "밀을(를) 빻아 밀가루을(를) 생산할 수 있는 시설. 물레방아를 돌리는 |관개| 적성의 팰이 필요하다."
+    "description": "밀을(를) 빻아 밀가루을(를) 생산할 수 있는 시설. 물레방아를 돌리는 |물 주기| 적성의 팰이 필요하다."
   },
   "FlowerBed": {
     "localized_name": "화단",
@@ -541,7 +569,7 @@
   },
   "Fountain": {
     "localized_name": "분수",
-    "description": "거점에 배치하면 관개 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
+    "description": "거점에 배치하면 물 주기 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
   },
   "Fudukue": {
     "localized_name": "독서대",
@@ -671,9 +699,101 @@
     "localized_name": "모형 노란 단풍나무 C",
     "description": "장식용 모형 노란 단풍나무. 이 건축물은 공격해도 소재를 얻을 수 없다."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "모형 평범한 알",
+    "description": "장식용 모형 평범한 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "모형 암흑의 알",
+    "description": "장식용 모형 암흑의 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "모형 용의 알",
+    "description": "장식용 모형 용의 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "모형 거친 느낌의 알",
+    "description": "장식용 모형 거친 느낌의 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "모형 찌릿찌릿한 알",
+    "description": "장식용 모형 찌릿찌릿한 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "모형 열기 나는 알",
+    "description": "장식용 모형 열기 나는 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "모형 얼어붙은 알",
+    "description": "장식용 모형 얼어붙은 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "모형 신록의 알",
+    "description": "장식용 모형 신록의 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "모형 축축한 알",
+    "description": "장식용 모형 축축한 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "모형 제로버스의 알",
+    "description": "장식용 모형 제로버스의 알. 이 건축물에서 팰이 부화하진 않는다."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "모형 팰 스피어",
+    "description": "장식용 모형 팰 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "모형 솔 스피어",
+    "description": "장식용 모형 솔 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "모형 고대 스피어",
+    "description": "장식용 모형 고대 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "모형 인피니티 스피어",
+    "description": "장식용 모형 인피니티 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "모형 기가 스피어",
+    "description": "장식용 모형 기가 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "모형 전설 스피어",
+    "description": "장식용 모형 전설 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "모형 울트라 스피어",
+    "description": "장식용 모형 울트라 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "모형 메가 스피어",
+    "description": "장식용 모형 메가 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "모형 테라 스피어",
+    "description": "장식용 모형 테라 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "모형 얼티밋 스피어",
+    "description": "장식용 모형 얼티밋 스피어. 이 건축물로는 팰을 포획할 수 없다."
+  },
+  "GangTent": {
+    "localized_name": "밀렵단 텐트",
+    "description": "장식용 밀렵단 텐트."
+  },
   "GarbageBag_Iron": {
     "localized_name": "쓰레기봉투",
     "description": "장식용 쓰레기봉투."
+  },
+  "GasTankDecoration": {
+    "localized_name": "가스 탱크",
+    "description": "장식용 가스 탱크. 공격을 맞혀도 폭발하진 않는다."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "유리 대각 울타리",
+    "description": "토대나 지붕 위에 짓는 낙하 방지용 울타리. 견고한 유리로 만들어서 튼튼하다."
   },
   "Glass_DiagonalWall": {
     "localized_name": "유리 대각 벽",
@@ -725,7 +845,7 @@
   },
   "Glass_WallGate": {
     "localized_name": "유리 팰 전용 출입구",
-    "description": "토대 위에 짓는 팰 전용 출입구. 돌로 만들어서 나름대로 튼튼하다."
+    "description": "토대 위에 짓는 팰 전용 출입구. 견고한 유리로 만들어서 매우 튼튼하다."
   },
   "Glass_WindowWall": {
     "localized_name": "창문 딸린 유리 벽",
@@ -758,6 +878,10 @@
   "GoalSoccer_Iron": {
     "localized_name": "축구 골대",
     "description": "장식용 축구 골대. SheepBall을(를) 넣어도 점수는 얻지 못한다."
+  },
+  "GoldBars": {
+    "localized_name": "가짜 금괴",
+    "description": "장식용 금괴. 가짜이므로 금전적 가치는 없다."
   },
   "GuardianDogStatue": {
     "localized_name": "둥실해치 상",
@@ -803,6 +927,14 @@
     "localized_name": "빙천마 상",
     "description": "장식용 빙천마 상."
   },
+  "IceHorse_DarkStatue": {
+    "localized_name": "흑천마 상",
+    "description": "장식용 흑천마 상."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "금속 대각 울타리",
+    "description": "토대나 지붕 위에 짓는 낙하 방지용 울타리. 금속으로 만들어서 매우 튼튼하다."
+  },
   "Iron_DiagonalWall": {
     "localized_name": "금속 대각 벽",
     "description": "삼각 토대 위에 지어 침입자를 막는 대각 벽. 금속으로 만들어서 매우 튼튼하다."
@@ -841,7 +973,7 @@
   },
   "Iron_WallGate": {
     "localized_name": "금속 팰 전용 출입구",
-    "description": "토대 위에 짓는 팰 전용 출입구. 돌로 만들어서 나름대로 튼튼하다."
+    "description": "토대 위에 짓는 팰 전용 출입구. 금속으로 만들어서 매우 튼튼하다."
   },
   "Irori": {
     "localized_name": "이로리",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "벽걸이 가로형 담쟁이덩굴",
     "description": "장식용 가로형 담쟁이덩굴. 벽에 설치할 수 있다."
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "일본식 대각 울타리",
+    "description": "토대나 지붕 위에 짓는 낙하 방지용 울타리. 세련된 일본식 건축물을 지을 때 활용하자."
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "일본식 대각 벽",
@@ -971,6 +1107,10 @@
     "localized_name": "일본식 벽",
     "description": "토대 위에 지어 침입자를 막는 벽. 세련된 일본식 건축물을 지을 때 활용하자."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "일본식 우산",
+    "description": "장식용 일본식 우산. 일본식 거점을 만들 때 사용하자."
+  },
   "JetDragonStatue": {
     "localized_name": "제트래곤 상",
     "description": "장식용 제트래곤 상."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "족자",
     "description": "장식용 족자. 일본식 거점을 만들 때 사용하자."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "그랜웰 상",
+    "description": "장식용 그랜웰 상."
   },
   "Koro": {
     "localized_name": "향로",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "콜라 자판기",
     "description": "장식용 콜라 자판기. 아이템은 구입할 수 없다."
+  },
+  "ManganesePit_2": {
+    "localized_name": "코랄리움 채굴장",
+    "description": "코랄리움 광석을(를) 생산하는 시설. 코랄리움 광석을(를) 파내는 작업은 고되므로 체력이 필요하다. 채굴에 자신 있는 팰에게 맡기자."
   },
   "ManualElectricGenerator": {
     "localized_name": "인력 발전기",
@@ -1175,6 +1323,10 @@
     "localized_name": "성화대",
     "description": "거점에 배치하면 불 피우기 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
   },
+  "OpenTent": {
+    "localized_name": "텐트",
+    "description": "장식용 텐트."
+  },
   "OperatingTable": {
     "localized_name": "팰 수술대",
     "description": "팰에게 수술을 시행하여 팰의 성별이나 패시브 스킬을 변경할 수 있는 시설."
@@ -1247,6 +1399,10 @@
     "localized_name": "자경단 깃발",
     "description": "장식용 자경단 깃발."
   },
+  "PoseidonOrcaStatue": {
+    "localized_name": "넵티오스 상",
+    "description": "장식용 넵티오스 상."
+  },
   "QuartzPit": {
     "localized_name": "순수한 석영 채굴장",
     "description": "순수한 석영을(를) 생산하는 시설. 순수한 석영을(를) 파내는 작업은 고되므로 체력이 필요하다. 채굴에 자신 있는 팰에게 맡기자."
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "연구실 책상",
     "description": "장식용 연구실 책상."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "미래식 대각 울타리",
+    "description": "토대나 지붕 위에 짓는 낙하 방지용 울타리. 클린한 느낌의 근미래적 건축물을 지을 때 활용하자."
   },
   "SF_DiagonalWall": {
     "localized_name": "미래식 대각 벽",
@@ -1358,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "미래식 벽",
     "description": "토대 위에 지어 침입자를 막는 벽. 클린한 느낌의 근미래적 건축물을 지을 때 활용하자."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "팔라디우스 상",
+    "description": "장식용 팔라디우스 상."
   },
   "SanityDecrease1": {
     "localized_name": "α파 발생 장치",
@@ -1465,7 +1629,7 @@
   },
   "Silo": {
     "localized_name": "사일로",
-    "description": "거점에 배치하면 파종 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
+    "description": "거점에 배치하면 씨뿌리기 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
   },
   "SkinChange": {
     "localized_name": "팰 치장용 장치",
@@ -1546,6 +1710,10 @@
   "StonePit": {
     "localized_name": "채석장",
     "description": "돌을(를) 생산하는 시설. 돌을(를) 파내는 작업은 고되므로 체력이 필요하다. 채굴에 자신 있는 팰에게 맡기자."
+  },
+  "Stone_DiagonalFence": {
+    "localized_name": "돌 대각 울타리",
+    "description": "토대나 지붕 위에 짓는 낙하 방지용 울타리. 돌로 만들어서 나름대로 튼튼하다."
   },
   "Stone_DiagonalWall": {
     "localized_name": "돌 대각 벽",
@@ -1723,6 +1891,10 @@
     "localized_name": "설치형 횃불",
     "description": "어두운 밤에도 거점을 밝혀주는 광원. 화염 팰이 불을 붙여줘야 한다."
   },
+  "ToriiDecoration": {
+    "localized_name": "토리이",
+    "description": "장식용 토리이. 일본식 거점을 만들 때 사용하자."
+  },
   "Toro": {
     "localized_name": "석등롱",
     "description": "장식용 석등롱. 일본식 거점을 만들 때 사용하자."
@@ -1827,6 +1999,14 @@
     "localized_name": "장엄한 벽걸이 횃불",
     "description": "영원한 불꽃의 동지가 숭배하는 불이 붙은 장엄한 횃불. 벽에 설치하여 주변의 어둠을 밝힌다. 화염 팰이 불을 붙여줘야 한다."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "무기 전시 홀더 (수평)",
+    "description": "무기를 장식하기 위한 홀더. 바닥이나 테이블 위에 설치할 수 있다."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "무기 전시 홀더 (벽걸이)",
+    "description": "무기를 장식하기 위한 홀더. 벽에 설치할 수 있다."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "무기 제작대",
     "description": "무기나 탄약을 생산하는 작업대. 아직 작업장이 협소해 상위 무기 제작은 힘들다. 수작업이 가능한 팰이 필요하다."
@@ -1843,9 +2023,21 @@
     "localized_name": "고도 문명 무기 공장",
     "description": "무기나 탄약을 생산하는 공장. 고성능 기계를 도입하여 고속 제작이 가능해졌다. 수작업이 가능한 팰이 필요하다."
   },
+  "WellDecoration": {
+    "localized_name": "우물",
+    "description": "장식용 우물."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "모형 잔향의 사당",
+    "description": "장식용 모형 잔향의 사당 만져도 아무 일도 일어나지 않는다."
+  },
   "Wire_Fence": {
     "localized_name": "와이어 울타리",
     "description": "장식용 와이어 울타리."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "나무 대각 울타리",
+    "description": "토대나 지붕 위에 짓는 낙하 방지용 울타리. 나무로 만들어서 약하다."
   },
   "Wood_Fence": {
     "localized_name": "나무 울타리",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "나무 바리케이드",
     "description": "장식용 나무 바리케이드."
+  },
+  "WoodenBoat01": {
+    "localized_name": "나무 쪽배",
+    "description": "장식용 나무 쪽배. 물 위에도 건축할 수 있다."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "나무 대각 벽",
@@ -1943,9 +2139,73 @@
     "localized_name": "β파 발생 장치",
     "description": "β파를 발생시켜 팰의 활동을 활성화하는 장치. 거점 내 팰의 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "폐허 도시 대형 가로등",
+    "description": "광원이 되는 폐허 도시 대형 가로등. 불을 켜려면 전기가 필요하다."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "제로버스 상",
+    "description": "장식용 제로버스 상."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "폐허 도시 천장 램프",
+    "description": "광원이 되는 폐허 도시 천장 램프. 불을 켜려면 전기가 필요하다. 천장에 설치할 수 있다."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "폐허 도시 가로등",
+    "description": "광원이 되는 폐허 도시 가로등. 불을 켜려면 전기가 필요하다."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "달의 군주 석상",
     "description": "[테라리아 컬래버] 황금빛으로 번쩍이는 달의 군주 상. 절망적인 전투를 극복한 강자의 증표."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "영웅 상",
+    "description": "[테라리아 컬래버] 신성한 갑옷을 입은 영웅을 본뜬 상."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "거대 버섯",
+    "description": "[테라리아 컬래버] 장식용 거대 버섯. 이 건축물은 공격해도 소재를 얻을 수 없다."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "|사악한 존재|",
+    "description": "[테라리아 컬래버] 벽에 걸 수 있는 그림."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "|갈증의 모래 언덕|",
+    "description": "[테라리아 컬래버] 벽에 걸 수 있는 그림."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "|사막 마을|",
+    "description": "[테라리아 컬래버] 벽에 걸 수 있는 그림."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "|지하의 보상|",
+    "description": "[테라리아 컬래버] 벽에 걸 수 있는 그림."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "|첫 조우|",
+    "description": "[테라리아 컬래버] 벽에 걸 수 있는 그림."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "|행복한 아기 나무|",
+    "description": "[테라리아 컬래버] 벽에 걸 수 있는 그림."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "해바라기",
+    "description": "[테라리아 컬래버] 장식용 해바라기. 이 건축물은 공격해도 소재를 얻을 수 없다."
+  },
+  "YakushimaTree01": {
+    "localized_name": "모형 테라리아 나무 A",
+    "description": "[테라리아 컬래버] 장식용 모형 나무. 이 건축물은 공격해도 소재를 얻을 수 없다."
+  },
+  "YakushimaTree02": {
+    "localized_name": "모형 테라리아 나무 B",
+    "description": "[테라리아 컬래버] 장식용 모형 나무. 이 건축물은 공격해도 소재를 얻을 수 없다."
+  },
+  "YakushimaTree03": {
+    "localized_name": "모형 테라리아 나무 C",
+    "description": "[테라리아 컬래버] 장식용 모형 나무. 이 건축물은 공격해도 소재를 얻을 수 없다."
   },
   "Zabuton": {
     "localized_name": "방석",

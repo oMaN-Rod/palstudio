@@ -3,9 +3,137 @@
     "localized_name": "Altar Pemanggilan",
     "description": "Dengan mempersembahkan tablet batu dengan gambar Pal, kamu dapat memanggil Pal yang kuat ke markas. Persiapan yang matang menentukan hidup dan mati dalam pertarungan."
   },
+  "AncientBlastFurnace": {
+    "localized_name": "Tungku Kuno",
+    "description": "Tungku khusus yang menggunakan teknologi peradaban kuno yang dapat melebur jenis batangan logam apa pun. Peleburan dilakukan dengan melelehkan material menggunakan panas api, kemudian langsung didinginkan dan dipadatkan dengan kekuatan es. Untuk mengoperasikannya, diperlukan Pal dengan kemampuan menyalakan api dan pendinginan."
+  },
+  "AncientCookingStove": {
+    "localized_name": "Dapur Kuno",
+    "description": "Dapur peradaban kuno yang dapat membuat berbagai masakan, dari resep yang sudah ada hingga resep yang belum diketahui. Dengan menyimpan panas dari api dan sentuhan akhir dengan tangan, segala jenis hidangan dapat dibuat. Untuk mengoperasikannya, dibutuhkan Pal dengan kemampuan menyalakan api dan kerja manual yang tinggi."
+  },
+  "AncientElectricGenerator": {
+    "localized_name": "Generator Kuno",
+    "description": "Alat pembangkit listrik sangat efisien dari teknologi kuno yang telah punah. Meski dapat menghasilkan listrik yang sangat besar, terdapat risiko kelebihan panas saat alat ini beroperasi. Pal dengan kemampuan pembangkit listrik tingkat tinggi dan penyiraman diperlukan untuk mengoperasikan alat ini."
+  },
+  "AncientFarmBlock": {
+    "localized_name": "Alat Tanam Kuno",
+    "description": "Alat tanam kuno yang memanfaatkan kekuatan Pohon Dunia untuk menumbuhkan semua jenis tanaman di Pulau Palpagos. Ukurannya jauh lebih kecil daripada Ladang Beri dan bisa dipasang di dalam ruangan, tetapi proses budidayanya tetap sama seperti biasa. Untuk mengoperasikannya, diperlukan Pal dengan kecocokan tingkat tinggi untuk menanam benih, menyiram, dan memanen."
+  },
+  "AncientMultiProduct": {
+    "localized_name": "Generator Materi Kuno",
+    "description": "Generator peradaban kuno yang memanfaatkan kekuatan Pohon Dunia untuk menghasilkan berbagai jenis kayu dan bijih. Karena strukturnya yang kompleks, hanya 1 ekor Pal yang dapat ditugaskan di sini."
+  },
+  "AncientRelicRecycler": {
+    "localized_name": "Konverter Artefak Peradaban Kuno",
+    "description": "Alat konversi material kuno yang memanfaatkan kembali teknologi dari peradaban yang hilang. Menguraikan teknologi yang tersisa pada 'Artefak Peradaban Kuno' kemudian meningkatkannya ke bentuk baru. Ini adalah alat yang sangat spesial untuk memanfaatkan relik secara efisien."
+  },
+  "AncientWorkBench": {
+    "localized_name": "Meja Kerja Kuno",
+    "description": "Fasilitas terpadu khusus Pal yang dapat memproduksi seluruh item di satu tempat. Pemain tidak dapat bekerja di sini, serta kecepatan produksinya sama dengan peralatan biasa. Karena merupakan fasilitas canggih, pengoperasiannya membutuhkan Pal dengan kemampuan kerja manual dan keahlian farmasi yang tinggi."
+  },
+  "Ancient_AirConditioner": {
+    "localized_name": "Pendingin Ruangan Kuno",
+    "description": null
+  },
+  "Ancient_Clinic": {
+    "localized_name": "Klinik Kuno",
+    "description": "Fasilitas medis tingkat tertinggi yang mereplikasi teknologi pengobatan canggih dari peradaban kuno. Memiliki kapasitas perlindungan yang jauh melampaui klinik biasa. Dengan menugaskan Pal yang terampil dalam bidang farmasi, tingkat sanitasi tertinggi dapat dipertahankan bahkan di fasilitas dengan beban kerja yang berat."
+  },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Pagar Diagonal Kuno",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu terjatuh. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_DiagonalWall": {
+    "localized_name": "Dinding Diagonal Kuno",
+    "description": "Dinding diagonal yang dibangun di atas fondasi segitiga untuk mencegah penyusup. Meniru gaya arsitektur peradaban kuno."
+  },
+  "Ancient_DoorWall": {
+    "localized_name": "Dinding Berpintu Kuno",
+    "description": "Pintu yang dibangun di atas fondasi dan berfungsi sebagai pintu masuk. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_Fence": {
+    "localized_name": "Pagar Kuno",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu terjatuh. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_MedicalPalBed": {
+    "localized_name": "Pal Bed Kuno",
+    "description": "Tempat Tidur Pal kelas atas yang dibuat dari pod penyembuh peradaban kuno yang dilapisi kain lembut. Dibandingkan seluruh Tempat Tidur Pal lainnya, alat ini memiliki tingkat pemulihan tertinggi dan dapat memulihkan nilai SAN. Ukurannya sama dengan Tempat Tidur Pal Besar, sehingga Pal berukuran besar pun dapat beristirahat dengan nyaman."
+  },
+  "Ancient_Pillars": {
+    "localized_name": "Pilar Kuno",
+    "description": "Tiang-tiang penyangga bangunan. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_PyramidRoof": {
+    "localized_name": "Atap Piramida Kuno",
+    "description": "Atap kerucut yang dibangun di atas dinding untuk perlindungan dari hujan dan angin. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_SlantedRoof": {
+    "localized_name": "Atap Miring Kuno",
+    "description": "Atap miring yang dibangun di atas dinding untuk perlindungan dari hujan dan angin. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_SlopedRoofCorner": {
+    "localized_name": "Atap Miring Segitiga Kuno",
+    "description": "Atap miring segitiga yang dibangun di atas dinding diagonal untuk perlindungan dari hujan dan angin. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_SlopedRoofCornerReverse": {
+    "localized_name": "Atap Segitiga Miring Bergaya Kuno (terbalik)",
+    "description": "Atap segitiga miring (terbalik) yang dibangun di atas dinding diagonal untuk melindungi dari angin dan hujan. Bentuknya meniru gaya arsitektur peradaban kuno."
+  },
+  "Ancient_Spa": {
+    "localized_name": "Pemandian Air Panas Peradaban Kuno",
+    "description": "Pemandian Air Panas berteknologi kuno yang berisi air khusus yang tercampur dengan komponen Paldium. Memiliki tingkat pemulihan SAN tertinggi di antara seluruh Pemandian Air Panas, sekaligus memulihkan kekuatan fisik. Ukurannya sama dengan Pemandian Air Panas biasa, dan mampu menyembuhkan Pal yang terluka hingga ke kondisi maksimal."
+  },
+  "Ancient_TriangleFoundation": {
+    "localized_name": "Fondasi Segitiga Kuno",
+    "description": "Fondasi berbentuk segitiga untuk membangun dinding atau struktur di atasnya. Bentuknya meniru gaya arsitektur peradaban kuno."
+  },
+  "Ancient_TriangleRoof": {
+    "localized_name": "Atap Segitiga Kuno",
+    "description": "Atap berbentuk segitiga yang dibangun di atas dinding. Bentuknya meniru gaya arsitektur peradaban kuno."
+  },
+  "Ancient_TriangleStairsCorner": {
+    "localized_name": "Atap Sudut Kuno",
+    "description": "Atap sudut yang dibangun di atas dinding untuk perlindungan dari hujan dan angin. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_TriangleWall": {
+    "localized_name": "Dinding Segitiga Kuno",
+    "description": "Dinding segitiga yang dibangun di atas fondasi. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_TriangleWallReverse": {
+    "localized_name": "Dinding Segitiga Kuno (Terbalik)",
+    "description": "Dinding segitiga (terbalik) yang dibangun di atas fondasi. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_WallGate": {
+    "localized_name": "Pintu Masuk Jalur Pal Kuno",
+    "description": "Pintu masuk lorong untuk Pal yang dibangun di atas fondasi. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_WindowWall": {
+    "localized_name": "Dinding Berjendela Kuno",
+    "description": "Dinding dengan jendela yang dibangun di atas fondasi untuk mencegah penyusup. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_foundation": {
+    "localized_name": "Fondasi Kuno",
+    "description": "Fondasi untuk membangun dinding atau struktur lain di atasnya. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_roof": {
+    "localized_name": "Atap Kuno",
+    "description": "Atap yang dibangun di atas dinding untuk melindungi dari hujan dan angin. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_stair": {
+    "localized_name": "Tangga Kuno",
+    "description": "Tangga yang ditempatkan di bawah fondasi atau atap untuk memungkinkan akses. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
+  "Ancient_wall": {
+    "localized_name": "Dinding Kuno",
+    "description": "Dinding yang dibangun di atas fondasi untuk mencegah penyusup. Rekonstruksi gaya arsitektur peradaban kuno."
+  },
   "Andon": {
     "localized_name": "Lentera Kertas Jepang",
     "description": "Lentera kertas Jepang untuk dekorasi. Gunakan saat membuat bangunan bergaya Jepang."
+  },
+  "ArcadeVideoGame": {
+    "localized_name": "Mesin Permainan Arkade",
+    "description": "Hiasan mesin permainan arkade. Rusak dan tidak dapat dimainkan."
   },
   "Barrel01_Iron": {
     "localized_name": "Drum Merah",
@@ -35,6 +163,14 @@
     "localized_name": "Pos Pengamatan",
     "description": "Dapat memberikan instruksi kerja atau memberi izin/larangan untuk setiap pekerjaan individual pada Pal yang ada di markas."
   },
+  "BaseCampWorkHard02": {
+    "localized_name": "Pos Pengamatan Berkualitas Tinggi",
+    "description": "Pos pengamatan dengan material dan struktur yang diperbarui sehingga menjadi lebih modern dan kokoh. Selain tetap bisa memberikan perintah kerja seperti biasa, bangunan ini juga membuat SAN Pal di dalam markas berkurang lebih lambat. Lingkungan kerja jadi sedikit lebih baik, sehingga para Pal tidak mudah merasa tidak puas."
+  },
+  "BaseCampWorkHard03": {
+    "localized_name": "Pos Pemantau Kuno",
+    "description": "Menara pengawas berteknologi kuno yang tertanam dengan Paldium Merah. Melalui antarmuka hologram, alat ini memberikan instruksi ke seluruh markas sekaligus menekan penurunan nilai SAN Pal. Gelombang khusus yang menyelimuti markas akan menjaga pikiran Pal tetap tenang meskipun dalam lingkungan kerja yang keras."
+  },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Terminal Operasi Palbox",
     "description": "Terminal yang dapat mengoperasikan Palbox dari jarak jauh. Tempatkan Pal di tempat yang diinginkan, lalu lanjutkan membuat markas sesuai keinginanmu."
@@ -55,6 +191,10 @@
     "localized_name": "Bangku Kayu",
     "description": "Bangku kayu untuk dekorasi."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "Patung Necromus",
+    "description": "Patung Necromus untuk dekorasi."
+  },
   "BlastFurnace": {
     "localized_name": "Tungku Primitif",
     "description": "Dapat meleburkan Batangan Logam. Kualitasnya tidak terlalu baik, dan prosesnya lama. Membutuhkan Pal Api untuk menyalakan api."
@@ -71,6 +211,10 @@
     "localized_name": "Tungku Raksasa",
     "description": "Dapat meleburkan Hexolit. Karena ukurannya besar, beberapa Pal harus bekerja sama mengerjakan peleburannya. Membutuhkan Pal Api untuk menyalakan api."
   },
+  "BlueprintDecoration": {
+    "localized_name": "Cetak Biru",
+    "description": "Cetak Biru untuk dekorasi."
+  },
   "Bonsai": {
     "localized_name": "Bonsai",
     "description": "Bonsai untuk dekorasi. Gunakan saat membuat bangunan bergaya Jepang."
@@ -80,8 +224,8 @@
     "description": "Kontainer kecil untuk menyimpan item."
   },
   "Box01_Stone": {
-    "localized_name": "Tempah Sampah Anyaman Antik",
-    "description": "Tempah sampah anyaman yang antik untuk dekorasi."
+    "localized_name": "Keranjang Anyaman Antik",
+    "description": "Kotak keranjang anyaman antik untuk dekorasi."
   },
   "Box02_Iron": {
     "localized_name": "Kontainer dengan Penutup Kain",
@@ -114,6 +258,14 @@
   "CandleStand": {
     "localized_name": "Tempat Lilin Agung",
     "description": "Lilin megah yang dinyalakan oleh api yang disembah oleh Sekutu Api Abadi. Sumber cahaya yang dapat dipasang di lantai. Membutuhkan Pal Api untuk menyalakannya."
+  },
+  "CannonDecoration": {
+    "localized_name": "Model Meriam",
+    "description": "Model meriam untuk dekorasi. Tidak bisa menembakkan peluru meriam."
+  },
+  "CartDecoration": {
+    "localized_name": "Gerobak Barang",
+    "description": "Gerobak barang untuk dekorasi."
   },
   "Cauldron": {
     "localized_name": "Kuali Penyihir",
@@ -150,6 +302,10 @@
   "CharacterRankUp": {
     "localized_name": "Tabung Ekstraktor Pal",
     "description": "Fasilitas untuk menaikkan peringkat Pal. Pal dapat melampaui batas kemampuan fisiknya dengan memberikannya ekstrak dari Pal sejenis."
+  },
+  "Clinic": {
+    "localized_name": "Klinik",
+    "description": "Fasilitas medis dasar untuk mengelola kesehatan para Pal di pangkalan. Dengan menempatkan Pal yang ahli dalam bidang farmasi, penurunan SAN dapat ditekan dan risiko penyakit serta cedera dapat dikurangi. Meskipun ada batas maksimal pada tingkat sanitasi yang bisa dijaga, fasilitas ini merupakan kunci pengelolaan kebersihan di pada tahap awal operasi pangkalan."
   },
   "Clock01_Stone": {
     "localized_name": "Lemari Jam Antik",
@@ -223,21 +379,33 @@
     "localized_name": "Boneka Latihan",
     "description": "Boneka untuk latihan yang berbentuk Pengullet. Hanya bisa diletakkan di tempat yang luas."
   },
+  "DarkIsland_Banner": {
+    "localized_name": "Spanduk Vertikal Penduduk Langit Jatuh",
+    "description": "Spanduk Vertikal Penduduk Langit Jatuh Untuk Dekorasi."
+  },
+  "DarkIsland_Flag": {
+    "localized_name": "Bendera Kelompok Penduduk Langit Jatuh",
+    "description": "Bendera Kelompok Penduduk Langit Jatuh Untuk Dekorasi."
+  },
   "Decal_PalSticker_PinkCat": {
     "localized_name": "-",
     "description": "-"
   },
   "DefenseBowGun": {
     "localized_name": "Busur Silang Statis",
-    "description": "Fasilitas pertahanan untuk menempatkan Pal agar siap bertarung. Perlu Anak Panah untuk menggunakannya. Masukkan peluru ke peti supaya Pal yang ditempatkan memuat peluru secara otomatis."
+    "description": "Fasilitas pertahanan yang digunakan untuk menempatkan Pal agar bersiap menghadapi pertempuran. Jika menempatkan Pal dengan kemampuan |Pekerjaan Tangan|, mereka akan terus mempertahankan markas dengan menggunakan panah otomatis."
   },
   "DefenseMachinegun": {
     "localized_name": "Senapan Mesin Statis",
-    "description": "Fasilitas pertahanan untuk menempatkan Pal agar siap bertarung. Perlu Peluru Senapan untuk menggunakannya. Masukkan peluru ke peti supaya Pal yang ditempatkan memuat peluru secara otomatis."
+    "description": "Fasilitas pertahanan yang digunakan untuk menempatkan Pal agar bersiap menghadapi pertempuran. Jika menempatkan Pal dengan kemampuan |Pekerjaan Tangan|, mereka akan terus mempertahankan markas dengan menggunakan senapan mesin."
+  },
+  "DefenseMachinegun_AutoTurret": {
+    "localized_name": "Turret Kuno",
+    "description": "Menara tanpa awak dari peradaban kuno dengan ukuran dan daya tembak setara peluncur roket. Tidak memerlukan amunisi maupun peluncuran proyektil oleh Pal, dijalankan sepenuhnya otomatis hanya dengan tenaga listrik. Meskipun sangat kuat, pengoperasiannya membutuhkan daya listrik yang sangat besar."
   },
   "DefenseMissile": {
     "localized_name": "Peluncur Rudal Statis",
-    "description": "Fasilitas pertahanan untuk menempatkan Pal agar siap bertarung. Perlu Bom Roket untuk menggunakannya. Masukkan peluru ke peti supaya Pal yang ditempatkan memuat peluru secara otomatis."
+    "description": "Fasilitas pertahanan yang digunakan untuk menempatkan Pal agar bersiap menghadapi pertempuran. Jika menempatkan Pal dengan kemampuan |Pekerjaan Tangan|, mereka akan terus mempertahankan markas dengan menggunakan peluncur rudal."
   },
   "DefenseWait": {
     "localized_name": "Karung Pasir",
@@ -275,6 +443,10 @@
     "localized_name": "Kandang Pajangan",
     "description": "Kandang untuk mengamati Pal yang telah ditangkap. Pal yang ada di dalamnya tidak bisa bertarung atau bekerja, tetapi mereka juga tidak akan kelaparan."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Model Patung Elang Raksasa",
+    "description": "Model Patung Elang Raksasa untuk dekorasi. Tidak bisa melakukan Fast Travel."
+  },
   "ElectricCooler": {
     "localized_name": "Pendingin Listrik",
     "description": "Alat yang meniupkan angin dingin dan menurunkan suhu di markas. Karena menggunakan daya listrik, alat ini bisa menurunkan suhu. Membutuhkan Pal Es untuk mendinginkan."
@@ -307,6 +479,10 @@
     "localized_name": "Pos Ekspedisi Pal",
     "description": "Fasilitas untuk mengirim Pal melakukan ekspedisi ke gua dan sebagainya. Pal yang dikirim akan bertarung dan mengumpulkan item di tempat-tempat tersebut, lalu membawa item tersebut ke markas."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Pos Ekspedisi Pal Tipe Teleportasi",
+    "description": "Fasilitas untuk mengirim Pal melakukan ekspedisi ke dungeon dan sebagainya. Dengan menggunakan perangkat warp peradaban kuno, miniaturisasi berhasil dilakukan dan jumlah hadiah juga meningkat."
+  },
   "Factory_Hard_01": {
     "localized_name": "Meja Kerja Kualitas Tinggi",
     "description": "Meja Kerja Kualitas Tinggi untuk membuat item atau perisai. Tempatnya masih kecil dan belum bisa melakukan produksi dengan cepat. Membutuhkan Pal yang bisa melakukan kerajinan tangan."
@@ -325,7 +501,7 @@
   },
   "Factory_Money": {
     "localized_name": "Pabrik Pembuatan Uang",
-    "description": "Pabrik untuk memproduksi Uang. Akibat beban mental, SAN para pekerjanya akan berkurang. Membutuhkan Pal yang bisa melakukan kerajinan tangan."
+    "description": "Sebuah pabrik yang memproduksi Uang. Pekerjaannya sangat melelahkan secara mental, menyebabkan para pekerja mengalami penurunan poin SAN. Dibutuhkan seorang Pal yang mampu melakukan pekerjaan manual. Waspadalah, pembangunan pabrik ini dapat menyebabkan tindakan keras dari sekelompok vigilante."
   },
   "FarmBlockV2_Berries": {
     "localized_name": "Ladang Beri",
@@ -399,9 +575,225 @@
     "localized_name": "Meja Tulis Jepang",
     "description": "Meja tulis Jepang untuk dekorasi. Gunakan saat membuat bangunan bergaya Jepang."
   },
+  "FurnitureBush01_Flower": {
+    "localized_name": "Model Semak Bertabur Bunga A",
+    "description": "Hiasan model semak bertabur bunga. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureBush01_Green": {
+    "localized_name": "Model Semak",
+    "description": "Hiasan model semak. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureBush01_Snow": {
+    "localized_name": "Model Semak Putih",
+    "description": "Hiasan model semak putih. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureBush01_Tropical": {
+    "localized_name": "Model Semak Tropis",
+    "description": "Hiasan model semak tropis. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureBush01_Yellow": {
+    "localized_name": "Model Semak Berdaun Kuning",
+    "description": "Hiasan model semak berdaun kuning. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureBush02_Flower": {
+    "localized_name": "Model Semak Bertabur Bunga B",
+    "description": "Hiasan model semak bertabur bunga. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureStone01": {
+    "localized_name": "Model Batu",
+    "description": "Hiasan model batu. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Bamboo": {
+    "localized_name": "Model Bambu A",
+    "description": "Hiasan model dari bambu. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Cherry": {
+    "localized_name": "Model Sakura A",
+    "description": "Hiasan model pohon sakura. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Desert": {
+    "localized_name": "Model Pohon Gurun Pasir A",
+    "description": "Hiasan model pohon gurun pasir. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Green": {
+    "localized_name": "Model Pohon A",
+    "description": "Hiasan model pohon. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Red": {
+    "localized_name": "Model Pohon Maple A",
+    "description": "Hiasan model pohon maple. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Snow": {
+    "localized_name": "Model Pohon Berselimut Salju A",
+    "description": "Hiasan model pohon berselimutkan salju. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Tropical": {
+    "localized_name": "Model Pohon Tropis A",
+    "description": "Hiasan model pohon tropis. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree01_Yellow": {
+    "localized_name": "Model Pohon Berdaun Kuning A",
+    "description": "Hiasan model pohon berdaun kuning. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Bamboo": {
+    "localized_name": "Model Bambu B",
+    "description": "Hiasan model dari bambu. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Cherry": {
+    "localized_name": "Model Sakura B",
+    "description": "Hiasan model pohon sakura. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Desert": {
+    "localized_name": "Model Pohon Gurun Pasir B",
+    "description": "Hiasan model pohon gurun pasir. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Green": {
+    "localized_name": "Model Pohon B",
+    "description": "Hiasan model pohon. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Red": {
+    "localized_name": "Model Pohon Maple B",
+    "description": "Hiasan model pohon maple. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Snow": {
+    "localized_name": "Model Pohon Berselimut Salju B",
+    "description": "Hiasan model pohon berselimutkan salju. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Tropical": {
+    "localized_name": "Model Pohon Tropis B",
+    "description": "Hiasan model pohon tropis. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree02_Yellow": {
+    "localized_name": "Model Pohon Berdaun Kuning B",
+    "description": "Hiasan model pohon berdaun kuning. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Bamboo": {
+    "localized_name": "Model Bambu C",
+    "description": "Hiasan model dari bambu. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Cherry": {
+    "localized_name": "Model Sakura C",
+    "description": "Hiasan model pohon sakura. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Desert": {
+    "localized_name": "Model Pohon Gurun Pasir C",
+    "description": "Hiasan model pohon gurun pasir. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Green": {
+    "localized_name": "Model Pohon C",
+    "description": "Hiasan model pohon. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Red": {
+    "localized_name": "Model Pohon Maple C",
+    "description": "Hiasan model pohon maple. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Snow": {
+    "localized_name": "Model Pohon Berselimut Salju C",
+    "description": "Hiasan model pohon berselimutkan salju. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Tropical": {
+    "localized_name": "Model Pohon Tropis C",
+    "description": "Hiasan model pohon tropis. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "FurnitureTree03_Yellow": {
+    "localized_name": "Model Pohon Berdaun Kuning C",
+    "description": "Hiasan model pohon berdaun kuning. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "Furniture_PalEgg": {
+    "localized_name": "Model Telur Normal",
+    "description": "Model Telur Normal untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Model Telur Gelap",
+    "description": "Model Telur Gelap untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Model Telur Naga",
+    "description": "Model Telur Naga untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Model Telur Bumi",
+    "description": "Model Telur Bumi untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Model Telur Elektrik",
+    "description": "Model Telur Elektrik untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Model Telur Api",
+    "description": "Model Telur Api untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Model Telur Es",
+    "description": "Model Telur Es untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Model Telur Daun",
+    "description": "Model Telur Daun untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Model Telur Air",
+    "description": "Model Telur Air untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Model Telur Astralym",
+    "description": "Model Telur Astralym untuk dekorasi. Tidak ada Pal yang menetas dari struktur ini."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Model Pal Sphere",
+    "description": "Model Pal Sphere untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Model Sphere Sol",
+    "description": "Model Sphere Sol untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Model Sphere Kuno",
+    "description": "Model Sphere Kuno untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Model Sphere Eksotis",
+    "description": "Model Exotic Sphere untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Model Sphere Giga",
+    "description": "Model Giga Sphere untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Model Sphere Legendaris",
+    "description": "Model Legendary Sphere untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Model Sphere Ultra",
+    "description": "Model Ultra Sphere untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Model Sphere Mega",
+    "description": "Model Mega Sphere untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Model Sphere Hyper",
+    "description": "Model Hyper Sphere untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Model Sphere Terbaik",
+    "description": "Model Pal Sphere Terbaik untuk dekorasi. Kamu tidak bisa menangkap Pal menggunakan struktur ini."
+  },
+  "GangTent": {
+    "localized_name": "Tenda Gerombolan Pemburu Liar",
+    "description": "Tenda Gerombolan Pemburu Liar untuk dekorasi."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Kantong Sampah",
     "description": "Kantong sampah untuk dekorasi."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Tangki Gas",
+    "description": "Tangki gas untuk dekorasi. Tidak akan meledak meskipun diserang."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Pagar Kaca Diagonal",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu terjatuh. Terbuat dari kaca keras sehingga sangat kokoh."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Tembok Kaca Diagonal",
@@ -425,7 +817,11 @@
   },
   "Glass_SlopedRoofCorner": {
     "localized_name": "Atap Kaca Segitiga Miring",
-    "description": "Atap sudut miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari kaca solid sehingga sangat kokoh."
+    "description": "Atap segitiga miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari kaca solid sehingga sangat kokoh."
+  },
+  "Glass_SlopedRoofCornerReverse": {
+    "localized_name": "Atap Kaca Segitiga Miring (terbalik)",
+    "description": "Atap segitiga miring (terbalik) yang dibangun di atas dinding diagonal untuk melindungi dari angin dan hujan. Terbuat dari kaca solid sehingga sangat kokoh."
   },
   "Glass_TriangleFoundation": {
     "localized_name": "Fondasi Kaca Segitiga",
@@ -483,6 +879,10 @@
     "localized_name": "Gawang Sepak Bola",
     "description": "Gawang sepak bola untuk dekorasi. Memasukkan SheepBall ke dalamnya tidak akan memberimu poin."
   },
+  "GoldBars": {
+    "localized_name": "Batangan Emas Palsu",
+    "description": "Batangan emas untuk dekorasi. Tidak bernilai karena ini palsu."
+  },
   "GuardianDogStatue": {
     "localized_name": "Patung Yakumo",
     "description": "Patung Yakumo untuk dekorasi."
@@ -523,6 +923,18 @@
     "localized_name": "Mesin Penghancur Berpendingin",
     "description": "Fasilitas untuk menghancurkan Bijih Logam lalu mengubahnya menjadi material lain. Untuk menggerakkannya membutuhkan sumber daya listrik dan Pal yang memiliki keahlian |Pendinginan|, tetapi ini sangat efektif."
   },
+  "IceHorseStatue": {
+    "localized_name": "Patung Frostallion",
+    "description": "Hiasan patung Frostallion."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Patung Frostallion Noct",
+    "description": "Patung Frostallion Noct untuk dekorasi."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Pagar Logam Diagonal",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu terjatuh. Terbuat dari logam sehingga sangat kokoh."
+  },
   "Iron_DiagonalWall": {
     "localized_name": "Tembok Logam Diagonal",
     "description": "Tembok diagonal yang dibangun di atas fondasi segitiga untuk mencegah penyusup masuk. Terbuat dari logam sehingga sangat kokoh."
@@ -537,7 +949,11 @@
   },
   "Iron_SlopedRoofCorner": {
     "localized_name": "Atap Logam Segitiga Miring",
-    "description": "Atap sudut miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari logam sehingga sangat kokoh."
+    "description": "Atap segitiga miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari logam sehingga sangat kokoh."
+  },
+  "Iron_SlopedRoofCornerReverse": {
+    "localized_name": "Atap Logam Segitiga Miring (terbalik)",
+    "description": "Atap segitiga miring (terbalik) yang dibangun di atas dinding diagonal untuk melindungi dari angin dan hujan. Terbuat dari logam sehingga sangat kokoh."
   },
   "Iron_TriangleFoundation": {
     "localized_name": "Fondasi Logam Segitiga",
@@ -595,6 +1011,10 @@
     "localized_name": "Tanaman Rambat Dinding Panjang",
     "description": "Tanaman rambat panjang untuk dekorasi. Dapat dipasang di tembok."
   },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Pagar Diagonal Bergaya Jepang",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu terjatuh. Bisa untuk membuat bangunan trendi bergaya Jepang."
+  },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Tembok Diagonal Bergaya Jepang",
     "description": "Tembok diagonal yang dibangun di atas fondasi segitiga untuk mencegah penyusup masuk. Bisa untuk membuat bangunan trendi bergaya Jepang."
@@ -628,8 +1048,12 @@
     "description": "Atap miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Bisa untuk membuat bangunan trendi bergaya Jepang."
   },
   "JapaneseStyle_SlopedRoofCorner": {
-    "localized_name": "Atap Segitiga Miring Bergaya Jepang",
-    "description": "Atap sudut miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Bisa untuk membuat bangunan trendi bergaya Jepang."
+    "localized_name": "Atap Segitiga Miring Gaya Jepang",
+    "description": "Atap segitiga miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Bisa untuk membuat bangunan trendi bergaya Jepang."
+  },
+  "JapaneseStyle_SlopedRoofCornerReverse": {
+    "localized_name": "Atap Segitiga Miring Bergaya Jepang (terbalik)",
+    "description": "Atap segitiga miring (terbalik) yang dibangun di atas dinding diagonal untuk melindungi dari angin dan hujan. Bisa untuk membuat bangunan trendi bergaya Jepang."
   },
   "JapaneseStyle_TriangleFoundation": {
     "localized_name": "Fondasi Segitiga Bergaya Jepang",
@@ -683,9 +1107,21 @@
     "localized_name": "Tembok Bergaya Jepang",
     "description": "Tembok yang dibangun di atas fondasi untuk mencegah penyusup masuk. Bisa untuk membuat bangunan trendi bergaya Jepang."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Payung Bergaya Jepang",
+    "description": "Payung Bergaya Jepang untuk dekorasi. Gunakan saat membuat bangunan bergaya Jepang."
+  },
+  "JetDragonStatue": {
+    "localized_name": "Patung Jetragon",
+    "description": "Hiasan patung Jetragon."
+  },
   "Kakejiku": {
     "localized_name": "Lukisan Gantung Jepang",
     "description": "Lukisan gantung Jepang untuk dekorasi. Gunakan saat membuat bangunan bergaya Jepang."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Patung Panthalus",
+    "description": "Patung Panthalus untuk dekorasi."
   },
   "Koro": {
     "localized_name": "Tungku Dupa",
@@ -713,7 +1149,7 @@
   },
   "Light_CandleSticks_Top": {
     "localized_name": "Lampu Gantung Kristal",
-    "description": "Lampu jalan sederhana yang menjadi sumber cahaya. Butuh listrik untuk menyalakannya."
+    "description": "Lampu gantung yang menjadi sumber cahaya. Butuh listrik untuk menyalakannya."
   },
   "Light_CandleSticks_Wall": {
     "localized_name": "Lampu Dinding",
@@ -762,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Mesin Penjual Soda Otomatis",
     "description": "Mesin penjual soda otomatis untuk dekorasi. Tidak bisa digunakan untuk membeli item."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Tambang Coralum",
+    "description": "Fasilitas untuk memproduksi Bijih Coralum. Pekerjaan menggali Bijih Coralum sangatlah berat dan membutuhkan kekuatan fisik. Serahkan saja tugas ini pada Pal yang ahli menambang."
   },
   "ManualElectricGenerator": {
     "localized_name": "Alat Pembangkit Listrik Tenaga Manusia",
@@ -855,6 +1295,10 @@
     "localized_name": "Inkubator Elektrik Besar",
     "description": "Alat untuk mengerami telur Pal. Membutuhkan sumber daya listrik, tetapi ini dapat menjaga suhu yang sesuai dan mengerami beberapa telur sekaligus."
   },
+  "MultiElectricHatchingPalEggWithBreed": {
+    "localized_name": "Alat Pembiakan Kuno",
+    "description": "Fasilitas pembiakan canggih dari peradaban kuno yang dilapisi kaca elektronik. Menangani seluruh proses, mulai dari produksi telur hingga penetasan secara otomatis dan cepat, serta meningkatkan tingkat pewarisan keahlian langka. Karena dikelola dengan kontrol hologram oleh Pal, fasilitas ini tidak memerlukan lahan peternakan yang luas."
+  },
   "MultiHatchingPalEgg": {
     "localized_name": "Inkubator Besar",
     "description": "Alat untuk menetaskan telur Pal. Alat ini menjaga suhu yang sesuai secara otomatis, dan dapat menetaskan beberapa telur sekaligus."
@@ -871,9 +1315,17 @@
     "localized_name": "Ekstraktor Minyak Mentah",
     "description": "Alat yang diperlukan untuk mengekstrak Minyak Mentah dari ladang minyak. Untuk menggerakkannya butuh sumber daya listrik yang besar."
   },
+  "OilPump02": {
+    "localized_name": "Ekstraktor Minyak Mentah - Tipe Tekanan Tinggi",
+    "description": "Mesin yang memompa dan mengekstraksi Minyak Mentah dari bawah tanah. Dapat menghasilkan Minyak Mentah meski tidak berada di ladang minyak, tapi hanya bisa digunakan pada tanah yang tidak memiliki bangunan. Membutuhkan listrik yang lebih besar dari Ekstraktor Minyak Mentah."
+  },
   "OlympicCauldron": {
     "localized_name": "Kuali Api",
     "description": "Jika diletakkan di markas, akan meningkatkan kecepatan menyalakan api. Meletakkan 2 buah atau lebih tidak akan ada efeknya."
+  },
+  "OpenTent": {
+    "localized_name": "Tenda",
+    "description": "Tenda untuk dekorasi."
   },
   "OperatingTable": {
     "localized_name": "Meja Operasi Pal",
@@ -912,7 +1364,7 @@
     "description": "Piano tegak untuk dekorasi. Tidak bisa dimainkan."
   },
   "PipeClay01_Iron": {
-    "localized_name": "Pipa Beton",
+    "localized_name": "Pipa Tanah Liat",
     "description": "Pipa beton untuk dekorasi."
   },
   "Plant01_Plant": {
@@ -946,6 +1398,10 @@
   "Police_Flag": {
     "localized_name": "Bendera Pendukung Kelompok Penegak Hukum",
     "description": "Bendera dekorasi pendukung Kelompok Penegak Hukum."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Patung Neptilius",
+    "description": "Patung Neptilius untuk dekorasi."
   },
   "QuartzPit": {
     "localized_name": "Lokasi Tambang Kuarsa Murni",
@@ -987,12 +1443,16 @@
     "localized_name": "Meja Laboratorium",
     "description": "Meja dekorasi laboratorium."
   },
+  "SF_DiagonalFence": {
+    "localized_name": "Pagar Diagonal Bersih",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu terjatuh. Bisa untuk membuat arsitektur yang bersih dan futuristik."
+  },
   "SF_DiagonalWall": {
     "localized_name": "Tembok Diagonal Bersih",
     "description": "Tembok diagonal yang dibangun di atas fondasi segitiga untuk mencegah penyusup masuk. Bisa untuk membuat arsitektur yang bersih dan futuristik."
   },
   "SF_DoorWall": {
-    "localized_name": "Tembok Bergaya Jepang dengan Pintu Bersih",
+    "localized_name": "Tembok dengan Pintu Bersih",
     "description": "Pintu yang dibangun di atas fondasi sebagai jalan masuk. Bisa untuk membuat arsitektur yang bersih dan futuristik."
   },
   "SF_Fence": {
@@ -1008,8 +1468,12 @@
     "description": "Atap miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Bisa untuk membuat arsitektur yang bersih dan futuristik."
   },
   "SF_SlopedRoofCorner": {
-    "localized_name": "Atap Sudut Miring Bersih",
-    "description": "Atap sudut miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Bisa untuk membuat arsitektur yang bersih dan futuristik."
+    "localized_name": "Atap Segitiga Miring Rapi",
+    "description": "Atap segitiga miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Bisa untuk membuat arsitektur yang rapi dan futuristik."
+  },
+  "SF_SlopedRoofCornerReverse": {
+    "localized_name": "Atap Segitiga Miring Bersih (terbalik)",
+    "description": "Atap segitiga miring (terbalik) yang dibangun di atas dinding diagonal untuk melindungi dari angin dan hujan. Bisa untuk membuat arsitektur yang bersih dan futuristik."
   },
   "SF_TriangleFoundation": {
     "localized_name": "Fondasi Segitiga Bersih",
@@ -1054,6 +1518,10 @@
   "SF_wall": {
     "localized_name": "Tembok Bersih",
     "description": "Tembok yang dibangun di atas fondasi untuk mencegah penyusup masuk. Bisa untuk membuat arsitektur yang bersih dan futuristik."
+  },
+  "SaintCentaurStatue": {
+    "localized_name": "Patung Paladius",
+    "description": "Patung Paladius untuk dekorasi."
   },
   "SanityDecrease1": {
     "localized_name": "Generator Gelombang Alfa",
@@ -1167,13 +1635,25 @@
     "localized_name": "Fasilitas Kustomisasi Pal",
     "description": "Fasilitas untuk mengganti Skin. Fasilitas di mana kamu bisa mengubah penampilan khusus Pal. Skin yang didapat dari luar game juga dapat digunakan."
   },
+  "SkyIslandOrePit": {
+    "localized_name": "Tambang Solite",
+    "description": "Fasilitas untuk memproduksi Solite. Pekerjaan menggali Solite sangatlah berat dan membutuhkan kekuatan fisik. Serahkan saja tugas ini pada Pal yang ahli dalam menambang."
+  },
+  "SkyIsland_Banner": {
+    "localized_name": "Spanduk Vertikal Perjanjian Langit Biru",
+    "description": "Spanduk Vertikal Perjanjian Langit Biru Untuk Dekorasi."
+  },
+  "SkyIsland_Flag": {
+    "localized_name": "Bendera Kelompok Perjanjian Langit Biru",
+    "description": "Bendera Kelompok Perjanjian Langit Biru Untuk Dekorasi."
+  },
   "Snowman": {
     "localized_name": "Boneka Salju",
     "description": "Jika diletakkan di markas, akan meningkatkan kecepatan pendinginan. Meletakkan 2 buah atau lebih tidak akan ada efeknya."
   },
   "Sofa01_Iron": {
     "localized_name": "Sofa Kulit untuk 1 orang",
-    "description": "Sofa kulit untuk 1 orang untuk dekorasi."
+    "description": "Sofa kulit dekorasi untuk 1 orang."
   },
   "Sofa01_Stone": {
     "localized_name": "Sofa Antik untuk 1 orang",
@@ -1181,7 +1661,7 @@
   },
   "Sofa02_Iron": {
     "localized_name": "Sofa Kulit untuk 2 orang",
-    "description": "Sofa kulit untuk 2 orang untuk dekorasi."
+    "description": "Sofa kulit dekorasi untuk 2 orang."
   },
   "Sofa02_Stone": {
     "localized_name": "Sofa Antik untuk 2 orang",
@@ -1223,9 +1703,17 @@
     "localized_name": "Lokasi Penebangan Kayu",
     "description": "Fasilitas untuk memproduksi Kayu. Menebang pohon adalah pekerjaan berat dan membutuhkan kekuatan fisik. Serahkan pada Pal yang ahli menebang kayu."
   },
+  "StationDeforest3": {
+    "localized_name": "Lokasi Penebangan Kayu Ⅱ",
+    "description": "Fasilitas untuk memproduksi Kayu Keras. Menebang pohon adalah pekerjaan berat dan membutuhkan kekuatan fisik. Serahkan pada Pal yang ahli menebang kayu."
+  },
   "StonePit": {
     "localized_name": "Tambang Batu",
     "description": "Fasilitas untuk memproduksi Batu. Menambang Batu adalah pekerjaan berat dan membutuhkan kekuatan fisik. Serahkan pada Pal yang ahli menambang."
+  },
+  "Stone_DiagonalFence": {
+    "localized_name": "Pagar Batu Diagonal",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu terjatuh. Terbuat dari batu sehingga cukup kokoh."
   },
   "Stone_DiagonalWall": {
     "localized_name": "Tembok Batu Diagonal",
@@ -1253,7 +1741,11 @@
   },
   "Stone_SlopedRoofCorner": {
     "localized_name": "Atap Batu Segitiga Miring",
-    "description": "Atap sudut miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari batu sehingga cukup kokoh."
+    "description": "Atap segitiga miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari batu sehingga cukup kokoh."
+  },
+  "Stone_SlopedRoofCornerReverse": {
+    "localized_name": "Atap Batu Segitiga Miring (terbalik)",
+    "description": "Atap segitiga miring (terbalik) yang dibangun di atas dinding diagonal untuk melindungi dari angin dan hujan. Terbuat dari batu sehingga cukup kokoh."
   },
   "Stone_TriangleFoundation": {
     "localized_name": "Fondasi Batu Segitiga",
@@ -1339,6 +1831,10 @@
     "localized_name": "Meja Bundar",
     "description": "Meja bundar untuk dekorasi."
   },
+  "TableCircular_Wood_None": {
+    "localized_name": "Meja Bulat Sempurna",
+    "description": "Meja hias bulat sempurna."
+  },
   "TableDresser01_Stone": {
     "localized_name": "Meja Rias Antik",
     "description": "Meja rias untuk memperbaiki penampilan. Dapat mengubah penampilan karaktermu."
@@ -1362,6 +1858,10 @@
   "TableSquare_Wood": {
     "localized_name": "Meja Persegi",
     "description": "Meja persegi untuk dekorasi."
+  },
+  "TableSquare_Wood_None": {
+    "localized_name": "Meja Persegi Sempurna",
+    "description": "Meja hias persegi sempurna."
   },
   "Tansu": {
     "localized_name": "Lemari Jepang",
@@ -1390,6 +1890,10 @@
   "Torch": {
     "localized_name": "Obor Pancang",
     "description": "Sumber cahaya yang menerangi markas meskipun di malam hari. Membutuhkan Pal Api untuk menyalakan api."
+  },
+  "ToriiDecoration": {
+    "localized_name": "Gerbang Torii",
+    "description": "Gerbang Torii untuk dekorasi. Gunakan saat membuat bangunan bergaya Jepang."
   },
   "Toro": {
     "localized_name": "Lentera Batu",
@@ -1495,6 +1999,14 @@
     "localized_name": "Obor Dinding Agung",
     "description": "Obor megah yang dinyalakan oleh api yang disembah oleh Sekutu Api Abadi. Sumber cahaya yang dapat dipasang di tembok. Membutuhkan Pal Api untuk menyalakannya."
   },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Dudukan Pajangan Senjata (Horizontal)",
+    "description": "Dudukan untuk memajang senjata. Dapat diletakkan di lantai atau meja."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Dudukan Pajangan Senjata (Dipasang di Dinding)",
+    "description": "Dudukan untuk memajang senjata. Dapat dipasang di dinding."
+  },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Meja Produksi Senjata",
     "description": "Meja kerja untuk produksi senjata dan amunisi. Tempatnya masih kecil sehingga belum bisa membuat senjata berkualitas tinggi. Membutuhkan Pal yang bisa melakukan kerajinan tangan."
@@ -1511,9 +2023,21 @@
     "localized_name": "Pabrik Senjata Peradaban Tingkat Tinggi",
     "description": "Pabrik untuk produksi senjata dan amunisi. Menggunakan mesin canggih, memungkinkan produksi senjata dengan kecepatan tinggi. Membutuhkan Pal yang bisa melakukan kerajinan tangan."
   },
+  "WellDecoration": {
+    "localized_name": "Sumur",
+    "description": "Sumur untuk dekorasi."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Model Kuil Kecil Gema",
+    "description": "Model Kuil Kecil Gema untuk dekorasi. Tidak terjadi apa-apa jika disentuh."
+  },
   "Wire_Fence": {
     "localized_name": "Pagar Kawat",
     "description": "Pagar berkawat untuk dekorasi."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Pagar Kayu Diagonal",
+    "description": "Pagar yang dibangun di atas fondasi atau atap untuk mencegah sesuatu jatuh. Terbuat dari kayu sehingga sangat rapuh."
   },
   "Wood_Fence": {
     "localized_name": "Pagar Kayu",
@@ -1543,6 +2067,10 @@
     "localized_name": "Barikade Kayu",
     "description": "Barikade kayu untuk dekorasi."
   },
+  "WoodenBoat01": {
+    "localized_name": "Perahu Kayu Kecil",
+    "description": "Perahu kayu kecil untuk dekorasi. Dapat dibangun di atas air."
+  },
   "Wooden_DiagonalWall": {
     "localized_name": "Tembok Kayu Diagonal",
     "description": "Tembok diagonal yang dibangun di atas fondasi segitiga untuk mencegah penyusup masuk. Terbuat dari kayu sehingga sangat rapuh."
@@ -1557,7 +2085,11 @@
   },
   "Wooden_SlopedRoofCorner": {
     "localized_name": "Atap Kayu Segitiga Miring",
-    "description": "Atap sudut miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari kayu sehingga sangat rapuh."
+    "description": "Atap segitiga miring yang dibangun di atas tembok untuk melindungi dari angin dan hujan. Terbuat dari kayu sehingga sangat rapuh."
+  },
+  "Wooden_SlopedRoofCornerReverse": {
+    "localized_name": "Atap Kayu Segitiga Miring (terbalik)",
+    "description": "Atap segitiga miring (terbalik) yang dibangun di atas dinding diagonal untuk melindungi dari angin dan hujan. Terbuat dari kayu sehingga rapuh."
   },
   "Wooden_TriangleFoundation": {
     "localized_name": "Fondasi Kayu Segitiga",
@@ -1607,9 +2139,73 @@
     "localized_name": "Generator Gelombang Beta",
     "description": "Alat yang menghasilkan gelombang Beta untuk memberi energi pada Pal. Kecepatan kerja Pal yang ada di markas akan meningkat. Meletakkan 2 buah atau lebih tidak akan ada efeknya."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Lampu Jalan Besar Kota Mati",
+    "description": "Lampu jalan besar kota mati yang menjadi sumber cahaya. Butuh listrik untuk menyalakannya."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Patung Astralym",
+    "description": "Patung Astralym untuk dekorasi."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Lampu Gantung Kota Mati",
+    "description": "Lampu gantung kota mati yang menjadi sumber cahaya. Butuh listrik untuk menyalakannya. Dapat dipasang di langit-langit."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Lampu Jalan Kota Mati",
+    "description": "Lampu jalan kota mati yang menjadi sumber cahaya. Butuh listrik untuk menyalakannya."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Patung Penguasa Bulan",
     "description": "[Kolaborasi Terraria] Patung emas Penguasa Bulan. Bukti kekuatan setelah melewati pertarungan yang sangat sulit."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Patung Pahlawan",
+    "description": "[Kolaborasi dengan Terraria] Patung pahlawan yang memakai zirah suci."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Jamur Raksasa",
+    "description": "[Kolaborasi dengan Terraria] Jamur raksasa untuk dekorasi. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "|Entitas Jahat|",
+    "description": "[Kolaborasi dengan Terraria] Lukisan yang dapat dipasang di dinding."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "|Bukit Pasir Kering|",
+    "description": "[Kolaborasi dengan Terraria] Lukisan yang dapat dipasang di dinding."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "|Kota Padang Pasir|",
+    "description": "[Kolaborasi dengan Terraria] Lukisan yang dapat dipasang di dinding."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "|Bukti Kehidupan|",
+    "description": "[Kolaborasi dengan Terraria] Lukisan yang dapat dipasang di dinding."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "|Monster Pertama|",
+    "description": "[Kolaborasi dengan Terraria] Lukisan yang dapat dipasang di dinding."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "|Pohon Kehidupan Bahagia|",
+    "description": "[Kolaborasi dengan Terraria] Lukisan yang dapat dipasang di dinding."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Bunga Matahari",
+    "description": "[Kolaborasi dengan Terraria] Bunga matahari untuk dekorasi. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Model Pohon Terraria A",
+    "description": "[Kolaborasi dengan Terraria] Model pohon untuk dekorasi. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Model Pohon Terraria B",
+    "description": "[Kolaborasi dengan Terraria] Model pohon untuk dekorasi. Tidak ada material yang bisa didapatkan dari struktur ini."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Model Pohon Terraria C",
+    "description": "[Kolaborasi dengan Terraria] Model pohon untuk dekorasi. Tidak ada material yang bisa didapatkan dari struktur ini."
   },
   "Zabuton": {
     "localized_name": "Bantal Duduk Jepang",

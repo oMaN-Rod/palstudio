@@ -17,10 +17,10 @@
   },
   "Alien": {
     "localized_name": "未知生物细胞",
-    "description": "攻击力+10.0% 火属性伤害减免15.0% 雷属性伤害减免15.0%"
+    "description": "攻击力+10.0% 火属性伤害减少15.0% 雷属性伤害减少15.0%"
   },
   "Attack_ACC_up1": {
-    "localized_name": "提升攻击Lv1",
+    "localized_name": "提升攻击 Lv1",
     "description": "攻击 +5.0%"
   },
   "Attack_ACC_up1_Armor": {
@@ -28,11 +28,11 @@
     "description": "攻击 +3.0%"
   },
   "Attack_ACC_up1_Otomo_Only_Equip": {
-    "localized_name": "帕鲁攻击力增加Lv1",
+    "localized_name": "帕鲁攻击力增加 Lv1",
     "description": "攻击 +4.0%"
   },
   "Attack_ACC_up2": {
-    "localized_name": "提升攻击Lv2",
+    "localized_name": "提升攻击 Lv2",
     "description": "攻击 +10.0%"
   },
   "Attack_ACC_up2_Armor": {
@@ -40,11 +40,11 @@
     "description": "攻击 +6.0%"
   },
   "Attack_ACC_up2_Otomo_Only_Equip": {
-    "localized_name": "帕鲁攻击力增加Lv2",
+    "localized_name": "帕鲁攻击力增加 Lv2",
     "description": "攻击 +8.0%"
   },
   "Attack_ACC_up3": {
-    "localized_name": "提升攻击Lv3",
+    "localized_name": "提升攻击 Lv3",
     "description": "攻击 +15.0%"
   },
   "Attack_ACC_up3_Armor": {
@@ -52,11 +52,11 @@
     "description": "攻击 +9.0%"
   },
   "Attack_ACC_up3_Otomo_Only_Equip": {
-    "localized_name": "帕鲁攻击力增加Lv3",
+    "localized_name": "帕鲁攻击力增加 Lv3",
     "description": "攻击 +12.0%"
   },
   "Attack_ACC_up4": {
-    "localized_name": "提升攻击Lv4",
+    "localized_name": "提升攻击 Lv4",
     "description": "攻击 +20.0%"
   },
   "Attack_ACC_up4_Armor": {
@@ -64,7 +64,7 @@
     "description": "攻击 +12.0%"
   },
   "Attack_ACC_up4_Otomo_Only_Equip": {
-    "localized_name": "帕鲁攻击力增加Lv4",
+    "localized_name": "帕鲁攻击力增加 Lv4",
     "description": "攻击 +16.0%"
   },
   "AutoHPRegeneRate_Passive": {
@@ -568,19 +568,19 @@
     "description": "工作速度 +75.0%"
   },
   "Defense_ACC_up1_Otomo_Only_Equip": {
-    "localized_name": "帕鲁防御力增加Lv1",
+    "localized_name": "帕鲁防御力增加 Lv1",
     "description": "防御 +5.0%"
   },
   "Defense_ACC_up2_Otomo_Only_Equip": {
-    "localized_name": "帕鲁防御力增加Lv2",
+    "localized_name": "帕鲁防御力增加 Lv2",
     "description": "防御 +10.0%"
   },
   "Defense_ACC_up3_Otomo_Only_Equip": {
-    "localized_name": "帕鲁防御力增加Lv3",
+    "localized_name": "帕鲁防御力增加 Lv3",
     "description": "防御 +15.0%"
   },
   "Defense_ACC_up4_Otomo_Only_Equip": {
-    "localized_name": "帕鲁防御力增加Lv4",
+    "localized_name": "帕鲁防御力增加 Lv4",
     "description": "防御 +20.0%"
   },
   "Deffence_down1": {
@@ -610,6 +610,14 @@
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "爆炸伤害无效",
     "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "治外法权",
+    "description": "改善交易价格+25.0%（不可叠加） 与他并肩作战时，一切犯罪行为均被视为合法"
+  },
+  "ElectricBoss": {
+    "localized_name": "烈焰之心",
+    "description": "陷入点燃状态时，生命值会快速恢复 玩家每跳舞1秒， 阿克塞尔的攻击力和防御力+3.0% 该效果最多可累积30层 距离上次累积超过10秒后，每秒减少3层"
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "喜欢戏水",
@@ -936,7 +944,7 @@
     "description": "水属性攻击伤害增加20.0%"
   },
   "ElementResist_Aqua_1": {
-    "localized_name": "减轻水属性伤害Lv1",
+    "localized_name": "减轻水属性伤害 Lv1",
     "description": "水属性伤害减少15.0%"
   },
   "ElementResist_Aqua_1_PAL": {
@@ -944,19 +952,19 @@
     "description": "水属性伤害减少10.0%"
   },
   "ElementResist_Aqua_2": {
-    "localized_name": "减轻水属性伤害Lv2",
+    "localized_name": "减轻水属性伤害 Lv2",
     "description": "水属性伤害减少25.0%"
   },
   "ElementResist_Aqua_3": {
-    "localized_name": "减轻水属性伤害Lv3",
+    "localized_name": "减轻水属性伤害 Lv3",
     "description": "水属性伤害减少30.0%"
   },
   "ElementResist_Aqua_4": {
-    "localized_name": "减轻水属性伤害Lv4",
+    "localized_name": "减轻水属性伤害 Lv4",
     "description": "水属性伤害减少35.0%"
   },
   "ElementResist_Dark_1": {
-    "localized_name": "减轻暗属性伤害Lv1",
+    "localized_name": "减轻暗属性伤害 Lv1",
     "description": "暗属性伤害减少15.0%"
   },
   "ElementResist_Dark_1_PAL": {
@@ -964,19 +972,19 @@
     "description": "暗属性伤害减少10.0%"
   },
   "ElementResist_Dark_2": {
-    "localized_name": "减轻暗属性伤害Lv2",
+    "localized_name": "减轻暗属性伤害 Lv2",
     "description": "暗属性伤害减少25.0%"
   },
   "ElementResist_Dark_3": {
-    "localized_name": "减轻暗属性伤害Lv3",
+    "localized_name": "减轻暗属性伤害 Lv3",
     "description": "暗属性伤害减少30.0%"
   },
   "ElementResist_Dark_4": {
-    "localized_name": "减轻暗属性伤害Lv4",
+    "localized_name": "减轻暗属性伤害 Lv4",
     "description": "暗属性伤害减少35.0%"
   },
   "ElementResist_Dragon_1": {
-    "localized_name": "减轻龙属性伤害Lv1",
+    "localized_name": "减轻龙属性伤害 Lv1",
     "description": "龙属性伤害减少15.0%"
   },
   "ElementResist_Dragon_1_PAL": {
@@ -984,19 +992,19 @@
     "description": "龙属性伤害减少10.0%"
   },
   "ElementResist_Dragon_2": {
-    "localized_name": "减轻龙属性伤害Lv2",
+    "localized_name": "减轻龙属性伤害 Lv2",
     "description": "龙属性伤害减少25.0%"
   },
   "ElementResist_Dragon_3": {
-    "localized_name": "减轻龙属性伤害Lv3",
+    "localized_name": "减轻龙属性伤害 Lv3",
     "description": "龙属性伤害减少30.0%"
   },
   "ElementResist_Dragon_4": {
-    "localized_name": "减轻龙属性伤害Lv4",
+    "localized_name": "减轻龙属性伤害 Lv4",
     "description": "龙属性伤害减少35.0%"
   },
   "ElementResist_Earth_1": {
-    "localized_name": "减轻地属性伤害Lv1",
+    "localized_name": "减轻地属性伤害 Lv1",
     "description": "地属性伤害减少15.0%"
   },
   "ElementResist_Earth_1_PAL": {
@@ -1004,19 +1012,19 @@
     "description": "地属性伤害减少10.0%"
   },
   "ElementResist_Earth_2": {
-    "localized_name": "减轻地属性伤害Lv2",
+    "localized_name": "减轻地属性伤害 Lv2",
     "description": "地属性伤害减少25.0%"
   },
   "ElementResist_Earth_3": {
-    "localized_name": "减轻地属性伤害Lv3",
+    "localized_name": "减轻地属性伤害 Lv3",
     "description": "地属性伤害减少30.0%"
   },
   "ElementResist_Earth_4": {
-    "localized_name": "减轻地属性伤害Lv4",
+    "localized_name": "减轻地属性伤害 Lv4",
     "description": "地属性伤害减少35.0%"
   },
   "ElementResist_Fire_1": {
-    "localized_name": "减轻火属性伤害Lv1",
+    "localized_name": "减轻火属性伤害 Lv1",
     "description": "火属性伤害减少15.0%"
   },
   "ElementResist_Fire_1_PAL": {
@@ -1024,19 +1032,19 @@
     "description": "火属性伤害减少10.0%"
   },
   "ElementResist_Fire_2": {
-    "localized_name": "减轻火属性伤害Lv2",
+    "localized_name": "减轻火属性伤害 Lv2",
     "description": "火属性伤害减少25.0%"
   },
   "ElementResist_Fire_3": {
-    "localized_name": "减轻火属性伤害Lv3",
+    "localized_name": "减轻火属性伤害 Lv3",
     "description": "火属性伤害减少30.0%"
   },
   "ElementResist_Fire_4": {
-    "localized_name": "减轻火属性伤害Lv4",
+    "localized_name": "减轻火属性伤害 Lv4",
     "description": "火属性伤害减少35.0%"
   },
   "ElementResist_Ice_1": {
-    "localized_name": "减轻冰属性伤害Lv1",
+    "localized_name": "减轻冰属性伤害 Lv1",
     "description": "冰属性伤害减少15.0%"
   },
   "ElementResist_Ice_1_PAL": {
@@ -1044,19 +1052,19 @@
     "description": "冰属性伤害减少10.0%"
   },
   "ElementResist_Ice_2": {
-    "localized_name": "减轻冰属性伤害Lv2",
+    "localized_name": "减轻冰属性伤害 Lv2",
     "description": "冰属性伤害减少25.0%"
   },
   "ElementResist_Ice_3": {
-    "localized_name": "减轻冰属性伤害Lv3",
+    "localized_name": "减轻冰属性伤害 Lv3",
     "description": "冰属性伤害减少30.0%"
   },
   "ElementResist_Ice_4": {
-    "localized_name": "减轻冰属性伤害Lv4",
+    "localized_name": "减轻冰属性伤害 Lv4",
     "description": "冰属性伤害减少35.0%"
   },
   "ElementResist_Leaf_1": {
-    "localized_name": "减轻草属性伤害Lv1",
+    "localized_name": "减轻草属性伤害 Lv1",
     "description": "草属性伤害减少15.0%"
   },
   "ElementResist_Leaf_1_PAL": {
@@ -1064,19 +1072,19 @@
     "description": "草属性伤害减少10.0%"
   },
   "ElementResist_Leaf_2": {
-    "localized_name": "减轻草属性伤害Lv2",
+    "localized_name": "减轻草属性伤害 Lv2",
     "description": "草属性伤害减少25.0%"
   },
   "ElementResist_Leaf_3": {
-    "localized_name": "减轻草属性伤害Lv3",
+    "localized_name": "减轻草属性伤害 Lv3",
     "description": "草属性伤害减少30.0%"
   },
   "ElementResist_Leaf_4": {
-    "localized_name": "减轻草属性伤害Lv4",
+    "localized_name": "减轻草属性伤害 Lv4",
     "description": "草属性伤害减少35.0%"
   },
   "ElementResist_Normal_1": {
-    "localized_name": "减轻无属性伤害Lv1",
+    "localized_name": "减轻无属性伤害 Lv1",
     "description": "无属性伤害减少15.0%"
   },
   "ElementResist_Normal_1_PAL": {
@@ -1084,19 +1092,19 @@
     "description": "无属性伤害减少10.0%"
   },
   "ElementResist_Normal_2": {
-    "localized_name": "减轻无属性伤害Lv2",
+    "localized_name": "减轻无属性伤害 Lv2",
     "description": "无属性伤害减少25.0%"
   },
   "ElementResist_Normal_3": {
-    "localized_name": "减轻无属性伤害Lv3",
+    "localized_name": "减轻无属性伤害 Lv3",
     "description": "无属性伤害减少30.0%"
   },
   "ElementResist_Normal_4": {
-    "localized_name": "减轻无属性伤害Lv4",
+    "localized_name": "减轻无属性伤害 Lv4",
     "description": "无属性伤害减少35.0%"
   },
   "ElementResist_Thunder_1": {
-    "localized_name": "减轻雷属性伤害Lv1",
+    "localized_name": "减轻雷属性伤害 Lv1",
     "description": "雷属性伤害减少15.0%"
   },
   "ElementResist_Thunder_1_PAL": {
@@ -1104,20 +1112,24 @@
     "description": "雷属性伤害减少10.0%"
   },
   "ElementResist_Thunder_2": {
-    "localized_name": "减轻雷属性伤害Lv2",
+    "localized_name": "减轻雷属性伤害 Lv2",
     "description": "雷属性伤害减少25.0%"
   },
   "ElementResist_Thunder_3": {
-    "localized_name": "减轻雷属性伤害Lv3",
+    "localized_name": "减轻雷属性伤害 Lv3",
     "description": "雷属性伤害减少30.0%"
   },
   "ElementResist_Thunder_4": {
-    "localized_name": "减轻雷属性伤害Lv4",
+    "localized_name": "减轻雷属性伤害 Lv4",
     "description": "雷属性伤害减少35.0%"
   },
   "EternalFlame": {
     "localized_name": "永炎",
     "description": "火属性攻击伤害增加30.0% 雷属性攻击伤害增加30.0%"
+  },
+  "ForestBoss": {
+    "localized_name": "保护执行",
+    "description": "对帕鲁造成的伤害-999.0% 对人类造成的伤害+150.0%"
   },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "队伍帕鲁信赖度的上升量增加",
@@ -1127,24 +1139,48 @@
     "localized_name": "FullStomach_Down_1_BossDefeat",
     "description": "减少饱腹度下降速度<NumBlue_13>+10.0%</>"
   },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "生物改造",
+    "description": "SAN值不会下降 若他在队伍中，手术费用-50%（不可叠加） 若他在据点里，分派到配种牧场的帕鲁产蛋速度+50.0%（不可叠加）"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "天衣无缝",
+    "description": "免疫所有异常状态 受到的所有属性伤害减少15.0% 移动速度提升+20.0% 最大耐力+50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "动手吧！",
+    "description": "使用伙伴技能攻击时，攻击力和防御力+50.0% 若她在队伍中，击败敌人时，有10%的概率掉落金币（不可叠加）"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "沙域之主",
+    "description": "若他在队伍中，通缉犯讨伐证明的掉落量+100.0%（不可叠加） 与他并肩作战时，一切犯罪行为均被视为合法"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "慈爱鼓舞",
+    "description": "发动伙伴技能时，恢复目标的攻击力在30秒内+50.0%"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "狂花碎月",
+    "description": "夜晚期间，玩家的移动速度+15.0%（不可叠加） 玩家的近战攻击伤害+20.0%（不可叠加） 玩家的近战攻击速度+20.0%（不可叠加）"
+  },
   "GYM_NAME_Desert": {
     "localized_name": "帕洛斯群岛自卫队干部",
     "description": "攻击 +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Forest": {
-    "localized_name": "帕鲁保护团体-创始人",
+    "localized_name": "帕鲁保护团体 创始人",
     "description": "攻击 +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Meadow": {
     "localized_name": "雷恩盗猎团的干部",
-    "description": "攻击+20.0% 移动速度提升10.0%"
+    "description": "攻击+20.0% 移动速度提升+10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "月花众的首领",
     "description": "攻击 +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Snow": {
-    "localized_name": "帕鲁基因研究部队-队长",
+    "localized_name": "帕鲁基因研究部队 队长",
     "description": "攻击 +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Viking": {
@@ -1152,23 +1188,31 @@
     "description": "攻击 +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Volcano": {
-    "localized_name": "永炎同心会-灵魂领袖",
+    "localized_name": "永炎同心会 灵魂领袖",
     "description": "攻击 +20.0% MoveSpeed +10.0%"
   },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "极限脉动",
+    "description": "免疫点燃伤害 玩家每跳舞1秒， 阿克塞尔 & 波鲁杰克斯的攻击力和防御力+1.0% 该效果最多可累积30层 距离上次累积超过10秒后，每秒减少3层"
+  },
+  "GrassBoss": {
+    "localized_name": "交出来！",
+    "description": "若她在队伍中，击败敌人时，道具掉落量+30.0%（不可叠加） 若她在队伍中，击败敌人时，有10%的概率掉落金币（不可叠加）"
+  },
   "HP_ACC_up1": {
-    "localized_name": "提升生命值Lv1",
+    "localized_name": "提升生命值 Lv1",
     "description": "最大HP +10.0%"
   },
   "HP_ACC_up2": {
-    "localized_name": "提升生命值Lv2",
+    "localized_name": "提升生命值 Lv2",
     "description": "最大HP +15.0%"
   },
   "HP_ACC_up3": {
-    "localized_name": "提升生命值Lv3",
+    "localized_name": "提升生命值 Lv3",
     "description": "最大HP +20.0%"
   },
   "HP_ACC_up4": {
-    "localized_name": "提升生命值Lv4",
+    "localized_name": "提升生命值 Lv4",
     "description": "最大HP +25.0%"
   },
   "Invader": {
@@ -1197,34 +1241,34 @@
   },
   "Legend": {
     "localized_name": "传说",
-    "description": "攻击+20.0% 防御+20.0% 移动速度提升20.0%"
+    "description": "攻击+20.0% 防御+20.0% 移动速度提升+20.0%"
   },
   "MaxInventoryWeight_up": {
-    "localized_name": "提升负重上限Lv1",
+    "localized_name": "提升负重上限 Lv1",
     "description": "负重上限 +50.0%"
   },
   "MaxInventoryWeight_up2": {
-    "localized_name": "提升负重上限Lv2",
+    "localized_name": "提升负重上限 Lv2",
     "description": "负重上限 +150.0%"
   },
   "MaxInventoryWeight_up3": {
-    "localized_name": "提升负重上限Lv3",
+    "localized_name": "提升负重上限 Lv3",
     "description": "负重上限 +200.0%"
   },
   "MaxInventoryWeight_up_Equip_1": {
-    "localized_name": "提升负重上限Lv1",
+    "localized_name": "提升负重上限 Lv1",
     "description": "负重上限 +50.0%"
   },
   "MaxInventoryWeight_up_Equip_2": {
-    "localized_name": "提升负重上限Lv2",
+    "localized_name": "提升负重上限 Lv2",
     "description": "负重上限 +100.0%"
   },
   "MaxInventoryWeight_up_Equip_3": {
-    "localized_name": "提升负重上限Lv3",
+    "localized_name": "提升负重上限 Lv3",
     "description": "负重上限 +200.0%"
   },
   "MaxInventoryWeight_up_Equip_4": {
-    "localized_name": "提升负重上限Lv4",
+    "localized_name": "提升负重上限 Lv4",
     "description": "负重上限 +300.0%"
   },
   "MiniNushi": {
@@ -1233,15 +1277,15 @@
   },
   "MoveSpeed_up_1": {
     "localized_name": "灵活",
-    "description": "移动速度提升10.0%"
+    "description": "移动速度提升+10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "运动健将",
-    "description": "移动速度提升20.0%"
+    "description": "移动速度提升+20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "神速",
-    "description": "移动速度提升30.0%"
+    "description": "移动速度提升+30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "育婴师",
@@ -1249,15 +1293,15 @@
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "重装甲",
-    "description": "<Status_Up>免疫</>爆破伤害"
+    "description": "免疫爆炸伤害"
   },
   "MutationPal_Immortal": {
     "localized_name": "不死之身",
-    "description": "窃取生命+5.0% 帕鲁生命值自然恢复量+100.0% 攻击力+15.0%"
+    "description": "造成伤害时将恢复等同于伤害量5.0%的生命值 帕鲁生命值自然恢复量+100.0% 攻击力+15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "特殊体质",
-    "description": "帕鲁和玩家的生命值自然恢复量+50.0% 防御力+25.0% <Status_Up>免疫</>中毒伤害 <Status_Up>免疫</>灼烧伤害"
+    "description": "帕鲁和玩家的生命值自然恢复量+50.0% 防御力+25.0% 免疫中毒伤害 免疫灼烧伤害"
   },
   "NightOwl": {
     "localized_name": "夜猫子",
@@ -1281,7 +1325,7 @@
   },
   "OctaviaArmorVampire": {
     "localized_name": "血液燃料",
-    "description": "会吸收造成伤害的一部分恢复自身的HP。 即使到夜晚也不会睡觉，可以一直工作。"
+    "description": "造成伤害时将恢复等同于伤害量1.0%的生命值"
   },
   "PAL_ALLAttack_down1": {
     "localized_name": "胆小",
@@ -1372,20 +1416,20 @@
     "description": "攻击 +15.0% 防御 -15.0%"
   },
   "PalExp_Increase_1_Otomo_Only_Equip": {
-    "localized_name": "帕鲁经验获取增加Lv1",
+    "localized_name": "帕鲁经验获取增加 Lv1",
     "description": "PalExp_Increase +30.0%"
   },
   "PalExp_Increase_2_Otomo_Only_Equip": {
-    "localized_name": "帕鲁经验获取增加Lv2",
+    "localized_name": "帕鲁经验获取增加 Lv2",
     "description": "PalExp_Increase +40.0%"
   },
   "PalExp_Increase_3_Otomo_Only_Equip": {
-    "localized_name": "帕鲁经验获取增加Lv3",
+    "localized_name": "帕鲁经验获取增加 Lv3",
     "description": "PalExp_Increase +50.0%"
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "防过劳帮手",
-    "description": "玩家的耐力消耗量减缓+<NumBlue_13>5.0</>%"
+    "description": "玩家的耐力消耗量减缓+5.0%"
   },
   "Rare": {
     "localized_name": "稀有",
@@ -1402,6 +1446,10 @@
   "RideJumpCount_Increase2": {
     "localized_name": "凌空微步",
     "description": "骑乘期间连续跳跃次数+2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "月花美刃",
+    "description": "夜晚期间，玩家的移动速度+15.0%（不可叠加） 与她并肩作战时，玩家的近战攻击 不消耗耐力，且必定造成暴击"
   },
   "SalePrice_Down_1": {
     "localized_name": "寒酸",
@@ -1421,15 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "小小心意",
-    "description": "自身道具掉落量+15.0%"
+    "description": "该帕鲁道具掉落量+15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "奉献精神",
-    "description": "自身道具掉落量+50.0%"
+    "description": "该帕鲁道具掉落量+50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "慷慨就义",
-    "description": "自身道具掉落量+100.0%"
+    "description": "该帕鲁道具掉落量+100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "基因改造",
+    "description": "SAN值不会下降 若他在队伍中，研究速度+30.0%（不可叠加） 若他在据点里，突变概率+2.0%（不可叠加）"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "矢志不移",
+    "description": "免疫硬直 免疫击退 使用伙伴技能攻击时，比约恩 & 霜牙王的攻击力和防御力在15秒内+30.0%（不可叠加）"
+  },
+  "SorajimaBoss": {
+    "localized_name": "澄心如镜",
+    "description": "免疫所有异常状态 自然恢复速度+500.0% 生命值越高，造成的伤害越高（最高+50.0%）"
   },
   "SphereModule_Curve": {
     "localized_name": "投掷曲线+1",
@@ -1472,23 +1532,23 @@
     "description": "最大耐力+75.0% ※此效果仅对可骑乘的帕鲁有效。"
   },
   "StonDrop_Boost_1": {
-    "localized_name": "提升采矿量Lv1",
+    "localized_name": "提升采矿量 Lv1",
     "description": "石材/矿石掉落量稍微增加"
   },
   "StonDrop_Boost_2": {
-    "localized_name": "提升采矿量Lv2",
+    "localized_name": "提升采矿量 Lv2",
     "description": "石材/矿石掉落量增加"
   },
   "StonDrop_Boost_3": {
-    "localized_name": "提升采矿量Lv3",
+    "localized_name": "提升采矿量 Lv3",
     "description": "石材/矿石掉落量显著增加"
   },
   "StonDrop_Boost_4": {
-    "localized_name": "提升采矿量Lv4",
+    "localized_name": "提升采矿量 Lv4",
     "description": "石材/矿石掉落量大量增加"
   },
   "StonDrop_Boost_5": {
-    "localized_name": "提升采矿量Lv5",
+    "localized_name": "提升采矿量 Lv5",
     "description": "石材/矿石掉落量极大量增加"
   },
   "StonWoodDrop_Boost": {
@@ -1497,50 +1557,50 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "悠然泳姿",
-    "description": "水上移动速度提升30.0%"
+    "description": "水上移动速度提升+30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "游泳健将",
-    "description": "水上移动速度提升40.0%"
+    "description": "水上移动速度提升+40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "破浪王者",
-    "description": "水上移动速度提升50.0%"
+    "description": "水上移动速度提升+50.0%"
   },
   "TemperatureResist_Cold1": {
-    "localized_name": "耐寒Lv1",
+    "localized_name": "耐寒 Lv1",
     "description": "TemperatureResist_Cold +1.0"
   },
   "TemperatureResist_Cold2": {
-    "localized_name": "耐寒Lv2",
+    "localized_name": "耐寒 Lv2",
     "description": "TemperatureResist_Cold +2.0"
   },
   "TemperatureResist_Cold3": {
-    "localized_name": "耐寒Lv3",
+    "localized_name": "耐寒 Lv3",
     "description": "TemperatureResist_Cold +3.0"
   },
   "TemperatureResist_Heat1": {
-    "localized_name": "耐暑Lv1",
+    "localized_name": "耐暑 Lv1",
     "description": "TemperatureResist_Heat +1.0"
   },
   "TemperatureResist_Heat1Cold1": {
-    "localized_name": "耐暑Lv1 / 耐寒Lv1",
+    "localized_name": "耐暑 Lv1 / 耐寒 Lv1",
     "description": "TemperatureResist_Cold +1.0 TemperatureResist_Heat +1.0"
   },
   "TemperatureResist_Heat2": {
-    "localized_name": "耐暑Lv2",
+    "localized_name": "耐暑 Lv2",
     "description": "TemperatureResist_Heat +2.0"
   },
   "TemperatureResist_Heat2Cold2": {
-    "localized_name": "耐暑Lv2 / 耐寒Lv2",
+    "localized_name": "耐暑 Lv2 / 耐寒 Lv2",
     "description": "TemperatureResist_Cold +2.0 TemperatureResist_Heat +2.0"
   },
   "TemperatureResist_Heat3": {
-    "localized_name": "耐暑Lv3",
+    "localized_name": "耐暑 Lv3",
     "description": "TemperatureResist_Heat +3.0"
   },
   "TemperatureResist_Heat3Cold3": {
-    "localized_name": "耐暑Lv3 / 耐寒Lv3",
+    "localized_name": "耐暑 Lv3 / 耐寒 Lv3",
     "description": "TemperatureResist_Cold +3.0 TemperatureResist_Heat +3.0"
   },
   "Test_PalEgg_HatchingSpeed_Up": {
@@ -1569,46 +1629,50 @@
   },
   "Vampire": {
     "localized_name": "吸血鬼",
-    "description": "会吸收造成伤害的一部分恢复自身的HP。 即使到夜晚也不会睡觉，可以一直工作。"
+    "description": "造成伤害时将恢复等同于伤害量5.0%的生命值 即使到夜晚也不会睡觉，可以一直工作。"
+  },
+  "VikingBoss": {
+    "localized_name": "不屈不挠",
+    "description": "免疫硬直 免疫击退 受到致命伤害时，会以1点生命值存活，并进入持续10秒的无敌状态，期间攻击力+100.0% 效果结束后陷入濒死状态"
   },
   "Witch": {
     "localized_name": "魔女",
     "description": "暗属性攻击伤害增加30.0% 冰属性攻击伤害增加30.0%"
   },
   "WoodDrop_Boost_1": {
-    "localized_name": "提升伐木量Lv1",
+    "localized_name": "提升伐木量 Lv1",
     "description": "木材掉落量稍微增加"
   },
   "WoodDrop_Boost_2": {
-    "localized_name": "提升伐木量Lv2",
+    "localized_name": "提升伐木量 Lv2",
     "description": "木材掉落量增加"
   },
   "WoodDrop_Boost_3": {
-    "localized_name": "提升伐木量Lv3",
+    "localized_name": "提升伐木量 Lv3",
     "description": "木材掉落量显著增加"
   },
   "WoodDrop_Boost_4": {
-    "localized_name": "提升伐木量Lv4",
+    "localized_name": "提升伐木量 Lv4",
     "description": "木材掉落量大量增加"
   },
   "WoodDrop_Boost_5": {
-    "localized_name": "提升伐木量Lv5",
+    "localized_name": "提升伐木量 Lv5",
     "description": "木材掉落量极大量增加"
   },
   "WorkSpeed_ACC_up1": {
-    "localized_name": "高速工作Lv1",
+    "localized_name": "高速工作 Lv1",
     "description": "工作速度 +10.0%"
   },
   "WorkSpeed_ACC_up2": {
-    "localized_name": "高速工作Lv2",
+    "localized_name": "高速工作 Lv2",
     "description": "工作速度 +15.0%"
   },
   "WorkSpeed_ACC_up3": {
-    "localized_name": "高速工作Lv3",
+    "localized_name": "高速工作 Lv3",
     "description": "工作速度 +20.0%"
   },
   "WorkSpeed_ACC_up4": {
-    "localized_name": "高速工作Lv4",
+    "localized_name": "高速工作 Lv4",
     "description": "工作速度 +25.0%"
   },
   "WorkSuitabilityAddRank_MonsterFarm_1": {
@@ -1619,13 +1683,17 @@
     "localized_name": "牧场之主",
     "description": "牧场的工作适应性+2"
   },
+  "WorldTreeDragon": {
+    "localized_name": "恒稳态",
+    "description": "帕鲁生命值自然恢复量+1000.0% 骑乘期间，玩家受到敌人攻击时不会受到伤害（仍会受到即死效果） 世界树区域的树木/矿石不会因接近而消失"
+  },
   "WorldTree_ATK": {
     "localized_name": "双刃圣剑",
-    "description": "攻击<NumBlue_13>+</>50.0% 防御-30.0% 世界树区域的树木/矿石不会因接近而消失"
+    "description": "攻击+50.0% 防御-30.0% 世界树区域的树木/矿石不会因接近而消失"
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "破坏神",
-    "description": "攻击<NumBlue_13>+</>40.0% 防御<NumBlue_13>+</>20.0% 最大HP-50.0% 世界树区域的树木/矿石不会因接近而消失"
+    "description": "攻击+40.0% 防御+20.0% 最大HP-50.0% 世界树区域的树木/矿石不会因接近而消失"
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "恶魔之手",
@@ -1633,11 +1701,11 @@
   },
   "WorldTree_DEF": {
     "localized_name": "守护圣盾",
-    "description": "防御<NumBlue_13>+</>50.0% 攻击-30.0% 世界树区域的树木/矿石不会因接近而消失"
+    "description": "防御+50.0% 攻击-30.0% 世界树区域的树木/矿石不会因接近而消失"
   },
   "WorldTree_FullStomach": {
     "localized_name": "神树苗床",
-    "description": "减少饱腹度下降速度<NumBlue_13>+50.0%</> 生命值-20.0<NumRed_13>%</> 世界树区域的树木/矿石不会因接近而消失"
+    "description": "减少饱腹度下降速度+50.0% 最大生命值-20.0% 世界树区域的树木/矿石不会因接近而消失"
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "次元跳跃",
@@ -1668,19 +1736,19 @@
     "description": "ForYakushimaDefenceRate +30.0%"
   },
   "defense_ACC_up1": {
-    "localized_name": "提升防御Lv1",
+    "localized_name": "提升防御 Lv1",
     "description": "防御 +10.0%"
   },
   "defense_ACC_up2": {
-    "localized_name": "提升防御Lv2",
+    "localized_name": "提升防御 Lv2",
     "description": "防御 +15.0%"
   },
   "defense_ACC_up3": {
-    "localized_name": "提升防御Lv3",
+    "localized_name": "提升防御 Lv3",
     "description": "防御 +20.0%"
   },
   "defense_ACC_up4": {
-    "localized_name": "提升防御Lv4",
+    "localized_name": "提升防御 Lv4",
     "description": "防御 +25.0%"
   }
 }

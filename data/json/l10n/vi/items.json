@@ -65,7 +65,7 @@
   },
   "Accessory_DFHP_1": {
     "localized_name": "Đai Warsect Terra",
-    "description": "Phụ kiện giúp tăng đáng kể Phòng Thủ và Máu."
+    "description": "Phụ kiện giúp tăng đáng kể Phòng Thủ và Máu tối đa."
   },
   "Accessory_DarkResist_1": {
     "localized_name": "Nhẫn Kháng Hệ Bóng Tối",
@@ -105,7 +105,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "Trang Phục Chống Cháy Nổ",
-    "description": "Trang phục được làm từ sợi đặc biệt, mỏng nhẹ nhưng vô cùng bền chắn. Miễn nhiễm với sát thương từ các vụ nổ."
+    "description": "Đồ lót được làm từ “UniqueMaterial Mothman”. Có cơ chế triệt tiêu chấn động từ các vụ nổ xung quanh, vô hiệu hóa sát thương nổ lên người trang bị và Pal đang cùng chiến đấu."
   },
   "Accessory_FireResist_1": {
     "localized_name": "Nhẫn Kháng Hệ Lửa",
@@ -121,7 +121,7 @@
   },
   "Accessory_HCHP_1": {
     "localized_name": "Bùa Hộ Mệnh Đội Tiền Trạm",
-    "description": "Phụ kiện có tác dụng Chịu Nhiệt/Chịu Lạnh rất tốt. Có thể tăng đáng kể lượng Máu."
+    "description": "Phụ kiện có khả năng Chịu Nhiệt/Chịu Lạnh rất tốt. Có thể tăng đáng kể lượng Máu tối đa."
   },
   "Accessory_HCMW_1": {
     "localized_name": "Bùa Hộ Mệnh Thương Nhân Lang Thang",
@@ -129,15 +129,15 @@
   },
   "Accessory_HP_1": {
     "localized_name": "Mặt Dây Chuyền Tăng Máu",
-    "description": "Phụ kiện giúp tăng Máu."
+    "description": "Phụ kiện giúp tăng Máu tối đa."
   },
   "Accessory_HP_2": {
     "localized_name": "Mặt Dây Chuyền Tăng Máu",
-    "description": "Phụ kiện giúp tăng Máu."
+    "description": "Phụ kiện giúp tăng Máu tối đa."
   },
   "Accessory_HP_3": {
     "localized_name": "Mặt Dây Chuyền Tăng Máu",
-    "description": "Phụ kiện giúp tăng Máu."
+    "description": "Phụ kiện giúp tăng Máu tối đa."
   },
   "Accessory_HeatColdResist_1": {
     "localized_name": "Trang Phục Chấp Mọi Thời Tiết",
@@ -229,7 +229,7 @@
   },
   "Accessory_NonkChecker_1": {
     "localized_name": "Kính Nhà Huấn Luyện Pal",
-    "description": "Kính của Nhà Huấn Luyện Pal. Người đeo không thể giảm Máu của mục tiêu tấn công xuống dưới 1. Có thể thấy được tài năng ẩn giấu của Pal."
+    "description": "Kính của Nhà Huấn Luyện Pal. Người đeo không thể giảm Máu của mục tiêu tấn công xuống dưới 1. Có thể thấy được tiềm năng ẩn giấu của Pal."
   },
   "Accessory_Nonkilling": {
     "localized_name": "Nhẫn Hòa Bình",
@@ -301,7 +301,7 @@
   },
   "Accessory_TalentChecker": {
     "localized_name": "Kính Tiềm Năng",
-    "description": "Chiếc kính cho phép bạn nhìn thấy tiềm năng của Pal. Hiển thị các chỉ số về Máu, Tấn Công, và Phòng Thủ theo thang điểm 100."
+    "description": "Chiếc kính cho phép bạn nhìn thấy tiềm năng của Pal. Hiển thị các chỉ số tiềm năng về Máu, Tấn Công, và Phòng Thủ theo thang điểm 100."
   },
   "Accessory_ThunderResist_1": {
     "localized_name": "Nhẫn Kháng Hệ Sấm",
@@ -1434,6 +1434,10 @@
   "Blueprint_FurHelmet_5": {
     "localized_name": "Bản Thiết Kế Phụ Kiện Tóc Lông Vũ 4",
     "description": "Khi sở hữu vật phẩm này, công thức của “FurHelmet 5 (Legendary)| sẽ được mở khóa. Bạn có thể chế tạo tại “Bàn Gia Công Nguyên Thủy|."
+  },
+  "Blueprint_Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Bản Thiết Kế Mô Hình Trứng Astralym",
+    "description": "Khi sở hữu hoặc cất giữ tại Căn Cứ, bạn có thể xây dựng <MapObjectName id=|Furniture PalEgg WorldTreeDragon|/>."
   },
   "Blueprint_GatlingGun_2": {
     "localized_name": "Bản Thiết Kế Súng Nòng Xoay 1",
@@ -3408,12 +3412,12 @@
     "description": "Bằng chứng đánh bại “Dazzi Noct – Hậu Duệ Của Mây Đen|. Chỉ cần sở hữu nó, chỉ số của các Pal trong đội sẽ tăng lên vĩnh viễn."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Chứng Nhận Đánh Bại Kuprok",
-    "description": "Bằng chứng đã đánh bại “Mỏ Quặng Biết Đi Kuprok”. Chỉ cần sở hữu, chỉ số của các Pal trong đội sẽ được tăng vĩnh viễn."
+    "localized_name": "Chứng Nhận Đánh Bại Pierdon",
+    "description": "Bằng chứng đã đánh bại “Mỏ Quặng Biết Đi Pierdon”. Chỉ cần sở hữu, chỉ số của các Pal trong đội sẽ được tăng vĩnh viễn."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Chứng Nhận Đánh Bại Kuprok Cryst",
-    "description": "Bằng chứng đã đánh bại “Núi Băng Di Động Kuprok Cryst”. Chỉ cần sở hữu, chỉ số của các Pal trong đội sẽ được tăng vĩnh viễn."
+    "localized_name": "Chứng Nhận Đánh Bại Pierdon Cryst",
+    "description": "Bằng chứng đã đánh bại “Núi Băng Di Động Pierdon Cryst”. Chỉ cần sở hữu, chỉ số của các Pal trong đội sẽ được tăng vĩnh viễn."
   },
   "BossDefeatReward_Ronin": {
     "localized_name": "Chứng Nhận Đánh Bại Bushi",
@@ -3593,23 +3597,23 @@
   },
   "Cake": {
     "localized_name": "Bánh Kem",
-    "description": "Món ăn dành cho những dịp đặc biệt. Nếu để trong rương ở Trang Trại Phối Giống, Pal ăn món này sẽ có thêm sinh lực và đẻ trứng."
+    "description": "Món ăn dùng trong những dịp ăn mừng. Nếu để trong rương ở “Trang Trại Phối Giống”, Pal ăn món này sẽ có thêm sinh lực và đẻ trứng."
   },
   "Cake02": {
     "localized_name": "Bánh Nấm",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Giúp các Pal được sinh ra có thể dễ dàng phát triển tài năng hơn một chút."
+    "description": "Khi đặt vào rương “Trang Trại Phối Giống”, Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Giúp Pal được sinh ra có thể dễ dàng phát triển tiềm năng hơn một chút."
   },
   "Cake03": {
     "localized_name": "Bánh Rau Củ",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Đẻ được 2 quả trứng một lần."
+    "description": "Khi đặt vào rương “Trang Trại Phối Giống”, Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Đẻ được 2 quả trứng một lần."
   },
   "Cake04": {
     "localized_name": "Bánh Rau Củ Thượng Hạng",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Dễ xảy ra đột biến hơn, đồng thời tài năng cũng dễ phát triển hơn."
+    "description": "Khi đặt vào rương “Trang Trại Phối Giống”, Pal ăn thứ này sẽ được tiếp thêm sinh lực và đẻ trứng. Dễ xảy ra đột biến hơn, đồng thời tiềm năng cũng dễ phát triển hơn."
   },
   "Cake05": {
     "localized_name": "Bánh Đặc Biệt",
-    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn món này sẽ được tiếp thêm sinh lực và tiến hành đẻ trứng. Giúp tăng tỉ lệ trứng thừa hưởng được các kỹ năng bị động hơn từ cha mẹ."
+    "description": "Khi đặt vào rương Trang Trại Phối Giống, các Pal ăn món này sẽ được tiếp thêm sinh lực và tiến hành đẻ trứng. Giúp tăng tỉ lệ trứng thừa hưởng được các kỹ năng bị động từ cha mẹ."
   },
   "CarbonFiber": {
     "localized_name": "Sợi Carbon",
@@ -3633,7 +3637,7 @@
   },
   "Cement": {
     "localized_name": "Xi Măng",
-    "description": "Xi Măng được sử dụng làm vật liệu xây dựng. Có thể được tạo ra tại Factory Hard 01."
+    "description": "Xi Măng được sử dụng làm vật liệu xây dựng. Có thể được tạo ra tại “Factory Hard 01”."
   },
   "Charcoal": {
     "localized_name": "Than Củi",
@@ -3885,7 +3889,7 @@
   },
   "CrudeOil": {
     "localized_name": "Dầu Thô",
-    "description": "Vật liệu có thể tạo ra nhiều sản phẩm khác nhau. Có thể thu được bằng cách lắp đặtMáy Chiết Xuất Dầu Thô tại mỏ dầu."
+    "description": "Vật liệu có thể tạo ra nhiều sản phẩm khác nhau. Có thể thu được bằng cách lắp đặt “Máy Chiết Xuất Dầu Thô” tại mỏ dầu."
   },
   "Curry": {
     "localized_name": "Cà Ri Mammorest",
@@ -3929,7 +3933,7 @@
   },
   "DogCoin": {
     "localized_name": "Đồng Dog Coin",
-    "description": "Đồng xu bí ẩn. Dường như có người sưu tầm chúng. Mimog sở hữu những đồng xu này, nhưng không hiểu sao khi cắt chúng ra lại không thu được xu."
+    "description": "Đồng xu bí ẩn. Dường như có người sưu tầm chúng. Mimog sở hữu những đồng xu này, nhưng không hiểu sao khi xẻ thịt lại không thu được xu."
   },
   "DoubleBarrelShotgun": {
     "localized_name": "Súng Hai Nòng",
@@ -3953,23 +3957,23 @@
   },
   "DroneLauncher": {
     "localized_name": "Thiết Bị Phóng Drone",
-    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 8 chiếc cùng lúc để liên tục áp đảo kẻ địch."
+    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 9 chiếc cùng lúc để liên tục áp đảo kẻ địch."
   },
   "DroneLauncher_2": {
     "localized_name": "Thiết Bị Phóng Drone",
-    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 8 chiếc cùng lúc để liên tục áp đảo kẻ địch."
+    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 9 chiếc cùng lúc để liên tục áp đảo kẻ địch."
   },
   "DroneLauncher_3": {
     "localized_name": "Thiết Bị Phóng Drone",
-    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 8 chiếc cùng lúc để liên tục áp đảo kẻ địch."
+    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 9 chiếc cùng lúc để liên tục áp đảo kẻ địch."
   },
   "DroneLauncher_4": {
     "localized_name": "Thiết Bị Phóng Drone",
-    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 8 chiếc cùng lúc để liên tục áp đảo kẻ địch."
+    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 9 chiếc cùng lúc để liên tục áp đảo kẻ địch."
   },
   "DroneLauncher_5": {
     "localized_name": "Thiết Bị Phóng Drone",
-    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 8 chiếc cùng lúc để liên tục áp đảo kẻ địch."
+    "description": "Thiết bị phóng drone tấn công tự hành. Có thể triển khai tối đa 9 chiếc cùng lúc để liên tục áp đảo kẻ địch."
   },
   "Eaglestew": {
     "localized_name": "Galeclaw Hầm Mềm",
@@ -3982,6 +3986,10 @@
   "Egg": {
     "localized_name": "Trứng",
     "description": "Chiên lên ăn rất ngon, làm nguyên liệu cho các món ăn. Do Chikipi đẻ ra."
+  },
+  "Egg_Gold": {
+    "localized_name": "Trứng Vàng",
+    "description": "Một quả trứng cực kỳ quý hiếm, tỏa ánh vàng lấp lánh. Có thể bán cho thương nhân với giá cao."
   },
   "ElecBaton": {
     "localized_name": "Gậy Điện",
@@ -4137,7 +4145,7 @@
   },
   "Fiber": {
     "localized_name": "Sợi",
-    "description": "Sợi thu được từ cây. Được dùng để chế tạo cung và nhiều thứ khác."
+    "description": "Sợi thu được từ cây. Là vật liệu để chế tạo cung và nhiều thứ khác. Cũng có thể thu được bằng cách phân tách Gỗ tại “Máy Nghiền”."
   },
   "FireOrgan": {
     "localized_name": "Cơ Quan Tạo Lửa",
@@ -4157,7 +4165,7 @@
   },
   "FishingBait_2": {
     "localized_name": "Mồi Câu Cao Cấp",
-    "description": "Mồi câu để thu hút Pal. Đã được cải tiến, khiến Pal dễ cắn câu hơn."
+    "description": "Mồi câu để thu hút Pal. Đã được cải tiến, giúp Pal dễ cắn câu hơn và lượng vật phẩm nhận được khi câu cá tăng lên một ít."
   },
   "FishingBait_2_A": {
     "localized_name": "Mồi Câu May Mắn",
@@ -4169,7 +4177,7 @@
   },
   "FishingBait_3": {
     "localized_name": "Mồi Câu Xa Xỉ",
-    "description": "Mồi câu để thu hút Pal. Đã được cải tiến để giúp tăng nhẹ kích thước vạch hiển thị trong Thử Thách Nhỏ."
+    "description": "Mồi câu để thu hút Pal. Đã được cải tiến để giúp tăng nhẹ kích thước vạch hiển thị trong Thử Thách Nhỏ, và lượng vật phẩm nhận được khi câu cá tăng lên một ít."
   },
   "FishingBait_3_A": {
     "localized_name": "Mồi Câu Mê Hoặc",
@@ -4304,16 +4312,16 @@
     "description": "-"
   },
   "Fruit__defense_01": {
-    "localized_name": "Quả Tăng Lực",
-    "description": "Một loại quả quý giá, cực kỳ khó kiếm. Gia tăng một ít chỉ số “Phòng Thủ| của Pal."
+    "localized_name": "Quả Thủ Hộ",
+    "description": "Một loại quả quý giá, cực kỳ khó kiếm. Gia tăng một ít chỉ số tiềm năng “Phòng Thủ” của Pal."
   },
   "Fruit_attack_01": {
     "localized_name": "Quả Cường Lực",
-    "description": "Một loại quả quý giá, cực kỳ khó kiếm. Gia tăng một ít chỉ số “Tấn Công| của Pal."
+    "description": "Một loại quả quý giá, cực kỳ khó kiếm. Gia tăng một ít chỉ số tiềm năng “Tấn Công” của Pal."
   },
   "Fruit_hp_01": {
     "localized_name": "Quả Sự Sống",
-    "description": "Một loại quả quý giá, cực kỳ khó kiếm. Gia tăng một ít chỉ số “Máu| của Pal."
+    "description": "Một loại quả quý giá, cực kỳ khó kiếm. Gia tăng một ít chỉ số tiềm năng “Máu” của Pal."
   },
   "FurArmor": {
     "localized_name": "Áo Giáp Da Thú",
@@ -5137,7 +5145,7 @@
   },
   "HeadEquip058": {
     "localized_name": "Mũ Shroomer",
-    "description": "Chiếc mũ mô phỏng theo MushroomDragon Dark."
+    "description": "Chiếc mũ mô phỏng theo Shroomer."
   },
   "HeadEquip059": {
     "localized_name": "Phụ Kiện Tóc Ghangler",
@@ -5197,7 +5205,7 @@
   },
   "IceOrgan": {
     "localized_name": "Cơ Quan Kết Băng",
-    "description": "Vật liệu thu được từ Pal hệ Hệ Băng. Dùng để chế tạo Trap MineFreeze và nhiều thứ khác."
+    "description": "Vật liệu thu được từ Pal hệ Hệ Băng. Là vật liệu cho “Trap MineFreeze” và nhiều thứ khác."
   },
   "InkBullet": {
     "localized_name": "Đạn Súng Bắn Decal",
@@ -5285,7 +5293,7 @@
   },
   "IronIngot": {
     "localized_name": "Thỏi Kim Loại Tinh Luyện",
-    "description": "Vật liệu để chế tạo vũ khí và bộ giáp kim loại cao cấp, v.v... Có thể tạo ra bằng cách cho Quặng Kim Loạivà Than Đá vào lò luyện."
+    "description": "Vật liệu để chế tạo vũ khí và bộ giáp kim loại cao cấp, v.v... Có thể tạo ra bằng cách cho Quặng Kim Loại và Than Đá vào lò luyện."
   },
   "JamBun": {
     "localized_name": "Bánh Mì Mứt",
@@ -5389,7 +5397,7 @@
   },
   "LaserMiningTool": {
     "localized_name": "Máy Cắt Plasma Đa Năng",
-    "description": "Thiết bị cầm tay cầm tay có khả năng tích tụ và phóng năng lượng plasma. Từ đào quặng cho đến cho đến đốn gỗ, một mình nó có thể cân hết. Nhờ năng lượng công suất cao, nó còn có thể khai thác được các loại quặng đặc biệt."
+    "description": "Thiết bị cầm tay có khả năng tích tụ và phóng năng lượng plasma. Từ đào quặng cho đến cho đến đốn gỗ, một mình nó có thể cân hết. Nhờ năng lượng công suất cao, nó còn có thể khai thác được các loại quặng đặc biệt."
   },
   "LaserRifle": {
     "localized_name": "Súng Laser",
@@ -5516,12 +5524,12 @@
     "description": "Một viên tinh thể kỳ lạ, có thể sử dụng cho Pal để tăng 1 Lv."
   },
   "MachineParts": {
-    "localized_name": "Đinh Vít",
-    "description": "Linh kiện cần thiết để xây dựng nhiều công trình. Có thể được tạo ra tại Bàn Gia Công Nguyên Thủy."
+    "localized_name": "Đinh",
+    "description": "Linh kiện cần thiết để xây dựng nhiều công trình. Có thể được tạo ra tại “Bàn Gia Công Nguyên Thủy”."
   },
   "MachineParts2": {
     "localized_name": "Bảng Mạch Điện Tử",
-    "description": "Bảng Mạch Điện Tử cần thiết cho việc chế tạo thiết bị phức tạp. Có thể được tạo ra tại Factory Hard 02."
+    "description": "Bảng Mạch Điện Tử cần thiết cho việc chế tạo thiết bị phức tạp. Có thể được tạo ra tại “Factory Hard 02”."
   },
   "MachingunBullet": {
     "localized_name": "Đạn Súng Máy",
@@ -5733,7 +5741,7 @@
   },
   "Milk": {
     "localized_name": "Sữa",
-    "description": "Có thể uống trực tiếp hoặc dùng làm nguyên liệu nấu ăn. Lấy từMozzarina."
+    "description": "Có thể uống trực tiếp hoặc dùng làm nguyên liệu nấu ăn. Lấy từ Mozzarina."
   },
   "MindControlDrug": {
     "localized_name": "Thuốc Tẩy Não",
@@ -6261,143 +6269,143 @@
   },
   "PalEgg_Dark_01": {
     "localized_name": "Trứng Hắc Ám",
-    "description": "PalEgg Dark 01. Cảm nhận được những cử động thất thường bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dark 01. Cảm nhận được những cử động thất thường bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dark_02": {
     "localized_name": "Trứng Hắc Ám",
-    "description": "PalEgg Dark 02. Cảm nhận được những cử động thất thường bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dark 02. Cảm nhận được những cử động thất thường bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dark_03": {
     "localized_name": "Trứng Hắc Ám Lớn",
-    "description": "PalEgg Dark 03. Cảm nhận được nhịp đập tà ác. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dark 03. Cảm nhận được nhịp đập tà ác. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dark_04": {
     "localized_name": "Trứng Hắc Ám Lớn",
-    "description": "PalEgg Dark 04. Cảm nhận được nhịp đập tà ác. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dark 04. Cảm nhận được nhịp đập tà ác. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dark_05": {
     "localized_name": "Trứng Hắc Ám Khổng Lồ",
-    "description": "PalEgg Dark 05. Cảm nhận được linh hồn sâu thẳm đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dark 05. Cảm nhận được linh hồn sâu thẳm đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dragon_01": {
     "localized_name": "Trứng Rồng",
-    "description": "PalEgg Dragon 01. Cảm nhận được những cử động tinh nghịch bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dragon 01. Cảm nhận được những cử động tinh nghịch bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dragon_02": {
     "localized_name": "Trứng Rồng",
-    "description": "PalEgg Dragon 02. Cảm nhận được những cử động tinh nghịch bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dragon 02. Cảm nhận được những cử động tinh nghịch bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dragon_03": {
     "localized_name": "Trứng Rồng Lớn",
-    "description": "PalEgg Dragon 03. Có thể cảm nhận được nhịp đập lạ thường. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dragon 03. Cảm nhận được nhịp đập lạ thường. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dragon_04": {
     "localized_name": "Trứng Rồng Lớn",
-    "description": "PalEgg Dragon 04. Có thể cảm nhận được nhịp đập lạ thường. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dragon 04. Cảm nhận được nhịp đập lạ thường. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Dragon_05": {
     "localized_name": "Trứng Rồng Khổng Lồ",
-    "description": "PalEgg Dragon 05. Cảm nhận được linh hồn uy nghiêm đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Dragon 05. Cảm nhận được linh hồn uy nghiêm đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Earth_01": {
     "localized_name": "Trứng Sần Sùi",
-    "description": "PalEgg Earth 01. Cảm nhận được những cử động khoan thai bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Earth 01. Cảm nhận được những cử động khoan thai bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Earth_02": {
     "localized_name": "Trứng Sần Sùi",
-    "description": "PalEgg Earth 02. Cảm nhận được những cử động khoan thai bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Earth 02. Cảm nhận được những cử động khoan thai bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Earth_03": {
     "localized_name": "Trứng Sần Sùi Lớn",
-    "description": "PalEgg Earth 03. Cảm nhận được nhịp đập vững chắc. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Earth 03. Cảm nhận được nhịp đập vững chắc. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Earth_04": {
     "localized_name": "Trứng Sần Sùi Lớn",
-    "description": "PalEgg Earth 04. Cảm nhận được nhịp đập vững chắc. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Earth 04. Cảm nhận được nhịp đập vững chắc. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Earth_05": {
     "localized_name": "Trứng Sần Sùi Khổng Lồ",
-    "description": "PalEgg Earth 05. Cảm nhận được linh hồn đại địa đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Earth 05. Cảm nhận được linh hồn đại địa đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Electricity_01": {
     "localized_name": "Trứng Tích Điện",
-    "description": "PalEgg Electricity 01. Cảm nhận được những cử động như sắp vỡ ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Electricity 01. Cảm nhận được những cử động như sắp vỡ ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Electricity_02": {
     "localized_name": "Trứng Tích Điện",
-    "description": "PalEgg Electricity 02. Cảm nhận được những cử động như sắp vỡ ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Electricity 02. Cảm nhận được những cử động như sắp vỡ ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Electricity_03": {
     "localized_name": "Trứng Tích Điện Lớn",
-    "description": "PalEgg Electricity 03. Cảm nhận được nhịp đập chứa năng lượng mạnh mẽ. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Electricity 03. Cảm nhận được nhịp đập chứa năng lượng mạnh mẽ. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Electricity_04": {
     "localized_name": "Trứng Tích Điện Lớn",
-    "description": "PalEgg Electricity 04. Cảm nhận được nhịp đập chứa năng lượng mạnh mẽ. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Electricity 04. Cảm nhận được nhịp đập chứa năng lượng mạnh mẽ. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Electricity_05": {
     "localized_name": "Trứng Tích Điện Khổng Lồ",
-    "description": "PalEgg Electricity 05. Cảm nhận được linh hồn cuồng nhiệt đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Electricity 05. Cảm nhận được linh hồn cuồng nhiệt đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Fire_01": {
     "localized_name": "Trứng Tỏa Nhiệt",
-    "description": "PalEgg Fire 01. Cảm nhận được những cử động mạnh mẽ bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Fire 01. Cảm nhận được những cử động mạnh mẽ bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Fire_02": {
     "localized_name": "Trứng Tỏa Nhiệt",
-    "description": "PalEgg Fire 02. Cảm nhận được những cử động mạnh mẽ bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Fire 02. Cảm nhận được những cử động mạnh mẽ bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Fire_03": {
     "localized_name": "Trứng Tỏa Nhiệt Lớn",
-    "description": "PalEgg Fire 03. Cảm nhận được nhịp đập đầy nhiệt huyết. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Fire 03. Cảm nhận được nhịp đập đầy nhiệt huyết. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Fire_04": {
     "localized_name": "Trứng Tỏa Nhiệt Lớn",
-    "description": "PalEgg Fire 04. Cảm nhận được nhịp đập đầy nhiệt huyết. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Fire 04. Cảm nhận được nhịp đập đầy nhiệt huyết. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Fire_05": {
     "localized_name": "Trứng Tỏa Nhiệt Khổng Lồ",
-    "description": "PalEgg Fire 05. Cảm nhận được linh hồn rực lửa đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Fire 05. Cảm nhận được linh hồn rực lửa đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Ice_01": {
     "localized_name": "Trứng Băng Giá",
-    "description": "PalEgg Ice 01. Cảm nhận được những cử động lạnh lẽo bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Ice 01. Cảm nhận được những cử động lạnh lẽo bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Ice_02": {
     "localized_name": "Trứng Băng Giá",
-    "description": "PalEgg Ice 02. Cảm nhận được những cử động lạnh lẽo bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Ice 02. Cảm nhận được những cử động lạnh lẽo bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Ice_03": {
     "localized_name": "Trứng Băng Giá Lớn",
-    "description": "PalEgg Ice 03. Cảm nhận được nhịp đập lạnh lùng. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Ice 03. Cảm nhận được nhịp đập lạnh lùng. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Ice_04": {
     "localized_name": "Trứng Băng Giá Lớn",
-    "description": "PalEgg Ice 04. Cảm nhận được nhịp đập lạnh lùng. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Ice 04. Cảm nhận được nhịp đập lạnh lùng. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Ice_05": {
     "localized_name": "Trứng Băng Giá Khổng Lồ",
-    "description": "PalEgg Ice 05. Cảm nhận được linh hồn lạnh giá tuyệt đối đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Ice 05. Cảm nhận được linh hồn lạnh giá tuyệt đối đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Leaf_01": {
     "localized_name": "Trứng Xanh Tươi",
-    "description": "PalEgg Leaf 01. Cảm nhận được những cử động đầy sức sống bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Leaf 01. Cảm nhận được những cử động đầy sức sống bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Leaf_02": {
     "localized_name": "Trứng Xanh Tươi",
-    "description": "PalEgg Leaf 02. Cảm nhận được những cử động đầy sức sống bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Leaf 02. Cảm nhận được những cử động đầy sức sống bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Leaf_03": {
     "localized_name": "Trứng Xanh Tươi Lớn",
-    "description": "PalEgg Leaf 03. Cảm nhận được nhịp đập tràn đầy sức sống. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Leaf 03. Cảm nhận được nhịp đập tràn đầy sức sống. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Leaf_04": {
     "localized_name": "Trứng Xanh Tươi Lớn",
-    "description": "PalEgg Leaf 04. Cảm nhận được nhịp đập tràn đầy sức sống. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Leaf 04. Cảm nhận được nhịp đập tràn đầy sức sống. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Leaf_05": {
     "localized_name": "Trứng Xanh Tươi Khổng Lồ",
-    "description": "PalEgg Leaf 05. Cảm nhận được linh hồn xanh thẫm đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Leaf 05. Cảm nhận được linh hồn xanh thẫm đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_MutationPal": {
     "localized_name": "en text",
@@ -6405,83 +6413,107 @@
   },
   "PalEgg_MutationPal_01": {
     "localized_name": "Trứng Đột Biến",
-    "description": "PalEgg MutationPal 01. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg MutationPal 01. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_MutationPal_02": {
     "localized_name": "Trứng Đột Biến",
-    "description": "PalEgg MutationPal 02. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg MutationPal 02. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_MutationPal_03": {
     "localized_name": "Trứng Đột Biến Cỡ Lớn",
-    "description": "PalEgg MutationPal 03. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg MutationPal 03. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_MutationPal_04": {
     "localized_name": "Trứng Đột Biến Cỡ Lớn",
-    "description": "PalEgg MutationPal 04. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg MutationPal 04. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_MutationPal_05": {
     "localized_name": "Trứng Đột Biến Khổng Lồ",
-    "description": "PalEgg MutationPal 05. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg MutationPal 05. Một quả trứng biến dị đặc biệt, tỷ lệ xuất hiện cực thấp. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Normal_01": {
     "localized_name": "Trứng Thường",
-    "description": "PalEgg Normal 01. Cảm nhận được những cử động nhẹ bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Normal 01. Cảm nhận được những cử động nhẹ bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Normal_02": {
     "localized_name": "Trứng Thường",
-    "description": "PalEgg Normal 02. Cảm nhận được những cử động nhẹ bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Normal 02. Cảm nhận được những cử động nhẹ bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Normal_03": {
     "localized_name": "Trứng Thường Lớn",
-    "description": "PalEgg Normal 03. Cảm nhận được nhịp đập ổn định. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Normal 03. Cảm nhận được nhịp đập ổn định. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Normal_04": {
     "localized_name": "Trứng Thường Lớn",
-    "description": "PalEgg Normal 04. Cảm nhận được nhịp đập ổn định. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Normal 04. Cảm nhận được nhịp đập ổn định. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Normal_05": {
     "localized_name": "Trứng Thường Khổng Lồ",
-    "description": "PalEgg Normal 05. Cảm nhận được linh hồn nhân ái đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Normal 05. Cảm nhận được linh hồn nhân ái đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
+  },
+  "PalEgg_SpecialMutationPal_01": {
+    "localized_name": "Trứng Đột Biến Phát Sáng",
+    "description": "PalEgg SpecialMutationPal 01. Quả trứng mang một dạng đột biến siêu hiếm với những tiến hóa vô cùng kỳ lạ. Ẩn sau ánh sáng rực rỡ ấy là những khả năng chưa được biết đến……"
+  },
+  "PalEgg_SpecialMutationPal_02": {
+    "localized_name": "Trứng Đột Biến Phát Sáng",
+    "description": "PalEgg SpecialMutationPal 02. Quả trứng mang một dạng đột biến siêu hiếm với những tiến hóa vô cùng kỳ lạ. Ẩn sau ánh sáng rực rỡ ấy là những khả năng chưa được biết đến……"
+  },
+  "PalEgg_SpecialMutationPal_03": {
+    "localized_name": "Trứng Đột Biến Phát Sáng Cỡ Lớn",
+    "description": "PalEgg SpecialMutationPal 03. Quả trứng mang một dạng đột biến siêu hiếm với những tiến hóa vô cùng kỳ lạ. Ẩn sau ánh sáng rực rỡ ấy là những khả năng chưa được biết đến……"
+  },
+  "PalEgg_SpecialMutationPal_04": {
+    "localized_name": "Trứng Đột Biến Phát Sáng Cỡ Lớn",
+    "description": "PalEgg SpecialMutationPal 04. Quả trứng mang một dạng đột biến siêu hiếm với những tiến hóa vô cùng kỳ lạ. Ẩn sau ánh sáng rực rỡ ấy là những khả năng chưa được biết đến……"
+  },
+  "PalEgg_SpecialMutationPal_05": {
+    "localized_name": "Trứng Đột Biến Phát Sáng Khổng Lồ",
+    "description": "PalEgg SpecialMutationPal 05. Quả trứng mang một dạng đột biến siêu hiếm với những tiến hóa vô cùng kỳ lạ. Ẩn sau ánh sáng rực rỡ ấy là những khả năng chưa được biết đến……"
   },
   "PalEgg_Water_01": {
     "localized_name": "Trứng Ẩm Ướt",
-    "description": "PalEgg Water 01. Cảm nhận được những cử động thuần khiết bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Water 01. Cảm nhận được những cử động thuần khiết bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Water_02": {
     "localized_name": "Trứng Ẩm Ướt",
-    "description": "PalEgg Water 02. Cảm nhận được những cử động thuần khiết bên trong. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Water 02. Cảm nhận được những cử động thuần khiết bên trong. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Water_03": {
     "localized_name": "Trứng Ẩm Ướt Lớn",
-    "description": "PalEgg Water 03. Cảm nhận được nhịp đập trong sáng. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Water 03. Cảm nhận được nhịp đập trong sáng. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Water_04": {
     "localized_name": "Trứng Ẩm Ướt Lớn",
-    "description": "PalEgg Water 04. Cảm nhận được nhịp đập trong sáng. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Water 04. Cảm nhận được nhịp đập trong sáng. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_Water_05": {
     "localized_name": "Trứng Ẩm Ướt Khổng Lồ",
-    "description": "PalEgg Water 05. Cảm nhận được linh hồn trong veo đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào Máy Ấp Trứng để ấp."
+    "description": "PalEgg Water 05. Cảm nhận được linh hồn trong veo đang cựa quậy, như thể một con quái vật sắp nở ra. Hãy đặt vào “Máy Ấp Trứng” để ấp."
+  },
+  "PalEgg_WorldTreeDragon_01": {
+    "localized_name": "Trứng Astralym",
+    "description": "Vật thể hình quả trứng do Zenara tạo ra từ mẫu sinh học mà Astralym để lại. Đứa con của Tai Ương giờ đây mang ánh sáng dịu dàng, chờ đợi thời khắc tái sinh."
   },
   "PalEgg_WorldTree_01": {
     "localized_name": "Trứng Điềm Báo",
-    "description": "PalEgg WorldTree 01 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg WorldTree 01 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_WorldTree_02": {
     "localized_name": "Trứng Điềm Báo",
-    "description": "PalEgg WorldTree 02 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg WorldTree 02 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_WorldTree_03": {
     "localized_name": "Trứng Điềm Báo Cỡ Lớn",
-    "description": "PalEgg WorldTree 03 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg WorldTree 03 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_WorldTree_04": {
     "localized_name": "Trứng Điềm Báo Cỡ Lớn",
-    "description": "PalEgg WorldTree 04 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg WorldTree 04 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalEgg_WorldTree_05": {
     "localized_name": "Trứng Điềm Báo Khổng Lồ",
-    "description": "PalEgg WorldTree 05 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào Máy Ấp Trứng để ấp nở nhé."
+    "description": "PalEgg WorldTree 05 Quả trứng kỳ bí mang trong mình năng lượng của Cây Thế Giới. Hãy đặt vào “Máy Ấp Trứng” để ấp."
   },
   "PalFluid": {
     "localized_name": "Chất Dịch Pal Hệ Nước",
@@ -6489,7 +6521,7 @@
   },
   "PalGenderReverse": {
     "localized_name": "Chuyển Đổi",
-    "description": "Loại thuốc bí ẩn có thể có thể thay đổi giới tính Pal. Có thể sử dụng tại Bàn Phẫu Thuật Pal."
+    "description": "Loại thuốc bí ẩn có thể đảo ngược giới tính Pal. Có thể sử dụng tại “Bàn Phẫu Thuật Pal”."
   },
   "PalHealingGrenade": {
     "localized_name": "Lựu Đạn Hồi Phục Pal",
@@ -6557,275 +6589,275 @@
   },
   "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
     "localized_name": "Cấy ghép: Hỗ Trợ Hồi Phục",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
     "localized_name": "Cấy ghép dùng một lần: Siêu Cấp Kỹ Năng",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Deffence_up3": {
     "localized_name": "Cấy ghép dùng một lần: Thân Thể Kim Cương",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_EternalFlame": {
     "localized_name": "Cấy ghép dùng một lần: Ngọn Lửa Vĩnh Cửu",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Invader": {
     "localized_name": "Cấy ghép dùng một lần: Kẻ Xâm Lược",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Legend": {
     "localized_name": "Cấy ghép dùng một lần: Huyền Thoại",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
     "localized_name": "Cấy ghép dùng một lần: Thần Tốc",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
     "localized_name": "Cấy ghép dùng một lần: Bảo Mẫu Trông Trẻ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
     "localized_name": "Cấy ghép dùng một lần: Thiết Giáp Hạng Nặng",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
     "localized_name": "Cấy ghép dùng một lần: Thân Thể Bất Tử",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
     "localized_name": "Cấy ghép dùng một lần: Thể Chất Đặc Dị",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Nushi": {
     "localized_name": "Cấy ghép dùng một lần: Thủ Lĩnh",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
     "localized_name": "Cấy ghép dùng một lần: Quỷ Thần",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
     "localized_name": "Cấy ghép dùng một lần: Nhịn Ăn Thành Thạo",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
     "localized_name": "Cấy ghép dùng một lần: Bất Động Minh Vương Chi Tâm",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Rare": {
     "localized_name": "Cấy ghép dùng một lần: May Mắn",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
     "localized_name": "Cấy ghép dùng một lần: Bước Đi Trên Không",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Salvation": {
     "localized_name": "Cấy ghép dùng một lần: Đấng Cứu Thế",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
     "localized_name": "Cấy ghép dùng một lần: Động Cơ Vĩnh Cửu",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
     "localized_name": "Cấy ghép dùng một lần: Vua Lướt Sóng",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Vampire": {
     "localized_name": "Cấy ghép dùng một lần: Ma Cà Rồng",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_Witch": {
     "localized_name": "Cấy ghép dùng một lần: Nhân Ngư Từ Hư Không",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
     "localized_name": "Cấy ghép dùng một lần: Thánh Kiếm Hai Lưỡi",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
     "localized_name": "Cấy ghép dùng một lần: Thần Hủy Diệt",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
     "localized_name": "Cấy ghép dùng một lần: Bàn Tay Ác Quỷ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
     "localized_name": "Cấy ghép dùng một lần: Thành Trì Thịt Sống",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
     "localized_name": "Cấy ghép dùng một lần: Vườn Ươm Cây Thần",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
     "localized_name": "Cấy ghép dùng một lần: Cú Nhảy Không Gian",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
     "localized_name": "Cấy ghép dùng một lần: Tiên Nhân",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
     "localized_name": "Cấy ghép: Điềm Tĩnh",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
     "localized_name": "Cấy ghép: Nóng Vội",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_CraftSpeed_up1": {
     "localized_name": "Cấy ghép: Chú Tâm",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_CraftSpeed_up2": {
     "localized_name": "Cấy ghép: Nghệ Nhân Đích Thực",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_CraftSpeed_up3": {
     "localized_name": "Cấy ghép: Kỹ Năng Ưu Việt",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Deffence_up1": {
     "localized_name": "Cấy ghép: Da Sắt",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Deffence_up2": {
     "localized_name": "Cấy ghép: Cường Tráng",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Deffence_up3": {
     "localized_name": "Cấy ghép: Thân Thể Kim Cương",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_HatchingSpeed_Up": {
     "localized_name": "Cấy ghép: Lòng Thương Bao La",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_MoveSpeed_up_1": {
     "localized_name": "Cấy ghép: Nhanh Nhẹn",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_MoveSpeed_up_2": {
     "localized_name": "Cấy ghép: Cấp Tốc",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_MoveSpeed_up_3": {
     "localized_name": "Cấy ghép: Thần Tốc",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Nocturnal": {
     "localized_name": "Cấy ghép: Không Ngủ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_NonKilling": {
     "localized_name": "Cấy ghép: Đòn Nhân Từ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Noukin": {
     "localized_name": "Cấy ghép: Cơ Bắp",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up1": {
     "localized_name": "Cấy ghép: Can Đảm",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up2": {
     "localized_name": "Cấy ghép: Cuồng Bạo",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_ALLAttack_up3": {
     "localized_name": "Cấy ghép: Quỷ Thần",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_CorporateSlave": {
     "localized_name": "Cấy ghép: Đam Mê Công Việc",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
     "localized_name": "Cấy ghép: Ăn Nhẹ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
     "localized_name": "Cấy ghép: Ăn Kiêng",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
     "localized_name": "Cấy ghép: Nhịn Ăn Thành Thạo",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_1": {
     "localized_name": "Cấy ghép: Suy Nghĩ Tích Cực",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_2": {
     "localized_name": "Cấy ghép: Cuồng Công Việc",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PAL_Sanity_Down_3": {
     "localized_name": "Cấy ghép: Bất Động Minh Vương Chi Tâm",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Cấy ghép: Chống Kiệt Sức",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
     "localized_name": "Cấy ghép: Bậc Thầy Nạp Đạn",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_SalePrice_Up_1": {
     "localized_name": "Cấy ghép: Cao Quý",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_SalePrice_Up_2": {
     "localized_name": "Cấy ghép: Dòng Dõi Cao Quý",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Stamina_Up_1": {
     "localized_name": "Cấy ghép: Sức Bền Vô Hạn",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Stamina_Up_2": {
     "localized_name": "Cấy ghép: Sung Sức",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_Stamina_Up_3": {
     "localized_name": "Cấy ghép: Động Cơ Vĩnh Cửu",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_SwimSpeed_up_1": {
     "localized_name": "Cấy ghép: Bơi Lội Uyển Chuyển",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_SwimSpeed_up_2": {
     "localized_name": "Cấy ghép: Bơi Lội Siêu Phàm",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_TrainerATK_UP_1": {
     "localized_name": "Cấy ghép: Kẻ Tiên Phong",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_TrainerDEF_UP_1": {
     "localized_name": "Cấy ghép: Quân Sư Phòng Thủ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_TrainerLogging_up1": {
     "localized_name": "Cấy ghép: Đội Trưởng Đốn Gỗ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_TrainerMining_up1": {
     "localized_name": "Cấy ghép: Quản Đốc Mỏ",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
     "localized_name": "Cấy ghép: Thúc Đẩy Động Lực",
-    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại Bàn Phẫu Thuật Pal."
+    "description": "Thiết bị cấy ghép sẽ làm thay đổi kỹ năng bị động khi được cấy vào cơ thể Pal. Khi sở hữu, bạn sẽ có thể chọn Kỹ năng bị động phù hợp tại “Bàn Phẫu Thuật Pal”."
   },
   "PalRevive": {
     "localized_name": "Thuốc Hồi Sinh",
@@ -6877,15 +6909,15 @@
   },
   "PalSummon": {
     "localized_name": "Phiến Đá Bellanoir",
-    "description": "Phiến đá khắc hình Bellanoir. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi một Pal đầy uy lực."
+    "description": "Phiến đá khắc hình Bellanoir. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi Pal đầy uy lực."
   },
   "PalSummon_DarkMechaDragon": {
     "localized_name": "Phiến Đá Xenolord",
-    "description": "Phiến đá khắc hình Xenolord. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi Xenolord[Lv 65]cực kỳ mạnh mẽ."
+    "description": "Phiến đá khắc hình Xenolord. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi Xenolord [Lv 65] cực kỳ mạnh mẽ."
   },
   "PalSummon_DarkMechaDragon_2": {
     "localized_name": "Phiến Đá Xenolord (Siêu Cấp)",
-    "description": "Phiến đá tràn đầy sức mạnh của Xenolord. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi Xenolord[Lv ??] với sức mạnh áp đảo."
+    "description": "Phiến đá tràn đầy sức mạnh của Xenolord. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi Xenolord [Lv 80] với sức mạnh áp đảo."
   },
   "PalSummon_DarkMechaDragon_Parts": {
     "localized_name": "Mảnh Đá Xenolord",
@@ -6897,11 +6929,11 @@
   },
   "PalSummon_KingBahamut_Dragon": {
     "localized_name": "Phiến Đá Blazamut Ryu",
-    "description": "Phiến đá khắc hình KingBahamut Dragon. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi KingBahamut Dragon[Lv 55]cực kỳ mạnh mẽ."
+    "description": "Phiến đá khắc hình KingBahamut Dragon. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi KingBahamut Dragon [Lv 55] cực kỳ mạnh mẽ."
   },
   "PalSummon_KingBahamut_Dragon_2": {
     "localized_name": "Phiến Đá Blazamut Ryu [Siêu Cấp]",
-    "description": "Phiến đá tràn đầy sức mạnh của KingBahamut Dragon. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi KingBahamut Dragon[Lv ??] với sức mạnh áp đảo."
+    "description": "Phiến đá tràn đầy sức mạnh của KingBahamut Dragon. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi KingBahamut Dragon [Lv 80] với sức mạnh áp đảo."
   },
   "PalSummon_KingBahamut_Dragon_Parts": {
     "localized_name": "Mảnh Đá Blazamut Ryu",
@@ -6913,11 +6945,11 @@
   },
   "PalSummon_LegendDeer": {
     "localized_name": "Phiến Đá Hartalis",
-    "description": "Phiến đá khắc hình Hartalis. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi Hartalis [Lv 70] siêu cấp mạnh mẽ."
+    "description": "Phiến đá khắc hình Hartalis. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi Hartalis [Lv 70] cực kỳ mạnh mẽ."
   },
   "PalSummon_LegendDeer_2": {
     "localized_name": "Phiến Đá Hartalis [Siêu Cấp]",
-    "description": "Phiến đá tuôn trào sức mạnh của Hartalis. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi Hartalis [Lv ??] mang sức mạnh áp đảo."
+    "description": "Phiến đá tràn đầy sức mạnh của Hartalis. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi Hartalis [Lv 80] với sức mạnh áp đảo."
   },
   "PalSummon_LegendDeer_Parts": {
     "localized_name": "Mảnh Đá Hartalis",
@@ -6929,15 +6961,15 @@
   },
   "PalSummon_NightLady": {
     "localized_name": "Phiến Đá Bellanoir",
-    "description": "Phiến đá khắc hình Bellanoir. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi Bellanoir[Lv 35]đầy uy lực."
+    "description": "Phiến đá khắc hình Bellanoir. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi Bellanoir [Lv 35] đầy uy lực."
   },
   "PalSummon_NightLady_Dark": {
     "localized_name": "Phiến Đá Bellanoir Libero",
-    "description": "Phiến đá khắc hình NightLady Dark. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi NightLady Dark[Lv 45]cực kỳ mạnh mẽ."
+    "description": "Phiến đá khắc hình NightLady Dark. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi NightLady Dark [Lv 45] cực kỳ mạnh mẽ."
   },
   "PalSummon_NightLady_Dark_2": {
     "localized_name": "Phiến Đá Bellanoir Libero (Siêu Cấp)",
-    "description": "Phiến đá tràn đầy sức mạnh của NightLady Dark. Dâng lên Bàn Thờ Triệu Hồi để triệu hồi NightLady Dark[Lv ??] với sức mạnh áp đảo."
+    "description": "Phiến đá tràn đầy sức mạnh của NightLady Dark. Dâng lên “Bàn Thờ Triệu Hồi” để triệu hồi NightLady Dark [Lv 80] với sức mạnh áp đảo."
   },
   "PalSummon_NightLady_Dark_Parts": {
     "localized_name": "Mảnh Đá Bellanoir Libero",
@@ -6953,27 +6985,27 @@
   },
   "PalSummon_YakushimaBoss002": {
     "localized_name": "Dấu Ấn Thiên Thể",
-    "description": "[Hợp tác với Terraria] Con dấu được khắc hoa văn bí ẩn. Dâng lên Bàn Thờ Triệu Hồi để có thể triệu hồi một thực thể hùng mạnh."
+    "description": "[Hợp tác với Terraria] Con dấu được khắc hoa văn bí ẩn. Dâng lên “Bàn Thờ Triệu Hồi” để có thể triệu hồi một thực thể hùng mạnh [Lv 50]."
   },
   "PalSummon_YakushimaBoss002_2": {
     "localized_name": "Dấu Ấn Thiên Thể [Siêu Đẳng]",
-    "description": "[Hợp tác với Terraria] Con dấu được khắc hoa văn bí ẩn. Dâng lên Bàn Thờ Triệu Hồiđể có thể triệu hồi một thực thể với sức mạnh kinh hoàng đến mức gây tuyệt vọng."
+    "description": "[Hợp tác với Terraria] Con dấu được khắc hoa văn bí ẩn. Dâng lên “Bàn Thờ Triệu Hồi” để có thể triệu hồi một thực thể mang sức mạnh áp đảo [Lv 80]."
   },
   "PalUpgradeStone": {
     "localized_name": "Linh Hồn Pal Nhỏ",
-    "description": "Linh hồn còn sót lại của Pal nhỏ bé. Dâng lên Tượng Đá Sức Mạnh để khai phá tiềm năng ẩn giấu."
+    "description": "Linh hồn còn sót lại của Pal nhỏ bé. Dâng lên “Tượng Đá Sức Mạnh” để khai phá tiềm năng ẩn giấu."
   },
   "PalUpgradeStone2": {
     "localized_name": "Linh Hồn Pal Trung Bình",
-    "description": "Linh hồn còn sót lại của Pal. Dâng lên Tượng Đá Sức Mạnh để khai phá tiềm năng ẩn giấu."
+    "description": "Linh hồn còn sót lại của Pal. Dâng lên “Tượng Đá Sức Mạnh” để khai phá tiềm năng ẩn giấu."
   },
   "PalUpgradeStone3": {
     "localized_name": "Linh Hồn Pal Lớn",
-    "description": "Linh hồn còn sót lại của Pal to lớn. Dâng lên Tượng Đá Sức Mạnh để khai phá tiềm năng ẩn giấu."
+    "description": "Linh hồn còn sót lại của Pal to lớn. Dâng lên “Tượng Đá Sức Mạnh” để khai phá tiềm năng ẩn giấu."
   },
   "PalUpgradeStone4": {
     "localized_name": "Linh Hồn Pal Cực Đại",
-    "description": "Linh hồn còn lại của một Pal được huấn luyện kỹ lưỡng. Dâng lên Tượng Đá Sức Mạnh để khai phá tiềm năng ẩn giấu."
+    "description": "Linh hồn còn sót lại của Pal được huấn luyện kỹ lưỡng. Dâng lên “Tượng Đá Sức Mạnh” để khai phá tiềm năng ẩn giấu."
   },
   "Pal_crystal_L": {
     "localized_name": "Khối Paldium",
@@ -7013,7 +7045,7 @@
   },
   "Plastic": {
     "localized_name": "Thép Plasteel",
-    "description": "Vật liệu đặc biệt được tạo ra bằng cách gia công Dầu Thô và kim loại. Có thể được tạo ra tại Lò Điện."
+    "description": "Vật liệu đặc biệt được tạo ra bằng cách gia công Dầu Thô và kim loại. Có thể được tạo ra tại “Lò Điện”."
   },
   "PlasticArmor": {
     "localized_name": "Áo Giáp Plasteel",
@@ -7119,12 +7151,48 @@
     "localized_name": "Bằng Chứng Chiến Thắng",
     "description": "Chứng nhận danh giá chỉ dành cho người chiến thắng. Chủ nhân của nó là kẻ nắm ưu thế trên chiến trường."
   },
+  "Player_Outfit_DesertBoss001": {
+    "localized_name": "Trang Phục Cosplay Marcus",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Marcus."
+  },
+  "Player_Outfit_ElectricBoss001": {
+    "localized_name": "Trang Phục Cosplay Axel",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Axel."
+  },
+  "Player_Outfit_ForestBoss001": {
+    "localized_name": "Trang Phục Cosplay Lily",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Lily."
+  },
+  "Player_Outfit_GrassBoss001": {
+    "localized_name": "Trang Phục Cosplay Zoe",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Zoe."
+  },
   "Player_Outfit_Kigurumi001": {
     "localized_name": "Giáp Cosplay Depresso",
     "description": "Phần thân của bộ trang phục mô phỏng Depresso."
   },
+  "Player_Outfit_SakurajimaBoss001": {
+    "localized_name": "Trang Phục Cosplay Saya",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Saya."
+  },
+  "Player_Outfit_SnowBoss001": {
+    "localized_name": "Trang Phục Cosplay Victor",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Victor."
+  },
+  "Player_Outfit_SorajimaBoss001": {
+    "localized_name": "Trang Phục Cosplay Auri",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Auri."
+  },
+  "Player_Outfit_VikingBoss001": {
+    "localized_name": "Trang Phục Cosplay Bjorn",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Bjorn."
+  },
+  "Player_Outfit_WorldTreeBoss001": {
+    "localized_name": "Trang Phục Cosplay Zenara",
+    "description": "Bộ trang phục giúp bạn hóa thân thành Zenara. Hiếm có khó tìm."
+  },
   "PoisonMushroom": {
-    "localized_name": "Nấm Gây Đói",
+    "localized_name": "Nấm Kỳ Lạ",
     "description": "Loại nấm này không thích hợp để ăn sống. Người ăn sẽ cảm thấy dễ đói hơn."
   },
   "Polymer": {
@@ -7257,7 +7325,7 @@
   },
   "Relic": {
     "localized_name": "Tượng Lifmunk",
-    "description": "Bức tượng Pal bí ẩn bất ngờ xuất hiện trong túi khi bắt được nhiều Pal. Người chơi có thể tăng cường sức mạnh bằng cách dâng lễ vật cho một số bức tượng nhất định."
+    "description": "Bức tượng Pal bí ẩn được tìm thấy ở nhiều nơi trên đảo Palpagos. Người chơi có thể tăng cường sức mạnh bằng cách dâng lễ vật cho một số bức tượng nhất định."
   },
   "Relic_01": {
     "localized_name": "Tượng Lamball",
@@ -8017,7 +8085,7 @@
   },
   "SkillUnlock_CubeTurtle": {
     "localized_name": "Yên Cưỡi Tetroise",
-    "description": "Khi sở hữu vật phẩm này, bạn có thể cưỡi lên Tetroise ."
+    "description": "Khi sở hữu vật phẩm này, bạn có thể cưỡi lên Tetroise."
   },
   "SkillUnlock_CubeTurtle_Neutral": {
     "localized_name": "Yên Cưỡi Tetroise Primo",
@@ -8265,7 +8333,7 @@
   },
   "SkillUnlock_Kitsunebi": {
     "localized_name": "Dây Giữ Foxparks",
-    "description": "Dây cương để giữ Foxparks. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể ôm Foxparkslên và sử dụng như một vũ khí phun lửa để tấn công."
+    "description": "Dây cương để giữ Foxparks. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể ôm Foxparks lên và sử dụng như một vũ khí phun lửa để tấn công."
   },
   "SkillUnlock_Kitsunebi_Ice": {
     "localized_name": "Dây Cương Foxparks Cryst",
@@ -8349,7 +8417,7 @@
   },
   "SkillUnlock_Penguin_Electric": {
     "localized_name": "Súng Phóng Tên Lửa Pengullet Lux",
-    "description": "Khẩu súng dùng để phóng Penguin Electric. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể bắnPenguin Electric để tấn công kẻ địch. Sau khi bắn đi, Penguin Electric sẽ rơi vào trạng thái bất tỉnh."
+    "description": "Khẩu súng dùng để phóng Penguin Electric. Khi kích hoạt Kỹ Năng Đồng Hành, bạn có thể bắn Penguin Electric để tấn công kẻ địch. Sau khi bắn đi, Penguin Electric sẽ rơi vào trạng thái bất tỉnh."
   },
   "SkillUnlock_Plesiosaur": {
     "localized_name": "Yên Cưỡi Braloha",
@@ -8708,7 +8776,7 @@
     "description": "Loại súng phóng kiểu mới, bắn ra nhiều quả cầu cùng lúc. Có thể bắt giữ hàng loạt Pal."
   },
   "SphereLauncher_Once": {
-    "localized_name": "Súng Phóng Cầu Tầm Xa",
+    "localized_name": "Súng Phóng Cầu Đơn Phát",
     "description": "Loại súng phóng dùng để bắn quả cầu. Có thể bắt được cả những Pal ở khoảng cách xa hơn."
   },
   "SphereModule_Curve": {
@@ -8869,7 +8937,7 @@
   },
   "Sulfur": {
     "localized_name": "Lưu Huỳnh",
-    "description": "Có thể tìm thấy ở núi lửa và các khu vực khácLưu Huỳnh. Cần thiết để tạo Thuốc Súng."
+    "description": "Có thể tìm thấy ở núi lửa và các khu vực khác Lưu Huỳnh. Cần thiết để tạo Thuốc Súng."
   },
   "Supplement": {
     "localized_name": "Chất Dinh Dưỡng",
@@ -9101,7 +9169,7 @@
   },
   "Wood": {
     "localized_name": "Gỗ",
-    "description": "Vật liệu để xây dựng công trình và tạo ra vật phẩm. Chủ yếu thu được bằng cách chặt cây."
+    "description": "Vật liệu để xây dựng công trình và tạo ra vật phẩm. Chủ yếu thu được bằng cách chặt cây. Có thể phân tách thành Sợi tại “Máy Nghiền”."
   },
   "Wood_Ancient": {
     "localized_name": "Vỏ Cây Cổ Đại",
@@ -9313,23 +9381,23 @@
   },
   "YakushimaHeadEquip001": {
     "localized_name": "Mặt Nạ Thần Thánh",
-    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ |Kiếm Meowmere|, |Kiếm Excalibur|, |Lưỡi Kiếm Terra|, |Kiếm Meowmere Huyền Thoại|."
+    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ “Kiếm Meowmere”, “Kiếm Excalibur”, “Lưỡi Kiếm Terra”, “Kiếm Meowmere Huyền Thoại”."
   },
   "YakushimaHeadEquip001_2": {
     "localized_name": "Mặt Nạ Thần Thánh",
-    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ |Kiếm Meowmere|, |Kiếm Excalibur|, |Lưỡi Kiếm Terra|, |Kiếm Meowmere Huyền Thoại|."
+    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ “Kiếm Meowmere”, “Kiếm Excalibur”, “Lưỡi Kiếm Terra”, “Kiếm Meowmere Huyền Thoại”."
   },
   "YakushimaHeadEquip001_3": {
     "localized_name": "Mặt Nạ Thần Thánh",
-    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ |Kiếm Meowmere|, |Kiếm Excalibur|, |Lưỡi Kiếm Terra|, |Kiếm Meowmere Huyền Thoại|."
+    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ “Kiếm Meowmere”, “Kiếm Excalibur”, “Lưỡi Kiếm Terra”, “Kiếm Meowmere Huyền Thoại”."
   },
   "YakushimaHeadEquip001_4": {
     "localized_name": "Mặt Nạ Thần Thánh",
-    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ |Kiếm Meowmere|, |Kiếm Excalibur|, |Lưỡi Kiếm Terra|, |Kiếm Meowmere Huyền Thoại|."
+    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ “Kiếm Meowmere”, “Kiếm Excalibur”, “Lưỡi Kiếm Terra”, “Kiếm Meowmere Huyền Thoại”."
   },
   "YakushimaHeadEquip001_5": {
     "localized_name": "Mặt Nạ Thần Thánh",
-    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ |Kiếm Meowmere|, |Kiếm Excalibur|, |Lưỡi Kiếm Terra|, |Kiếm Meowmere Huyền Thoại|."
+    "description": "[Hợp tác với Terraria] Mũ giáp được làm từ Thỏi Kim Loại Thần Thánh. Sở hữu sức mạnh thần thánh, giúp tăng sát thương từ “Kiếm Meowmere”, “Kiếm Excalibur”, “Lưỡi Kiếm Terra”, “Kiếm Meowmere Huyền Thoại”."
   },
   "YakushimaHeadEquip002": {
     "localized_name": "Mũ Thần Thánh",

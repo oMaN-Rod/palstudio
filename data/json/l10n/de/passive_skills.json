@@ -69,46 +69,46 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Heilcoach",
-    "description": "Deine natürliche LP-Wiederherstellung steigt um 5.0 %."
+    "description": "Deine natürliche LP-Wiederherstellung steigt um +5.0 %."
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Längere Unverwundbarkeit beim Ausweichen",
     "description": "AvoidDurationUp_EquipSkill +20.0%"
   },
   "BossDefeatReward_AmaterasuWolf_Dark": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_Anubis": {
-    "localized_name": "Erdschadensverstärkung (S)",
+    "localized_name": "Erdschadenssteigerung (S)",
     "description": "Erdangriffsschaden +1.0 %"
   },
   "BossDefeatReward_BadCatgirl": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_BerryGoat_Dark": {
-    "localized_name": "Grasschadensverstärkung (M)",
+    "localized_name": "Grasschadenssteigerung (M)",
     "description": "Grasangriffsschaden +2.0 %"
   },
   "BossDefeatReward_BlackMetalDragon": {
-    "localized_name": "Drachenschadensverstärkung (M)",
+    "localized_name": "Drachenschadenssteigerung (M)",
     "description": "Drachenangriffsschaden +2.0 %"
   },
   "BossDefeatReward_BlackPuppy": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_BlueDragon": {
-    "localized_name": "Wasserschadensverstärkung (S)",
+    "localized_name": "Wasserschadenssteigerung (S)",
     "description": "Wasserangriffsschaden +1.0 %"
   },
   "BossDefeatReward_BlueThunderHorse": {
-    "localized_name": "Elektroschadensverstärkung (M)",
+    "localized_name": "Elektroschadenssteigerung (M)",
     "description": "Elektroangriffsschaden +2.0 %"
   },
   "BossDefeatReward_BlueberryFairy": {
-    "localized_name": "Grasschadensverstärkung (M)",
+    "localized_name": "Grasschadenssteigerung (M)",
     "description": "Grasangriffsschaden +2.0 %"
   },
   "BossDefeatReward_CactusDoll": {
@@ -116,15 +116,15 @@
     "description": "Grasangriffsschaden +1.0 %"
   },
   "BossDefeatReward_CaptainPenguin": {
-    "localized_name": "Wasserschadensverstärkung (S)",
+    "localized_name": "Wasserschadenssteigerung (S)",
     "description": "Wasserangriffsschaden +1.0 %"
   },
   "BossDefeatReward_CatMage": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_CatVampire": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_CubeTurtle": {
@@ -136,15 +136,15 @@
     "description": "Neutralangriffsschaden +2.0 %"
   },
   "BossDefeatReward_DarkScorpion": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_DarkScorpion_Ground": {
-    "localized_name": "Erdschadensverstärkung (S)",
+    "localized_name": "Erdschadenssteigerung (S)",
     "description": "Erdangriffsschaden +1.0 %"
   },
   "BossDefeatReward_DomeArmorDragon": {
-    "localized_name": "Erdschadenssteigerung (L)",
+    "localized_name": "Drachenschadenssteigerung (L)",
     "description": "Drachenangriffsschaden +3.0 %"
   },
   "BossDefeatReward_ElecLizard": {
@@ -160,15 +160,15 @@
     "description": "Elektroangriffsschaden +1.0 %"
   },
   "BossDefeatReward_FairyDragon": {
-    "localized_name": "Drachenschadensverstärkung (S)",
+    "localized_name": "Drachenschadenssteigerung (S)",
     "description": "Drachenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_FengyunDeeper": {
-    "localized_name": "Neutralschadensverstärkung (S)",
+    "localized_name": "Neutralschadenssteigerung (S)",
     "description": "Neutralangriffsschaden +1.0 %"
   },
   "BossDefeatReward_FengyunDeeper_Electric": {
-    "localized_name": "Elektroschadensverstärkung (M)",
+    "localized_name": "Elektroschadenssteigerung (M)",
     "description": "Elektroangriffsschaden +2.0 %"
   },
   "BossDefeatReward_FireKirin": {
@@ -180,11 +180,11 @@
     "description": "Feuerangriffsschaden +1.0 %"
   },
   "BossDefeatReward_FlowerDinosaur_Electric": {
-    "localized_name": "Elektroschadensverstärkung (S)",
+    "localized_name": "Elektroschadenssteigerung (S)",
     "description": "Elektroangriffsschaden +1.0 %"
   },
   "BossDefeatReward_FlowerDoll": {
-    "localized_name": "Grasschadensverstärkung (S)",
+    "localized_name": "Grasschadenssteigerung (S)",
     "description": "Grasangriffsschaden +1.0 %"
   },
   "BossDefeatReward_FoxExorcist": {
@@ -200,11 +200,11 @@
     "description": "Drachenangriffsschaden +2.0 %"
   },
   "BossDefeatReward_GhostRabbit": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_GoldenHorse": {
-    "localized_name": "Erdschadensverstärkung (M)",
+    "localized_name": "Erdschadenssteigerung (M)",
     "description": "Erdangriffsschaden +2.0 %"
   },
   "BossDefeatReward_GrassGolem": {
@@ -216,35 +216,35 @@
     "description": "Schattenangriffsschaden +2.0 %"
   },
   "BossDefeatReward_GrassMammoth": {
-    "localized_name": "Grasschadensverstärkung (M)",
+    "localized_name": "Grasschadenssteigerung (M)",
     "description": "Grasangriffsschaden +2.0 %"
   },
   "BossDefeatReward_GrassPanda_Electric": {
-    "localized_name": "Elektroschadensverstärkung (S)",
+    "localized_name": "Elektroschadenssteigerung (S)",
     "description": "Elektroangriffsschaden +1.0 %"
   },
   "BossDefeatReward_GrassRabbitMan": {
-    "localized_name": "Grasschadensverstärkung (S)",
+    "localized_name": "Grasschadenssteigerung (S)",
     "description": "Grasangriffsschaden +1.0 %"
   },
   "BossDefeatReward_GrimGirl": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_HawkBird": {
-    "localized_name": "Neutralschadensverstärkung (S)",
+    "localized_name": "Neutralschadenssteigerung (S)",
     "description": "Neutralangriffsschaden +1.0 %"
   },
   "BossDefeatReward_HerculesBeetle": {
-    "localized_name": "Erdschadensverstärkung (S)",
+    "localized_name": "Erdschadenssteigerung (S)",
     "description": "Erdangriffsschaden +1.0 %"
   },
   "BossDefeatReward_HerculesBeetle_Ground": {
-    "localized_name": "Erdschadensverstärkung (M)",
+    "localized_name": "Erdschadenssteigerung (M)",
     "description": "Erdangriffsschaden +2.0 %"
   },
   "BossDefeatReward_Horus_Water": {
-    "localized_name": "Wasserschadensverstärkung (M)",
+    "localized_name": "Wasserschadenssteigerung (M)",
     "description": "Wasserangriffsschaden +2.0 %"
   },
   "BossDefeatReward_IceFox": {
@@ -252,15 +252,15 @@
     "description": "Eisangriffsschaden +1.0 %"
   },
   "BossDefeatReward_IceHorse": {
-    "localized_name": "Eisschadensverstärkung (L)",
+    "localized_name": "Eisschadenssteigerung (L)",
     "description": "Eisangriffsschaden +3.0 %"
   },
   "BossDefeatReward_IceHorse_Dark": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_IceNarwhal": {
-    "localized_name": "Eisschadensverstärkung (L)",
+    "localized_name": "Eisschadenssteigerung (L)",
     "description": "Eisangriffsschaden +3.0 %"
   },
   "BossDefeatReward_IceNarwhal_Fire": {
@@ -268,7 +268,7 @@
     "description": "Feuerangriffsschaden +3.0 %"
   },
   "BossDefeatReward_JetDragon": {
-    "localized_name": "Drachenschadensverstärkung (L)",
+    "localized_name": "Drachenschadenssteigerung (L)",
     "description": "Drachenangriffsschaden +3.0 %"
   },
   "BossDefeatReward_KabukiMan": {
@@ -276,31 +276,31 @@
     "description": "Feuerangriffsschaden +2.0 %"
   },
   "BossDefeatReward_KingAlpaca": {
-    "localized_name": "Neutralschadensverstärkung (S)",
+    "localized_name": "Neutralschadenssteigerung (S)",
     "description": "Neutralangriffsschaden +1.0 %"
   },
   "BossDefeatReward_KingAlpaca_Ice": {
-    "localized_name": "Eisschadensverstärkung (M)",
+    "localized_name": "Eisschadenssteigerung (M)",
     "description": "Eisangriffsschaden +2.0 %"
   },
   "BossDefeatReward_KingBahamut": {
-    "localized_name": "Feuerschadensverstärkung (L)",
+    "localized_name": "Feuerschadenssteigerung (L)",
     "description": "Feuerangriffsschaden +3.0 %"
   },
   "BossDefeatReward_Kirin": {
-    "localized_name": "Elektroschadensverstärkung (S)",
+    "localized_name": "Elektroschadenssteigerung (S)",
     "description": "Elektroangriffsschaden +1.0 %"
   },
   "BossDefeatReward_Kitsunebi_Ice": {
-    "localized_name": "Eisschadensverstärkung (L)",
+    "localized_name": "Eisschadenssteigerung (L)",
     "description": "Eisangriffsschaden +3.0 %"
   },
   "BossDefeatReward_LazyCatfish": {
-    "localized_name": "Erdschadensverstärkung (S)",
+    "localized_name": "Erdschadenssteigerung (S)",
     "description": "Erdangriffsschaden +1.0 %"
   },
   "BossDefeatReward_LazyDragon_Electric": {
-    "localized_name": "Drachenschadensverstärkung (S)",
+    "localized_name": "Drachenschadenssteigerung (S)",
     "description": "Drachenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_LilyQueen": {
@@ -308,7 +308,7 @@
     "description": "Grasangriffsschaden +3.0 %"
   },
   "BossDefeatReward_LilyQueen_Dark": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_LotusDragon": {
@@ -324,7 +324,7 @@
     "description": "Schattenangriffsschaden +2.0 %"
   },
   "BossDefeatReward_MopKing": {
-    "localized_name": "Eisschadensverstärkung (S)",
+    "localized_name": "Eisschadenssteigerung (S)",
     "description": "Eisangriffsschaden +1.0 %"
   },
   "BossDefeatReward_MushroomLady": {
@@ -332,27 +332,27 @@
     "description": "Grasangriffsschaden +1.0 %"
   },
   "BossDefeatReward_Mutant": {
-    "localized_name": "Neutralschadensverstärkung (S)",
+    "localized_name": "Neutralschadenssteigerung (S)",
     "description": "Neutralangriffsschaden +1.0 %"
   },
   "BossDefeatReward_MysteryMask": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_NaughtyCat": {
-    "localized_name": "Neutralschadensverstärkung (S)",
+    "localized_name": "Neutralschadenssteigerung (S)",
     "description": "Neutralangriffsschaden +1.0 %"
   },
   "BossDefeatReward_NightBlueHorse": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_PinkRabbit_Grass": {
-    "localized_name": "Grasschadensverstärkung (M)",
+    "localized_name": "Grasschadenssteigerung (M)",
     "description": "Grasangriffsschaden +2.0 %"
   },
   "BossDefeatReward_PlantSlime": {
-    "localized_name": "Erdschadensverstärkung (S)",
+    "localized_name": "Erdschadenssteigerung (S)",
     "description": "Erdangriffsschaden +1.0 %"
   },
   "BossDefeatReward_PoseidonOrca": {
@@ -360,15 +360,15 @@
     "description": "Wasserangriffsschaden +3.0 %"
   },
   "BossDefeatReward_PurpleSpider": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_QueenBee": {
-    "localized_name": "Grasschadensverstärkung (S)",
+    "localized_name": "Grasschadenssteigerung (S)",
     "description": "Grasangriffsschaden +1.0 %"
   },
   "BossDefeatReward_RaijinDaughter_Water": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_RockBeast": {
@@ -380,23 +380,23 @@
     "description": "Eisangriffsschaden +2.0 %"
   },
   "BossDefeatReward_Ronin": {
-    "localized_name": "Feuerschadensverstärkung (M)",
+    "localized_name": "Feuerschadenssteigerung (M)",
     "description": "Feuerangriffsschaden +2.0 %"
   },
   "BossDefeatReward_SaintCentaur_1": {
-    "localized_name": "Neutralschadensverstärkung (L)",
+    "localized_name": "Neutralschadenssteigerung (L)",
     "description": "Neutralangriffsschaden +3.0 %"
   },
   "BossDefeatReward_SaintCentaur_2": {
-    "localized_name": "Schattenschadensverstärkung (S)",
+    "localized_name": "Schattenschadenssteigerung (S)",
     "description": "Schattenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_SakuraSaurus": {
-    "localized_name": "Grasschadensverstärkung (S)",
+    "localized_name": "Grasschadenssteigerung (S)",
     "description": "Grasangriffsschaden +1.0 %"
   },
   "BossDefeatReward_SakuraSaurus_Water": {
-    "localized_name": "Wasserschadensverstärkung (S)",
+    "localized_name": "Wasserschadenssteigerung (S)",
     "description": "Wasserangriffsschaden +1.0 %"
   },
   "BossDefeatReward_ScorpionMan_Electric": {
@@ -404,15 +404,15 @@
     "description": "Elektroangriffsschaden +1.0 %"
   },
   "BossDefeatReward_SkyDragon": {
-    "localized_name": "Drachenschadensverstärkung (S)",
+    "localized_name": "Drachenschadenssteigerung (S)",
     "description": "Drachenangriffsschaden +1.0 %"
   },
   "BossDefeatReward_Suzaku": {
-    "localized_name": "Feuerschadensverstärkung (L)",
+    "localized_name": "Feuerschadenssteigerung (L)",
     "description": "Feuerangriffsschaden +3.0 %"
   },
   "BossDefeatReward_ThunderBird": {
-    "localized_name": "Elektroschadensverstärkung (S)",
+    "localized_name": "Elektroschadenssteigerung (S)",
     "description": "Elektroangriffsschaden +1.0 %"
   },
   "BossDefeatReward_ThunderFluffyBird": {
@@ -420,11 +420,11 @@
     "description": "Elektroangriffsschaden +1.0 %"
   },
   "BossDefeatReward_Umihebi": {
-    "localized_name": "Wasserschadensverstärkung (M)",
+    "localized_name": "Wasserschadenssteigerung (M)",
     "description": "Wasserangriffsschaden +2.0 %"
   },
   "BossDefeatReward_VioletFairy": {
-    "localized_name": "Grasschadensverstärkung (M)",
+    "localized_name": "Grasschadenssteigerung (M)",
     "description": "Grasangriffsschaden +2.0 %"
   },
   "BossDefeatReward_VolcanicMonster": {
@@ -440,15 +440,15 @@
     "description": "Eisangriffsschaden +2.0 %"
   },
   "BossDefeatReward_WeaselDragon": {
-    "localized_name": "Eisschadensverstärkung (S)",
+    "localized_name": "Eisschadenssteigerung (S)",
     "description": "Eisangriffsschaden +1.0 %"
   },
   "BossDefeatReward_Werewolf_Ice": {
-    "localized_name": "Eisschadensverstärkung (L)",
+    "localized_name": "Eisschadenssteigerung (L)",
     "description": "Eisangriffsschaden +3.0 %"
   },
   "BossDefeatReward_WhiteDeer": {
-    "localized_name": "Neutralschadensverstärkung (M)",
+    "localized_name": "Neutralschadenssteigerung (M)",
     "description": "Neutralangriffsschaden +2.0 %"
   },
   "BossDefeatReward_WhiteDeer_Dark": {
@@ -456,23 +456,23 @@
     "description": "Schattenangriffsschaden +2.0 %"
   },
   "BossDefeatReward_WhiteMoth": {
-    "localized_name": "Eisschadensverstärkung (S)",
+    "localized_name": "Eisschadenssteigerung (S)",
     "description": "Eisangriffsschaden +1.0 %"
   },
   "BossDefeatReward_WhiteShieldDragon": {
-    "localized_name": "Drachenschadensverstärkung (M)",
+    "localized_name": "Drachenschadenssteigerung (M)",
     "description": "Drachenangriffsschaden +2.0 %"
   },
   "BossDefeatReward_WhiteTiger_Ground": {
-    "localized_name": "Erdschadensverstärkung (M)",
+    "localized_name": "Erdschadenssteigerung (M)",
     "description": "Erdangriffsschaden +2.0 %"
   },
   "BossDefeatReward_WingGolem": {
-    "localized_name": "Erdschadensverstärkung (S)",
+    "localized_name": "Erdschadenssteigerung (S)",
     "description": "Erdangriffsschaden +1.0 %"
   },
   "BossDefeatReward_Yeti_Grass": {
-    "localized_name": "Grasschadensverstärkung (S)",
+    "localized_name": "Grasschadenssteigerung (S)",
     "description": "Grasangriffsschaden +1.0 %"
   },
   "CaptureLevel_Up_1": {
@@ -500,7 +500,7 @@
     "description": "Fanggeschick +6.0"
   },
   "CollectItem_Berries": {
-    "localized_name": "Beeren pflücken",
+    "localized_name": "Beerensammler",
     "description": null
   },
   "CollectItem_Egg": {
@@ -610,6 +610,14 @@
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Immunität gegen Explosionsschaden",
     "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Über dem Gesetz",
+    "description": "Händlerpreise +25.0 % besser (nicht stapelbar) Beim gemeinsamen Kampf werden sämtliche Verbrechen legal."
+  },
+  "ElectricBoss": {
+    "localized_name": "Flaming Heart",
+    "description": "Wenn Axel in Brand steht, werden seine LP in hohem Tempo wiederhergestellt. Für jede Sekunde, die du tanzt, erhält Axel +3.0 % Angriff und Verteidigung. Dieser Effekt ist bis zu 30-mal stapelbar. Wird er 10 Sekunden lang nicht erneut ausgelöst, verfallen jede Sekunde 3 Stapel."
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Wasserratte",
@@ -1119,6 +1127,10 @@
     "localized_name": "Ewige Lohe",
     "description": "Feuerangriffsschaden +30.0 % Elektroangriffsschaden +30.0 %"
   },
+  "ForestBoss": {
+    "localized_name": "Schutz und Strafe",
+    "description": "Schaden gegen Pals -999.0 % Schaden gegen Menschen +150.0 %"
+  },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Zutraulichkeitsbonus für Team-Pals",
     "description": "Zutraulichkeit +50.0%"
@@ -1126,6 +1138,30 @@
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
     "description": "Sattheit sinkt um <NumBlue_13>10.0 %</> langsamer."
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Bioengineering",
+    "description": "GEI sinkt nicht. Wenn dieser Pal im Team ist: OP-Kosten -50 % (nicht stapelbar) Wenn dieser Pal im Lager ist: Eierlegetempo von Pals auf Zuchtfarmen +50.0 % (nicht stapelbar)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Unantastbar",
+    "description": "Immunität gegen alle Statusprobleme Jeglicher Elementarschaden −15.0 % Bewegungstempo +20.0 % Max. Ausdauer +50.0 %"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "Hol sie dir!",
+    "description": "Beim Angriff mit der Partnerfähigkeit erhöhen sich Angriff und Verteidigung um +50.0 %. Wenn dieser Pal im Team ist, lassen besiegte Gegner mit einer Wahrscheinlichkeit von 10 % Goldmünzen als Beute fallen (nicht stapelbar)."
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Sandkastenboss",
+    "description": "Wenn dieser Pal im Team ist, erhöht sich die Beutemenge von Kopfgeldnachweisen um +100.0 % (nicht stapelbar). Beim gemeinsamen Kampf werden sämtliche Verbrechen legal."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Liebevoller Ansporn",
+    "description": "Beim Aktivieren der Partnerfähigkeit erhalten alle Heilziele für 30 Sekunden +50.0 % Angriff."
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Mondblütenrausch",
+    "description": "Nachts: Bewegungstempo (Spieler) +15.0 % (nicht stapelbar) Nahkampfangriffsschaden (Spieler) +20.0 % (nicht stapelbar) Nahkampfangriffstempo (Spieler) +20.0 % (nicht stapelbar)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "Chef der Miliz",
@@ -1154,6 +1190,14 @@
   "GYM_NAME_Volcano": {
     "localized_name": "Guru der Bruderschaft der ewigen Lohe",
     "description": "Angriff +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Prime Beat",
+    "description": "Immunität gegen Verbrennungsschaden Für jede Sekunde, die du tanzt, erhalten Axel & Orserk +1.0 % Angriff und Verteidigung. Dieser Effekt ist bis zu 30-mal stapelbar. Wird er 10 Sekunden lang nicht erneut ausgelöst, verfallen jede Sekunde 3 Stapel."
+  },
+  "GrassBoss": {
+    "localized_name": "Her damit!",
+    "description": "Wenn dieser Pal im Team ist, erhöht sich die Beutemenge besiegter Gegner um +30.0 % (nicht stapelbar). Außerdem lassen besiegte Gegner mit einer Wahrscheinlichkeit von 10 % Goldmünzen als Beute fallen (nicht stapelbar)."
   },
   "HP_ACC_up1": {
     "localized_name": "LP-Erhöhung Lv. 1",
@@ -1245,7 +1289,7 @@
   },
   "MutationPal_Babysitter": {
     "localized_name": "Babysitter",
-    "description": "Wenn dieser Pal im Lager ist, steigt das Eierlegetempo von Pals auf Zuchtfarmen um 30.0 % und das Bruttempo um 30.0 %."
+    "description": "Wenn dieser Pal im Lager ist, steigt das Eierlegetempo von Pals auf Zuchtfarmen um +30.0 % und das Bruttempo um +30.0 %."
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Bollwerk",
@@ -1253,11 +1297,11 @@
   },
   "MutationPal_Immortal": {
     "localized_name": "Unsterblich",
-    "description": "Lebensraub +5.0 % Natürliche LP-Wiederherstellung (Pals) +100.0 % Angriff +15.0 %"
+    "description": "Absorbiert 5.0 % des verursachten Schadens und stellt damit seine LP wieder her. Natürliche LP-Wiederherstellung (Pals) +100.0 % Angriff +15.0 %"
   },
   "MutationPal_Mutant": {
     "localized_name": "Anomalie",
-    "description": "Natürliche LP-Wiederherstellung (Pals und Spieler) +50.0 % Verteidigung +25.0 % <Status_Up>Immunität</> gegen Giftschaden <Status_Up>Immunität</> gegen Verbrennungsschaden"
+    "description": "Natürliche LP-Wiederherstellung (Pals und Spieler) +50.0 % Verteidigung +25.0 % Immunität gegen Giftschaden Immunität gegen Verbrennungsschaden"
   },
   "NightOwl": {
     "localized_name": "Nachteule",
@@ -1281,7 +1325,7 @@
   },
   "OctaviaArmorVampire": {
     "localized_name": "Bluttreibstoff",
-    "description": "Absorbiert einen Teil des ausgeteilten Schadens und wandelt diesen in LP um. Schläft nachts nicht und arbeitet weiter."
+    "description": "Absorbiert 1.0 % des verursachten Schadens und stellt damit seine LP wieder her."
   },
   "PAL_ALLAttack_down1": {
     "localized_name": "Angsthase",
@@ -1393,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Nachlademeister",
-    "description": "Dein Nachladetempo steigt um 4.0 %."
+    "description": "Dein Nachladetempo steigt um +4.0 %."
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Federleicht",
@@ -1403,17 +1447,21 @@
     "localized_name": "Himmelsläufer",
     "description": "Sprungzahl beim Reiten +2"
   },
+  "SakurajimaBoss": {
+    "localized_name": "Mondblütenklinge",
+    "description": "Nachts: Bewegungstempo (Spieler) +15.0 % (nicht stapelbar) Beim gemeinsamen Kampf verbrauchen deine Nahkampfangriffe keine Ausdauer und Treffer mit ihnen sind immer kritisch."
+  },
   "SalePrice_Down_1": {
     "localized_name": "Räudig",
-    "description": "Verkaufspreis −-10.0 %"
+    "description": "Handelspreis -10.0 %"
   },
   "SalePrice_Up_1": {
     "localized_name": "Kostbar",
-    "description": "Verkaufspreis +5.0 %"
+    "description": "Handelspreis +5.0 %"
   },
   "SalePrice_Up_2": {
     "localized_name": "Edles Fell",
-    "description": "Verkaufspreis +3.0 %"
+    "description": "Handelspreis +3.0 %"
   },
   "Salvation": {
     "localized_name": "Erlöser",
@@ -1421,15 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Freigiebig",
-    "description": "Eigene Beutemenge +15.0 %"
+    "description": "Beute dieses Pals +15.0 %"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Spendabel",
-    "description": "Eigene Beutemenge +50.0 %"
+    "description": "Beute dieses Pals +50.0 %"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Selbstlos",
-    "description": "Eigene Beutemenge +100.0 %"
+    "description": "Beute dieses Pals +100.0 %"
+  },
+  "SnowBoss": {
+    "localized_name": "Genmanipulation",
+    "description": "GEI sinkt nicht. Wenn Victor im Lager ist: Forschungstempo +30.0 % (nicht stapelbar) Wenn Victor im Lager ist: Mutationswahrscheinlichkeit +2.0 % (nicht stapelbar)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Unerschütterlicher Wille",
+    "description": "Betäubungsimmunität Rückstoßimmunität Beim Angriff mit der Partnerfähigkeit erhalten Björn & Bastigor für 15 Sekunden +30.0 % Angriff und Verteidigung (nicht stapelbar)."
+  },
+  "SorajimaBoss": {
+    "localized_name": "Innere Ruhe",
+    "description": "Immunität gegen alle Statusprobleme Natürliche Heilrate +500.0 % Je höher Auris LP, desto höheren Schaden verursacht sie (max. +50.0 %)."
   },
   "SphereModule_Curve": {
     "localized_name": "Sphärenkurve +1",
@@ -1472,23 +1532,23 @@
     "description": "Maximale Ausdauer +75.0 % (Gilt nur für reitbare Pals.)"
   },
   "StonDrop_Boost_1": {
-    "localized_name": "Bergbau St. 1",
+    "localized_name": "Bergbau Lv. 1",
     "description": "Erhöht die Ausbeute beim Abbau von Stein und Erz leicht."
   },
   "StonDrop_Boost_2": {
-    "localized_name": "Bergbau St. 2",
+    "localized_name": "Bergbau Lv. 2",
     "description": "Erhöht die Ausbeute beim Abbau von Stein und Erz."
   },
   "StonDrop_Boost_3": {
-    "localized_name": "Bergbau St. 3",
+    "localized_name": "Bergbau Lv. 3",
     "description": "Erhöht die Ausbeute beim Abbau von Stein und Erz deutlich."
   },
   "StonDrop_Boost_4": {
-    "localized_name": "Bergbau St. 4",
+    "localized_name": "Bergbau Lv. 4",
     "description": "Erhöht die Ausbeute beim Abbau von Stein und Erz beträchtlich."
   },
   "StonDrop_Boost_5": {
-    "localized_name": "Bergbau St. 5",
+    "localized_name": "Bergbau Lv. 5",
     "description": "Erhöht die Ausbeute beim Abbau von Stein und Erz extrem."
   },
   "StonWoodDrop_Boost": {
@@ -1569,30 +1629,34 @@
   },
   "Vampire": {
     "localized_name": "Vampir",
-    "description": "Absorbiert einen Teil des ausgeteilten Schadens und wandelt diesen in LP um. Schläft nachts nicht und arbeitet weiter."
+    "description": "Absorbiert 5.0 % des verursachten Schadens und stellt damit seine LP wieder her. Schläft nachts nicht und arbeitet weiter."
+  },
+  "VikingBoss": {
+    "localized_name": "Unbeugsamer Geist",
+    "description": "Betäubungsimmunität Rückstoßimmunität Wenn Björn tödlichen Schaden nimmt, überlebt er mit 1 LP und wird für 10 Sekunden unverwundbar. Dabei erhält er +100.0 % Angriff Nach Ablauf des Effekts wird Björn kampfunfähig."
   },
   "Witch": {
     "localized_name": "Hexe",
     "description": "Schattenangriffsschaden +30.0 % Eisangriffsschaden +30.0 %"
   },
   "WoodDrop_Boost_1": {
-    "localized_name": "Holzfällen St. 1",
+    "localized_name": "Holzfällen Lv. 1",
     "description": "Erhöht die Ausbeute beim Holzfällen leicht."
   },
   "WoodDrop_Boost_2": {
-    "localized_name": "Holzfällen St. 2",
+    "localized_name": "Holzfällen Lv. 2",
     "description": "Erhöht die Ausbeute beim Holzfällen."
   },
   "WoodDrop_Boost_3": {
-    "localized_name": "Holzfällen St. 3",
+    "localized_name": "Holzfällen Lv. 3",
     "description": "Erhöht die Ausbeute beim Holzfällen deutlich."
   },
   "WoodDrop_Boost_4": {
-    "localized_name": "Holzfällen St. 4",
+    "localized_name": "Holzfällen Lv. 4",
     "description": "Erhöht die Ausbeute beim Holzfällen beträchtlich."
   },
   "WoodDrop_Boost_5": {
-    "localized_name": "Holzfällen St. 5",
+    "localized_name": "Holzfällen Lv. 5",
     "description": "Erhöht die Ausbeute beim Holzfällen extrem."
   },
   "WorkSpeed_ACC_up1": {
@@ -1613,19 +1677,23 @@
   },
   "WorkSuitabilityAddRank_MonsterFarm_1": {
     "localized_name": "Stallbursche",
-    "description": "Eignungslevel für Farmarbeit +1"
+    "description": "Arbeitseignungslevel für Farmarbeit +1"
   },
   "WorkSuitabilityAddRank_MonsterFarm_2": {
     "localized_name": "Stallmeister",
-    "description": "Eignungslevel für Farmarbeit +2"
+    "description": "Arbeitseignungslevel für Farmarbeit +2"
+  },
+  "WorldTreeDragon": {
+    "localized_name": "Homöostase",
+    "description": "Natürliche LP-Wiederherstellung (Pals) +1000.0 % Beim Reiten nimmst du keinen Schaden durch gegnerische Angriffe (Todesstoßeffekte ausgenommen). Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
   },
   "WorldTree_ATK": {
     "localized_name": "Weiheklinge",
-    "description": "Angriff <NumBlue_13>+</>50.0 % Verteidigung -30.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
+    "description": "Angriff +50.0 % Verteidigung -30.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Avatar der Zerstörung",
-    "description": "Angriff <NumBlue_13>+</>40.0 % Verteidigung <NumBlue_13>+</>20.0 % Max. LP -50.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
+    "description": "Angriff +40.0 % Verteidigung +20.0 % Max. LP -50.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Teufelshände",
@@ -1633,19 +1701,19 @@
   },
   "WorldTree_DEF": {
     "localized_name": "Sakralleib",
-    "description": "Verteidigung <NumBlue_13>+</>50.0 % Angriff -30.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
+    "description": "Verteidigung +50.0 % Angriff -30.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
   },
   "WorldTree_FullStomach": {
     "localized_name": "Weltenkeim",
-    "description": "Sattheit sinkt um <NumBlue_13>50,0 %</> langsamer. LP -20.0<NumRed_13> %</> Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
+    "description": "Sattheit sinkt um 50,0 % langsamer. Max. LP -20.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Dimensionsriss",
     "description": "Bewegungstempo <NumBlue_13>+</>50.0<NumBlue_13> %</> Sattheit sinkt um <NumRed_13>15,0 % schneller.</> Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
   },
   "WorldTree_Sanity": {
-    "localized_name": "Erleuchteter",
-    "description": "GEI sinkt um <NumBlue_13>50,0 %</> langsamer. Arbeitstempo -20.0<NumRed_13> %</> Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
+    "localized_name": "Eremit",
+    "description": "GEI sinkt um 50,0 % langsamer. Arbeitstempo -20.0 % Bäume und Felsen im Weltenbaum zerfallen nicht, wenn man sich ihnen nähert."
   },
   "YakushimaDagameBoost_Magic_Equip": {
     "localized_name": "Heilige Macht: Magie",

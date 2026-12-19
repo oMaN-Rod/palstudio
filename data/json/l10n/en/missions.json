@@ -24,8 +24,8 @@
     "description": "Harvest Wood & Build a Workbench These islands are rich in natural resources such as Wood and Stone. To conserve our supplies and continue the survey for as long as possible, we'll need to take advantage of them. First, Wood. There are two ways to gather it: either collect the wood already on the ground, or strike at a nearby tree. Once you've got those materials in hand, find a safe space and set up a Workbench."
   },
   "Main_Capture30Pal": {
-    "localized_name": "Capture any 30 Pals.",
-    "description": "This device includes a feature called the Palpedia, which collects and stores information on Pals. It can hold data for up to 12 individuals per species. Capturing more Pals also rewards you with bonus EXP. Start by catching 30 different Pals. With a wide range of abilities on your team, you'll be ready to take on even more powerful foes."
+    "localized_name": "Capture any 30 Pals",
+    "description": "This device includes a feature called the Palpedia, which collects and stores information on Pals. It can hold data for up to 12 individuals per species. Capturing more Pals also rewards you with bonus EXP. Start by catching 30 Pals. With a wide range of abilities on your team, you'll be ready to take on even more powerful foes."
   },
   "Main_CaptureDeerGround": {
     "localized_name": "Wildlife Sanctuaries",
@@ -231,9 +231,45 @@
     "localized_name": "A Fine Day for Fishing",
     "description": "Having any luck with fishing? You should be able to find {PalName} in these waters. If you manage to catch one, I hope you'll be generous enough to share a bit of its meat with me!"
   },
+  "Sub_BossCapture_Auri": {
+    "localized_name": "After a Thousand Autumns, Spring",
+    "description": "A Sunreach Citizen has asked you to help Auri."
+  },
+  "Sub_BossCapture_DesertBoss": {
+    "localized_name": "Incarcerated Ruler",
+    "description": "The Desert Inhabitant has asked you to get the imprisoned Marcus to cooperate."
+  },
+  "Sub_BossCapture_ElectricBoss": {
+    "localized_name": "Rekindling a Burnt-Out Soul",
+    "description": "A Brother of the Eternal Pyre has asked you to reignite the fire in Axel's soul."
+  },
+  "Sub_BossCapture_Lily": {
+    "localized_name": "Thou Shalt Not Deceive Thyself",
+    "description": "A Bamboo Grove Inhabitant has asked you to look for Lily."
+  },
+  "Sub_BossCapture_Saya": {
+    "localized_name": "Drunk on Freedom",
+    "description": "Saya has asked you to collect a certain item for her."
+  },
+  "Sub_BossCapture_SnowBoss": {
+    "localized_name": "Subject Under Observation",
+    "description": "A member of the PAL Genetic Research Unit has asked you to go see Victor."
+  },
+  "Sub_BossCapture_VikingBoss": {
+    "localized_name": "The True Jarl",
+    "description": "A Feybreak Warrior has asked you to look for Bjorn."
+  },
+  "Sub_BossCapture_WorldTreeDragon": {
+    "localized_name": "The End of the World",
+    "description": "You've reunited with Zenara on the shore of Windswept Island."
+  },
   "Sub_BossDefeatReward": {
     "localized_name": "Request from a Veteran Hunter",
     "description": "Your eyes are no ordinary ones... A gaze sharp as that of a hunter, truly remarkable. I have a task I wish to entrust to someone of your skill."
+  },
+  "Sub_BossRejoin_WorldTreeDragon": {
+    "localized_name": "Rebirth",
+    "description": "Zenara seems to want you to gather some materials."
   },
   "Sub_Breeder01": {
     "localized_name": "Breeding Basics",
@@ -423,6 +459,10 @@
     "localized_name": "Metal on Your Mind",
     "description": "So? Have you gathered any Chromite yet? If you had a metal detector, you might be able to uncover some buried somewhere on this island. Keep your eyes peeled, now."
   },
+  "Sub_SkinChange": {
+    "localized_name": "Dressed to Impress",
+    "description": "You learned about the Pal Dressing Facility from the Stylish Pal Tamer."
+  },
   "Sub_StrongOldMan01": {
     "localized_name": "Captured Adventurer",
     "description": "You freed who you presume is an islander, but that drew the attention of some Rayne Syndicate members. Drive them off and secure the area."
@@ -442,6 +482,102 @@
   "Sub_StrongOldMan05": {
     "localized_name": "The Knight’s Last Stand",
     "description": "You serve as witness to the conclusion of their story."
+  },
+  "Sub_TowerBossAwaken_DesertBoss": {
+    "localized_name": "Survival of the Fittest",
+    "description": "You told Marcus about the World Tree and the Calamity. Now he seems to be seeking greater strength."
+  },
+  "Sub_TowerBossAwaken_ElectricBoss": {
+    "localized_name": "To Greater Heights",
+    "description": "You told Axel about the World Tree and the Calamity. Now he seems to be seeking greater strength."
+  },
+  "Sub_TowerBossAwaken_GrassBoss": {
+    "localized_name": "With You, Maybe",
+    "description": "You told Zoe about the World Tree and the Calamity. Now she seems to be seeking greater strength."
+  },
+  "Sub_TowerBossAwaken_Lily": {
+    "localized_name": "Upholding Promises",
+    "description": "You told Lily about the World Tree and the Calamity. Now she seems to be seeking greater strength."
+  },
+  "Sub_TowerBossAwaken_SakurajimaBoss": {
+    "localized_name": "Defying Eternity",
+    "description": "You told Saya about the World Tree and the Calamity. Now she seems to be seeking greater strength."
+  },
+  "Sub_TowerBossAwaken_SnowBoss": {
+    "localized_name": "Experiment: Ability Enhancement",
+    "description": "To be fully prepared for the Calamity, Victor seems to be seeking greater strength."
+  },
+  "Sub_TowerBossAwaken_SorajimaBoss": {
+    "localized_name": "To Usher In the Dawn",
+    "description": "Having steeled her resolve, Auri seems to be seeking greater strength."
+  },
+  "Sub_TowerBossAwaken_VikingBoss": {
+    "localized_name": "Marching Forth as One",
+    "description": "To defeat the Calamity, Bjorn seems to be seeking greater strength."
+  },
+  "Sub_TowerBossRejoin_Awaken_DesertBoss": {
+    "localized_name": "Marcus's Request",
+    "description": "Marcus seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_Awaken_ElectricBoss": {
+    "localized_name": "Axel's Request",
+    "description": "Axel's burning for a rematch with you."
+  },
+  "Sub_TowerBossRejoin_Awaken_SakurajimaBoss": {
+    "localized_name": "Saya's Request",
+    "description": "Saya seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_Awaken_SnowBoss": {
+    "localized_name": "Victor's Request",
+    "description": "Victor seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_Awaken_SorajimaBoss": {
+    "localized_name": "Auri's Request",
+    "description": "Auri seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_Awaken_VikingBoss": {
+    "localized_name": "Bjorn's Request",
+    "description": "Bjorn seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_DesertBoss": {
+    "localized_name": "Marcus's Request",
+    "description": "Marcus seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_ElectricBoss": {
+    "localized_name": "Axel's Request",
+    "description": "Axel's burning for a rematch with you."
+  },
+  "Sub_TowerBossRejoin_Lily": {
+    "localized_name": "Lily's Request",
+    "description": "Lily seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_Lily_Awaken": {
+    "localized_name": "Lily's Request",
+    "description": "Lily seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_SakurajimaBoss": {
+    "localized_name": "Saya's Request",
+    "description": "Saya seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_SnowBoss": {
+    "localized_name": "Victor's Request",
+    "description": "Victor seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_SorajimaBoss": {
+    "localized_name": "Auri's Request",
+    "description": "Auri seems to need your help with something."
+  },
+  "Sub_TowerBossRejoin_VikingBoss": {
+    "localized_name": "Bjorn's Request",
+    "description": "Bjorn seems to need your help with something."
+  },
+  "Sub_YakushimaBoss002": {
+    "localized_name": "From the Far Side of the Moon",
+    "description": "The Pal Tamer from Fisherman's Point has asked you to continue the investigation. Create Celestial Sigil using the schematic, then offer it at the Summoning Altar built in your base."
+  },
+  "Sub_YakushimaDungeon": {
+    "localized_name": "Beyond Dimensions",
+    "description": "A Pal Tamer accompanied by a strange creature has asked you to investigate a small island which suddenly appeared near Fisherman's Point."
   },
   "Sub_Zoe01": {
     "localized_name": "Don't Get Cocky",

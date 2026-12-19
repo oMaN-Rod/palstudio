@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Tế Bào Khác Thường",
-    "description": "Tấn công +10.0% Sát thương hệ lửa giảm 15.0% Sát thương hệ sấm giảm 15.0%"
+    "description": "Tấn công +10.0% Sát thương hệ Lửa giảm 15.0% Sát thương hệ Sấm giảm 15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "Tăng Tấn Công Cấp 1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Chuyên Gia Hồi Phục",
-    "description": "Tốc độ tự hồi Máu của người chơi +5.0%"
+    "description": "Lượng Máu hồi phục tự nhiên của người chơi +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Kéo Dài Thời Gian Bất Khả Xâm Phạm Khi Né",
@@ -144,7 +144,7 @@
     "description": "Sát thương tấn công hệ đất tăng 1.0%"
   },
   "BossDefeatReward_DomeArmorDragon": {
-    "localized_name": "Tăng Sát Thương Hệ Đất (Cao)",
+    "localized_name": "Tăng Sát Thương Hệ Rồng (Cao)",
     "description": "Sát thương tấn công hệ rồng tăng 3.0%"
   },
   "BossDefeatReward_ElecLizard": {
@@ -564,7 +564,7 @@
     "description": "Tốc độ làm việc +50.0%"
   },
   "CraftSpeed_up3": {
-    "localized_name": "Kỹ Năng Siêu Việt",
+    "localized_name": "Tay Nghề Siêu Việt",
     "description": "Tốc độ làm việc +75.0%"
   },
   "Defense_ACC_up1_Otomo_Only_Equip": {
@@ -597,19 +597,27 @@
   },
   "Deffence_up2": {
     "localized_name": "Thân Thể Cường Tráng",
-    "description": "Phòng thủ +20.0% Trạng thái choáng bị vô hiệu"
+    "description": "Phòng thủ +20.0% Trạng thái Choáng Vô hiệu"
   },
   "Deffence_up2_2": {
     "localized_name": "Hạng Nặng",
-    "description": "Phòng Thủ+20.0% Thổi bay bị vô hiệu"
+    "description": "Phòng thủ +20.0% Thổi Bay Vô hiệu"
   },
   "Deffence_up3": {
     "localized_name": "Thân Thể Kim Cương",
-    "description": "Phòng thủ +30.0% Trạng thái choáng bị vô hiệu Thổi bay bị vô hiệu"
+    "description": "Phòng thủ +30.0% Trạng thái Choáng Vô hiệu Thổi Bay Vô hiệu"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Giảm Sát Thương Nổ",
     "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Ngoài Vòng Pháp Luật",
+    "description": "Cải thiện giá cả giao dịch +25.0% (Không cộng dồn) Mọi hành vi phạm tội đều được hợp pháp hóa trong suốt thời gian cùng chiến đấu"
+  },
+  "ElectricBoss": {
+    "localized_name": "Trái Tim Rực Lửa",
+    "description": "Trong trạng thái Thiêu Đốt, Máu hồi phục rất nhanh Cứ 1 giây người chơi thực hiện hành động nhảy múa, tấn công và phòng thủ của Axel +3.0% Hiệu ứng này tích lũy tối đa 30 tầng Sau 10 giây kể từ lần tăng tích lũy cuối cùng, mỗi giây sẽ giảm 3 tầng"
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Ưa Nước",
@@ -1119,6 +1127,10 @@
     "localized_name": "Ngọn Lửa Vĩnh Cửu",
     "description": "Sát thương tấn công hệ lửa tăng 30.0% Sát thương tấn công hệ sấm tăng 30.0%"
   },
+  "ForestBoss": {
+    "localized_name": "Thi Hành Bảo Hộ",
+    "description": "Sát thương gây ra cho Pal -999.0% Sát thương gây ra cho con người +150.0%"
+  },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Tăng Độ Tin Cậy Của Pal Trong Đội",
     "description": "Độ Tin Cậy +50.0%"
@@ -1126,6 +1138,30 @@
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
     "description": "No lâu <NumBlue_13>+10,0%</>"
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Cải Biến Sinh Học",
+    "description": "Chỉ số Minh Mẫn không giảm Khi có trong đội, chi phí phẫu thuật -50% (Không cộng dồn) Khi ở trong căn cứ, tốc độ tạo trứng của Pal được thả vào Trang Trại Phối Giống +50.0% (Không cộng dồn)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Hoàn Hảo Tuyệt Đối",
+    "description": "Mọi trạng thái bất lợi Vô hiệu Giảm 15.0% sát thương từ tất cả các hệ Tăng tốc độ di chuyển +20.0% Thể lực tối đa +50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "Xử Đẹp Chúng Nào!",
+    "description": "Trong lúc tấn công bằng Kỹ Năng Đồng Hành, tấn công và phòng thủ +50.0% Khi có trong đội, mỗi lần đánh bại kẻ địch có 10% xác suất rơi ra Đồng Vàng (Không cộng dồn)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Bá Chủ Vùng Cát",
+    "description": "Khi có trong đội, lượng vật phẩm Chứng Nhận Diệt Kẻ Bị Truy Nã rơi ra +100.0% (Không cộng dồn) Mọi hành vi phạm tội đều được hợp pháp hóa trong suốt thời gian cùng chiến đấu"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Khích Lệ Yêu Thương",
+    "description": "Khi kích hoạt Kỹ Năng Đồng Hành, mục tiêu được hồi Máu sẽ +50.0% tấn công trong 30 giây"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Hoa Cuồng Trăng Say",
+    "description": "Vào ban đêm, tăng tốc độ di chuyển của người chơi +15.0% (Không cộng dồn) Sát thương đòn tấn công cận chiến của người chơi +20.0% (Không cộng dồn) Tốc độ tấn công cận chiến của người chơi +20.0% (Không cộng dồn)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "Chỉ Huy Đội Tự Vệ Đảo Palpagos",
@@ -1137,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Thủ Lĩnh Tổ Chức Săn Trộm Rayne",
-    "description": "Tấn công +20.0% Tăng tốc độ di chuyển 10.0%"
+    "description": "Tấn công +20.0% Tăng tốc độ di chuyển +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Thủ Lĩnh Hoa Mặt Trăng",
@@ -1154,6 +1190,14 @@
   "GYM_NAME_Volcano": {
     "localized_name": "Thủ Lĩnh Linh Hồn - Đồng Minh Ngọn Lửa Vĩnh Cửu",
     "description": "Tấn công +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Nhịp Đập Tối Thượng",
+    "description": "Sát thương Thiêu Đốt Vô hiệu Cứ 1 giây người chơi thực hiện hành động nhảy múa, tấn công và phòng thủ của Axel & Orserk +1.0% Hiệu ứng này tích lũy tối đa 30 tầng Sau 10 giây kể từ lần tăng tích lũy cuối cùng, mỗi giây sẽ giảm 3 tầng"
+  },
+  "GrassBoss": {
+    "localized_name": "Giao Ra Đây!",
+    "description": "Khi có trong đội, lượng vật phẩm rơi ra khi đánh bại kẻ địch +30.0% (Không cộng dồn) Khi có trong đội, mỗi lần đánh bại kẻ địch có 10% xác suất rơi ra Đồng Vàng (Không cộng dồn)"
   },
   "HP_ACC_up1": {
     "localized_name": "Tăng HP Lv1",
@@ -1197,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Huyền Thoại",
-    "description": "Tấn công +20.0% Phòng thủ +20.0% Tăng tốc độ di chuyển 20.0%"
+    "description": "Tấn công +20.0% Phòng thủ +20.0% Tăng tốc độ di chuyển +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Tăng Sức Mang Tối Đa Cấp 1",
@@ -1229,35 +1273,35 @@
   },
   "MiniNushi": {
     "localized_name": "Cá Lớn",
-    "description": "Tăng sát thương tấn công hệ Nước 5.0% Tăng sát thương tấn công hệ Băng 5.0% Phòng thủ+5.0%"
+    "description": "Tăng sát thương tấn công hệ Nước 5.0% Tăng sát thương tấn công hệ Băng 5.0% Phòng thủ +5.0%"
   },
   "MoveSpeed_up_1": {
     "localized_name": "Nhanh Nhẹn",
-    "description": "Tăng tốc độ di chuyển 10.0%"
+    "description": "Tăng tốc độ di chuyển +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Cấp Tốc",
-    "description": "Tăng tốc độ di chuyển 20.0%"
+    "description": "Tăng tốc độ di chuyển +20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Thần Tốc",
-    "description": "Tăng tốc độ di chuyển 30.0%"
+    "description": "Tăng tốc độ di chuyển +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Bảo Mẫu Trông Trẻ",
-    "description": "Trong thời gian ở căn cứ, tốc độ tạo trứng của Pal được phân công tại Trang Trại Phối Giống +30.0%, tốc độ ấp trứng +30.0%"
+    "description": "Trong thời gian ở căn cứ, tăng tốc độ tạo trứng +30.0%, tốc độ ấp trứng +30.0% của Pal được thả vào Trang Trại Phối Giống"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Thiết Giáp Hạng Nặng",
-    "description": "Sát thương do nổ<Status_Up>Vô hiệu</>"
+    "description": "Miễn Nhiễm Sát Thương Nổ"
   },
   "MutationPal_Immortal": {
     "localized_name": "Thân Thể Bất Tử",
-    "description": "Hút Sinh Mệnh +5.0% Lượng hồi phục Máu tự nhiên của Pal +100.0% Tấn công +15.0%"
+    "description": "Hấp thụ 5.0% sát thương gây ra để hồi phục Máu. Lượng Máu hồi phục tự nhiên của Pal +100.0% Tấn công +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Thể Chất Đặc Dị",
-    "description": "Lượng hồi phục Máu tự nhiên của Pal và người chơi +50.0% Phòng Thủ +25.0% Sát thương do trúng độc<Status_Up>Vô hiệu</> Sát thương do thiêu đốt<Status_Up>Vô hiệu</>"
+    "description": "Lượng Máu hồi phục tự nhiên của Pal và người chơi +50.0% Phòng thủ +25.0% Sát thương Trúng Độc Vô hiệu Sát thương Thiêu Đốt Vô hiệu"
   },
   "NightOwl": {
     "localized_name": "Cú Đêm",
@@ -1277,11 +1321,11 @@
   },
   "Nushi": {
     "localized_name": "Thủ Lĩnh",
-    "description": "Tăng sát thương tấn công hệ Nước 20.0% Tăng sát thương tấn công hệ Băng 20.0% Phòng thủ+20.0%"
+    "description": "Tăng sát thương tấn công hệ Nước 20.0% Tăng sát thương tấn công hệ Băng 20.0% Phòng thủ +20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Nhiên Liệu Máu",
-    "description": "Gây sát thương, hấp thụ một phần sát thương đó và hồi phục Máu. Tiếp tục làm việc mà không ngủ, ngay cả vào ban đêm."
+    "description": "Hấp thụ 1.0% sát thương gây ra để hồi phục HP."
   },
   "PAL_ALLAttack_down1": {
     "localized_name": "Nhút Nhát",
@@ -1385,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Trợ Thủ Bền Sức",
-    "description": "Giảm tiêu hao thể lực của người chơi +<NumBlue_13>5,0</>%"
+    "description": "Giảm tiêu hao thể lực của người chơi +5,0%"
   },
   "Rare": {
     "localized_name": "May Mắn",
@@ -1397,11 +1441,15 @@
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Thân Thủ Linh Hoạt",
-    "description": "Số lần nhảy khi đang cưỡi+1"
+    "description": "Số lần nhảy khi đang cưỡi +1"
   },
   "RideJumpCount_Increase2": {
     "localized_name": "Bước Đi Trên Không",
-    "description": "Số lần nhảy khi đang cưỡi+2"
+    "description": "Số lần nhảy khi đang cưỡi +2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Lưỡi Đao Hoa Nguyệt",
+    "description": "Vào ban đêm, tăng tốc độ di chuyển của người chơi +15.0% (Không cộng dồn) Khi cùng chiến đấu, đòn tấn công cận chiến của người chơi không tiêu hao thể lực và luôn gây sát thương chí mạng"
   },
   "SalePrice_Down_1": {
     "localized_name": "Xoàng Xĩnh",
@@ -1421,15 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Chia Sẻ May Mắn",
-    "description": "Lượng vật phẩm rơi ra của bản thân +15.0%"
+    "description": "Vật phẩm rơi ra từ Pal này +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Tinh Thần Phục Vụ",
-    "description": "Lượng vật phẩm rơi ra của bản thân +50.0%"
+    "description": "Vật phẩm rơi ra từ Pal này +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Chiêu Đãi Hào Phóng",
-    "description": "Lượng vật phẩm rơi ra của bản thân +100.0%"
+    "description": "Vật phẩm rơi ra từ Pal này +100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "Cải Tạo Gen",
+    "description": "Chỉ số Minh Mẫn không giảm Khi ở trong căn cứ, tốc độ nghiên cứu +30.0% (Không cộng dồn) Khi ở trong căn cứ, xác suất đột biến +2.0% (Không cộng dồn)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Quyết Không Lùi Bước",
+    "description": "Trạng thái Choáng Vô hiệu Thổi Bay Vô hiệu Khi tấn công bằng Kỹ Năng Đồng Hành, tấn công và phòng thủ của Bjorn & Bastigor +30.0% trong 15 giây (Không cộng dồn)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Tâm Tĩnh Như Nước",
+    "description": "Mọi trạng thái bất lợi đều vô hiệu Tốc độ hồi phục tự nhiên +500.0% Chỉ số Máu càng cao, sát thương gây ra càng lớn (tối đa +50.0%)"
   },
   "SphereModule_Curve": {
     "localized_name": "Quả Cầu Pal Bay Vòng +1",
@@ -1461,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Sức Bền Vô Hạn",
-    "description": "Thể lực tối đa +50.0% *Chỉ hiệu lực đối với Pal có thể cưỡi"
+    "description": "Thể lực tối đa +50.0% *Chỉ có tác dụng với Pal có thể cưỡi"
   },
   "Stamina_Up_2": {
     "localized_name": "Sung Sức",
-    "description": "Thể lực tối đa +25.0% *Chỉ hiệu lực đối với Pal có thể cưỡi"
+    "description": "Thể lực tối đa +25.0% *Chỉ có tác dụng với Pal có thể cưỡi"
   },
   "Stamina_Up_3": {
     "localized_name": "Động Cơ Vĩnh Cửu",
-    "description": "Thể lực tối đa +75.0% *Chỉ hiệu lực đối với Pal có thể cưỡi"
+    "description": "Thể lực tối đa +75.0% *Chỉ có tác dụng với Pal có thể cưỡi"
   },
   "StonDrop_Boost_1": {
     "localized_name": "Tăng Lượng Khai Thác Lv1",
@@ -1497,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Bơi Lội Uyển Chuyển",
-    "description": "Tăng tốc độ di chuyển trên mặt nước 30.0%"
+    "description": "Tăng tốc độ di chuyển trên mặt nước +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Bơi Lội Siêu Phàm",
-    "description": "Tăng tốc độ di chuyển trên mặt nước 40.0%"
+    "description": "Tăng tốc độ di chuyển trên mặt nước +40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Vua Lướt Sóng",
-    "description": "Tăng tốc độ di chuyển trên mặt nước 50.0%"
+    "description": "Tăng tốc độ di chuyển trên mặt nước +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Kháng Lạnh Cấp 1",
@@ -1569,7 +1629,11 @@
   },
   "Vampire": {
     "localized_name": "Ma Cà Rồng",
-    "description": "Gây sát thương, hấp thụ một phần sát thương đó và hồi phục Máu. Tiếp tục làm việc mà không ngủ, ngay cả vào ban đêm."
+    "description": "Hấp thụ 5.0% sát thương gây ra để hồi phục HP. Tiếp tục làm việc mà không ngủ, ngay cả vào ban đêm."
+  },
+  "VikingBoss": {
+    "localized_name": "Kiên Cường Bất Khuất",
+    "description": "Trạng thái Choáng bị vô hiệu Thổi Bay bị vô hiệu Khi chịu sát thương chí mạng, sẽ sống sót với 1 Máu và nhận trạng thái Bất Tử trong 10 giây, đồng thời +100.0% sức tấn công trong lúc đó Khi hiệu ứng kết thúc sẽ rơi vào trạng thái Bất Tỉnh"
   },
   "Witch": {
     "localized_name": "Nhân Ngư Từ Hư Không",
@@ -1619,13 +1683,17 @@
     "localized_name": "Chủ Nhân Trang Trại",
     "description": "Năng lực làm việc<NumBlue_13> của Làm Nông +2</>"
   },
+  "WorldTreeDragon": {
+    "localized_name": "Cân Bằng Nội Môi",
+    "description": "Lượng hồi phục Máu tự nhiên của Pal +1000.0% Khi cưỡi, vô hiệu hóa sát thương mà người chơi nhận từ đòn tấn công của kẻ địch (vẫn chịu hiệu ứng Tử Vong Ngay Lập Tức nếu có) Cây và đá tại khu vực Cây Thế Giới không biến mất khi bạn đến gần"
+  },
   "WorldTree_ATK": {
     "localized_name": "Thánh Kiếm Hai Lưỡi",
-    "description": "Tấn công <NumBlue_13>+</>50.0% Phòng thủ -30.0% Cây và đá tại khu vực Cây Thế Giới không biến mất khi bạn đến gần"
+    "description": "Tấn công +50.0% Phòng thủ -30.0% Không biến mất ngay cả khi đến gần cây hoặc đá của Cây Thế Giới"
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Thần Hủy Diệt",
-    "description": "Tấn công <NumBlue_13>+</>40.0% Phòng thủ <NumBlue_13>+</>20.0% Máu tối đa -50.0% Cây và đá tại khu vực Cây Thế Giới không biến mất khi bạn đến gần"
+    "description": "Tấn công +40.0% Phòng thủ +20.0% Máu tối đa -50.0% Không biến mất ngay cả khi đến gần cây hoặc đá của Cây Thế Giới"
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Bàn Tay Ác Quỷ",
@@ -1633,11 +1701,11 @@
   },
   "WorldTree_DEF": {
     "localized_name": "Thành Trì Thịt Sống",
-    "description": "Phòng thủ <NumBlue_13>+</>50.0% Tấn công -30.0% Cây và đá tại khu vực Cây Thế Giới không biến mất khi bạn đến gần"
+    "description": "Phòng thủ +50.0% Tấn công -30.0% Không biến mất ngay cả khi đến gần cây hoặc đá của Cây Thế Giới"
   },
   "WorldTree_FullStomach": {
     "localized_name": "Vườn Ươm Cây Thần",
-    "description": "Mức Độ No giảm chậm <NumBlue_13>+50,0%</> Máu -20.0<NumRed_13>%</> Cây và đá tại khu vực Cây Thế Giới không biến mất khi bạn đến gần"
+    "description": "Mức Độ No giảm chậm +50,0% Máu tối đa -20.0% Cây và đá tại khu vực Cây Thế Giới không biến mất khi bạn đến gần"
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Cú Nhảy Không Gian",

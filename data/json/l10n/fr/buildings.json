@@ -1,11 +1,11 @@
 {
   "Altar": {
     "localized_name": "Autel d'invocation",
-    "description": "Faire offrande d’une tablette à l’effigie d’un Pal sur l'autel permet d’invoquer un puissant Pal Il est essentiel de bien se préparer avant le combat."
+    "description": "Faire offrande d'une tablette à l'effigie d'un Pal sur l'autel permet d'invoquer un puissant Pal. Il est essentiel de bien se préparer avant le combat."
   },
   "AncientBlastFurnace": {
     "localized_name": "Four antique",
-    "description": "Un fournaise spécial exploitant la technologie d'une civilisation antique pour forger n'importe quel type de lingot. Le processus de raffinage repose sur la fusion des matériaux par la chaleur des flammes, suivie d'une trempe instantanée par le pouvoir de la glace. Son fonctionnement requiert des Pals possédant un haut niveau dans les capacités Allumage de feu et Réfrigération."
+    "description": "Fournaise spéciale utilisant la technologie de la civilisation antique, capable de fondre tous les types de lingots. Les matériaux y sont fondus par la chaleur des flammes, puis refroidis et solidifiés instantanément grâce au pouvoir de la glace. Son utilisation nécessite des Pals possédant les aptitudes Allumage de feu et Réfrigération."
   },
   "AncientCookingStove": {
     "localized_name": "Cuisine antique",
@@ -21,7 +21,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "Synthétiseur de matière antique",
-    "description": "Un extracteur d'une civilisation antique exploitant la puissance de l'Arbre-Monde pour générer toutes sortes de bois et de minerais. En raison de sa structure particulièrement complexe, vous ne pouvez y affecter qu'un seul Pal à la fois."
+    "description": "Générateur de la civilisation antique exploitant la puissance de l'Arbre-Monde pour produire toutes sortes de bois et de minerais. En raison de sa structure complexe, un seul Pal peut y être assigné."
   },
   "AncientRelicRecycler": {
     "localized_name": "Recycleur de reliques antique",
@@ -29,7 +29,7 @@
   },
   "AncientWorkBench": {
     "localized_name": "Établi antique",
-    "description": "Un complexe tout-en-un permettant aux Pals de fabriquer n'importe quel objet au même endroit. Cette installation est exclusivement réservée aux Pals et sa vitesse de production est identique à celle des structures standards. En raison de sa complexité, son exploitation nécessite des Pals possédant de hauts niveaux en Artisanat et en Pharmacie."
+    "description": "Installation multifonction réservée aux Pals, permettant de fabriquer tous les objets au même endroit. Le joueur ne peut pas y travailler, mais la vitesse de fabrication reste identique à celle des installations classiques. Cette technologie avancée nécessite des Pals possédant un haut niveau d'Artisanat et de Pharmacie."
   },
   "Ancient_AirConditioner": {
     "localized_name": "Climatiseur antique",
@@ -37,7 +37,11 @@
   },
   "Ancient_Clinic": {
     "localized_name": "Clinique antique",
-    "description": "Installation médicale de pointe recréant les technologies médicales avancées de la civilisation antique. Ses capacités de protection sanitaire surpassent largement celles des installations médicales classiques. En y assignant des Pals hautement qualifiés en Pharmacie, il devient possible de maintenir un niveau d’hygiène maximal, même dans les bases soumises aux conditions de travail les plus exigeantes."
+    "description": "Installation médicale de pointe recréant les technologies médicales avancées de la civilisation antique. Ses capacités de protection sanitaire surpassent largement celles des installations médicales classiques. En y assignant des Pals hautement qualifiés en Pharmacie, il devient possible de maintenir un niveau d'hygiène maximal, même dans les bases soumises aux conditions de travail les plus exigeantes."
+  },
+  "Ancient_DiagonalFence": {
+    "localized_name": "Clôture diagonale antique",
+    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Elle reproduit le style architectural d'une civilisation antique."
   },
   "Ancient_DiagonalWall": {
     "localized_name": "Mur diagonal antique",
@@ -53,7 +57,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "Lit antique pour Pal",
-    "description": "Un lit pour Pals de la plus haute qualité, conçu à partir d'une capsule antique aux propriétés curatives et garni d'une douce literie. Parmi tous les lits pour Pals, c'est celui qui restaure le plus de points MEN et permet de dissiper rapidement la fatigue. De la même taille qu'un grand lit pour Pals, il permet même aux plus grands spécimens de se reposer confortablement."
+    "description": "Un lit pour Pals de la plus haute qualité, conçu à partir d'une capsule antique aux propriétés curatives et garni d'une douce literie. Parmi tous les lits pour Pals, il offre l'une des meilleures récupérations et restaure également les points MEN. De la même taille qu'un grand lit pour Pals, il permet même aux plus grands spécimens de se reposer confortablement."
   },
   "Ancient_Pillars": {
     "localized_name": "Pilier antique",
@@ -161,11 +165,11 @@
   },
   "BaseCampWorkHard02": {
     "localized_name": "Poste de surveillance amélioré",
-    "description": "Un poste de surveillance à la conception plus raffinée grâce à une révision de ses matériaux et de sa structure. En plus de permettre les mêmes consignes de travail qu'auparavant, elle ralentit la diminution des points MEN des Pals de la base. Les conditions de travail s'en trouvent légèrement améliorées, ce qui réduit également leur mécontentement."
+    "description": "Un poste de surveillance à la conception plus raffinée grâce à une révision de ses matériaux et de sa structure. En plus de permettre les mêmes consignes de travail qu'auparavant, il ralentit la diminution des points MEN des Pals de la base. Les conditions de travail s'en trouvent légèrement améliorées, ce qui réduit également leur mécontentement."
   },
   "BaseCampWorkHard03": {
     "localized_name": "Poste de surveillance antique",
-    "description": "Un poste de surveillance issue d'une technologie antique imprégnée de paldium rouge. Grâce à son interface holographique, donnez vos instructions à toutes vos bases et gérez la consommation de points MEN de vos Pals. Sa longueur d'onde spéciale couvre l'ensemble de vos bases, permettant à vos Pals de mieux supporter la rudesse de leur travail."
+    "description": "Un poste de surveillance issu d'une technologie antique imprégnée de paldium rouge. Grâce à son interface holographique, il permet de donner des instructions à l'ensemble de la base tout en réduisant la diminution des points MEN des Pals. Sa longueur d'onde spéciale couvre l'ensemble de la base, permettant à vos Pals de garder leur calme malgré la rudesse de leurs conditions de travail."
   },
   "BaseCampWorkerExtraStation": {
     "localized_name": "Terminal de Gestion de Boîte à Pals",
@@ -176,16 +180,20 @@
     "description": "Une baignoire ancienne décorative."
   },
   "Believer_Banner": {
-    "localized_name": "Bannière de la Ligue pour la Protection des Pals",
-    "description": "Bannière de la Ligue pour la Protection des Pals, destinée à la décoration."
+    "localized_name": "Bannière de la Ligue pour la protection des Pals",
+    "description": "Bannière de la Ligue pour la protection des Pals, destinée à la décoration."
   },
   "Believer_Flag": {
-    "localized_name": "Drapeau de la Ligue pour la Protection des Pals",
-    "description": "Drapeau de la Ligue pour la Protection des Pals, destiné à la décoration."
+    "localized_name": "Drapeau de la Ligue pour la protection des Pals",
+    "description": "Drapeau de la Ligue pour la protection des Pals, destiné à la décoration."
   },
   "Bench_Wood": {
     "localized_name": "Banc en bois",
     "description": "Un banc en bois décoratif."
+  },
+  "BlackCentaurStatue": {
+    "localized_name": "Statue de Necromus",
+    "description": "Une statue de Necromus décorative."
   },
   "BlastFurnace": {
     "localized_name": "Fournaise de fortune",
@@ -202,6 +210,10 @@
   "BlastFurnace4": {
     "localized_name": "Fournaise géante",
     "description": "Permet de raffiner l'Hexolite. Sa taille gigantesque permet à plusieurs Pals de raffiner ensemble. Un Pal de feu est requis pour allumer le feu."
+  },
+  "BlueprintDecoration": {
+    "localized_name": "Plan décoratif",
+    "description": "Un plan décoratif."
   },
   "Bonsai": {
     "localized_name": "Bonsai",
@@ -229,7 +241,7 @@
   },
   "BuildableGoddessStatue": {
     "localized_name": "Statue de puissance",
-    "description": "Une source de lumière pour éclairer la base, même dans l'obscurité de la nuit. Peut être installée au plafond. Une plus grande quantité d'électricité est nécessaire, mais la zone éclairée est bien plus vaste."
+    "description": "Une statue en pierre mentionnée dans les légendes de l'archipel de Palpagos. Offre une Statue de Lifmunk pour recevoir un pouvoir mystérieux."
   },
   "Byobu": {
     "localized_name": "Paravent",
@@ -247,13 +259,21 @@
     "localized_name": "Chandelier solennel",
     "description": "Candélabre de cérémonie allumé et vénéré par les adeptes de la confrérie de la Flamme Éternelle. Source lumineuse pouvant être placée au sol. Un Pal de feu est requis pour allumer le feu."
   },
+  "CannonDecoration": {
+    "localized_name": "Canon décoratif",
+    "description": "Une réplique décorative de canon. Elle ne peut pas tirer de boulets."
+  },
+  "CartDecoration": {
+    "localized_name": "Charrette",
+    "description": "Une charrette décorative."
+  },
   "Cauldron": {
     "localized_name": "Chaudron de sorcière",
-    "description": "À installer sur la base pour accroître la vitesse de fabrication des médicaments. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Pharmacie. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "CeilingLamp": {
     "localized_name": "Plafonnier",
-    "description": "Une source de lumière qui éclaire la base même au cœur de la nuit. Nécessite de l'électricité, mais éclaire une zone plus vaste."
+    "description": "Une source de lumière pour éclairer la base, même dans l'obscurité de la nuit. Peut être installée au plafond. De l'électricité est nécessaire, mais la zone éclairée est plus grande."
   },
   "Chair01_Iron": {
     "localized_name": "Chaise à revêtement en cuir",
@@ -280,12 +300,12 @@
     "description": "Une chaise verte ancienne en bois décorative."
   },
   "CharacterRankUp": {
-    "localized_name": "Capsule d’essence de Pal",
-    "description": "Une installation permettant d'augmenter le rang d’un Pal. Un extrait concentré obtenu d’un Pal de même type peut lui être injecté pour lui permettre de surpasser ses limites physiques."
+    "localized_name": "Capsule d'essence de Pal",
+    "description": "Une installation permettant d'augmenter le rang d'un Pal. Un extrait concentré obtenu d'un Pal de même type peut lui être injecté pour lui permettre de surpasser ses limites physiques."
   },
   "Clinic": {
     "localized_name": "Clinique",
-    "description": "Installation médicale de base destinée à veiller à la santé des Pals travaillant dans la base. En y assignant des Pals possédant l’aptitude Pharmacie, elle permet de ralentir la diminution du MEN tout en réduisant les risques de maladies et de blessures. Bien que son efficacité en matière d’hygiène reste limitée, elle constitue un élément essentiel à la gestion sanitaire d’une base en début de progression."
+    "description": "Installation médicale de base destinée à veiller à la santé des Pals travaillant dans la base. En y assignant des Pals possédant l'aptitude Pharmacie, elle permet de ralentir la diminution du MEN tout en réduisant les risques de maladies et de blessures. Bien que son efficacité en matière d'hygiène reste limitée, elle constitue un élément essentiel à la gestion sanitaire d'une base en début de progression."
   },
   "Clock01_Stone": {
     "localized_name": "Horloge murale ancienne",
@@ -296,20 +316,20 @@
     "description": "Une horloge murale décorative. Cassée, elle ne donne pas l'heure."
   },
   "CoalPit": {
-    "localized_name": "Mine de charbon",
-    "description": "Une installation pour produire du Charbon. Une bonne force physique est nécessaire pour extraire le Charbon. Laisse faire les Pals doué dans l'extraction."
+    "localized_name": "Carrière de charbon",
+    "description": "Une installation permettant de produire du Charbon. L'extraction de Charbon est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "CompositeDesk": {
     "localized_name": "Table de dessin",
     "description": "Une installation qui permet d'associer plusieurs plans pour en obtenir un de qualité supérieure."
   },
   "ConservationGroupBannerA": {
-    "localized_name": "Drapeau de la Ligue pour la Protection des Pals",
-    "description": "Drapeau décoratif de la Ligue pour la Protection des Pals."
+    "localized_name": "Drapeau de la Ligue pour la protection des Pals",
+    "description": "Drapeau décoratif de la Ligue pour la protection des Pals."
   },
   "ConservationGroupBannerB": {
-    "localized_name": "Bannière de la Ligue pour la Protection des Pals",
-    "description": "Bannière décorative de la Ligue pour la Protection des Pals."
+    "localized_name": "Banderole de la Ligue pour la protection des Pals",
+    "description": "Banderole décorative de la Ligue pour la protection des Pals."
   },
   "Container01_Iron": {
     "localized_name": "Grosse boîte",
@@ -333,11 +353,11 @@
   },
   "CopperPit": {
     "localized_name": "Carrière de cuivre",
-    "description": "Une installation pour produire du Minerai de métal. Son extraction est encore plus éprouvante et demande une grande force physique pour extraire le Minerai de métal. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire du Minerai de métal. L'extraction de Minerai de métal est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "CopperPit_2": {
     "localized_name": "Carrière de cuivre II",
-    "description": "Une installation pour produire du Minerai de métal. Son extraction est encore plus éprouvante et demande une grande force physique pour extraire le Minerai de métal. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire du Minerai de métal en grande quantité. L'extraction de Minerai de métal est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Counter_Wood": {
     "localized_name": "Comptoir en bois",
@@ -348,24 +368,24 @@
     "description": "Une installation permettant de broyer de la Pierre et du Bois pour obtenir d'autres matériaux. La capacité Arrosage est requise pour utiliser le moulin à eau."
   },
   "CrystalPit": {
-    "localized_name": "Mine d’hexoquartz",
-    "description": "Une installation pour produire de l'Hexoquartz. Son extraction demande une grande force physique pour extraire l'Hexoquartz. Laisse faire les Pals doué dans l'extraction."
+    "localized_name": "Carrière d'hexoquartz",
+    "description": "Une installation permettant de produire de l'Hexoquartz. L'extraction d'Hexoquartz est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Curtain01_Wall_Stone": {
     "localized_name": "Rideau ancien",
     "description": "Un rideau ancien décoratif. Peut être installé sur un mur."
   },
   "DamagedScarecrow": {
-    "localized_name": "Mannequin d’entraînement",
+    "localized_name": "Mannequin d'entraînement",
     "description": "Un mannequin d'entraînement à l'effigie de Pengullet. Ne peut être installé que dans les lieux spacieux."
   },
   "DarkIsland_Banner": {
-    "localized_name": "Bannière du Paradis Déchu",
-    "description": "Bannière du Paradis Déchu, destinée à la décoration."
+    "localized_name": "Bannière du Paradis déchu",
+    "description": "Bannière du Paradis déchu, destinée à la décoration."
   },
   "DarkIsland_Flag": {
-    "localized_name": "Drapeau du Paradis Déchu",
-    "description": "Drapeau du Paradis Déchu, destiné à la décoration."
+    "localized_name": "Drapeau du Paradis déchu",
+    "description": "Drapeau du Paradis déchu, destiné à la décoration."
   },
   "Decal_PalSticker_PinkCat": {
     "localized_name": "fr_Text",
@@ -373,23 +393,23 @@
   },
   "DefenseBowGun": {
     "localized_name": "Arbalète montée",
-    "description": "Une structure défensive permettant de poster un Pal en vue des combats. Lorsqu'un Pal doté de l'aptitude Artisanat y est assigné, il utilise l'arbalète géante pour défendre le camp."
+    "description": "Une structure défensive permettant de poster un Pal en vue des combats. Lorsqu'un Pal doté de l'aptitude Artisanat y est assigné, il utilise l'arbalète géante pour défendre la base."
   },
   "DefenseMachinegun": {
     "localized_name": "Mitrailleuse montée",
-    "description": "Une structure défensive permettant de poster un Pal en vue des combats. Lorsqu'un Pal doté de l'aptitude Artisanat y est assigné, il utilise la mitrailleuse pour défendre le camp."
+    "description": "Une structure défensive permettant de poster un Pal en vue des combats. Lorsqu'un Pal doté de l'aptitude Artisanat y est assigné, il utilise la mitrailleuse pour défendre la base."
   },
   "DefenseMachinegun_AutoTurret": {
     "localized_name": "Tourelle antique",
-    "description": "Tourelle automatisée de la civilisation antique, dotée d’une taille et d’une puissance de feu comparables à celles d’un lance-roquettes. Ne nécessitant ni munitions ni affectation de Pals, elle assure une interception entièrement automatique grâce à l’énergie électrique. Redoutablement puissante, elle requiert toutefois une quantité colossale d’électricité pour fonctionner."
+    "description": "Tourelle automatisée de la civilisation antique, dotée d'une taille et d'une puissance de feu comparables à celles d'un lance-roquettes. Ne nécessitant ni munitions ni affectation de Pals, elle assure une interception entièrement automatique grâce à l'énergie électrique. Redoutablement puissante, elle requiert toutefois une quantité colossale d'électricité pour fonctionner."
   },
   "DefenseMissile": {
     "localized_name": "Lance-missiles monté",
-    "description": "Une structure défensive permettant de poster un Pal en vue des combats. Lorsqu'un Pal doté de l'aptitude Artisanat y est assigné, il utilise le lance-missiles pour défendre le camp."
+    "description": "Une structure défensive permettant de poster un Pal en vue des combats. Lorsqu'un Pal doté de l'aptitude Artisanat y est assigné, il utilise le lance-missiles pour défendre la base."
   },
   "DefenseWait": {
     "localized_name": "Sac de sable",
-    "description": "Une structure défensive conçue pour protéger le camp des ennemis. Y assigner un Pal le pousse à monter la garde et à se préparer au combat, en abandonnant toute autre tâche."
+    "description": "Une structure défensive conçue pour protéger la base des ennemis. Y assigner un Pal le pousse à monter la garde et à se préparer au combat, en abandonnant toute autre tâche."
   },
   "DefenseWall": {
     "localized_name": "Rempart en pierre",
@@ -423,17 +443,21 @@
     "localized_name": "Cage d'observation",
     "description": "Une cage d'exposition pour les Pals capturés. Les Pals à l'intérieur ne peuvent ni combattre ni travailler, mais ils n'ont pas besoin de se nourrir."
   },
+  "EagleStatueReplica": {
+    "localized_name": "Statue du Grand Aigle décorative",
+    "description": "Une réplique décorative de la statue du Grand Aigle. Elle ne permet pas le voyage rapide."
+  },
   "ElectricCooler": {
     "localized_name": "Climatiseur électrique",
     "description": "Une installation qui rafraîchit la base en diffusant de l'air froid. Grâce à l'électricité, elle peut atteindre des températures très basses. Un Pal de glace est nécessaire pour assurer le refroidissement."
   },
   "ElectricGenerator": {
     "localized_name": "Générateur",
-    "description": "Une installation permettant d’accumuler l’électricité produite par les Pals de foudre. Sans elle, les installations électriques ne peuvent pas fonctionner."
+    "description": "Une installation permettant d'accumuler l'électricité produite par les Pals de foudre. Sans elle, les installations électriques ne peuvent pas fonctionner."
   },
   "ElectricGenerator_Large": {
     "localized_name": "Grand générateur",
-    "description": "Une installation permettant de stocker l'électricité produite par les Pals de foudre. Sa capacité de production a augmenté avec sa taille."
+    "description": "Une installation permettant de stocker l'électricité produite par les Pals électriques. Plus grande, elle offre également une meilleure efficacité de production d'électricité."
   },
   "ElectricHatchingPalEgg": {
     "localized_name": "Incubateur électrique",
@@ -455,25 +479,29 @@
     "localized_name": "Poste d'expédition pour Pals",
     "description": "Une structure permettant d'envoyer des Pals en expédition dans des donjons. Les Pals envoyés combattront et rapporteront diverses ressources à la base."
   },
+  "ExpeditionAncient": {
+    "localized_name": "Poste d'expédition pour Pals à téléportation",
+    "description": "Une structure permettant d'envoyer des Pals en expédition dans des donjons. Grâce au dispositif de téléportation d'une civilisation antique, elle a pu être miniaturisée et rapporte davantage de récompenses."
+  },
   "Factory_Hard_01": {
     "localized_name": "Établi de qualité",
-    "description": "Un petit atelier destiné à la fabrication d’objets et d’équipements. L’espace limité rend la production peu efficace. Un Pal doué en artisanat est requis."
+    "description": "Un Établi de qualité destiné à la fabrication d'objets et d'équipements. L'espace de travail est encore petit, la production reste donc lente. Un Pal doué en artisanat est requis."
   },
   "Factory_Hard_02": {
     "localized_name": "Chaîne de production",
-    "description": "Une petite usine de fabrication d’objets et d’équipements. La répartition des tâches permet d’améliorer l’efficacité du travail. Un Pal doué en artisanat est requis."
+    "description": "Une petite usine de fabrication d'objets et d'équipements. La répartition des tâches permet d'améliorer l'efficacité du travail. Un Pal doué en artisanat est requis."
   },
   "Factory_Hard_03": {
     "localized_name": "Chaîne de production II",
-    "description": "Une usine perfectionnée pour la fabrication d’objets et d’équipements. La délégation des tâches permet une production rapide et soutenue. Un Pal doué en artisanat est requis."
+    "description": "Une usine perfectionnée pour la fabrication d'objets et d'équipements. La délégation des tâches permet une production rapide et soutenue. Un Pal doué en artisanat est requis."
   },
   "Factory_Hard_04": {
     "localized_name": "Chaîne de production avancée",
-    "description": "Une usine hautement mécanisée pour la fabrication d’objets et d’équipements. Ses machines de pointe permettent une production ultra-rapide. Un Pal doué en artisanat est requis."
+    "description": "Une usine hautement mécanisée pour la fabrication d'objets et d'équipements. Ses machines de pointe permettent une production ultra-rapide. Un Pal doué en artisanat est requis."
   },
   "Factory_Money": {
     "localized_name": "Usine de fabrication de pièces d'or",
-    "description": "Une usine pour fabriquer de l'Pièce d'or. La charge mentale fait chuter les points MEN des travailleurs. Un Pal doué en artisanat est requis. Attention, une usine augmente les probabilités de subir un contrôle strict de la milice populaire."
+    "description": "Une usine pour fabriquer des Pièce d'or. La charge mentale fait chuter les points MEN des travailleurs. Un Pal doué en artisanat est requis. Attention, une usine augmente les probabilités de subir un contrôle strict de la milice populaire."
   },
   "FarmBlockV2_Berries": {
     "localized_name": "Plantation de baies",
@@ -512,12 +540,12 @@
     "description": "Un monument à l'effigie de Chikipi. L'installer rend possible le voyage instantané."
   },
   "FireCult_Banner": {
-    "localized_name": "Bannière de la Confrérie des Flammes Éternelles",
-    "description": "Bannière de la Confrérie des Flammes Éternelles, destinée à la décoration."
+    "localized_name": "Bannière de la Confrérie des flammes éternelles",
+    "description": "Bannière de la Confrérie des flammes éternelles, destinée à la décoration."
   },
   "FireCult_Flag": {
-    "localized_name": "Drapeau de la Confrérie des Flammes Éternelles",
-    "description": "Drapeau de la Confrérie des Flammes Éternelles, destiné à la décoration."
+    "localized_name": "Drapeau de la Confrérie des flammes éternelles",
+    "description": "Drapeau de la Confrérie des flammes éternelles, destiné à la décoration."
   },
   "FireStand": {
     "localized_name": "Chandelier rituel",
@@ -537,11 +565,11 @@
   },
   "FlowerBed": {
     "localized_name": "Parterre",
-    "description": "À installer sur la base pour accroître la vitesse de collecte. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Collecte. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Fountain": {
     "localized_name": "Fontaine",
-    "description": "À installer sur la base pour accroître la vitesse d'arrosage. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Arrosage. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Fudukue": {
     "localized_name": "Bureau bas",
@@ -671,9 +699,101 @@
     "localized_name": "Arbre décoratif feuilles jaunes C",
     "description": "Un arbre décoratif aux feuilles jaunes. Cette structure ne permet pas d'obtenir de matériaux."
   },
+  "Furniture_PalEgg": {
+    "localized_name": "Œuf ordinaire décoratif",
+    "description": "Réplique décorative : Œuf ordinaire. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Dark": {
+    "localized_name": "Œuf sombre décoratif",
+    "description": "Réplique décorative : Œuf sombre. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Dragon": {
+    "localized_name": "Œuf de dragon décoratif",
+    "description": "Réplique décorative : Œuf de dragon. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Earth": {
+    "localized_name": "Œuf rocailleux décoratif",
+    "description": "Réplique décorative : Œuf rocailleux. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Electricity": {
+    "localized_name": "Œuf électrique décoratif",
+    "description": "Réplique décorative : Œuf électrique. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Fire": {
+    "localized_name": "Œuf chaud décoratif",
+    "description": "Réplique décorative : Œuf chaud. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Ice": {
+    "localized_name": "Œuf gelé décoratif",
+    "description": "Réplique décorative : Œuf gelé. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Leaf": {
+    "localized_name": "Œuf feuillu décoratif",
+    "description": "Réplique décorative : Œuf feuillu. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_Water": {
+    "localized_name": "Œuf mouillé décoratif",
+    "description": "Réplique décorative : Œuf mouillé. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalEgg_WorldTreeDragon": {
+    "localized_name": "Œuf d'Astralym décoratif",
+    "description": "Réplique décorative : Œuf d'Astralym. Aucun Pal ne peut éclore de cette structure."
+  },
+  "Furniture_PalSphere": {
+    "localized_name": "Sphère de Pal décorative",
+    "description": "Réplique décorative : Sphère de Pal. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Ancient1": {
+    "localized_name": "Sphère Astrale décorative",
+    "description": "Réplique décorative : Sphère Astrale. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Ancient2": {
+    "localized_name": "Sphère Antique décorative",
+    "description": "Réplique décorative : Sphère Antique. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Exotic": {
+    "localized_name": "Sphère Exotique décorative",
+    "description": "Réplique décorative : Sphère Exotique. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Giga": {
+    "localized_name": "Giga Sphère décorative",
+    "description": "Réplique décorative : Giga Sphère. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Legend": {
+    "localized_name": "Sphère Légendaire décorative",
+    "description": "Réplique décorative : Sphère Légendaire. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Master": {
+    "localized_name": "Ultra Sphère décorative",
+    "description": "Réplique décorative : Ultra Sphère. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Mega": {
+    "localized_name": "Méga Sphère décorative",
+    "description": "Réplique décorative : Méga Sphère. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Tera": {
+    "localized_name": "Hyper Sphère décorative",
+    "description": "Réplique décorative : Hyper Sphère. Cette structure ne permet pas de capturer des Pals."
+  },
+  "Furniture_PalSphere_Ultimate": {
+    "localized_name": "Sphère Ultime décorative",
+    "description": "Réplique décorative : Sphère Ultime. Cette structure ne permet pas de capturer des Pals."
+  },
+  "GangTent": {
+    "localized_name": "Tente du Syndicat de Rayne",
+    "description": "Une tente décorative du Syndicat de Rayne."
+  },
   "GarbageBag_Iron": {
     "localized_name": "Sac poubelle",
     "description": "Un sac poubelle décoratif."
+  },
+  "GasTankDecoration": {
+    "localized_name": "Réservoir de gaz",
+    "description": "Un réservoir de gaz décoratif. Il n'explose pas, même s'il est touché par une attaque."
+  },
+  "Glass_DiagonalFence": {
+    "localized_name": "Clôture diagonale en verre",
+    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Le fait qu'elle soit en verre renforcé la rend très solide."
   },
   "Glass_DiagonalWall": {
     "localized_name": "Mur diagonal en verre",
@@ -685,7 +805,7 @@
   },
   "Glass_Fence": {
     "localized_name": "Clôture en verre",
-    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Le fait qu'elle soit en verre dur la rend très solide."
+    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Le fait qu'elle soit en verre renforcé la rend très solide."
   },
   "Glass_PyramidRoof": {
     "localized_name": "Toit pyramide en verre",
@@ -759,6 +879,10 @@
     "localized_name": "Cage de foot",
     "description": "Une cage de foot décorative. Y introduire un SheepBall n'accorde aucun but."
   },
+  "GoldBars": {
+    "localized_name": "Faux lingots d'or",
+    "description": "Des lingots d'or décoratifs. Ce sont des faux : ils n'ont aucune valeur marchande."
+  },
   "GuardianDogStatue": {
     "localized_name": "Statue de Yakumo",
     "description": "Une statue de Yakumo décorative."
@@ -784,16 +908,16 @@
     "description": "Une installation requise pour cuisiner. Sa taille gigantesque permet à plusieurs Pals de cuisiner ensemble. Un Pal de feu est requis pour allumer le feu."
   },
   "Hunter_Banner": {
-    "localized_name": "Bannière du Syndicats de Rayne",
-    "description": "Bannière du groupe des Syndicats de Rayne, destinée à la décoration."
+    "localized_name": "Bannière du Syndicat de Rayne",
+    "description": "Bannière du Syndicat de Rayne, destinée à la décoration."
   },
   "Hunter_Flag": {
-    "localized_name": "Drapeau du Syndicats de Rayne",
-    "description": "Drapeau du groupe des Syndicats de Rayne, destiné à la décoration."
+    "localized_name": "Drapeau du Syndicat de Rayne",
+    "description": "Drapeau du Syndicat de Rayne, destiné à la décoration."
   },
   "Hunter_GangFlag": {
-    "localized_name": "Drapeau du Syndicats de Rayne",
-    "description": "Drapeau décoratif du Syndicat de Rayne."
+    "localized_name": "Fanion du Syndicat de Rayne",
+    "description": "Fanion décoratif du Syndicat de Rayne."
   },
   "IceCrusher": {
     "localized_name": "Broyeur à glace",
@@ -802,6 +926,14 @@
   "IceHorseStatue": {
     "localized_name": "Statue de Frostallion",
     "description": "Une statue de Frostallion décorative."
+  },
+  "IceHorse_DarkStatue": {
+    "localized_name": "Statue de Frostallion Noct",
+    "description": "Une statue de Frostallion Noct décorative."
+  },
+  "Iron_DiagonalFence": {
+    "localized_name": "Clôture diagonale en métal",
+    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Le fait qu'elle soit en métal la rend très solide."
   },
   "Iron_DiagonalWall": {
     "localized_name": "Mur diagonal en métal",
@@ -878,6 +1010,10 @@
   "Ivy03": {
     "localized_name": "Lierre mural horizontal",
     "description": "Du lierre horizontal décoratif. Peut être installé sur un mur."
+  },
+  "JapaneseStyle_DiagonalFence": {
+    "localized_name": "Clôture diagonale de style japonais",
+    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Son style japonais permet des constructions raffinées."
   },
   "JapaneseStyle_DiagonalWall": {
     "localized_name": "Mur diagonal japonais",
@@ -971,6 +1107,10 @@
     "localized_name": "Mur japonais",
     "description": "Un mur à construire sur une fondation pour repousser les intrus. Son style japonais permet des constructions raffinées."
   },
+  "JapaneseUmbrella": {
+    "localized_name": "Ombrelle japonaise",
+    "description": "Une ombrelle japonaise décorative. À utiliser dans les constructions de style japonais."
+  },
   "JetDragonStatue": {
     "localized_name": "Statue de Jetragon",
     "description": "Une statue de Jetragon décorative."
@@ -978,6 +1118,10 @@
   "Kakejiku": {
     "localized_name": "Rouleau suspendu",
     "description": "Un rouleau suspendu décoratif. À utiliser dans les constructions de style japonais."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "Statue de Panthalus",
+    "description": "Une statue de Panthalus décorative."
   },
   "Koro": {
     "localized_name": "Brûleur d'encens",
@@ -989,7 +1133,7 @@
   },
   "Lamp": {
     "localized_name": "Lampadaire",
-    "description": "Une source de lumière qui éclaire la base même au cœur de la nuit. Peut être fixée à un mur. Un Pal de feu est nécessaire pour l'allumer."
+    "description": "Une source de lumière pour éclairer la base, même dans l'obscurité de la nuit. De l'électricité est nécessaire, mais la zone éclairée est plus grande."
   },
   "LanternTop": {
     "localized_name": "Lanterne suspendue",
@@ -1001,7 +1145,7 @@
   },
   "LargeLamp": {
     "localized_name": "Lampadaire (grand)",
-    "description": "Une source de lumière qui éclaire la base même au cœur de la nuit. Peut être fixée au plafond. Nécessite de l'électricité, mais éclaire une zone plus vaste."
+    "description": "Une source de lumière pour éclairer la base, même dans l'obscurité de la nuit. Une plus grande quantité d'électricité est nécessaire, mais la zone éclairée est bien plus grande."
   },
   "Light_CandleSticks_Top": {
     "localized_name": "Chandelier",
@@ -1054,6 +1198,10 @@
   "MachineVending01_Iron": {
     "localized_name": "Distributeur de cola",
     "description": "Un distributeur de cola décoratif. Ne propose aucun objet à la vente."
+  },
+  "ManganesePit_2": {
+    "localized_name": "Carrière de korallium",
+    "description": "Une installation permettant de produire du Minerai de korallium. L'extraction de Minerai de korallium est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "ManualElectricGenerator": {
     "localized_name": "Générateur manuel",
@@ -1125,7 +1273,7 @@
   },
   "MiningTool": {
     "localized_name": "Wagon minier",
-    "description": "À installer sur la base pour accroître la vitesse d'extraction. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Extraction. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Mirror01_Stone": {
     "localized_name": "Miroir ovale ancien",
@@ -1141,27 +1289,27 @@
   },
   "MonsterFarm": {
     "localized_name": "Exploitation",
-    "description": "Exploitation pour Pals de type mouton ou poulet. Assigner un Pal disposant d’une compétence partenaire spéciale lui permettra de produire des objets."
+    "description": "Exploitation pour Pals de type mouton ou poulet. Assigner un Pal disposant d'une compétence partenaire spéciale lui permettra de produire des objets."
   },
   "MultiElectricHatchingPalEgg": {
     "localized_name": "Grand incubateur électrique",
     "description": "Une installation pour faire éclore les œufs de Pals. Doit être alimentée en électricité, mais profite d'une température optimale et permet d'y faire éclore plusieurs œufs à la fois."
   },
   "MultiElectricHatchingPalEggWithBreed": {
-    "localized_name": "Incubateur antique",
-    "description": "Un incubateur antique utilisant les technologies les plus avancées de la civilisation antique. Automatise et accélère l'ensemble du processus, de la production des œufs jusqu'à leur éclosion, tout en augmentant les chances d'hériter de compétences rares. Son système de contrôle holographique permet d'élever des Pals sans nécessiter un vaste espace d'élevage."
+    "localized_name": "Centre d'élevage antique",
+    "description": "Une installation d'élevage utilisant les technologies les plus avancées de la civilisation antique. Elle automatise et accélère l'ensemble du processus, de la production des œufs jusqu'à leur éclosion, tout en augmentant les chances d'hériter de compétences rares. Son système de contrôle holographique permet d'élever des Pals sans nécessiter un vaste espace d'élevage."
   },
   "MultiHatchingPalEgg": {
     "localized_name": "Incubateur géant",
     "description": "Une installation pour faire éclore les œufs des Pals. Le fait qu'elle produise d'elle-même une température idéale permet d'y faire éclore plusieurs œufs à la fois."
   },
   "Ninja_Banner": {
-    "localized_name": "Bannière du Clan des Fleurs Lunaires",
-    "description": "Bannière du Clan des Fleurs Lunaires, destinée à la décoration."
+    "localized_name": "Bannière du Clan des Fleurs lunaires",
+    "description": "Bannière du Clan des Fleurs lunaires, destinée à la décoration."
   },
   "Ninja_Flag": {
-    "localized_name": "Drapeau du Clan des Fleurs Lunaires",
-    "description": "Drapeau du Clan des Fleurs Lunaires, destiné à la décoration."
+    "localized_name": "Drapeau du Clan des Fleurs lunaires",
+    "description": "Drapeau du Clan des Fleurs lunaires, destiné à la décoration."
   },
   "OilPump": {
     "localized_name": "Pompe à pétrole brut",
@@ -1173,7 +1321,11 @@
   },
   "OlympicCauldron": {
     "localized_name": "Brasero",
-    "description": "À installer sur la base pour accroître la vitesse d'allumage. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Allumage de feu. En installer plus d'un n'apporte aucun effet supplémentaire."
+  },
+  "OpenTent": {
+    "localized_name": "Tente",
+    "description": "Une tente décorative."
   },
   "OperatingTable": {
     "localized_name": "Table d'opération pour Pals",
@@ -1184,7 +1336,7 @@
     "description": "Une installation pour vendre ses Pals. Permet de vendre des Pals aux autres joueurs. Y déposer un Pal de glace permet de ralentir la dégradation des aliments issue des ventes."
   },
   "PalBoxV2": {
-    "localized_name": "Boîte à Pal",
+    "localized_name": "Boîte à Pals",
     "description": "Une installation pour stocker les Pals capturés. Les Pals à l'intérieur récupèrent progressivement leurs PV. La base est définie par un rayon autour de cette installation."
   },
   "PalCage": {
@@ -1197,7 +1349,7 @@
   },
   "PalMedicineBox": {
     "localized_name": "Étagère à remèdes",
-    "description": "Une étagère qui contient des médicaments pour Pal. Les Pals s'en servent pour se soigner quand ils sont malades. Attention à ne pas tomber à court de médicaments."
+    "description": "Une étagère qui contient des médicaments pour les Pals. Les Pals s'en servent pour se soigner quand ils sont malades. Attention à ne pas tomber à court de médicaments."
   },
   "Partition_Stone": {
     "localized_name": "Paravent ancien",
@@ -1237,19 +1389,23 @@
   },
   "PlayerBed_03": {
     "localized_name": "Lit de qualité",
-    "description": "Un lit moelleux et confortable pour humain. Il permet de dormir la nuit ou en cas de blessure. Il est cependant impossible s'y reposer en l'absence de toit."
+    "description": "Un lit moelleux et confortable pour humain. Il permet de dormir la nuit ou en cas de blessure. Il est cependant impossible de s'y reposer en l'absence de toit."
   },
   "Police_Banner": {
-    "localized_name": "Bannière de la Milice Populaire",
-    "description": "Bannière de la Milice Populaire, destinée à la décoration."
+    "localized_name": "Bannière de la Milice populaire",
+    "description": "Bannière de la Milice populaire, destinée à la décoration."
   },
   "Police_Flag": {
-    "localized_name": "Drapeau de la Milice Populaire",
-    "description": "Drapeau de la Milice Populaire, destiné à la décoration."
+    "localized_name": "Drapeau de la Milice populaire",
+    "description": "Drapeau de la Milice populaire, destiné à la décoration."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "Statue de Neptilius",
+    "description": "Une statue de Neptilius décorative."
   },
   "QuartzPit": {
     "localized_name": "Carrière de quartz pur",
-    "description": "Une installation pour produire du Quartz pur. Il faut une bonne condition physique pour extraire le Quartz pur. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire du Quartz pur. L'extraction de Quartz pur est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "Refrigerator": {
     "localized_name": "Réfrigérateur",
@@ -1257,7 +1413,7 @@
   },
   "RepairBench": {
     "localized_name": "Banc de réparation",
-    "description": "Un établi pour réparer les outils abîmés. Chaque réparation consomme des matériaux."
+    "description": "Permet de réparer les armes et outils usés. Chaque réparation consomme des matériaux."
   },
   "Rug01_Stone": {
     "localized_name": "Tapis ancien",
@@ -1286,6 +1442,10 @@
   "SF_Desk": {
     "localized_name": "Bureau de laboratoire",
     "description": "Bureau style Laboratoire, destiné à la décoration."
+  },
+  "SF_DiagonalFence": {
+    "localized_name": "Clôture diagonale futuriste",
+    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Son style futuriste permet des constructions modernes."
   },
   "SF_DiagonalWall": {
     "localized_name": "Mur diagonal futuriste",
@@ -1359,17 +1519,21 @@
     "localized_name": "Mur futuriste",
     "description": "Un mur à construire sur une fondation pour repousser les intrus. Permet de bâtir dans un style moderne et futuriste."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "Statue de Paladius",
+    "description": "Une statue de Paladius décorative."
+  },
   "SanityDecrease1": {
     "localized_name": "Dispositif de vague α",
     "description": "Un dispositif qui génère une onde α pour détendre les Pals. Ralentit la diminution des points MEN des Pals de la base. En installer plusieurs n'augmente pas l'effet."
   },
   "Scientist_Banner": {
-    "localized_name": "Bannière de l’Unité de Recherche Génétique",
-    "description": "Bannière de l’Unité de Recherche Génétique, destinée à la décoration."
+    "localized_name": "Bannière de l'Unité de recherche génétique",
+    "description": "Bannière de l'Unité de recherche génétique, destinée à la décoration."
   },
   "Scientist_Flag": {
-    "localized_name": "Drapeau de l’Unité de Recherche Génétique",
-    "description": "Drapeau de l’Unité de Recherche Génétique, destiné à la décoration."
+    "localized_name": "Drapeau de l'Unité de recherche génétique",
+    "description": "Drapeau de l'Unité de recherche génétique, destiné à la décoration."
   },
   "Seika": {
     "localized_name": "Arrangement floral",
@@ -1465,7 +1629,7 @@
   },
   "Silo": {
     "localized_name": "Silo",
-    "description": "À installer sur la base pour accroître la vitesse de semis. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Semence. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "SkinChange": {
     "localized_name": "Atelier de style pour Pals",
@@ -1473,19 +1637,19 @@
   },
   "SkyIslandOrePit": {
     "localized_name": "Carrière de soralite",
-    "description": "Une installation pour produire du Soralite. Une bonne force physique est nécessaire pour extraire le Soralite. Laisse faire les Pals doués dans l'extraction."
+    "description": "Une installation permettant de produire du Soralite. L'extraction de Soralite est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "SkyIsland_Banner": {
-    "localized_name": "Bannière de l'Alliance Azurée",
-    "description": "Bannière de l'Alliance Azurée, destinée à la décoration."
+    "localized_name": "Bannière de l'Alliance azurée",
+    "description": "Bannière de l'Alliance azurée, destinée à la décoration."
   },
   "SkyIsland_Flag": {
-    "localized_name": "Drapeau de l'Alliance Azurée",
-    "description": "Drapeau de l'Alliance Azurée, destiné à la décoration."
+    "localized_name": "Drapeau de l'Alliance azurée",
+    "description": "Drapeau de l'Alliance azurée, destiné à la décoration."
   },
   "Snowman": {
     "localized_name": "Bonhomme de neige",
-    "description": "À installer sur la base pour accroître la vitesse de refroidissement. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Réfrigération. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Sofa01_Iron": {
     "localized_name": "Canapé en cuir une place",
@@ -1525,7 +1689,7 @@
   },
   "SphereFactory_Black_02": {
     "localized_name": "Chaîne de production de sphères",
-    "description": "Une petite usine de sphères pour la capture des Pals. L’organisation du travail améliore nettement l’efficacité de production. Un Pal doué en artisanat est requis."
+    "description": "Une petite usine de sphères pour la capture des Pals. L'organisation du travail améliore nettement l'efficacité de production. Un Pal doué en artisanat est requis."
   },
   "SphereFactory_Black_03": {
     "localized_name": "Chaîne de production de sphères II",
@@ -1537,7 +1701,7 @@
   },
   "StationDeforest2": {
     "localized_name": "Scierie",
-    "description": "Une installation pour produire du Bois. Il faut une bonne condition physique pour extraire le Bois. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire du Bois. L'abattage des arbres est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'abattage."
   },
   "StationDeforest3": {
     "localized_name": "Scierie II",
@@ -1545,7 +1709,11 @@
   },
   "StonePit": {
     "localized_name": "Carrière",
-    "description": "Une installation pour produire de la Pierre. Son extraction demande une grande force physique pour extraire la Pierre. Laisse faire les Pals doué dans l'extraction."
+    "description": "Une installation permettant de produire de la Pierre. L'extraction de Pierre est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
+  },
+  "Stone_DiagonalFence": {
+    "localized_name": "Clôture diagonale en pierre",
+    "description": "Une clôture à installer sur une fondation ou un toit pour éviter les chutes. Le fait qu'elle soit en pierre la rend assez solide."
   },
   "Stone_DiagonalWall": {
     "localized_name": "Mur diagonal en pierre",
@@ -1645,11 +1813,11 @@
   },
   "Stump": {
     "localized_name": "Souche et hache",
-    "description": "À installer sur la base pour accroître la vitesse d'abattage. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Abattage. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "SulfurPit": {
-    "localized_name": "Mine de soufre",
-    "description": "Une installation pour produire du Soufre. Une bonne force physique est nécessaire pour extraire le Soufre. Laisse faire les Pals doué dans l'extraction."
+    "localized_name": "Carrière de soufre",
+    "description": "Une installation permettant de produire du Soufre. L'extraction de Soufre est une tâche éprouvante qui requiert une bonne condition physique. Mieux vaut la confier à des Pals doués pour l'extraction."
   },
   "TableCircular01_Iron": {
     "localized_name": "Table ronde en fer",
@@ -1717,11 +1885,15 @@
   },
   "ToolBoxV1": {
     "localized_name": "Grosse caisse à outils",
-    "description": "À installer sur la base pour augmenter la vitesse d'artisanat. En placer plusieurs n'accorde aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de l'Artisanat. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Torch": {
     "localized_name": "Torche sur pied",
     "description": "Une source de lumière qui éclaire la base même au cœur de la nuit. Un Pal de feu est nécessaire pour l'allumer."
+  },
+  "ToriiDecoration": {
+    "localized_name": "Torii",
+    "description": "Un torii décoratif. À utiliser dans les constructions de style japonais."
   },
   "Toro": {
     "localized_name": "Lanterne en pierre",
@@ -1785,7 +1957,7 @@
   },
   "TransmissionTower": {
     "localized_name": "Poteau électrique",
-    "description": "À installer sur la base pour accroître la vitesse de production d'électricité. En installer plusieurs n'octroie aucun effet supplémentaire."
+    "description": "À installer dans la base pour accroître la vitesse de travail des Pals chargés de la Génération d'énergie. En installer plus d'un n'apporte aucun effet supplémentaire."
   },
   "Trap_LegHold": {
     "localized_name": "Piège (petit)",
@@ -1825,27 +1997,47 @@
   },
   "WallTorch02": {
     "localized_name": "Torche murale Solennelle",
-    "description": "Torche allumée vénérée par les adeptes de la de la confrérie de la Flamme Éternelle. Source lumineuse pouvant être placée sur un mur. Un Pal de feu est requis pour allumer le feu."
+    "description": "Torche allumée vénérée par les adeptes de la confrérie de la Flamme Éternelle. Source lumineuse pouvant être placée sur un mur. Un Pal de feu est requis pour allumer le feu."
+  },
+  "WeaponDisplay_Floor": {
+    "localized_name": "Présentoir d'arme (à plat)",
+    "description": "Un présentoir pour exposer des armes. Peut être posé au sol ou sur une table."
+  },
+  "WeaponDisplay_Wall": {
+    "localized_name": "Présentoir d'arme (mural)",
+    "description": "Un présentoir pour exposer des armes. Peut être fixé à un mur."
   },
   "WeaponFactory_Dirty_01": {
     "localized_name": "Établi pour armes",
-    "description": "Un petit établi destiné à la fabrication d’armes et de munitions. L’espace limité empêche de produire des armes de qualité. Un Pal doué en artisanat est requis."
+    "description": "Un petit établi destiné à la fabrication d'armes et de munitions. L'espace limité empêche de produire des armes de qualité. Un Pal doué en artisanat est requis."
   },
   "WeaponFactory_Dirty_02": {
-    "localized_name": "Chaîne de production d’armes",
-    "description": "Une petite usine de fabrication d’armes et de munitions. La répartition des tâches améliore nettement l’efficacité de la production. Un Pal doué en artisanat est requis."
+    "localized_name": "Chaîne de production d'armes",
+    "description": "Une petite usine de fabrication d'armes et de munitions. La répartition des tâches améliore nettement l'efficacité de la production. Un Pal doué en artisanat est requis."
   },
   "WeaponFactory_Dirty_03": {
-    "localized_name": "Chaîne de production d’armes II",
-    "description": "Une usine perfectionnée pour la fabrication d’armes et de munitions. La délégation des tâches permet de concevoir des armes d’excellente qualité. Un Pal doué en artisanat est requis."
+    "localized_name": "Chaîne de production d'armes II",
+    "description": "Une usine perfectionnée pour la fabrication d'armes et de munitions. La délégation des tâches permet d'accélérer considérablement la production. Un Pal doué en artisanat est requis."
   },
   "WeaponFactory_Dirty_04": {
-    "localized_name": "Chaîne de production d’armes avancée",
-    "description": "Une usine hautement mécanisée pour la fabrication d’armes et de munitions. Ses machines de pointe permettent une production rapide et massive. Un Pal doué en artisanat est requis."
+    "localized_name": "Chaîne de production d'armes avancée",
+    "description": "Une usine hautement mécanisée pour la fabrication d'armes et de munitions. Ses machines de pointe permettent une production rapide et massive. Un Pal doué en artisanat est requis."
+  },
+  "WellDecoration": {
+    "localized_name": "Puits",
+    "description": "Un puits décoratif."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "Autel de l'écho décoratif",
+    "description": "Une réplique décorative de l'autel de l'écho. La toucher ne déclenche rien."
   },
   "Wire_Fence": {
     "localized_name": "Clôture Grillagée",
     "description": "Une clôture avec barbelés décorative."
+  },
+  "Wood_DiagonalFence": {
+    "localized_name": "Clôture diagonale en bois",
+    "description": "Une barrière à installer sur les fondations ou les toits pour éviter les chutes. Sa matière en bois le rend fragile."
   },
   "Wood_Fence": {
     "localized_name": "Clôture en bois",
@@ -1874,6 +2066,10 @@
   "WoodenBarricade": {
     "localized_name": "Barricade en bois",
     "description": "Une barricade en bois décorative."
+  },
+  "WoodenBoat01": {
+    "localized_name": "Barque en bois",
+    "description": "Une barque en bois décorative. Peut aussi être construite sur l'eau."
   },
   "Wooden_DiagonalWall": {
     "localized_name": "Mur diagonal en bois",
@@ -1943,9 +2139,73 @@
     "localized_name": "Dispositif de vague β",
     "description": "Un dispositif qui génère une onde β pour stimuler les Pals. Augmente la vitesse de travail des Pals de la base. En installer plusieurs n'augmente pas l'effet."
   },
+  "WorldTreeCurvedLamp": {
+    "localized_name": "Grand réverbère de la cité en ruines",
+    "description": "Un grand réverbère de la cité en ruines, source de lumière. De l'électricité est requise pour l'allumer."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "Statue d'Astralym",
+    "description": "Une statue d'Astralym décorative."
+  },
+  "WorldTreeHangingLamp": {
+    "localized_name": "Lampe suspendue de la cité en ruines",
+    "description": "Une lampe suspendue de la cité en ruines, source de lumière. De l'électricité est requise pour l'allumer. Peut être installée au plafond."
+  },
+  "WorldTreeLamppost": {
+    "localized_name": "Réverbère de la cité en ruines",
+    "description": "Un réverbère de la cité en ruines, source de lumière. De l'électricité est requise pour l'allumer."
+  },
   "YakushimaBoss002_Relic": {
     "localized_name": "Statue du Seigneur de la Lune",
-    "description": "[Collaboration Terraria] Une statue du Seigneur de la lune aux reflets dorés. Héritage de la bravoure d’un héros ayant surmonté une bataille impossible."
+    "description": "[Collaboration Terraria] Une statue du Seigneur de la lune aux reflets dorés. Héritage de la bravoure d'un héros ayant surmonté une bataille impossible."
+  },
+  "YakushimaKnightStatue": {
+    "localized_name": "Statue du héros",
+    "description": "[Collaboration Terraria] La statue d'un héros revêtu d'une armure sacrée."
+  },
+  "YakushimaMushroom": {
+    "localized_name": "Champignon géant",
+    "description": "[Collaboration Terraria] Un champignon géant décoratif. Cette structure ne permet pas d'obtenir des matériaux."
+  },
+  "YakushimaPainting_Cthulhu": {
+    "localized_name": "Présence maléfique",
+    "description": "[Collaboration Terraria] Un tableau à accrocher au mur."
+  },
+  "YakushimaPainting_DesertLandscape": {
+    "localized_name": "Dunes arides",
+    "description": "[Collaboration Terraria] Un tableau à accrocher au mur."
+  },
+  "YakushimaPainting_DesertVillage": {
+    "localized_name": "Ville du désert",
+    "description": "[Collaboration Terraria] Un tableau à accrocher au mur."
+  },
+  "YakushimaPainting_Heart": {
+    "localized_name": "Récompense souterraine",
+    "description": "[Collaboration Terraria] Un tableau à accrocher au mur."
+  },
+  "YakushimaPainting_Slime": {
+    "localized_name": "Première rencontre",
+    "description": "[Collaboration Terraria] Un tableau à accrocher au mur."
+  },
+  "YakushimaPainting_Tree": {
+    "localized_name": "Petit arbre bienheureux",
+    "description": "[Collaboration Terraria] Un tableau à accrocher au mur."
+  },
+  "YakushimaSunflower": {
+    "localized_name": "Tournesol",
+    "description": "[Collaboration Terraria] Un tournesol décoratif. Cette structure ne permet pas d'obtenir des matériaux."
+  },
+  "YakushimaTree01": {
+    "localized_name": "Arbre décoratif Terraria A",
+    "description": "[Collaboration Terraria] Un arbre décoratif. Cette structure ne permet pas d'obtenir des matériaux."
+  },
+  "YakushimaTree02": {
+    "localized_name": "Arbre décoratif Terraria B",
+    "description": "[Collaboration Terraria] Un arbre décoratif. Cette structure ne permet pas d'obtenir des matériaux."
+  },
+  "YakushimaTree03": {
+    "localized_name": "Arbre décoratif Terraria C",
+    "description": "[Collaboration Terraria] Un arbre décoratif. Cette structure ne permet pas d'obtenir des matériaux."
   },
   "Zabuton": {
     "localized_name": "Coussin de sol",

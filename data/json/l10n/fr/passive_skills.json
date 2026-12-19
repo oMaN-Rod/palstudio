@@ -76,403 +76,403 @@
     "description": "AvoidDurationUp_EquipSkill +20.0%"
   },
   "BossDefeatReward_AmaterasuWolf_Dark": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_Anubis": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_BadCatgirl": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_BerryGoat_Dark": {
-    "localized_name": "Augmentation des dégâts de plante (moyen)",
+    "localized_name": "Augmentation des dégâts de type plante (moyen)",
     "description": "Les dégâts de type Plante augmentent de 2.0 %."
   },
   "BossDefeatReward_BlackMetalDragon": {
-    "localized_name": "Augmentation des dégâts de dragon (moyen)",
+    "localized_name": "Augmentation des dégâts de type dragon (moyen)",
     "description": "Les dégâts de type Dragon augmentent de 2.0 %."
   },
   "BossDefeatReward_BlackPuppy": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_BlueDragon": {
-    "localized_name": "Augmentation des dégâts d'eau (faible)",
+    "localized_name": "Augmentation des dégâts de type eau (faible)",
     "description": "Les dégâts de type Eau augmentent de 1.0 %."
   },
   "BossDefeatReward_BlueThunderHorse": {
-    "localized_name": "Augmentation des dégâts de foudre (moyen)",
+    "localized_name": "Augmentation des dégâts de type foudre (moyen)",
     "description": "Les dégâts de type Foudre augmentent de 2.0 %."
   },
   "BossDefeatReward_BlueberryFairy": {
-    "localized_name": "Augmentation des dégâts de plante (moyen)",
+    "localized_name": "Augmentation des dégâts de type plante (moyen)",
     "description": "Les dégâts de type Plante augmentent de 2.0 %."
   },
   "BossDefeatReward_CactusDoll": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "BossDefeatReward_CaptainPenguin": {
-    "localized_name": "Augmentation des dégâts d'eau (faible)",
+    "localized_name": "Augmentation des dégâts de type eau (faible)",
     "description": "Les dégâts de type Eau augmentent de 1.0 %."
   },
   "BossDefeatReward_CatMage": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_CatVampire": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_CubeTurtle": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_CubeTurtle_Neutral": {
-    "localized_name": "Augmentation des dégâts non élémentaires (moyen)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (moyen)",
     "description": "Les dégâts Non Élémentaires augmentent de 2.0 %."
   },
   "BossDefeatReward_DarkScorpion": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_DarkScorpion_Ground": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_DomeArmorDragon": {
-    "localized_name": "Augmentation des dégâts de dragon (fort)",
+    "localized_name": "Augmentation des dégâts de type dragon (fort)",
     "description": "Les dégâts de type Dragon augmentent de 3.0 %."
   },
   "BossDefeatReward_ElecLizard": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_ElecPanda": {
-    "localized_name": "Augmentation des dégâts de foudre (moyen)",
+    "localized_name": "Augmentation des dégâts de type foudre (moyen)",
     "description": "Les dégâts de type Foudre augmentent de 2.0 %."
   },
   "BossDefeatReward_ElecSnail": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_FairyDragon": {
-    "localized_name": "Augmentation des dégâts de dragon (faible)",
+    "localized_name": "Augmentation des dégâts de type dragon (faible)",
     "description": "Les dégâts de type Dragon augmentent de 1.0 %."
   },
   "BossDefeatReward_FengyunDeeper": {
-    "localized_name": "Augmentation des dégâts non élémentaires (faible)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (faible)",
     "description": "Les dégâts Non Élémentaires augmentent de 1.0 %."
   },
   "BossDefeatReward_FengyunDeeper_Electric": {
-    "localized_name": "Augmentation des dégâts de foudre (moyen)",
+    "localized_name": "Augmentation des dégâts de type foudre (moyen)",
     "description": "Les dégâts de type Foudre augmentent de 2.0 %."
   },
   "BossDefeatReward_FireKirin": {
-    "localized_name": "Augmentation des dégâts de feu (faible)",
+    "localized_name": "Augmentation des dégâts de type feu (faible)",
     "description": "Les dégâts de type Feu augmentent de 1.0 %."
   },
   "BossDefeatReward_FlameBuffalo": {
-    "localized_name": "Augmentation des dégâts de feu (faible)",
+    "localized_name": "Augmentation des dégâts de type feu (faible)",
     "description": "Les dégâts de type Feu augmentent de 1.0 %."
   },
   "BossDefeatReward_FlowerDinosaur_Electric": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_FlowerDoll": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "BossDefeatReward_FoxExorcist": {
-    "localized_name": "Augmentation des dégâts de feu (moyen)",
+    "localized_name": "Augmentation des dégâts de type feu (moyen)",
     "description": "Les dégâts de type Feu augmentent de 2.0 %."
   },
   "BossDefeatReward_FoxMage": {
-    "localized_name": "Augmentation des dégâts de feu (faible)",
+    "localized_name": "Augmentation des dégâts de type feu (faible)",
     "description": "Les dégâts de type Feu augmentent de 1.0 %."
   },
   "BossDefeatReward_GhostDragon": {
-    "localized_name": "Augmentation des dégâts de dragon (moyen)",
+    "localized_name": "Augmentation des dégâts de type dragon (moyen)",
     "description": "Les dégâts de type Dragon augmentent de 2.0 %."
   },
   "BossDefeatReward_GhostRabbit": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_GoldenHorse": {
-    "localized_name": "Augmentation des dégâts de terre (moyen)",
+    "localized_name": "Augmentation des dégâts de type terre (moyen)",
     "description": "Les dégâts de type Terre augmentent de 2.0 %."
   },
   "BossDefeatReward_GrassGolem": {
-    "localized_name": "Augmentation des dégâts de plante (moyen)",
+    "localized_name": "Augmentation des dégâts de type plante (moyen)",
     "description": "Les dégâts de type Plante augmentent de 2.0 %."
   },
   "BossDefeatReward_GrassGolem_Dark": {
-    "localized_name": "Augmentation des dégâts de ténèbres (moyen)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (moyen)",
     "description": "Les dégâts de type Ténèbres augmentent de 2.0 %."
   },
   "BossDefeatReward_GrassMammoth": {
-    "localized_name": "Augmentation des dégâts de plante (moyen)",
+    "localized_name": "Augmentation des dégâts de type plante (moyen)",
     "description": "Les dégâts de type Plante augmentent de 2.0 %."
   },
   "BossDefeatReward_GrassPanda_Electric": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_GrassRabbitMan": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "BossDefeatReward_GrimGirl": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_HawkBird": {
-    "localized_name": "Augmentation des dégâts non élémentaires (faible)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (faible)",
     "description": "Les dégâts Non Élémentaires augmentent de 1.0 %."
   },
   "BossDefeatReward_HerculesBeetle": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_HerculesBeetle_Ground": {
-    "localized_name": "Augmentation des dégâts de terre (moyen)",
+    "localized_name": "Augmentation des dégâts de type terre (moyen)",
     "description": "Les dégâts de type Terre augmentent de 2.0 %."
   },
   "BossDefeatReward_Horus_Water": {
-    "localized_name": "Augmentation des dégâts d'eau (moyen)",
+    "localized_name": "Augmentation des dégâts de type eau (moyen)",
     "description": "Les dégâts de type Eau augmentent de 2.0 %."
   },
   "BossDefeatReward_IceFox": {
-    "localized_name": "Augmentation des dégâts de glace (faible)",
+    "localized_name": "Augmentation des dégâts de type glace (faible)",
     "description": "Les dégâts de type Glace augmentent de 1.0 %."
   },
   "BossDefeatReward_IceHorse": {
-    "localized_name": "Augmentation des dégâts de glace (fort)",
+    "localized_name": "Augmentation des dégâts de type glace (fort)",
     "description": "Les dégâts de type Glace augmentent de 3.0 %."
   },
   "BossDefeatReward_IceHorse_Dark": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_IceNarwhal": {
-    "localized_name": "Dégâts de type Glace Augmentés (Fort)",
+    "localized_name": "Augmentation des dégâts de type glace (fort)",
     "description": "Les dégâts de type Glace augmentent de 3.0 %."
   },
   "BossDefeatReward_IceNarwhal_Fire": {
-    "localized_name": "Dégâts de type Feu Augmentés (Fort)",
+    "localized_name": "Augmentation des dégâts de type feu (fort)",
     "description": "Les dégâts de type Feu augmentent de 3.0 %."
   },
   "BossDefeatReward_JetDragon": {
-    "localized_name": "Augmentation des dégâts de dragon (fort)",
+    "localized_name": "Augmentation des dégâts de type dragon (fort)",
     "description": "Les dégâts de type Dragon augmentent de 3.0 %."
   },
   "BossDefeatReward_KabukiMan": {
-    "localized_name": "Augmentation des dégâts de feu (moyen)",
+    "localized_name": "Augmentation des dégâts de type feu (moyen)",
     "description": "Les dégâts de type Feu augmentent de 2.0 %."
   },
   "BossDefeatReward_KingAlpaca": {
-    "localized_name": "Augmentation des dégâts non élémentaires (faible)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (faible)",
     "description": "Les dégâts Non Élémentaires augmentent de 1.0 %."
   },
   "BossDefeatReward_KingAlpaca_Ice": {
-    "localized_name": "Augmentation des dégâts de glace (moyen)",
+    "localized_name": "Augmentation des dégâts de type glace (moyen)",
     "description": "Les dégâts de type Glace augmentent de 2.0 %."
   },
   "BossDefeatReward_KingBahamut": {
-    "localized_name": "Augmentation des dégâts de feu (fort)",
+    "localized_name": "Augmentation des dégâts de type feu (fort)",
     "description": "Les dégâts de type Feu augmentent de 3.0 %."
   },
   "BossDefeatReward_Kirin": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_Kitsunebi_Ice": {
-    "localized_name": "Augmentation des dégâts de glace (fort)",
+    "localized_name": "Augmentation des dégâts de type glace (fort)",
     "description": "Les dégâts de type Glace augmentent de 3.0 %."
   },
   "BossDefeatReward_LazyCatfish": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_LazyDragon_Electric": {
-    "localized_name": "Augmentation des dégâts de dragon (faible)",
+    "localized_name": "Augmentation des dégâts de type dragon (faible)",
     "description": "Les dégâts de type Dragon augmentent de 1.0 %."
   },
   "BossDefeatReward_LilyQueen": {
-    "localized_name": "Augmentation des dégâts de plante (fort)",
+    "localized_name": "Augmentation des dégâts de type plante (fort)",
     "description": "Les dégâts de type Plante augmentent de 3.0 %."
   },
   "BossDefeatReward_LilyQueen_Dark": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_LotusDragon": {
-    "localized_name": "Augmentation des dégâts d'eau (moyen)",
+    "localized_name": "Augmentation des dégâts de type eau (moyen)",
     "description": "Les dégâts de type Eau augmentent de 2.0 %."
   },
   "BossDefeatReward_Manticore": {
-    "localized_name": "Augmentation des dégâts de feu (faible)",
+    "localized_name": "Augmentation des dégâts de type feu (faible)",
     "description": "Les dégâts de type Feu augmentent de 1.0 %."
   },
   "BossDefeatReward_MoonChild": {
-    "localized_name": "Augmentation des dégâts de ténèbres (moyen)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (moyen)",
     "description": "Les dégâts de type Ténèbres augmentent de 2.0 %."
   },
   "BossDefeatReward_MopKing": {
-    "localized_name": "Augmentation des dégâts de glace (faible)",
+    "localized_name": "Augmentation des dégâts de type glace (faible)",
     "description": "Les dégâts de type Glace augmentent de 1.0 %."
   },
   "BossDefeatReward_MushroomLady": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "BossDefeatReward_Mutant": {
-    "localized_name": "Augmentation des dégâts non élémentaires (faible)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (faible)",
     "description": "Les dégâts Non Élémentaires augmentent de 1.0 %."
   },
   "BossDefeatReward_MysteryMask": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_NaughtyCat": {
-    "localized_name": "Augmentation des dégâts non élémentaires (faible)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (faible)",
     "description": "Les dégâts Non Élémentaires augmentent de 1.0 %."
   },
   "BossDefeatReward_NightBlueHorse": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_PinkRabbit_Grass": {
-    "localized_name": "Augmentation des dégâts de plante (moyen)",
+    "localized_name": "Augmentation des dégâts de type plante (moyen)",
     "description": "Les dégâts de type Plante augmentent de 2.0 %."
   },
   "BossDefeatReward_PlantSlime": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_PoseidonOrca": {
-    "localized_name": "Dégâts de type Glace Augmentés (Fort)",
+    "localized_name": "Augmentation des dégâts de type eau (fort)",
     "description": "Les dégâts de type Eau augmentent de 3.0 %."
   },
   "BossDefeatReward_PurpleSpider": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_QueenBee": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "BossDefeatReward_RaijinDaughter_Water": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_RockBeast": {
-    "localized_name": "Augmentation des dégâts de terre (moyen)",
+    "localized_name": "Augmentation des dégâts de type terre (moyen)",
     "description": "Les dégâts de type Terre augmentent de 2.0 %."
   },
   "BossDefeatReward_RockBeast_Ice": {
-    "localized_name": "Augmentation des dégâts de glace (moyen)",
+    "localized_name": "Augmentation des dégâts de type glace (moyen)",
     "description": "Les dégâts de type Glace augmentent de 2.0 %."
   },
   "BossDefeatReward_Ronin": {
-    "localized_name": "Augmentation des dégâts de feu (moyen)",
+    "localized_name": "Augmentation des dégâts de type feu (moyen)",
     "description": "Les dégâts de type Feu augmentent de 2.0 %."
   },
   "BossDefeatReward_SaintCentaur_1": {
-    "localized_name": "Augmentation des dégâts non élémentaires (fort)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (fort)",
     "description": "Les dégâts Non Élémentaires augmentent de 3.0 %."
   },
   "BossDefeatReward_SaintCentaur_2": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "BossDefeatReward_SakuraSaurus": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "BossDefeatReward_SakuraSaurus_Water": {
-    "localized_name": "Augmentation des dégâts d'eau (faible)",
+    "localized_name": "Augmentation des dégâts de type eau (faible)",
     "description": "Les dégâts de type Eau augmentent de 1.0 %."
   },
   "BossDefeatReward_ScorpionMan_Electric": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_SkyDragon": {
-    "localized_name": "Augmentation des dégâts de dragon (faible)",
+    "localized_name": "Augmentation des dégâts de type dragon (faible)",
     "description": "Les dégâts de type Dragon augmentent de 1.0 %."
   },
   "BossDefeatReward_Suzaku": {
-    "localized_name": "Augmentation des dégâts de feu (fort)",
+    "localized_name": "Augmentation des dégâts de type feu (fort)",
     "description": "Les dégâts de type Feu augmentent de 3.0 %."
   },
   "BossDefeatReward_ThunderBird": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_ThunderFluffyBird": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "BossDefeatReward_Umihebi": {
-    "localized_name": "Augmentation des dégâts d'eau (moyen)",
+    "localized_name": "Augmentation des dégâts de type eau (moyen)",
     "description": "Les dégâts de type Eau augmentent de 2.0 %."
   },
   "BossDefeatReward_VioletFairy": {
-    "localized_name": "Augmentation des dégâts de plante (moyen)",
+    "localized_name": "Augmentation des dégâts de type plante (moyen)",
     "description": "Les dégâts de type Plante augmentent de 2.0 %."
   },
   "BossDefeatReward_VolcanicMonster": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_VolcanoDragon": {
-    "localized_name": "Augmentation des dégâts de feu (faible)",
+    "localized_name": "Augmentation des dégâts de type feu (faible)",
     "description": "Les dégâts de type Feu augmentent de 1.0 %."
   },
   "BossDefeatReward_VolcanoDragon_Ice": {
-    "localized_name": "Augmentation des dégâts de glace (moyen)",
+    "localized_name": "Augmentation des dégâts de type glace (moyen)",
     "description": "Les dégâts de type Glace augmentent de 2.0 %."
   },
   "BossDefeatReward_WeaselDragon": {
-    "localized_name": "Augmentation des dégâts de glace (faible)",
+    "localized_name": "Augmentation des dégâts de type glace (faible)",
     "description": "Les dégâts de type Glace augmentent de 1.0 %."
   },
   "BossDefeatReward_Werewolf_Ice": {
-    "localized_name": "Augmentation des dégâts de glace (fort)",
+    "localized_name": "Augmentation des dégâts de type glace (fort)",
     "description": "Les dégâts de type Glace augmentent de 3.0 %."
   },
   "BossDefeatReward_WhiteDeer": {
-    "localized_name": "Augmentation des dégâts non élémentaires (moyen)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (moyen)",
     "description": "Les dégâts Non Élémentaires augmentent de 2.0 %."
   },
   "BossDefeatReward_WhiteDeer_Dark": {
-    "localized_name": "Augmentation des dégâts de ténèbres (moyen)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (moyen)",
     "description": "Les dégâts de type Ténèbres augmentent de 2.0 %."
   },
   "BossDefeatReward_WhiteMoth": {
-    "localized_name": "Augmentation des dégâts de glace (faible)",
+    "localized_name": "Augmentation des dégâts de type glace (faible)",
     "description": "Les dégâts de type Glace augmentent de 1.0 %."
   },
   "BossDefeatReward_WhiteShieldDragon": {
-    "localized_name": "Augmentation des dégâts de dragon (moyen)",
+    "localized_name": "Augmentation des dégâts de type dragon (moyen)",
     "description": "Les dégâts de type Dragon augmentent de 2.0 %."
   },
   "BossDefeatReward_WhiteTiger_Ground": {
-    "localized_name": "Augmentation des dégâts de terre (moyen)",
+    "localized_name": "Augmentation des dégâts de type terre (moyen)",
     "description": "Les dégâts de type Terre augmentent de 2.0 %."
   },
   "BossDefeatReward_WingGolem": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "BossDefeatReward_Yeti_Grass": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "CaptureLevel_Up_1": {
@@ -533,19 +533,19 @@
   },
   "CoolTimeReduction_Down_1": {
     "localized_name": "Tranquille",
-    "description": "Extension du temps de recharge des compétences actives -15.0 %"
+    "description": "Extension du temps de recharge des compétences actives de -15.0 %"
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "Sérénité",
-    "description": "Réduction du temps de recharge des compétences actives 30.0 % Attaque +10.0 %"
+    "description": "Réduction du temps de recharge des compétences actives de 30.0 % Attaque +10.0 %"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "Impatient",
-    "description": "Réduction du temps de recharge des compétences actives 15.0 %"
+    "description": "Réduction du temps de recharge des compétences actives de 15.0 %"
   },
   "CoolTimeReduction_Up_3": {
     "localized_name": "Tempête Furieuse",
-    "description": "Réduction du temps de recharge des compétences actives 0.0 % Attaque +0.0 %"
+    "description": "Réduction du temps de recharge des compétences actives de 0.0 % Attaque +0.0 %"
   },
   "CraftSpeed_down1": {
     "localized_name": "Maladroit",
@@ -597,7 +597,7 @@
   },
   "Deffence_up2": {
     "localized_name": "Corps Robuste",
-    "description": "Défense +20.0 % Immunité au recul"
+    "description": "Défense +20.0 % Immunité aux vacillements"
   },
   "Deffence_up2_2": {
     "localized_name": "Poids Lourd",
@@ -605,11 +605,19 @@
   },
   "Deffence_up3": {
     "localized_name": "Corps Adamantin",
-    "description": "Défense +30.0 % Immunité au recul Immunité aux projections"
+    "description": "Défense +30.0 % Immunité aux vacillements Immunité aux projections"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
-    "localized_name": "Dégâts explosifs réduits",
+    "localized_name": "Immunité aux dégâts d'explosion",
     "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Au-dessus des Lois",
+    "description": "Bonus de prix auprès des marchands +25.0 % (Effet non cumulable) Lorsque vous combattez ensemble, tous les actes criminels deviennent légaux"
+  },
+  "ElectricBoss": {
+    "localized_name": "Cœur Ardent",
+    "description": "Restaure rapidement les PV pendant une brûlure Chaque seconde de danse du joueur : attaque et défense d'Axel +3.0 % Cet effet peut se cumuler jusqu'à 30 fois Si aucun nouveau cumul n'intervient pendant 10 secondes, l'effet perd 3 cumuls par seconde"
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Hydrophile",
@@ -620,11 +628,11 @@
     "description": "Les dégâts de type Eau augmentent de 30.0 %."
   },
   "ElementBoost_Dark_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de ténèbres (faible)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (faible)",
     "description": "Les dégâts de type Ténèbres augmentent de 1.0 %."
   },
   "ElementBoost_Dark_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de ténèbres des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type ténèbres des Pals Niv. 1",
     "description": "Les dégâts de type Ténèbres augmentent de 6.0 %."
   },
   "ElementBoost_Dark_1_PAL": {
@@ -632,11 +640,11 @@
     "description": "Les dégâts de type Ténèbres augmentent de 10.0 %."
   },
   "ElementBoost_Dark_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de ténèbres (moyen)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (moyen)",
     "description": "Les dégâts de type Ténèbres augmentent de 2.0 %."
   },
   "ElementBoost_Dark_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de ténèbres des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type ténèbres des Pals Niv. 2",
     "description": "Les dégâts de type Ténèbres augmentent de 12.0 %."
   },
   "ElementBoost_Dark_2_PAL": {
@@ -644,23 +652,23 @@
     "description": "Les dégâts de type Ténèbres augmentent de 30.0 %."
   },
   "ElementBoost_Dark_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de ténèbres (fort)",
+    "localized_name": "Augmentation des dégâts de type ténèbres (fort)",
     "description": "Les dégâts de type Ténèbres augmentent de 3.0 %."
   },
   "ElementBoost_Dark_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de ténèbres des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type ténèbres des Pals Niv. 3",
     "description": "Les dégâts de type Ténèbres augmentent de 18.0 %."
   },
   "ElementBoost_Dark_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de ténèbres des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type ténèbres des Pals Niv. 4",
     "description": "Les dégâts de type Ténèbres augmentent de 20.0 %."
   },
   "ElementBoost_Dragon_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de dragon (faible)",
+    "localized_name": "Augmentation des dégâts de type dragon (faible)",
     "description": "Les dégâts de type Dragon augmentent de 1.0 %."
   },
   "ElementBoost_Dragon_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de dragon des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type dragon des Pals Niv. 1",
     "description": "Les dégâts de type Dragon augmentent de 6.0 %."
   },
   "ElementBoost_Dragon_1_PAL": {
@@ -668,11 +676,11 @@
     "description": "Les dégâts de type Dragon augmentent de 10.0 %."
   },
   "ElementBoost_Dragon_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de dragon (moyen)",
+    "localized_name": "Augmentation des dégâts de type dragon (moyen)",
     "description": "Les dégâts de type Dragon augmentent de 2.0 %."
   },
   "ElementBoost_Dragon_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de dragon des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type dragon des Pals Niv. 2",
     "description": "Les dégâts de type Dragon augmentent de 12.0 %."
   },
   "ElementBoost_Dragon_2_PAL": {
@@ -680,23 +688,23 @@
     "description": "Les dégâts de type Dragon augmentent de 30.0 %."
   },
   "ElementBoost_Dragon_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de dragon (fort)",
+    "localized_name": "Augmentation des dégâts de type dragon (fort)",
     "description": "Les dégâts de type Dragon augmentent de 3.0 %."
   },
   "ElementBoost_Dragon_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de dragon des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type dragon des Pals Niv. 3",
     "description": "Les dégâts de type Dragon augmentent de 18.0 %."
   },
   "ElementBoost_Dragon_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de dragon des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type dragon des Pals Niv. 4",
     "description": "Les dégâts de type Dragon augmentent de 20.0 %."
   },
   "ElementBoost_Earth_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de terre (faible)",
+    "localized_name": "Augmentation des dégâts de type terre (faible)",
     "description": "Les dégâts de type Terre augmentent de 1.0 %."
   },
   "ElementBoost_Earth_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de terre des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type terre des Pals Niv. 1",
     "description": "Les dégâts de type Terre augmentent de 6.0 %."
   },
   "ElementBoost_Earth_1_PAL": {
@@ -704,11 +712,11 @@
     "description": "Les dégâts de type Terre augmentent de 10.0 %."
   },
   "ElementBoost_Earth_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de terre (moyen)",
+    "localized_name": "Augmentation des dégâts de type terre (moyen)",
     "description": "Les dégâts de type Terre augmentent de 2.0 %."
   },
   "ElementBoost_Earth_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de terre des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type terre des Pals Niv. 2",
     "description": "Les dégâts de type Terre augmentent de 12.0 %."
   },
   "ElementBoost_Earth_2_PAL": {
@@ -716,51 +724,51 @@
     "description": "Les dégâts de type Terre augmentent de 30.0 %."
   },
   "ElementBoost_Earth_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de terre (fort)",
+    "localized_name": "Augmentation des dégâts de type terre (fort)",
     "description": "Les dégâts de type Terre augmentent de 3.0 %."
   },
   "ElementBoost_Earth_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de terre des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type terre des Pals Niv. 3",
     "description": "Les dégâts de type Terre augmentent de 18.0 %."
   },
   "ElementBoost_Earth_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de terre des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type terre des Pals Niv. 4",
     "description": "Les dégâts de type Terre augmentent de 20.0 %."
   },
   "ElementBoost_Electricity_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de foudre (faible)",
+    "localized_name": "Augmentation des dégâts de type foudre (faible)",
     "description": "Les dégâts de type Foudre augmentent de 1.0 %."
   },
   "ElementBoost_Electricity_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de foudre des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type foudre des Pals Niv. 1",
     "description": "Les dégâts de type Foudre augmentent de 6.0 %."
   },
   "ElementBoost_Electricity_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de foudre (moyen)",
+    "localized_name": "Augmentation des dégâts de type foudre (moyen)",
     "description": "Les dégâts de type Foudre augmentent de 2.0 %."
   },
   "ElementBoost_Electricity_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de foudre des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type foudre des Pals Niv. 2",
     "description": "Les dégâts de type Foudre augmentent de 12.0 %."
   },
   "ElementBoost_Electricity_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de foudre (fort)",
+    "localized_name": "Augmentation des dégâts de type foudre (fort)",
     "description": "Les dégâts de type Foudre augmentent de 3.0 %."
   },
   "ElementBoost_Electricity_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de foudre des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type foudre des Pals Niv. 3",
     "description": "Les dégâts de type Foudre augmentent de 18.0 %."
   },
   "ElementBoost_Electricity_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de foudre des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type foudre des Pals Niv. 4",
     "description": "Les dégâts de type Foudre augmentent de 20.0 %."
   },
   "ElementBoost_Fire_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de feu (faible)",
+    "localized_name": "Augmentation des dégâts de type feu (faible)",
     "description": "Les dégâts de type Feu augmentent de 1.0 %."
   },
   "ElementBoost_Fire_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de feu des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type feu des Pals Niv. 1",
     "description": "Les dégâts de type Feu augmentent de 6.0 %."
   },
   "ElementBoost_Fire_1_PAL": {
@@ -768,11 +776,11 @@
     "description": "Les dégâts de type Feu augmentent de 10.0 %."
   },
   "ElementBoost_Fire_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de feu (moyen)",
+    "localized_name": "Augmentation des dégâts de type feu (moyen)",
     "description": "Les dégâts de type Feu augmentent de 2.0 %."
   },
   "ElementBoost_Fire_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de feu des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type feu des Pals Niv. 2",
     "description": "Les dégâts de type Feu augmentent de 12.0 %."
   },
   "ElementBoost_Fire_2_PAL": {
@@ -780,23 +788,23 @@
     "description": "Les dégâts de type Feu augmentent de 30.0 %."
   },
   "ElementBoost_Fire_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de feu (fort)",
+    "localized_name": "Augmentation des dégâts de type feu (fort)",
     "description": "Les dégâts de type Feu augmentent de 3.0 %."
   },
   "ElementBoost_Fire_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de feu des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type feu des Pals Niv. 3",
     "description": "Les dégâts de type Feu augmentent de 18.0 %."
   },
   "ElementBoost_Fire_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de feu des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type feu des Pals Niv. 4",
     "description": "Les dégâts de type Feu augmentent de 20.0 %."
   },
   "ElementBoost_Ice_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de glace (faible)",
+    "localized_name": "Augmentation des dégâts de type glace (faible)",
     "description": "Les dégâts de type Glace augmentent de 1.0 %."
   },
   "ElementBoost_Ice_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de glace des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type glace des Pals Niv. 1",
     "description": "Les dégâts de type Glace augmentent de 6.0 %."
   },
   "ElementBoost_Ice_1_PAL": {
@@ -804,11 +812,11 @@
     "description": "Les dégâts de type Glace augmentent de 10.0 %."
   },
   "ElementBoost_Ice_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de glace (moyen)",
+    "localized_name": "Augmentation des dégâts de type glace (moyen)",
     "description": "Les dégâts de type Glace augmentent de 2.0 %."
   },
   "ElementBoost_Ice_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de glace des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type glace des Pals Niv. 2",
     "description": "Les dégâts de type Glace augmentent de 12.0 %."
   },
   "ElementBoost_Ice_2_PAL": {
@@ -816,23 +824,23 @@
     "description": "Les dégâts de type Glace augmentent de 30.0 %."
   },
   "ElementBoost_Ice_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de glace (fort)",
+    "localized_name": "Augmentation des dégâts de type glace (fort)",
     "description": "Les dégâts de type Glace augmentent de 3.0 %."
   },
   "ElementBoost_Ice_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de glace des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type glace des Pals Niv. 3",
     "description": "Les dégâts de type Glace augmentent de 18.0 %."
   },
   "ElementBoost_Ice_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de glace des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type glace des Pals Niv. 4",
     "description": "Les dégâts de type Glace augmentent de 20.0 %."
   },
   "ElementBoost_Leaf_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de plante (faible)",
+    "localized_name": "Augmentation des dégâts de type plante (faible)",
     "description": "Les dégâts de type Plante augmentent de 1.0 %."
   },
   "ElementBoost_Leaf_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de plante des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type plante des Pals Niv. 1",
     "description": "Les dégâts de type Plante augmentent de 6.0 %."
   },
   "ElementBoost_Leaf_1_PAL": {
@@ -840,11 +848,11 @@
     "description": "Les dégâts de type Plante augmentent de 10.0 %."
   },
   "ElementBoost_Leaf_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de plante (moyen)",
+    "localized_name": "Augmentation des dégâts de type plante (moyen)",
     "description": "Les dégâts de type Plante augmentent de 2.0 %."
   },
   "ElementBoost_Leaf_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de plante des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type plante des Pals Niv. 2",
     "description": "Les dégâts de type Plante augmentent de 12.0 %."
   },
   "ElementBoost_Leaf_2_PAL": {
@@ -852,23 +860,23 @@
     "description": "Les dégâts de type Plante augmentent de 30.0 %."
   },
   "ElementBoost_Leaf_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts de plante (fort)",
+    "localized_name": "Augmentation des dégâts de type plante (fort)",
     "description": "Les dégâts de type Plante augmentent de 3.0 %."
   },
   "ElementBoost_Leaf_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de plante des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type plante des Pals Niv. 3",
     "description": "Les dégâts de type Plante augmentent de 18.0 %."
   },
   "ElementBoost_Leaf_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts de plante des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type plante des Pals Niv. 4",
     "description": "Les dégâts de type Plante augmentent de 20.0 %."
   },
   "ElementBoost_Normal_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts non élémentaires (faible)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (faible)",
     "description": "Les dégâts Non Élémentaires augmentent de 1.0 %."
   },
   "ElementBoost_Normal_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts non élémentaires des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type non élémentaire des Pals Niv. 1",
     "description": "Les dégâts Non Élémentaires augmentent de 6.0 %."
   },
   "ElementBoost_Normal_1_PAL": {
@@ -876,11 +884,11 @@
     "description": "Les dégâts Non Élémentaires augmentent de 10.0 %."
   },
   "ElementBoost_Normal_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts non élémentaires (moyen)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (moyen)",
     "description": "Les dégâts Non Élémentaires augmentent de 2.0 %."
   },
   "ElementBoost_Normal_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts non élémentaires des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type non élémentaire des Pals Niv. 2",
     "description": "Les dégâts Non Élémentaires augmentent de 12.0 %."
   },
   "ElementBoost_Normal_2_PAL": {
@@ -888,15 +896,15 @@
     "description": "Les dégâts Non Élémentaires augmentent de 30.0 %."
   },
   "ElementBoost_Normal_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts non élémentaires (fort)",
+    "localized_name": "Augmentation des dégâts de type non élémentaire (fort)",
     "description": "Les dégâts Non Élémentaires augmentent de 3.0 %."
   },
   "ElementBoost_Normal_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts non élémentaires des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type non élém. des Pals Niv. 3",
     "description": "Les dégâts Non Élémentaires augmentent de 18.0 %."
   },
   "ElementBoost_Normal_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts non élémentaires des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type non élém. des Pals Niv. 4",
     "description": "Les dégâts Non Élémentaires augmentent de 20.0 %."
   },
   "ElementBoost_Thunder_1_PAL": {
@@ -908,31 +916,31 @@
     "description": "Les dégâts de type Foudre augmentent de 30.0 %."
   },
   "ElementBoost_Water_1_BossDefeat": {
-    "localized_name": "Augmentation des dégâts d'eau (faible)",
+    "localized_name": "Augmentation des dégâts de type eau (faible)",
     "description": "Les dégâts de type Eau augmentent de 1.0 %."
   },
   "ElementBoost_Water_1_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts d'eau des Pals Niv. 1",
+    "localized_name": "Augmentation des dégâts de type eau des Pals Niv. 1",
     "description": "Les dégâts de type Eau augmentent de 6.0 %."
   },
   "ElementBoost_Water_2_BossDefeat": {
-    "localized_name": "Augmentation des dégâts d'eau (moyen)",
+    "localized_name": "Augmentation des dégâts de type eau (moyen)",
     "description": "Les dégâts de type Eau augmentent de 2.0 %."
   },
   "ElementBoost_Water_2_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts d'eau des Pals Niv. 2",
+    "localized_name": "Augmentation des dégâts de type eau des Pals Niv. 2",
     "description": "Les dégâts de type Eau augmentent de 12.0 %."
   },
   "ElementBoost_Water_3_BossDefeat": {
-    "localized_name": "Augmentation des dégâts d'eau (fort)",
+    "localized_name": "Augmentation des dégâts de type eau (fort)",
     "description": "Les dégâts de type Eau augmentent de 3.0 %."
   },
   "ElementBoost_Water_3_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts d'eau des Pals Niv. 3",
+    "localized_name": "Augmentation des dégâts de type eau des Pals Niv. 3",
     "description": "Les dégâts de type Eau augmentent de 18.0 %."
   },
   "ElementBoost_Water_4_Otomo_Only_Equip": {
-    "localized_name": "Augmentation des dégâts d'eau des Pals Niv. 4",
+    "localized_name": "Augmentation des dégâts de type eau des Pals Niv. 4",
     "description": "Les dégâts de type Eau augmentent de 20.0 %."
   },
   "ElementResist_Aqua_1": {
@@ -1119,20 +1127,48 @@
     "localized_name": "Feu Éternel",
     "description": "Les dégâts de type Feu augmentent de 30.0 %. Les dégâts de type Foudre augmentent de 30.0 %."
   },
+  "ForestBoss": {
+    "localized_name": "Justice Protectrice",
+    "description": "Dégâts infligés aux Pals -999.0 % Dégâts infligés aux humains +150.0 %"
+  },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Augmente les gains de confiance des Pals de l'équipe",
     "description": "Confiance +50.0%"
   },
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
-    "description": "Le degré de satiété diminue plus lentement <NumBlue_13>+10.0 %</>"
+    "description": "Le degré de satiété diminue de +10.0 % plus lentement."
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Altération Biologique",
+    "description": "Les points MEN ne diminuent pas Dans l'équipe, coût des opérations chirurgicales -50 % (Effet non cumulable) Dans la base, vitesse de production d'œufs des Pals affectés à un Élevage : +50.0 % (Effet non cumulable)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Perfection Innée",
+    "description": "Immunité à toutes les altérations d'état Réduction des dégâts de tous les éléments : 15.0 % Vitesse de déplacement +20.0 % Endurance maximale +50.0 %"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "Vas-y, Fonce !",
+    "description": "Lorsqu'il attaque avec sa compétence de partenaire, attaque et défense +50.0 % Dans l'équipe, 10 % de chances de faire tomber des pièces d'or en battant un ennemi (Effet non cumulable)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Maître des Sables",
+    "description": "Dans l'équipe, quantité de Preuves de Victoire obtenues +100.0 % (Effet non cumulable) Lorsque vous combattez ensemble, tous les actes criminels deviennent légaux"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Encouragement Bienveillant",
+    "description": "À l'activation de la compétence de partenaire, attaque des cibles soignées +50.0 % pendant 30 s"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Fleur Folle sous la Lune",
+    "description": "La nuit, vitesse de déplacement du joueur +15.0 % (Effet non cumulable) Dégâts au corps à corps du joueur +20.0 % (Effet non cumulable) Vitesse d'attaque au corps à corps du joueur +20.0 % (Effet non cumulable)"
   },
   "GYM_NAME_Desert": {
-    "localized_name": "Cadre de la Milice Populaire de Palpagos",
+    "localized_name": "Cadre de la Milice populaire de Palpagos",
     "description": "Attaque +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Forest": {
-    "localized_name": "Membre Fondateur de la Ligue pour la Protection des Pals",
+    "localized_name": "Membre fondateur de la Ligue pour la protection des Pals",
     "description": "Attaque +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Meadow": {
@@ -1140,20 +1176,28 @@
     "description": "Attaque +20.0 % Vitesse de déplacement +10.0 %"
   },
   "GYM_NAME_Sakurajima": {
-    "localized_name": "Chef du Clan des Fleurs Lunaires",
+    "localized_name": "Chef du clan des Fleurs lunaires",
     "description": "Attaque +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Snow": {
-    "localized_name": "Commandant de l’Unité de Recherche Génétique",
+    "localized_name": "Commandant de l'Unité de recherche génétique",
     "description": "Attaque +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Viking": {
-    "localized_name": "Jarl du Paradis Déchu",
+    "localized_name": "Jarl du Paradis déchu",
     "description": "Attaque +20.0% MoveSpeed +10.0%"
   },
   "GYM_NAME_Volcano": {
-    "localized_name": "Chef Spirituel de la Confrérie des Flammes Éternelles",
+    "localized_name": "Chef spirituel de la Confrérie des flammes éternelles",
     "description": "Attaque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Rythme Primal",
+    "description": "Immunité aux dégâts de brûlure Chaque seconde de danse du joueur : attaque et défense d'Axel et d'Orserk +1.0 % Cet effet peut se cumuler jusqu'à 30 fois Si aucun nouveau cumul n'intervient pendant 10 secondes, l'effet perd 3 cumuls par seconde"
+  },
+  "GrassBoss": {
+    "localized_name": "Donne-moi Ça !",
+    "description": "Dans l'équipe, quantité d'objets obtenus en battant un ennemi +30.0 % (Effet non cumulable) Dans l'équipe, 10 % de chances de faire tomber des pièces d'or en battant un ennemi (Effet non cumulable)"
   },
   "HP_ACC_up1": {
     "localized_name": "PV augmentés Niv. 1",
@@ -1181,15 +1225,15 @@
   },
   "JumpCount_Increase1": {
     "localized_name": "Saut additionnel +1",
-    "description": "Saut additionnel 1"
+    "description": "Saut additionnel +1"
   },
   "JumpCount_Increase2": {
     "localized_name": "Saut additionnel +2",
-    "description": "Saut additionnel 2"
+    "description": "Saut additionnel +2"
   },
   "JumpCount_Increase3": {
     "localized_name": "Saut additionnel +3",
-    "description": "Saut additionnel 3"
+    "description": "Saut additionnel +3"
   },
   "JumpPower_Increase": {
     "localized_name": "Saut renforcé",
@@ -1200,31 +1244,31 @@
     "description": "Attaque +20.0 % Défense +20.0 % Vitesse de déplacement +20.0 %"
   },
   "MaxInventoryWeight_up": {
-    "localized_name": "Augmentation du poids max Niv. 1",
+    "localized_name": "Poids max. augmenté Niv. 1",
     "description": "Poids max +50.0%"
   },
   "MaxInventoryWeight_up2": {
-    "localized_name": "Augmentation du poids max Niv. 2",
+    "localized_name": "Poids max. augmenté Niv. 2",
     "description": "Poids max +150.0%"
   },
   "MaxInventoryWeight_up3": {
-    "localized_name": "Augmentation du poids max Niv. 3",
+    "localized_name": "Poids max. augmenté Niv. 3",
     "description": "Poids max +200.0%"
   },
   "MaxInventoryWeight_up_Equip_1": {
-    "localized_name": "Augmentation du Poids Max Niv. 1",
+    "localized_name": "Poids max. augmenté Niv. 1",
     "description": "Poids max +50.0%"
   },
   "MaxInventoryWeight_up_Equip_2": {
-    "localized_name": "Augmentation du Poids Max Niv. 2",
+    "localized_name": "Poids max. augmenté Niv. 2",
     "description": "Poids max +100.0%"
   },
   "MaxInventoryWeight_up_Equip_3": {
-    "localized_name": "Augmentation du Poids Max Niv. 3",
+    "localized_name": "Poids max. augmenté Niv. 3",
     "description": "Poids max +200.0%"
   },
   "MaxInventoryWeight_up_Equip_4": {
-    "localized_name": "Augmentation du poids max Niv. 4",
+    "localized_name": "Poids max. augmenté Niv. 4",
     "description": "Poids max +300.0%"
   },
   "MiniNushi": {
@@ -1233,19 +1277,19 @@
   },
   "MoveSpeed_up_1": {
     "localized_name": "Vif",
-    "description": "La vitesse de déplacement augmente de 10.0 %."
+    "description": "Vitesse de déplacement +10.0 %"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Coursier",
-    "description": "La vitesse de déplacement augmente de 20.0 %."
+    "description": "Vitesse de déplacement +20.0 %"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Sprinteur",
-    "description": "La vitesse de déplacement augmente de 30.0 %."
+    "description": "Vitesse de déplacement +30.0 %"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Baby-sitter",
-    "description": "Dans la base, vitesse de production d'œufs des Pals affectés au ranch : +30.0 % ; vitesse d'éclosion : +30.0 %"
+    "description": "Dans la base, vitesse de production d'œufs des Pals affectés à un Élevage : +30.0 % ; vitesse d'éclosion : +30.0 %"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Blindage",
@@ -1253,11 +1297,11 @@
   },
   "MutationPal_Immortal": {
     "localized_name": "Immortel",
-    "description": "Vol de vie +5.0 % Restauration automatique des PV des Pals +100.0 % Attaque +15.0 %"
+    "description": "Absorbe 5.0 % des dégâts infligés pour restaurer ses PV. Restauration automatique des PV des Pals +100.0 % Attaque +15.0 %"
   },
   "MutationPal_Mutant": {
     "localized_name": "Anomalie",
-    "description": "Restauration automatique des PV des Pals et du joueur +50.0 % Défense +25.0 % <Status_Up>Immunité</> aux dégâts de Poison <Status_Up>Immunité</> aux dégâts de Brûlure"
+    "description": "Restauration automatique des PV des Pals et du joueur +50.0 % Défense +25.0 % Immunité aux dégâts de Poison Immunité aux dégâts de Brûlure"
   },
   "NightOwl": {
     "localized_name": "Oiseau de Nuit",
@@ -1281,7 +1325,7 @@
   },
   "OctaviaArmorVampire": {
     "localized_name": "Afflux Sanguin",
-    "description": "Absorbe une partie des dégâts infligés pour restaurer ses PV. Ne dort pas et continue à travailler la nuit."
+    "description": "Absorbe 1.0 % des dégâts infligés pour restaurer ses PV."
   },
   "PAL_ALLAttack_down1": {
     "localized_name": "Lâche",
@@ -1309,43 +1353,43 @@
   },
   "PAL_FullStomach_Down_1": {
     "localized_name": "Frugal",
-    "description": "Le degré de satiété diminue plus lentement <NumBlue_13>+10.0 %</>"
+    "description": "Le degré de satiété diminue de +10.0 % plus lentement."
   },
   "PAL_FullStomach_Down_2": {
     "localized_name": "Nutritionniste",
-    "description": "Le degré de satiété diminue plus lentement <NumBlue_13>+15.0 %</>"
+    "description": "Le degré de satiété diminue de +15.0 % plus lentement."
   },
   "PAL_FullStomach_Down_3": {
     "localized_name": "Maîtrise de la Faim",
-    "description": "Le degré de satiété diminue plus lentement <NumBlue_13>+20.0 %</>"
+    "description": "Le degré de satiété diminue de +20.0 % plus lentement."
   },
   "PAL_FullStomach_Up_1": {
     "localized_name": "Glouton",
-    "description": "Le degré de satiété diminue rapidement <NumRed_13>+10.0 %</>"
+    "description": "Le degré de satiété diminue de +10.0 % plus rapidement."
   },
   "PAL_FullStomach_Up_2": {
     "localized_name": "Estomac sans Fond",
-    "description": "Le degré de satiété diminue rapidement <NumRed_13>+15.0 %</>"
+    "description": "Le degré de satiété diminue de +15.0 % plus rapidement."
   },
   "PAL_Sanity_Down_1": {
     "localized_name": "Optimiste",
-    "description": "Les points MEN diminuent plus lentement <NumBlue_13>+10.0 %</>"
+    "description": "Les points MEN diminuent de +10.0 % plus lentement."
   },
   "PAL_Sanity_Down_2": {
     "localized_name": "Acharné",
-    "description": "Les points MEN diminuent plus lentement <NumBlue_13>+15.0 %</>"
+    "description": "Les points MEN diminuent de +15.0 % plus lentement."
   },
   "PAL_Sanity_Down_3": {
     "localized_name": "Inébranlable",
-    "description": "Les points MEN diminuent plus lentement <NumBlue_13>+20.0 %</>"
+    "description": "Les points MEN diminuent de +20.0 % plus lentement."
   },
   "PAL_Sanity_Up_1": {
     "localized_name": "Mentalement Instable",
-    "description": "Les points MEN diminuent rapidement <NumRed_13>+10.0 %</>"
+    "description": "Les points MEN diminuent de +10.0 % plus rapidement."
   },
   "PAL_Sanity_Up_2": {
     "localized_name": "Soif de Destruction",
-    "description": "Les points MEN diminuent rapidement <NumRed_13>+15.0 %</>"
+    "description": "Les points MEN diminuent de +15.0 % plus rapidement."
   },
   "PAL_SpiritualInst": {
     "localized_name": "fr_Text",
@@ -1385,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Guide de l'effort",
-    "description": "Consommation d'endurance du joueur -5 %"
+    "description": "Consommation d'endurance du joueur -5.0 %"
   },
   "Rare": {
     "localized_name": "Chanceux",
@@ -1403,17 +1447,21 @@
     "localized_name": "Marche Céleste",
     "description": "Nombre de sauts en monture +2"
   },
+  "SakurajimaBoss": {
+    "localized_name": "Lame de la Fleur Lunaire",
+    "description": "La nuit, vitesse de déplacement du joueur +15.0 % (Effet non cumulable) Lorsque vous combattez ensemble, les attaques au corps à corps du joueur ne consomment pas d'endurance et infligent toujours des coups critiques"
+  },
   "SalePrice_Down_1": {
     "localized_name": "Miteux",
-    "description": "Montant de vente - : -10.0 %"
+    "description": "Malus de prix auprès des marchands -10.0 %"
   },
   "SalePrice_Up_1": {
     "localized_name": "Noble",
-    "description": "Montant des ventes + : 5.0 %"
+    "description": "Bonus de prix auprès des marchands +5.0 %"
   },
   "SalePrice_Up_2": {
     "localized_name": "Belle Fourrure",
-    "description": "Montant des ventes + : 3.0 %"
+    "description": "Bonus de prix auprès des marchands +3.0 %"
   },
   "Salvation": {
     "localized_name": "Sauveur",
@@ -1421,15 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Partageur",
-    "description": "Objets obtenus +15.0 %"
+    "description": "Objets lâchés par ce Pal +15.0 %"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Généreux",
-    "description": "Objets obtenus +50.0 %"
+    "description": "Objets lâchés par ce Pal +50.0 %"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Grand Prince",
-    "description": "Objets obtenus +100.0 %"
+    "description": "Objets lâchés par ce Pal +100.0 %"
+  },
+  "SnowBoss": {
+    "localized_name": "Modification Génétique",
+    "description": "Les points MEN ne diminuent pas Dans la base, vitesse de recherche +30.0 % (Effet non cumulable) Dans la base, probabilité de mutation +2.0 % (Effet non cumulable)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Conviction",
+    "description": "Immunité aux vacillements Immunité aux projections Lors d'une attaque avec la compétence de partenaire, attaque et défense de Björn et de Bastigor +30.0 % pendant 15 s (Effet non cumulable)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Esprit Limpide",
+    "description": "Immunité à toutes les altérations d'état Vitesse de restauration automatique +500.0 % Plus les PV sont élevés, plus les dégâts infligés augmentent (max +50.0 %)"
   },
   "SphereModule_Curve": {
     "localized_name": "Courbe des sphères +1",
@@ -1461,34 +1521,34 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Infatigable",
-    "description": "Endurance maximale + 50.0 % (Pals montures uniquement)"
+    "description": "Endurance maximale +50.0 % (Pals montures uniquement)"
   },
   "Stamina_Up_2": {
     "localized_name": "Force de la Nature",
-    "description": "Endurance maximale + 25.0 % (Pals montures uniquement)"
+    "description": "Endurance maximale +25.0 % (Pals montures uniquement)"
   },
   "Stamina_Up_3": {
     "localized_name": "Vigueur Éternelle",
-    "description": "Endurance maximale + 75.0 % (Pals montures uniquement)"
+    "description": "Endurance maximale +75.0 % (Pals montures uniquement)"
   },
   "StonDrop_Boost_1": {
-    "localized_name": "Volume d'extraction augmenté niv. 1",
+    "localized_name": "Volume d'extraction augmenté Niv. 1",
     "description": "Quantité de pierre/minerai obtenue légèrement accrue"
   },
   "StonDrop_Boost_2": {
-    "localized_name": "Volume d'extraction augmenté niv. 2",
+    "localized_name": "Volume d'extraction augmenté Niv. 2",
     "description": "Quantité de pierre/minerai obtenue accrue"
   },
   "StonDrop_Boost_3": {
-    "localized_name": "Volume d'extraction augmenté niv. 3",
+    "localized_name": "Volume d'extraction augmenté Niv. 3",
     "description": "Quantité de pierre/minerai obtenue fortement accrue"
   },
   "StonDrop_Boost_4": {
-    "localized_name": "Volume d'extraction augmenté niv. 4",
+    "localized_name": "Volume d'extraction augmenté Niv. 4",
     "description": "Quantité de pierre/minerai obtenue considérablement accrue"
   },
   "StonDrop_Boost_5": {
-    "localized_name": "Volume d'extraction augmenté niv. 5",
+    "localized_name": "Volume d'extraction augmenté Niv. 5",
     "description": "Quantité de pierre/minerai obtenue de façon drastique"
   },
   "StonWoodDrop_Boost": {
@@ -1497,50 +1557,50 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Nage Fluide",
-    "description": "La vitesse de déplacement augmente de 30.0 % sur l'eau."
+    "description": "Vitesse de déplacement sur l'eau +30.0 %"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Coursier Marin",
-    "description": "La vitesse de déplacement augmente de 40.0 % sur l'eau."
+    "description": "Vitesse de déplacement sur l'eau +40.0 %"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Roi des Vagues",
-    "description": "La vitesse de déplacement augmente de 50.0 % sur l'eau."
+    "description": "Vitesse de déplacement sur l'eau +50.0 %"
   },
   "TemperatureResist_Cold1": {
-    "localized_name": "Antifroid Niv. 1",
+    "localized_name": "Résistance au froid Niv. 1",
     "description": "TemperatureResist_Cold +1.0"
   },
   "TemperatureResist_Cold2": {
-    "localized_name": "Antifroid Niv. 2",
+    "localized_name": "Résistance au froid Niv. 2",
     "description": "TemperatureResist_Cold +2.0"
   },
   "TemperatureResist_Cold3": {
-    "localized_name": "Antifroid Niv. 3",
+    "localized_name": "Résistance au froid Niv. 3",
     "description": "TemperatureResist_Cold +3.0"
   },
   "TemperatureResist_Heat1": {
-    "localized_name": "Antichaleur Niv. 1",
+    "localized_name": "Résistance à la chaleur Niv. 1",
     "description": "TemperatureResist_Heat +1.0"
   },
   "TemperatureResist_Heat1Cold1": {
-    "localized_name": "Antichaleur Niv. 1 / Antifroid Niv. 1",
+    "localized_name": "Résistance à la chaleur Niv. 1 / Résistance au froid Niv. 1",
     "description": "TemperatureResist_Cold +1.0 TemperatureResist_Heat +1.0"
   },
   "TemperatureResist_Heat2": {
-    "localized_name": "Antichaleur Niv. 2",
+    "localized_name": "Résistance à la chaleur Niv. 2",
     "description": "TemperatureResist_Heat +2.0"
   },
   "TemperatureResist_Heat2Cold2": {
-    "localized_name": "Antichaleur Niv. 2 / Antifroid Niv. 2",
+    "localized_name": "Résistance à la chaleur Niv. 2 / Résistance au froid Niv. 2",
     "description": "TemperatureResist_Cold +2.0 TemperatureResist_Heat +2.0"
   },
   "TemperatureResist_Heat3": {
-    "localized_name": "Antichaleur Niv. 3",
+    "localized_name": "Résistance à la chaleur Niv. 3",
     "description": "TemperatureResist_Heat +3.0"
   },
   "TemperatureResist_Heat3Cold3": {
-    "localized_name": "Antichaleur Niv. 3 / Antifroid Niv. 3",
+    "localized_name": "Résistance à la chaleur Niv. 3 / Résistance au froid Niv. 3",
     "description": "TemperatureResist_Cold +3.0 TemperatureResist_Heat +3.0"
   },
   "Test_PalEgg_HatchingSpeed_Up": {
@@ -1569,30 +1629,34 @@
   },
   "Vampire": {
     "localized_name": "Vampire",
-    "description": "Absorbe une partie des dégâts infligés pour restaurer ses PV. Ne dort pas et continue à travailler la nuit."
+    "description": "Absorbe 5.0 % des dégâts infligés pour restaurer ses PV. Ne dort pas et continue à travailler la nuit."
+  },
+  "VikingBoss": {
+    "localized_name": "Indomptable",
+    "description": "Immunité aux vacillements Immunité aux projections Survit à un coup fatal avec 1 PV et devient invincible pendant 10 s, avec attaque +100.0 % Une fois l'effet terminé, tombe K.O."
   },
   "Witch": {
     "localized_name": "Sorcière",
     "description": "Les dégâts de type Ténèbres augmentent de 30.0 % Les dégâts de type Glace augmentent de 30.0 %."
   },
   "WoodDrop_Boost_1": {
-    "localized_name": "Volume d'abattage augmenté niv. 1",
+    "localized_name": "Volume d'abattage augmenté Niv. 1",
     "description": "Quantité de bois obtenue légèrement accrue"
   },
   "WoodDrop_Boost_2": {
-    "localized_name": "Volume d'abattage augmenté niv. 2",
+    "localized_name": "Volume d'abattage augmenté Niv. 2",
     "description": "Quantité de bois obtenue accrue"
   },
   "WoodDrop_Boost_3": {
-    "localized_name": "Volume d'abattage augmenté niv. 3",
+    "localized_name": "Volume d'abattage augmenté Niv. 3",
     "description": "Quantité de bois obtenue fortement accrue"
   },
   "WoodDrop_Boost_4": {
-    "localized_name": "Volume d'abattage augmenté niv. 4",
+    "localized_name": "Volume d'abattage augmenté Niv. 4",
     "description": "Quantité de bois obtenue considérablement accrue"
   },
   "WoodDrop_Boost_5": {
-    "localized_name": "Volume d'abattage augmenté niv. 5",
+    "localized_name": "Volume d'abattage augmenté Niv. 5",
     "description": "Quantité de bois obtenue de façon drastique"
   },
   "WorkSpeed_ACC_up1": {
@@ -1612,40 +1676,44 @@
     "description": "Vitesse de travail +25.0%"
   },
   "WorkSuitabilityAddRank_MonsterFarm_1": {
-    "localized_name": "Apprenti Éleveur",
+    "localized_name": "Apprenti Fermier",
     "description": "Exploitation : Capacité de travail +1"
   },
   "WorkSuitabilityAddRank_MonsterFarm_2": {
-    "localized_name": "Maître Éleveur",
+    "localized_name": "Maître Fermier",
     "description": "Exploitation : Capacité de travail +2"
+  },
+  "WorldTreeDragon": {
+    "localized_name": "Homéostasie",
+    "description": "Restauration automatique des PV des Pals +1000.0 % En selle, le joueur ne subit aucun dégât des attaques ennemies (sauf effets de mort instantanée) Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_ATK": {
     "localized_name": "Lame du Jugement",
-    "description": "Attaque <NumBlue_13>+</>50.0 % Défense -30.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Attaque +50.0 % Défense -30.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Dieu de la Destruction",
-    "description": "Attaque <NumBlue_13>+</>40.0 % Défense <NumBlue_13>+</>20.0 % PV max -50.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Attaque +40.0 % Défense +20.0 % PV max -50.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Main du Démon",
-    "description": "Vitesse de travail <NumBlue_13>+</>90.0<NumBlue_13> %</> Chute des points MEN accélérée +15 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Vitesse de travail +90.0 % Chute des points MEN accélérée +15.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_DEF": {
     "localized_name": "Rempart Sacré",
-    "description": "Défense <NumBlue_13>+</>50.0 % Attaque -30.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Défense +50.0 % Attaque -30.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_FullStomach": {
     "localized_name": "Berceau Divin",
-    "description": "Chute du degré de satiété ralentie +50 % PV -20.0<NumRed_13> %</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Chute du degré de satiété ralentie +50.0 % PV max -20.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Traverse-Mondes",
-    "description": "Vitesse de déplacement augmentée <NumBlue_13>+</>50.0<NumBlue_13> %</> Chute du degré de satiété accélérée +15 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Vitesse de déplacement augmentée +50.0 % Chute du degré de satiété accélérée +15.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_Sanity": {
     "localized_name": "Sage Immortel",
-    "description": "Chute des points MEN ralentie +50 % Vitesse de travail -20.0<NumRed_13> %</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Chute des points MEN ralentie +50.0 % Vitesse de travail -20.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "YakushimaDagameBoost_Magic_Equip": {
     "localized_name": "Pouvoir Saint (Magie)",

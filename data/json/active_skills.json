@@ -111,7 +111,7 @@
     "element": "Water",
     "type": "Shot",
     "power": 80,
-    "min_range": 1000,
+    "min_range": 400,
     "max_range": 3500,
     "cool_time": 4.0,
     "effects": [
@@ -186,6 +186,21 @@
     "element": "Water",
     "type": "Shot",
     "power": 200,
+    "min_range": 0,
+    "max_range": 5000,
+    "cool_time": 12.0,
+    "effects": [
+      {
+        "type": "Wetness",
+        "value": 100,
+        "value_ex": 0.0
+      }
+    ]
+  },
+  "EPalWazaID::CreepingBubble_Ultra": {
+    "element": "Water",
+    "type": "Melee",
+    "power": 240,
     "min_range": 0,
     "max_range": 5000,
     "cool_time": 12.0,
@@ -456,7 +471,7 @@
     "element": "Fire",
     "type": "Shot",
     "power": 600,
-    "min_range": 500,
+    "min_range": 200,
     "max_range": 5000,
     "cool_time": 30.0,
     "effects": [
@@ -918,7 +933,7 @@
     "element": "Normal",
     "type": "Shot",
     "power": 120,
-    "min_range": 1000,
+    "min_range": 200,
     "max_range": 5000,
     "cool_time": 8.0,
     "effects": []
@@ -1236,7 +1251,7 @@
     "element": "Dark",
     "type": "Shot",
     "power": 300,
-    "min_range": 1000,
+    "min_range": 300,
     "max_range": 5000,
     "cool_time": 16.0,
     "effects": [
@@ -2329,6 +2344,15 @@
     "cool_time": 30.0,
     "effects": []
   },
+  "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
+    "element": "Leaf",
+    "type": "Melee",
+    "power": 100,
+    "min_range": 100,
+    "max_range": 250,
+    "cool_time": 5.0,
+    "effects": []
+  },
   "EPalWazaID::Unique_Garm_Bite": {
     "element": "Normal",
     "type": "Melee",
@@ -2881,10 +2905,40 @@
       }
     ]
   },
+  "EPalWazaID::Unique_KingWhale_AquaBlade_Ultra": {
+    "element": "Water",
+    "type": "Shot",
+    "power": 360,
+    "min_range": 0,
+    "max_range": 6000,
+    "cool_time": 16.0,
+    "effects": [
+      {
+        "type": "Wetness",
+        "value": 100,
+        "value_ex": 0.0
+      }
+    ]
+  },
   "EPalWazaID::Unique_KingWhale_AquaTornado": {
     "element": "Water",
     "type": "Shot",
     "power": 800,
+    "min_range": 0,
+    "max_range": 6000,
+    "cool_time": 40.0,
+    "effects": [
+      {
+        "type": "Wetness",
+        "value": 100,
+        "value_ex": 0.0
+      }
+    ]
+  },
+  "EPalWazaID::Unique_KingWhale_AquaTornado_Ultra": {
+    "element": "Water",
+    "type": "Shot",
+    "power": 960,
     "min_range": 0,
     "max_range": 6000,
     "cool_time": 40.0,
@@ -2911,10 +2965,40 @@
       }
     ]
   },
+  "EPalWazaID::Unique_KingWhale_Breaching_Ultra": {
+    "element": "Water",
+    "type": "Melee",
+    "power": 840,
+    "min_range": 0,
+    "max_range": 6000,
+    "cool_time": 30.0,
+    "effects": [
+      {
+        "type": "Wetness",
+        "value": 100,
+        "value_ex": 0.0
+      }
+    ]
+  },
   "EPalWazaID::Unique_KingWhale_HomingBubble": {
     "element": "Water",
     "type": "Shot",
     "power": 200,
+    "min_range": 0,
+    "max_range": 6000,
+    "cool_time": 12.0,
+    "effects": [
+      {
+        "type": "Wetness",
+        "value": 100,
+        "value_ex": 0.0
+      }
+    ]
+  },
+  "EPalWazaID::Unique_KingWhale_HomingBubble_Ultra": {
+    "element": "Water",
+    "type": "Shot",
+    "power": 240,
     "min_range": 0,
     "max_range": 6000,
     "cool_time": 12.0,
@@ -2941,10 +3025,40 @@
       }
     ]
   },
+  "EPalWazaID::Unique_KingWhale_Maelstrom_Ultra": {
+    "element": "Water",
+    "type": "Shot",
+    "power": 600,
+    "min_range": 0,
+    "max_range": 6000,
+    "cool_time": 24.0,
+    "effects": [
+      {
+        "type": "Wetness",
+        "value": 100,
+        "value_ex": 0.0
+      }
+    ]
+  },
   "EPalWazaID::Unique_KingWhale_WaveTackle": {
     "element": "Water",
     "type": "Melee",
     "power": 400,
+    "min_range": 0,
+    "max_range": 5000,
+    "cool_time": 20.0,
+    "effects": [
+      {
+        "type": "Wetness",
+        "value": 100,
+        "value_ex": 0.0
+      }
+    ]
+  },
+  "EPalWazaID::Unique_KingWhale_WaveTackle_Ultra": {
+    "element": "Water",
+    "type": "Melee",
+    "power": 480,
     "min_range": 0,
     "max_range": 5000,
     "cool_time": 20.0,
@@ -3502,6 +3616,15 @@
       }
     ]
   },
+  "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo": {
+    "element": "Dark",
+    "type": "Melee",
+    "power": 100,
+    "min_range": 100,
+    "max_range": 250,
+    "cool_time": 5.0,
+    "effects": []
+  },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
     "element": "Earth",
     "type": "Melee",
@@ -3666,6 +3789,15 @@
         "value_ex": 0.0
       }
     ]
+  },
+  "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo": {
+    "element": "Water",
+    "type": "Melee",
+    "power": 100,
+    "min_range": 100,
+    "max_range": 250,
+    "cool_time": 5.0,
+    "effects": []
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
     "element": "Water",
@@ -3907,6 +4039,15 @@
       }
     ]
   },
+  "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo": {
+    "element": "Ice",
+    "type": "Melee",
+    "power": 100,
+    "min_range": 100,
+    "max_range": 250,
+    "cool_time": 5.0,
+    "effects": []
+  },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
     "element": "Ice",
     "type": "Shot",
@@ -4123,6 +4264,51 @@
     "cool_time": 20.0,
     "effects": []
   },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
+    "element": "None",
+    "type": "Shot",
+    "power": 750,
+    "min_range": 0,
+    "max_range": 9999,
+    "cool_time": 20.0,
+    "effects": []
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
+    "element": "None",
+    "type": "Shot",
+    "power": 600,
+    "min_range": 0,
+    "max_range": 9999,
+    "cool_time": 10.0,
+    "effects": []
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
+    "element": "None",
+    "type": "Shot",
+    "power": 700,
+    "min_range": 0,
+    "max_range": 5000,
+    "cool_time": 20.0,
+    "effects": []
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
+    "element": "None",
+    "type": "Shot",
+    "power": 500,
+    "min_range": 0,
+    "max_range": 9999,
+    "cool_time": 5.0,
+    "effects": []
+  },
+  "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
+    "element": "None",
+    "type": "Shot",
+    "power": 400,
+    "min_range": 0,
+    "max_range": 5000,
+    "cool_time": 5.0,
+    "effects": []
+  },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
     "element": "Dark",
     "type": "Melee",
@@ -4310,7 +4496,7 @@
     "element": "Water",
     "type": "Shot",
     "power": 200,
-    "min_range": 1000,
+    "min_range": 200,
     "max_range": 5000,
     "cool_time": 12.0,
     "effects": [

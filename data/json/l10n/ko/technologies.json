@@ -17,7 +17,7 @@
   },
   "Accessory_ExplosionResist": {
     "localized_name": "방폭 속옷",
-    "description": "특수 섬유로 제작된 가볍고도 튼튼한 속옷. 폭발 피해를 무효화한다."
+    "description": "|방폭 섬유|(으)로 만든 속옷. 주변의 폭발 충격을 상쇄하는 기능이 있어 함께 싸우는 팰과 착용자가 받는 폭발 피해를 무효화한다."
   },
   "Accessory_JumpCount_Increase1": {
     "localized_name": "더블 점프 부츠",
@@ -36,8 +36,8 @@
     "description": "평화주의자의 반지. 장착할 시 공격 대상의 HP를 1 미만으로 깎을 수 없게 된다."
   },
   "Accessory_TalentChecker": {
-    "localized_name": "재능 안경",
-    "description": "팰의 잠재된 재능을 확인할 수 있는 안경. 100점 만점을 기준으로 HP, 공격, 방어 재능치가 표시된다."
+    "localized_name": "포텐셜 안경",
+    "description": "팰의 잠재된 포텐셜을 확인할 수 있는 안경. 100점 만점을 기준으로 HP, 공격, 방어 포텐셜 수치가 표시된다."
   },
   "AdditionalInventory_001": {
     "localized_name": "소형 확장 파우치",
@@ -85,11 +85,11 @@
   },
   "AncientElectricGenerator": {
     "localized_name": "고대 문명 발전기",
-    "description": "소실된 고대 기술을 복원해 만든 초고효율 발전기. 막대한 전력을 생산할 수 있으나 가동 중에 과열을 일으킬 위험성이 있다. 운용하려면 높은 등급의 발전 적성을 가진 팰과 관개 적성을 가진 팰이 필요하다."
+    "description": "소실된 고대 기술을 복원해 만든 초고효율 발전기. 막대한 전력을 생산할 수 있으나 가동 중에 과열을 일으킬 위험성이 있다. 운용하려면 높은 등급의 발전 적성을 가진 팰과 물 주기 적성을 가진 팰이 필요하다."
   },
   "AncientFarmBlock": {
     "localized_name": "고대 문명 재배기",
-    "description": "세계수의 힘을 이용해 팰파고스섬 내 여러 식물을 재배하는 고대 문명 재배기. 열매 농원보다 적은 면적을 차지하며 실내 재배도 가능하지만, 재배 방법은 기존 시설과 다르지 않다. 가동하려면 높은 등급의 파종 및 관개 적성을 가진 팰을 배치해야 한다."
+    "description": "세계수의 힘을 이용해 팰파고스섬 내 여러 식물을 재배하는 고대 문명 재배기. 열매 농원보다 적은 면적을 차지하며 실내 재배도 가능하지만, 재배 방법은 기존 시설과 다르지 않다. 가동하려면 높은 등급의 씨뿌리기 및 물 주기 적성을 가진 팰을 배치해야 한다."
   },
   "AncientHelmet": {
     "localized_name": "고대 투구",
@@ -97,7 +97,7 @@
   },
   "AncientMultiProduct": {
     "localized_name": "고대 문명 물질 생성기",
-    "description": "세계수의 힘을 이용해 여러 목재와 광석을 생성하는 고대 문명 생성기. 원하는 자원을 선택해 획득할 수 있으나, 채굴 효율 자체는 기존 시설과 다르지 않다. 복잡한 구조로 구성되어 있어 단 한 마리의 팰만 배치할 수 있다."
+    "description": "세계수의 힘을 이용해 여러 목재와 광석을 생성하는 고대 문명 생성기. 복잡한 구조로 구성되어 있어 단 한 마리의 팰만 배치할 수 있다."
   },
   "AncientRelicRecycler": {
     "localized_name": "고대 문명 유물 변환기",
@@ -117,7 +117,7 @@
   },
   "Ancient_MedicalPalBed": {
     "localized_name": "고대 문명 팰 침대",
-    "description": "생명을 치유하는 고대 포드에 부드러운 천을 깐 최고급 팰 침대. 여러 팰 침대 중에서도 특히 높은 SAN 수치 회복량을 자랑하여, 팰의 피로를 아주 빠르게 풀어 준다. 대형 팰 침대와 같은 사이즈이므로 대형 팰도 쾌적히 쉴 수 있다."
+    "description": "생명을 치유하는 고대 포드에 부드러운 천을 깐 최고급 팰 침대. 모든 팰 침대 중에서도 최고 수준의 회복량을 자랑하며, SAN 수치도 회복시킨다. 대형 팰 침대와 같은 사이즈이므로 대형 팰도 쾌적히 쉴 수 있다."
   },
   "Ancient_Spa": {
     "localized_name": "고대 문명 온천",
@@ -349,7 +349,7 @@
   },
   "Battle_RangeWeapon_Bow3": {
     "localized_name": "삼연궁",
-    "description": "3발의 화살을 동시에 발사하는 개량형 활. 신비한 힘 덕분에 1번 쏠 때 1발의 화살만 소비된다."
+    "description": "3발의 화살을 동시에 발사하는 개량형 활. 신비한 힘 덕분에 한 번 쏠 때 1발의 화살만 소비된다."
   },
   "Battle_RangeWeapon_BowGun": {
     "localized_name": "쇠뇌",
@@ -373,7 +373,7 @@
   },
   "Battle_RangeWeapon_GuidedMissileLauncher": {
     "localized_name": "미사일 발사기",
-    "description": "적을 자동으로 포착해 추적하는 마사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다. |무기라인 공장 Ⅱ|에서 제작할 수 있다."
+    "description": "적을 자동으로 포착해 추적하는 미사일을 발사한다. 미사일은 적중 시 폭발하여 광범위한 피해를 준다. |무기라인 공장 Ⅱ|에서 제작할 수 있다."
   },
   "Battle_RangeWeapon_HandGun": {
     "localized_name": "핸드건",
@@ -451,6 +451,10 @@
     "localized_name": "극저온 냉각 매체",
     "description": "팰에서 유래한 특수 성분을 이용해 만든 고효율 냉각 매체. 고출력 기기의 온도 제어를 가능케 한다. |작업라인 공장|에서 제작할 수 있다."
   },
+  "BlackCentaurStatue": {
+    "localized_name": "켄타나이트 상",
+    "description": "장식용 켄타나이트 상."
+  },
   "BlastFurnace4": {
     "localized_name": "거대한 화로",
     "description": "헥소라이트을(를) 제련할 수 있다. 거대화를 거쳐 여러 팰이 힘을 합쳐 제련할 수 있게 되었다. 화염 팰이 불을 붙여줘야 한다."
@@ -469,19 +473,19 @@
   },
   "Cake02": {
     "localized_name": "버섯 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 태어나는 팰의 재능치를 조금 증가시킨다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 태어나는 팰의 포텐셜이 조금 오르기 쉬워진다."
   },
   "Cake03": {
     "localized_name": "야채 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 한번에 알을 2개 낳을 수 있게 된다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 한번에 알을 2개 낳을 수 있게 된다."
   },
   "Cake04": {
     "localized_name": "호화 야채 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 돌연변이가 발생할 확률이 증가하며, 재능도 증가시킨다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 돌연변이가 발생할 확률이 증가하며, 포텐셜도 오르기 쉬워진다."
   },
   "Cake05": {
     "localized_name": "스페셜 케이크",
-    "description": "배합 목장에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 부모로부터 패시브 스킬을 더 많이 이어받을 확률을 증가시킨다."
+    "description": "|배합 목장|에 있는 상자에 넣어두면 이 요리를 먹고 활력이 솟은 팰이 알을 낳는다. 부모로부터 패시브 스킬을 더 많이 이어받을 확률을 증가시킨다."
   },
   "CarbonFiber": {
     "localized_name": "카본 섬유",
@@ -497,7 +501,7 @@
   },
   "Cement": {
     "localized_name": "시멘트",
-    "description": "건축물의 소재가 되는 시멘트. 상급 작업대에서 만들 수 있다."
+    "description": "건축물의 소재가 되는 시멘트. |상급 작업대|에서 만들 수 있다."
   },
   "ChargeLaserRifle": {
     "localized_name": "충전식 소총",
@@ -517,7 +521,7 @@
   },
   "CompositeDesk": {
     "localized_name": "제도대",
-    "description": "시설여러 설계도를 조합해 더욱 높은 단계의 설계도를 제도할 수 있는 시설."
+    "description": "여러 설계도를 조합해 더욱 높은 단계의 설계도를 제도하는 시설을 건축할 수 있게 된다. 또한 장식용 설계도를 건축할 수 있게 된다."
   },
   "Computer": {
     "localized_name": "컴퓨터",
@@ -541,7 +545,7 @@
   },
   "Crusher": {
     "localized_name": "파쇄기",
-    "description": "돌 혹은 목재을(를) 분쇄하여 다른 소재로 변환할 수 있는 시설. 물레방아를 돌리는 |관개| 적성의 팰이 필요하다."
+    "description": "돌 혹은 목재을(를) 분쇄하여 다른 소재로 변환할 수 있는 시설. 물레방아를 돌리는 |물 주기| 적성의 팰이 필요하다."
   },
   "CrystalPit": {
     "localized_name": "헥소 석영 채굴장",
@@ -560,7 +564,7 @@
     "description": "데칼 총 세트. 착탄 지점에 팰의 스티커를 붙일 수 있는 신비한 총과 그 탄약을 만들 수 있게 된다."
   },
   "DefenseWait": {
-    "localized_name": "토양",
+    "localized_name": "모래주머니",
     "description": "이곳에 배치한 팰은 외적에 대비하는 감시자 역할을 맡는다."
   },
   "DefenseWall": {
@@ -576,7 +580,7 @@
     "description": "외적의 침입을 막는 용도의 거대한 방벽. 나무로 만들어서 약하다."
   },
   "DimensionPalStorage": {
-    "localized_name": "팰 복원 스토리지",
+    "localized_name": "팰 차원 스토리지",
     "description": "포획한 팰을 대량으로 보관하는 시설. 길드 멤버라면 누구든 팰을 넣거나 꺼낼 수 있다. 개인 설정을 통해 개인용 팰 보관고로 사용하는 것도 가능하다."
   },
   "DismantlingConveyor": {
@@ -589,7 +593,11 @@
   },
   "DroneLauncher": {
     "localized_name": "드론 발사기",
-    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 8기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
+    "description": "자율 공격을 수행하는 드론을 사출하는 발사기. 최대 9기까지 전개할 수 있으며, 지속적인 제압 능력을 발휘한다."
+  },
+  "EagleStatueReplica": {
+    "localized_name": "모형 참수리 상",
+    "description": "장식용 모형 참수리 상. 빠른 이동은 사용할 수 없다."
   },
   "ElecBaton": {
     "localized_name": "기절 배턴",
@@ -639,6 +647,10 @@
     "localized_name": "팰 원정소",
     "description": "팰을 던전 등의 장소로 원정을 보낼 수 있는 시설. 파견된 팰은 각지에서 아이템 수집과 전투를 수행한 후 거점으로 자원을 가지고 돌아온다."
   },
+  "ExpeditionAncient": {
+    "localized_name": "전송형 팰 원정소",
+    "description": "팰을 던전 등의 장소로 원정을 보낼 수 있는 시설. 고대 문명의 워프 장치를 활용하여 소형화에 성공했으며, 보상 획득량도 증가했다."
+  },
   "Factory_Hard_04": {
     "localized_name": "고도 문명 작업 공장",
     "description": "아이템 및 방어구를 제작하는 데 필요한 공장. 고성능 기계를 도입하여 고속 제작이 가능해졌다. 수작업이 가능한 팰이 필요하다."
@@ -657,11 +669,11 @@
   },
   "FishingBait_2": {
     "localized_name": "질 좋은 낚시 미끼",
-    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 팰이 미끼를 물 확률이 늘어났다."
+    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 팰이 미끼를 물 확률이 늘어났으며 낚시로 얻는 아이템 획득량이 아주 조금 늘어났다."
   },
   "FishingBait_3": {
     "localized_name": "호화로운 낚시 미끼",
-    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 미니게임 바의 크기가 조금 커졌다."
+    "description": "팰의 주의를 끄는 낚시 미끼. 개량을 거쳐 미니게임 바의 크기가 조금 커졌으며 낚시로 얻는 아이템 획득량이 아주 조금 늘어났다."
   },
   "FishingBait_3_A": {
     "localized_name": "매혹적인 낚시 미끼",
@@ -693,7 +705,7 @@
   },
   "FlourMill": {
     "localized_name": "제분기",
-    "description": "밀을(를) 빻아 밀가루을(를) 생산할 수 있는 시설. 물레방아를 돌리는 |관개| 적성의 팰이 필요하다."
+    "description": "밀을(를) 빻아 밀가루을(를) 생산할 수 있는 시설. 물레방아를 돌리는 |물 주기| 적성의 팰이 필요하다."
   },
   "FlowerBed": {
     "localized_name": "화단",
@@ -701,7 +713,7 @@
   },
   "Fountain": {
     "localized_name": "분수",
-    "description": "거점에 배치하면 관개 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
+    "description": "거점에 배치하면 물 주기 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
   },
   "FragGrenade": {
     "localized_name": "파편 수류탄",
@@ -875,6 +887,18 @@
     "localized_name": "일본식 가구 세트",
     "description": "일본식 장식용 가구 세트. 일본식 거점을 만들 수 있다."
   },
+  "FurnitureSet_PalEgg": {
+    "localized_name": "모형 알 세트",
+    "description": "팰의 알을 본뜬 모형 세트."
+  },
+  "FurnitureSet_Terraria": {
+    "localized_name": "테라리아 장식 세트",
+    "description": "[테라리아 컬래버] 장식용 가구 세트. 모형 식물, 그림, 상을 건축할 수 있게 된다."
+  },
+  "FurnitureSet_WorldTreeLighting": {
+    "localized_name": "폐허 도시 조명 세트",
+    "description": "폐허 도시 조명 세트. 불을 켜려면 전기가 필요하다."
+  },
   "FurnitureTree_Bamboo": {
     "localized_name": "모형 대나무 세트",
     "description": "장식용 모형 대나무 세트. 나무를 배치해 대나무숲 느낌이 나는 거점을 만들 수 있다. 이 건축물은 공격해도 소재를 얻을 수 없다."
@@ -922,6 +946,10 @@
   "GlobalPalStorage": {
     "localized_name": "글로벌 팰 상자",
     "description": "팰 유전자 데이터를 저장하거나 저장한 유전자 데이터를 통해 팰을 복원할 수 있는 시설. 저장된 유전자 데이터를 다른 월드에 인계하는 것도 가능하다."
+  },
+  "GoldBars": {
+    "localized_name": "가짜 금괴",
+    "description": "장식용 금괴. 가짜이므로 금전적 가치는 없다."
   },
   "GrapplingGun": {
     "localized_name": "갈고리 총",
@@ -991,6 +1019,10 @@
     "localized_name": "빙천마 상",
     "description": "장식용 빙천마 상."
   },
+  "IceHorse_DarkStatue": {
+    "localized_name": "흑천마 상",
+    "description": "장식용 흑천마 상."
+  },
   "Infra_ElectricGenerator_Grade_01": {
     "localized_name": "발전기",
     "description": "거점의 번개 속성 팰이 전기를 축적하도록 하여 전기 시설을 사용할 수 있게 된다."
@@ -1013,7 +1045,7 @@
   },
   "Infra_MachineParts": {
     "localized_name": "못",
-    "description": "다양한 시설 건설에 필요한 부품. 원시적인 작업대에서 만들 수 있다."
+    "description": "다양한 시설 건설에 필요한 부품. |원시적인 작업대|에서 만들 수 있다."
   },
   "Infra_PalBed_Grade_01": {
     "localized_name": "짚 팰 침대",
@@ -1050,6 +1082,10 @@
   "Katana": {
     "localized_name": "카타나",
     "description": "근접 전투용 카타나. 예리한 날로 적을 일도양단한다."
+  },
+  "KingWhaleStatue": {
+    "localized_name": "그랜웰 상",
+    "description": "장식용 그랜웰 상."
   },
   "Lab": {
     "localized_name": "팰 작업 연구소",
@@ -1096,8 +1132,8 @@
     "description": "|로켓 발사기| 등에 사용하는 탄. |무기라인 공장 Ⅱ|에서 제작할 수 있다."
   },
   "Launcher_Meteor": {
-    "localized_name": "메테오 발사기",
-    "description": "운석을 가공하여 만든 아주 유별난 무기. 착탄 시 운석과도 같은 폭발을 일으킨다. |무기라인 공장|에서 제작할 수 있다."
+    "localized_name": "메테오 발사기 세트",
+    "description": "메테오 발사기, 운석탄 아이템이 포함된 세트. 착탄 시 운석과도 같은 폭발을 일으킨다. |무기라인 공장|에서 제작할 수 있다."
   },
   "MakeshiftAssaultRifle": {
     "localized_name": "낡은 돌격 소총",
@@ -1118,6 +1154,10 @@
   "ManganeseIngot": {
     "localized_name": "코랄리움 주괴",
     "description": "심해에 잠든 코랄리움 광석(으)로 구성된 합금. 에너지에 대한 강도가 높아 무기 등의 재료로 활용할 수 있다. |거대한 화로|에서 제련할 수 있다."
+  },
+  "ManganesePit_2": {
+    "localized_name": "코랄리움 채굴장",
+    "description": "코랄리움 광석을(를) 생산하는 시설. 코랄리움 광석을(를) 파내는 작업은 고되므로 체력이 필요하다. 채굴에 자신 있는 팰에게 맡기자."
   },
   "ManualElectricGenerator": {
     "localized_name": "인력 발전기",
@@ -1253,19 +1293,19 @@
   },
   "PalSphere_Ancient_1": {
     "localized_name": "솔 스피어",
-    "description": "던져서 팰을 포획하는 도구. 고대 문명에서 팰과의 공존을 확실한 것이라 여기게 만든 높은 등급의 스피어."
+    "description": "던져서 팰을 포획하는 도구. 고대 문명에서 확실히 팰과의 공존이 있었음을 여기게 만든 높은 등급의 스피어. |고대 문명 작업대|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "PalSphere_Ancient_2": {
     "localized_name": "고대 스피어",
-    "description": "던져서 팰을 포획하는 도구. 세계수의 힘을 흡수해, 고대 문명의 도달점으로써 탄생한 궁극의 스피어."
+    "description": "던져서 팰을 포획하는 도구. 세계수의 힘을 흡수해, 고대 문명의 도달점으로써 탄생한 궁극의 스피어. |고대 문명 작업대|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "PalSphere_Exotic": {
     "localized_name": "인피니티 스피어",
-    "description": "던져서 팰을 포획하는 도구. 경이로운 성능을 자랑하며, 틀에서 벗어난 팰이라도 잡을 수 있다."
+    "description": "던져서 팰을 포획하는 도구. 경이로운 성능을 자랑하며, 틀에서 벗어난 팰도 잡을 수 있다. |고도 문명 스피어 공장|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Plastic": {
     "localized_name": "플라스틸",
-    "description": "원유와(과) 금속을 가공해서 만드는 특수 소재. 전기 화로에서 만들 수 있다."
+    "description": "원유와(과) 금속을 가공해서 만드는 특수 소재. |전기 화로|에서 만들 수 있다."
   },
   "PoliceFlagSet": {
     "localized_name": "자경단 깃발 세트",
@@ -1274,6 +1314,10 @@
   "Polymer": {
     "localized_name": "폴리머",
     "description": "기름을 가공해 만든 폴리머. 총기류 등을 생산할 때 필요하다. |작업라인 공장|에서 제작할 수 있다."
+  },
+  "PoseidonOrcaStatue": {
+    "localized_name": "넵티오스 상",
+    "description": "장식용 넵티오스 상."
   },
   "Potion_Extreme": {
     "localized_name": "지고의 회복약",
@@ -1337,7 +1381,7 @@
   },
   "Product_Farm_Carrot": {
     "localized_name": "당근 농원",
-    "description": "당근을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "당근을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "Product_Farm_Lettuce": {
     "localized_name": "양상추 농원",
@@ -1345,11 +1389,11 @@
   },
   "Product_Farm_Onion": {
     "localized_name": "양파 농원",
-    "description": "양파을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "양파을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "Product_Farm_Potato": {
     "localized_name": "감자 농원",
-    "description": "감자을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 파종 및 관개, 수확 작업에 여러 마리의 팰이 필요하다."
+    "description": "감자을(를) 기를 수 있는 농원. 수확까지 시간이 좀 걸리지만 요리의 폭이 넓어진다. 씨뿌리기 및 물 주기, 수확 작업에 여러 마리의 팰이 필요하다."
   },
   "Product_Farm_tomato": {
     "localized_name": "토마토 농원",
@@ -1479,6 +1523,10 @@
     "localized_name": "미래식 건축 세트",
     "description": "미래식 건축물로 거점을 제작할 때 쓰는 세트. 토대, 벽, 지붕, 계단 등 집을 지을 때 필요한 것들을 만들 수 있다."
   },
+  "SaintCentaurStatue": {
+    "localized_name": "팔라디우스 상",
+    "description": "장식용 팔라디우스 상."
+  },
   "Salvage_TreasureBoxKey02": {
     "localized_name": "강력 낚시 마그넷",
     "description": "더욱 높은 단계의 인양에 필요한 강력 마그넷. 강화된 자력으로 바다 밑에 남겨진 자원과 물자를 인양할 수 있다."
@@ -1529,7 +1577,7 @@
   },
   "Silo": {
     "localized_name": "사일로",
-    "description": "거점에 배치하면 파종 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
+    "description": "거점에 배치하면 씨뿌리기 작업 속도가 상승한다. 2개 이상 배치해도 효과는 없다."
   },
   "SkillUnlock_Alpaca": {
     "localized_name": "멜파카의 안장",
@@ -2061,7 +2109,7 @@
   },
   "SkyIslandFlagSet": {
     "localized_name": "창천의 맹약 깃발 세트",
-    "description": "창천의 맹약 깃발, 창천의 맹약 휘장 아이템이 포함된 세트.창천의 맹약 깃발창천의 맹약을 압도했음을 나타내는 증표이다."
+    "description": "창천의 맹약 깃발, 창천의 맹약 휘장 아이템이 포함된 세트. 창천의 맹약을 압도했음을 나타내는 증표이다."
   },
   "SkyIslandOrePit": {
     "localized_name": "솔라이트 채굴장",
@@ -2137,31 +2185,31 @@
   },
   "Special_PalSphere_Grade_01": {
     "localized_name": "팰 스피어",
-    "description": "던져서 팰을 포획하는 도구. 양산형이라 레벨이 낮은 팰에게만 유효하다."
+    "description": "던져서 팰을 포획할 수 있는 도구를 제작할 수 있다. 양산형이므로 레벨이 낮은 팰에게만 유효하다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Special_PalSphere_Grade_02": {
     "localized_name": "메가 스피어",
-    "description": "던져서 팰을 포획하는 도구. 성능이 향상돼 포획 가능한 팰의 범위가 넓어졌다. |스피어 제작대|에서 제작할 수 있다."
+    "description": "던져서 팰을 포획하는 도구. 성능이 향상돼 포획 가능한 팰의 범위가 넓어졌다. |스피어 제작대|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Special_PalSphere_Grade_03": {
     "localized_name": "기가 스피어",
-    "description": "던져서 팰을 포획하는 도구. 어느 정도 강력한 팰도 잡을 수 있다. |스피어 제작대|에서 제작할 수 있다."
+    "description": "던져서 팰을 포획하는 도구. 어느 정도 강력한 팰도 잡을 수 있다. |스피어 제작대|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Special_PalSphere_Grade_04": {
     "localized_name": "테라 스피어",
-    "description": "던져서 팰을 포획하는 도구. 꽤 강력한 팰도 잡을 수 있다. |스피어라인 공장|에서 제작할 수 있다."
+    "description": "던져서 팰을 포획하는 도구. 꽤 강력한 팰도 잡을 수 있다. |스피어라인 공장|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Special_PalSphere_Grade_05": {
     "localized_name": "울트라 스피어",
-    "description": "던져서 팰을 포획하는 도구. 상당한 성능 덕에 도망칠 수 있는 팰이 별로 없다. |스피어라인 공장 Ⅱ|에서 제작할 수 있다."
+    "description": "던져서 팰을 포획하는 도구. 성능이 크게 향상된 덕에, 여기서 벗어날 수 있는 팰은 그리 많지 않다. |스피어라인 공장 Ⅱ|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Special_PalSphere_Grade_06": {
     "localized_name": "전설 스피어",
-    "description": "던져서 팰을 포획하는 도구. 포획 성능이 크게 향상되어, 도망칠 수 있는 팰은 거의 없을 정도이다. |스피어라인 공장 Ⅱ|에서 제작할 수 있다."
+    "description": "던져서 팰을 포획하는 도구. 성능이 비약적으로 향상된 덕에, 여기서 벗어날 수 있는 팰은 거의 없다. |스피어라인 공장 Ⅱ|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Special_PalSphere_Grade_07": {
     "localized_name": "얼티밋 스피어",
-    "description": "던져서 팰을 포획하는 도구. 압도적인 성능을 자랑하며, 거의 모든 팰을 잡을 수 있다. |스피어라인 공장 Ⅱ|에서 제작할 수 있다."
+    "description": "던져서 팰을 포획하는 도구. 압도적인 성능을 자랑하며, 거의 모든 팰을 잡을 수 있다. |스피어라인 공장 Ⅱ|에서 제작할 수 있다. 또한 모형 스피어를 건축할 수 있게 된다."
   },
   "Special_SphereFactory_Black_Grade_01": {
     "localized_name": "스피어 제작대",
@@ -2200,7 +2248,7 @@
     "description": "장착하면 스피어의 비거리가 늘어난다. 더욱 날카로워진 투구로 포획력이 상승한다."
   },
   "SphereModule_Sniper2": {
-    "localized_name": "슬라이더 모듈 Ⅱ",
+    "localized_name": "스나이퍼 모듈 Ⅱ",
     "description": "장착하면 스피어의 비거리가 상당히 늘어난다. 더욱 날카로워진 투구로 포획력이 상승한다."
   },
   "StainlessSteel": {
@@ -2303,9 +2351,17 @@
     "localized_name": "수상 건축 키트",
     "description": "물 위에서 건축할 때 필요한 도구. 토대를 물 위에 건축할 수 있게 된다."
   },
+  "WeaponDisplay": {
+    "localized_name": "무기 전시 세트",
+    "description": "무기를 장식하기 위한 홀더. 바닥이나 테이블 위에 설치하는 수평 타입과 벽에 설치하는 벽걸이형 타입을 건축할 수 있게 된다."
+  },
   "WeaponFactory_Dirty_04": {
     "localized_name": "고도 문명 무기 공장",
     "description": "무기나 탄약을 생산하는 공장. 고성능 기계를 도입하여 고속 제작이 가능해졌다. 수작업이 가능한 팰이 필요하다."
+  },
+  "WhaleShrineReplica": {
+    "localized_name": "모형 잔향의 사당",
+    "description": "장식용 모형 잔향의 사당 만져도 아무 일도 일어나지 않는다."
   },
   "WidePenetrateShotgun": {
     "localized_name": "빔 스캐터",
@@ -2342,6 +2398,10 @@
   "Workbench": {
     "localized_name": "원시적인 작업대",
     "description": "간단한 아이템을 제작하는 |원시적인 작업대|. |수작업| 적성을 가진 팰이 있다면 작업을 도와준다."
+  },
+  "WorldTreeDragonStatue": {
+    "localized_name": "제로버스 상",
+    "description": "장식용 제로버스 상."
   },
   "WorldTreeIngot": {
     "localized_name": "팰키사이트 주괴",

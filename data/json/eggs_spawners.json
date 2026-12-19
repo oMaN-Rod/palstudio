@@ -452,7 +452,7 @@
     "name": "bp_palmapobjectspawner_palegg_desert_grade_01_C_UAID_A036BC07396252AA01_1821069361",
     "x": -38015.0,
     "y": 423745.0,
-    "z": 15341.0,
+    "z": 15420.26,
     "instance_id": "62ADFEC0424D4FF51F8BE1932A4A63B8"
   },
   {
@@ -602,9 +602,9 @@
   {
     "class": "bp_palmapobjectspawner_palegg_desert_grade_01_C",
     "name": "bp_palmapobjectspawner_palegg_desert_grade_01_C_UAID_A036BC07396252AA01_2000071381",
-    "x": 40507.0,
-    "y": 419485.0,
-    "z": 15333.22,
+    "x": 37038.47,
+    "y": 421992.12,
+    "z": 15439.53,
     "instance_id": "5F46B9FF4CAB48EDD59EFF979A810E28"
   },
   {
@@ -2011,8 +2011,8 @@
     "class": "bp_palmapobjectspawner_palegg_glacier_grade_01_C",
     "name": "bp_palmapobjectspawner_palegg_glacier_grade_01_C_UAID_A036BC07396256AA01_1708640346",
     "x": -71071.0,
-    "y": 164348.0,
-    "z": 8165.0,
+    "y": 164378.0,
+    "z": 8138.97,
     "instance_id": "6142AFA848FC4F97491ACFB40B359CBF"
   },
   {
@@ -3860,7 +3860,7 @@
     "name": "bp_palmapobjectspawner_palegg_grass_grade_01_C_UAID_A036BC073962D5A901_2053696102",
     "x": -310697.0,
     "y": 171884.0,
-    "z": 4153.0,
+    "z": 4213.59,
     "instance_id": "B46A9574440F4DF3B297B6A919B71DCE"
   },
   {
@@ -12180,7 +12180,7 @@
     "name": "bp_palmapobjectspawner_palegg_volcanic_grade_01_C_UAID_A036BC07396226AA01_1503665390",
     "x": -251399.0,
     "y": -53767.0,
-    "z": 7736.0,
+    "z": 7624.56,
     "instance_id": "5446AD214B7BE916E2364589EB0A1286"
   },
   {
@@ -14412,7 +14412,7 @@
     "name": "bp_palmapobjectspawner_palegg_worldtree_grade_01_C_UAID_345A605CEA4EACAB02_1919713974",
     "x": 497720.0,
     "y": -727670.0,
-    "z": 25305.0,
+    "z": 25459.18,
     "instance_id": "5FC67A4D4E7541DD01985097068342DC"
   },
   {
@@ -14434,8 +14434,8 @@
   {
     "class": "bp_palmapobjectspawner_palegg_worldtree_grade_01_C",
     "name": "bp_palmapobjectspawner_palegg_worldtree_grade_01_C_UAID_345A605CEA4EB5C502_1786740339",
-    "x": 567429.9,
-    "y": -612240.8,
+    "x": 567523.7,
+    "y": -612177.75,
     "z": 23432.03,
     "instance_id": "85B2FABE4117DB99C57021AF93AEF1D9"
   },
