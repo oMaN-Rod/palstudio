@@ -11,8 +11,10 @@ export type ConstrainTransform = {
 
 const clamp = (v: number, a: number, b: number) => Math.min(Math.max(v, a), b);
 
-export function worldFittingConstrain(tf: ConstrainTransform) {
+// Takes a getter because the map replaces its transform when a style loads.
+export function worldFittingConstrain(getTransform: () => ConstrainTransform) {
 	return (lngLat: LngLat, zoom: number): { center: LngLat; zoom: number } => {
+		const tf = getTransform();
 		let z = clamp(zoom, tf.minZoom, tf.maxZoom);
 		let worldSize = tf.tileSize * Math.pow(2, z);
 		const sw = tf.width;
