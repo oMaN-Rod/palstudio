@@ -26831,7 +26831,10 @@
     "icon": "t_itemicon_material_palegg_worldtreedragon_01",
     "dynamic": {
       "type": "egg",
-      "passive_skills": []
+      "passive_skills": [],
+      "character_ids": [
+        "BOSS_WorldTreeDragon_otomo"
+      ]
     },
     "disabled": false
   },
