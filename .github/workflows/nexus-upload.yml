@@ -20,21 +20,18 @@ jobs:
       matrix:
         include:
           # Windows builds leave out the embedded Amity zip, which Nexus can flag.
-          # Portable standalone zip -> the "standalone" Nexus group (2308165)
           - variant: win_standalone
             asset: PalStudio-{tag}-windows-no-amity-standalone.zip
-            group_id: "2308165"
-          # MSI installer -> the "installer" Nexus group (2308168)
+            file_id: ${{ vars.NEXUS_WIN_STANDALONE_FILE_ID }}
           - variant: win_msi
             asset: PalStudio-{tag}-windows-no-amity.msi
-            group_id: "2308168"
+            file_id: ${{ vars.NEXUS_WIN_MSI_FILE_ID }}
           - variant: macos
             asset: PalStudio-{tag}-macos.dmg
-            group_id: "2308174"
-          # AppImage -> the "linux" Nexus group (2308171)
+            file_id: ${{ vars.NEXUS_MACOS_FILE_ID }}
           - variant: linux_appimage
             asset: PalStudio-{tag}-linux.AppImage
-            group_id: "2308171"
+            file_id: ${{ vars.NEXUS_LINUX_FILE_ID }}
     steps:
       - name: Resolve tag and version
         id: meta
@@ -76,19 +73,16 @@ jobs:
           esac
 
       - name: Upload to Nexus Mods
-        uses: Nexus-Mods/upload-action@v1.0.0-beta.7
+        uses: Nexus-Mods/upload-action@v1.0.0-beta.11
         with:
           api_key: ${{ secrets.NEXUSMODS_API_KEY }}
-          file_group_id: ${{ matrix.group_id }}
+          file_id: ${{ matrix.file_id }}
           filename: ${{ steps.package.outputs.upload_file }}
           version: ${{ steps.meta.outputs.version }}
           display_name: ${{ steps.meta.outputs.tag }}_${{ matrix.variant }}
-          archive_existing_file: true
+          archive_existing_version: true
 
-  # NEXUS_AMITY_GROUP_ID is the file group of the PS Amity file on the Nexus
-  # page, which has to be created there by hand once.
   upload-amity:
-    if: vars.NEXUS_AMITY_GROUP_ID != ''
     runs-on: ubuntu-latest
     steps:
       - name: Download the Amity package
@@ -107,11 +101,11 @@ jobs:
           echo "version=${version%.zip}" >> "$GITHUB_OUTPUT"
 
       - name: Upload to Nexus Mods
-        uses: Nexus-Mods/upload-action@v1.0.0-beta.7
+        uses: Nexus-Mods/upload-action@v1.0.0-beta.11
         with:
           api_key: ${{ secrets.NEXUSMODS_API_KEY }}
-          file_group_id: ${{ vars.NEXUS_AMITY_GROUP_ID }}
+          file_id: ${{ vars.NEXUS_AMITY_FILE_ID }}
           filename: ${{ steps.asset.outputs.file }}
           version: ${{ steps.asset.outputs.version }}
           display_name: PSAmity_v${{ steps.asset.outputs.version }}
-          archive_existing_file: true
+          archive_existing_version: true
