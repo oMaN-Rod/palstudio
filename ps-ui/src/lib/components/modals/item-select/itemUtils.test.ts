@@ -1,7 +1,8 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { isSelectableItem } from './itemUtils';
+import { palsData } from '$lib/data';
 import { ItemTypeA, ItemTypeB, Rarity, type Item } from '$types/game';
+import { eggPalOptions, isSelectableItem } from './itemUtils';
 
 function item(details: Partial<Item['details']>): Item {
 	return {
@@ -77,5 +78,45 @@ describe('newly recognised item types', () => {
 		expect(
 			isSelectableItem(item({ type_a: ItemTypeA.Consume, type_b, group: group as never }))
 		).toBe(true);
+	});
+});
+
+describe('egg pal options', () => {
+	const names: Record<string, string> = {
+		SheepBall: 'Lamball',
+		Penguin: 'Pengullet',
+		KingWhale: 'Panthalus',
+		BOSS_KingWhale_Otomo: 'Panthalus'
+	};
+	const stubPals = () =>
+		vi
+			.spyOn(palsData, 'getByKey')
+			.mockImplementation((key: string) =>
+				names[key] ? ({ localized_name: names[key] } as never) : undefined
+			);
+
+	afterEach(() => vi.restoreAllMocks());
+
+	it('offers a constrained species under the id the game loads', () => {
+		stubPals();
+		expect(eggPalOptions(['Penguin', 'KingWhale', 'BOSS_SheepBall'], '')).toEqual([
+			{ label: 'Lamball (Alpha)', value: 'BOSS_SheepBall' },
+			{ label: 'Panthalus', value: 'BOSS_KingWhale_Otomo' },
+			{ label: 'Pengullet', value: 'Penguin' }
+		]);
+	});
+
+	it.each([
+		['BOSS_SheepBall', 'Lamball (Alpha)'],
+		['SheepBall', 'Lamball'],
+		['BOSS_KingWhale_Otomo', 'Panthalus'],
+		['BOSS_Unknown', 'Unknown (Alpha)']
+	])('keeps the id of an egg without a pal list: %s', (id, label) => {
+		stubPals();
+		expect(eggPalOptions(undefined, id)).toEqual([{ label, value: id }]);
+	});
+
+	it('offers nothing for an empty egg', () => {
+		expect(eggPalOptions(undefined, '')).toEqual([]);
 	});
 });
