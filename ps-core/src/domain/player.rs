@@ -1818,10 +1818,10 @@ pub fn delete_player(
                 .ok_or_else(|| CoreError::Parse("guild group data untyped".into()))?;
             (
                 guild.guild_name.clone(),
-                super::guild_tail::guild_player_uids(guild).first().copied(),
+                super::guild_tail::guild_admin_uid(guild),
             )
         };
-        if admin_uid == Some(player_id) {
+        if admin_uid == player_id {
             return Ok(false);
         }
         progress(&format!(

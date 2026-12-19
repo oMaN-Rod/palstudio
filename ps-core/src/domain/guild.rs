@@ -284,8 +284,7 @@ fn build_guild_dto(
             return Ok(None);
         };
         let players: Vec<uuid::Uuid> = guild_tail::guild_player_uids(guild);
-        // The admin is the first member row in the guild tail; an empty member list is a normal "no admin".
-        let admin = players.first().copied();
+        let admin = Some(guild_tail::guild_admin_uid(guild)).filter(|uid| !uid.is_nil());
         (
             guild.guild_name.clone(),
             guild.base_camp_level,

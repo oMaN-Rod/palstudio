@@ -44,8 +44,8 @@ fn guild_details_load_real_base_lab_research_and_guild_chest() {
     assert_eq!(details.players, vec![expected_admin]);
     assert_eq!(
         details.admin_player_uid,
-        Some(details.players[0]),
-        "the guild admin is its first player"
+        Some(expected_admin),
+        "the guild admin is the tail's admin_player_uid"
     );
 
     let lab_research = details.lab_research.clone().unwrap_or_default();

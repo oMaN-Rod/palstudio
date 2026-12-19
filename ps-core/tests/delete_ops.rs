@@ -651,6 +651,147 @@ fn delete_admin_player_is_refused_when_their_guild_is_loaded_this_session() {
     );
 }
 
+fn admin_in_second_row(session: &mut SaveSession, guild_id: Uuid, post_update: bool) {
+    use ps_core::ue::games::palworld::{
+        PalGuildPlayerWithRole, PalGuildTail, PalGuildTailPostUpdate, PalPlayerInfo,
+    };
+    let entries = world::group_map_mut(&mut session.level).unwrap();
+    let entry = entries
+        .iter_mut()
+        .find(|e| props::as_uuid(&e.key) == Some(guild_id))
+        .unwrap();
+    let guild = guild_tail::as_guild_mut(guild_tail::entry_group_data_mut(entry).unwrap()).unwrap();
+    let PalGuildTail::PreUpdate(tail) = &mut guild.tail else {
+        panic!("fixture guild starts as PreUpdate");
+    };
+    tail.players.reverse();
+    if post_update {
+        let players: Vec<PalGuildPlayerWithRole> = tail
+            .players
+            .drain(..)
+            .map(
+                |PalPlayerInfo {
+                     player_uid,
+                     player_info,
+                 }| PalGuildPlayerWithRole {
+                    player_uid,
+                    player_info,
+                    role: 1,
+                },
+            )
+            .collect();
+        guild.tail = PalGuildTail::PostUpdate(PalGuildTailPostUpdate {
+            guild_chest_allowed_roles: vec![1],
+            unknown_i32: 0,
+            admin_player_uid: tail.admin_player_uid.clone(),
+            players,
+            role_permissions: Vec::new(),
+            trailing_bytes: [0; 4],
+        });
+    }
+}
+
+#[test]
+fn delete_leader_in_a_later_row_is_refused_and_the_save_is_unchanged() {
+    for post_update in [false, true] {
+        let TwoPlayerGuild {
+            mut session,
+            data,
+            guild_id,
+            admin_id,
+            member_id,
+            ..
+        } = two_player_guild_session(true);
+        admin_in_second_row(&mut session, guild_id, post_update);
+        let guild = guild_tail::as_guild(group_data_for(&session, guild_id)).unwrap();
+        assert_eq!(guild_tail::guild_player_uids(guild)[0], member_id);
+        assert_eq!(guild_tail::guild_admin_uid(guild), admin_id);
+
+        let groups_before = world::group_map(&session.level).unwrap().to_vec();
+        let characters_before = world::character_map(&session.level).unwrap().to_vec();
+        let containers_before = world::character_container_map(&session.level)
+            .unwrap()
+            .to_vec();
+
+        let deleted =
+            player::delete_player(&mut session, &data, admin_id, &null_progress()).unwrap();
+
+        assert!(
+            !deleted,
+            "post_update={post_update}: the real leader is refused"
+        );
+        assert_eq!(
+            world::group_map(&session.level).unwrap()[..],
+            groups_before[..]
+        );
+        assert_eq!(
+            world::character_map(&session.level).unwrap()[..],
+            characters_before[..]
+        );
+        assert_eq!(
+            world::character_container_map(&session.level).unwrap()[..],
+            containers_before[..]
+        );
+        assert!(session.loaded_players.contains_key(&admin_id));
+        assert!(session.loaded_players.contains_key(&member_id));
+        assert!(session.player_file_refs.contains_key(&admin_id));
+    }
+}
+
+#[test]
+fn delete_first_row_member_is_allowed_when_the_leader_is_in_a_later_row() {
+    for post_update in [false, true] {
+        let TwoPlayerGuild {
+            mut session,
+            data,
+            guild_id,
+            admin_id,
+            member_id,
+            ..
+        } = two_player_guild_session(true);
+        admin_in_second_row(&mut session, guild_id, post_update);
+
+        let deleted =
+            player::delete_player(&mut session, &data, member_id, &null_progress()).unwrap();
+
+        assert!(
+            deleted,
+            "post_update={post_update}: an ordinary member in row 0 is deletable"
+        );
+        assert!(!session.loaded_players.contains_key(&member_id));
+        assert!(session.loaded_players.contains_key(&admin_id));
+        let guild = guild_tail::as_guild(group_data_for(&session, guild_id)).unwrap();
+        assert_eq!(guild_tail::guild_admin_uid(guild), admin_id);
+        assert_eq!(guild_tail::guild_player_uids(guild), vec![admin_id]);
+    }
+}
+
+#[test]
+fn guild_details_report_the_tail_admin_when_the_leader_is_in_a_later_row() {
+    for post_update in [false, true] {
+        let TwoPlayerGuild {
+            mut session,
+            data,
+            guild_id,
+            admin_id,
+            member_id,
+            ..
+        } = two_player_guild_session(true);
+        admin_in_second_row(&mut session, guild_id, post_update);
+
+        let details = guild::get_guild_details(&mut session, &data, guild_id)
+            .unwrap()
+            .expect("guild loads");
+
+        assert_eq!(details.players, vec![member_id, admin_id]);
+        assert_eq!(
+            details.admin_player_uid,
+            Some(admin_id),
+            "post_update={post_update}: the leader is the tail's admin, not row 0"
+        );
+    }
+}
+
 /// The admin-refusal check is scoped to `session.loaded_guilds`, never the raw
 /// `GroupSaveDataMap`: an admin whose guild was never loaded counts as guildless.
 #[test]
