@@ -10,6 +10,7 @@ import { itemsData } from '$lib/data/items.svelte';
 	import { deepCopy } from '$utils';
 	import * as m from '$i18n/messages';
 	import { c } from '$utils/commonTranslations';
+	import { copyItemToSlot } from '$utils/item-slots';
 
 	let { player = $bindable() } = $props<{
 		player: Player | undefined;
@@ -59,9 +60,7 @@ import { itemsData } from '$lib/data/items.svelte';
 				);
 
 				if (presetSlot) {
-					slot.static_id = presetSlot.static_id;
-					slot.count = presetSlot.count;
-					slot.dynamic_item = presetSlot.dynamic_item;
+					copyItemToSlot(presetSlot, slot);
 				} else {
 					slot.static_id = 'None';
 					slot.count = 0;

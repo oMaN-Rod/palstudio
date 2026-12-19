@@ -101,7 +101,6 @@ fn apply_resolved_container_dto(
         if incoming_slot.dynamic_item.is_none() {
             if let Some(local_id) = existing_local_id {
                 removed_dynamic_items.push(local_id);
-                // The raw slot keeps pointing at the removed entry; a dangling reference is dropped on the next read.
             }
         }
         if incoming_slot.static_id.as_deref() == Some("None") {

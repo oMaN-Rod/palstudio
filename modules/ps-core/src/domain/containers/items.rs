@@ -177,7 +177,7 @@ const ITEM_CONTAINER_SLOT_CUSTOM_VERSION_DATA: [u8; 24] = [
     0,
 ];
 
-fn container_slots_mut(
+pub(super) fn container_slots_mut(
     level: &mut crate::ue::Save,
     entry_index: usize,
 ) -> Option<&mut Vec<StructValue>> {
@@ -254,8 +254,7 @@ pub(crate) fn remove_raw_slot(level: &mut crate::ue::Save, entry_index: usize, s
     }
 }
 
-/// Updates an existing slot's `count`/`static_id`, or appends a fresh one. Never touches
-/// the slot's dynamic id -- the caller sets that once the item's final local id is known.
+/// Upserts an occupied slot and clears its dynamic ID for plain items.
 pub(crate) fn upsert_raw_slot(
     level: &mut crate::ue::Save,
     entry_index: usize,
@@ -280,6 +279,12 @@ pub(crate) fn upsert_raw_slot(
         Some(raw) => {
             raw.count = slot.count;
             raw.item.static_id = static_id;
+            if slot.dynamic_item.is_none() {
+                raw.item.dynamic_id = crate::ue::games::palworld::PalDynamicId {
+                    created_world_id: crate::ue::FGuid::nil(),
+                    local_id_in_created_world: crate::ue::FGuid::nil(),
+                };
+            }
         }
         None => {
             let mut slot_props = Properties::default();

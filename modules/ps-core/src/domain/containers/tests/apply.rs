@@ -1,5 +1,8 @@
 use super::*;
-use crate::domain::containers::items::{raw_container_slot, raw_item_slot_index_and_static_id};
+use crate::domain::containers::items::{
+    container_slots_mut, raw_container_slot, raw_item_slot_index_and_static_id,
+};
+use crate::ue::PropertyKey;
 
 #[test]
 fn apply_item_container_dto_adds_a_new_dynamic_item_and_invalidates_the_cache() {
@@ -93,6 +96,92 @@ fn apply_item_container_dto_removes_a_dynamic_item_and_invalidates_the_cache() {
     assert!(world::dynamic_item_values(&session.level)
         .unwrap()
         .is_empty());
+}
+
+#[test]
+fn plain_items_replace_dynamic_slots_without_leaving_dangling_ids() {
+    use crate::ue::games::palworld::PalDynamicItemType;
+
+    let container_id = uuid::Uuid::nil();
+    let weapon_id = uuid::Uuid::from_u128(1);
+    let egg_id = uuid::Uuid::from_u128(2);
+    let other_slot = item_container_slot(2, 7, "Stone", props::EMPTY_UUID);
+    let slots = vec![
+        item_container_slot(0, 1, "SFBow_5", weapon_id),
+        item_container_slot(1, 1, "EggSheepBall", egg_id),
+        other_slot.clone(),
+    ];
+    let records = vec![
+        dynamic_item_entry(
+            weapon_id,
+            "SFBow_5",
+            PalDynamicItemType::Weapon {
+                leading_bytes: [0; 4],
+                durability: 80.0,
+                remaining_bullets: 12,
+                passive_skill_list: vec![],
+                unknown_str: None,
+                trailing_bytes: [0; 4],
+            },
+        ),
+        dynamic_item_entry(
+            egg_id,
+            "EggSheepBall",
+            PalDynamicItemType::Egg {
+                leading_bytes: [0; 4],
+                character_id: "SheepBall".to_string(),
+                object: Properties::default(),
+                trailing_bytes: [0; 28],
+            },
+        ),
+    ];
+    let mut session = session_with_item_container(container_id, 10, slots, records);
+    for slot in &mut container_slots_mut(&mut session.level, 0).unwrap()[..2] {
+        let StructValue::Struct(props) = slot else {
+            panic!("expected slot properties");
+        };
+        let Some(Property::Struct(StructValue::Game(crate::ue::PalStruct::ItemContainerSlots(
+            raw,
+        )))) = props.0.get_mut(&PropertyKey::from("RawData"))
+        else {
+            panic!("expected raw slot data");
+        };
+        raw.item.dynamic_id.created_world_id = props::uuid_to_guid(uuid::Uuid::from_u128(3));
+    }
+    let data = game_data();
+    let mut dto = read_common_container(&mut session, &data, container_id);
+    dto.slots = vec![slot_dto(0, 12, "Wood", None), slot_dto(1, 4, "Fiber", None)];
+
+    apply_item_container_dto(&mut session, container_id, &dto, None).unwrap();
+
+    let reread = read_common_container(&mut session, &data, container_id);
+    assert_eq!(reread.slots.len(), 3);
+    for expected in &dto.slots {
+        let slot = reread
+            .slots
+            .iter()
+            .find(|slot| slot.slot_index == expected.slot_index)
+            .unwrap();
+        assert_eq!(slot.static_id, expected.static_id);
+        assert_eq!(slot.count, expected.count);
+        assert_eq!(slot.local_id, Some(props::EMPTY_UUID));
+        assert!(slot.dynamic_item.is_none());
+    }
+    assert!(world::dynamic_item_values(&session.level).unwrap().is_empty());
+
+    let raw_slots = container_slots_mut(&mut session.level, 0).unwrap();
+    for slot_index in [0, 1] {
+        let raw = raw_slots
+            .iter()
+            .find_map(|slot| raw_container_slot(slot, slot_index))
+            .unwrap();
+        assert_eq!(raw.item.dynamic_id.created_world_id, crate::ue::FGuid::nil());
+        assert_eq!(
+            raw.item.dynamic_id.local_id_in_created_world,
+            crate::ue::FGuid::nil()
+        );
+    }
+    assert_eq!(raw_slots[2], other_slot);
 }
 
 #[test]
@@ -412,7 +501,6 @@ fn apply_item_container_dto_unknown_container_id_is_a_no_op() {
 #[test]
 fn apply_item_container_dto_new_egg_modified_rebuilds_embedded_save_parameter() {
     let container_id = uuid::Uuid::nil();
-    let local_id = uuid::Uuid::parse_str("99999999-0000-0000-0000-000000000000").unwrap();
     let mut session = session_with_item_container(container_id, 10, vec![], vec![]);
     let egg_dto = DynamicItemDto {
         local_id: props::EMPTY_UUID, // unset -> a fresh uuid is minted
@@ -426,8 +514,8 @@ fn apply_item_container_dto_new_egg_modified_rebuilds_embedded_save_parameter() 
         static_id: None,
         gender: Some(PalGender::Male),
         active_skills: Some(vec!["EPalWazaID::Move_Fire".to_string()]),
-        learned_skills: Some(vec![]),
-        passive_skills: Some(vec![]),
+        learned_skills: Some(vec!["EPalWazaID::Move_Water".to_string()]),
+        passive_skills: Some(vec!["Rare".to_string()]),
         talent_hp: Some(70),
         talent_shot: Some(60),
         talent_defense: Some(50),
@@ -440,20 +528,10 @@ fn apply_item_container_dto_new_egg_modified_rebuilds_embedded_save_parameter() 
         slot_num: 10,
     };
     apply_item_container_dto(&mut session, container_id, &dto, None).unwrap();
-    let _ = local_id; // not the minted id; kept for readability of intent
 
-    let mut caches = WorldCaches::default();
-    let data = game_data();
-    let reread = read_item_container(
-        &session.level,
-        &mut caches,
-        &data,
-        container_id,
-        "CommonContainer",
-        None,
-    )
-    .expect("container resolves");
+    let reread = read_common_container(&mut session, &game_data(), container_id);
     let item = reread.slots[0].dynamic_item.as_ref().expect("egg resolves");
+    assert_ne!(item.local_id, props::EMPTY_UUID);
     assert_eq!(item.r#type, Some("egg".to_string()));
     assert_eq!(item.character_id, Some("SheepBall".to_string()));
     assert_eq!(item.gender, Some(PalGender::Male));
@@ -464,6 +542,11 @@ fn apply_item_container_dto_new_egg_modified_rebuilds_embedded_save_parameter() 
         item.active_skills,
         Some(vec!["EPalWazaID::Move_Fire".to_string()])
     );
+    assert_eq!(
+        item.learned_skills,
+        Some(vec!["EPalWazaID::Move_Water".to_string()])
+    );
+    assert_eq!(item.passive_skills, Some(vec!["Rare".to_string()]));
 }
 
 #[test]

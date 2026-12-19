@@ -6,6 +6,7 @@ import type { ActionDescriptor } from '$components/ui/actions';
 import { itemsData } from '$lib/data/items.svelte';
 import { palsData } from '$lib/data/pals.svelte';
 import { getAppState, getToastState } from '$states';
+import { copyItemToSlot } from '$lib/utils/item-slots';
 import { send } from '$lib/utils/websocketUtils';
 import { MessageType, type Base, type Guild, type ItemContainerSlot, type Pal } from '$types';
 import * as m from '$i18n/messages';
@@ -36,12 +37,7 @@ export function pasteItem(slot: ItemContainerSlot) {
 	const appState = getAppState();
 
 	if (appState.clipboardItem) {
-		slot.static_id = appState.clipboardItem.static_id;
-		slot.count = appState.clipboardItem.count;
-		slot.dynamic_item = appState.clipboardItem.dynamic_item;
-		if (slot.dynamic_item) {
-			slot.dynamic_item.local_id = '00000000-0000-0000-0000-000000000000';
-		}
+		copyItemToSlot(appState.clipboardItem, slot);
 	} else {
 		clearItem(slot);
 	}

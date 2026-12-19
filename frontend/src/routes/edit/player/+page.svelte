@@ -18,6 +18,7 @@ import { expData } from '$lib/data/exp.svelte';
 	import { TextInputModal, NumberInputModal, ItemSelectModal } from '$components/modals';
 	import * as m from '$i18n/messages';
 	import { c } from '$lib/utils/commonTranslations';
+	import { copyItemToSlot } from '$utils/item-slots';
 	import PlayerGear from './components/PlayerGear.svelte';
 	import PlayerStatsPanel from './components/PlayerStatsPanel.svelte';
 	import PlayerInventory from './components/PlayerInventory.svelte';
@@ -285,12 +286,7 @@ import { expData } from '$lib/data/exp.svelte';
 
 	function pasteItem(slot: ItemContainerSlot) {
 		if (appState.clipboardItem) {
-			slot.static_id = appState.clipboardItem.static_id;
-			slot.count = appState.clipboardItem.count;
-			slot.dynamic_item = appState.clipboardItem.dynamic_item;
-			if (slot.dynamic_item) {
-				slot.dynamic_item.local_id = '00000000-0000-0000-0000-000000000000';
-			}
+			copyItemToSlot(appState.clipboardItem, slot);
 			if (appState.selectedPlayer) {
 				appState.selectedPlayer.state = EntryState.MODIFIED;
 			}
