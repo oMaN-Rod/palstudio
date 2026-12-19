@@ -65,6 +65,32 @@ fn self_pairs_come_from_the_table() {
     }
 }
 
+#[test]
+fn same_species_forward_and_reverse_agree() {
+    let db = load_repo_db();
+    let tribes = db.breedable_tribes();
+    let mut reverse: Vec<(String, String)> = tribes
+        .iter()
+        .flat_map(|child| {
+            db.child_to_parents(child)
+                .iter()
+                .filter(|p| p.parent_a == p.parent_b)
+                .map(|p| (p.parent_a.to_string(), child.clone()))
+        })
+        .collect();
+    let mut forward: Vec<(String, String)> = tribes
+        .iter()
+        .flat_map(|tribe| {
+            db.forward_all(tribe, tribe)
+                .into_iter()
+                .map(|o| (tribe.clone(), o.child))
+        })
+        .collect();
+    reverse.sort();
+    forward.sort();
+    assert_eq!(forward, reverse);
+}
+
 /// Regression: the C# parser de-dupes `DT_PalMonsterParameter` by tribe, and
 /// flower-crowned Gumoss (tribe PlantSlime) collapsed into plain Gumoss, so all
 /// 299 of its pairs went missing. The generator restores it from pals.json.

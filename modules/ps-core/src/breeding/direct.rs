@@ -122,11 +122,19 @@ mod tests {
     }
 
     #[test]
-    fn direct_child_self_pair_breeds_true() {
+    fn direct_child_self_pair_follows_the_tables() {
         let db = load_repo_db();
-        let rows = direct_child(&db, "BluePlatypus_Fire", "BluePlatypus_Fire");
-        assert_eq!(rows.len(), 1);
-        assert_eq!(rows[0].child, "BluePlatypus_Fire");
+        for (species, child) in [
+            ("BluePlatypus_Fire", "BluePlatypus_Fire"),
+            ("ChickenPal_Gold", "ChickenPal"),
+            ("KingWhale", "DomeArmorDragon"),
+            ("PlantSlime_Flower", "PlantSlime"),
+            ("WorldTreeDragon", "DomeArmorDragon"),
+        ] {
+            let rows = direct_child(&db, species, species);
+            assert_eq!(rows.len(), 1, "{species}");
+            assert_eq!(rows[0].child, child, "{species}");
+        }
     }
 
     #[test]
