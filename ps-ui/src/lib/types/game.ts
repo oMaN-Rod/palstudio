@@ -939,6 +939,7 @@ export interface TechnologyDetails {
 	unlock_item_recipes: string[];
 	icon_name: string;
 	require_defeat_tower_boss: string;
+	require_defeat_ultra_tower_boss: string;
 	require_technology: string;
 	require_research_id: string;
 	is_boss_technology: boolean;
@@ -1079,9 +1080,19 @@ export interface MissionRewardItem {
 	count: number;
 }
 
+export interface MissionRewardEgg {
+	item_id: string;
+	pal: string;
+	level: number;
+	rank: number;
+	talent_level: number;
+	passive_skills?: string[];
+}
+
 export interface MissionRewards {
 	exp?: number;
 	items?: MissionRewardItem[];
+	eggs?: MissionRewardEgg[];
 }
 
 export interface Mission {
