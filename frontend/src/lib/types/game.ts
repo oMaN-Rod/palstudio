@@ -1080,9 +1080,19 @@ export interface MissionRewardItem {
 	count: number;
 }
 
+export interface MissionRewardEgg {
+	item_id: string;
+	pal: string;
+	level: number;
+	rank: number;
+	talent_level: number;
+	passive_skills?: string[];
+}
+
 export interface MissionRewards {
 	exp?: number;
 	items?: MissionRewardItem[];
+	eggs?: MissionRewardEgg[];
 }
 
 export interface Mission {

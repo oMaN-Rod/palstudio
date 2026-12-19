@@ -38,7 +38,7 @@
 			</p>
 		</div>
 
-		{#if mission.rewards && (mission.rewards.exp || (mission.rewards.items && mission.rewards.items.length > 0))}
+		{#if mission.rewards && (mission.rewards.exp || mission.rewards.items?.length || mission.rewards.eggs?.length)}
 			<div class="flex flex-col space-y-2 p-2">
 				<SectionHeader text={m.rewards()} borderClass="bg-surface-800 z-0" />
 				<div class="flex flex-col space-y-2">
@@ -68,6 +68,13 @@
 							{/each}
 						</div>
 					{/if}
+					{#each mission.rewards.eggs ?? [] as egg}
+						{@const slot = { static_id: egg.item_id, count: 1, slot_index: 0 }}
+						<div class="flex items-center gap-2">
+							<ItemBadge {slot} itemGroup="Common" disabled />
+							<span class="text-surface-300 text-sm">{m.level()} {egg.level}</span>
+						</div>
+					{/each}
 				</div>
 			</div>
 		{/if}
