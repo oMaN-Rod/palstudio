@@ -6,9 +6,9 @@ import { upsState } from '$states';
 import type { GuildDTO, ItemContainer, UPSPal } from '$types';
 import { EntryState, MessageType, type Pal, type Player } from '$types';
 import { deepCopy } from '$utils';
+import type { AppState } from './appState.svelte';
 import { getModalState } from './modalState.svelte';
 import { getPalEditorState } from './palEditorState.svelte';
-import type { AppState } from './appState.svelte';
 
 interface ModifiedData {
 	modified_pals?: Record<string, Pal>;
@@ -63,19 +63,19 @@ export function processGuilds(state: AppState) {
 	let modifiedGuilds: [string, GuildDTO][] = [];
 	let modifiedPals: [string, Pal][] = [];
 	for (const guild of Object.values(state.guilds ?? {})) {
-		// deepCopy clones the whole guild tree (bases -> pals -> storage
-		// containers -> guild chest), so only pay it for guilds that will
-		// actually be emitted: the guild DTO itself is modified, or one of its
-		// base storage containers is (which marks the guild modified below).
-		// Base-pal and guild-chest edits never emit the guild, so they must not
-		// trigger the clone either.
+		// Clone only guilds with changes that will be emitted.
 		const hasModifiedContainers = Object.values(guild.bases ?? {}).some((base) =>
 			Object.values(base.storage_containers ?? {}).some(
 				(container) => container.state === EntryState.MODIFIED
 			)
 		);
+		const chestModified = guild.guild_chest?.state === EntryState.MODIFIED;
+		const chestOnly =
+			chestModified && guild.state !== EntryState.MODIFIED && !hasModifiedContainers;
 		const guildClone =
-			guild.state === EntryState.MODIFIED || hasModifiedContainers ? deepCopy(guild) : undefined;
+			guild.state === EntryState.MODIFIED || hasModifiedContainers || chestModified
+				? deepCopy(guild)
+				: undefined;
 
 		if (guild.bases) {
 			for (const base of Object.values(guild.bases)) {
@@ -94,20 +94,25 @@ export function processGuilds(state: AppState) {
 						container.state = EntryState.NONE;
 					}
 				}
-				if (modifiedContainers.length > 0 && guildClone) {
-					guildClone.bases[base.id].storage_containers =
-						Object.fromEntries(modifiedContainers);
+				if (guildClone) {
+					guildClone.bases[base.id].storage_containers = Object.fromEntries(modifiedContainers);
+				}
+				if (modifiedContainers.length > 0) {
 					guild.state = EntryState.MODIFIED;
 				}
 			}
 		}
 		if (guild.guild_chest && guild.guild_chest.state === EntryState.MODIFIED) {
 			guild.guild_chest.state = EntryState.NONE;
+			guild.state = EntryState.MODIFIED;
 		} else if (guildClone?.guild_chest) {
 			guildClone.guild_chest = undefined;
 		}
 		if (guild.state === EntryState.MODIFIED && guildClone) {
-			modifiedGuilds = [...modifiedGuilds, [guildClone.id, guildClone]];
+			modifiedGuilds = [
+				...modifiedGuilds,
+				[guildClone.id, chestOnly ? { guild_chest: guildClone.guild_chest } : guildClone]
+			];
 			guild.state = EntryState.NONE;
 		}
 	}
