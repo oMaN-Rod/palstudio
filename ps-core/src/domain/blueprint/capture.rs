@@ -695,6 +695,8 @@ fn clear_production_config(properties: &mut Properties) {
         PalMapConcreteModelVariant::ConvertItem(model) => {
             model.current_recipe_id.clear();
             model.requested_product_num = 0;
+            // This byte accompanies an open order in v1.1 saves.
+            model.trailing_bytes[5] = 0;
         }
         PalMapConcreteModelVariant::FarmBlockV2(model) => {
             model.crop_data_id.clear();
@@ -810,6 +812,60 @@ fn zero_work_progress(work_value: &mut StructValue) {
                 *current_work_amount = 0.0;
             }
             _ => {}
+        }
+    }
+}
+
+#[cfg(test)]
+mod production_order_tests {
+    use super::*;
+    use crate::ue::games::palworld::{PalMapConcreteModel, PalMapObjectConvertItemModel};
+
+    #[test]
+    fn blueprint_capture_gates_convert_item_orders() {
+        for trailing in [[7, 2, 3, 4, 5, 1, 6, 8], [7, 2, 3, 4, 5, 0, 6, 8]] {
+            let model = PalMapConcreteModel {
+                instance_id: FGuid::nil(),
+                model_instance_id: FGuid::nil(),
+                concrete_model_type: "PalMapObjectConvertItemModel".into(),
+                model_data: PalMapConcreteModelVariant::ConvertItem(PalMapObjectConvertItemModel {
+                    leading_bytes: [1, 2, 3, 4],
+                    current_recipe_id: "Recipe".into(),
+                    requested_product_num: 9,
+                    remain_product_num: 3,
+                    work_speed_additional_rate: 1.0,
+                    trailing_bytes: trailing,
+                    extra_bytes: vec![10, 11, 12],
+                }),
+            };
+            let mut concrete = Properties::default();
+            concrete.insert(
+                "RawData",
+                Property::Struct(StructValue::Game(PalStruct::MapConcreteModel(Box::new(
+                    model,
+                )))),
+            );
+            let mut original = Properties::default();
+            original.insert(
+                "ConcreteModel",
+                Property::Struct(StructValue::Struct(concrete)),
+            );
+            let mut kept = original.clone();
+            apply_layer_gating(&mut kept, CaptureOptions::full());
+            assert_eq!(kept, original);
+            let mut expected = original.clone();
+            with_concrete_variant_mut(&mut expected, |variant| {
+                if let PalMapConcreteModelVariant::ConvertItem(model) = variant {
+                    model.current_recipe_id.clear();
+                    model.requested_product_num = 0;
+                    model.trailing_bytes[5] = 0;
+                }
+            });
+            let mut cleared = original;
+            let mut options = CaptureOptions::full();
+            options.production_config = false;
+            apply_layer_gating(&mut cleared, options);
+            assert_eq!(cleared, expected);
         }
     }
 }
