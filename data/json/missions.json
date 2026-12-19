@@ -70,9 +70,9 @@
   "Main_CaptureDeerGround": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -444000,
-      "y": 183140,
-      "z": -1410
+      "x": -444000.0,
+      "y": 183140.0,
+      "z": -1410.0
     },
     "rewards": {
       "exp": 1500,
@@ -201,7 +201,7 @@
     "location": {
       "x": -285331.3,
       "y": 210162.69,
-      "z": 1000
+      "z": 1000.0
     },
     "rewards": {
       "exp": 1000,
@@ -227,9 +227,9 @@
   "Main_DefeatGrassBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -321360,
-      "y": 208989,
-      "z": 150
+      "x": -321360.0,
+      "y": 208989.0,
+      "z": 150.0
     },
     "rewards": {
       "exp": 1200
@@ -272,8 +272,8 @@
   "Main_DefeatSnowyMountainBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": 81363,
-      "y": 90183,
+      "x": 81363.0,
+      "y": 90183.0,
       "z": 64048.504
     },
     "rewards": {
@@ -284,7 +284,7 @@
     "quest_type": "EPalQuestType::Main",
     "location": {
       "x": -889805.2,
-      "y": -435828,
+      "y": -435828.0,
       "z": 19038.922
     },
     "rewards": {
@@ -307,7 +307,7 @@
     "location": {
       "x": -316071.7,
       "y": 237782.42,
-      "z": 2600
+      "z": 2600.0
     },
     "rewards": {
       "exp": 500,
@@ -330,9 +330,9 @@
   "Main_DefeatWorldTreeDragon": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": 495610,
+      "x": 495610.0,
       "y": -756851.44,
-      "z": 42600
+      "z": 42600.0
     },
     "rewards": {
       "exp": 143736
@@ -435,8 +435,8 @@
   "Main_TalkGrassBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -320250,
-      "y": 209420,
+      "x": -320250.0,
+      "y": 209420.0,
       "z": 86.539345
     },
     "rewards": {
@@ -446,8 +446,8 @@
   "Main_TalkSkyBoss": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -780340,
-      "y": -37160,
+      "x": -780340.0,
+      "y": -37160.0,
       "z": 61820.41
     },
     "rewards": {
@@ -457,8 +457,8 @@
   "Main_TalkSkyBossAgain": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -780340,
-      "y": -37160,
+      "x": -780340.0,
+      "y": -37160.0,
       "z": 61820.41
     },
     "rewards": {
@@ -468,8 +468,8 @@
   "Main_TalkWorldTreeNPC": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": 504140,
-      "y": -546170,
+      "x": 504140.0,
+      "y": -546170.0,
       "z": 33212.77
     },
     "rewards": {
@@ -490,9 +490,9 @@
   "Main_UnlockFastTravel": {
     "quest_type": "EPalQuestType::Main",
     "location": {
-      "x": -358785,
-      "y": 267940,
-      "z": 8500
+      "x": -358785.0,
+      "y": 267940.0,
+      "z": 8500.0
     },
     "rewards": {
       "exp": 6
@@ -537,9 +537,9 @@
   "Sub_Angler01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -331671,
-      "y": 335454,
-      "z": -1903
+      "x": -331671.0,
+      "y": 335454.0,
+      "z": -1903.0
     },
     "rewards": {
       "exp": 940,
@@ -594,20 +594,54 @@
     }
   },
   "Sub_BossCapture_WorldTreeDragon": {
-    "quest_type": "EPalQuestType::Sub"
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "items": [
+        {
+          "id": "Blueprint_Furniture_PalEgg_WorldTreeDragon",
+          "count": 1
+        }
+      ],
+      "eggs": [
+        {
+          "item_id": "PalEgg_WorldTreeDragon_01",
+          "pal": "BOSS_WorldTreeDragon_otomo",
+          "level": 1,
+          "rank": 1,
+          "talent_level": -1
+        }
+      ]
+    }
   },
   "Sub_BossDefeatReward": {
     "quest_type": "EPalQuestType::Sub"
   },
   "Sub_BossRejoin_WorldTreeDragon": {
-    "quest_type": "EPalQuestType::Sub"
+    "quest_type": "EPalQuestType::Sub",
+    "rewards": {
+      "items": [
+        {
+          "id": "Blueprint_Furniture_PalEgg_WorldTreeDragon",
+          "count": 1
+        }
+      ],
+      "eggs": [
+        {
+          "item_id": "PalEgg_WorldTreeDragon_01",
+          "pal": "BOSS_WorldTreeDragon_otomo",
+          "level": 1,
+          "rank": 1,
+          "talent_level": -1
+        }
+      ]
+    }
   },
   "Sub_Breeder01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -340952,
-      "y": 107575,
-      "z": -1115
+      "x": -340952.0,
+      "y": 107575.0,
+      "z": -1115.0
     },
     "rewards": {
       "exp": 1925,
@@ -626,9 +660,9 @@
   "Sub_Breeder02": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -14110,
-      "y": -135560,
-      "z": 4790
+      "x": -14110.0,
+      "y": -135560.0,
+      "z": 4790.0
     },
     "rewards": {
       "exp": 25350,
@@ -643,9 +677,9 @@
   "Sub_Breeder03": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -48296,
-      "y": 288135,
-      "z": 673
+      "x": -48296.0,
+      "y": 288135.0,
+      "z": 673.0
     },
     "rewards": {
       "exp": 12170,
@@ -666,7 +700,7 @@
     "location": {
       "x": -697180.75,
       "y": -322452.22,
-      "z": 15741
+      "z": 15741.0
     },
     "rewards": {
       "exp": 35490,
@@ -745,9 +779,9 @@
   "Sub_Farmer01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -346423,
-      "y": 197007,
-      "z": 1029
+      "x": -346423.0,
+      "y": 197007.0,
+      "z": 1029.0
     },
     "rewards": {
       "exp": 240,
@@ -770,9 +804,9 @@
   "Sub_Farmer02": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -329082,
-      "y": 163717,
-      "z": -1311
+      "x": -329082.0,
+      "y": 163717.0,
+      "z": -1311.0
     },
     "rewards": {
       "exp": 330,
@@ -791,9 +825,9 @@
   "Sub_Farmer03": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -337585,
-      "y": 230200,
-      "z": -1656
+      "x": -337585.0,
+      "y": 230200.0,
+      "z": -1656.0
     },
     "rewards": {
       "exp": 280,
@@ -812,9 +846,9 @@
   "Sub_Farmer04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -291046,
-      "y": 203720,
-      "z": -993
+      "x": -291046.0,
+      "y": 203720.0,
+      "z": -993.0
     },
     "rewards": {
       "exp": 530,
@@ -844,7 +878,7 @@
     "location": {
       "x": -229596.77,
       "y": 167702.84,
-      "z": -1751
+      "z": -1751.0
     },
     "rewards": {
       "exp": 1031,
@@ -910,9 +944,9 @@
   "Sub_Nomad01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": 89040,
+      "x": 89040.0,
       "y": 94145.67,
-      "z": 67399
+      "z": 67399.0
     },
     "rewards": {
       "exp": 17745,
@@ -931,9 +965,9 @@
   "Sub_Nomad02": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -511240,
-      "y": -221020,
-      "z": 176
+      "x": -511240.0,
+      "y": -221020.0,
+      "z": 176.0
     },
     "rewards": {
       "exp": 25350,
@@ -973,9 +1007,9 @@
   "Sub_Nomad04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -20307,
-      "y": -131533,
-      "z": 5981
+      "x": -20307.0,
+      "y": -131533.0,
+      "z": 5981.0
     },
     "rewards": {
       "exp": 25350,
@@ -1027,9 +1061,9 @@
   "Sub_Ranger01": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": 29076,
-      "y": 406040,
-      "z": 15773
+      "x": 29076.0,
+      "y": 406040.0,
+      "z": 15773.0
     },
     "rewards": {
       "exp": 17745,
@@ -1050,7 +1084,7 @@
     "location": {
       "x": -350489.75,
       "y": -6617.2056,
-      "z": 1747
+      "z": 1747.0
     },
     "rewards": {
       "exp": 12170,
@@ -1090,9 +1124,9 @@
   "Sub_Ranger04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -181690,
-      "y": 237584,
-      "z": -1597
+      "x": -181690.0,
+      "y": 237584.0,
+      "z": -1597.0
     },
     "rewards": {
       "exp": 3550,
@@ -1151,7 +1185,7 @@
     "location": {
       "x": -272761.97,
       "y": 185543.62,
-      "z": 480
+      "z": 480.0
     },
     "rewards": {
       "exp": 25350,
@@ -1168,7 +1202,7 @@
     "location": {
       "x": -83350.34,
       "y": 137191.16,
-      "z": 8023
+      "z": 8023.0
     },
     "rewards": {
       "exp": 12170,
@@ -1185,7 +1219,7 @@
     "location": {
       "x": -272547.06,
       "y": 264756.25,
-      "z": -1464
+      "z": -1464.0
     },
     "rewards": {
       "exp": 940,
@@ -1208,9 +1242,9 @@
   "Sub_Scholar04": {
     "quest_type": "EPalQuestType::Sub",
     "location": {
-      "x": -606867,
+      "x": -606867.0,
       "y": -482761.84,
-      "z": 6967
+      "z": 6967.0
     },
     "rewards": {
       "exp": 25350,

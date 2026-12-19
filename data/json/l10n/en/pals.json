@@ -1619,6 +1619,10 @@
     "localized_name": "Panthalus",
     "description": "The last of its species, keeping its sacred duty close to heart. Even should its long obligation ever be fulfilled, its cries for its mother would only be answered by a solitary echo."
   },
+  "BOSS_KingWhale_Otomo": {
+    "localized_name": "Panthalus",
+    "description": "The last of its species, keeping its sacred duty close to heart. Even should its long obligation ever be fulfilled, its cries for its mother would only be answered by a solitary echo."
+  },
   "Kirin": {
     "localized_name": "Univolt",
     "description": "It used to be considered an emissary of the Thunder God, and thus was not hunted by people. However, after witnesses observed one die from a lightning strike, its reverence faded, and it quite literally fell into the role of a workhorse."
@@ -3280,6 +3284,10 @@
     "description": "Compared to SheepBall, it has finer wool and a temperament more suited for domestication. However, it has historically always been kept as a pet. Cuteness is considered a virtue."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "A shadow of its former self, this mysterious Pal descended upon the Palpagos long ago. Bringing ruin and calamity, it was sealed away for millennia until it was ultimately defeated by a certain Pal Tamer"
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "A shadow of its former self, this mysterious Pal descended upon the Palpagos long ago. Bringing ruin and calamity, it was sealed away for millennia until it was ultimately defeated by a certain Pal Tamer"
   },

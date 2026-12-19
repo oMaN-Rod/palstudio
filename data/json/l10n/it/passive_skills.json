@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Cellule sconosciute",
-    "description": "Attacco <NumBlue_13>+</>10.0<NumBlue_13>%</> Resistenza al danno di attributo fuoco: 15.0% Resistenza al danno di attributo elettricità: 15.0%"
+    "description": "Attacco +10.0% Resistenza al danno di attributo fuoco: 15.0% Resistenza al danno di attributo elettricità: 15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "Aumento dell'attacco Liv. 1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Coach guaritore",
-    "description": "Tasso di recupero naturale PV del giocatore <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Tasso di recupero naturale PV del giocatore +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Prolungamento dell'invincibilità in schivata",
@@ -537,7 +537,7 @@
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "Stato di quiete",
-    "description": "Riduzione del tempo di recupero delle abilità attive: 30.0% Attacco <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Riduzione del tempo di recupero delle abilità attive: 30.0% Attacco +10.0%"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "Impazienza",
@@ -597,15 +597,15 @@
   },
   "Deffence_up2": {
     "localized_name": "Corpo robusto",
-    "description": "Difesa <NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>Immunità</> al tentennamento"
+    "description": "Difesa +20.0% Immunità al tentennamento"
   },
   "Deffence_up2_2": {
     "localized_name": "Peso massimo",
-    "description": "Difesa <NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>Immunità</> al respingimento"
+    "description": "Difesa +20.0% Immunità al respingimento"
   },
   "Deffence_up3": {
     "localized_name": "Corpo di diamante",
-    "description": "Difesa <NumBlue_13>+</>30.0<NumBlue_13>%</> <Status_Up>Immunità</> al tentennamento <Status_Up>Immunità</> al respingimento"
+    "description": "Difesa +30.0% Immunità al tentennamento Immunità al respingimento"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Riduzione del danno da esplosione",
@@ -613,11 +613,11 @@
   },
   "DesertBoss": {
     "localized_name": "Extraterritorialità",
-    "description": "Le vendite migliorano di <NumBlue_13>+</>25.0<NumBlue_13>%</>. (Effetto non cumulabile) Quando combatte insieme a te, tutti gli atti illeciti diventano legali."
+    "description": "Le vendite migliorano di +25.0%. (Effetto non cumulabile) Quando combatte insieme a te, tutti gli atti illeciti diventano legali."
   },
   "ElectricBoss": {
     "localized_name": "Cuore ardente",
-    "description": "Mentre è in fiamme, recupera rapidamente i PV Per ogni secondo di danza del giocatore, attacco e difesa di Axel <NumBlue_13>+</>3.0<NumBlue_13>%</> Questo effetto è incrementabile fino a 30 volte. Trascorsi 10 secondi dall'ultimo incremento, perde 3 incrementi al secondo."
+    "description": "Mentre è in fiamme, recupera rapidamente i PV Per ogni secondo di danza del giocatore, attacco e difesa di Axel +3.0% Questo effetto è incrementabile fino a 30 volte. Trascorsi 10 secondi dall'ultimo incremento, perde 3 incrementi al secondo."
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Giocare con l'acqua",
@@ -1129,7 +1129,7 @@
   },
   "ForestBoss": {
     "localized_name": "Dolce supporto",
-    "description": "Danni ai Pal -999.0% Danni agli umani <NumBlue_13>+</>150.0<NumBlue_13>%</>"
+    "description": "Danni ai Pal -999.0% Danni agli umani +150.0%"
   },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Incremento del grado di fiducia dei Pal in squadra",
@@ -1141,27 +1141,27 @@
   },
   "GYM_BlackGriffon_otomo": {
     "localized_name": "Mutamento biologico",
-    "description": "I punti SAN non diminuiscono. Quando è in squadra, -50% al costo delle operazioni. (Effetto non cumulabile) Quando è nella base, i Pal assegnati al ranch per Pal hanno <NumBlue_13>+</>50.0<NumBlue_13>%</> alla velocità di deposizione delle uova. (Effetto non cumulabile)"
+    "description": "I punti SAN non diminuiscono. Quando è in squadra, -50% al costo delle operazioni. (Effetto non cumulabile) Quando è nella base, i Pal assegnati al ranch per Pal hanno +50.0% alla velocità di deposizione delle uova. (Effetto non cumulabile)"
   },
   "GYM_BlueSkyDragon_otomo": {
     "localized_name": "Perfezione impeccabile",
-    "description": "<Status_Up>Immunità</> a tutte le alterazioni di stato Riduzione del danno di tutti gli attributi: 15.0<NumBlue_13>%</> Incremento della velocità di movimento: <NumBlue_13>+</>20.0<NumBlue_13>%</> Resistenza massima: <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Immunità a tutte le alterazioni di stato Riduzione del danno di tutti gli attributi: 15.0% Incremento della velocità di movimento: +20.0% Resistenza massima: +50.0%"
   },
   "GYM_ElecPanda_Otomo": {
     "localized_name": "All'attacco!",
-    "description": "Attacco e Difesa <NumBlue_13>+</>50.0<NumBlue_13>%</> mentre attacca con l'abilità compagno Quando è in squadra, alla sconfitta di un nemico, 10% di probabilità di ottenere denaro. (Effetto non cumulabile)"
+    "description": "Attacco e Difesa +50.0% mentre attacca con l'abilità compagno Quando è in squadra, alla sconfitta di un nemico, 10% di probabilità di ottenere denaro. (Effetto non cumulabile)"
   },
   "GYM_Horus_otomo": {
     "localized_name": "Signore delle sabbie",
-    "description": "Quando è in squadra, la quantità di prove della taglia ottenute aumenta di <NumBlue_13>+</>100.0<NumBlue_13>%</>. (Effetto non cumulabile) Quando combatte insieme a te, tutti gli atti illeciti diventano legali."
+    "description": "Quando è in squadra, la quantità di prove della taglia ottenute aumenta di +100.0%. (Effetto non cumulabile) Quando combatte insieme a te, tutti gli atti illeciti diventano legali."
   },
   "GYM_LilyQueen_otomo": {
     "localized_name": "Incoraggiamento sincero",
-    "description": "Quando l'abilità compagno è attiva, il bersaglio delle cure aumenta l'attacco di <NumBlue_13>+</>50.0<NumBlue_13>%</> per 30 secondi."
+    "description": "Quando l'abilità compagno è attiva, il bersaglio delle cure aumenta l'attacco di +50.0% per 30 secondi."
   },
   "GYM_MoonQueen_otomo": {
     "localized_name": "Luna del fiore folle",
-    "description": "Di notte, velocità di movimento del giocatore <NumBlue_13>+</>15.0<NumBlue_13>%</> (Effetto non cumulabile) Danni degli attacchi ravvicinati del giocatore <NumBlue_13>+</>20.0<NumBlue_13>%</> (Effetto non cumulabile) Velocità degli attacchi ravvicinati del giocatore <NumBlue_13>+</>20.0<NumBlue_13>%</> (Effetto non cumulabile)"
+    "description": "Di notte, velocità di movimento del giocatore +15.0% (Effetto non cumulabile) Danni degli attacchi ravvicinati del giocatore +20.0% (Effetto non cumulabile) Velocità degli attacchi ravvicinati del giocatore +20.0% (Effetto non cumulabile)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "Leader della Milizia volontaria di Palpagos",
@@ -1173,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Leader del Sindacato di Rayne",
-    "description": "Attacco <NumBlue_13>+</>20.0<NumBlue_13>%</> Incremento della velocità di movimento: <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Attacco +20.0% Incremento della velocità di movimento: +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Leader del clan dei fiori di luna",
@@ -1193,11 +1193,11 @@
   },
   "GYM_ThunderDragonMan_otomo": {
     "localized_name": "Ritmo primordiale",
-    "description": "Alterazione di stato |In fiamme|: <Status_Up>Immune</> Per ogni secondo di danza del giocatore, attacco e difesa di Axel & Orserk <NumBlue_13>+</>1.0<NumBlue_13>%</> Questo effetto è incrementabile fino a 30 volte. Trascorsi 10 secondi dall'ultimo incremento, perde 3 incrementi al secondo."
+    "description": "Alterazione di stato |In fiamme|: Immune Per ogni secondo di danza del giocatore, attacco e difesa di Axel & Orserk +1.0% Questo effetto è incrementabile fino a 30 volte. Trascorsi 10 secondi dall'ultimo incremento, perde 3 incrementi al secondo."
   },
   "GrassBoss": {
     "localized_name": "Dammelo subito!",
-    "description": "Quando è in squadra, la quantità di oggetti ottenuta sconfiggendo i nemici aumenta di <NumBlue_13>+</>30.0<NumBlue_13>%</>. (Effetto non cumulabile) Quando è in squadra, sconfiggendo un nemico hai il 10% di possibilità di ottenere del denaro. (Effetto non cumulabile)"
+    "description": "Quando è in squadra, la quantità di oggetti ottenuta sconfiggendo i nemici aumenta di +30.0%. (Effetto non cumulabile) Quando è in squadra, sconfiggendo un nemico hai il 10% di possibilità di ottenere del denaro. (Effetto non cumulabile)"
   },
   "HP_ACC_up1": {
     "localized_name": "Aumento dei PV Liv. 1",
@@ -1241,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Leggenda",
-    "description": "Attacco <NumBlue_13>+</>20.0<NumBlue_13>%</> Difesa <NumBlue_13>+</>20.0<NumBlue_13>%</> Incremento della velocità di movimento: <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Attacco +20.0% Difesa +20.0% Incremento della velocità di movimento: +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Aumento capacità trasporto Liv. 1",
@@ -1273,35 +1273,35 @@
   },
   "MiniNushi": {
     "localized_name": "Pezzo grosso",
-    "description": "Incremento del danno di attributo acqua: 5.0% Incremento del danno di attributo ghiaccio: 5.0% Difesa <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Incremento del danno di attributo acqua: 5.0% Incremento del danno di attributo ghiaccio: 5.0% Difesa +5.0%"
   },
   "MoveSpeed_up_1": {
     "localized_name": "Rapidità",
-    "description": "Incremento della velocità di movimento: <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Incremento della velocità di movimento: +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Velocista",
-    "description": "Incremento della velocità di movimento: <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Incremento della velocità di movimento: +20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Velocità divina",
-    "description": "Incremento della velocità di movimento: <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Incremento della velocità di movimento: +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Babysitter",
-    "description": "Quando è nella base, velocità di deposizione delle uova dei Pal assegnati al ranch per Pal <NumBlue_13>+</>30.0<NumBlue_13>%</>, velocità di schiusa <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Quando è nella base, velocità di deposizione delle uova dei Pal assegnati al ranch per Pal +30.0%, velocità di schiusa +30.0%"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Corazzato",
-    "description": "<Status_Up>Immunità</> ai danni da esplosione"
+    "description": "Immunità ai danni da esplosione"
   },
   "MutationPal_Immortal": {
     "localized_name": "Immortale",
-    "description": "Assorbe 5.0% del danno inflitto, curando i PV. Recupero naturale dei PV dei Pal <NumBlue_13>+</>100.0<NumBlue_13>%</> Attacco <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Assorbe 5.0% del danno inflitto, curando i PV. Recupero naturale dei PV dei Pal +100.0% Attacco +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Mutazione idiosincratica",
-    "description": "Recupero naturale dei PV di Pal e giocatore <NumBlue_13>+</>50.0<NumBlue_13>%</> Difesa <NumBlue_13>+</>25.0<NumBlue_13>%</> Alterazione di stato |Veleno|: <Status_Up>Immune</> Alterazione di stato |In fiamme|: <Status_Up>Immune</>"
+    "description": "Recupero naturale dei PV di Pal e giocatore +50.0% Difesa +25.0% Alterazione di stato |Veleno|: Immune Alterazione di stato |In fiamme|: Immune"
   },
   "NightOwl": {
     "localized_name": "Nottambulo",
@@ -1321,7 +1321,7 @@
   },
   "Nushi": {
     "localized_name": "Dominatore",
-    "description": "Incremento del danno di attributo acqua: 20.0% Incremento del danno di attributo ghiaccio: 20.0% Difesa <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Incremento del danno di attributo acqua: 20.0% Incremento del danno di attributo ghiaccio: 20.0% Difesa +20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Potere del sangue",
@@ -1429,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Anti-stanchezza",
-    "description": "Riduzione del consumo di resistenza del giocatore <NumBlue_13>+5,0%</>"
+    "description": "Riduzione del consumo di resistenza del giocatore +5,0%"
   },
   "Rare": {
     "localized_name": "Fortunato",
@@ -1437,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Maestro della ricarica",
-    "description": "Velocità di ricarica del giocatore <NumBlue_13>+</>4.0<NumBlue_13>%</>"
+    "description": "Velocità di ricarica del giocatore +4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Corpo leggero",
@@ -1449,7 +1449,7 @@
   },
   "SakurajimaBoss": {
     "localized_name": "Lama dello splendore lunare",
-    "description": "Di notte, velocità di movimento del giocatore <NumBlue_13>+</>15.0<NumBlue_13>%</> (Effetto non cumulabile) Quando combatte insieme a te, gli attacchi ravvicinati del giocatore non consumano resistenza e sono sempre colpi critici."
+    "description": "Di notte, velocità di movimento del giocatore +15.0% (Effetto non cumulabile) Quando combatte insieme a te, gli attacchi ravvicinati del giocatore non consumano resistenza e sono sempre colpi critici."
   },
   "SalePrice_Down_1": {
     "localized_name": "Malandato",
@@ -1457,11 +1457,11 @@
   },
   "SalePrice_Up_1": {
     "localized_name": "Nobile",
-    "description": "Miglioramento delle vendite: <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Miglioramento delle vendite: +5.0%"
   },
   "SalePrice_Up_2": {
     "localized_name": "Ottimo pedigree",
-    "description": "Miglioramento delle vendite: <NumBlue_13>+</>3.0<NumBlue_13>%</>"
+    "description": "Miglioramento delle vendite: +3.0%"
   },
   "Salvation": {
     "localized_name": "Salvatore",
@@ -1469,27 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Condivisione",
-    "description": "Oggetti ottenuti da questo Pal <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Oggetti ottenuti da questo Pal +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Servizio spirituale",
-    "description": "Oggetti ottenuti da questo Pal <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Oggetti ottenuti da questo Pal +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Danza munifica",
-    "description": "Oggetti ottenuti da questo Pal <NumBlue_13>+</>100.0<NumBlue_13>%</>"
+    "description": "Oggetti ottenuti da questo Pal +100.0%"
   },
   "SnowBoss": {
     "localized_name": "Ristrutturazione genetica",
-    "description": "I punti SAN non diminuiscono. Quando è nella base, <NumBlue_13>+</>30.0<NumBlue_13>%</> alla velocità di ricerca. (Effetto non cumulabile) Quando è nella base, <NumBlue_13>+</>2.0<NumBlue_13>%</> alla probabilità di mutazioni. (Effetto non cumulabile)"
+    "description": "I punti SAN non diminuiscono. Quando è nella base, +30.0% alla velocità di ricerca. (Effetto non cumulabile) Quando è nella base, +2.0% alla probabilità di mutazioni. (Effetto non cumulabile)"
   },
   "SnowTigerBeastman_otomo": {
     "localized_name": "Determinazione incrollabile",
-    "description": "<Status_Up>Immunità</> al tentennamento <Status_Up>Immunità</> al respingimento Quando attacca con l'abilità compagno, attacco e difesa di Bjorn e Bastigor <NumBlue_13>+</>30.0<NumBlue_13>%</> per 15 secondi. (Effetto non cumulabile)"
+    "description": "Immunità al tentennamento Immunità al respingimento Quando attacca con l'abilità compagno, attacco e difesa di Bjorn e Bastigor +30.0% per 15 secondi. (Effetto non cumulabile)"
   },
   "SorajimaBoss": {
     "localized_name": "Come uno specchio d'acqua",
-    "description": "<Status_Up>Immunità</> a tutte le alterazioni di stato <NumBlue_13>+</>500.0<NumBlue_13>%</> alla velocità di recupero naturale dei PV Il danno diventa tanto più alto quanto più alti sono i tuoi PV (fino a un massimo di <NumBlue_13>+</>50.0<NumBlue_13>%</>)"
+    "description": "Immunità a tutte le alterazioni di stato +500.0% alla velocità di recupero naturale dei PV Il danno diventa tanto più alto quanto più alti sono i tuoi PV (fino a un massimo di +50.0%)"
   },
   "SphereModule_Curve": {
     "localized_name": "Curva sfera +1",
@@ -1521,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Resistenza infinita",
-    "description": "Resistenza massima: <NumBlue_13>+</>50.0<NumBlue_13>%</> *Solo per i Pal che puoi cavalcare"
+    "description": "Resistenza massima: +50.0% *Solo per i Pal che puoi cavalcare"
   },
   "Stamina_Up_2": {
     "localized_name": "Energia della gioventù",
-    "description": "Resistenza massima: <NumBlue_13>+</>25.0<NumBlue_13>%</> *Solo per i Pal che puoi cavalcare"
+    "description": "Resistenza massima: +25.0% *Solo per i Pal che puoi cavalcare"
   },
   "Stamina_Up_3": {
     "localized_name": "Moto perpetuo",
-    "description": "Resistenza massima: <NumBlue_13>+</>75.0<NumBlue_13>%</> *Solo per i Pal che puoi cavalcare"
+    "description": "Resistenza massima: +75.0% *Solo per i Pal che puoi cavalcare"
   },
   "StonDrop_Boost_1": {
     "localized_name": "Bonus attività mineraria Liv. 1",
@@ -1557,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Nuoto aggraziato",
-    "description": "Incremento della velocità di movimento sull'acqua: <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Incremento della velocità di movimento sull'acqua: +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Gran nuotatore",
-    "description": "Incremento della velocità di movimento sull'acqua: <NumBlue_13>+</>40.0<NumBlue_13>%</>"
+    "description": "Incremento della velocità di movimento sull'acqua: +40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Dio delle onde",
-    "description": "Incremento della velocità di movimento sull'acqua: <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Incremento della velocità di movimento sull'acqua: +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Resistenza al freddo Liv. 1",
@@ -1633,7 +1633,7 @@
   },
   "VikingBoss": {
     "localized_name": "Tenacia assoluta",
-    "description": "<Status_Up>Immunità</> al tentennamento <Status_Up>Immunità</> al respingimento Quando ricevi danni letali resisti con 1 PV, per 10 secondi diventi invincibile e il tuo attacco aumenta di <NumBlue_13>+</>100.0<NumBlue_13>%</>. Al termine di questo effetto, rimani in fin di vita."
+    "description": "Immunità al tentennamento Immunità al respingimento Quando ricevi danni letali resisti con 1 PV, per 10 secondi diventi invincibile e il tuo attacco aumenta di +100.0%. Al termine di questo effetto, rimani in fin di vita."
   },
   "Witch": {
     "localized_name": "Strega",
@@ -1685,15 +1685,15 @@
   },
   "WorldTreeDragon": {
     "localized_name": "Omeostasi",
-    "description": "Aumenta il recupero naturale dei PV dei Pal di <NumBlue_13>+</>1000.0<NumBlue_13>%</> mentre lo cavalchi, e rende il giocatore immune agli attacchi dei nemici (ma ancora vulnerabile alla morte istantanea). Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
+    "description": "Aumenta il recupero naturale dei PV dei Pal di +1000.0% mentre lo cavalchi, e rende il giocatore immune agli attacchi dei nemici (ma ancora vulnerabile alla morte istantanea). Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
   },
   "WorldTree_ATK": {
     "localized_name": "Lama sacra a doppio filo",
-    "description": "Attacco <NumBlue_13>+</>50.0<NumBlue_13>%</> Difesa -30.0<NumRed_13>%</> Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
+    "description": "Attacco +50.0% Difesa -30.0% Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Divinità distruttrice",
-    "description": "Attacco <NumBlue_13>+</>40.0<NumBlue_13>%</> Difesa <NumBlue_13>+</>20.0<NumBlue_13>%</> PV massimi -50.0<NumRed_13>%</> Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
+    "description": "Attacco +40.0% Difesa +20.0% PV massimi -50.0% Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Mano del diavolo",
@@ -1701,11 +1701,11 @@
   },
   "WorldTree_DEF": {
     "localized_name": "Muro vivente del santuario",
-    "description": "Difesa <NumBlue_13>+</>50.0<NumBlue_13>%</> Attacco -30.0<NumRed_13>%</> Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
+    "description": "Difesa +50.0% Attacco -30.0% Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
   },
   "WorldTree_FullStomach": {
     "localized_name": "Raccolto dell'albero sacro",
-    "description": "Resistenza al calo della sazietà <NumBlue_13>+50,0%</> PV massimi -20.0<NumRed_13>%</> Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
+    "description": "Resistenza al calo della sazietà +50,0% PV massimi -20.0% Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Salto dimensionale",

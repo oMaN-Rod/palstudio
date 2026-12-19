@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Otherworldly Cells",
-    "description": "Attack <NumBlue_13>+</>10.0<NumBlue_13>%</> Fire Damage Reduction 15.0% Electric Damage Reduction 15.0%"
+    "description": "Attack +10.0% Fire Damage Reduction 15.0% Electric Damage Reduction 15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "Attack Up Lv. 1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Healing Coach",
-    "description": "Player Auto Health Regeneration Rate <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Player Auto Health Regeneration Rate +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Extended Dodge Invincibility",
@@ -537,7 +537,7 @@
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "Serenity",
-    "description": "Active skill cooldown reduction 30.0% Attack <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Active skill cooldown reduction 30.0% Attack +10.0%"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "Impatient",
@@ -597,15 +597,15 @@
   },
   "Deffence_up2": {
     "localized_name": "Burly Body",
-    "description": "Defense <NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>Immune</> to Flinch"
+    "description": "Defense +20.0% Immune to Flinch"
   },
   "Deffence_up2_2": {
     "localized_name": "Heavyweight",
-    "description": "Defense <NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>Immune</> to Knockback"
+    "description": "Defense +20.0% Immune to Knockback"
   },
   "Deffence_up3": {
     "localized_name": "Diamond Body",
-    "description": "Defense <NumBlue_13>+</>30.0<NumBlue_13>%</> <Status_Up>Immune</> to Flinch <Status_Up>Immune</> to Knockback"
+    "description": "Defense +30.0% Immune to Flinch Immune to Knockback"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Explosion Immunity",
@@ -613,11 +613,11 @@
   },
   "DesertBoss": {
     "localized_name": "Above the Law",
-    "description": "Merchant price bonus <NumBlue_13>+</>25.0<NumBlue_13>%</> (Does not stack) While fighting together, all criminal acts become legal."
+    "description": "Merchant price bonus +25.0% (Does not stack) While fighting together, all criminal acts become legal."
   },
   "ElectricBoss": {
     "localized_name": "Flameheart",
-    "description": "Faster Health recovery when afflicted with Burn. Every time the Player dances for 1 second, Increase Axel's Attack and Defense by <NumBlue_13>+</>3.0<NumBlue_13>%</> This effect stacks up to 30 times. Once 10 seconds have passed after the last application, the stack decreases by 3 every second."
+    "description": "Faster Health recovery when afflicted with Burn. Every time the Player dances for 1 second, Increase Axel's Attack and Defense by +3.0% This effect stacks up to 30 times. Once 10 seconds have passed after the last application, the stack decreases by 3 every second."
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Hydromaniac",
@@ -1129,7 +1129,7 @@
   },
   "ForestBoss": {
     "localized_name": "Defender's Verdict",
-    "description": "Deal -999.0% damage to Pals. Damage dealt to humans <NumBlue_13>+</>150.0<NumBlue_13>%</>."
+    "description": "Deal -999.0% damage to Pals. Damage dealt to humans +150.0%."
   },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Party Pal Trust Boost",
@@ -1141,27 +1141,27 @@
   },
   "GYM_BlackGriffon_otomo": {
     "localized_name": "Modified Organism",
-    "description": "SAN values do not decrease. While in party, the cost of surgery is -50%. (Does not stack) While at a base, for Pals assigned to a Breeding Farm: Egg Production Speed <NumBlue_13>+</>50.0<NumBlue_13>%</> (Does not stack)"
+    "description": "SAN values do not decrease. While in party, the cost of surgery is -50%. (Does not stack) While at a base, for Pals assigned to a Breeding Farm: Egg Production Speed +50.0% (Does not stack)"
   },
   "GYM_BlueSkyDragon_otomo": {
     "localized_name": "Flawless",
-    "description": "<Status_Up>Immune</> to all status effects. All Elemental Damage Reduction 15.0<NumBlue_13>%</> Movement Speed <NumBlue_13>+</>20.0<NumBlue_13>%</> Max Stamina <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Immune to all status effects. All Elemental Damage Reduction 15.0% Movement Speed +20.0% Max Stamina +50.0%"
   },
   "GYM_ElecPanda_Otomo": {
     "localized_name": "Get 'Em!",
-    "description": "While attacking with its Partner Skill, increase Attack and Defense by <NumBlue_13>+</>50.0<NumBlue_13>%</> While in party, enemies have a 10% chance of dropping Gold Coins when defeated. (Does not stack)"
+    "description": "While attacking with its Partner Skill, increase Attack and Defense by +50.0% While in party, enemies have a 10% chance of dropping Gold Coins when defeated. (Does not stack)"
   },
   "GYM_Horus_otomo": {
     "localized_name": "Lord of the Sands",
-    "description": "While in party, increases the number of Successful Bounty Tokens dropped by <NumBlue_13>+</>100.0<NumBlue_13>%</>. (Does not stack) While fighting together, all criminal acts become legal."
+    "description": "While in party, increases the number of Successful Bounty Tokens dropped by +100.0%. (Does not stack) While fighting together, all criminal acts become legal."
   },
   "GYM_LilyQueen_otomo": {
     "localized_name": "Loving Encouragement",
-    "description": "When Partner Skill is activated, increase the healed target's Attack for 30 seconds by <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "When Partner Skill is activated, increase the healed target's Attack for 30 seconds by +50.0%"
   },
   "GYM_MoonQueen_otomo": {
     "localized_name": "Lunatic Bloom",
-    "description": "Player Movement Speed <NumBlue_13>+</>15.0<NumBlue_13>%</> at night. (Does not stack) Player melee damage <NumBlue_13>+</>20.0<NumBlue_13>%</> (Does not stack) Player melee attack speed <NumBlue_13>+</>20.0<NumBlue_13>%</> (Does not stack)"
+    "description": "Player Movement Speed +15.0% at night. (Does not stack) Player melee damage +20.0% (Does not stack) Player melee attack speed +20.0% (Does not stack)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "PIDF Commander",
@@ -1173,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Rayne Syndicate Boss",
-    "description": "Attack <NumBlue_13>+</>20.0<NumBlue_13>%</> Movement Speed <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Attack +20.0% Movement Speed +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Leader of the Moonflowers",
@@ -1193,11 +1193,11 @@
   },
   "GYM_ThunderDragonMan_otomo": {
     "localized_name": "Prime Beat",
-    "description": "<Status_Up>Immune</> to Burn damage. Every time the Player dances for 1 second, Increase Axel & Orserk's Attack and Defense by <NumBlue_13>+</>1.0<NumBlue_13>%</> This effect stacks up to 30 times. Once 10 seconds have passed after the last application, the stack decreases by 3 every second."
+    "description": "Immune to Burn damage. Every time the Player dances for 1 second, Increase Axel & Orserk's Attack and Defense by +1.0% This effect stacks up to 30 times. Once 10 seconds have passed after the last application, the stack decreases by 3 every second."
   },
   "GrassBoss": {
     "localized_name": "Gimme That!",
-    "description": "While in party, increases the number of items dropped when an enemy is defeated by <NumBlue_13>+</>30.0<NumBlue_13>%</>. (Does not stack) While in party, enemies have a 10% chance of dropping Gold Coins when defeated. (Does not stack)"
+    "description": "While in party, increases the number of items dropped when an enemy is defeated by +30.0%. (Does not stack) While in party, enemies have a 10% chance of dropping Gold Coins when defeated. (Does not stack)"
   },
   "HP_ACC_up1": {
     "localized_name": "Health Up Lv. 1",
@@ -1241,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Legend",
-    "description": "Attack <NumBlue_13>+</>20.0<NumBlue_13>%</> Defense <NumBlue_13>+</>20.0<NumBlue_13>%</> Movement Speed <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Attack +20.0% Defense +20.0% Movement Speed +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Max Carrying Capacity Lv. 1",
@@ -1273,23 +1273,23 @@
   },
   "MiniNushi": {
     "localized_name": "Whopper",
-    "description": "Water Attack Damage Increase 5.0% Ice Attack Damage Increase 5.0% Defense <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Water Attack Damage Increase 5.0% Ice Attack Damage Increase 5.0% Defense +5.0%"
   },
   "MoveSpeed_up_1": {
     "localized_name": "Nimble",
-    "description": "Movement Speed <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Movement Speed +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Runner",
-    "description": "Movement Speed <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Movement Speed +20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Swift",
-    "description": "Movement Speed <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Movement Speed +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Babysitter",
-    "description": "While at a base, increases Pal Egg production speed by <NumBlue_13>+</>30.0<NumBlue_13>%</> and incubation speed by <NumBlue_13>+</>30.0<NumBlue_13>%</> for Pals assigned to a Breeding Farm."
+    "description": "While at a base, increases Pal Egg production speed by +30.0% and incubation speed by +30.0% for Pals assigned to a Breeding Farm."
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Heavily Armored",
@@ -1297,11 +1297,11 @@
   },
   "MutationPal_Immortal": {
     "localized_name": "Immortality",
-    "description": "Absorbs 5.0% of damage dealt and restores Health. Pal Auto Health Regeneration Rate <NumBlue_13>+</>100.0<NumBlue_13>%</> Attack <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Absorbs 5.0% of damage dealt and restores Health. Pal Auto Health Regeneration Rate +100.0% Attack +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Idiosyncratic",
-    "description": "Pal and Player Auto Health Regeneration Rate <NumBlue_13>+</>50.0<NumBlue_13>%</> Defense <NumBlue_13>+</>25.0<NumBlue_13>%</> <Status_Up>Immune</> to Poison Damage <Status_Up>Immune</> to Burn Damage"
+    "description": "Pal and Player Auto Health Regeneration Rate +50.0% Defense +25.0% Immune to Poison Damage Immune to Burn Damage"
   },
   "NightOwl": {
     "localized_name": "Night Owl",
@@ -1321,7 +1321,7 @@
   },
   "Nushi": {
     "localized_name": "Lunker",
-    "description": "Water Attack Damage Increase 20.0% Ice Attack Damage Increase 20.0% Defense <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Water Attack Damage Increase 20.0% Ice Attack Damage Increase 20.0% Defense +20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Blood Is Fuel",
@@ -1429,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Wellness Watcher",
-    "description": "Player Stamina Consumption Reduction <NumBlue_13>+5.0%</>"
+    "description": "Player Stamina Consumption Reduction +5.0%"
   },
   "Rare": {
     "localized_name": "Lucky",
@@ -1437,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Reload Master",
-    "description": "Player Reload Speed <NumBlue_13>+</>4.0<NumBlue_13>%</>"
+    "description": "Player Reload Speed +4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Lightfooted",
@@ -1449,7 +1449,7 @@
   },
   "SakurajimaBoss": {
     "localized_name": "Moonflower Blade",
-    "description": "Player Movement Speed <NumBlue_13>+</>15.0<NumBlue_13>%</> at night. (Does not stack) While fighting together, Player melee attacks do not consume Stamina, and are always critical hits."
+    "description": "Player Movement Speed +15.0% at night. (Does not stack) While fighting together, Player melee attacks do not consume Stamina, and are always critical hits."
   },
   "SalePrice_Down_1": {
     "localized_name": "Shabby",
@@ -1457,11 +1457,11 @@
   },
   "SalePrice_Up_1": {
     "localized_name": "Noble",
-    "description": "Merchant price bonus <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Merchant price bonus +5.0%"
   },
   "SalePrice_Up_2": {
     "localized_name": "Fine Furs",
-    "description": "Merchant price bonus <NumBlue_13>+</>3.0<NumBlue_13>%</>"
+    "description": "Merchant price bonus +3.0%"
   },
   "Salvation": {
     "localized_name": "Savior",
@@ -1469,27 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Sharing is Caring",
-    "description": "Drop Items obtained from this Pal <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Drop Items obtained from this Pal +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Service-Minded",
-    "description": "Drop Items obtained from this Pal <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Drop Items obtained from this Pal +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Lavish Hospitality",
-    "description": "Drop Items obtained from this Pal <NumBlue_13>+</>100.0<NumBlue_13>%</>"
+    "description": "Drop Items obtained from this Pal +100.0%"
   },
   "SnowBoss": {
     "localized_name": "DNA Modification",
-    "description": "SAN values do not decrease. While at a base, increases research speed by <NumBlue_13>+</>30.0<NumBlue_13>%</>. (Does not stack) While at a base, increases the odds of mutations by <NumBlue_13>+</>2.0<NumBlue_13>%</>. (Does not stack)"
+    "description": "SAN values do not decrease. While at a base, increases research speed by +30.0%. (Does not stack) While at a base, increases the odds of mutations by +2.0%. (Does not stack)"
   },
   "SnowTigerBeastman_otomo": {
     "localized_name": "Conviction",
-    "description": "<Status_Up>Immune</> to Flinch. <Status_Up>Immune</> to Knockback. Bjorn & Bastigor get <NumBlue_13>+</>30.0<NumBlue_13>%</> to Attack and Defense for 15 seconds when Partner Skill is used to attack. (Does not stack)"
+    "description": "Immune to Flinch. Immune to Knockback. Bjorn & Bastigor get +30.0% to Attack and Defense for 15 seconds when Partner Skill is used to attack. (Does not stack)"
   },
   "SorajimaBoss": {
     "localized_name": "Still Waters",
-    "description": "<Status_Up>Immune</> to all status effects. Auto Health Recovery Speed <NumBlue_13>+</>500.0<NumBlue_13>%</> Damage increases with higher Health. (Max <NumBlue_13>+</>50.0<NumBlue_13>%</>)"
+    "description": "Immune to all status effects. Auto Health Recovery Speed +500.0% Damage increases with higher Health. (Max +50.0%)"
   },
   "SphereModule_Curve": {
     "localized_name": "Sphere Curve +1",
@@ -1521,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Infinite Stamina",
-    "description": "Max Stamina <NumBlue_13>+</>50.0<NumBlue_13>%</> *This effect is only valid for rideable Pals."
+    "description": "Max Stamina +50.0% *This effect is only valid for rideable Pals."
   },
   "Stamina_Up_2": {
     "localized_name": "Fit as a Fiddle",
-    "description": "Max Stamina <NumBlue_13>+</>25.0<NumBlue_13>%</> *This effect is only valid for rideable Pals."
+    "description": "Max Stamina +25.0% *This effect is only valid for rideable Pals."
   },
   "Stamina_Up_3": {
     "localized_name": "Eternal Engine",
-    "description": "Max Stamina <NumBlue_13>+</>75.0<NumBlue_13>%</> *This effect is only valid for rideable Pals."
+    "description": "Max Stamina +75.0% *This effect is only valid for rideable Pals."
   },
   "StonDrop_Boost_1": {
     "localized_name": "Mining Yield Up Lv. 1",
@@ -1557,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Sleek Stroke",
-    "description": "Movement Speed on water <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Movement Speed on water +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Ace Swimmer",
-    "description": "Movement Speed on water <NumBlue_13>+</>40.0<NumBlue_13>%</>"
+    "description": "Movement Speed on water +40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "King of the Waves",
-    "description": "Movement Speed on water <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Movement Speed on water +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Cold Resistance Lv. 1",
@@ -1633,7 +1633,7 @@
   },
   "VikingBoss": {
     "localized_name": "Tenacity",
-    "description": "<Status_Up>Immune</> to Flinch. <Status_Up>Immune</> to Knockback. Survives lethal damage with 1 Health and becomes invincible with <NumBlue_13>+</>100.0<NumBlue_13>%</> Attack for 10 seconds. When effect ends, becomes incapacitated."
+    "description": "Immune to Flinch. Immune to Knockback. Survives lethal damage with 1 Health and becomes invincible with +100.0% Attack for 10 seconds. When effect ends, becomes incapacitated."
   },
   "Witch": {
     "localized_name": "Siren of the Void",
@@ -1685,35 +1685,35 @@
   },
   "WorldTreeDragon": {
     "localized_name": "Homeostasis",
-    "description": "Pal Auto Health Regeneration Rate <NumBlue_13>+</>1000.0<NumBlue_13>%</> While mounted, nullifies damage the Player takes from enemy attacks (excluding K.O. effects). World Tree resources will not vanish when approached."
+    "description": "Pal Auto Health Regeneration Rate +1000.0% While mounted, nullifies damage the Player takes from enemy attacks (excluding K.O. effects). World Tree resources will not vanish when approached."
   },
   "WorldTree_ATK": {
     "localized_name": "Twin-Edged Holy Blade",
-    "description": "Attack <NumBlue_13>+</>50.0<NumBlue_13>%</> Defense -30.0<NumRed_13>%</> World Tree resources will not vanish when approached."
+    "description": "Attack +50.0% Defense -30.0% World Tree resources will not vanish when approached."
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "God of Destruction",
-    "description": "Attack <NumBlue_13>+</>40.0<NumBlue_13>%</> Defense <NumBlue_13>+</>20.0<NumBlue_13>%</> Max Health -50.0<NumRed_13>%</> World Tree resources will not vanish when approached."
+    "description": "Attack +40.0% Defense +20.0% Max Health -50.0% World Tree resources will not vanish when approached."
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Demon’s Hand",
-    "description": "Work Speed <NumBlue_13>+</>90.0<NumBlue_13>%</> SAN drops <NumRed_13>+15.0%</> faster. World Tree resources will not vanish when approached."
+    "description": "Work Speed +90.0% SAN drops +15.0% faster. World Tree resources will not vanish when approached."
   },
   "WorldTree_DEF": {
     "localized_name": "Sanctified Meat Shield",
-    "description": "Defense <NumBlue_13>+</>50.0<NumBlue_13>%</> Attack -30.0<NumRed_13>%</> World Tree resources will not vanish when approached."
+    "description": "Defense +50.0% Attack -30.0% World Tree resources will not vanish when approached."
   },
   "WorldTree_FullStomach": {
     "localized_name": "World Tree's Bounty",
-    "description": "Hunger decreases <NumBlue_13>+50.0%</> slower. Max Health -20.0<NumRed_13>%</> World Tree resources will not vanish when approached."
+    "description": "Hunger decreases +50.0% slower. Max Health -20.0% World Tree resources will not vanish when approached."
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Dimensional Leap",
-    "description": "Movement Speed <NumBlue_13>+</>50.0<NumBlue_13>%</> Hunger decreases <NumRed_13>+15.0%</> faster. World Tree resources will not vanish when approached."
+    "description": "Movement Speed +50.0% Hunger decreases +15.0% faster. World Tree resources will not vanish when approached."
   },
   "WorldTree_Sanity": {
     "localized_name": "Hermit Sage",
-    "description": "SAN drops <NumBlue_13>+50.0%</> slower. Work Speed -20.0<NumRed_13>%</> World Tree resources will not vanish when approached."
+    "description": "SAN drops +50.0% slower. Work Speed -20.0% World Tree resources will not vanish when approached."
   },
   "YakushimaDagameBoost_Magic_Equip": {
     "localized_name": "Hallowed Power: Magic",

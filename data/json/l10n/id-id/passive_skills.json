@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Sel Biologis Tidak Dikenal",
-    "description": "Kekuatan serangan <NumBlue_13>+</>10.0<NumBlue_13>%</> Pengurangan damage elemen api sebesar 15.0% Pengurangan damage elemen petir sebesar 15.0%"
+    "description": "Kekuatan serangan +10.0% Pengurangan damage elemen api sebesar 15.0% Pengurangan damage elemen petir sebesar 15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "Peningkatan Serangan Level 1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Pembimbing Pemulihan",
-    "description": "Peningkatan pemulihan HP alami pemain <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Peningkatan pemulihan HP alami pemain +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Durasi kebal saat menghindar diperpanjang",
@@ -537,7 +537,7 @@
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "Tenang dan Terkendali",
-    "description": "Pengurangan waktu cooldown skill aktif sebesar 30.0% Kekuatan serangan <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Pengurangan waktu cooldown skill aktif sebesar 30.0% Kekuatan serangan +10.0%"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "Tidak Sabar",
@@ -597,15 +597,15 @@
   },
   "Deffence_up2": {
     "localized_name": "Badan Berotot",
-    "description": "Kekuatan pertahanan <NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>Kebal</> terhadap efek sentakan"
+    "description": "Kekuatan pertahanan +20.0% Kebal terhadap efek sentakan"
   },
   "Deffence_up2_2": {
     "localized_name": "Kelas Berat",
-    "description": "Kekuatan pertahanan <NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>Kebal</> terhadap efek terpental"
+    "description": "Kekuatan pertahanan +20.0% Kebal terhadap efek terpental"
   },
   "Deffence_up3": {
     "localized_name": "Badan Berlian",
-    "description": "Kekuatan pertahanan <NumBlue_13>+</>30.0<NumBlue_13>%</> <Status_Up>Kebal</> terhadap efek sentakan <Status_Up>Kebal</> terhadap efek terpental"
+    "description": "Kekuatan pertahanan +30.0% Kebal terhadap efek sentakan Kebal terhadap efek terpental"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Pengurangan damage ledakan",
@@ -613,11 +613,11 @@
   },
   "DesertBoss": {
     "localized_name": "Kebal Hukum",
-    "description": "Harga transaksi meningkat sebesar <NumBlue_13>+</>25.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk) Selama bertarung bersama, segala aktivitas kriminal dianggap legal"
+    "description": "Harga transaksi meningkat sebesar +25.0% (Efek tidak dapat ditumpuk) Selama bertarung bersama, segala aktivitas kriminal dianggap legal"
   },
   "ElectricBoss": {
     "localized_name": "Jantung Api",
-    "description": "Dalam kondisi terbakar, HP akan pulih dengan cepat Setiap kali pemain menari selama 1 detik, kekuatan serangan dan pertahanan Axel meningkat sebesar <NumBlue_13>+</>3.0<NumBlue_13>%</> Efek ini dapat ditumpuk hingga 30 kali Setelah 10 detik sejak tumpukan terakhir ditambahkan, jumlah tumpukan akan berkurang 3 tumpukan setiap detik."
+    "description": "Dalam kondisi terbakar, HP akan pulih dengan cepat Setiap kali pemain menari selama 1 detik, kekuatan serangan dan pertahanan Axel meningkat sebesar +3.0% Efek ini dapat ditumpuk hingga 30 kali Setelah 10 detik sejak tumpukan terakhir ditambahkan, jumlah tumpukan akan berkurang 3 tumpukan setiap detik."
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Suka Bermain Air",
@@ -1129,7 +1129,7 @@
   },
   "ForestBoss": {
     "localized_name": "Penegakan Perlindungan",
-    "description": "Damage terhadap Pal -999.0% Damage terhadap manusia <NumBlue_13>+</>150.0<NumBlue_13>%</>"
+    "description": "Damage terhadap Pal -999.0% Damage terhadap manusia +150.0%"
   },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Peningkatan jumlah kenaikan tingkat kepercayaan Pal di party",
@@ -1137,31 +1137,31 @@
   },
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
-    "description": "Tingkat kenyang berkurang lebih lambat <NumBlue_13>+10,0%</>"
+    "description": "Tingkat kenyang berkurang lebih lambat +10,0%"
   },
   "GYM_BlackGriffon_otomo": {
     "localized_name": "Modifikasi Biologis",
-    "description": "Nilai SAN tidak akan berkurang Selama berada di party, biaya operasi berkurang -50% (Efek tidak dapat ditumpuk) Saat berada di markas, kecepatan produksi telur Pal yang ditugaskan di Tempat Pembiakkan Pal meningkat sebesar <NumBlue_13>+</>50.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk)"
+    "description": "Nilai SAN tidak akan berkurang Selama berada di party, biaya operasi berkurang -50% (Efek tidak dapat ditumpuk) Saat berada di markas, kecepatan produksi telur Pal yang ditugaskan di Tempat Pembiakkan Pal meningkat sebesar +50.0% (Efek tidak dapat ditumpuk)"
   },
   "GYM_BlueSkyDragon_otomo": {
     "localized_name": "Kesempurnaan Sejati",
-    "description": "<Status_Up>Kebal</> terhadap semua status efek negatif Pengurangan damage dari semua elemen sebesar 15.0<NumBlue_13>%</> Peningkatan kecepatan bergerak <NumBlue_13>+</>20.0<NumBlue_13>%</> Stamina maksimum meningkat sebesar <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Kebal terhadap semua status efek negatif Pengurangan damage dari semua elemen sebesar 15.0% Peningkatan kecepatan bergerak +20.0% Stamina maksimum meningkat sebesar +50.0%"
   },
   "GYM_ElecPanda_Otomo": {
     "localized_name": "Ayo Lakukan!",
-    "description": "Selama menyerang menggunakan skill partner, kekuatan serangan dan pertahanan meningkat sebesar <NumBlue_13>+</>50.0<NumBlue_13>%</> Selama berada di party, saat mengalahkan musuh, terdapat peluang 10% untuk mendapatkan Uang (Efek tidak dapat ditumpuk)"
+    "description": "Selama menyerang menggunakan skill partner, kekuatan serangan dan pertahanan meningkat sebesar +50.0% Selama berada di party, saat mengalahkan musuh, terdapat peluang 10% untuk mendapatkan Uang (Efek tidak dapat ditumpuk)"
   },
   "GYM_Horus_otomo": {
     "localized_name": "Penguasa Tanah Pasir",
-    "description": "Selama berada di party, jumlah drop Bukti Hadiah Perburuan meningkat sebesar <NumBlue_13>+</>100.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk) Selama bertarung bersama, segala aktivitas kriminal dianggap legal"
+    "description": "Selama berada di party, jumlah drop Bukti Hadiah Perburuan meningkat sebesar +100.0% (Efek tidak dapat ditumpuk) Selama bertarung bersama, segala aktivitas kriminal dianggap legal"
   },
   "GYM_LilyQueen_otomo": {
     "localized_name": "Dorongan Penuh Kasih Sayang",
-    "description": "Saat skill partner diaktifkan, selama 30 detik target yang dipulihkan mendapatkan peningkatan Serangan <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Saat skill partner diaktifkan, selama 30 detik target yang dipulihkan mendapatkan peningkatan Serangan +50.0%"
   },
   "GYM_MoonQueen_otomo": {
     "localized_name": "Bunga Liar di Bawah Rembulan",
-    "description": "Pada malam hari, kecepatan bergerak pemain meningkat sebesar <NumBlue_13>+</>15.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk) Damage serangan jarak dekat pemain meningkat sebesar <NumBlue_13>+</>20.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk) Kecepatan serangan jarak dekat pemain meningkat sebesar <NumBlue_13>+</>20.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk)"
+    "description": "Pada malam hari, kecepatan bergerak pemain meningkat sebesar +15.0% (Efek tidak dapat ditumpuk) Damage serangan jarak dekat pemain meningkat sebesar +20.0% (Efek tidak dapat ditumpuk) Kecepatan serangan jarak dekat pemain meningkat sebesar +20.0% (Efek tidak dapat ditumpuk)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "Pemimpin Kelompok Penegak Hukum Pulau Palpagos",
@@ -1173,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Pemimpin Gerombolan Pemburu Liar Rayne",
-    "description": "Kekuatan serangan <NumBlue_13>+</>20.0<NumBlue_13>%</> Peningkatan kecepatan bergerak <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Kekuatan serangan +20.0% Peningkatan kecepatan bergerak +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Pemimpin Bunga Bulan",
@@ -1193,11 +1193,11 @@
   },
   "GYM_ThunderDragonMan_otomo": {
     "localized_name": "Ketukan Terbaik",
-    "description": "<Status_Up>Kebal</> terhadap efek damage terbakar Setiap kali pemain menari selama 1 detik, kekuatan serangan dan pertahanan Axel & Orserk meningkat sebesar <NumBlue_13>+</>1.0<NumBlue_13>%</> Efek ini dapat ditumpuk hingga 30 kali Setelah 10 detik sejak tumpukan terakhir ditambahkan, jumlah tumpukan akan berkurang 3 tumpukan setiap detik."
+    "description": "Kebal terhadap efek damage terbakar Setiap kali pemain menari selama 1 detik, kekuatan serangan dan pertahanan Axel & Orserk meningkat sebesar +1.0% Efek ini dapat ditumpuk hingga 30 kali Setelah 10 detik sejak tumpukan terakhir ditambahkan, jumlah tumpukan akan berkurang 3 tumpukan setiap detik."
   },
   "GrassBoss": {
     "localized_name": "Serahkan Padaku!",
-    "description": "Selama berada di party, saat mengalahkan musuh, jumlah item yang dijatuhkan <NumBlue_13>+</>30.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk) Selama berada di party, setiap kali mengalahkan musuh, terdapat peluang 10% untuk mendapatkan Uang (Efek tidak dapat ditumpuk)"
+    "description": "Selama berada di party, saat mengalahkan musuh, jumlah item yang dijatuhkan +30.0% (Efek tidak dapat ditumpuk) Selama berada di party, setiap kali mengalahkan musuh, terdapat peluang 10% untuk mendapatkan Uang (Efek tidak dapat ditumpuk)"
   },
   "HP_ACC_up1": {
     "localized_name": "Peningkatan HP Level 1",
@@ -1241,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Legenda",
-    "description": "Kekuatan serangan <NumBlue_13>+</>20.0<NumBlue_13>%</> Kekuatan pertahanan <NumBlue_13>+</>20.0<NumBlue_13>%</> Peningkatan kecepatan bergerak <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Kekuatan serangan +20.0% Kekuatan pertahanan +20.0% Peningkatan kecepatan bergerak +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Kapasitas Bawaan Maksimum Level 1",
@@ -1273,35 +1273,35 @@
   },
   "MiniNushi": {
     "localized_name": "Mangsa Besar",
-    "description": "Peningkatan damage serangan elemen air sebesar 5.0% Peningkatan damage serangan elemen es sebesar 5.0% Kekuatan pertahanan <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Peningkatan damage serangan elemen air sebesar 5.0% Peningkatan damage serangan elemen es sebesar 5.0% Kekuatan pertahanan +5.0%"
   },
   "MoveSpeed_up_1": {
     "localized_name": "Lincah",
-    "description": "Peningkatan kecepatan bergerak <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Peningkatan kecepatan bergerak +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Jago Berlari",
-    "description": "Peningkatan kecepatan bergerak <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Peningkatan kecepatan bergerak +20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Secepat Kilat",
-    "description": "Peningkatan kecepatan bergerak <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Peningkatan kecepatan bergerak +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Pengasuh Bayi",
-    "description": "Saat berada di markas, Pal yang ditugaskan di Tempat Pembiakkan mendapatkan peningkatan kecepatan produksi telur <NumBlue_13>+</>30.0<NumBlue_13>%</>, dan kecepatan penetasan telur <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Saat berada di markas, Pal yang ditugaskan di Tempat Pembiakkan mendapatkan peningkatan kecepatan produksi telur +30.0%, dan kecepatan penetasan telur +30.0%"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Baju Zirah Berat",
-    "description": "<Status_Up>Kebal</> dari damage ledakan"
+    "description": "Kebal dari damage ledakan"
   },
   "MutationPal_Immortal": {
     "localized_name": "Tak Terkalahkan",
-    "description": "Menyerap 5.0% damage yang diberikan dan memulihkan HP. Pemulihan HP Pal <NumBlue_13>+</>100.0<NumBlue_13>%</> Kekuatan serangan <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Menyerap 5.0% damage yang diberikan dan memulihkan HP. Pemulihan HP Pal +100.0% Kekuatan serangan +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Kondisi Tubuh Unik",
-    "description": "Pemulihan HP alami Pal dan Pemain <NumBlue_13>+</>50.0<NumBlue_13>%</> Kekuatan pertahanan <NumBlue_13>+</>25.0<NumBlue_13>%</> <Status_Up>Kebal</> terhadap efek damage racun <Status_Up>Kebal</> terhadap efek damage terbakar"
+    "description": "Pemulihan HP alami Pal dan Pemain +50.0% Kekuatan pertahanan +25.0% Kebal terhadap efek damage racun Kebal terhadap efek damage terbakar"
   },
   "NightOwl": {
     "localized_name": "Nokturnal",
@@ -1321,7 +1321,7 @@
   },
   "Nushi": {
     "localized_name": "Bos",
-    "description": "Peningkatan damage serangan elemen air sebesar 20.0% Peningkatan damage serangan elemen es sebesar 20.0% Kekuatan pertahanan <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Peningkatan damage serangan elemen air sebesar 20.0% Peningkatan damage serangan elemen es sebesar 20.0% Kekuatan pertahanan +20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Energi Darah",
@@ -1429,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Pencegah Kelelahan",
-    "description": "Pengurangan konsumsi stamina pemain <NumBlue_13>+5,0%</>"
+    "description": "Pengurangan konsumsi stamina pemain +5,0%"
   },
   "Rare": {
     "localized_name": "Hoki",
@@ -1437,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Ahli Isi Ulang Amunisi",
-    "description": "Peningkatan kecepatan isi ulang peluru pemain <NumBlue_13>+</>4.0<NumBlue_13>%</>"
+    "description": "Peningkatan kecepatan isi ulang peluru pemain +4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Tubuh Ringan",
@@ -1449,7 +1449,7 @@
   },
   "SakurajimaBoss": {
     "localized_name": "Pedang Indah Bunga Bulan",
-    "description": "Pada malam hari, kecepatan bergerak pemain meningkat sebesar <NumBlue_13>+</>15.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk) Selama bertarung bersama, serangan jarak dekat pemain tidak mengurangi stamina dan selalu menghasilkan serangan kritis"
+    "description": "Pada malam hari, kecepatan bergerak pemain meningkat sebesar +15.0% (Efek tidak dapat ditumpuk) Selama bertarung bersama, serangan jarak dekat pemain tidak mengurangi stamina dan selalu menghasilkan serangan kritis"
   },
   "SalePrice_Down_1": {
     "localized_name": "Kumuh",
@@ -1457,11 +1457,11 @@
   },
   "SalePrice_Up_1": {
     "localized_name": "Bangsawan",
-    "description": "Nilai transaksi meningkat <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Nilai transaksi meningkat +5.0%"
   },
   "SalePrice_Up_2": {
     "localized_name": "Keturunan yang Bagus",
-    "description": "Nilai transaksi meningkat <NumBlue_13>+</>3.0<NumBlue_13>%</>"
+    "description": "Nilai transaksi meningkat +3.0%"
   },
   "Salvation": {
     "localized_name": "Sang Penyelamat",
@@ -1469,27 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Berbagi",
-    "description": "Item yang dijatuhkan Pal ini <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Item yang dijatuhkan Pal ini +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Jiwa Pelayanan",
-    "description": "Item yang dijatuhkan Pal ini <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Item yang dijatuhkan Pal ini +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Kedermawanan Luar Biasa",
-    "description": "Item yang dijatuhkan Pal ini <NumBlue_13>+</>100.0<NumBlue_13>%</>"
+    "description": "Item yang dijatuhkan Pal ini +100.0%"
   },
   "SnowBoss": {
     "localized_name": "Rekayasa Genetik",
-    "description": "Nilai SAN tidak akan berkurang Saat berada di markas, kecepatan penelitian meningkat sebesar <NumBlue_13>+</>30.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk) Saat berada di markas, peluang mutasi meningkat sebesar <NumBlue_13>+</>2.0<NumBlue_13>%</> (Efek tidak dapat ditumpuk)"
+    "description": "Nilai SAN tidak akan berkurang Saat berada di markas, kecepatan penelitian meningkat sebesar +30.0% (Efek tidak dapat ditumpuk) Saat berada di markas, peluang mutasi meningkat sebesar +2.0% (Efek tidak dapat ditumpuk)"
   },
   "SnowTigerBeastman_otomo": {
     "localized_name": "Tidak Tergoyahkan",
-    "description": "<Status_Up>Kebal</> terhadap efek sentakan <Status_Up>Kebal</> terhadap efek terpental Saat menyerang menggunakan skill partner, kekuatan serangan dan pertahanan Bjorn & Bastigor meningkat sebesar <NumBlue_13>+</>30.0<NumBlue_13>%</> selama 15 detik (Efek tidak dapat ditumpuk)"
+    "description": "Kebal terhadap efek sentakan Kebal terhadap efek terpental Saat menyerang menggunakan skill partner, kekuatan serangan dan pertahanan Bjorn & Bastigor meningkat sebesar +30.0% selama 15 detik (Efek tidak dapat ditumpuk)"
   },
   "SorajimaBoss": {
     "localized_name": "Ketenangan Hati",
-    "description": "<Status_Up>Kebal</> terhadap semua status efek Kecepatan pemulihan alami meningkat sebesar <NumBlue_13>+</>500.0<NumBlue_13>%</> Semakin tinggi HP, semakin besar damage yang diberikan (maksimal <NumBlue_13>+</>50.0<NumBlue_13>%</>)"
+    "description": "Kebal terhadap semua status efek Kecepatan pemulihan alami meningkat sebesar +500.0% Semakin tinggi HP, semakin besar damage yang diberikan (maksimal +50.0%)"
   },
   "SphereModule_Curve": {
     "localized_name": "Kurva Sphere +1",
@@ -1521,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Stamina Tak Terbatas",
-    "description": "Stamina Maksimal <NumBlue_13>+</>50.0<NumBlue_13>%</> *Hanya berlaku untuk Pal yang dapat dinaiki"
+    "description": "Stamina Maksimal +50.0% *Hanya berlaku untuk Pal yang dapat dinaiki"
   },
   "Stamina_Up_2": {
     "localized_name": "Anak Sehat",
-    "description": "Stamina Maksimal <NumBlue_13>+</>25.0<NumBlue_13>%</> *Hanya berlaku untuk Pal yang dapat dinaiki"
+    "description": "Stamina Maksimal +25.0% *Hanya berlaku untuk Pal yang dapat dinaiki"
   },
   "Stamina_Up_3": {
     "localized_name": "Mesin Gerak Abadi",
-    "description": "Stamina Maksimal <NumBlue_13>+</>75.0<NumBlue_13>%</> *Hanya berlaku untuk Pal yang dapat dinaiki"
+    "description": "Stamina Maksimal +75.0% *Hanya berlaku untuk Pal yang dapat dinaiki"
   },
   "StonDrop_Boost_1": {
     "localized_name": "Peningkatan Hasil Tambang Lv1",
@@ -1557,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Berenang dengan Lincah",
-    "description": "Peningkatan kecepatan bergerak di atas air <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Peningkatan kecepatan bergerak di atas air +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Ahli Berenang",
-    "description": "Peningkatan kecepatan bergerak di atas air <NumBlue_13>+</>40.0<NumBlue_13>%</>"
+    "description": "Peningkatan kecepatan bergerak di atas air +40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Raja Ombak",
-    "description": "Peningkatan kecepatan bergerak di atas air <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Peningkatan kecepatan bergerak di atas air +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Ketahanan Dingin Level 1",
@@ -1633,7 +1633,7 @@
   },
   "VikingBoss": {
     "localized_name": "Pantang Menyerah",
-    "description": "<Status_Up>Kebal</> efek stun <Status_Up>Kebal</> efek knockback Saat menerima damage fatal, HP akan bertahan di 1 dan kebal terhadap semua serangan selama 10 detik. Selama efek ini aktif, kekuatan serangan meningkat sebesar <NumBlue_13>+</>100.0<NumBlue_13>%</> Setelah efek berakhir, HP akan menjadi sekarat"
+    "description": "Kebal efek stun Kebal efek knockback Saat menerima damage fatal, HP akan bertahan di 1 dan kebal terhadap semua serangan selama 10 detik. Selama efek ini aktif, kekuatan serangan meningkat sebesar +100.0% Setelah efek berakhir, HP akan menjadi sekarat"
   },
   "Witch": {
     "localized_name": "Penyihir",
@@ -1685,35 +1685,35 @@
   },
   "WorldTreeDragon": {
     "localized_name": "Homeostasis",
-    "description": "Pemulihan HP alami Pal <NumBlue_13>+</>1000.0<NumBlue_13>%</> Saat ditunggangi, menghilangkan damage yang diterima pemain akibat serangan musuh (Efek kematian instan tetap berlaku) Pepohonan dan bebatuan di Pohon Dunia tidak akan menghilang meski didekati"
+    "description": "Pemulihan HP alami Pal +1000.0% Saat ditunggangi, menghilangkan damage yang diterima pemain akibat serangan musuh (Efek kematian instan tetap berlaku) Pepohonan dan bebatuan di Pohon Dunia tidak akan menghilang meski didekati"
   },
   "WorldTree_ATK": {
     "localized_name": "Pedang Suci Bermata Dua",
-    "description": "Kekuatan serangan <NumBlue_13>+</>50.0<NumBlue_13>%</> Kekuatan pertahanan -30.0<NumRed_13>%</> Tidak akan menghilang meski mendekati pepohonan atau bebatuan di Pohon Dunia"
+    "description": "Kekuatan serangan +50.0% Kekuatan pertahanan -30.0% Tidak akan menghilang meski mendekati pepohonan atau bebatuan di Pohon Dunia"
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Dewa Penghancur",
-    "description": "Kekuatan serangan <NumBlue_13>+</>40.0<NumBlue_13>%</> Kekuatan pertahanan <NumBlue_13>+</>20.0<NumBlue_13>%</> HP maksimum -50.0<NumRed_13>%</> Tidak akan menghilang meski mendekati pepohonan atau bebatuan di Pohon Dunia"
+    "description": "Kekuatan serangan +40.0% Kekuatan pertahanan +20.0% HP maksimum -50.0% Tidak akan menghilang meski mendekati pepohonan atau bebatuan di Pohon Dunia"
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Tangan Iblis",
-    "description": "Kecepatan kerja <NumBlue_13>+</>90.0<NumBlue_13>%</> Nilai SAN lebih cepat berkurang <NumRed_13>+15,0%</> Tidak akan menghilang meski mendekati Pohon Dunia atau bebatuan."
+    "description": "Kecepatan kerja +90.0% Nilai SAN lebih cepat berkurang +15,0% Tidak akan menghilang meski mendekati Pohon Dunia atau bebatuan."
   },
   "WorldTree_DEF": {
     "localized_name": "Dinding Daging Tempat Suci",
-    "description": "Kekuatan pertahanan <NumBlue_13>+</>50.0<NumBlue_13>%</> Kekuatan serangan -30.0<NumRed_13>%</> Tidak akan menghilang meski mendekati pepohonan atau bebatuan di Pohon Dunia"
+    "description": "Kekuatan pertahanan +50.0% Kekuatan serangan -30.0% Tidak akan menghilang meski mendekati pepohonan atau bebatuan di Pohon Dunia"
   },
   "WorldTree_FullStomach": {
     "localized_name": "Persemaian Pohon Dewa",
-    "description": "Tingkat kenyang berkurang lebih lambat <NumBlue_13>+50,0%</> HP Maksimum -20.0<NumRed_13>%</> Pepohonan dan bebatuan di Pohon Dunia tidak akan menghilang meski didekati"
+    "description": "Tingkat kenyang berkurang lebih lambat +50,0% HP Maksimum -20.0% Pepohonan dan bebatuan di Pohon Dunia tidak akan menghilang meski didekati"
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Loncatan Dimensi",
-    "description": "Kecepatan bergerak meningkat <NumBlue_13>+</>50.0<NumBlue_13>%</> Tingkat kenyang lebih cepat berkurang <NumRed_13>+15,0%</> Tidak akan menghilang meski mendekati Pohon Dunia atau bebatuan."
+    "description": "Kecepatan bergerak meningkat +50.0% Tingkat kenyang lebih cepat berkurang +15,0% Tidak akan menghilang meski mendekati Pohon Dunia atau bebatuan."
   },
   "WorldTree_Sanity": {
     "localized_name": "Pertapa",
-    "description": "Nilai SAN berkurang lebih lambat <NumBlue_13>+50,0%</> Kecepatan Kerja -20.0<NumRed_13>%</> Tidak akan menghilang meski mendekati Pohon Dunia atau bebatuan."
+    "description": "Nilai SAN berkurang lebih lambat +50,0% Kecepatan Kerja -20.0% Tidak akan menghilang meski mendekati Pohon Dunia atau bebatuan."
   },
   "YakushimaDagameBoost_Magic_Equip": {
     "localized_name": "Kekuatan Suci - Sihir",

@@ -56,7 +56,11 @@ import { palsData } from '$lib/data/pals.svelte';
 		passive_skills: []
 	});
 
-	const selectedPalKey = $derived(eggConfig.character_id.replace('BOSS_', ''));
+	const selectedPalKey = $derived(
+		palsData.getByKey(eggConfig.character_id)
+			? eggConfig.character_id
+			: eggConfig.character_id.replace('BOSS_', '')
+	);
 	const palOptions: SelectOption[] = $derived.by(() => {
 		const item = itemsData.getByKey(itemId);
 		if (!item || !item.details.dynamic?.character_ids) {
@@ -72,7 +76,7 @@ import { palsData } from '$lib/data/pals.svelte';
 
 		return item.details.dynamic.character_ids
 			.map((charId) => {
-				const palInfo = palsData.getByKey(charId.replace('BOSS_', ''));
+				const palInfo = palsData.getByKey(charId) ?? palsData.getByKey(charId.replace('BOSS_', ''));
 				const label = charId.includes('BOSS_')
 					? `${palInfo?.localized_name} (Alpha)`
 					: palInfo?.localized_name || charId.replace('BOSS_', '');

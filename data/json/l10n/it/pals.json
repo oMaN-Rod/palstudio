@@ -1619,6 +1619,10 @@
     "localized_name": "Panthalus",
     "description": "L'ultimo esemplare sopravvissuto della sua specie, dedito solo al suo compito. Col suo canto, chiama la madre da cui ha ereditato questo destino, ma in risposta gli giunge solo il suo stesso eco."
   },
+  "BOSS_KingWhale_Otomo": {
+    "localized_name": "Panthalus",
+    "description": "L'ultimo esemplare sopravvissuto della sua specie, dedito solo al suo compito. Col suo canto, chiama la madre da cui ha ereditato questo destino, ma in risposta gli giunge solo il suo stesso eco."
+  },
   "Kirin": {
     "localized_name": "Univolt",
     "description": "In passato non era cacciato, perché considerato incarnazione del fulmine. Tuttavia, dopo averne visto uno morire colpito da un fulmine, smisero di venerarlo e fu degradato a bestia da soma."
@@ -3280,6 +3284,10 @@
     "description": "Rispetto a SheepBall ha un vello migliore e una predisposizione maggiore per l'allevamento. Eppure, storicamente è stato allevato come Pal da compagnia. Questo perché la carineria è giustizia, come tutti sanno."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "L'ombra di un Pal misterioso che approdò a Palpagos in un lontano passato. Definito |calamità|, seminò distruzione prima di venire sigillato per un lunghissimo periodo. È infine stato definitivamente sconfitto dall'invincibile Addestra-Pal."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "L'ombra di un Pal misterioso che approdò a Palpagos in un lontano passato. Definito |calamità|, seminò distruzione prima di venire sigillato per un lunghissimo periodo. È infine stato definitivamente sconfitto dall'invincibile Addestra-Pal."
   },

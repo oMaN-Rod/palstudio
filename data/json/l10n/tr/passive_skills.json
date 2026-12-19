@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Başka Dünyanın Hücreleri",
-    "description": "Saldırı <NumBlue_13>+</>10.0<NumBlue_13>%</> Ateş elementi hasarı azaltma 15.0% Elektrik elementi hasarı azaltma 15.0%"
+    "description": "Saldırı +10.0% Ateş elementi hasarı azaltma 15.0% Elektrik elementi hasarı azaltma 15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "Saldırı Artışı Sv. 1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Şifa Koçu",
-    "description": "Oyuncunun doğal HP yenilenme miktarı <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Oyuncunun doğal HP yenilenme miktarı +5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Kaçınma Sırasındaki Yenilmezlik Süresinin Uzatılması",
@@ -537,7 +537,7 @@
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "Dingin",
-    "description": "Aktif beceri bekleme süresi azalması 30.0% Saldırı <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Aktif beceri bekleme süresi azalması 30.0% Saldırı +10.0%"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "Sabırsız",
@@ -597,15 +597,15 @@
   },
   "Deffence_up2": {
     "localized_name": "Kuvvetli Gövde",
-    "description": "Savunma <NumBlue_13>+</>20.0<NumBlue_13>%</> Sersemleme <Status_Up>etkisiz</>"
+    "description": "Savunma +20.0% Sersemleme etkisiz"
   },
   "Deffence_up2_2": {
     "localized_name": "Ağır Sıklet",
-    "description": "Savunma <NumBlue_13>+</>20.0<NumBlue_13>%</> Savrulma <Status_Up>etkisiz</>"
+    "description": "Savunma +20.0% Savrulma etkisiz"
   },
   "Deffence_up3": {
     "localized_name": "Elmas Gövde",
-    "description": "Savunma <NumBlue_13>+</>30.0<NumBlue_13>%</> Sersemleme <Status_Up>etkisiz</> Savrulma <Status_Up>etkisiz</>"
+    "description": "Savunma +30.0% Sersemleme etkisiz Savrulma etkisiz"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Patlama Hasarının Azaltılması",
@@ -613,11 +613,11 @@
   },
   "DesertBoss": {
     "localized_name": "Hukuk Dışı Bölge",
-    "description": "Alışveriş fiyatları <NumBlue_13>+</>25.0<NumBlue_13>%</> iyileşir. (Katlanmaz) Birlikte savaşırken her türlü suç eylemi yasal hâle gelir."
+    "description": "Alışveriş fiyatları +25.0% iyileşir. (Katlanmaz) Birlikte savaşırken her türlü suç eylemi yasal hâle gelir."
   },
   "ElectricBoss": {
     "localized_name": "Alev Kalbi",
-    "description": "Yanarken, HP hızla yenilenir Oyuncu her 1 saniye dans ettiğinde Axel'in saldırı ve savunması <NumBlue_13>+</>3.0<NumBlue_13>%</> Bu etki en fazla 30 kez birikebilir Son birikim artışından 10 saniye sonra, her saniye 3 birikim azalır"
+    "description": "Yanarken, HP hızla yenilenir Oyuncu her 1 saniye dans ettiğinde Axel'in saldırı ve savunması +3.0% Bu etki en fazla 30 kez birikebilir Son birikim artışından 10 saniye sonra, her saniye 3 birikim azalır"
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Hidroman",
@@ -1129,7 +1129,7 @@
   },
   "ForestBoss": {
     "localized_name": "Koruma Görevinin İfası",
-    "description": "Pal'lara verilen hasar -999.0% İnsanlara verilen hasar <NumBlue_13>+</>150.0<NumBlue_13>%</>"
+    "description": "Pal'lara verilen hasar -999.0% İnsanlara verilen hasar +150.0%"
   },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Takımdaki Pal'ların Güven Artış Oranında Artış",
@@ -1141,27 +1141,27 @@
   },
   "GYM_BlackGriffon_otomo": {
     "localized_name": "Biyolojik Dönüşüm",
-    "description": "AKL değeri azalmaz. Takımdayken ameliyat masrafları -50%. (Katlanmaz) Üsteyken, Üretim Çiftliği'ne atanan Pal'ların yumurta üretim hızı <NumBlue_13>+</>50.0<NumBlue_13>%</>. (Katlanmaz)"
+    "description": "AKL değeri azalmaz. Takımdayken ameliyat masrafları -50%. (Katlanmaz) Üsteyken, Üretim Çiftliği'ne atanan Pal'ların yumurta üretim hızı +50.0%. (Katlanmaz)"
   },
   "GYM_BlueSkyDragon_otomo": {
     "localized_name": "Kusursuz Doğallık",
-    "description": "Tüm durum etkileri <Status_Up>etkisiz</> Tüm element hasarlarını azaltma 15.0<NumBlue_13>%</> Hareket hızı artışı <NumBlue_13>+</>20.0<NumBlue_13>%</> Maksimum dayanıklılık <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Tüm durum etkileri etkisiz Tüm element hasarlarını azaltma 15.0% Hareket hızı artışı +20.0% Maksimum dayanıklılık +50.0%"
   },
   "GYM_ElecPanda_Otomo": {
     "localized_name": "Hadi, saldır!",
-    "description": "Partner Yeteneğiyle saldırırken saldırı ve savunma <NumBlue_13>+</>50.0<NumBlue_13>%</> Takımdayken, düşmanı yendiğinde 10% ihtimalle altın para düşürür (Katlanmaz)"
+    "description": "Partner Yeteneğiyle saldırırken saldırı ve savunma +50.0% Takımdayken, düşmanı yendiğinde 10% ihtimalle altın para düşürür (Katlanmaz)"
   },
   "GYM_Horus_otomo": {
     "localized_name": "Kumların Hâkimi",
-    "description": "Takımdayken, Başarılı Kelle Avı Nişanı düşme miktarı <NumBlue_13>+</>100.0<NumBlue_13>%</> (Katlanmaz) Birlikte savaşırken her türlü suç eylemi yasal hâle gelir."
+    "description": "Takımdayken, Başarılı Kelle Avı Nişanı düşme miktarı +100.0% (Katlanmaz) Birlikte savaşırken her türlü suç eylemi yasal hâle gelir."
   },
   "GYM_LilyQueen_otomo": {
     "localized_name": "Şefkatli Teşvik",
-    "description": "Partner yeteneği etkinleştirildiğinde, iyileştirilen hedefin saldırısı 30 saniyeliğine <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Partner yeteneği etkinleştirildiğinde, iyileştirilen hedefin saldırısı 30 saniyeliğine +50.0%"
   },
   "GYM_MoonQueen_otomo": {
     "localized_name": "Çılgın Çiçek, Zarif Ay",
-    "description": "Gece boyunca, oyuncunun hareket hızı artışı <NumBlue_13>+</>15.0<NumBlue_13>%</> (Katlanmaz) Oyuncunun yakın dövüş saldırı hasarı <NumBlue_13>+</>20.0<NumBlue_13>%</> (Katlanmaz) Oyuncunun yakın dövüş saldırı hızı <NumBlue_13>+</>20.0<NumBlue_13>%</> (Katlanmaz)"
+    "description": "Gece boyunca, oyuncunun hareket hızı artışı +15.0% (Katlanmaz) Oyuncunun yakın dövüş saldırı hasarı +20.0% (Katlanmaz) Oyuncunun yakın dövüş saldırı hızı +20.0% (Katlanmaz)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "PASG Memuru",
@@ -1173,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Rayne Örgütü Memuru",
-    "description": "Saldırı <NumBlue_13>+</>20.0<NumBlue_13>%</> Hareket hızı artışı <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Saldırı +20.0% Hareket hızı artışı +10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Ay Goncalarının Lideri",
@@ -1193,11 +1193,11 @@
   },
   "GYM_ThunderDragonMan_otomo": {
     "localized_name": "Prime Beat",
-    "description": "Yanma durum etkisi hasarı <Status_Up>etkisiz</> Oyuncu her 1 saniye dans ettiğinde Axel & Orserk'in saldırı ve savunması <NumBlue_13>+</>1.0<NumBlue_13>%</> Bu etki en fazla 30 kez birikebilir Son birikim artışından 10 saniye sonra, her saniye 3 birikim azalır"
+    "description": "Yanma durum etkisi hasarı etkisiz Oyuncu her 1 saniye dans ettiğinde Axel & Orserk'in saldırı ve savunması +1.0% Bu etki en fazla 30 kez birikebilir Son birikim artışından 10 saniye sonra, her saniye 3 birikim azalır"
   },
   "GrassBoss": {
     "localized_name": "Bana ver!",
-    "description": "Takımdayken, düşmanları yendiğinde düşen eşya miktarı <NumBlue_13>+</>30.0<NumBlue_13>%</> (Katlanmaz) Takımdayken, düşmanları yendiğinde 10% ihtimalle altın para düşürür. (Katlanmaz)"
+    "description": "Takımdayken, düşmanları yendiğinde düşen eşya miktarı +30.0% (Katlanmaz) Takımdayken, düşmanları yendiğinde 10% ihtimalle altın para düşürür. (Katlanmaz)"
   },
   "HP_ACC_up1": {
     "localized_name": "Can Arttırma Sv1",
@@ -1241,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Efsane",
-    "description": "Saldırı <NumBlue_13>+</>20.0<NumBlue_13>%</> Savunma <NumBlue_13>+</>20.0<NumBlue_13>%</> Hareket hızı artışı <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Saldırı +20.0% Savunma +20.0% Hareket hızı artışı +20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Maks. Taşıma Kapasitesi Sv. 1",
@@ -1273,35 +1273,35 @@
   },
   "MiniNushi": {
     "localized_name": "Büyük Av",
-    "description": "Su elementi saldırı hasarı artışı 5.0% Buz elementi saldırı hasarı artışı 5.0% Savunma <NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "Su elementi saldırı hasarı artışı 5.0% Buz elementi saldırı hasarı artışı 5.0% Savunma +5.0%"
   },
   "MoveSpeed_up_1": {
     "localized_name": "Çevik",
-    "description": "Hareket hızı artışı <NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "Hareket hızı artışı +10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Koşucu",
-    "description": "Hareket hızı artışı <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Hareket hızı artışı +20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Şimşek Hızı",
-    "description": "Hareket hızı artışı <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Hareket hızı artışı +30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Bebek Bakıcısı",
-    "description": "Üsteyken, Üretim Çiftliği'ne atanan Pal'ların yumurta üretim hızı <NumBlue_13>+</>30.0<NumBlue_13>%</>, kuluçka hızı <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Üsteyken, Üretim Çiftliği'ne atanan Pal'ların yumurta üretim hızı +30.0%, kuluçka hızı +30.0%"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Ağır Zırh",
-    "description": "Patlama hasarı <Status_Up>etkisiz</>"
+    "description": "Patlama hasarı etkisiz"
   },
   "MutationPal_Immortal": {
     "localized_name": "Ölümsüz",
-    "description": "Verdiği hasarın 5.0% kadarını emerek HP yeniler. Pal'ın doğal HP yenilenme miktarı <NumBlue_13>+</>100.0<NumBlue_13>%</> Saldırı <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Verdiği hasarın 5.0% kadarını emerek HP yeniler. Pal'ın doğal HP yenilenme miktarı +100.0% Saldırı +15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "Özel Yetenekli Vücut",
-    "description": "Pal ve oyuncunun HP doğal iyileşme miktarı <NumBlue_13>+</>50.0<NumBlue_13>%</> Savunma <NumBlue_13>+</>25.0<NumBlue_13>%</> Zehir durumundaki hasar <Status_Up>etkisiz</> Yanma durumundaki hasar <Status_Up>etkisiz</>"
+    "description": "Pal ve oyuncunun HP doğal iyileşme miktarı +50.0% Savunma +25.0% Zehir durumundaki hasar etkisiz Yanma durumundaki hasar etkisiz"
   },
   "NightOwl": {
     "localized_name": "Gece Kuşu",
@@ -1321,7 +1321,7 @@
   },
   "Nushi": {
     "localized_name": "Efendi",
-    "description": "Su elementi saldırı hasarı artışı 20.0% Buz elementi saldırı hasarı artışı 20.0% Savunma <NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "Su elementi saldırı hasarı artışı 20.0% Buz elementi saldırı hasarı artışı 20.0% Savunma +20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Kan Yakıtı",
@@ -1429,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Yorgunluk Önleyici",
-    "description": "Oyuncunun dayanıklılık tüketimi azalır <NumBlue_13>+5.0%</>"
+    "description": "Oyuncunun dayanıklılık tüketimi azalır +5.0%"
   },
   "Rare": {
     "localized_name": "Şanslı",
@@ -1437,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Yeniden Doldurma Ustası",
-    "description": "Oyuncunun yeniden doldurma hızı artışı <NumBlue_13>+</>4.0<NumBlue_13>%</>"
+    "description": "Oyuncunun yeniden doldurma hızı artışı +4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Hafiflik",
@@ -1449,7 +1449,7 @@
   },
   "SakurajimaBoss": {
     "localized_name": "Ay Çiçeğinin Güzel Kılıcı",
-    "description": "Gece boyunca oyuncunun hareket hızı <NumBlue_13>+</>15.0<NumBlue_13>%</> (Katlanmaz) Birlikte savaşırken oyuncunun yakın dövüş saldırıları dayanıklılık tüketmez ve her zaman kritik vuruş yapar"
+    "description": "Gece boyunca oyuncunun hareket hızı +15.0% (Katlanmaz) Birlikte savaşırken oyuncunun yakın dövüş saldırıları dayanıklılık tüketmez ve her zaman kritik vuruş yapar"
   },
   "SalePrice_Down_1": {
     "localized_name": "Kılıksız",
@@ -1457,11 +1457,11 @@
   },
   "SalePrice_Up_1": {
     "localized_name": "Soylu",
-    "description": "Alışveriş fiyatları <NumBlue_13>+</>5.0<NumBlue_13>%</> iyileşir."
+    "description": "Alışveriş fiyatları +5.0% iyileşir."
   },
   "SalePrice_Up_2": {
     "localized_name": "İyi Soy",
-    "description": "Alışveriş fiyatları <NumBlue_13>+</>3.0<NumBlue_13>%</> iyileşir."
+    "description": "Alışveriş fiyatları +3.0% iyileşir."
   },
   "Salvation": {
     "localized_name": "Kurtarıcı",
@@ -1469,27 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Paylaşma Nezaketi",
-    "description": "Bu Pal'ın düşürdüğü eşya miktarı <NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "Bu Pal'ın düşürdüğü eşya miktarı +15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Hizmet ruhu",
-    "description": "Bu Pal'ın düşürdüğü eşya miktarı <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Bu Pal'ın düşürdüğü eşya miktarı +50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Cömertlik",
-    "description": "Bu Pal'ın düşürdüğü eşya miktarı <NumBlue_13>+</>100.0<NumBlue_13>%</>"
+    "description": "Bu Pal'ın düşürdüğü eşya miktarı +100.0%"
   },
   "SnowBoss": {
     "localized_name": "Genetik Modifikasyon",
-    "description": "AKL değeri azalmaz. Üsteyken araştırma hızı <NumBlue_13>+</>30.0<NumBlue_13>%</>. (Katlanmaz) Üsteyken mutasyon ihtimali <NumBlue_13>+</>2.0<NumBlue_13>%</>. (Katlanmaz)"
+    "description": "AKL değeri azalmaz. Üsteyken araştırma hızı +30.0%. (Katlanmaz) Üsteyken mutasyon ihtimali +2.0%. (Katlanmaz)"
   },
   "SnowTigerBeastman_otomo": {
     "localized_name": "Geri Adım Atmama",
-    "description": "Sersemleme <Status_Up>etkisiz</> Savrulma <Status_Up>etkisiz</> Partner yeteneği etkinleştirildiğinde, Bjorn ve Bastigor'un saldırı ve savunması 15 saniyeliğine <NumBlue_13>+</>30.0<NumBlue_13>%</> (Katlanmaz)"
+    "description": "Sersemleme etkisiz Savrulma etkisiz Partner yeteneği etkinleştirildiğinde, Bjorn ve Bastigor'un saldırı ve savunması 15 saniyeliğine +30.0% (Katlanmaz)"
   },
   "SorajimaBoss": {
     "localized_name": "Dingin Zihin",
-    "description": "Tüm durum etkileri <Status_Up>etkisiz</> Doğal yenilenme hızı <NumBlue_13>+</>500.0<NumBlue_13>%</>. HP ne kadar yüksekse verilen hasar da o kadar artar (en fazla <NumBlue_13>+</>50.0<NumBlue_13>%</>)."
+    "description": "Tüm durum etkileri etkisiz Doğal yenilenme hızı +500.0%. HP ne kadar yüksekse verilen hasar da o kadar artar (en fazla +50.0%)."
   },
   "SphereModule_Curve": {
     "localized_name": "Küre Eğimi +1",
@@ -1521,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Sonsuz Dayanıklılık",
-    "description": "Maksimum Dayanıklılık <NumBlue_13>+</>50.0<NumBlue_13>%</> *Yalnızca binilebilir Pal'larda geçerlidir."
+    "description": "Maksimum Dayanıklılık +50.0% *Yalnızca binilebilir Pal'larda geçerlidir."
   },
   "Stamina_Up_2": {
     "localized_name": "Sapasağlam",
-    "description": "Maksimum Dayanıklılık <NumBlue_13>+</>25.0<NumBlue_13>%</> *Yalnızca binilebilir Pal'larda geçerlidir."
+    "description": "Maksimum Dayanıklılık +25.0% *Yalnızca binilebilir Pal'larda geçerlidir."
   },
   "Stamina_Up_3": {
     "localized_name": "Ölümsüz Motor",
-    "description": "Maksimum Dayanıklılık <NumBlue_13>+</>75.0<NumBlue_13>%</> *Yalnızca binilebilir Pal'larda geçerlidir."
+    "description": "Maksimum Dayanıklılık +75.0% *Yalnızca binilebilir Pal'larda geçerlidir."
   },
   "StonDrop_Boost_1": {
     "localized_name": "Maden çıkarma miktarı artışı Lv1",
@@ -1557,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Esnek Yüzüş",
-    "description": "Su üzerinde hareket hızı artışı <NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "Su üzerinde hareket hızı artışı +30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Yüzmede Uzman",
-    "description": "Su üzerinde hareket hızı artışı <NumBlue_13>+</>40.0<NumBlue_13>%</>"
+    "description": "Su üzerinde hareket hızı artışı +40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Dalgaların Kralı",
-    "description": "Su üzerinde hareket hızı artışı <NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "Su üzerinde hareket hızı artışı +50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Soğuğa Dayanıklı Sv. 1",
@@ -1633,7 +1633,7 @@
   },
   "VikingBoss": {
     "localized_name": "Sarsılmaz Azim",
-    "description": "Sersemleme <Status_Up>etkisiz</>. Savrulma <Status_Up>etkisiz</>. Ölümcül hasar aldığında 1 HP ile hayatta kalır ve 10 saniye boyunca yenilmez olur. Bu süre boyunca saldırısı <NumBlue_13>+</>100.0<NumBlue_13>%</>. Etki sona erdiğinde ölümün eşiğine gelir."
+    "description": "Sersemleme etkisiz. Savrulma etkisiz. Ölümcül hasar aldığında 1 HP ile hayatta kalır ve 10 saniye boyunca yenilmez olur. Bu süre boyunca saldırısı +100.0%. Etki sona erdiğinde ölümün eşiğine gelir."
   },
   "Witch": {
     "localized_name": "Boşluğun Sireni",
@@ -1685,35 +1685,35 @@
   },
   "WorldTreeDragon": {
     "localized_name": "Homeostazi",
-    "description": "Pal'ın doğal HP yenilenmesi <NumBlue_13>+</> 1000.0<NumBlue_13>%</> Binildiğinde, oyuncunun düşman saldırılarından aldığı hasar etkisiz hâle gelir (anında öldüren etkiler geçerlidir). Dünya Ağacı'na ait ağaçlar ve kayalar, yaklaşıldığında kaybolmaz."
+    "description": "Pal'ın doğal HP yenilenmesi + 1000.0% Binildiğinde, oyuncunun düşman saldırılarından aldığı hasar etkisiz hâle gelir (anında öldüren etkiler geçerlidir). Dünya Ağacı'na ait ağaçlar ve kayalar, yaklaşıldığında kaybolmaz."
   },
   "WorldTree_ATK": {
     "localized_name": "İki Ucu Keskin Kutsal Kılıç",
-    "description": "Saldırı <NumBlue_13>+</>50.0<NumBlue_13>%</> Savunma -30.0<NumRed_13>%</> Dünya Ağacı'nın ağaçlarına ve kayalarına yaklaşıldığında yok olmaz"
+    "description": "Saldırı +50.0% Savunma -30.0% Dünya Ağacı'nın ağaçlarına ve kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Yıkım Tanrısı",
-    "description": "Saldırı <NumBlue_13>+</>40.0<NumBlue_13>%</> Savunma <NumBlue_13>+</>20.0<NumBlue_13>%</> Maksimum HP -50.0<NumRed_13>%</> Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşıldığında yok olmaz"
+    "description": "Saldırı +40.0% Savunma +20.0% Maksimum HP -50.0% Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Şeytanın Eli",
-    "description": "İş Hızı <NumBlue_13>+</>90.0<NumBlue_13>%</> AKL değeri daha hızlı düşer <NumRed_13>%+15.0</> Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
+    "description": "İş Hızı +90.0% AKL değeri daha hızlı düşer %+15.0 Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_DEF": {
     "localized_name": "Kutsal Alanın Et Duvarı",
-    "description": "Savunma <NumBlue_13>+</>50.0<NumBlue_13>%</> Saldırı -30.0<NumRed_13>%</> Dünya Ağacı'nın ağaçlarına ve kayalarına yaklaşıldığında yok olmaz"
+    "description": "Savunma +50.0% Saldırı -30.0% Dünya Ağacı'nın ağaçlarına ve kayalarına yaklaşıldığında yok olmaz"
   },
   "WorldTree_FullStomach": {
     "localized_name": "Tanrı Ağacının Fidanlığı",
-    "description": "Tokluk daha yavaş azalır <NumBlue_13>+50,0%</> Maksimum HP -20.0<NumRed_13>%</> Dünya Ağacı'na ait ağaçlar ve kayalar, yaklaşıldığında kaybolmaz."
+    "description": "Tokluk daha yavaş azalır +50,0% Maksimum HP -20.0% Dünya Ağacı'na ait ağaçlar ve kayalar, yaklaşıldığında kaybolmaz."
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Boyut Sıçrayışı",
-    "description": "Hareket hızı artışı: <NumBlue_13>+</>50.0<NumBlue_13>%</> Açlık seviyesinin daha hızlı düşmesi <NumRed_13>+%15</> Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşıldığında yok olmama"
+    "description": "Hareket hızı artışı: +50.0% Açlık seviyesinin daha hızlı düşmesi +%15 Dünya Ağacı'nın ağaçlarına veya kayalarına yaklaşıldığında yok olmama"
   },
   "WorldTree_Sanity": {
     "localized_name": "Ermiş",
-    "description": "AKL değeri daha yavaş düşer <NumBlue_13>+%50.0</> İş Hızı -20.0<NumRed_13>%</> Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
+    "description": "AKL değeri daha yavaş düşer +%50.0 İş Hızı -20.0% Dünya Ağacı'nın kütüklerine veya kayalarına yaklaşıldığında yok olmaz"
   },
   "YakushimaDagameBoost_Magic_Equip": {
     "localized_name": "Kutsal Güç – Büyü",

@@ -1619,6 +1619,10 @@
     "localized_name": "Panthalus",
     "description": "Türünün son hayatta kalan üyesi, görevini yüreğinde taşıyarak beklemeye devam etti. Görevini yerine getirip annesine seslense de artık geri dönen tek şey yankılardan ibaret."
   },
+  "BOSS_KingWhale_Otomo": {
+    "localized_name": "Panthalus",
+    "description": "Türünün son hayatta kalan üyesi, görevini yüreğinde taşıyarak beklemeye devam etti. Görevini yerine getirip annesine seslense de artık geri dönen tek şey yankılardan ibaret."
+  },
   "Kirin": {
     "localized_name": "Univolt",
     "description": "Bir zamanlar Yıldırım Tanrısı'nın elçisi kabul edilirdi; bu yüzden insanlar tarafından avlanmazdı. Fakat birinin düşen bir yıldırımla öldüğü gözlemlendikten sonra gördüğü saygı yok oldu ve gerçek anlamda bir yük beygiri olmaya kadar düştü."
@@ -3280,6 +3284,10 @@
     "description": "SheepBall ile karşılaştırıldığında daha sık bir yünü ve evcilleştirilmeye daha uygun bir kişiliği vardır. Fakat tarihsel olarak her zaman evcil hayvan olarak sahiplenilmiştir. Sevimliliği bir erdem kabul edilir."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "Çok eski zamanlarda Palpagos’a düşmüş gizemli bir Pal’ın son hâli. Felaket olarak yıkım getirmiş, uzun süre mühürlü kalmış, ancak bir Pal eğitmeni tarafından yenilmiştir."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "Çok eski zamanlarda Palpagos’a düşmüş gizemli bir Pal’ın son hâli. Felaket olarak yıkım getirmiş, uzun süre mühürlü kalmış, ancak bir Pal eğitmeni tarafından yenilmiştir."
   },

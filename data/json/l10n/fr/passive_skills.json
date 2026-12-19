@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "Organisme Inconnu",
-    "description": "Attaque <NumBlue_13>+</>10.0 <NumBlue_13>%</> Réduction des dégâts de type Feu de 15.0 % Réduction des dégâts de type Foudre de 15.0 %"
+    "description": "Attaque +10.0 % Réduction des dégâts de type Feu de 15.0 % Réduction des dégâts de type Foudre de 15.0 %"
   },
   "Attack_ACC_up1": {
     "localized_name": "Attaque augmentée Niv. 1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "Ange Médecin",
-    "description": "Régénération passive des PV du joueur <NumBlue_13>+</>5.0 <NumBlue_13>%</>"
+    "description": "Régénération passive des PV du joueur +5.0 %"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "Durée d'invincibilité lors des esquives augmentée",
@@ -537,7 +537,7 @@
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "Sérénité",
-    "description": "Réduction du temps de recharge des compétences actives de 30.0 % Attaque <NumBlue_13>+</>10.0 <NumBlue_13>%</>"
+    "description": "Réduction du temps de recharge des compétences actives de 30.0 % Attaque +10.0 %"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "Impatient",
@@ -597,15 +597,15 @@
   },
   "Deffence_up2": {
     "localized_name": "Corps Robuste",
-    "description": "Défense <NumBlue_13>+</>20.0 <NumBlue_13>%</> <Status_Up>Immunité</> aux vacillements"
+    "description": "Défense +20.0 % Immunité aux vacillements"
   },
   "Deffence_up2_2": {
     "localized_name": "Poids Lourd",
-    "description": "Défense <NumBlue_13>+</>20.0 <NumBlue_13>%</> <Status_Up>Immunité</> aux projections"
+    "description": "Défense +20.0 % Immunité aux projections"
   },
   "Deffence_up3": {
     "localized_name": "Corps Adamantin",
-    "description": "Défense <NumBlue_13>+</>30.0 <NumBlue_13>%</> <Status_Up>Immunité</> aux vacillements <Status_Up>Immunité</> aux projections"
+    "description": "Défense +30.0 % Immunité aux vacillements Immunité aux projections"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "Immunité aux dégâts d'explosion",
@@ -613,11 +613,11 @@
   },
   "DesertBoss": {
     "localized_name": "Au-dessus des Lois",
-    "description": "Bonus de prix auprès des marchands <NumBlue_13>+</>25.0 <NumBlue_13>%</> (Effet non cumulable) Lorsque vous combattez ensemble, tous les actes criminels deviennent légaux"
+    "description": "Bonus de prix auprès des marchands +25.0 % (Effet non cumulable) Lorsque vous combattez ensemble, tous les actes criminels deviennent légaux"
   },
   "ElectricBoss": {
     "localized_name": "Cœur Ardent",
-    "description": "Restaure rapidement les PV pendant une brûlure Chaque seconde de danse du joueur : attaque et défense d'Axel <NumBlue_13>+</>3.0 <NumBlue_13>%</> Cet effet peut se cumuler jusqu'à 30 fois Si aucun nouveau cumul n'intervient pendant 10 secondes, l'effet perd 3 cumuls par seconde"
+    "description": "Restaure rapidement les PV pendant une brûlure Chaque seconde de danse du joueur : attaque et défense d'Axel +3.0 % Cet effet peut se cumuler jusqu'à 30 fois Si aucun nouveau cumul n'intervient pendant 10 secondes, l'effet perd 3 cumuls par seconde"
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "Hydrophile",
@@ -1129,7 +1129,7 @@
   },
   "ForestBoss": {
     "localized_name": "Justice Protectrice",
-    "description": "Dégâts infligés aux Pals -999.0 % Dégâts infligés aux humains <NumBlue_13>+</>150.0 <NumBlue_13>%</>"
+    "description": "Dégâts infligés aux Pals -999.0 % Dégâts infligés aux humains +150.0 %"
   },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "Augmente les gains de confiance des Pals de l'équipe",
@@ -1137,31 +1137,31 @@
   },
   "FullStomach_Down_1_BossDefeat": {
     "localized_name": "FullStomach_Down_1_BossDefeat",
-    "description": "Le degré de satiété diminue de <NumBlue_13>+10.0 %</> plus lentement."
+    "description": "Le degré de satiété diminue de +10.0 % plus lentement."
   },
   "GYM_BlackGriffon_otomo": {
     "localized_name": "Altération Biologique",
-    "description": "Les points MEN ne diminuent pas Dans l'équipe, coût des opérations chirurgicales -50 % (Effet non cumulable) Dans la base, vitesse de production d'œufs des Pals affectés à un Élevage : <NumBlue_13>+</>50.0 <NumBlue_13>%</> (Effet non cumulable)"
+    "description": "Les points MEN ne diminuent pas Dans l'équipe, coût des opérations chirurgicales -50 % (Effet non cumulable) Dans la base, vitesse de production d'œufs des Pals affectés à un Élevage : +50.0 % (Effet non cumulable)"
   },
   "GYM_BlueSkyDragon_otomo": {
     "localized_name": "Perfection Innée",
-    "description": "<Status_Up>Immunité</> à toutes les altérations d'état Réduction des dégâts de tous les éléments : 15.0 <NumBlue_13>%</> Vitesse de déplacement <NumBlue_13>+</>20.0 <NumBlue_13>%</> Endurance maximale <NumBlue_13>+</>50.0 <NumBlue_13>%</>"
+    "description": "Immunité à toutes les altérations d'état Réduction des dégâts de tous les éléments : 15.0 % Vitesse de déplacement +20.0 % Endurance maximale +50.0 %"
   },
   "GYM_ElecPanda_Otomo": {
     "localized_name": "Vas-y, Fonce !",
-    "description": "Lorsqu'il attaque avec sa compétence de partenaire, attaque et défense <NumBlue_13>+</>50.0 <NumBlue_13>%</> Dans l'équipe, 10 % de chances de faire tomber des pièces d'or en battant un ennemi (Effet non cumulable)"
+    "description": "Lorsqu'il attaque avec sa compétence de partenaire, attaque et défense +50.0 % Dans l'équipe, 10 % de chances de faire tomber des pièces d'or en battant un ennemi (Effet non cumulable)"
   },
   "GYM_Horus_otomo": {
     "localized_name": "Maître des Sables",
-    "description": "Dans l'équipe, quantité de Preuves de Victoire obtenues <NumBlue_13>+</>100.0 <NumBlue_13>%</> (Effet non cumulable) Lorsque vous combattez ensemble, tous les actes criminels deviennent légaux"
+    "description": "Dans l'équipe, quantité de Preuves de Victoire obtenues +100.0 % (Effet non cumulable) Lorsque vous combattez ensemble, tous les actes criminels deviennent légaux"
   },
   "GYM_LilyQueen_otomo": {
     "localized_name": "Encouragement Bienveillant",
-    "description": "À l'activation de la compétence de partenaire, attaque des cibles soignées <NumBlue_13>+</>50.0 <NumBlue_13>%</> pendant 30 s"
+    "description": "À l'activation de la compétence de partenaire, attaque des cibles soignées +50.0 % pendant 30 s"
   },
   "GYM_MoonQueen_otomo": {
     "localized_name": "Fleur Folle sous la Lune",
-    "description": "La nuit, vitesse de déplacement du joueur <NumBlue_13>+</>15.0 <NumBlue_13>%</> (Effet non cumulable) Dégâts au corps à corps du joueur <NumBlue_13>+</>20.0 <NumBlue_13>%</> (Effet non cumulable) Vitesse d'attaque au corps à corps du joueur <NumBlue_13>+</>20.0 <NumBlue_13>%</> (Effet non cumulable)"
+    "description": "La nuit, vitesse de déplacement du joueur +15.0 % (Effet non cumulable) Dégâts au corps à corps du joueur +20.0 % (Effet non cumulable) Vitesse d'attaque au corps à corps du joueur +20.0 % (Effet non cumulable)"
   },
   "GYM_NAME_Desert": {
     "localized_name": "Cadre de la Milice populaire de Palpagos",
@@ -1173,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "Officiel du Syndicat de Rayne",
-    "description": "Attaque <NumBlue_13>+</>20.0 <NumBlue_13>%</> Vitesse de déplacement <NumBlue_13>+</>10.0 <NumBlue_13>%</>"
+    "description": "Attaque +20.0 % Vitesse de déplacement +10.0 %"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "Chef du clan des Fleurs lunaires",
@@ -1193,11 +1193,11 @@
   },
   "GYM_ThunderDragonMan_otomo": {
     "localized_name": "Rythme Primal",
-    "description": "<Status_Up>Immunité</> aux dégâts de brûlure Chaque seconde de danse du joueur : attaque et défense d'Axel et d'Orserk <NumBlue_13>+</>1.0 <NumBlue_13>%</> Cet effet peut se cumuler jusqu'à 30 fois Si aucun nouveau cumul n'intervient pendant 10 secondes, l'effet perd 3 cumuls par seconde"
+    "description": "Immunité aux dégâts de brûlure Chaque seconde de danse du joueur : attaque et défense d'Axel et d'Orserk +1.0 % Cet effet peut se cumuler jusqu'à 30 fois Si aucun nouveau cumul n'intervient pendant 10 secondes, l'effet perd 3 cumuls par seconde"
   },
   "GrassBoss": {
     "localized_name": "Donne-moi Ça !",
-    "description": "Dans l'équipe, quantité d'objets obtenus en battant un ennemi <NumBlue_13>+</>30.0 <NumBlue_13>%</> (Effet non cumulable) Dans l'équipe, 10 % de chances de faire tomber des pièces d'or en battant un ennemi (Effet non cumulable)"
+    "description": "Dans l'équipe, quantité d'objets obtenus en battant un ennemi +30.0 % (Effet non cumulable) Dans l'équipe, 10 % de chances de faire tomber des pièces d'or en battant un ennemi (Effet non cumulable)"
   },
   "HP_ACC_up1": {
     "localized_name": "PV augmentés Niv. 1",
@@ -1241,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "Légende",
-    "description": "Attaque <NumBlue_13>+</>20.0 <NumBlue_13>%</> Défense <NumBlue_13>+</>20.0 <NumBlue_13>%</> Vitesse de déplacement <NumBlue_13>+</>20.0 <NumBlue_13>%</>"
+    "description": "Attaque +20.0 % Défense +20.0 % Vitesse de déplacement +20.0 %"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "Poids max. augmenté Niv. 1",
@@ -1273,23 +1273,23 @@
   },
   "MiniNushi": {
     "localized_name": "Caïd",
-    "description": "Les dégâts de type Eau augmentent de 5.0 %. Les dégâts de type Glace augmentent de 5.0 %. Défense <NumBlue_13>+</>5.0 <NumBlue_13>%</>"
+    "description": "Les dégâts de type Eau augmentent de 5.0 %. Les dégâts de type Glace augmentent de 5.0 %. Défense +5.0 %"
   },
   "MoveSpeed_up_1": {
     "localized_name": "Vif",
-    "description": "Vitesse de déplacement <NumBlue_13>+</>10.0 <NumBlue_13>%</>"
+    "description": "Vitesse de déplacement +10.0 %"
   },
   "MoveSpeed_up_2": {
     "localized_name": "Coursier",
-    "description": "Vitesse de déplacement <NumBlue_13>+</>20.0 <NumBlue_13>%</>"
+    "description": "Vitesse de déplacement +20.0 %"
   },
   "MoveSpeed_up_3": {
     "localized_name": "Sprinteur",
-    "description": "Vitesse de déplacement <NumBlue_13>+</>30.0 <NumBlue_13>%</>"
+    "description": "Vitesse de déplacement +30.0 %"
   },
   "MutationPal_Babysitter": {
     "localized_name": "Baby-sitter",
-    "description": "Dans la base, vitesse de production d'œufs des Pals affectés à un Élevage : <NumBlue_13>+</>30.0 <NumBlue_13>%</> ; vitesse d'éclosion : <NumBlue_13>+</>30.0 <NumBlue_13>%</>"
+    "description": "Dans la base, vitesse de production d'œufs des Pals affectés à un Élevage : +30.0 % ; vitesse d'éclosion : +30.0 %"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "Blindage",
@@ -1297,11 +1297,11 @@
   },
   "MutationPal_Immortal": {
     "localized_name": "Immortel",
-    "description": "Absorbe 5.0 % des dégâts infligés pour restaurer ses PV. Restauration automatique des PV des Pals <NumBlue_13>+</>100.0 <NumBlue_13>%</> Attaque <NumBlue_13>+</>15.0 <NumBlue_13>%</>"
+    "description": "Absorbe 5.0 % des dégâts infligés pour restaurer ses PV. Restauration automatique des PV des Pals +100.0 % Attaque +15.0 %"
   },
   "MutationPal_Mutant": {
     "localized_name": "Anomalie",
-    "description": "Restauration automatique des PV des Pals et du joueur <NumBlue_13>+</>50.0 <NumBlue_13>%</> Défense <NumBlue_13>+</>25.0 <NumBlue_13>%</> <Status_Up>Immunité</> aux dégâts de Poison <Status_Up>Immunité</> aux dégâts de Brûlure"
+    "description": "Restauration automatique des PV des Pals et du joueur +50.0 % Défense +25.0 % Immunité aux dégâts de Poison Immunité aux dégâts de Brûlure"
   },
   "NightOwl": {
     "localized_name": "Oiseau de Nuit",
@@ -1321,7 +1321,7 @@
   },
   "Nushi": {
     "localized_name": "Trophée des Flots",
-    "description": "Les dégâts de type Eau augmentent de 20.0 %. Les dégâts de type Glace augmentent de 20.0 %. Défense <NumBlue_13>+</>20.0 <NumBlue_13>%</>"
+    "description": "Les dégâts de type Eau augmentent de 20.0 %. Les dégâts de type Glace augmentent de 20.0 %. Défense +20.0 %"
   },
   "OctaviaArmorVampire": {
     "localized_name": "Afflux Sanguin",
@@ -1353,43 +1353,43 @@
   },
   "PAL_FullStomach_Down_1": {
     "localized_name": "Frugal",
-    "description": "Le degré de satiété diminue de <NumBlue_13>+10.0 %</> plus lentement."
+    "description": "Le degré de satiété diminue de +10.0 % plus lentement."
   },
   "PAL_FullStomach_Down_2": {
     "localized_name": "Nutritionniste",
-    "description": "Le degré de satiété diminue de <NumBlue_13>+15.0 %</> plus lentement."
+    "description": "Le degré de satiété diminue de +15.0 % plus lentement."
   },
   "PAL_FullStomach_Down_3": {
     "localized_name": "Maîtrise de la Faim",
-    "description": "Le degré de satiété diminue de <NumBlue_13>+20.0 %</> plus lentement."
+    "description": "Le degré de satiété diminue de +20.0 % plus lentement."
   },
   "PAL_FullStomach_Up_1": {
     "localized_name": "Glouton",
-    "description": "Le degré de satiété diminue de <NumRed_13>+10.0 %</> plus rapidement."
+    "description": "Le degré de satiété diminue de +10.0 % plus rapidement."
   },
   "PAL_FullStomach_Up_2": {
     "localized_name": "Estomac sans Fond",
-    "description": "Le degré de satiété diminue de <NumRed_13>+15.0 %</> plus rapidement."
+    "description": "Le degré de satiété diminue de +15.0 % plus rapidement."
   },
   "PAL_Sanity_Down_1": {
     "localized_name": "Optimiste",
-    "description": "Les points MEN diminuent de <NumBlue_13>+10.0 %</> plus lentement."
+    "description": "Les points MEN diminuent de +10.0 % plus lentement."
   },
   "PAL_Sanity_Down_2": {
     "localized_name": "Acharné",
-    "description": "Les points MEN diminuent de <NumBlue_13>+15.0 %</> plus lentement."
+    "description": "Les points MEN diminuent de +15.0 % plus lentement."
   },
   "PAL_Sanity_Down_3": {
     "localized_name": "Inébranlable",
-    "description": "Les points MEN diminuent de <NumBlue_13>+20.0 %</> plus lentement."
+    "description": "Les points MEN diminuent de +20.0 % plus lentement."
   },
   "PAL_Sanity_Up_1": {
     "localized_name": "Mentalement Instable",
-    "description": "Les points MEN diminuent de <NumRed_13>+10.0 %</> plus rapidement."
+    "description": "Les points MEN diminuent de +10.0 % plus rapidement."
   },
   "PAL_Sanity_Up_2": {
     "localized_name": "Soif de Destruction",
-    "description": "Les points MEN diminuent de <NumRed_13>+15.0 %</> plus rapidement."
+    "description": "Les points MEN diminuent de +15.0 % plus rapidement."
   },
   "PAL_SpiritualInst": {
     "localized_name": "fr_Text",
@@ -1429,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "Guide de l'effort",
-    "description": "Consommation d'endurance du joueur <NumBlue_13>-5.0 %</>"
+    "description": "Consommation d'endurance du joueur -5.0 %"
   },
   "Rare": {
     "localized_name": "Chanceux",
@@ -1437,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "Instructeur de Tir",
-    "description": "Vitesse de rechargement du joueur <NumBlue_13>+</>4.0 <NumBlue_13>%</>"
+    "description": "Vitesse de rechargement du joueur +4.0 %"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "Légèreté",
@@ -1449,7 +1449,7 @@
   },
   "SakurajimaBoss": {
     "localized_name": "Lame de la Fleur Lunaire",
-    "description": "La nuit, vitesse de déplacement du joueur <NumBlue_13>+</>15.0 <NumBlue_13>%</> (Effet non cumulable) Lorsque vous combattez ensemble, les attaques au corps à corps du joueur ne consomment pas d'endurance et infligent toujours des coups critiques"
+    "description": "La nuit, vitesse de déplacement du joueur +15.0 % (Effet non cumulable) Lorsque vous combattez ensemble, les attaques au corps à corps du joueur ne consomment pas d'endurance et infligent toujours des coups critiques"
   },
   "SalePrice_Down_1": {
     "localized_name": "Miteux",
@@ -1457,11 +1457,11 @@
   },
   "SalePrice_Up_1": {
     "localized_name": "Noble",
-    "description": "Bonus de prix auprès des marchands <NumBlue_13>+</>5.0 <NumBlue_13>%</>"
+    "description": "Bonus de prix auprès des marchands +5.0 %"
   },
   "SalePrice_Up_2": {
     "localized_name": "Belle Fourrure",
-    "description": "Bonus de prix auprès des marchands <NumBlue_13>+</>3.0 <NumBlue_13>%</>"
+    "description": "Bonus de prix auprès des marchands +3.0 %"
   },
   "Salvation": {
     "localized_name": "Sauveur",
@@ -1469,27 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "Partageur",
-    "description": "Objets lâchés par ce Pal <NumBlue_13>+</>15.0 <NumBlue_13>%</>"
+    "description": "Objets lâchés par ce Pal +15.0 %"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "Généreux",
-    "description": "Objets lâchés par ce Pal <NumBlue_13>+</>50.0 <NumBlue_13>%</>"
+    "description": "Objets lâchés par ce Pal +50.0 %"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "Grand Prince",
-    "description": "Objets lâchés par ce Pal <NumBlue_13>+</>100.0 <NumBlue_13>%</>"
+    "description": "Objets lâchés par ce Pal +100.0 %"
   },
   "SnowBoss": {
     "localized_name": "Modification Génétique",
-    "description": "Les points MEN ne diminuent pas Dans la base, vitesse de recherche <NumBlue_13>+</>30.0 <NumBlue_13>%</> (Effet non cumulable) Dans la base, probabilité de mutation <NumBlue_13>+</>2.0 <NumBlue_13>%</> (Effet non cumulable)"
+    "description": "Les points MEN ne diminuent pas Dans la base, vitesse de recherche +30.0 % (Effet non cumulable) Dans la base, probabilité de mutation +2.0 % (Effet non cumulable)"
   },
   "SnowTigerBeastman_otomo": {
     "localized_name": "Conviction",
-    "description": "<Status_Up>Immunité</> aux vacillements <Status_Up>Immunité</> aux projections Lors d'une attaque avec la compétence de partenaire, attaque et défense de Björn et de Bastigor <NumBlue_13>+</>30.0 <NumBlue_13>%</> pendant 15 s (Effet non cumulable)"
+    "description": "Immunité aux vacillements Immunité aux projections Lors d'une attaque avec la compétence de partenaire, attaque et défense de Björn et de Bastigor +30.0 % pendant 15 s (Effet non cumulable)"
   },
   "SorajimaBoss": {
     "localized_name": "Esprit Limpide",
-    "description": "<Status_Up>Immunité</> à toutes les altérations d'état Vitesse de restauration automatique <NumBlue_13>+</>500.0 <NumBlue_13>%</> Plus les PV sont élevés, plus les dégâts infligés augmentent (max <NumBlue_13>+</>50.0 <NumBlue_13>%</>)"
+    "description": "Immunité à toutes les altérations d'état Vitesse de restauration automatique +500.0 % Plus les PV sont élevés, plus les dégâts infligés augmentent (max +50.0 %)"
   },
   "SphereModule_Curve": {
     "localized_name": "Courbe des sphères +1",
@@ -1521,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "Infatigable",
-    "description": "Endurance maximale <NumBlue_13>+</>50.0 <NumBlue_13>%</> (Pals montures uniquement)"
+    "description": "Endurance maximale +50.0 % (Pals montures uniquement)"
   },
   "Stamina_Up_2": {
     "localized_name": "Force de la Nature",
-    "description": "Endurance maximale <NumBlue_13>+</>25.0 <NumBlue_13>%</> (Pals montures uniquement)"
+    "description": "Endurance maximale +25.0 % (Pals montures uniquement)"
   },
   "Stamina_Up_3": {
     "localized_name": "Vigueur Éternelle",
-    "description": "Endurance maximale <NumBlue_13>+</>75.0 <NumBlue_13>%</> (Pals montures uniquement)"
+    "description": "Endurance maximale +75.0 % (Pals montures uniquement)"
   },
   "StonDrop_Boost_1": {
     "localized_name": "Volume d'extraction augmenté Niv. 1",
@@ -1557,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "Nage Fluide",
-    "description": "Vitesse de déplacement sur l'eau <NumBlue_13>+</>30.0 <NumBlue_13>%</>"
+    "description": "Vitesse de déplacement sur l'eau +30.0 %"
   },
   "SwimSpeed_up_2": {
     "localized_name": "Coursier Marin",
-    "description": "Vitesse de déplacement sur l'eau <NumBlue_13>+</>40.0 <NumBlue_13>%</>"
+    "description": "Vitesse de déplacement sur l'eau +40.0 %"
   },
   "SwimSpeed_up_3": {
     "localized_name": "Roi des Vagues",
-    "description": "Vitesse de déplacement sur l'eau <NumBlue_13>+</>50.0 <NumBlue_13>%</>"
+    "description": "Vitesse de déplacement sur l'eau +50.0 %"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "Résistance au froid Niv. 1",
@@ -1633,7 +1633,7 @@
   },
   "VikingBoss": {
     "localized_name": "Indomptable",
-    "description": "<Status_Up>Immunité</> aux vacillements <Status_Up>Immunité</> aux projections Survit à un coup fatal avec 1 PV et devient invincible pendant 10 s, avec attaque <NumBlue_13>+</>100.0 <NumBlue_13>%</> Une fois l'effet terminé, tombe K.O."
+    "description": "Immunité aux vacillements Immunité aux projections Survit à un coup fatal avec 1 PV et devient invincible pendant 10 s, avec attaque +100.0 % Une fois l'effet terminé, tombe K.O."
   },
   "Witch": {
     "localized_name": "Sorcière",
@@ -1685,35 +1685,35 @@
   },
   "WorldTreeDragon": {
     "localized_name": "Homéostasie",
-    "description": "Restauration automatique des PV des Pals <NumBlue_13>+</>1000.0 <NumBlue_13>%</> En selle, le joueur ne subit aucun dégât des attaques ennemies (sauf effets de mort instantanée) Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Restauration automatique des PV des Pals +1000.0 % En selle, le joueur ne subit aucun dégât des attaques ennemies (sauf effets de mort instantanée) Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_ATK": {
     "localized_name": "Lame du Jugement",
-    "description": "Attaque <NumBlue_13>+</>50.0 <NumBlue_13>%</> Défense -30.0 <NumRed_13>%</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Attaque +50.0 % Défense -30.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "Dieu de la Destruction",
-    "description": "Attaque <NumBlue_13>+</>40.0 <NumBlue_13>%</> Défense <NumBlue_13>+</>20.0 <NumBlue_13>%</> PV max -50.0 <NumRed_13>%</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Attaque +40.0 % Défense +20.0 % PV max -50.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "Main du Démon",
-    "description": "Vitesse de travail <NumBlue_13>+</>90.0 <NumBlue_13>%</> Chute des points MEN accélérée <NumRed_13>+15.0 %</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Vitesse de travail +90.0 % Chute des points MEN accélérée +15.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_DEF": {
     "localized_name": "Rempart Sacré",
-    "description": "Défense <NumBlue_13>+</>50.0 <NumBlue_13>%</> Attaque -30.0 <NumRed_13>%</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Défense +50.0 % Attaque -30.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_FullStomach": {
     "localized_name": "Berceau Divin",
-    "description": "Chute du degré de satiété ralentie <NumBlue_13>+50.0 %</> PV max -20.0 <NumRed_13>%</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Chute du degré de satiété ralentie +50.0 % PV max -20.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "Traverse-Mondes",
-    "description": "Vitesse de déplacement augmentée <NumBlue_13>+</>50.0 <NumBlue_13>%</> Chute du degré de satiété accélérée <NumRed_13>+15.0 %</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Vitesse de déplacement augmentée +50.0 % Chute du degré de satiété accélérée +15.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "WorldTree_Sanity": {
     "localized_name": "Sage Immortel",
-    "description": "Chute des points MEN ralentie <NumBlue_13>+50.0 %</> Vitesse de travail -20.0 <NumRed_13>%</> Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
+    "description": "Chute des points MEN ralentie +50.0 % Vitesse de travail -20.0 % Permet de récolter les arbres et rochers de l'Arbre-Monde sans les faire disparaître."
   },
   "YakushimaDagameBoost_Magic_Equip": {
     "localized_name": "Pouvoir Saint (Magie)",

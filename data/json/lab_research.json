@@ -17,7 +17,7 @@
       }
     ],
     "effect_type": "ItemCorruptionSpeedRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -45,7 +45,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Cool",
     "effect_item_type": "None",
     "is_essential": true,
@@ -77,7 +77,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Cool",
     "effect_item_type": "None",
     "is_essential": false,
@@ -109,7 +109,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Cool",
     "effect_item_type": "None",
     "is_essential": false,
@@ -141,7 +141,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Cool",
     "effect_item_type": "None",
     "is_essential": true,
@@ -173,7 +173,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Cool",
     "effect_item_type": "None",
     "is_essential": true,
@@ -205,7 +205,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -237,7 +237,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -269,7 +269,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -301,7 +301,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -329,7 +329,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Cool",
     "effect_item_type": "None",
     "is_essential": false,
@@ -361,7 +361,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Cool",
     "effect_item_type": "None",
     "is_essential": false,
@@ -393,7 +393,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -425,7 +425,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -457,7 +457,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -485,7 +485,7 @@
       }
     ],
     "effect_type": "ItemCorruptionSpeedRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -517,7 +517,7 @@
       }
     ],
     "effect_type": "ItemCorruptionSpeedRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -549,7 +549,7 @@
       }
     ],
     "effect_type": "ItemCorruptionSpeedRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -577,7 +577,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -605,7 +605,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": true,
@@ -633,7 +633,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": false,
@@ -665,7 +665,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": false,
@@ -697,7 +697,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": false,
@@ -729,7 +729,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": true,
@@ -761,7 +761,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": true,
@@ -789,7 +789,7 @@
       }
     ],
     "effect_type": "ExpeditionTimeCostRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -821,7 +821,7 @@
       }
     ],
     "effect_type": "ExpeditionRewardRate",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -853,7 +853,7 @@
       }
     ],
     "effect_type": "ExpeditionTimeCostRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -885,7 +885,7 @@
       }
     ],
     "effect_type": "ExpeditionRewardRate",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -917,7 +917,7 @@
       }
     ],
     "effect_type": "ExpeditionTimeCostRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -949,7 +949,7 @@
       }
     ],
     "effect_type": "ExpeditionRewardRate",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -977,7 +977,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1009,7 +1009,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Deforest",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1041,7 +1041,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1073,7 +1073,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1105,7 +1105,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1133,7 +1133,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1157,7 +1157,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1189,7 +1189,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1221,7 +1221,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1253,7 +1253,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1285,7 +1285,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1317,7 +1317,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1349,7 +1349,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1381,7 +1381,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1413,7 +1413,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1445,7 +1445,7 @@
       }
     ],
     "effect_type": "PalEggHatchingSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1477,7 +1477,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1509,7 +1509,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "EmitFlame",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1541,7 +1541,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1573,7 +1573,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1605,7 +1605,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1637,7 +1637,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Dish",
     "is_essential": false,
@@ -1669,7 +1669,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Ingot",
     "is_essential": false,
@@ -1701,7 +1701,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Dish",
     "is_essential": true,
@@ -1733,7 +1733,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Ingot",
     "is_essential": true,
@@ -1765,7 +1765,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1793,7 +1793,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1821,7 +1821,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1853,7 +1853,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1885,7 +1885,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": false,
@@ -1917,7 +1917,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1949,7 +1949,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": true,
@@ -1977,7 +1977,7 @@
       }
     ],
     "effect_type": "EnergyStorageRate",
-    "effect_value": 20,
+    "effect_value": 20.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2009,7 +2009,7 @@
       }
     ],
     "effect_type": "EnergyStorageRate",
-    "effect_value": 20,
+    "effect_value": 20.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2041,7 +2041,7 @@
       }
     ],
     "effect_type": "EnergyStorageRate",
-    "effect_value": 30,
+    "effect_value": 30.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2069,7 +2069,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2101,7 +2101,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "GenerateElectricity",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2133,7 +2133,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2165,7 +2165,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2197,7 +2197,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2229,7 +2229,7 @@
       }
     ],
     "effect_type": "ConsumeEnergyRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2261,7 +2261,7 @@
       }
     ],
     "effect_type": "ConsumeEnergyRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2293,7 +2293,7 @@
       }
     ],
     "effect_type": "ConsumeEnergyRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2321,7 +2321,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2349,7 +2349,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2381,7 +2381,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2409,7 +2409,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2441,7 +2441,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2473,7 +2473,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2505,7 +2505,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2537,7 +2537,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "ArmorBody",
     "is_essential": false,
@@ -2569,7 +2569,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "PalGear",
     "is_essential": false,
@@ -2601,7 +2601,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Weapon",
     "is_essential": false,
@@ -2633,7 +2633,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "ArmorBody",
     "is_essential": true,
@@ -2665,7 +2665,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "PalGear",
     "is_essential": true,
@@ -2697,7 +2697,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Weapon",
     "is_essential": true,
@@ -2729,7 +2729,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2761,7 +2761,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Handcraft",
     "effect_item_type": "None",
     "is_essential": false,
@@ -2793,7 +2793,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2825,7 +2825,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2857,7 +2857,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -2889,7 +2889,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "CaptureBall",
     "is_essential": false,
@@ -2921,7 +2921,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Bullet",
     "is_essential": false,
@@ -2953,7 +2953,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "CaptureBall",
     "is_essential": true,
@@ -2985,7 +2985,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Bullet",
     "is_essential": true,
@@ -3013,7 +3013,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3041,7 +3041,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3069,7 +3069,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3101,7 +3101,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3133,7 +3133,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3165,7 +3165,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3197,7 +3197,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3225,7 +3225,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3257,7 +3257,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "ProductMedicine",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3289,7 +3289,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3321,7 +3321,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3353,7 +3353,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3385,7 +3385,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Medicine",
     "is_essential": false,
@@ -3417,7 +3417,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Medicine",
     "is_essential": false,
@@ -3449,7 +3449,7 @@
       }
     ],
     "effect_type": "ProductItemConsumeMaterialNumRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Medicine",
     "is_essential": true,
@@ -3477,7 +3477,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3501,7 +3501,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3533,7 +3533,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3565,7 +3565,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3597,7 +3597,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3629,7 +3629,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3661,7 +3661,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3693,7 +3693,7 @@
       }
     ],
     "effect_type": "ExpeditionTimeCostRate",
-    "effect_value": -5,
+    "effect_value": -5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3725,7 +3725,7 @@
       }
     ],
     "effect_type": "ExpeditionRewardRate",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3757,7 +3757,7 @@
       }
     ],
     "effect_type": "ExpeditionTimeCostRate",
-    "effect_value": -10,
+    "effect_value": -10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3789,7 +3789,7 @@
       }
     ],
     "effect_type": "ExpeditionRewardRate",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3817,7 +3817,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3849,7 +3849,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Mining",
     "effect_item_type": "None",
     "is_essential": false,
@@ -3881,7 +3881,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3913,7 +3913,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3945,7 +3945,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -3977,7 +3977,7 @@
       }
     ],
     "effect_type": "OilExtractionSpeedRate",
-    "effect_value": 20,
+    "effect_value": 20.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4009,7 +4009,7 @@
       }
     ],
     "effect_type": "OilExtractionSpeedRate",
-    "effect_value": 30,
+    "effect_value": 30.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4041,7 +4041,7 @@
       }
     ],
     "effect_type": "OilExtractionSpeedRate",
-    "effect_value": 40,
+    "effect_value": 40.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4073,7 +4073,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4101,7 +4101,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4129,7 +4129,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4161,7 +4161,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4193,7 +4193,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4225,7 +4225,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4257,7 +4257,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4285,7 +4285,7 @@
       }
     ],
     "effect_type": "FarmCropGrowupSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4313,7 +4313,7 @@
       }
     ],
     "effect_type": "FarmCropHarvestNumRate",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4341,7 +4341,7 @@
       }
     ],
     "effect_type": "FarmCropGrowupSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4373,7 +4373,7 @@
       }
     ],
     "effect_type": "FarmCropGrowupSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4405,7 +4405,7 @@
       }
     ],
     "effect_type": "FarmCropHarvestNumRate",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4437,7 +4437,7 @@
       }
     ],
     "effect_type": "FarmCropHarvestNumRate",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4465,7 +4465,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4493,7 +4493,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Seeding",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4525,7 +4525,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4557,7 +4557,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4589,7 +4589,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4621,7 +4621,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4653,7 +4653,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4677,7 +4677,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4705,7 +4705,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4737,7 +4737,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4769,7 +4769,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4801,7 +4801,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4833,7 +4833,7 @@
       }
     ],
     "effect_type": "CraftSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4861,7 +4861,7 @@
       }
     ],
     "effect_type": "FarmCropGrowupSpeed",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,
@@ -4893,7 +4893,7 @@
       }
     ],
     "effect_type": "FarmCropHarvestNumRate",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4925,7 +4925,7 @@
       }
     ],
     "effect_type": "FarmCropGrowupSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4957,7 +4957,7 @@
       }
     ],
     "effect_type": "FarmCropHarvestNumRate",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -4985,7 +4985,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": false,
@@ -5017,7 +5017,7 @@
       }
     ],
     "effect_type": "LabResearchSpeed",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "Watering",
     "effect_item_type": "None",
     "is_essential": false,
@@ -5049,7 +5049,7 @@
       }
     ],
     "effect_type": "DefenseRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -5081,7 +5081,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -5113,7 +5113,7 @@
       }
     ],
     "effect_type": "AttackRateBaseCampWorker",
-    "effect_value": 2,
+    "effect_value": 2.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": true,
@@ -5141,7 +5141,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 5,
+    "effect_value": 5.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Ore",
     "is_essential": false,
@@ -5173,7 +5173,7 @@
       }
     ],
     "effect_type": "ProductExtraItemProbability",
-    "effect_value": 10,
+    "effect_value": 10.0,
     "effect_work_suitability": "None",
     "effect_item_type": "Ore",
     "is_essential": true,
@@ -5201,7 +5201,7 @@
       }
     ],
     "effect_type": "no",
-    "effect_value": 0,
+    "effect_value": 0.0,
     "effect_work_suitability": "None",
     "effect_item_type": "None",
     "is_essential": false,

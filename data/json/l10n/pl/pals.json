@@ -1619,6 +1619,10 @@
     "localized_name": "Panthalus",
     "description": "Ostatni przedstawiciel gatunku, który cierpliwie czekał, kierując się swoją misją. Gdy po wypełnieniu obowiązku woła swoją matkę, odpowiada mu jedynie echo."
   },
+  "BOSS_KingWhale_Otomo": {
+    "localized_name": "Panthalus",
+    "description": "Ostatni przedstawiciel gatunku, który cierpliwie czekał, kierując się swoją misją. Gdy po wypełnieniu obowiązku woła swoją matkę, odpowiada mu jedynie echo."
+  },
   "Kirin": {
     "localized_name": "Univolt",
     "description": "Niegdyś uważano go za wysłannika Boga Piorunów i nie polowano na niego. Potem jednak ktoś zobaczył, jak ginie od uderzenia pioruna. Zabobony się skończyły, a on spadł z piedestału i skończył jako zwierzę pociągowe."
@@ -3280,6 +3284,10 @@
     "description": "W porównaniu z SheepBall ma delikatniejszą wełnę i łagodniejszy temperament, bardziej odpowiedni dla zwierzęcia hodowlanego. Historycznie jednak zawsze trzymano go jako pupila. Urokliwość uznawana jest za jego największą zaletę."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "To, co pozostało z tajemniczego Pala, który w zamierzchłych czasach przybył na wyspy Palpagos. Jako niszczycielski kataklizm przyniósł ze sobą zagładę i na długo został zapieczętowany, aż w końcu został pokonany przez pewnego Poskramiacza Pali."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "To, co pozostało z tajemniczego Pala, który w zamierzchłych czasach przybył na wyspy Palpagos. Jako niszczycielski kataklizm przyniósł ze sobą zagładę i na długo został zapieczętowany, aż w końcu został pokonany przez pewnego Poskramiacza Pali."
   },

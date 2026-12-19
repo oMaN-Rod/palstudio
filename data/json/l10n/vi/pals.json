@@ -1619,6 +1619,10 @@
     "localized_name": "Panthalus",
     "description": "Kẻ sống sót cuối cùng của giống loài, vẫn ôm chặt sứ mệnh trong lòng và kiên trì chờ đợi. Giờ đây, sau khi hoàn thành nhiệm vụ, đáp lại tiếng gọi mẹ của nó cũng chỉ là những tiếng vang vọng xa xăm mà thôi."
   },
+  "BOSS_KingWhale_Otomo": {
+    "localized_name": "Panthalus",
+    "description": "Kẻ sống sót cuối cùng của giống loài, vẫn ôm chặt sứ mệnh trong lòng và kiên trì chờ đợi. Giờ đây, sau khi hoàn thành nhiệm vụ, đáp lại tiếng gọi mẹ của nó cũng chỉ là những tiếng vang vọng xa xăm mà thôi."
+  },
   "Kirin": {
     "localized_name": "Univolt",
     "description": "Trước đây, nó được coi là sứ giả thần sấm, không bị con người săn lùng. Tuy nhiên, niềm tin này đã bị phá bỏ khi người ta chứng kiến nó chết vì sét đánh và nó đã trở thành một con ngựa kéo xe theo đúng nghĩa đen."
@@ -3280,6 +3284,10 @@
     "description": "Chất lượng lông của Pal tốt hơn SheepBall. Tính cách cũng phù hợp để nuôi làm gia súc hơn SheepBall. Ấy vậy mà xưa nay, Pal luôn được cưng nựng như một loài thú cưng. Đúng là dễ thương là chân lý."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "Kết cục bi thảm của một Pal bí ẩn từng bay đến Palpagos từ rất lâu trước đây. Nó từng như một trận tai ương mang đến sự hủy diệt và rồi bị phong ấn trong một thời gian dài, nhưng cuối cùng đã bị khuất phục dưới tay một Nhà Huấn Luyện Pal nào đó."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "Kết cục bi thảm của một Pal bí ẩn từng bay đến Palpagos từ rất lâu trước đây. Nó từng như một trận tai ương mang đến sự hủy diệt và rồi bị phong ấn trong một thời gian dài, nhưng cuối cùng đã bị khuất phục dưới tay một Nhà Huấn Luyện Pal nào đó."
   },

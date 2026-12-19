@@ -5,12 +5,12 @@
     "power": 120,
     "min_range": 100,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -20,7 +20,7 @@
     "power": 160,
     "min_range": 1500,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::AirCanon": {
@@ -29,7 +29,7 @@
     "power": 40,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Apocalypse": {
@@ -38,12 +38,12 @@
     "power": 400,
     "min_range": 100,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -53,12 +53,12 @@
     "power": 40,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -68,12 +68,12 @@
     "power": 350,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -83,12 +83,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -98,12 +98,12 @@
     "power": 120,
     "min_range": 100,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -113,12 +113,12 @@
     "power": 80,
     "min_range": 400,
     "max_range": 3500,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -128,12 +128,12 @@
     "power": 160,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Poison",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -143,12 +143,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -158,12 +158,12 @@
     "power": 180,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -173,12 +173,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -188,12 +188,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -203,12 +203,12 @@
     "power": 240,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -218,12 +218,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -233,12 +233,12 @@
     "power": 120,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 102,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -248,12 +248,12 @@
     "power": 50,
     "min_range": 500,
     "max_range": 1000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -263,12 +263,12 @@
     "power": 70,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 20,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -278,12 +278,12 @@
     "power": 450,
     "min_range": 500,
     "max_range": 1800,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -293,12 +293,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -308,12 +308,12 @@
     "power": 60,
     "min_range": 1200,
     "max_range": 5000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -323,12 +323,12 @@
     "power": 80,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -338,12 +338,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -353,12 +353,12 @@
     "power": 250,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -368,12 +368,12 @@
     "power": 700,
     "min_range": 1000,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -383,12 +383,12 @@
     "power": 160,
     "min_range": 500,
     "max_range": 1500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -398,12 +398,12 @@
     "power": 40,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Burn",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -413,12 +413,12 @@
     "power": 600,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 45,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -428,12 +428,12 @@
     "power": 80,
     "min_range": 0,
     "max_range": 200,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -443,12 +443,12 @@
     "power": 80,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 103,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -458,12 +458,12 @@
     "power": 450,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -473,12 +473,12 @@
     "power": 600,
     "min_range": 200,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -488,12 +488,12 @@
     "power": 40,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -503,12 +503,12 @@
     "power": 80,
     "min_range": 1000,
     "max_range": 3000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -518,12 +518,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -533,12 +533,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -548,12 +548,12 @@
     "power": 160,
     "min_range": 500,
     "max_range": 1500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -563,12 +563,12 @@
     "power": 120,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Burn",
         "value": 102,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -578,12 +578,12 @@
     "power": 200,
     "min_range": 700,
     "max_range": 3000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 65,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -593,12 +593,12 @@
     "power": 160,
     "min_range": 500,
     "max_range": 1500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -608,12 +608,12 @@
     "power": 200,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 102,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -623,12 +623,12 @@
     "power": 200,
     "min_range": 700,
     "max_range": 3000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 65,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -638,12 +638,12 @@
     "power": 40,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 20,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -653,7 +653,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Human_Punch": {
@@ -662,7 +662,7 @@
     "power": 12,
     "min_range": 500,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": []
   },
   "EPalWazaID::HydroPump": {
@@ -671,12 +671,12 @@
     "power": 450,
     "min_range": 500,
     "max_range": 1800,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -686,12 +686,12 @@
     "power": 350,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -701,7 +701,7 @@
     "power": 450,
     "min_range": 500,
     "max_range": 1800,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::IceAge": {
@@ -710,12 +710,12 @@
     "power": 700,
     "min_range": 100,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -725,12 +725,12 @@
     "power": 80,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -740,12 +740,12 @@
     "power": 40,
     "min_range": 800,
     "max_range": 3000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 102,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -755,12 +755,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -770,12 +770,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -785,12 +785,12 @@
     "power": 250,
     "min_range": 100,
     "max_range": 3000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -800,12 +800,12 @@
     "power": 450,
     "min_range": 1000,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -815,12 +815,12 @@
     "power": 500,
     "min_range": 100,
     "max_range": 1000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -830,12 +830,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -845,12 +845,12 @@
     "power": 160,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -860,12 +860,12 @@
     "power": 160,
     "min_range": 500,
     "max_range": 2000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -875,12 +875,12 @@
     "power": 140,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -890,12 +890,12 @@
     "power": 40,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -905,12 +905,12 @@
     "power": 0,
     "min_range": 0,
     "max_range": 400,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Poison",
         "value": 9999,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -920,12 +920,12 @@
     "power": 30,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Poison",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -935,7 +935,7 @@
     "power": 120,
     "min_range": 200,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::PowerShot": {
@@ -944,7 +944,7 @@
     "power": 80,
     "min_range": 600,
     "max_range": 3000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": []
   },
   "EPalWazaID::PredatorBeam": {
@@ -953,7 +953,7 @@
     "power": 600,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::PredatorLockon": {
@@ -962,7 +962,7 @@
     "power": 400,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::PredatorWave": {
@@ -971,7 +971,7 @@
     "power": 200,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Psychokinesis": {
@@ -980,7 +980,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::RadiantBarrage": {
@@ -989,7 +989,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::RaidCutter": {
@@ -998,12 +998,12 @@
     "power": 400,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1013,12 +1013,12 @@
     "power": 600,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1028,12 +1028,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1043,12 +1043,12 @@
     "power": 400,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1058,12 +1058,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1073,12 +1073,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1088,12 +1088,12 @@
     "power": 400,
     "min_range": 100,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1103,12 +1103,12 @@
     "power": 250,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1118,12 +1118,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1133,12 +1133,12 @@
     "power": 200,
     "min_range": 100,
     "max_range": 3000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 65,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1148,12 +1148,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1163,12 +1163,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1178,12 +1178,12 @@
     "power": 80,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1193,12 +1193,12 @@
     "power": 120,
     "min_range": 800,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1208,12 +1208,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1223,12 +1223,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1238,12 +1238,12 @@
     "power": 1200,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 60,
+    "cool_time": 60.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1253,12 +1253,12 @@
     "power": 300,
     "min_range": 300,
     "max_range": 5000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 65,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1268,12 +1268,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1283,12 +1283,12 @@
     "power": 450,
     "min_range": 500,
     "max_range": 1800,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1298,12 +1298,12 @@
     "power": 160,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1313,12 +1313,12 @@
     "power": 50,
     "min_range": 1200,
     "max_range": 5000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1328,7 +1328,7 @@
     "power": 400,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::StoneShotgun": {
@@ -1337,12 +1337,12 @@
     "power": 80,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1352,12 +1352,12 @@
     "power": 450,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1367,12 +1367,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 103,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1382,17 +1382,17 @@
     "power": 120,
     "min_range": 500,
     "max_range": 2500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       },
       {
         "type": "Stun",
         "value": 20,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1402,12 +1402,12 @@
     "power": 100,
     "min_range": 500,
     "max_range": 2500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1417,12 +1417,12 @@
     "power": 120,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1432,12 +1432,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1447,12 +1447,12 @@
     "power": 40,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1462,7 +1462,7 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Thunderbolt": {
@@ -1471,12 +1471,12 @@
     "power": 450,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1486,12 +1486,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 1200,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1501,12 +1501,12 @@
     "power": 250,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1516,7 +1516,7 @@
     "power": 50,
     "min_range": 300,
     "max_range": 1500,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_AmaterasuWolf_Bite": {
@@ -1525,12 +1525,12 @@
     "power": 50,
     "min_range": 800,
     "max_range": 900,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1540,12 +1540,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 250,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1555,12 +1555,12 @@
     "power": 50,
     "min_range": 800,
     "max_range": 900,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1570,12 +1570,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 250,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1585,12 +1585,12 @@
     "power": 250,
     "min_range": 1000,
     "max_range": 3500,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1600,12 +1600,12 @@
     "power": 200,
     "min_range": 1000,
     "max_range": 3500,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1615,12 +1615,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1630,7 +1630,7 @@
     "power": 300,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": []
   },
   "EPalWazaID::Unique_Anubis_Tackle": {
@@ -1639,7 +1639,7 @@
     "power": 400,
     "min_range": 1500,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_Baphomet_Dark_DarkKite": {
@@ -1648,12 +1648,12 @@
     "power": 400,
     "min_range": 600,
     "max_range": 1200,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1663,12 +1663,12 @@
     "power": 200,
     "min_range": 600,
     "max_range": 1200,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1678,12 +1678,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1693,12 +1693,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1708,7 +1708,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_BlackGriffon_TackleLaser": {
@@ -1717,7 +1717,7 @@
     "power": 400,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_BlackGriffon_TackleLaser2": {
@@ -1726,7 +1726,7 @@
     "power": 600,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_BlackMetalDragon_FirePunch": {
@@ -1735,12 +1735,12 @@
     "power": 450,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1750,12 +1750,12 @@
     "power": 50,
     "min_range": 0,
     "max_range": 250,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1765,12 +1765,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 150,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1780,12 +1780,12 @@
     "power": 100,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 120,
+    "cool_time": 120.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1795,12 +1795,12 @@
     "power": 115,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 120,
+    "cool_time": 120.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1810,12 +1810,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1825,12 +1825,12 @@
     "power": 600,
     "min_range": 400,
     "max_range": 3500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1840,12 +1840,12 @@
     "power": 500,
     "min_range": 600,
     "max_range": 2500,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1855,12 +1855,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1870,12 +1870,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1885,7 +1885,7 @@
     "power": 60,
     "min_range": 300,
     "max_range": 2500,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": []
   },
   "EPalWazaID::Unique_CaptainPenguin_Black_BodySlide_Electric": {
@@ -1894,12 +1894,12 @@
     "power": 400,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1909,12 +1909,12 @@
     "power": 140,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1924,7 +1924,7 @@
     "power": 30,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_ClownRabbit_TrickShow": {
@@ -1933,12 +1933,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1948,12 +1948,12 @@
     "power": 600,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1963,7 +1963,7 @@
     "power": 700,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_CuteMole_DiggingAttack": {
@@ -1972,12 +1972,12 @@
     "power": 60,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -1987,12 +1987,12 @@
     "power": 350,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 30,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2002,12 +2002,12 @@
     "power": 70,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2017,7 +2017,7 @@
     "power": 450,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_DarkMechaDragon_ConvergentBeam": {
@@ -2026,12 +2026,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2041,7 +2041,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 3500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_DarkMechaDragon_SetFunnel": {
@@ -2050,7 +2050,7 @@
     "power": 400,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_DarkMechaDragon_WarpComet": {
@@ -2059,12 +2059,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2074,12 +2074,12 @@
     "power": 350,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Poison",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2089,12 +2089,12 @@
     "power": 120,
     "min_range": 550,
     "max_range": 2000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2104,7 +2104,7 @@
     "power": 90,
     "min_range": 550,
     "max_range": 2000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": []
   },
   "EPalWazaID::Unique_DomeArmorDragon_ExplosiveMissile": {
@@ -2113,7 +2113,7 @@
     "power": 700,
     "min_range": 500,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_DrillGame_ShellAttack": {
@@ -2122,7 +2122,7 @@
     "power": 120,
     "min_range": 200,
     "max_range": 1500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::Unique_Eagle_GlidingNail": {
@@ -2131,7 +2131,7 @@
     "power": 80,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": []
   },
   "EPalWazaID::Unique_ElecPanda_ElecScratch": {
@@ -2140,12 +2140,12 @@
     "power": 150,
     "min_range": 0,
     "max_range": 700,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2155,12 +2155,12 @@
     "power": 550,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2170,12 +2170,12 @@
     "power": 50,
     "min_range": 0,
     "max_range": 250,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2185,12 +2185,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 100,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2200,12 +2200,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2215,7 +2215,7 @@
     "power": 150,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::Unique_FeatherOstrich_Tossin": {
@@ -2224,7 +2224,7 @@
     "power": 250,
     "min_range": 300,
     "max_range": 3500,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": []
   },
   "EPalWazaID::Unique_FengyunDeeper_CloudTempest": {
@@ -2233,7 +2233,7 @@
     "power": 120,
     "min_range": 550,
     "max_range": 2000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::Unique_FengyunDeeper_Electric_ThunderTempest": {
@@ -2242,12 +2242,12 @@
     "power": 300,
     "min_range": 550,
     "max_range": 2000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2257,12 +2257,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2272,12 +2272,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2287,12 +2287,12 @@
     "power": 80,
     "min_range": 1000,
     "max_range": 2500,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2302,12 +2302,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2317,12 +2317,12 @@
     "power": 80,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2332,7 +2332,7 @@
     "power": 800,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_FlowerPrince_PoisonGasTackle": {
@@ -2341,7 +2341,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo": {
@@ -2350,7 +2350,7 @@
     "power": 100,
     "min_range": 100,
     "max_range": 250,
-    "cool_time": 5,
+    "cool_time": 5.0,
     "effects": []
   },
   "EPalWazaID::Unique_Garm_Bite": {
@@ -2359,7 +2359,7 @@
     "power": 50,
     "min_range": 800,
     "max_range": 900,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_Garm_BiteV2": {
@@ -2368,7 +2368,7 @@
     "power": 40,
     "min_range": 0,
     "max_range": 180,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_GhostAnglerfish_Fire_SweepBait_Fire": {
@@ -2377,12 +2377,12 @@
     "power": 450,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2392,12 +2392,12 @@
     "power": 450,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2407,12 +2407,12 @@
     "power": 300,
     "min_range": 1000,
     "max_range": 2500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2422,12 +2422,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2437,7 +2437,7 @@
     "power": 550,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": []
   },
   "EPalWazaID::Unique_GoldenHorse_Bite": {
@@ -2446,12 +2446,12 @@
     "power": 50,
     "min_range": 1000,
     "max_range": 1100,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2461,12 +2461,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 250,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2476,12 +2476,12 @@
     "power": 500,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2491,7 +2491,7 @@
     "power": 120,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::Unique_Gorilla_Ground_EarthPunch": {
@@ -2500,12 +2500,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2515,12 +2515,12 @@
     "power": 700,
     "min_range": 200,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2530,7 +2530,7 @@
     "power": 700,
     "min_range": 200,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_GrassGolem_RocketPunch": {
@@ -2539,7 +2539,7 @@
     "power": 600,
     "min_range": 1000,
     "max_range": 1500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_GrassMinotaur_BullRush": {
@@ -2548,12 +2548,12 @@
     "power": 650,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2563,12 +2563,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2578,12 +2578,12 @@
     "power": 650,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2593,12 +2593,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2608,12 +2608,12 @@
     "power": 180,
     "min_range": 0,
     "max_range": 700,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2623,7 +2623,7 @@
     "power": 120,
     "min_range": 0,
     "max_range": 700,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::Unique_GrassRabbitMan_GrassRoundKick": {
@@ -2632,12 +2632,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 1200,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2647,7 +2647,7 @@
     "power": 300,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": []
   },
   "EPalWazaID::Unique_GrimGirl_BrutalMachete": {
@@ -2656,12 +2656,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2671,7 +2671,7 @@
     "power": 50,
     "min_range": 0,
     "max_range": 250,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_GuardianDog_BiteV2": {
@@ -2680,7 +2680,7 @@
     "power": 40,
     "min_range": 0,
     "max_range": 150,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_HawkBird_Storm": {
@@ -2689,7 +2689,7 @@
     "power": 80,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": []
   },
   "EPalWazaID::Unique_HerculesBeetle_BeetleTackle": {
@@ -2698,7 +2698,7 @@
     "power": 250,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": []
   },
   "EPalWazaID::Unique_Horus_FlareBird": {
@@ -2707,12 +2707,12 @@
     "power": 320,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2722,12 +2722,12 @@
     "power": 650,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2737,12 +2737,12 @@
     "power": 320,
     "min_range": 500,
     "max_range": 3000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2752,12 +2752,12 @@
     "power": 180,
     "min_range": 500,
     "max_range": 2000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2767,12 +2767,12 @@
     "power": 120,
     "min_range": 550,
     "max_range": 2000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2782,12 +2782,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2797,12 +2797,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2812,12 +2812,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2827,12 +2827,12 @@
     "power": 700,
     "min_range": 1000,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2842,7 +2842,7 @@
     "power": 200,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": []
   },
   "EPalWazaID::Unique_KingAlpaca_Ice_IcePress": {
@@ -2851,12 +2851,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2866,12 +2866,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2881,12 +2881,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2896,12 +2896,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2911,12 +2911,12 @@
     "power": 360,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2926,12 +2926,12 @@
     "power": 800,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 40,
+    "cool_time": 40.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2941,12 +2941,12 @@
     "power": 960,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 40,
+    "cool_time": 40.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2956,12 +2956,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2971,12 +2971,12 @@
     "power": 840,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -2986,12 +2986,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3001,12 +3001,12 @@
     "power": 240,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3016,12 +3016,12 @@
     "power": 500,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3031,12 +3031,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 6000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3046,12 +3046,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3061,12 +3061,12 @@
     "power": 480,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3076,12 +3076,12 @@
     "power": 600,
     "min_range": 500,
     "max_range": 1200,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3091,12 +3091,12 @@
     "power": 120,
     "min_range": 500,
     "max_range": 1200,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3106,12 +3106,12 @@
     "power": 650,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3121,12 +3121,12 @@
     "power": 250,
     "min_range": 500,
     "max_range": 1000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3136,7 +3136,7 @@
     "power": 250,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 100,
+    "cool_time": 100.0,
     "effects": []
   },
   "EPalWazaID::Unique_LegendDeer_RadiantWingRush": {
@@ -3145,7 +3145,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_LegendDeer_WarpPillarBurst": {
@@ -3154,7 +3154,7 @@
     "power": 800,
     "min_range": 0,
     "max_range": 7500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_LilyQueen_LilyHealing": {
@@ -3163,7 +3163,7 @@
     "power": 0,
     "min_range": 0,
     "max_range": 9999,
-    "cool_time": 240,
+    "cool_time": 240.0,
     "effects": []
   },
   "EPalWazaID::Unique_LilyQueen_WindBarrier": {
@@ -3172,12 +3172,12 @@
     "power": 60,
     "min_range": 0,
     "max_range": 9999,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3187,12 +3187,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3202,12 +3202,12 @@
     "power": 400,
     "min_range": 1500,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3217,7 +3217,7 @@
     "power": 500,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": []
   },
   "EPalWazaID::Unique_MoonQueen_IceMoonBlade": {
@@ -3226,7 +3226,7 @@
     "power": 700,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_MoonQueen_MoonBeam": {
@@ -3235,12 +3235,12 @@
     "power": 600,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3250,7 +3250,7 @@
     "power": 350,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": []
   },
   "EPalWazaID::Unique_Mothman_GiantSpore": {
@@ -3259,7 +3259,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_Mothman_SporeScatter": {
@@ -3268,7 +3268,7 @@
     "power": 800,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_MummyPal_MummyAttack": {
@@ -3277,12 +3277,12 @@
     "power": 500,
     "min_range": 200,
     "max_range": 1000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3292,7 +3292,7 @@
     "power": 400,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_NaughtyCat_CatPress": {
@@ -3301,7 +3301,7 @@
     "power": 120,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::Unique_NightBlueHorse_DeathStep": {
@@ -3310,12 +3310,12 @@
     "power": 550,
     "min_range": 1200,
     "max_range": 3000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3325,7 +3325,7 @@
     "power": 800,
     "min_range": 1200,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_NightBlueHorse_Neutral_Tossin": {
@@ -3334,7 +3334,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_NightBlueHorse_Tossin": {
@@ -3343,12 +3343,12 @@
     "power": 450,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3358,12 +3358,12 @@
     "power": 450,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3373,7 +3373,7 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_NightLady_WarpBeam_Straight": {
@@ -3382,7 +3382,7 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_OctopursGirl_InkJet": {
@@ -3391,12 +3391,12 @@
     "power": 120,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3406,12 +3406,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 800,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3421,7 +3421,7 @@
     "power": 40,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_Plesiosaur_LongBreath": {
@@ -3430,12 +3430,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3445,12 +3445,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3460,12 +3460,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Poison",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3475,12 +3475,12 @@
     "power": 160,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3490,12 +3490,12 @@
     "power": 200,
     "min_range": 0,
     "max_range": 550,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3505,7 +3505,7 @@
     "power": 550,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": []
   },
   "EPalWazaID::Unique_RobinHood_BowSnipe": {
@@ -3514,12 +3514,12 @@
     "power": 120,
     "min_range": 1000,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3529,12 +3529,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3544,12 +3544,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 1500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3559,12 +3559,12 @@
     "power": 160,
     "min_range": 1000,
     "max_range": 5000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3574,12 +3574,12 @@
     "power": 160,
     "min_range": 1000,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3589,7 +3589,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_SakuraSaurus_SideTackle": {
@@ -3598,7 +3598,7 @@
     "power": 120,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": []
   },
   "EPalWazaID::Unique_SakuraSaurus_Water_SplashTackle": {
@@ -3607,12 +3607,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3622,7 +3622,7 @@
     "power": 100,
     "min_range": 100,
     "max_range": 250,
-    "cool_time": 5,
+    "cool_time": 5.0,
     "effects": []
   },
   "EPalWazaID::Unique_SamuraiDog_Bite": {
@@ -3631,12 +3631,12 @@
     "power": 50,
     "min_range": 0,
     "max_range": 250,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3646,12 +3646,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 150,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3661,7 +3661,7 @@
     "power": 90,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": []
   },
   "EPalWazaID::Unique_ScorpionMan_Erectric_UpperThunder": {
@@ -3670,12 +3670,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3685,12 +3685,12 @@
     "power": 350,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Poison",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3700,7 +3700,7 @@
     "power": 400,
     "min_range": 400,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_Sekhmet_SomersaultScratch": {
@@ -3709,7 +3709,7 @@
     "power": 300,
     "min_range": 0,
     "max_range": 100,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": []
   },
   "EPalWazaID::Unique_SheepBall_Roll": {
@@ -3718,7 +3718,7 @@
     "power": 40,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": []
   },
   "EPalWazaID::Unique_SifuDog_Counter": {
@@ -3727,7 +3727,7 @@
     "power": 450,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_SnakeGirl_SnakeShot": {
@@ -3736,12 +3736,12 @@
     "power": 600,
     "min_range": 300,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Poison",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3751,12 +3751,12 @@
     "power": 650,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3766,12 +3766,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 1200,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3781,12 +3781,12 @@
     "power": 120,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Poison",
         "value": 55,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3796,7 +3796,7 @@
     "power": 100,
     "min_range": 100,
     "max_range": 250,
-    "cool_time": 5,
+    "cool_time": 5.0,
     "effects": []
   },
   "EPalWazaID::Unique_StuffedShark_HiddenWeapon": {
@@ -3805,12 +3805,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3820,12 +3820,12 @@
     "power": 550,
     "min_range": 0,
     "max_range": 700,
-    "cool_time": 24,
+    "cool_time": 24.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3835,12 +3835,12 @@
     "power": 160,
     "min_range": 1000,
     "max_range": 2000,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3850,12 +3850,12 @@
     "power": 600,
     "min_range": 500,
     "max_range": 1500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3865,12 +3865,12 @@
     "power": 180,
     "min_range": 500,
     "max_range": 1500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3880,12 +3880,12 @@
     "power": 50,
     "min_range": 800,
     "max_range": 900,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3895,12 +3895,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 180,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3910,12 +3910,12 @@
     "power": 50,
     "min_range": 800,
     "max_range": 900,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3925,12 +3925,12 @@
     "power": 40,
     "min_range": 0,
     "max_range": 180,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3940,12 +3940,12 @@
     "power": 300,
     "min_range": 500,
     "max_range": 1200,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3955,12 +3955,12 @@
     "power": 100,
     "min_range": 500,
     "max_range": 1200,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3970,12 +3970,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -3985,12 +3985,12 @@
     "power": 250,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Electrical",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4000,12 +4000,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4015,12 +4015,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4030,12 +4030,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4045,7 +4045,7 @@
     "power": 100,
     "min_range": 100,
     "max_range": 250,
-    "cool_time": 5,
+    "cool_time": 5.0,
     "effects": []
   },
   "EPalWazaID::Unique_VolcanicMonster_Ice_IceAttack": {
@@ -4054,12 +4054,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4069,12 +4069,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4084,12 +4084,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4099,12 +4099,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4114,12 +4114,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 2500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4129,12 +4129,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4144,7 +4144,7 @@
     "power": 80,
     "min_range": 300,
     "max_range": 1500,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": []
   },
   "EPalWazaID::Unique_Werewolf_Ice_SnowScratch": {
@@ -4153,12 +4153,12 @@
     "power": 160,
     "min_range": 400,
     "max_range": 500,
-    "cool_time": 8,
+    "cool_time": 8.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4168,12 +4168,12 @@
     "power": 80,
     "min_range": 400,
     "max_range": 500,
-    "cool_time": 4,
+    "cool_time": 4.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4183,12 +4183,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4198,7 +4198,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 2000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_WhiteShieldDragon_ShieldTackle": {
@@ -4207,7 +4207,7 @@
     "power": 600,
     "min_range": 0,
     "max_range": 4000,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": []
   },
   "EPalWazaID::Unique_WhiteTiger_Ground_IronScratch": {
@@ -4216,12 +4216,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Muddy",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4231,12 +4231,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 300,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4246,12 +4246,12 @@
     "power": 700,
     "min_range": 0,
     "max_range": 3500,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "Burn",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4261,7 +4261,7 @@
     "power": 450,
     "min_range": 0,
     "max_range": 3500,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_WorldTreeDragon_HaloBeam": {
@@ -4270,7 +4270,7 @@
     "power": 750,
     "min_range": 0,
     "max_range": 9999,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_WorldTreeDragon_HaloCutter": {
@@ -4279,7 +4279,7 @@
     "power": 600,
     "min_range": 0,
     "max_range": 9999,
-    "cool_time": 10,
+    "cool_time": 10.0,
     "effects": []
   },
   "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon": {
@@ -4288,7 +4288,7 @@
     "power": 700,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": []
   },
   "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain": {
@@ -4297,7 +4297,7 @@
     "power": 500,
     "min_range": 0,
     "max_range": 9999,
-    "cool_time": 5,
+    "cool_time": 5.0,
     "effects": []
   },
   "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot": {
@@ -4306,7 +4306,7 @@
     "power": 400,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 5,
+    "cool_time": 5.0,
     "effects": []
   },
   "EPalWazaID::Unique_YakushimaBoss001_Small_DemonEyeCharge": {
@@ -4315,12 +4315,12 @@
     "power": 60,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4330,12 +4330,12 @@
     "power": 50,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": [
       {
         "type": "Darkness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4345,12 +4345,12 @@
     "power": 50,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": [
       {
         "type": "Burn",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4360,12 +4360,12 @@
     "power": 50,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4375,7 +4375,7 @@
     "power": 50,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": []
   },
   "EPalWazaID::Unique_YakushimaMonster001_SlimePress_Rainbow": {
@@ -4384,7 +4384,7 @@
     "power": 100,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": []
   },
   "EPalWazaID::Unique_YakushimaMonster001_SlimePress_Water": {
@@ -4393,12 +4393,12 @@
     "power": 50,
     "min_range": 0,
     "max_range": 600,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4408,7 +4408,7 @@
     "power": 80,
     "min_range": 0,
     "max_range": 1200,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": []
   },
   "EPalWazaID::Unique_YakushimaMonster003_BatCharge": {
@@ -4417,7 +4417,7 @@
     "power": 70,
     "min_range": 0,
     "max_range": 500,
-    "cool_time": 1,
+    "cool_time": 1.0,
     "effects": []
   },
   "EPalWazaID::Unique_Yakushima_EyeTossin": {
@@ -4426,7 +4426,7 @@
     "power": 300,
     "min_range": 1500,
     "max_range": 3000,
-    "cool_time": 15,
+    "cool_time": 15.0,
     "effects": []
   },
   "EPalWazaID::Unique_Yakushima_MouthTossin": {
@@ -4435,7 +4435,7 @@
     "power": 300,
     "min_range": 1500,
     "max_range": 3000,
-    "cool_time": 15,
+    "cool_time": 15.0,
     "effects": []
   },
   "EPalWazaID::Unique_Yakushima_SummonServant": {
@@ -4444,7 +4444,7 @@
     "power": 300,
     "min_range": 0,
     "max_range": 1000,
-    "cool_time": 10,
+    "cool_time": 10.0,
     "effects": []
   },
   "EPalWazaID::Unique_Yeti_Grass_GrassBall": {
@@ -4453,12 +4453,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4468,12 +4468,12 @@
     "power": 400,
     "min_range": 0,
     "max_range": 3000,
-    "cool_time": 20,
+    "cool_time": 20.0,
     "effects": [
       {
         "type": "Freeze",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4483,12 +4483,12 @@
     "power": 300,
     "min_range": 0,
     "max_range": 5000,
-    "cool_time": 16,
+    "cool_time": 16.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4498,12 +4498,12 @@
     "power": 200,
     "min_range": 200,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4513,12 +4513,12 @@
     "power": 50,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "Wetness",
         "value": 50,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4528,7 +4528,7 @@
     "power": 50,
     "min_range": 1000,
     "max_range": 3000,
-    "cool_time": 5,
+    "cool_time": 5.0,
     "effects": []
   },
   "EPalWazaID::WindBurst": {
@@ -4537,12 +4537,12 @@
     "power": 600,
     "min_range": 0,
     "max_range": 1200,
-    "cool_time": 30,
+    "cool_time": 30.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 100,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4552,12 +4552,12 @@
     "power": 40,
     "min_range": 500,
     "max_range": 5000,
-    "cool_time": 2,
+    "cool_time": 2.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   },
@@ -4567,12 +4567,12 @@
     "power": 200,
     "min_range": 1500,
     "max_range": 5000,
-    "cool_time": 12,
+    "cool_time": 12.0,
     "effects": [
       {
         "type": "IvyCling",
         "value": 35,
-        "value_ex": 0
+        "value_ex": 0.0
       }
     ]
   }

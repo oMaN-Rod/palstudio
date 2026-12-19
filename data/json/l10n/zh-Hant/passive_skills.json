@@ -17,7 +17,7 @@
   },
   "Alien": {
     "localized_name": "未知生物細胞",
-    "description": "攻擊力<NumBlue_13>+</>10.0<NumBlue_13>%</> 火屬性傷害減少15.0% 雷屬性傷害減少15.0%"
+    "description": "攻擊力+10.0% 火屬性傷害減少15.0% 雷屬性傷害減少15.0%"
   },
   "Attack_ACC_up1": {
     "localized_name": "提升攻擊 Lv1",
@@ -69,7 +69,7 @@
   },
   "AutoHPRegeneRate_Passive": {
     "localized_name": "療癒教練",
-    "description": "玩家的生命值自然恢復量<NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "玩家的生命值自然恢復量+5.0%"
   },
   "AvoidDurationUp_EquipSkill_2": {
     "localized_name": "閃避無敵時間增加",
@@ -537,7 +537,7 @@
   },
   "CoolTimeReduction_Up_1": {
     "localized_name": "沉著冷靜",
-    "description": "主動技能的冷卻時間縮短30.0% 攻擊<NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "主動技能的冷卻時間縮短30.0% 攻擊+10.0%"
   },
   "CoolTimeReduction_Up_2": {
     "localized_name": "急性子",
@@ -597,15 +597,15 @@
   },
   "Deffence_up2": {
     "localized_name": "頑強肉體",
-    "description": "防禦力<NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>免疫</>硬直"
+    "description": "防禦力+20.0% 免疫硬直"
   },
   "Deffence_up2_2": {
     "localized_name": "重量級",
-    "description": "防禦力<NumBlue_13>+</>20.0<NumBlue_13>%</> <Status_Up>免疫</>擊退"
+    "description": "防禦力+20.0% 免疫擊退"
   },
   "Deffence_up3": {
     "localized_name": "金剛之軀",
-    "description": "防禦力<NumBlue_13>+</>30.0<NumBlue_13>%</> <Status_Up>免疫</>硬直 <Status_Up>免疫</>擊退"
+    "description": "防禦力+30.0% 免疫硬直 免疫擊退"
   },
   "Defuser_ExplosiveSpore_EquipSkill": {
     "localized_name": "爆炸傷害無效",
@@ -613,11 +613,11 @@
   },
   "DesertBoss": {
     "localized_name": "治外法權",
-    "description": "改善交易價格<NumBlue_13>+</>25.0<NumBlue_13>%</>（不可疊加） 與他並肩作戰時，一切犯罪行為均被視為合法"
+    "description": "改善交易價格+25.0%（不可疊加） 與他並肩作戰時，一切犯罪行為均被視為合法"
   },
   "ElectricBoss": {
     "localized_name": "烈焰之心",
-    "description": "陷入點燃狀態時，生命值會快速恢復 玩家每跳舞1秒， 阿克塞爾的攻擊力和防禦力<NumBlue_13>+</>3.0<NumBlue_13>%</> 此效果最多可累積30層 距離上次累積超過10秒後，每秒減少3層"
+    "description": "陷入點燃狀態時，生命值會快速恢復 玩家每跳舞1秒， 阿克塞爾的攻擊力和防禦力+3.0% 此效果最多可累積30層 距離上次累積超過10秒後，每秒減少3層"
   },
   "ElementBoost_Aqua_1_PAL": {
     "localized_name": "喜歡玩水",
@@ -1129,7 +1129,7 @@
   },
   "ForestBoss": {
     "localized_name": "保護執行",
-    "description": "對帕魯造成的傷害-999.0% 對人類造成的傷害<NumBlue_13>+</>150.0<NumBlue_13>%</>"
+    "description": "對帕魯造成的傷害-999.0% 對人類造成的傷害+150.0%"
   },
   "FriendshipPoint_Increase_EquipSkill": {
     "localized_name": "隊伍帕魯信賴度的上升量增加",
@@ -1141,27 +1141,27 @@
   },
   "GYM_BlackGriffon_otomo": {
     "localized_name": "生物改造",
-    "description": "SAN值不會下降 若他在隊伍中，手術費用-50%（不可疊加） 若他在據點裡，分派到配種牧場的帕魯產蛋速度<NumBlue_13>+</>50.0<NumBlue_13>%</>（不可疊加）"
+    "description": "SAN值不會下降 若他在隊伍中，手術費用-50%（不可疊加） 若他在據點裡，分派到配種牧場的帕魯產蛋速度+50.0%（不可疊加）"
   },
   "GYM_BlueSkyDragon_otomo": {
     "localized_name": "天衣無縫",
-    "description": "<Status_Up>免疫</>所有異常狀態 受到的所有屬性傷害減少15.0<NumBlue_13>%</> 移動速度<NumBlue_13>+</>20.0<NumBlue_13>%</> 最大耐力<NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "免疫所有異常狀態 受到的所有屬性傷害減少15.0% 移動速度+20.0% 最大耐力+50.0%"
   },
   "GYM_ElecPanda_Otomo": {
     "localized_name": "動手吧！",
-    "description": "使用夥伴技能攻擊時，攻擊力和防禦力<NumBlue_13>+</>50.0<NumBlue_13>%</> 若她在隊伍中，打倒敵人時，有10%的機率掉落金幣（不可疊加）"
+    "description": "使用夥伴技能攻擊時，攻擊力和防禦力+50.0% 若她在隊伍中，打倒敵人時，有10%的機率掉落金幣（不可疊加）"
   },
   "GYM_Horus_otomo": {
     "localized_name": "沙域之主",
-    "description": "若他在隊伍中，通緝犯討伐證明的掉落量<NumBlue_13>+</>100.0<NumBlue_13>%</>（不可疊加） 與他並肩作戰時，一切犯罪行為均被視為合法"
+    "description": "若他在隊伍中，通緝犯討伐證明的掉落量+100.0%（不可疊加） 與他並肩作戰時，一切犯罪行為均被視為合法"
   },
   "GYM_LilyQueen_otomo": {
     "localized_name": "慈愛鼓舞",
-    "description": "發動夥伴技能時，恢復目標的攻擊力在30秒內<NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "發動夥伴技能時，恢復目標的攻擊力在30秒內+50.0%"
   },
   "GYM_MoonQueen_otomo": {
     "localized_name": "狂花碎月",
-    "description": "夜晚期間，玩家的移動速度<NumBlue_13>+</>15.0<NumBlue_13>%</>（不可疊加） 玩家的近戰攻擊傷害<NumBlue_13>+</>20.0<NumBlue_13>%</>（不可疊加） 玩家的近戰攻擊速度<NumBlue_13>+</>20.0<NumBlue_13>%</>（不可疊加）"
+    "description": "夜晚期間，玩家的移動速度+15.0%（不可疊加） 玩家的近戰攻擊傷害+20.0%（不可疊加） 玩家的近戰攻擊速度+20.0%（不可疊加）"
   },
   "GYM_NAME_Desert": {
     "localized_name": "帕洛斯群島自衛隊幹部",
@@ -1173,7 +1173,7 @@
   },
   "GYM_NAME_Meadow": {
     "localized_name": "雷恩盜獵團的幹部",
-    "description": "攻擊<NumBlue_13>+</>20.0<NumBlue_13>%</> 提升移動速度<NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "攻擊+20.0% 提升移動速度+10.0%"
   },
   "GYM_NAME_Sakurajima": {
     "localized_name": "月花眾的首領",
@@ -1193,11 +1193,11 @@
   },
   "GYM_ThunderDragonMan_otomo": {
     "localized_name": "極限脈動",
-    "description": "<Status_Up>免疫</>點燃傷害 玩家每跳舞1秒， 阿克塞爾 & 波魯傑克斯的攻擊力和防禦力<NumBlue_13>+</>1.0<NumBlue_13>%</> 此效果最多可累積30層 距離上次累積超過10秒後，每秒減少3層"
+    "description": "免疫點燃傷害 玩家每跳舞1秒， 阿克塞爾 & 波魯傑克斯的攻擊力和防禦力+1.0% 此效果最多可累積30層 距離上次累積超過10秒後，每秒減少3層"
   },
   "GrassBoss": {
     "localized_name": "交出來！",
-    "description": "若她在隊伍中，打倒敵人時，道具掉落量<NumBlue_13>+</>30.0<NumBlue_13>%</>（不可疊加） 若她在隊伍中，打倒敵人時，有10%的機率掉落金幣（不可疊加）"
+    "description": "若她在隊伍中，打倒敵人時，道具掉落量+30.0%（不可疊加） 若她在隊伍中，打倒敵人時，有10%的機率掉落金幣（不可疊加）"
   },
   "HP_ACC_up1": {
     "localized_name": "提升生命值 Lv1",
@@ -1241,7 +1241,7 @@
   },
   "Legend": {
     "localized_name": "傳說",
-    "description": "攻擊<NumBlue_13>+</>20.0<NumBlue_13>%</> 防禦<NumBlue_13>+</>20.0<NumBlue_13>%</> 提升移動速度<NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "攻擊+20.0% 防禦+20.0% 提升移動速度+20.0%"
   },
   "MaxInventoryWeight_up": {
     "localized_name": "提升負重上限 Lv1",
@@ -1273,35 +1273,35 @@
   },
   "MiniNushi": {
     "localized_name": "大獵物",
-    "description": "提升水屬性攻擊傷害5.0% 提升冰屬性攻擊傷害5.0% 防禦<NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "提升水屬性攻擊傷害5.0% 提升冰屬性攻擊傷害5.0% 防禦+5.0%"
   },
   "MoveSpeed_up_1": {
     "localized_name": "俐落",
-    "description": "提升移動速度<NumBlue_13>+</>10.0<NumBlue_13>%</>"
+    "description": "提升移動速度+10.0%"
   },
   "MoveSpeed_up_2": {
     "localized_name": "運動健將",
-    "description": "提升移動速度<NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "提升移動速度+20.0%"
   },
   "MoveSpeed_up_3": {
     "localized_name": "神速",
-    "description": "提升移動速度<NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "提升移動速度+30.0%"
   },
   "MutationPal_Babysitter": {
     "localized_name": "寶寶保母",
-    "description": "在據點內時，分派到配種牧場的帕魯的 產蛋速度<NumBlue_13>+</>30.0<NumBlue_13>%</>，孵化速度<NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "在據點內時，分派到配種牧場的帕魯的 產蛋速度+30.0%，孵化速度+30.0%"
   },
   "MutationPal_ExplosionResist": {
     "localized_name": "重裝甲",
-    "description": "<Status_Up>免疫</>爆炸傷害"
+    "description": "免疫爆炸傷害"
   },
   "MutationPal_Immortal": {
     "localized_name": "不死之身",
-    "description": "造成傷害時將恢復等同於傷害量5.0%的生命值 帕魯生命值自然恢復量<NumBlue_13>+</>100.0<NumBlue_13>%</> 攻擊力<NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "造成傷害時將恢復等同於傷害量5.0%的生命值 帕魯生命值自然恢復量+100.0% 攻擊力+15.0%"
   },
   "MutationPal_Mutant": {
     "localized_name": "特殊體質",
-    "description": "帕魯和玩家的生命值自然恢復量<NumBlue_13>+</>50.0<NumBlue_13>%</> 防禦力<NumBlue_13>+</>25.0<NumBlue_13>%</> <Status_Up>免疫</>中毒傷害 <Status_Up>免疫</>灼熱傷害"
+    "description": "帕魯和玩家的生命值自然恢復量+50.0% 防禦力+25.0% 免疫中毒傷害 免疫灼熱傷害"
   },
   "NightOwl": {
     "localized_name": "夜貓子",
@@ -1321,7 +1321,7 @@
   },
   "Nushi": {
     "localized_name": "湖之主",
-    "description": "提升水屬性攻擊傷害20.0% 提升冰屬性攻擊傷害20.0% 防禦<NumBlue_13>+</>20.0<NumBlue_13>%</>"
+    "description": "提升水屬性攻擊傷害20.0% 提升冰屬性攻擊傷害20.0% 防禦+20.0%"
   },
   "OctaviaArmorVampire": {
     "localized_name": "血液燃料",
@@ -1429,7 +1429,7 @@
   },
   "PlayerSP_DecreaseRate_Passive": {
     "localized_name": "防過勞幫手",
-    "description": "玩家的耐力消耗量減緩<NumBlue_13>+5.0%</>"
+    "description": "玩家的耐力消耗量減緩+5.0%"
   },
   "Rare": {
     "localized_name": "稀有",
@@ -1437,7 +1437,7 @@
   },
   "ReloadSpeedUp_Passive": {
     "localized_name": "裝填大師",
-    "description": "提升玩家的裝填速度<NumBlue_13>+</>4.0<NumBlue_13>%</>"
+    "description": "提升玩家的裝填速度+4.0%"
   },
   "RideJumpCount_Increase1": {
     "localized_name": "身輕如燕",
@@ -1449,7 +1449,7 @@
   },
   "SakurajimaBoss": {
     "localized_name": "月花美刃",
-    "description": "夜晚期間，玩家的移動速度<NumBlue_13>+</>15.0<NumBlue_13>%</>（不可疊加） 與她並肩作戰時，玩家的近戰攻擊 不消耗耐力，且必定造成暴擊"
+    "description": "夜晚期間，玩家的移動速度+15.0%（不可疊加） 與她並肩作戰時，玩家的近戰攻擊 不消耗耐力，且必定造成暴擊"
   },
   "SalePrice_Down_1": {
     "localized_name": "寒酸",
@@ -1457,11 +1457,11 @@
   },
   "SalePrice_Up_1": {
     "localized_name": "高貴",
-    "description": "改善交易價格<NumBlue_13>+</>5.0<NumBlue_13>%</>"
+    "description": "改善交易價格+5.0%"
   },
   "SalePrice_Up_2": {
     "localized_name": "貴族",
-    "description": "改善交易價格<NumBlue_13>+</>3.0<NumBlue_13>%</>"
+    "description": "改善交易價格+3.0%"
   },
   "Salvation": {
     "localized_name": "救世主",
@@ -1469,27 +1469,27 @@
   },
   "SelfDeathAddItemDrop_up_1": {
     "localized_name": "小小心意",
-    "description": "該帕魯道具掉落量<NumBlue_13>+</>15.0<NumBlue_13>%</>"
+    "description": "該帕魯道具掉落量+15.0%"
   },
   "SelfDeathAddItemDrop_up_2": {
     "localized_name": "奉獻精神",
-    "description": "該帕魯道具掉落量<NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "該帕魯道具掉落量+50.0%"
   },
   "SelfDeathAddItemDrop_up_3": {
     "localized_name": "慷慨就義",
-    "description": "該帕魯道具掉落量<NumBlue_13>+</>100.0<NumBlue_13>%</>"
+    "description": "該帕魯道具掉落量+100.0%"
   },
   "SnowBoss": {
     "localized_name": "基因改造",
-    "description": "SAN值不會下降 若他在隊伍中，研究速度<NumBlue_13>+</>30.0<NumBlue_13>%</>（不可疊加） 若他在據點裡，突變機率<NumBlue_13>+</>2.0<NumBlue_13>%</>（不可疊加）"
+    "description": "SAN值不會下降 若他在隊伍中，研究速度+30.0%（不可疊加） 若他在據點裡，突變機率+2.0%（不可疊加）"
   },
   "SnowTigerBeastman_otomo": {
     "localized_name": "矢志不移",
-    "description": "<Status_Up>免疫</>硬直 <Status_Up>免疫</>擊退 使用夥伴技能攻擊時，比約恩 & 霜牙王的攻擊力和防禦力在15秒內<NumBlue_13>+</>30.0<NumBlue_13>%</>（不可疊加）"
+    "description": "免疫硬直 免疫擊退 使用夥伴技能攻擊時，比約恩 & 霜牙王的攻擊力和防禦力在15秒內+30.0%（不可疊加）"
   },
   "SorajimaBoss": {
     "localized_name": "澄心如鏡",
-    "description": "<Status_Up>免疫</>所有異常狀態 自然恢復速度<NumBlue_13>+</>500.0<NumBlue_13>%</> 生命值越高，造成的傷害越高（最高<NumBlue_13>+</>50.0<NumBlue_13>%</>）"
+    "description": "免疫所有異常狀態 自然恢復速度+500.0% 生命值越高，造成的傷害越高（最高+50.0%）"
   },
   "SphereModule_Curve": {
     "localized_name": "投擲曲線+1",
@@ -1521,15 +1521,15 @@
   },
   "Stamina_Up_1": {
     "localized_name": "無限精力",
-    "description": "最大耐力<NumBlue_13>+</>50.0<NumBlue_13>%</> ※此效果僅對可騎乘的帕魯有效。"
+    "description": "最大耐力+50.0% ※此效果僅對可騎乘的帕魯有效。"
   },
   "Stamina_Up_2": {
     "localized_name": "健康寶寶",
-    "description": "最大耐力<NumBlue_13>+</>25.0<NumBlue_13>%</> ※此效果僅對可騎乘的帕魯有效。"
+    "description": "最大耐力+25.0% ※此效果僅對可騎乘的帕魯有效。"
   },
   "Stamina_Up_3": {
     "localized_name": "永動機",
-    "description": "最大耐力<NumBlue_13>+</>75.0<NumBlue_13>%</> ※此效果僅對可騎乘的帕魯有效。"
+    "description": "最大耐力+75.0% ※此效果僅對可騎乘的帕魯有效。"
   },
   "StonDrop_Boost_1": {
     "localized_name": "提升採礦量 Lv1",
@@ -1557,15 +1557,15 @@
   },
   "SwimSpeed_up_1": {
     "localized_name": "悠然泳姿",
-    "description": "提升水上移動速度<NumBlue_13>+</>30.0<NumBlue_13>%</>"
+    "description": "提升水上移動速度+30.0%"
   },
   "SwimSpeed_up_2": {
     "localized_name": "游泳健將",
-    "description": "提升水上移動速度<NumBlue_13>+</>40.0<NumBlue_13>%</>"
+    "description": "提升水上移動速度+40.0%"
   },
   "SwimSpeed_up_3": {
     "localized_name": "破浪王者",
-    "description": "提升水上移動速度<NumBlue_13>+</>50.0<NumBlue_13>%</>"
+    "description": "提升水上移動速度+50.0%"
   },
   "TemperatureResist_Cold1": {
     "localized_name": "耐寒 Lv1",
@@ -1633,7 +1633,7 @@
   },
   "VikingBoss": {
     "localized_name": "不屈不撓",
-    "description": "<Status_Up>免疫</>硬直 <Status_Up>免疫</>擊退 受到致命傷害時，會以1點生命值存活，並進入持續10秒的無敵狀態，期間攻擊力<NumBlue_13>+</>100.0<NumBlue_13>%</> 效果結束後陷入瀕死狀態"
+    "description": "免疫硬直 免疫擊退 受到致命傷害時，會以1點生命值存活，並進入持續10秒的無敵狀態，期間攻擊力+100.0% 效果結束後陷入瀕死狀態"
   },
   "Witch": {
     "localized_name": "魔女",
@@ -1685,15 +1685,15 @@
   },
   "WorldTreeDragon": {
     "localized_name": "恆穩態",
-    "description": "帕魯生命值自然恢復量<NumBlue_13>+</>1000.0<NumBlue_13>%</> 騎乘期間，玩家受到敵人攻擊時不會受到傷害（仍會受到即死效果） 世界樹區域的樹木/礦石不會因接近而消失"
+    "description": "帕魯生命值自然恢復量+1000.0% 騎乘期間，玩家受到敵人攻擊時不會受到傷害（仍會受到即死效果） 世界樹區域的樹木/礦石不會因接近而消失"
   },
   "WorldTree_ATK": {
     "localized_name": "雙刃聖劍",
-    "description": "攻擊<NumBlue_13>+</>50.0<NumBlue_13>%</> 防禦-30.0<NumRed_13>%</> 世界樹區域的樹木/礦石不會因接近而消失"
+    "description": "攻擊+50.0% 防禦-30.0% 世界樹區域的樹木/礦石不會因接近而消失"
   },
   "WorldTree_ATK_DEF": {
     "localized_name": "破壞神",
-    "description": "攻擊<NumBlue_13>+</>40.0<NumBlue_13>%</> 防禦<NumBlue_13>+</>20.0<NumBlue_13>%</> 最大生命值-50.0<NumRed_13>%</> 世界樹區域的樹木/礦石不會因接近而消失"
+    "description": "攻擊+40.0% 防禦+20.0% 最大生命值-50.0% 世界樹區域的樹木/礦石不會因接近而消失"
   },
   "WorldTree_CraftSpeed": {
     "localized_name": "惡魔之手",
@@ -1701,11 +1701,11 @@
   },
   "WorldTree_DEF": {
     "localized_name": "守護聖盾",
-    "description": "防禦<NumBlue_13>+</>50.0<NumBlue_13>%</> 攻擊-30.0<NumRed_13>%</> 世界樹區域的樹木/礦石不會因接近而消失"
+    "description": "防禦+50.0% 攻擊-30.0% 世界樹區域的樹木/礦石不會因接近而消失"
   },
   "WorldTree_FullStomach": {
     "localized_name": "神樹苗床",
-    "description": "減少飽足度下降速度<NumBlue_13>+50.0%</> 最大生命值-20.0<NumRed_13>%</> 世界樹區域的樹木/礦石不會因接近而消失"
+    "description": "減少飽足度下降速度+50.0% 最大生命值-20.0% 世界樹區域的樹木/礦石不會因接近而消失"
   },
   "WorldTree_MoveSpeed": {
     "localized_name": "次元跳躍",

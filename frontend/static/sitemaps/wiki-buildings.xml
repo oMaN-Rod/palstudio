@@ -56,6 +56,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/ancient-diagonal-fence</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/ancient-diagonal-wall</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -241,6 +246,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/black-centaur-statue</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/blast-furnace</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -257,6 +267,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/blast-furnace4</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/blueprint-decoration</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -312,6 +327,16 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/candle-stand</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/cannon-decoration</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/cart-decoration</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -536,6 +561,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/eagle-statue-replica</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/electric-cooler</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -572,6 +602,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/expedition</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/expedition-ancient</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -846,7 +881,122 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-dark</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-dragon</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-earth</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-electricity</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-fire</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-ice</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-leaf</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-water</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-egg-world-tree-dragon</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-ancient1</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-ancient2</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-exotic</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-giga</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-legend</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-master</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-mega</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-tera</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/furniture-pal-sphere-ultimate</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/gang-tent</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/garbage-bag-iron</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/gas-tank-decoration</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/glass-diagonal-fence</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -956,6 +1106,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/gold-bars</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/guardian-dog-statue</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1007,6 +1162,16 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/ice-horse-statue</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/ice-horse-dark-statue</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/iron-diagonal-fence</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1102,6 +1267,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/ivy03</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/japanese-style-diagonal-fence</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1221,12 +1391,22 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/japanese-umbrella</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/jet-dragon-statue</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/kakejiku</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/king-whale-statue</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1322,6 +1502,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/machine-vending01-iron</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/manganese-pit-2</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1476,6 +1661,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/open-tent</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/operating-table</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1566,6 +1756,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/poseidon-orca-statue</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/quartz-pit</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -1612,6 +1807,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/sf-desk</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/sf-diagonal-fence</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1702,6 +1902,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/sf-wall</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/saint-centaur-statue</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -1941,6 +2146,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/stone-diagonal-fence</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/stone-diagonal-wall</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -2161,6 +2371,11 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/torii-decoration</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/toro</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -2291,6 +2506,16 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/weapon-display-floor</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/weapon-display-wall</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/weapon-factory-dirty-01</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
@@ -2311,7 +2536,22 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/well-decoration</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/whale-shrine-replica</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/wire-fence</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/wood-diagonal-fence</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -2347,6 +2587,11 @@
 	</url>
 	<url>
 		<loc>https://palstudio.app/wiki/buildings/wooden-barricade</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/wooden-boat01</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>
@@ -2436,7 +2681,87 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
+		<loc>https://palstudio.app/wiki/buildings/world-tree-curved-lamp</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/world-tree-dragon-statue</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/world-tree-hanging-lamp</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/world-tree-lamppost</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
 		<loc>https://palstudio.app/wiki/buildings/yakushima-boss002-relic</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-knight-statue</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-mushroom</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-painting-cthulhu</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-painting-desert-landscape</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-painting-desert-village</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-painting-heart</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-painting-slime</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-painting-tree</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-sunflower</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-tree01</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-tree02</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>https://palstudio.app/wiki/buildings/yakushima-tree03</loc>
 		<changefreq>weekly</changefreq>
 		<priority>0.5</priority>
 	</url>

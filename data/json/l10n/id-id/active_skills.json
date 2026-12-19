@@ -59,6 +59,10 @@
     "localized_name": "Pawai Gelembung Tingkat Tinggi",
     "description": "Skill khusus Panthalus yang diperkuat. Menciptakan banyak gelembung yang mengelilingi musuh. Gelembung-gelembung tersebut lalu menuju titik pusat dan menimbulkan ledakan besar."
   },
+  "EPalWazaID::CrossThunder": {
+    "localized_name": "Petir Bersilang",
+    "description": "Membuat sambaran petir yang bergerak ke 2 arah menghalangi pergerakan musuh."
+  },
   "EPalWazaID::CrossWind": {
     "localized_name": "Angin Silang",
     "description": "Menyerang dengan menyilangkan pedang angin yang dibuat di depan musuh."
@@ -158,6 +162,10 @@
   "EPalWazaID::FlareTornado": {
     "localized_name": "Badai Api",
     "description": "Membuat tornado yang membara di kedua sisi dan mengarahkannya ke musuh."
+  },
+  "EPalWazaID::FlareTwister": {
+    "localized_name": "-",
+    "description": "-"
   },
   "EPalWazaID::FrostBreath": {
     "localized_name": "Napas Dingin",

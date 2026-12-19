@@ -13,7 +13,7 @@ import { mapObjectPortalMatrix } from './objects/mapObjectPortal';
 const points = Object.entries(travel).map(([guid, p]) => ({
 	...p,
 	guid,
-	localized_name: p.fast_travel_point_id
+	localized_name: p.id
 }));
 const collectibles = Object.entries(relics).map(([guid, p]) => ({
 	...p,

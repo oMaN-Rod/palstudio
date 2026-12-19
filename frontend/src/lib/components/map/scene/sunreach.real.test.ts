@@ -48,7 +48,7 @@ it('uses MainMap and absolute heights for the named Sunreach watchtower, travel 
 		.filter(
 			(p) =>
 				p.localized_name === 'Sunreach Watchtower' ||
-				p.fast_travel_point_id.startsWith('SkyIsland_')
+				p.id.startsWith('SkyIsland_')
 		);
 	expect(entries).toHaveLength(7);
 	const fc = buildFastTravelFC(entries, 'MainMap');

@@ -1619,6 +1619,10 @@
     "localized_name": "Panthalus",
     "description": "Der letzte Überlebende seiner Art, der unbeirrbar auf die Erfüllung seiner Bestimmung gewartet hat. Selbst als er nach vollbrachter Pflicht nach seiner Mutter ruft, antwortet ihm nur noch das einsame Echo der Gezeiten."
   },
+  "BOSS_KingWhale_Otomo": {
+    "localized_name": "Panthalus",
+    "description": "Der letzte Überlebende seiner Art, der unbeirrbar auf die Erfüllung seiner Bestimmung gewartet hat. Selbst als er nach vollbrachter Pflicht nach seiner Mutter ruft, antwortet ihm nur noch das einsame Echo der Gezeiten."
+  },
   "Kirin": {
     "localized_name": "Univolt",
     "description": "Wurde einst als Gesandter des Donnergottes angesehen und deshalb nicht gejagt. Nachdem jemand Zeuge wurde, wie eines vom Blitz getötet worden ist, schwand ihre Verehrung und heutzutage werden sie wortwörtlich für Arbeiten eingespannt."
@@ -3280,6 +3284,10 @@
     "description": "Hat eine feinere Wolle als SheepBall und eignet sich auch sonst besser als Nutzvieh. Historisch gesehen wurde es jedoch für gewöhnlich als Haustier gehalten. Niedlich sein zahlt sich einfach aus."
   },
   "WorldTreeDragon": {
+    "localized_name": "Astralym",
+    "description": "Ein rätselhafter Pal, der in grauer Vorzeit nach Palapagos gelangte, jetzt jedoch nur ein Schatten seiner selbst ist. Einst als „das Unheil“ gefürchtet, brachte er Verderben über das Land und wurde versiegelt, bis ihn ein bestimmter Pal Tamer schließlich bezwang."
+  },
+  "BOSS_WorldTreeDragon_otomo": {
     "localized_name": "Astralym",
     "description": "Ein rätselhafter Pal, der in grauer Vorzeit nach Palapagos gelangte, jetzt jedoch nur ein Schatten seiner selbst ist. Einst als „das Unheil“ gefürchtet, brachte er Verderben über das Land und wurde versiegelt, bis ihn ein bestimmter Pal Tamer schließlich bezwang."
   },

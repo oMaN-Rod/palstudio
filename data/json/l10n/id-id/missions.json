@@ -23,6 +23,10 @@
     "localized_name": "Buat meja kerja",
     "description": "Pengumpulan Kayu dan Pemasangan Meja Kerja Pulau ini kaya akan berbagai sumber daya seperti kayu dan batu. Untuk melakukan penelitian jangka panjang sambil menghemat persediaan yang terbatas, kita harus memanfaatkan sumber daya tersebut. Pertama, kumpulkan kayu. Ambil yang jatuh di tanah atau serang pohon di sekitar untuk mendapatkannya. Setelah itu, jika sudah menemukan tempat yang cukup luas dan aman, tentukan lokasi pembangunan meja kerja lalu buat di sana."
   },
+  "Main_BuildWorkBench": {
+    "localized_name": "Titik awal kerja",
+    "description": "Bahan mentah hanyalah sekadar sumber daya. Dengan membangun meja kerja, kamu bisa mendapatkan kemampuan untuk membuat barang-barang yang lebih kompleks. Buka menu konstruksi, pilih Meja Kerja Primitif, dan tentukan lokasi pembangunan. Bangun fasilitas pertama dengan tanganmu sendiri."
+  },
   "Main_Capture30Pal": {
     "localized_name": "Tangkap 30 ekor Pal apa saja",
     "description": "Pada perangkat ini, terdapat fitur pengumpulan informasi Pal yang disebut Palpedia. Perangkat ini dapat menyimpan data maksimal 12 ekor Pal untuk setiap 1 jenis Pal. Dengan menangkap banyak Pal, kamu dapat mendapatkan EXP tambahan. Pertama, coba tangkap 30 ekor Pal. Jika kamu memiliki teman dengan kemampuan yang beragam, mereka akan menjadi kekuatanmu saat kamu menghadapi musuh yang kuat."
@@ -54,6 +58,10 @@
   "Main_CollectKeySpheres": {
     "localized_name": "Kumpulkan Key Sphere",
     "description": "Menurut Zoe, ada total 8 menara di pulau ini, dan masing-masing kelihatannya berisikan sebuah Key Sphere yang tersegel. Jika berhasil mengumpulkan semua Key Sphere tersebut, mungkin sesuatu akan terungkap."
+  },
+  "Main_CraftKitsunebiGear": {
+    "localized_name": "Skill Partner",
+    "description": "Semua Pal memiliki kemampuan yang disebut dengan Skill Partner, dan memiliki sifat yang berbeda sesuai spesiesnya. Ada Pal yang bisa kamu kendalikan sebagai perlengkapan, dan juga ada Pal yang bisa kamu naiki. Pertama, buka teknologi Meja Produksi Pal Gear, lalu coba letakkan di markas. Kemudian, buka teknologi Tali Kekang Foxparks, lalu buat di Meja Produksi Pal Gear. Pal Gear disimpan di barang berharga yang ada di samping inventori, berbeda dengan perlengkapan dan item biasa."
   },
   "Main_CraftMealPouch": {
     "localized_name": "Lapar Adalah Musuh Terbesar",

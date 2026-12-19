@@ -139,10 +139,11 @@ describe('wiki item listing', () => {
 		expect(orphaned).toEqual([]);
 	});
 
-	// Hiding retired ids clears all but four same-name collisions. These four are a different
+	// Hiding retired ids clears all but four same-name collisions. Three are a different
 	// pattern the redirect table does not cover: a legacy row the game left in place, marked
 	// bLegalInGame=false and priced out, alongside the live row that replaced it. Pinned rather
 	// than asserted empty so the set failing open is caught, and so growth is caught too.
+	// PalSummon is an older slab row whose name now matches the live NightLady one.
 	it('leaves only the four known legacy-row collisions', () => {
 		const seen = new Map<string, string>();
 		const collisions: string[] = [];
