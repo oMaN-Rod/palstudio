@@ -62,9 +62,7 @@ impl OwnedSource {
                 .map(|p| OwnedPal {
                     character_id: Some(p.character_id),
                     gender: p.gender,
-                    passive_skills: Some(
-                        p.passive_skills.into_iter().map(Value::String).collect(),
-                    ),
+                    passive_skills: Some(p.passive_skills.into_iter().map(Value::String).collect()),
                     instance_id: p.instance_id,
                     nickname: p.nickname,
                     level: p.level,
@@ -285,6 +283,14 @@ pub fn normalize_species(raw: Option<&str>) -> String {
     if trimmed.is_empty() {
         return String::new();
     }
+    for (id, species) in [
+        ("BOSS_KingWhale_Otomo", "KingWhale"),
+        ("BOSS_WorldTreeDragon_otomo", "WorldTreeDragon"),
+    ] {
+        if trimmed.eq_ignore_ascii_case(id) {
+            return species.to_string();
+        }
+    }
     for prefix in ["BOSS_", "B_O_S_S_"] {
         if let Some(rest) = trimmed.strip_prefix(prefix) {
             return rest.to_string();
@@ -316,6 +322,46 @@ mod tests {
         assert_eq!(normalize_species(Some("  Anubis ")), "Anubis");
         assert_eq!(normalize_species(None), "");
         assert_eq!(normalize_species(Some("")), "");
+    }
+
+    #[test]
+    fn normalize_special_boss_species() {
+        for (id, expected) in [
+            ("BOSS_KingWhale_Otomo", "KingWhale"),
+            ("BOSS_KingWhale_otomo", "KingWhale"),
+            ("BOSS_WorldTreeDragon_Otomo", "WorldTreeDragon"),
+            ("BOSS_WorldTreeDragon_otomo", "WorldTreeDragon"),
+            ("boss_kingwhale_otomo", "KingWhale"),
+            ("GYM_KingWhale_Otomo", "GYM_KingWhale_Otomo"),
+            ("BOSS_Anubis_Otomo", "Anubis_Otomo"),
+            ("BOSS_Anubis", "Anubis"),
+        ] {
+            assert_eq!(normalize_species(Some(id)), expected);
+        }
+    }
+
+    #[test]
+    fn owned_special_boss_is_available_as_parent() {
+        let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../data/json");
+        let gd = crate::gamedata::GameData::load(&dir).expect("game data loads");
+        let db = BreedingDB::from_game_data(&gd).expect("breeding db builds");
+        let source = OwnedSource::from_values(vec![serde_json::json!({
+            "character_id": "BOSS_KingWhale_Otomo",
+            "instance_id": "owned-king-whale",
+            "gender": "Male"
+        })])
+        .unwrap();
+        let parents = source.initial_refs(&db);
+        assert_eq!(parents.len(), 1);
+        assert_eq!(parents[0].species, "KingWhale");
+        assert_eq!(
+            parents[0].provenance.instance_id,
+            Some(serde_json::json!("owned-king-whale"))
+        );
+        assert_eq!(
+            parents[0].provenance.raw_character_id,
+            Some(serde_json::json!("BOSS_KingWhale_Otomo"))
+        );
     }
 
     #[test]
