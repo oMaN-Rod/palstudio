@@ -48,7 +48,7 @@ ps-lua-sys = { path = "modules/ps-lua-sys" }
 ps-network = { path = "modules/ps-network" }
 ps-plugin = { path = "modules/ps-plugin" }
 ps-server = { path = "modules/ps-server" }
-uesave = { git = "https://github.com/oMaN-Rod/uesave-rs.git", rev = "75f9c2405725ec417448791b04939d819ad0d286", default-features = false }
+uesave = { git = "https://github.com/oMaN-Rod/uesave-rs.git", rev = "d8fc8a33c7022b1382122dbd6248241149dcf512", default-features = false }
 axum = { version = "0.8", features = ["ws", "multipart"] }
 tokio = { version = "1", features = ["full"] }
 tokio-util = "0.7"

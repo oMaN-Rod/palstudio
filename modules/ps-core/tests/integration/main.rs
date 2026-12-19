@@ -81,13 +81,15 @@ mod transfer;
 mod uid_swap;
 #[path = "../world_index.rs"]
 mod world_index;
+#[path = "../world_version_roundtrip.rs"]
+mod world_version_roundtrip;
 
 /// Fails when a `tests/*.rs` file exists that is neither wired in above nor
 /// listed as its own `[[test]]` in Cargo.toml, so no test silently stops running.
 #[test]
 fn every_test_file_is_wired_in() {
     let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests");
-    let wired: &[&str] = &["blueprint_capture", "blueprint_format", "blueprint_identity", "blueprint_place", "blueprint_transform", "boss_defeat", "delete_ops", "effigies", "fixtures_v1", "gamedata_keys", "gps", "guild_details", "guild_move_base", "guild_tail", "gvas_boundary", "mods_manifest", "pal_crud", "pal_images", "pal_read", "pal_write", "player_details", "pst_import", "raw_path", "relic", "resave_bytes", "save_writeback", "schema_priming", "schema_tags", "status_names", "steam_id", "transfer", "uid_swap", "world_index"];
+    let wired: &[&str] = &["blueprint_capture", "blueprint_format", "blueprint_identity", "blueprint_place", "blueprint_transform", "boss_defeat", "delete_ops", "effigies", "fixtures_v1", "gamedata_keys", "gps", "guild_details", "guild_move_base", "guild_tail", "gvas_boundary", "mods_manifest", "pal_crud", "pal_images", "pal_read", "pal_write", "player_details", "pst_import", "raw_path", "relic", "resave_bytes", "save_writeback", "schema_priming", "schema_tags", "status_names", "steam_id", "transfer", "uid_swap", "world_index", "world_version_roundtrip"];
     let separate: &[&str] = &[];
     let mut missing = Vec::new();
     for entry in std::fs::read_dir(&dir).unwrap() {
