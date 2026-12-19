@@ -639,9 +639,8 @@
 	$effect(() => {
 		const instance = map;
 		if (!instance) return;
-		const tf = instance.transform;
-		tf.setConstrainOverride(worldFittingConstrain(tf));
-		return () => tf.setConstrainOverride(null);
+		instance.transform.setConstrainOverride(worldFittingConstrain(() => instance.transform));
+		return () => instance.transform.setConstrainOverride(null);
 	});
 
 	const registeredPalIcons = new Set<string>();
