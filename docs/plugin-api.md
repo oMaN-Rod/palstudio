@@ -659,16 +659,16 @@ of keys `gamedata.keys` lists.
 Measured against the currently loaded game data, **every catalog and every
 entry fits**, so no fetch refuses today:
 
-- `gamedata.get('breeding')` (106,942 nodes) is the largest whole catalog,
+- `gamedata.get('breeding')` (140,877 nodes) is the largest whole catalog,
   and its largest single entry,
-  `gamedata.get('breeding', 'child_to_parents_formula')` (102,226 nodes),
+  `gamedata.get('breeding', 'child_to_parents_formula')` (135,765 nodes),
   fetches on its own too.
-- `gamedata.get('breeding_distance')` (92,720 nodes) is the next largest
-  catalog, then `gamedata.get('pals')` (51,680 nodes).
+- `gamedata.get('breeding_distance')` (92,112 nodes) is the next largest
+  catalog, then `gamedata.get('pals')` (53,740 nodes).
 
-The cap leaves the largest catalog room to grow by about 40% before it would
+The cap leaves the largest catalog room to grow by about 6% before it would
 begin refusing. It is not a budget for the whole data set: each call builds
-one table, and the 33 catalogs total roughly 390,000 nodes between them, so
+one table, and the 33 catalogs total roughly 434,000 nodes between them, so
 loading every catalog means 33 separate fetches rather than one.
 
 ### `save` - read half requires `save.read`
