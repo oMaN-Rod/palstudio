@@ -71,7 +71,8 @@ pub fn guild_admin_uid(guild: &PalGuildGroup) -> Uuid {
     }
 }
 
-/// Every member's `player_uid`, in tail order. The first is the guild admin.
+/// Every member's `player_uid`, in tail order. Row order says nothing about who the
+/// admin is; use `guild_admin_uid`.
 pub fn guild_player_uids(guild: &PalGuildGroup) -> Vec<Uuid> {
     match &guild.tail {
         PalGuildTail::PreUpdate(tail) => tail
@@ -87,8 +88,8 @@ pub fn guild_player_uids(guild: &PalGuildGroup) -> Vec<Uuid> {
     }
 }
 
-/// Every member's `(player_uid, player_name)` pair, in tail order. The first
-/// is the guild admin. The name is the roster's stored name, which survives
+/// Every member's `(player_uid, player_name)` pair, in tail order. The name is the
+/// roster's stored name, which survives
 /// even when the player's own save file is absent from the world.
 pub fn guild_roster(guild: &PalGuildGroup) -> Vec<(Uuid, String)> {
     match &guild.tail {
