@@ -9,8 +9,8 @@
 //! purely to flag the gap early so someone remembers to add the art.
 //!
 //! Filename derivation mirrors `ps-ui/src/lib/utils/assetLoader.ts`:
-//! - `AssetLoader.cleanseCharacterId` lowercases the key and strips the
-//!   `predator_`, `_oilrig`, `raid_`, `summon_`, `_max`, trailing `_<digits>`,
+//! - `AssetLoader.cleanseCharacterId` lowercases the key and strips a
+//!   trailing `_quest_<name>boss[_<step>]`, then the `predator_`, `_oilrig`, `raid_`, `summon_`, `_max`, trailing `_<digits>`,
 //!   `boss_`, `quest_farmer03_`, and `_otomo` tokens.
 //! - `AssetLoader.loadPalImage` first tries `<cleansed>.webp`, then falls
 //!   back to `t_<cleansed>_icon_normal.webp` (`loadMenuImage`).
@@ -48,9 +48,30 @@ fn game_data() -> GameData {
     GameData::load(&json_dir).expect("data dir")
 }
 
+fn strip_boss_quest_suffix(key: &str) -> &str {
+    let letters = |s: &str| s.chars().all(|c| c.is_ascii_lowercase());
+    let Some((species, quest)) = key.rsplit_once("_quest_") else {
+        return key;
+    };
+    let (boss, step) = match quest.split_once('_') {
+        Some((boss, step)) => (boss, Some(step)),
+        None => (quest, None),
+    };
+    let named_boss = boss.len() > "boss".len() && boss.ends_with("boss") && letters(boss);
+    let valid_step = step.is_none_or(|step| {
+        let name = step.trim_end_matches(|c: char| c.is_ascii_digit());
+        !name.is_empty() && letters(name)
+    });
+    if named_boss && valid_step {
+        species
+    } else {
+        key
+    }
+}
+
 /// Mirrors `AssetLoader.cleanseCharacterId` in `ps-ui/src/lib/utils/assetLoader.ts`.
 fn cleanse_character_id(key: &str) -> String {
-    let mut s = key.to_lowercase();
+    let mut s = strip_boss_quest_suffix(&key.to_lowercase()).to_string();
     s = s.replace("predator_", "");
     s = s.replace("_oilrig", "");
     s = s.replace("raid_", "");
@@ -82,6 +103,28 @@ fn existing_assets() -> HashSet<String> {
         .filter_map(|entry| entry.ok())
         .map(|entry| entry.file_name().to_string_lossy().to_lowercase())
         .collect()
+}
+
+#[test]
+fn boss_quest_suffixes_are_stripped() {
+    for (key, expected) in [
+        ("GYM_Horus_otomo_Quest_DesertBoss", "gym_horus"),
+        (
+            "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin",
+            "nightbluehorse",
+        ),
+        (
+            "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03",
+            "whitetiger_ground",
+        ),
+        (
+            "AmaterasuWolf_Dark_Quest_Enemy",
+            "amaterasuwolf_dark_quest_enemy",
+        ),
+        ("Quest_Farmer03_SheepBall", "sheepball"),
+    ] {
+        assert_eq!(cleanse_character_id(key), expected, "{key}");
+    }
 }
 
 #[test]

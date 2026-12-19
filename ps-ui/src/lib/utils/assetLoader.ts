@@ -57,6 +57,7 @@ class AssetLoader {
 	cleanseCharacterId(character_id: string): string {
 		return character_id
 			.toLocaleLowerCase()
+			.replace(/_quest_[a-z]+boss(_[a-z]+\d*)?$/, '')
 			.replace('predator_', '')
 			.replace('_oilrig', '')
 			.replace('raid_', '')
