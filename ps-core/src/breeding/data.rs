@@ -259,22 +259,10 @@ impl BreedingDB {
     /// selects it. Genders are stated relative to the queried `parent_a`/
     /// `parent_b` order.
     ///
-    /// Precedence mirrors the game:
-    /// 1. **Same species breeds true.** Two pals of one species always yield
-    ///    that species. This is not in the combo tables — the rank formula
-    ///    would otherwise hand back a rank-neighbour for the elemental
-    ///    variants, and nothing at all for `IgnoreCombi` legendaries.
-    /// 2. `DT_PalCombiUnique` entries for the pair.
-    /// 3. The rank formula.
+    /// Precedence mirrors the game, for same-species pairs too:
+    /// 1. `DT_PalCombiUnique` entries for the pair.
+    /// 2. The rank formula, which never yields an `IgnoreCombi` species.
     pub fn forward_all(&self, parent_a: &str, parent_b: &str) -> Vec<ComboOutcome> {
-        if parent_a == parent_b {
-            return vec![ComboOutcome {
-                child: parent_a.to_string(),
-                parent_a_gender: None,
-                parent_b_gender: None,
-                combo_type: ComboType::Formula,
-            }];
-        }
         let key = pair_key(parent_a, parent_b);
         if let Some(entries) = self.pair_unique.get(&key) {
             let mut out = Vec::with_capacity(entries.len());
@@ -483,19 +471,59 @@ mod tests {
         assert!(db.is_unique_combo("LazyDragon", "ElecCat", &child));
     }
 
-    /// Two pals of the same species always yield that species. The combo tables
-    /// do not encode this for the elemental variants (excluded from the formula
-    /// result pool) or for `IgnoreCombi` legendaries, so the engine supplies it.
+    /// The exceptions have no recipe of their own and are either `IgnoreCombi`
+    /// or lose a rank tie to their base species.
+    const BREEDS_FALSE: [(&str, &str); 4] = [
+        ("ChickenPal_Gold", "ChickenPal"),
+        ("KingWhale", "DomeArmorDragon"),
+        ("PlantSlime_Flower", "PlantSlime"),
+        ("WorldTreeDragon", "DomeArmorDragon"),
+    ];
+
     #[test]
-    fn same_species_breeds_true() {
+    fn same_species_breeds_true_except_for_four() {
         let db = load_repo_db();
-        for tribe in db.breedable_tribes() {
-            assert_eq!(
-                db.forward(&tribe, &tribe).as_deref(),
-                Some(tribe.as_str()),
-                "{tribe} + {tribe} must yield {tribe}"
-            );
+        for (tribe, _) in BREEDS_FALSE {
+            assert!(db.is_breedable(tribe), "{tribe} is not in the table");
         }
+        for tribe in db.breedable_tribes() {
+            let expected = BREEDS_FALSE
+                .iter()
+                .find(|(species, _)| *species == tribe)
+                .map_or(tribe.as_str(), |(_, child)| *child);
+            let children: Vec<String> = db
+                .forward_all(&tribe, &tribe)
+                .into_iter()
+                .map(|o| o.child)
+                .collect();
+            assert_eq!(children, [expected], "{tribe} + {tribe}");
+        }
+    }
+
+    #[test]
+    fn same_species_forward_and_reverse_agree() {
+        let db = load_repo_db();
+        let tribes = db.breedable_tribes();
+        let mut reverse: Vec<(String, String)> = tribes
+            .iter()
+            .flat_map(|child| {
+                db.child_to_parents(child)
+                    .iter()
+                    .filter(|p| p.parent_a == p.parent_b)
+                    .map(|p| (p.parent_a.clone(), child.clone()))
+            })
+            .collect();
+        let mut forward: Vec<(String, String)> = tribes
+            .iter()
+            .flat_map(|tribe| {
+                db.forward_all(tribe, tribe)
+                    .into_iter()
+                    .map(|o| (tribe.clone(), o.child))
+            })
+            .collect();
+        reverse.sort();
+        forward.sort();
+        assert_eq!(forward, reverse);
     }
 
     /// `DT_PalCombiUnique` gates CatMage + FoxMage on parent gender: the male
