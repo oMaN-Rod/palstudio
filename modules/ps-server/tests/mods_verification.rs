@@ -106,6 +106,17 @@ fn fixture_data(json: &str) -> serde_json::Value {
 
 #[tokio::test]
 async fn the_verifier_publishes_and_marks_offline_end_to_end() {
+    check_verification(true).await;
+}
+
+#[tokio::test]
+async fn the_verifier_publishes_resolution_when_loaded_mods_are_unavailable() {
+    check_verification(false).await;
+}
+
+async fn check_verification(ue4ss_answered: bool) {
+    use ps_server::services::mods::verify::VerifyStatus;
+
     let _env = common::BridgeEnvGuard::acquire(&[
         ("PS_BRIDGE_ENDPOINT_DIR", None),
         ("PS_VERIFY_INTERVAL_SECS", Some("1")),
@@ -118,13 +129,17 @@ async fn the_verifier_publishes_and_marks_offline_end_to_end() {
         serde_json::json!([]),
     )
     .with_build_info(fixture_data(BUILD_INFO_FIXTURE))
-    .with_loaded_mods(serde_json::json!({
-        "ue4ss": [
-            { "name": "CoolMod", "enabled": true, "hasLua": true, "hasDll": false },
-            { "name": "Stray", "enabled": true, "hasLua": true, "hasDll": false },
-        ],
-    }))
     .with_resolution_report(fixture_data(RESOLUTION_REPORT_FIXTURE));
+    let mock = if ue4ss_answered {
+        mock.with_loaded_mods(serde_json::json!({
+            "ue4ss": [
+                { "name": "CoolMod", "enabled": true, "hasLua": true, "hasDll": false },
+                { "name": "Stray", "enabled": true, "hasLua": true, "hasDll": false },
+            ],
+        }))
+    } else {
+        mock
+    };
     let (addr, mock_cancel, mock_handle) = common::spawn_mock_mod(mock).await;
 
     let server = start_test_server().await;
@@ -206,19 +221,14 @@ async fn the_verifier_publishes_and_marks_offline_end_to_end() {
         .iter()
         .find(|m| m.name == "CoolMod")
         .unwrap();
-    assert_eq!(
-        coolmod.status,
-        ps_server::services::mods::verify::VerifyStatus::Verified
-    );
-    let stray = verification
-        .status
-        .iter()
-        .find(|m| m.name == "Stray")
-        .unwrap();
-    assert_eq!(
-        stray.status,
-        ps_server::services::mods::verify::VerifyStatus::Unexpected
-    );
+    let stray = verification.status.iter().find(|m| m.name == "Stray");
+    if ue4ss_answered {
+        assert_eq!(coolmod.status, VerifyStatus::Verified);
+        assert_eq!(stray.unwrap().status, VerifyStatus::Unexpected);
+    } else {
+        assert_eq!(coolmod.status, VerifyStatus::Unknown);
+        assert!(stray.is_none());
+    }
     assert!(verification.resolution.complete);
 
     // `set_detected` runs after `publish` within the same pass, so the write
@@ -230,7 +240,7 @@ async fn the_verifier_publishes_and_marks_offline_end_to_end() {
             .unwrap()
             .unwrap();
         let detected: serde_json::Value = serde_json::from_str(&stored_target.detected).unwrap();
-        if detected["amity"]["amityVersion"] == "0.3.0" {
+        if detected["amity"]["amityVersion"] == "0.3.2" {
             break;
         }
         if tokio::time::Instant::now() >= deadline {
@@ -449,7 +459,7 @@ async fn a_concurrent_detect_refresh_mid_pass_is_not_clobbered() {
     };
 
     assert_eq!(detected["hazards"], serde_json::json!(["updated"]));
-    assert_eq!(detected["amity"]["amityVersion"], "0.3.0");
+    assert_eq!(detected["amity"]["amityVersion"], "0.3.2");
 
     common::kill_mock(mock_cancel, mock_handle).await;
     server.handle.shutdown().await;

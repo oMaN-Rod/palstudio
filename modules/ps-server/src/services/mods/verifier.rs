@@ -6,7 +6,7 @@ use serde_json::Value;
 use tokio_util::sync::CancellationToken;
 
 use crate::bridge::binding;
-use crate::bridge::service::BridgeService;
+use crate::bridge::service::{BridgeError, BridgeService};
 
 use super::verify::{
     classify, expected_for_target, parse_loaded, parse_resolution, TargetVerification,
@@ -101,11 +101,15 @@ async fn run_pass(
         return;
     };
 
-    let Ok(loaded_value) = bridge
+    let (loaded, ue4ss_answered) = match bridge
         .request("get_loaded_mods", serde_json::json!({}))
         .await
-    else {
-        return;
+    {
+        Ok(value) => (parse_loaded(&value), true),
+        Err(BridgeError::Mod { code, .. }) if code == "capability_unavailable" => {
+            (Vec::new(), false)
+        }
+        Err(_) => return,
     };
 
     let Ok(resolution_value) = bridge
@@ -120,8 +124,7 @@ async fn run_pass(
         return;
     };
 
-    let loaded = parse_loaded(&loaded_value);
-    let mod_status = classify(&expected, &loaded, &builtins, true);
+    let mod_status = classify(&expected, &loaded, &builtins, ue4ss_answered);
     let checked_at = chrono::Utc::now().to_rfc3339();
 
     // Re-checked after the round trips above: a slow reply must not publish a

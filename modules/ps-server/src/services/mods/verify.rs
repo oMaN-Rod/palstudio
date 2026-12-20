@@ -94,12 +94,10 @@ pub fn classify(
     let mut out = Vec::with_capacity(expected.len());
 
     for entry in expected {
-        let status = if entry.mod_id == FRAMEWORK_UE4SS_MOD_ID {
-            if ue4ss_answered {
-                VerifyStatus::Verified
-            } else {
-                VerifyStatus::Missing
-            }
+        let status = if !ue4ss_answered {
+            VerifyStatus::Unknown
+        } else if entry.mod_id == FRAMEWORK_UE4SS_MOD_ID {
+            VerifyStatus::Verified
         } else if !entry.observable {
             VerifyStatus::Unknown
         } else if loaded
@@ -436,7 +434,7 @@ mod tests {
         );
         assert_eq!(
             classify(&expected, &[], &builtins(), false)[0].status,
-            VerifyStatus::Missing
+            VerifyStatus::Unknown
         );
     }
 
