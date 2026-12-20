@@ -4,6 +4,7 @@
 
 #include <iterator>
 #include <string>
+#include <utility>
 #include <vector>
 
 namespace {
@@ -106,11 +107,41 @@ TEST_CASE("an extra parameter fails on the count") {
 TEST_CASE("a renamed parameter is a mismatch naming both spellings") {
     const amity_sig::FunctionSpec& spec = function_of("pal.add", "SetupSaveParameter");
     auto observed = observed_of(spec);
-    observed[0].name = L"characterID";
+    observed[0].name = L"SpeciesID";
     std::wstring detail;
     CHECK_FALSE(amity_sig::params_match(spec, observed, detail));
     CHECK(detail.find(L"CharacterID") != std::wstring::npos);
-    CHECK(detail.find(L"characterID") != std::wstring::npos);
+    CHECK(detail.find(L"SpeciesID") != std::wstring::npos);
+}
+
+TEST_CASE("parameter names match without regard to case") {
+    for (const char* function : {"RequestMove_ToServer", "RequestDispose_ToServer"}) {
+        CAPTURE(function);
+        const amity_sig::FunctionSpec& spec = function_of("item.setSlot", function);
+        auto observed = observed_of(spec);
+        REQUIRE(observed[0].name == L"RequestID");
+        observed[0].name = L"RequestId";
+        std::wstring detail;
+        CHECK(amity_sig::params_match(spec, observed, detail));
+        CHECK(detail.empty());
+    }
+}
+
+TEST_CASE("pal.add refuses a save parameter of another size") {
+    const std::pair<const char*, std::size_t> save_parameters[] = {
+        {"CreateIndividualByFixedID", 1},
+        {"SetupSaveParameter", 3},
+    };
+    for (const auto& [function, index] : save_parameters) {
+        CAPTURE(function);
+        const amity_sig::FunctionSpec& spec = function_of("pal.add", function);
+        auto observed = observed_of(spec);
+        REQUIRE(observed[index].size == 904);
+        observed[index].size = 880;
+        std::wstring detail;
+        CHECK_FALSE(amity_sig::params_match(spec, observed, detail));
+        CHECK(detail.find(L"expected size 904") != std::wstring::npos);
+    }
 }
 
 TEST_CASE("a changed property class is a mismatch") {

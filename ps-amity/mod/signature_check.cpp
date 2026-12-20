@@ -1,5 +1,6 @@
 #include "signature_check.hpp"
 
+#include <cwchar>
 #include <iterator>
 
 namespace amity_sig
@@ -273,7 +274,7 @@ constexpr ParamSpec kAddOtomoHandleToFreeSlot[] = {
 
 constexpr ParamSpec kCreateIndividualByFixedID[] = {
     {L"ID", L"StructProperty", 48},
-    {L"InitParameter", L"StructProperty", 880},
+    {L"InitParameter", L"StructProperty", 904},
     {L"spawnCallback", L"DelegateProperty", 16},
     {L"ReturnValue", L"ObjectProperty", 8},
 };
@@ -282,7 +283,7 @@ constexpr ParamSpec kSetupSaveParameter[] = {
     {L"CharacterID", L"NameProperty", 8},
     {L"Level", L"IntProperty", 4},
     {L"OwnerPlayerUId", L"StructProperty", 16},
-    {L"outParameter", L"StructProperty", 880},
+    {L"outParameter", L"StructProperty", 904},
     {L"ReturnValue", L"BoolProperty", 1},
 };
 
@@ -505,7 +506,7 @@ bool params_match(const FunctionSpec& spec, const std::vector<ObservedParam>& ob
     {
         const ParamSpec& expected = spec.params[i];
         const ObservedParam& actual = observed[i];
-        if (actual.name != expected.name)
+        if (_wcsicmp(actual.name.c_str(), expected.name) != 0)
         {
             detail = L"param " + std::to_wstring(i) + L": expected " + expected.name + L", found " + actual.name;
             return false;
