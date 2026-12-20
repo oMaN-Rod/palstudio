@@ -13,12 +13,13 @@ add_library(AmityCore STATIC ${AMITY_CORE_SOURCES})
 target_include_directories(AmityCore PUBLIC core/include third_party)
 target_compile_features(AmityCore PUBLIC cxx_std_20)
 target_compile_definitions(AmityCore PRIVATE _WIN32_WINNT=0x0A00)
-target_link_libraries(AmityCore PUBLIC amity-ixws bcrypt)
+target_link_libraries(AmityCore PUBLIC amity-ixws bcrypt version)
 
 file(GLOB AMITY_TEST_SOURCES core/tests/*.cpp)
+enable_language(RC)
 # mod/signature_check.cpp is Unreal-free by design, so the write-op signature table is covered
 # by the core suite instead of only being exercised inside the game.
-add_executable(AmityCoreTests ${AMITY_TEST_SOURCES} mod/signature_check.cpp)
+add_executable(AmityCoreTests ${AMITY_TEST_SOURCES} core/tests/ue4ss_version.rc mod/signature_check.cpp)
 target_include_directories(AmityCoreTests PRIVATE mod)
 target_link_libraries(AmityCoreTests PRIVATE AmityCore)
 target_compile_definitions(AmityCoreTests PRIVATE

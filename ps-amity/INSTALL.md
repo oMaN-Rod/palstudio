@@ -4,13 +4,13 @@ PSAmity is a UE4SS C++ mod. It does not run on its own — it loads into an
 already-running UE4SS instance inside Palworld. Install UE4SS first, then
 install PSAmity into that same UE4SS instance.
 
-> **Already had PSAmity installed?** This release changes the bridge's wire
-> protocol and is not compatible with older installs — see section 8,
-> "Upgrading from an older PSAmity", before you assume something broke.
+> **Upgrading from a protocol v1 installation?** See section 8,
+> "Upgrading from an older PSAmity", for the PalStudio compatibility requirement.
 
 ## 1. Prerequisite: UE4SS
 
-Palworld ships an official UE4SS build via Steam Workshop. Get UE4SS onto
+PSAmity 0.3.2 requires UE4SS 4.0.0 for Palworld (build `30afe5ff`, release
+`palworld-4.0.0`). Palworld distributes this build through Steam Workshop. Get UE4SS onto
 your game installation one of two ways:
 
 - **Steam Workshop (recommended):** subscribe to the game's official UE4SS
@@ -69,7 +69,7 @@ inside the folder holding `UE4SS.dll`:
 Example lines:
 
 ```
-[PSAmity] loaded v0.3.1
+[PSAmity] loaded v0.3.2
 [PSAmity] unreal initialized
 [PSAmity] bridge listening on 127.0.0.1:<port> as "PSAmity"
 ```
@@ -182,12 +182,9 @@ the traffic safe on an untrusted network.
 
 ## 8. Upgrading from an older PSAmity
 
-This release changes the bridge's wire protocol (v1 to v2), with no backward
-compatibility. **The mod and PalStudio must be updated together.** If only one
-side is updated, PalStudio reports `protocol_mismatch` for that instance instead of
-connecting — that is expected, not a sign that the update broke something.
-Reinstall PSAmity from this release (section 3) and make sure PalStudio is
-updated to match, and the connection will work as before.
+PSAmity 0.3.2 uses bridge protocol v2. Upgrading from protocol v1 requires
+updating both PSAmity and PalStudio. PalStudio reports `protocol_mismatch` when
+the two use different protocol versions.
 
 ## 9. Co-op clients (non-host players)
 

@@ -3,9 +3,8 @@ param(
     [string]$RepoModDir = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path,
     [string]$Ue4ssRepo = "https://github.com/Okaetsu/RE-UE4SS.git",
     [string]$Ue4ssRef = "palworld",
-    # The fork's source commit the mod is built against; the UE4SS runtime it produces reports
-    # its own SHA (v3.0.1 Beta, c838a8ac), which is what UE4SS.log shows.
-    [string]$Ue4ssCommit = "2281fa311e417b1dfddedbcd49972d764fddb244"
+    # UE4SS v4.0.0 build distributed through the Palworld Steam Workshop.
+    [string]$Ue4ssCommit = "30afe5fff94a94c2313e220b2002059a080da9a0"
 )
 $ErrorActionPreference = "Stop"
 if (-not $Root) {
@@ -18,6 +17,12 @@ $ue4ss = Join-Path $Root "RE-UE4SS"
 if (-not (Test-Path $ue4ss)) {
     git clone --branch $Ue4ssRef --single-branch $Ue4ssRepo $ue4ss
     if ($LASTEXITCODE -ne 0) { throw "clone failed" }
+}
+$objectType = "$Ue4ssCommit^{commit}" | git -C $ue4ss cat-file "--batch-check=%(objecttype)"
+if ($LASTEXITCODE -ne 0) { throw "checking $Ue4ssCommit failed" }
+if ($objectType -ne "commit") {
+    git -C $ue4ss fetch origin $Ue4ssRef
+    if ($LASTEXITCODE -ne 0) { throw "fetch $Ue4ssRef failed" }
 }
 git -C $ue4ss checkout $Ue4ssCommit
 if ($LASTEXITCODE -ne 0) { throw "checkout $Ue4ssCommit failed" }
