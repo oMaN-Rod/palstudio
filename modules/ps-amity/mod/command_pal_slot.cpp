@@ -719,7 +719,7 @@ amity::GameResponse command_pal_add(const std::string& command_id, const nlohman
         return amity::GameResponse::fail("validation_failed", "unknown characterId");
     }
 
-    // ParamBlock runs each parameter's real constructor, which is what makes the 880-byte save
+    // ParamBlock runs each parameter's real constructor, which is what makes the save
     // parameter safe to hand over: it holds FString, TArray and TMap members that a zeroed buffer
     // would leave in a state the engine never produces. The spawn callback keeps its constructed
     // default, an unbound delegate. The id is the job's own, so the pal can be found again on
