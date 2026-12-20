@@ -83,22 +83,20 @@ pub struct TargetVerification {
 
 /// Compares the active profile's expectations against what Amity reports as
 /// loaded. `builtins` are UE4SS's own always-loaded mods, never reported as
-/// unexpected; `ue4ss_answered` is whether `get_loaded_mods` answered at all,
-/// which is what proves the UE4SS framework slot itself is running.
+/// unexpected; `mods_listed` is whether Amity could list the loaded mods. The
+/// UE4SS framework slot is verified either way, since Amity runs inside UE4SS.
 pub fn classify(
     expected: &[Expected],
     loaded: &[LoadedMod],
     builtins: &[String],
-    ue4ss_answered: bool,
+    mods_listed: bool,
 ) -> Vec<ModVerification> {
     let mut out = Vec::with_capacity(expected.len());
 
     for entry in expected {
-        let status = if !ue4ss_answered {
-            VerifyStatus::Unknown
-        } else if entry.mod_id == FRAMEWORK_UE4SS_MOD_ID {
+        let status = if entry.mod_id == FRAMEWORK_UE4SS_MOD_ID {
             VerifyStatus::Verified
-        } else if !entry.observable {
+        } else if !mods_listed || !entry.observable {
             VerifyStatus::Unknown
         } else if loaded
             .iter()
@@ -426,15 +424,30 @@ mod tests {
     }
 
     #[test]
-    fn the_ue4ss_framework_slot_is_verified_only_when_it_answered() {
-        let expected = vec![expected("framework-ue4ss", "UE4SS", "framework", false)];
+    fn only_the_ue4ss_framework_slot_is_verified_without_a_mods_list() {
+        let expected = vec![
+            expected("framework-ue4ss", "UE4SS", "framework", false),
+            expected("cool", "CoolMod", "mod", true),
+        ];
+        let statuses = |mods_listed| {
+            classify(&expected, &[], &builtins(), mods_listed)
+                .into_iter()
+                .map(|m| (m.name, m.status))
+                .collect::<Vec<_>>()
+        };
         assert_eq!(
-            classify(&expected, &[], &builtins(), true)[0].status,
-            VerifyStatus::Verified
+            statuses(true),
+            [
+                ("CoolMod".to_string(), VerifyStatus::Missing),
+                ("UE4SS".to_string(), VerifyStatus::Verified),
+            ]
         );
         assert_eq!(
-            classify(&expected, &[], &builtins(), false)[0].status,
-            VerifyStatus::Unknown
+            statuses(false),
+            [
+                ("UE4SS".to_string(), VerifyStatus::Verified),
+                ("CoolMod".to_string(), VerifyStatus::Unknown),
+            ]
         );
     }
 
