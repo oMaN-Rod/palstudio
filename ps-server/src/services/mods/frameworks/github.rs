@@ -111,10 +111,14 @@ pub fn fallback_release(
     let repo = repo_of(key)?;
     let (name, version) = match key {
         FrameworkKey::Ue4ss => (
-            format!(
-                "UE4SS-Palworld-g{tag}{}.zip",
-                if dev { "-zDev" } else { "" }
-            ),
+            if tag.starts_with("palworld-") {
+                format!("UE4SS-Palworld{}.zip", if dev { "_zDev" } else { "" })
+            } else {
+                format!(
+                    "UE4SS-Palworld-g{tag}{}.zip",
+                    if dev { "-zDev" } else { "" }
+                )
+            },
             if dev {
                 format!("{tag}-zdev")
             } else {
@@ -573,6 +577,42 @@ mod tests {
             release.asset.url,
             "https://github.com/Okaetsu/RE-UE4SS/releases/download/2281fa31/UE4SS-Palworld-g2281fa31.zip"
         );
+    }
+
+    #[test]
+    fn ue4ss_v4_release_uses_unversioned_standard_and_dev_assets() {
+        let base = "https://github.com";
+        let tag = "palworld-4.0.0";
+        let download = format!("{base}/{UE4SS_REPO}/releases/download/{tag}");
+        let release = serde_json::json!({
+            "tag_name": tag,
+            "assets": [
+                { "name": "UE4SS-Palworld_zDev.zip", "browser_download_url": format!("{download}/UE4SS-Palworld_zDev.zip") },
+                { "name": "UE4SS-Palworld.zip", "browser_download_url": format!("{download}/UE4SS-Palworld.zip") },
+            ]
+        });
+
+        for (dev, name, version) in [
+            (false, "UE4SS-Palworld.zip", "palworld-4.0.0"),
+            (true, "UE4SS-Palworld_zDev.zip", "palworld-4.0.0-zdev"),
+        ] {
+            let fallback = fallback_release(FrameworkKey::Ue4ss, dev, tag, base).unwrap();
+            let picked = pick_release(FrameworkKey::Ue4ss, Channel::Latest, dev, &release).unwrap();
+            for resolved in [fallback, picked] {
+                assert_eq!(resolved.tag, tag);
+                assert_eq!(resolved.version, version);
+                assert_eq!(resolved.asset.name, name);
+                assert_eq!(resolved.asset.url, format!("{download}/{name}"));
+            }
+        }
+    }
+
+    #[test]
+    fn ue4ss_sha_fallback_uses_the_legacy_dev_suffix() {
+        let release =
+            fallback_release(FrameworkKey::Ue4ss, true, "2281fa31", "https://github.com").unwrap();
+        assert_eq!(release.asset.name, "UE4SS-Palworld-g2281fa31-zDev.zip");
+        assert_eq!(release.version, "2281fa31-zdev");
     }
 
     #[test]

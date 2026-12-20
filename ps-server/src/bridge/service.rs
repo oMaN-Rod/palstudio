@@ -31,6 +31,7 @@ const BUILD_INFO_KEYS: &[&str] = &[
     "engineVersion",
     "ue4ssVersion",
     "ue4ssBuild",
+    "ue4ssCompiledBuild",
     "amityVersion",
     "platform",
     "ue4ssMode",
@@ -494,9 +495,14 @@ mod tests {
             "gameVersion": null,
             "engineVersion": 51,
             "unknownKey": "x",
+            "ue4ssVersion": null,
             "ue4ssBuild": "a".repeat(65),
+            "ue4ssCompiledBuild": "30afe5ff",
         }));
-        assert_eq!(sanitized, serde_json::json!({ "amityVersion": "0.3.0" }));
+        assert_eq!(
+            sanitized,
+            serde_json::json!({ "amityVersion": "0.3.0", "ue4ssCompiledBuild": "30afe5ff" })
+        );
     }
 
     #[test]
