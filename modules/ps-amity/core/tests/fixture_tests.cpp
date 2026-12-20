@@ -136,14 +136,14 @@ TEST_CASE("status.json data carries the six status keys") {
     CHECK(e.data["protocolVersion"] == amity::PROTOCOL_VERSION);
 }
 
-TEST_CASE("build_info.json data carries the seven build keys") {
+TEST_CASE("build_info.json data carries the eight build keys") {
     auto e = load_envelope("build_info.json");
     for (const std::string key : {"amityVersion", "engineVersion", "gameVersion", "platform",
-                                  "ue4ssBuild", "ue4ssMode", "ue4ssVersion"}) {
+                                  "ue4ssBuild", "ue4ssCompiledBuild", "ue4ssMode", "ue4ssVersion"}) {
         CAPTURE(key);
         CHECK(e.data.contains(key));
     }
-    CHECK(e.data.size() == 7);
+    CHECK(e.data.size() == 8);
     CHECK(e.data["gameVersion"].is_null());
 }
 

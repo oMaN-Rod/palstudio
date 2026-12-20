@@ -3,6 +3,7 @@
 #include "game_thread.hpp"
 #include "reflect.hpp"
 #include "resolution_report.hpp"
+#include "snapshots.hpp"
 
 #include <amity/endpoint_file.hpp>
 #include <amity/mod_paths.hpp>
@@ -19,6 +20,7 @@ using namespace RC;
 
 AmityMod::AmityMod() : m_queue(), m_registry(), m_executor(m_queue)
 {
+    amity_rt::check_ue4ss_version_at_startup();
     ModName = STR("PSAmity");
     ModVersion = AMITY_STR_EXPAND(AMITY_VERSION);
     ModDescription = STR("PalStudio live game bridge");

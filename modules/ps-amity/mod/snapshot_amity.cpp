@@ -3,7 +3,9 @@
 #include "amity_mod.hpp"
 
 #include <amity/mod_paths.hpp>
+#include <amity/ue4ss_version.hpp>
 
+#include <DynamicOutput/DynamicOutput.hpp>
 #include <Mod/CppMod.hpp>
 #include <Mod/LuaMod.hpp>
 #include <UE4SSProgram.hpp>
@@ -19,6 +21,29 @@ using namespace amity_rt::snap;
 namespace
 {
 const int kModuleAnchor = 0;
+
+const auto& running_ue4ss_version()
+{
+    static const auto version = amity::read_module_version(L"UE4SS.dll");
+    return version;
+}
+
+const std::string& loaded_mods_unavailable_reason()
+{
+    static const std::string reason = []() -> std::string {
+        const auto& version = running_ue4ss_version();
+        if (version && amity::build_shas_match(version->build, UE4SS_LIB_BUILD_GITSHA))
+        {
+            return {};
+        }
+        const std::string build = version && !version->build.empty() ? version->build : "unknown";
+        const std::string mismatch = "Loaded mod enumeration requires UE4SS build " UE4SS_LIB_BUILD_GITSHA
+                                     ". Running build is " + build;
+        RC::Output::send<RC::LogLevel::Warning>(STR("[PSAmity] {}\n"), amity_rt::widen(mismatch));
+        return mismatch;
+    }();
+    return reason;
+}
 
 bool has_component(const std::filesystem::path& path, std::wstring_view wanted)
 {
@@ -37,6 +62,11 @@ bool has_component(const std::filesystem::path& path, std::wstring_view wanted)
 
 namespace amity_rt
 {
+void check_ue4ss_version_at_startup()
+{
+    (void)loaded_mods_unavailable_reason();
+}
+
 amity::GameResponse snapshot_build_info()
 {
     const std::filesystem::path config = amity::config_path_beside_module(&kModuleAnchor);
@@ -45,17 +75,30 @@ amity::GameResponse snapshot_build_info()
     response.data = {
         {"gameVersion", nullptr},
         {"engineVersion", std::to_string(RC::Unreal::Version::Major) + "." + std::to_string(RC::Unreal::Version::Minor)},
-        {"ue4ssVersion", std::to_string(UE4SS_LIB_VERSION_MAJOR) + "." + std::to_string(UE4SS_LIB_VERSION_MINOR) + "." + std::to_string(UE4SS_LIB_VERSION_HOTFIX)},
-        {"ue4ssBuild", UE4SS_LIB_BUILD_GITSHA},
+        {"ue4ssCompiledBuild", UE4SS_LIB_BUILD_GITSHA},
         {"amityVersion", AMITY_VERSION},
         {"platform", has_component(game_executable, L"wingdk") ? "wingdk" : "win64"},
         {"ue4ssMode", has_component(config, L"nativemods") ? "workshop" : "standard"},
     };
+    if (const auto& version = running_ue4ss_version())
+    {
+        response.data["ue4ssVersion"] = version->version;
+        if (!version->build.empty())
+        {
+            response.data["ue4ssBuild"] = version->build;
+        }
+    }
     return response;
 }
 
 amity::GameResponse snapshot_loaded_mods()
 {
+    const auto& reason = loaded_mods_unavailable_reason();
+    if (!reason.empty())
+    {
+        return amity::GameResponse::fail("capability_unavailable", reason);
+    }
+
     struct Loaded
     {
         bool enabled = false;
