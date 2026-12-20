@@ -101,7 +101,7 @@ async fn run_pass(
         return;
     };
 
-    let (loaded, ue4ss_answered) = match bridge
+    let (loaded, mods_listed) = match bridge
         .request("get_loaded_mods", serde_json::json!({}))
         .await
     {
@@ -124,7 +124,7 @@ async fn run_pass(
         return;
     };
 
-    let mod_status = classify(&expected, &loaded, &builtins, ue4ss_answered);
+    let mod_status = classify(&expected, &loaded, &builtins, mods_listed);
     let checked_at = chrono::Utc::now().to_rfc3339();
 
     // Re-checked after the round trips above: a slow reply must not publish a
