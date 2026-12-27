@@ -43,7 +43,7 @@ async fn send_request(socket: &mut WsClient, envelope: serde_json::Value) {
 }
 
 async fn receive_json(socket: &mut WsClient) -> serde_json::Value {
-    let frame = tokio::time::timeout(Duration::from_secs(10), socket.next())
+    let frame = tokio::time::timeout(Duration::from_secs(60), socket.next())
         .await
         .expect("timed out waiting for a frame")
         .expect("socket closed")

@@ -33,7 +33,8 @@ fn spawn_bridge(
 }
 
 async fn next_frame(ctl_out_rx: &mut mpsc::Receiver<String>) -> Value {
-    let text = tokio::time::timeout(std::time::Duration::from_secs(5), ctl_out_rx.recv())
+    // Generous: loading a whole save in a debug build is slow on CI runners.
+    let text = tokio::time::timeout(std::time::Duration::from_secs(60), ctl_out_rx.recv())
         .await
         .expect("timed out waiting for a ctl_out frame")
         .expect("ctl_out closed");
