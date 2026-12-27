@@ -992,18 +992,19 @@ async fn websuite_with_allow_network_stays_fully_editable() {
     assert!(text.contains("\"listen\":\"lan\""), "stored policy: {text}");
     assert!(text.contains("\"edits_locked\":false"));
 
-    // A listen-mode + port change goes through exactly like on `serve`.
+    // A listen-mode + port change goes through exactly like on `serve`. Not
+    // tailscale: that needs a running tailscaled, which CI does not have.
     let edit = router
         .oneshot(peer_json_request(
             "127.0.0.1",
             "PUT",
             "/api/network/config",
-            r#"{"listen":"tailscale","port":9100,"auth":{"scope":"never"},"allow":{}}"#,
+            r#"{"listen":"localhost","port":9100,"auth":{"scope":"never"},"allow":{}}"#,
         ))
         .await
         .unwrap();
     assert_eq!(edit.status(), StatusCode::OK);
     let text = body_text(edit).await;
-    assert!(text.contains("\"listen\":\"tailscale\""));
+    assert!(text.contains("\"listen\":\"localhost\""));
     assert!(text.contains("\"restart_required\":true"));
 }

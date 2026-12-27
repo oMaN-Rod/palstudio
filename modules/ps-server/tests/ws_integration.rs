@@ -55,7 +55,7 @@ async fn get_version_round_trip() {
         .unwrap();
     let response = next_json(&mut socket).await;
     assert_eq!(response["type"], "get_version");
-    assert_eq!(response["data"], env!("CARGO_PKG_VERSION"));
+    assert_eq!(response["data"], ps_app::build_info::FULL);
     handle.shutdown().await;
 }
 

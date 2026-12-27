@@ -764,7 +764,7 @@ async fn replay_panics_on_a_mismatched_fixture() {
         corpus_dir.join("00_get_version.json"),
         serde_json::json!({
             "request": {"type": "get_version"},
-            // The real handler answers with env!("CARGO_PKG_VERSION"), not
+            // The real handler answers with ps_app::build_info::FULL, not
             // this literal — this fixture is deliberately wrong.
             "responses": [{"type": "get_version", "data": "not-the-real-version"}]
         })
@@ -784,7 +784,7 @@ async fn replay_passes_on_a_matching_fixture() {
         corpus_dir.join("00_get_version.json"),
         serde_json::json!({
             "request": {"type": "get_version"},
-            "responses": [{"type": "get_version", "data": env!("CARGO_PKG_VERSION")}]
+            "responses": [{"type": "get_version", "data": ps_app::build_info::FULL}]
         })
         .to_string(),
     )
@@ -813,7 +813,7 @@ async fn replay_reads_fixtures_in_filename_order() {
         corpus_dir.join("00_get_version.json"),
         serde_json::json!({
             "request": {"type": "get_version"},
-            "responses": [{"type": "get_version", "data": env!("CARGO_PKG_VERSION")}]
+            "responses": [{"type": "get_version", "data": ps_app::build_info::FULL}]
         })
         .to_string(),
     )

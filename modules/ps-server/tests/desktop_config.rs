@@ -16,7 +16,7 @@ async fn desktop_mode_server_starts_and_answers_get_version() {
 
     let reply = common::next_json(&mut socket).await;
     assert_eq!(reply["type"], "get_version");
-    assert_eq!(reply["data"], env!("CARGO_PKG_VERSION"));
+    assert_eq!(reply["data"], ps_app::build_info::FULL);
 
     server.handle.shutdown().await;
 }
