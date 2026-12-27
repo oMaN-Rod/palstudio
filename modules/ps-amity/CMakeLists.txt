@@ -17,35 +17,42 @@ target_link_libraries(AmityCore PUBLIC amity-ixws bcrypt version)
 
 file(GLOB AMITY_TEST_SOURCES core/tests/*.cpp)
 enable_language(RC)
-# mod/signature_check.cpp is Unreal-free by design, so the write-op signature table is covered
-# by the core suite instead of only being exercised inside the game.
-add_executable(AmityCoreTests ${AMITY_TEST_SOURCES} core/tests/ue4ss_version.rc mod/signature_check.cpp)
+# mod/checks/signature_check.cpp is Unreal-free by design, so the write-op signature table is
+# covered by the core suite instead of only being exercised inside the game.
+add_executable(AmityCoreTests ${AMITY_TEST_SOURCES} core/tests/ue4ss_version.rc mod/checks/signature_check.cpp)
 target_include_directories(AmityCoreTests PRIVATE mod)
 target_link_libraries(AmityCoreTests PRIVATE AmityCore)
 target_compile_definitions(AmityCoreTests PRIVATE
     AMITY_FIXTURES_DIR="${CMAKE_CURRENT_SOURCE_DIR}/fixtures")
 
+# The UE4SS mod. Includes are relative to mod/ (e.g. "unreal/reflect.hpp").
 add_library(PSAmity SHARED
-    mod/dllmain.cpp
-    mod/amity_mod.cpp
-    mod/reflect.cpp
-    mod/resolution_report.cpp
-    mod/signature_check.cpp
-    mod/game_commands.cpp
-    mod/game_call.cpp
-    mod/command_item_set_slot.cpp
-    mod/command_pal_slot.cpp
-    mod/command_pal_edit.cpp
-    mod/command_player_edit.cpp
-    mod/game_executor.cpp
-    mod/game_thread.cpp
-    mod/snapshot_players.cpp
-    mod/snapshot_pals.cpp
-    mod/snapshot_inventory.cpp
-    mod/snapshot_guild.cpp
-    mod/snapshot_reflect.cpp
-    mod/snapshot_amity.cpp
-    mod/command_guild_edit.cpp
+    # entry: UE4SS entry points and the bridge lifecycle
+    mod/entry/dllmain.cpp
+    mod/entry/amity_mod.cpp
+    # runtime: game-thread pump and op routing
+    mod/runtime/game_thread.cpp
+    mod/runtime/game_executor.cpp
+    # unreal: reflection, value and ProcessEvent helpers
+    mod/unreal/reflect.cpp
+    mod/unreal/game_call.cpp
+    # checks: startup resolution report and the signature tables
+    mod/checks/resolution_report.cpp
+    mod/checks/signature_check.cpp
+    # ops: capability gating, read ops, write ops
+    mod/ops/capabilities.cpp
+    mod/ops/reads/players.cpp
+    mod/ops/reads/pals.cpp
+    mod/ops/reads/inventory.cpp
+    mod/ops/reads/guild.cpp
+    mod/ops/reads/introspect.cpp
+    mod/ops/reads/amity_info.cpp
+    mod/ops/commands/pal_heal.cpp
+    mod/ops/commands/pal_edit.cpp
+    mod/ops/commands/pal_slot.cpp
+    mod/ops/commands/player_edit.cpp
+    mod/ops/commands/guild_edit.cpp
+    mod/ops/commands/item_set_slot.cpp
 )
 target_include_directories(PSAmity PRIVATE mod)
 target_compile_features(PSAmity PRIVATE cxx_std_23)

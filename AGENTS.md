@@ -191,7 +191,8 @@ fork. Active lines:
   stack, Tailscale/Funnel, hardened WS, install tooling
   `scripts/install-server.*`) and upstream `origin/v1.5.x` (= `origin/main`)
   through 2026-12-19 (`5640d560`, the Palworld v1.1 update), brought in by
-  cherry-pick; only `4e19135d` (hides the CentrixNodes partnership) was left out. Network architecture:
+  cherry-pick. The CentrixNodes partnership is hidden by `CENTRIX_ENABLED` in
+  `frontend/src/lib/partners/centrixnodes.ts`. Network architecture:
   [docs/Arch/networking.md](docs/Arch/networking.md); its audit trail:
   `docs/Arch/networking-audit-*.md`.
 - `v1.5.x` — older line; local `v1.5.x` was rebased and has diverged from

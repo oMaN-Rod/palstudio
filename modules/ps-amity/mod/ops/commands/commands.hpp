@@ -1,0 +1,36 @@
+#pragma once
+
+// Write ops: wire names and one command_* per op, dispatched by runtime/game_executor.cpp.
+
+#include <amity/game_port.hpp>
+
+#include <Unreal/UFunction.hpp>
+
+#include <nlohmann/json.hpp>
+#include <string>
+
+namespace amity_rt
+{
+inline constexpr const char* kOpPalHeal = "pal.heal";
+inline constexpr const char* kOpItemSetSlot = "item.setSlot";
+inline constexpr const char* kOpPalRemove = "pal.remove";
+inline constexpr const char* kOpPalMove = "pal.move";
+inline constexpr const char* kOpPalAdd = "pal.add";
+inline constexpr const char* kOpPalEdit = "pal.edit";
+inline constexpr const char* kOpPlayerEdit = "player.edit";
+inline constexpr const char* kOpGuildEdit = "guild.edit";
+inline constexpr const char* kOpGuildSetRole = "guild.setRole";
+
+amity::GameResponse command_pal_heal(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_player_edit(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_guild_edit(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_guild_set_role(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_item_set_slot(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_pal_remove(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_pal_move(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_pal_add(const std::string& command_id, const nlohmann::json& args);
+amity::GameResponse command_pal_edit(const std::string& command_id, const nlohmann::json& args);
+
+// Layout check for the AddItem write path (ops/commands/item_set_slot.cpp).
+bool add_item_layout_matches(RC::Unreal::UFunction* fn);
+}

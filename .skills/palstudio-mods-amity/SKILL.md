@@ -63,15 +63,45 @@ REST API), `services/steam_news.rs`. Server folders:
 ## PS Amity (live game bridge)
 
 A UE4SS C++ mod (`modules/ps-amity/`, its own CMake build, **not** in the
-Cargo workspace, **Windows only**). Inside the running game it hosts a local
+Cargo workspace). The DLL is Windows-only (it runs on Linux under
+Proton/Wine), but it builds on Windows (MSVC) or cross-builds from Linux
+(UE4SS's xwin + clang-cl). Inside the running game it hosts a local
 WebSocket that PalStudio connects to for live state (players, pals, guilds,
-bases, inventory) and live edits.
+bases, inventory) and live edits. Full walkthrough:
+`docs/mod/05-ps-amity.md` ("End to end"); game class names:
+`docs/mod/07-game-class-reference.md`.
+
+**How a request flows** (UI → ps-server → Amity → Palworld):
+
+1. UI (`routes/live/`, `$lib/states/gameState.svelte.ts`, refreshes every 5 s)
+   sends a `game_*` message over PalStudio's normal WebSocket.
+2. `ps-server/src/bridge_handlers.rs` validates it and maps it to one Amity
+   op: reads `get_<x>` (`game_pals` → `get_pals`), writes
+   `command {op, commandId, args}` (`game_heal_pals` → one `pal.heal` per
+   target, `game_edit_guild` → `guild.edit`, …).
+3. `ps-server/src/bridge/service.rs` keeps the connection: discovers instances
+   (endpoint scan every 2 s), dials `ws://host:port`, logs in (`hello` →
+   `hello_ok` nonce → `auth` HMAC proof → `auth_ok`), 6 s request timeout,
+   reconnect backoff 1–60 s.
+4. In the game, the request is queued (`core/command_queue`) and run on the
+   game thread by the engine-tick pump (up to 4 per tick, 2 ms budget):
+   `mod/runtime/game_executor` → `mod/ops/reads/` or `mod/ops/commands/` →
+   Palworld objects and functions through reflection and `ProcessEvent`.
+   Writes need authority (solo/host/dedicated) and a passing live signature
+   check, otherwise the op reports `capability_unavailable`.
+5. The reply (`command_result` with per-step outcomes for writes) goes back
+   the same way. The mod manager's verifier
+   (`services/mods/verifier.rs`) also asks Amity for `get_loaded_mods` and
+   `get_resolution_report` whenever the connection changes.
+
+Live (Amity) edits the running game; the save editor edits `.sav` files
+offline. They are separate paths.
 
 - Build/install: `.\dev.ps1 -Amity` (with `-Check` to list what's missing).
   Underneath, in `modules/ps-amity/scripts/`: `setup-workspace.ps1` (clones the pinned UE4SS fork into
   a CMake workspace and junctions the mod in as `PSAmity`), `build.ps1`,
   `install-local.ps1 -GameDir …`, `package-mod.ps1` (the zip, versioned from
-  `mod/amity_mod.hpp`). CI: `amity.yml`. The release ships
+  `mod/entry/amity_mod.hpp`). CI: `amity.yml`. The release ships
   `PSAmity-UE4SS-<version>.zip`.
 - **One UE4SS instance only** (Workshop *or* Win64), never both
   (`INSTALL.md` §2).
@@ -85,11 +115,25 @@ bases, inventory) and live edits.
   `bind = 0.0.0.0` is only for trusted LANs/VPNs.
 - PalStudio side: `ps-server/src/bridge/` (`client.rs`, `protocol.rs`,
   `registry.rs`, `endpoint.rs`, `binding.rs`, `service.rs`) +
-  `bridge_handlers.rs`, `bridge_instances_handlers.rs`; normalisation in
-  `ps-app/src/live/`; DB `0010_amity_instances.sql`. UI: `routes/live/`,
-  `ws/handlers/liveHandler.ts`, `$lib/data/liveActors.svelte.ts` (also drawn
-  on the map). Messages: `Game*` (`GameStatus`, `GamePals`, `GamePlayers`,
-  `GameGuilds`, `GameInventory`, …).
+  `bridge_handlers.rs`, `bridge_instances_handlers.rs`; DB
+  `0010_amity_instances.sql`. UI: `routes/live/`, `$lib/components/live/`,
+  `$lib/states/gameState.svelte.ts`. Messages: `Game*` (`GameStatus`,
+  `GamePals`, `GamePlayers`, `GameGuilds`, `GameInventory`, …, plus the
+  `GameInstances`/`GameAddInstance`/… instance management, which stays in
+  PalStudio).
+- **Not Amity:** `ps-app/src/live/`, `ws/handlers/liveHandler.ts` and
+  `$lib/data/liveActors.svelte.ts` are the live-map feed (`LiveFrame`), fed
+  from a `GameData.json` file or a server REST API
+  (`ps-server/src/signal/*_source.rs`). It does not go through the bridge.
+- **Linux + Proton:** the endpoint file lands inside the Proton prefix
+  (`steamapps/compatdata/1623730/pfx/drive_c/users/steamuser/AppData/Local/…`),
+  so set `PS_BRIDGE_ENDPOINT_DIR` to it, or use a saved instance with a fixed
+  `port` + `token` in `PSAmity.ini` (both untested so far).
+- Linux build: any CMake workspace that `add_subdirectory()`s RE-UE4SS and
+  `modules/ps-amity` cross-builds with the xwin toolchain (verified
+  2026-12-07: DLL links, `AmityCoreTests` 158/158 under Wine). Offline checks
+  against a UE4SS dump: `modules/ps-amity/tools/namecheck.py`,
+  `dumpcheck.py`.
 - Debug by hand: `bun modules/ps-amity/tools/probe.ts` (a subcommand for every
   op, plus `reflect`/`find`/`holder`; `--pid=` picks an instance). Startup
   writes `[PSAmity] resolve …` lines to UE4SS.log, ending in an `ok`/`MISSING`

@@ -6,8 +6,8 @@ param(
 $ErrorActionPreference = "Stop"
 $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 
-$versionLine = Select-String -Path (Join-Path $repoRoot "mod\amity_mod.hpp") -Pattern '#define AMITY_VERSION "([^"]+)"'
-if (-not $versionLine) { throw "AMITY_VERSION not found in mod\amity_mod.hpp" }
+$versionLine = Select-String -Path (Join-Path $repoRoot "mod\entry\amity_mod.hpp") -Pattern '#define AMITY_VERSION "([^"]+)"'
+if (-not $versionLine) { throw "AMITY_VERSION not found in mod\entry\amity_mod.hpp" }
 $Version = $versionLine.Matches[0].Groups[1].Value
 
 $buildArgs = @{ Config = $Config }

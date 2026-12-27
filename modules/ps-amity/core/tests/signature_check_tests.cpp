@@ -1,6 +1,6 @@
 #include <doctest/doctest.h>
 
-#include <signature_check.hpp>
+#include <checks/signature_check.hpp>
 
 #include <iterator>
 #include <string>
