@@ -4295,7 +4295,7 @@ dependencies = [
 
 [[package]]
 name = "palstudio"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "anyhow",
  "clap",
@@ -4722,7 +4722,7 @@ dependencies = [
 
 [[package]]
 name = "ps-app"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
@@ -4744,7 +4744,7 @@ dependencies = [
 
 [[package]]
 name = "ps-core"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "base64 0.22.1",
  "brotli 7.0.0",
@@ -4767,7 +4767,7 @@ dependencies = [
 
 [[package]]
 name = "ps-db"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "async-trait",
  "chrono",
@@ -4783,7 +4783,7 @@ dependencies = [
 
 [[package]]
 name = "ps-desktop"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "anyhow",
  "ps-server",
@@ -4798,7 +4798,7 @@ dependencies = [
 
 [[package]]
 name = "ps-lua-sys"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "cc",
  "wasm-bindgen-test",
@@ -4806,7 +4806,7 @@ dependencies = [
 
 [[package]]
 name = "ps-network"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "hmac",
  "igd-next",
@@ -4824,7 +4824,7 @@ dependencies = [
 
 [[package]]
 name = "ps-plugin"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "chrono",
  "pretty_assertions",
@@ -4839,7 +4839,7 @@ dependencies = [
 
 [[package]]
 name = "ps-server"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "aes-gcm 0.11.1",
  "anyhow",
@@ -4896,7 +4896,7 @@ dependencies = [
 
 [[package]]
 name = "ps-web"
-version = "1.6.2"
+version = "1.6.3"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
